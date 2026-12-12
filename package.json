@@ -19,9 +19,11 @@
     "eval:questions": "tsx src/eval/accuracy-eval.ts questions",
     "eval:accuracy": "tsx src/eval/accuracy-eval.ts score",
     "eval:rewrites": "tsx src/eval/rewrite-eval.ts",
-    "report:2b": "tsx scripts/report-2b.ts"
+    "report:2b": "tsx scripts/report-2b.ts",
+    "sync-audits": "tsx scripts/sync-audits.ts"
   },
   "dependencies": {
+    "@netlify/blobs": "^11.1.13",
     "@netlify/server": "^0.2.1",
     "motion": "^15.0.2"
   },

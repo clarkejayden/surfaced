@@ -4,7 +4,8 @@
  * progress for the live check screen. Fast mode: 10 prompts, AI Mode only,
  * one run each, so it finishes in about a minute of engine time.
  */
-import { exportAudit } from "./export.js";
+import { batchKey, type AuditBatch } from "./audit-store.js";
+import { auditFiles, exportAudit } from "./export.js";
 import grid from "../../prompts/prompts.json" with { type: "json" };
 import { engineAvailable, type AreaSpec } from "../engines/index.js";
 import { byFastMode, loadPrompts } from "../shared/prompts.js";
@@ -24,6 +25,8 @@ export interface RunOptions {
   website?: string;
   mode?: "fast" | "full";
   emit?: Emit;
+  /** Called with the finished audit, to keep it (the server saves it for `npm run sync-audits`). */
+  onBatch?: (batch: AuditBatch) => Promise<void>;
 }
 
 export class NoEnginesError extends Error {
@@ -142,7 +145,31 @@ export async function runOnboarding(opts: RunOptions): Promise<DashboardData> {
   });
 
   const records = parseAnswers(answers, roster);
-  await exportAudit({ roster, prompts, records, answers, area }).catch(() => undefined);
+  const input = { roster, prompts, records, answers, area };
+  const files = auditFiles(input);
+  await exportAudit(input, files).catch(() => undefined);
+  if (opts.onBatch) {
+    const created_at = new Date().toISOString();
+    await opts
+      .onBatch({
+        key: batchKey(business.id, created_at),
+        business_id: business.id,
+        business_name: business.name,
+        created_at,
+        area: area.label,
+        mode,
+        engines,
+        runs,
+        counts: {
+          answers: answers.length,
+          ok: answers.filter((a) => a.ok).length,
+          errors: answers.filter((a) => !a.ok).length,
+          named_target: records.filter((r) => r.businesses_mentioned_in_order.includes(business.id)).length,
+        },
+        files,
+      })
+      .catch((err) => console.error("[audits] couldn't save the batch:", err instanceof Error ? err.message : err));
+  }
   const data = buildDashboard({
     roster,
     prompts,

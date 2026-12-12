@@ -8,6 +8,8 @@
  *   GET  /api/runs/:id                   -> { status, result?, error? }
  *   GET  /api/runs/:id/events (WS)       -> ProgressEvent stream, replaying past events first
  *   GET  /api/runs/:id/events (no WS)    -> ProgressEvent[] so far (polling fallback)
+ *   GET  /api/audits                     -> saved live audit batches (summaries), for `npm run sync-audits`
+ *   GET  /api/audits/:business/:stamp    -> one batch with its four export files
  *   POST /api/simulate { report, text }  -> predicted before/after for an owner's change (2a simulator)
  *
  * Without engine keys, a run replays the sample dashboard with a paced feed,
@@ -97,7 +99,11 @@ async function startRun(runId: string, body: { business: string; website?: strin
   try {
     run.result = run.sample
       ? await replaySample(runId)
-      : await runOnboarding({ ...body, emit: (step, message, data) => emit(runId, step, message, data) });
+      : await runOnboarding({
+          ...body,
+          emit: (step, message, data) => emit(runId, step, message, data),
+          onBatch: async (batch) => (await import("../../src/pipeline/audit-store.js")).saveBatch(batch),
+        });
     run.status = "done";
   } catch (err) {
     run.status = "error";
@@ -151,6 +157,22 @@ export default async (req: Request) => {
     });
     socket.addEventListener("close", () => run.sockets.delete(socket));
     return response;
+  }
+
+  if (url.pathname === "/api/audits" && req.method === "GET") {
+    try {
+      const { listBatches } = await import("../../src/pipeline/audit-store.js");
+      return json(await listBatches());
+    } catch (err) {
+      return json({ error: `Audit store unavailable: ${err instanceof Error ? err.message : String(err)}` }, 503);
+    }
+  }
+
+  const auditKey = url.pathname.match(/^\/api\/audits\/([\w-]+\/[\w-]+)$/);
+  if (auditKey && req.method === "GET") {
+    const { getBatch } = await import("../../src/pipeline/audit-store.js");
+    const batch = await getBatch(auditKey[1]!).catch(() => undefined);
+    return batch ? json(batch) : json({ error: "not found" }, 404);
   }
 
   if (url.pathname === "/api/simulate" && req.method === "POST") {
