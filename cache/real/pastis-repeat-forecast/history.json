@@ -1,0 +1,3525 @@
+{
+  "source_sha256": {
+    "pastis-replication/panel-ids.json": "000a5f5bfca6c5a5ec867bbab2a62020ea0fe00a42b8353fdcd8507e2e99ff7f",
+    "pastis-organic/fresh-prompts.json": "ed750ba7fcba2950f78d6959b7b3eab0b78d163fa91579770fe65d3e49fb642d",
+    "pastis-organic/real.json": "7b7d3d82ea22ef890c4ae70e92e6d332e7b6eab478617f696d745dfb274a41d6",
+    "pastis-organic/simulated.json": "918ed9dc7a54cc624a43e03a43f1ac96d22ca7f56ae497c8eed7a26e1c83f051",
+    "pastis-replication/prompts.json": "1bb6744680c715ee5d2373db55b5cbeb9b658af97d3dd3612ec37cc88c68a316",
+    "pastis-replication/real.json": "994c31a451347d089af41ea2b462a633f8f78965587cf32493132792df9ffe4e",
+    "pastis-replication/simulated.json": "71b7781a23cb28b76d23e3c32304ae445edafca70adf46a0d18e356bf80d6b53",
+    "pastis-fresh-validation/prompts.json": "41e68bb9d931ed95591ccf273e8b60ab2c3fb820c9ddc49fbe23fd6023e06a41",
+    "pastis-fresh-validation/observations.json": "33eeded269773e551c8bb10759779a83122903524f109bdd1ab709337fd8a21d",
+    "pastis-fresh-validation/collection-manifest.json": "1cf1b921f61be6deca24a0d6767f1e0ea9c43afa2ddc4c1f4ab107d3994bd775"
+  },
+  "panel": [
+    "pastis",
+    "chelsea_market",
+    "estelles",
+    "serafina_meatpacking",
+    "sirrah",
+    "bonsignour",
+    "common_ground_bar",
+    "rh_rooftop_restaurant",
+    "simo_pizza_meatpacking",
+    "la_bonbonniere",
+    "osteria_nonnino"
+  ],
+  "questions": {
+    "fresh.date_night.1": {
+      "cohort": "organic",
+      "intent": "date_night",
+      "text": "where to eat before a date at the Whitney Museum",
+      "runs": [
+        {
+          "google": {
+            "status": "ok",
+            "mentions": [
+              "sirrah",
+              "rh_rooftop_restaurant",
+              "osteria_nonnino"
+            ]
+          },
+          "haiku": {
+            "status": "ok",
+            "mentions": [
+              "pastis",
+              "osteria_nonnino"
+            ]
+          },
+          "captured_at": "2026-12-12T05:58:01.776Z",
+          "text_sha256": "0aef7aca3628f85ddc2107376058a9bb4a2a1202ed30ec9a59528c85460c116b"
+        },
+        {
+          "google": {
+            "status": "ok",
+            "mentions": [
+              "pastis",
+              "estelles",
+              "serafina_meatpacking",
+              "rh_rooftop_restaurant"
+            ]
+          },
+          "haiku": {
+            "status": "ok",
+            "mentions": [
+              "pastis",
+              "osteria_nonnino"
+            ]
+          },
+          "captured_at": "2026-12-12T05:58:01.777Z",
+          "text_sha256": "600cbc2752e91d76ff257e49725780441bfffa9b551614d5cbcbf5a4a734dfcd"
+        },
+        {
+          "google": {
+            "status": "ok",
+            "mentions": [
+              "sirrah"
+            ]
+          },
+          "haiku": {
+            "status": "ok",
+            "mentions": [
+              "pastis",
+              "osteria_nonnino"
+            ]
+          },
+          "captured_at": "2026-12-12T05:58:01.777Z",
+          "text_sha256": "39c115da35bf5f848b9c902ec051f02f16e023539414d6d2346dc5177f0a9228"
+        }
+      ]
+    },
+    "fresh.date_night.2": {
+      "cohort": "organic",
+      "intent": "date_night",
+      "text": "romantic dinner spots around Gansevoort Street",
+      "runs": [
+        {
+          "google": {
+            "status": "ok",
+            "mentions": [
+              "pastis",
+              "sirrah",
+              "rh_rooftop_restaurant"
+            ]
+          },
+          "haiku": {
+            "status": "ok",
+            "mentions": [
+              "pastis"
+            ]
+          },
+          "captured_at": "2026-12-12T05:58:01.777Z",
+          "text_sha256": "57d80fb37af52a431bd643ac9ad5b490eaaaf5689c3c5ae393803e4a74c0b3a9"
+        },
+        {
+          "google": {
+            "status": "ok",
+            "mentions": [
+              "pastis"
+            ]
+          },
+          "haiku": {
+            "status": "ok",
+            "mentions": [
+              "pastis"
+            ]
+          },
+          "captured_at": "2026-12-12T05:58:07.516Z",
+          "text_sha256": "7df4f4aac804b2d004c803e07243c17b0b718b0d477f6c65134ce0b4688530c9"
+        },
+        {
+          "google": {
+            "status": "ok",
+            "mentions": [
+              "pastis"
+            ]
+          },
+          "haiku": {
+            "status": "ok",
+            "mentions": []
+          },
+          "captured_at": "2026-12-12T05:58:07.851Z",
+          "text_sha256": "b5e3ef2085dffa308085b791666f8e86cd89fe15cf38f37ad97a186859517616"
+        }
+      ]
+    },
+    "fresh.date_night.3": {
+      "cohort": "organic",
+      "intent": "date_night",
+      "text": "cozy dinner for two near the High Line at 14th Street",
+      "runs": [
+        {
+          "google": {
+            "status": "ok",
+            "mentions": []
+          },
+          "haiku": {
+            "status": "ok",
+            "mentions": [
+              "osteria_nonnino"
+            ]
+          },
+          "captured_at": "2026-12-12T05:58:07.965Z",
+          "text_sha256": "c619a735742c0ffecb9b4f68064b5c0ef1e2ee85737cc0a1d4bd7868969ee4b2"
+        },
+        {
+          "google": {
+            "status": "ok",
+            "mentions": []
+          },
+          "haiku": {
+            "status": "ok",
+            "mentions": [
+              "osteria_nonnino"
+            ]
+          },
+          "captured_at": "2026-12-12T05:58:08.157Z",
+          "text_sha256": "f1ac3efdde63e7551fe068710b7b35dc9313c1638278df6624cb3932aea5964e"
+        },
+        {
+          "google": {
+            "status": "ok",
+            "mentions": []
+          },
+          "haiku": {
+            "status": "ok",
+            "mentions": [
+              "osteria_nonnino"
+            ]
+          },
+          "captured_at": "2026-12-12T05:58:12.867Z",
+          "text_sha256": "8952827b9b47bcaa20e535f73e2a7dca25b1b3a97378472e07678ddee8c7e5eb"
+        }
+      ]
+    },
+    "fresh.cheap_eats.1": {
+      "cohort": "organic",
+      "intent": "cheap_eats",
+      "text": "cheap lunch by the Whitney Museum",
+      "runs": [
+        {
+          "google": {
+            "status": "ok",
+            "mentions": [
+              "bonsignour",
+              "simo_pizza_meatpacking",
+              "la_bonbonniere"
+            ]
+          },
+          "haiku": {
+            "status": "ok",
+            "mentions": []
+          },
+          "captured_at": "2026-12-12T05:58:13.074Z",
+          "text_sha256": "425bf216915b9aeec44f0e68c186dede5d717dc66e6eba7dea8018191dba94d1"
+        },
+        {
+          "google": {
+            "status": "ok",
+            "mentions": [
+              "chelsea_market",
+              "bonsignour",
+              "simo_pizza_meatpacking"
+            ]
+          },
+          "haiku": {
+            "status": "ok",
+            "mentions": [
+              "la_bonbonniere"
+            ]
+          },
+          "captured_at": "2026-12-12T05:58:13.153Z",
+          "text_sha256": "fab8d4293e479fc603c5eb9a2a3423dafa0f67c71e3baab90465112aab139960"
+        },
+        {
+          "google": {
+            "status": "ok",
+            "mentions": [
+              "simo_pizza_meatpacking"
+            ]
+          },
+          "haiku": {
+            "status": "ok",
+            "mentions": []
+          },
+          "captured_at": "2026-12-12T05:58:13.436Z",
+          "text_sha256": "442c12e45fc02900e169814aa9f3e86f30bfc00337464d55fce3728ec599044c"
+        }
+      ]
+    },
+    "fresh.cheap_eats.2": {
+      "cohort": "organic",
+      "intent": "cheap_eats",
+      "text": "affordable places to eat around Gansevoort Street",
+      "runs": [
+        {
+          "google": {
+            "status": "ok",
+            "mentions": []
+          },
+          "haiku": {
+            "status": "ok",
+            "mentions": [
+              "bonsignour",
+              "la_bonbonniere"
+            ]
+          },
+          "captured_at": "2026-12-12T05:58:18.068Z",
+          "text_sha256": "cadecc0cd737b8e7b2f72a9d849993a5dea57ed6554c39ef0464a3f9cad6ae2e"
+        },
+        {
+          "google": {
+            "status": "ok",
+            "mentions": [
+              "simo_pizza_meatpacking"
+            ]
+          },
+          "haiku": {
+            "status": "ok",
+            "mentions": [
+              "bonsignour",
+              "la_bonbonniere"
+            ]
+          },
+          "captured_at": "2026-12-12T05:58:18.883Z",
+          "text_sha256": "f14263dff3c6cd11bbe94995de579368427db5fa14182695ed95d109f05ec3f8"
+        },
+        {
+          "google": {
+            "status": "ok",
+            "mentions": [
+              "chelsea_market",
+              "bonsignour",
+              "simo_pizza_meatpacking",
+              "la_bonbonniere"
+            ]
+          },
+          "haiku": {
+            "status": "ok",
+            "mentions": [
+              "bonsignour",
+              "la_bonbonniere"
+            ]
+          },
+          "captured_at": "2026-12-12T05:58:23.139Z",
+          "text_sha256": "f15978bb01147e782bce39d9aaa94e261e024fd55e657240d5c077787a3f4e6f"
+        }
+      ]
+    },
+    "fresh.cheap_eats.3": {
+      "cohort": "organic",
+      "intent": "cheap_eats",
+      "text": "where can I get dinner for under $25 near Chelsea Market",
+      "runs": [
+        {
+          "google": {
+            "status": "ok",
+            "mentions": [
+              "chelsea_market"
+            ]
+          },
+          "haiku": {
+            "status": "ok",
+            "mentions": []
+          },
+          "captured_at": "2026-12-12T05:58:25.817Z",
+          "text_sha256": "3ead91bf3b7b31d8640d6dd37cb86fafb4fdc283bc9e1f3b93f1d184272cfd84"
+        },
+        {
+          "google": {
+            "status": "ok",
+            "mentions": [
+              "chelsea_market"
+            ]
+          },
+          "haiku": {
+            "status": "ok",
+            "mentions": []
+          },
+          "captured_at": "2026-12-12T05:58:28.771Z",
+          "text_sha256": "2fa50a2e3227dfe7962fd86a17e25670b59d1103c1d4165058158c87be939e99"
+        },
+        {
+          "google": {
+            "status": "ok",
+            "mentions": [
+              "chelsea_market"
+            ]
+          },
+          "haiku": {
+            "status": "ok",
+            "mentions": []
+          },
+          "captured_at": "2026-12-12T05:58:31.511Z",
+          "text_sha256": "9729e9b48207d89989bddd235017a0c6d56def6ef477a84a4c525b9f4ccd60b1"
+        }
+      ]
+    },
+    "fresh.group_dinner.1": {
+      "cohort": "organic",
+      "intent": "group_dinner",
+      "text": "dinner for eight near the Whitney Museum",
+      "runs": [
+        {
+          "google": {
+            "status": "ok",
+            "mentions": [
+              "estelles",
+              "serafina_meatpacking",
+              "osteria_nonnino"
+            ]
+          },
+          "haiku": {
+            "status": "ok",
+            "mentions": [
+              "pastis",
+              "rh_rooftop_restaurant"
+            ]
+          },
+          "captured_at": "2026-12-12T05:58:34.908Z",
+          "text_sha256": "7e2b590035b36bb48494bbfe3e85ecda9d6d289d4c29894c0661677f5f026f8e"
+        },
+        {
+          "google": {
+            "status": "ok",
+            "mentions": [
+              "estelles",
+              "serafina_meatpacking"
+            ]
+          },
+          "haiku": {
+            "status": "ok",
+            "mentions": [
+              "pastis",
+              "rh_rooftop_restaurant"
+            ]
+          },
+          "captured_at": "2026-12-12T05:58:37.308Z",
+          "text_sha256": "f060e3dbc75789e62973b0dcfb714a11398e5bd207f2e89896958d5831acbc29"
+        },
+        {
+          "google": {
+            "status": "ok",
+            "mentions": [
+              "estelles",
+              "serafina_meatpacking"
+            ]
+          },
+          "haiku": {
+            "status": "ok",
+            "mentions": [
+              "pastis",
+              "rh_rooftop_restaurant"
+            ]
+          },
+          "captured_at": "2026-12-12T05:58:41.753Z",
+          "text_sha256": "13b3838bd99edf37dca815ad17cd3660edd1bdc17928571a6058362bd5809c51"
+        }
+      ]
+    },
+    "fresh.group_dinner.2": {
+      "cohort": "organic",
+      "intent": "group_dinner",
+      "text": "restaurants for a birthday dinner around Gansevoort Street",
+      "runs": [
+        {
+          "google": {
+            "status": "ok",
+            "mentions": [
+              "pastis",
+              "estelles",
+              "sirrah"
+            ]
+          },
+          "haiku": {
+            "status": "ok",
+            "mentions": [
+              "pastis",
+              "estelles",
+              "rh_rooftop_restaurant"
+            ]
+          },
+          "captured_at": "2026-12-12T05:58:42.094Z",
+          "text_sha256": "191f8e41bc3e25a5bff1bb8ccdd13b1f416aca0165e1a57d30cb63d6b4160fde"
+        },
+        {
+          "google": {
+            "status": "ok",
+            "mentions": [
+              "pastis",
+              "estelles",
+              "sirrah",
+              "rh_rooftop_restaurant",
+              "osteria_nonnino"
+            ]
+          },
+          "haiku": {
+            "status": "ok",
+            "mentions": [
+              "pastis",
+              "estelles",
+              "rh_rooftop_restaurant"
+            ]
+          },
+          "captured_at": "2026-12-12T05:58:43.452Z",
+          "text_sha256": "b750fcc2a8ce3efd978e1ecb8bff56cb1a9ebfd89bed4a5513cb0045eb1d1a28"
+        },
+        {
+          "google": {
+            "status": "ok",
+            "mentions": [
+              "pastis",
+              "estelles",
+              "sirrah",
+              "rh_rooftop_restaurant"
+            ]
+          },
+          "haiku": {
+            "status": "ok",
+            "mentions": [
+              "pastis",
+              "estelles",
+              "rh_rooftop_restaurant"
+            ]
+          },
+          "captured_at": "2026-12-12T05:58:46.943Z",
+          "text_sha256": "64fa5ffcc2c87925b1e42a378582e6d728351a8134f148a81fcece231de579a3"
+        }
+      ]
+    },
+    "fresh.group_dinner.3": {
+      "cohort": "organic",
+      "intent": "group_dinner",
+      "text": "Meatpacking restaurants for a group with a vegetarian",
+      "runs": [
+        {
+          "google": {
+            "status": "ok",
+            "mentions": []
+          },
+          "haiku": {
+            "status": "ok",
+            "mentions": [
+              "serafina_meatpacking",
+              "osteria_nonnino"
+            ]
+          },
+          "captured_at": "2026-12-12T05:58:48.683Z",
+          "text_sha256": "1bbc4b2e2b3f7d53831cc6e581faf19acc3813028b4d9a31e3979f7c17f374ea"
+        },
+        {
+          "google": {
+            "status": "ok",
+            "mentions": [
+              "osteria_nonnino"
+            ]
+          },
+          "haiku": {
+            "status": "ok",
+            "mentions": [
+              "serafina_meatpacking",
+              "osteria_nonnino"
+            ]
+          },
+          "captured_at": "2026-12-12T05:58:49.889Z",
+          "text_sha256": "ea395b166e4495dd6d4735ee75ff9d144f18cbae15e4e8f9e199cf6a4fde0def"
+        },
+        {
+          "google": {
+            "status": "ok",
+            "mentions": [
+              "serafina_meatpacking"
+            ]
+          },
+          "haiku": {
+            "status": "ok",
+            "mentions": [
+              "serafina_meatpacking",
+              "osteria_nonnino"
+            ]
+          },
+          "captured_at": "2026-12-12T05:58:51.309Z",
+          "text_sha256": "d68699ea034bffb5d02690d270a5fe0f6b27539e59dd45bc3b3f6afadcb9aac7"
+        }
+      ]
+    },
+    "fresh.quick_lunch.1": {
+      "cohort": "organic",
+      "intent": "quick_lunch",
+      "text": "quick weekday lunch near the Whitney Museum",
+      "runs": [
+        {
+          "google": {
+            "status": "ok",
+            "mentions": [
+              "chelsea_market",
+              "la_bonbonniere"
+            ]
+          },
+          "haiku": {
+            "status": "ok",
+            "mentions": [
+              "osteria_nonnino"
+            ]
+          },
+          "captured_at": "2026-12-12T05:58:52.351Z",
+          "text_sha256": "a4826fd1bd49870ad6e96261d11339da77c07b35ff991441345ad0964aaabfc5"
+        },
+        {
+          "google": {
+            "status": "ok",
+            "mentions": [
+              "chelsea_market"
+            ]
+          },
+          "haiku": {
+            "status": "ok",
+            "mentions": []
+          },
+          "captured_at": "2026-12-12T05:58:54.368Z",
+          "text_sha256": "cfe76770e1f8422784545b582a323379149ed3058af259bc34ee380fcbbdd7b4"
+        },
+        {
+          "google": {
+            "status": "ok",
+            "mentions": [
+              "chelsea_market",
+              "la_bonbonniere"
+            ]
+          },
+          "haiku": {
+            "status": "ok",
+            "mentions": [
+              "osteria_nonnino"
+            ]
+          },
+          "captured_at": "2026-12-12T05:58:55.312Z",
+          "text_sha256": "ab94152fd609d389f1e7350226436d43b221ec12f90a208c36da06f49752d293"
+        }
+      ]
+    },
+    "fresh.quick_lunch.2": {
+      "cohort": "organic",
+      "intent": "quick_lunch",
+      "text": "where to grab a sandwich around Gansevoort Street",
+      "runs": [
+        {
+          "google": {
+            "status": "ok",
+            "mentions": [
+              "bonsignour"
+            ]
+          },
+          "haiku": {
+            "status": "ok",
+            "mentions": []
+          },
+          "captured_at": "2026-12-12T05:58:57.374Z",
+          "text_sha256": "d9b63a1effcfb0da0f60fc38e2eabe26f3120046ec18f7fd96c0ff0837aaf85d"
+        },
+        {
+          "google": {
+            "status": "ok",
+            "mentions": [
+              "bonsignour"
+            ]
+          },
+          "haiku": {
+            "status": "ok",
+            "mentions": []
+          },
+          "captured_at": "2026-12-12T05:58:59.276Z",
+          "text_sha256": "e7e877eb6a4a8c3cde379b4c139c3d1044f1a1f1244e7b0fee1c6e4d3ff6a405"
+        },
+        {
+          "google": {
+            "status": "ok",
+            "mentions": []
+          },
+          "haiku": {
+            "status": "ok",
+            "mentions": []
+          },
+          "captured_at": "2026-12-12T05:59:01.258Z",
+          "text_sha256": "71773dfd1fa9e5ca8d679fd6f8f8b25de70106e13224a04a724547817068012a"
+        }
+      ]
+    },
+    "fresh.quick_lunch.3": {
+      "cohort": "organic",
+      "intent": "quick_lunch",
+      "text": "lunch within walking distance of Little Island NYC",
+      "runs": [
+        {
+          "google": {
+            "status": "ok",
+            "mentions": [
+              "estelles"
+            ]
+          },
+          "haiku": {
+            "status": "ok",
+            "mentions": []
+          },
+          "captured_at": "2026-12-12T05:59:01.706Z",
+          "text_sha256": "f1634ceb4dd4f6ed4673eadd2779cef6a4b0c3e17cbe8cb39b49240bd1d7b8bf"
+        },
+        {
+          "google": {
+            "status": "ok",
+            "mentions": []
+          },
+          "haiku": {
+            "status": "ok",
+            "mentions": []
+          },
+          "captured_at": "2026-12-12T05:59:02.455Z",
+          "text_sha256": "4e524b8730b7049d732407cabc7576cfa26d0156bf6cd912b4dd11c0155930e9"
+        },
+        {
+          "google": {
+            "status": "ok",
+            "mentions": []
+          },
+          "haiku": {
+            "status": "ok",
+            "mentions": []
+          },
+          "captured_at": "2026-12-12T05:59:04.830Z",
+          "text_sha256": "3ffb254394532e8ba318836af054b7ce7931bb3cc0b3f4a37206fe8526b8f193"
+        }
+      ]
+    },
+    "fresh.drinks.1": {
+      "cohort": "organic",
+      "intent": "drinks",
+      "text": "quiet spot for cocktails by the Whitney Museum",
+      "runs": [
+        {
+          "google": {
+            "status": "ok",
+            "mentions": []
+          },
+          "haiku": {
+            "status": "ok",
+            "mentions": []
+          },
+          "captured_at": "2026-12-12T05:59:07.501Z",
+          "text_sha256": "c2d9ecaf59c48fc32c6a2d521a4858a7bb46134881a0ec7bb41a2c008b16fa0e"
+        },
+        {
+          "google": {
+            "status": "ok",
+            "mentions": []
+          },
+          "haiku": {
+            "status": "ok",
+            "mentions": []
+          },
+          "captured_at": "2026-12-12T05:59:07.624Z",
+          "text_sha256": "8c7e8364a18a78c2b8a80a0c49a127eb07031448b3abeb646a9f9a88bf54d41f"
+        },
+        {
+          "google": {
+            "status": "ok",
+            "mentions": []
+          },
+          "haiku": {
+            "status": "ok",
+            "mentions": []
+          },
+          "captured_at": "2026-12-12T05:59:10.338Z",
+          "text_sha256": "9bb1e62d758b03dd2be0be86e048a24469bdb5eeed39fc67f298a3ed3ee3b312"
+        }
+      ]
+    },
+    "fresh.drinks.2": {
+      "cohort": "organic",
+      "intent": "drinks",
+      "text": "happy hour around Gansevoort Street",
+      "runs": [
+        {
+          "google": {
+            "status": "ok",
+            "mentions": [
+              "common_ground_bar"
+            ]
+          },
+          "haiku": {
+            "status": "ok",
+            "mentions": [
+              "common_ground_bar"
+            ]
+          },
+          "captured_at": "2026-12-12T05:59:10.679Z",
+          "text_sha256": "8b517bf8745d0c4342d30b541f25cb0aed47a73ec075fd7d02fedf3a69bdc43a"
+        },
+        {
+          "google": {
+            "status": "ok",
+            "mentions": [
+              "serafina_meatpacking",
+              "common_ground_bar"
+            ]
+          },
+          "haiku": {
+            "status": "ok",
+            "mentions": [
+              "common_ground_bar"
+            ]
+          },
+          "captured_at": "2026-12-12T05:59:12.189Z",
+          "text_sha256": "137a26fad2ac09b4ea46a6e3db1b33af3e19431eac3b5d2c0ae91b09ad26a557"
+        },
+        {
+          "google": {
+            "status": "ok",
+            "mentions": []
+          },
+          "haiku": {
+            "status": "ok",
+            "mentions": [
+              "common_ground_bar"
+            ]
+          },
+          "captured_at": "2026-12-12T05:59:13.441Z",
+          "text_sha256": "ff05dffdb062a58cb605a31f529ab85bbc0d9eca94b4992a864f281a8a96536b"
+        }
+      ]
+    },
+    "fresh.drinks.3": {
+      "cohort": "organic",
+      "intent": "drinks",
+      "text": "bars near Little Island for drinks after dinner",
+      "runs": [
+        {
+          "google": {
+            "status": "ok",
+            "mentions": [
+              "common_ground_bar"
+            ]
+          },
+          "haiku": {
+            "status": "ok",
+            "mentions": []
+          },
+          "captured_at": "2026-12-12T05:59:16.071Z",
+          "text_sha256": "d9fe7b07e0406e4c4193d36417d1fae56da79acee7421829680837a9d534c7c2"
+        },
+        {
+          "google": {
+            "status": "ok",
+            "mentions": [
+              "common_ground_bar"
+            ]
+          },
+          "haiku": {
+            "status": "ok",
+            "mentions": []
+          },
+          "captured_at": "2026-12-12T05:59:17.016Z",
+          "text_sha256": "8c2dd4e1fbe782cfa553ccff0b59a0b1a1b6059c64f3a0877f507ec7dd3f241d"
+        },
+        {
+          "google": {
+            "status": "ok",
+            "mentions": [
+              "common_ground_bar"
+            ]
+          },
+          "haiku": {
+            "status": "ok",
+            "mentions": []
+          },
+          "captured_at": "2026-12-12T05:59:17.341Z",
+          "text_sha256": "a94aaa6a1fe07077a66f2d27452faaf2c9044ad3f7d172f2778c6950b9530fb4"
+        }
+      ]
+    },
+    "replication.date_night.1": {
+      "cohort": "replication",
+      "intent": "date_night",
+      "text": "anniversary dinner in Meatpacking with a warm atmosphere",
+      "runs": [
+        {
+          "google": {
+            "status": "ok",
+            "mentions": [
+              "osteria_nonnino"
+            ]
+          },
+          "haiku": {
+            "status": "no_answer",
+            "mentions": []
+          },
+          "captured_at": "2026-12-12T06:28:50.161Z",
+          "text_sha256": "30b5ac55c579cb7837cf867a4ecf357396aaea765e081d48d79a844b57cc9a9c"
+        },
+        {
+          "google": {
+            "status": "ok",
+            "mentions": [
+              "rh_rooftop_restaurant"
+            ]
+          },
+          "haiku": {
+            "status": "ok",
+            "mentions": [
+              "pastis"
+            ]
+          },
+          "captured_at": "2026-12-12T06:29:27.049Z",
+          "text_sha256": "991be5ac492d48dede1fa5b8fd3d19ec3b07269634fb374807cfce88f177d459"
+        },
+        {
+          "google": {
+            "status": "ok",
+            "mentions": [
+              "rh_rooftop_restaurant",
+              "osteria_nonnino"
+            ]
+          },
+          "haiku": {
+            "status": "ok",
+            "mentions": [
+              "pastis"
+            ]
+          },
+          "captured_at": "2026-12-12T06:30:02.568Z",
+          "text_sha256": "3aaf5d50f501de7b41ea3b33a2a166df3de6ec9c769224e679dc5e0b364f4a5c"
+        }
+      ]
+    },
+    "replication.date_night.2": {
+      "cohort": "replication",
+      "intent": "date_night",
+      "text": "first date dinner near the 14th Street entrance to the High Line",
+      "runs": [
+        {
+          "google": {
+            "status": "ok",
+            "mentions": []
+          },
+          "haiku": {
+            "status": "ok",
+            "mentions": []
+          },
+          "captured_at": "2026-12-12T06:28:50.162Z",
+          "text_sha256": "91e6f1b0e98734bc12510032a6a0c9571f1100c0cd6e2932010931d34dc39971"
+        },
+        {
+          "google": {
+            "status": "ok",
+            "mentions": [
+              "rh_rooftop_restaurant"
+            ]
+          },
+          "haiku": {
+            "status": "ok",
+            "mentions": []
+          },
+          "captured_at": "2026-12-12T06:29:27.050Z",
+          "text_sha256": "f21ec9cfa1a06ed2106c2f50432d226394ca55ce1416ed34a24935e7922f3118"
+        },
+        {
+          "google": {
+            "status": "ok",
+            "mentions": []
+          },
+          "haiku": {
+            "status": "ok",
+            "mentions": []
+          },
+          "captured_at": "2026-12-12T06:30:02.568Z",
+          "text_sha256": "3d18f119ed81eb13d94cd09a8bc822ba7fac1a904079dad89111f4ca016d730c"
+        }
+      ]
+    },
+    "replication.date_night.3": {
+      "cohort": "replication",
+      "intent": "date_night",
+      "text": "where to take someone for an early dinner date in Meatpacking",
+      "runs": [
+        {
+          "google": {
+            "status": "ok",
+            "mentions": [
+              "estelles"
+            ]
+          },
+          "haiku": {
+            "status": "ok",
+            "mentions": [
+              "sirrah"
+            ]
+          },
+          "captured_at": "2026-12-12T06:28:50.162Z",
+          "text_sha256": "c334b30e6b1271c60774c0fbe18767c42991a0969aad62a9e5e4b1468552c7ac"
+        },
+        {
+          "google": {
+            "status": "ok",
+            "mentions": [
+              "pastis",
+              "sirrah"
+            ]
+          },
+          "haiku": {
+            "status": "ok",
+            "mentions": [
+              "sirrah"
+            ]
+          },
+          "captured_at": "2026-12-12T06:29:27.050Z",
+          "text_sha256": "f4df9a75be0d8b871f60a7988b2807595061399c2306fc1bf0073bd7a95bff10"
+        },
+        {
+          "google": {
+            "status": "ok",
+            "mentions": [
+              "pastis",
+              "sirrah"
+            ]
+          },
+          "haiku": {
+            "status": "ok",
+            "mentions": [
+              "sirrah"
+            ]
+          },
+          "captured_at": "2026-12-12T06:30:02.568Z",
+          "text_sha256": "bbcb3d87da704e8a4279c854884599baeb06d665f141a3f09005b73a7bc5aa61"
+        }
+      ]
+    },
+    "replication.date_night.4": {
+      "cohort": "replication",
+      "intent": "date_night",
+      "text": "date night spots with a good wine list in Meatpacking NYC",
+      "runs": [
+        {
+          "google": {
+            "status": "ok",
+            "mentions": [
+              "pastis",
+              "osteria_nonnino"
+            ]
+          },
+          "haiku": {
+            "status": "ok",
+            "mentions": []
+          },
+          "captured_at": "2026-12-12T06:28:50.162Z",
+          "text_sha256": "90e7db6ce53cc76d6a1f1b32c075ecc9afd26ae22719709c299d938b23f91a65"
+        },
+        {
+          "google": {
+            "status": "ok",
+            "mentions": []
+          },
+          "haiku": {
+            "status": "ok",
+            "mentions": []
+          },
+          "captured_at": "2026-12-12T06:29:27.050Z",
+          "text_sha256": "3fda4c8a8442e54b8c4106c14283c13dc4a7f5dc69792456c4210b8106047213"
+        },
+        {
+          "google": {
+            "status": "ok",
+            "mentions": [
+              "pastis",
+              "estelles"
+            ]
+          },
+          "haiku": {
+            "status": "ok",
+            "mentions": []
+          },
+          "captured_at": "2026-12-12T06:30:02.568Z",
+          "text_sha256": "000ced3b0b9436ebe678297112808dc90b4601db01a595ccff1cd00cb2856e02"
+        }
+      ]
+    },
+    "replication.date_night.5": {
+      "cohort": "replication",
+      "intent": "date_night",
+      "text": "where to have a relaxed Saturday dinner for two near the Whitney",
+      "runs": [
+        {
+          "google": {
+            "status": "ok",
+            "mentions": [
+              "osteria_nonnino"
+            ]
+          },
+          "haiku": {
+            "status": "ok",
+            "mentions": [
+              "osteria_nonnino"
+            ]
+          },
+          "captured_at": "2026-12-12T06:28:56.024Z",
+          "text_sha256": "0df3d06fb6d3ca37a085b5eda26d335b62f2bea599ea33502c7783a26eddcf71"
+        },
+        {
+          "google": {
+            "status": "ok",
+            "mentions": [
+              "osteria_nonnino"
+            ]
+          },
+          "haiku": {
+            "status": "ok",
+            "mentions": []
+          },
+          "captured_at": "2026-12-12T06:29:31.964Z",
+          "text_sha256": "f843b9f74bb2acd6e852f4f40afe5ce277806de89decba39f1048e65552aeacb"
+        },
+        {
+          "google": {
+            "status": "ok",
+            "mentions": [
+              "osteria_nonnino"
+            ]
+          },
+          "haiku": {
+            "status": "ok",
+            "mentions": []
+          },
+          "captured_at": "2026-12-12T06:30:07.309Z",
+          "text_sha256": "4c5b61d32f0a8e610e7ec2833451e33e8166b0f2e39b21611f6467276dbc2fd5"
+        }
+      ]
+    },
+    "replication.cheap_eats.1": {
+      "cohort": "replication",
+      "intent": "cheap_eats",
+      "text": "where to get a filling meal for under $20 in Meatpacking NYC",
+      "runs": [
+        {
+          "google": {
+            "status": "ok",
+            "mentions": [
+              "chelsea_market"
+            ]
+          },
+          "haiku": {
+            "status": "ok",
+            "mentions": []
+          },
+          "captured_at": "2026-12-12T06:28:56.303Z",
+          "text_sha256": "170bc949c38ba557e404e4e2271e69918053675045316091543b3c359dd15406"
+        },
+        {
+          "google": {
+            "status": "ok",
+            "mentions": []
+          },
+          "haiku": {
+            "status": "ok",
+            "mentions": []
+          },
+          "captured_at": "2026-12-12T06:29:31.998Z",
+          "text_sha256": "1a42734ef9175a7591d033c32b51aa3f44b4897d6b253523db49f110bcc0433f"
+        },
+        {
+          "google": {
+            "status": "ok",
+            "mentions": [
+              "chelsea_market"
+            ]
+          },
+          "haiku": {
+            "status": "ok",
+            "mentions": []
+          },
+          "captured_at": "2026-12-12T06:30:07.853Z",
+          "text_sha256": "480e1417689ea12350f6f96df9799ad544989c1c6cbae60322f2c0d813781673"
+        }
+      ]
+    },
+    "replication.cheap_eats.2": {
+      "cohort": "replication",
+      "intent": "cheap_eats",
+      "text": "best budget takeaway near the High Line at 14th Street",
+      "runs": [
+        {
+          "google": {
+            "status": "ok",
+            "mentions": []
+          },
+          "haiku": {
+            "status": "ok",
+            "mentions": []
+          },
+          "captured_at": "2026-12-12T06:28:56.362Z",
+          "text_sha256": "283f14aec3501f91f522e5ec1b5d9e4194d7218af69b622c361e2372d649781b"
+        },
+        {
+          "google": {
+            "status": "ok",
+            "mentions": [
+              "chelsea_market"
+            ]
+          },
+          "haiku": {
+            "status": "ok",
+            "mentions": []
+          },
+          "captured_at": "2026-12-12T06:29:32.665Z",
+          "text_sha256": "ac7dc78f9bd007a04404a589654a85a9093b5ae971307a6a3776e411f5d0668b"
+        },
+        {
+          "google": {
+            "status": "ok",
+            "mentions": [
+              "chelsea_market"
+            ]
+          },
+          "haiku": {
+            "status": "ok",
+            "mentions": []
+          },
+          "captured_at": "2026-12-12T06:30:08.423Z",
+          "text_sha256": "4affc592de1235ba52486916738e69eacb3c197eaec94b286052c79969019be1"
+        }
+      ]
+    },
+    "replication.cheap_eats.3": {
+      "cohort": "replication",
+      "intent": "cheap_eats",
+      "text": "cheap pizza slices or tacos near Gansevoort Plaza",
+      "runs": [
+        {
+          "google": {
+            "status": "ok",
+            "mentions": []
+          },
+          "haiku": {
+            "status": "ok",
+            "mentions": [
+              "simo_pizza_meatpacking"
+            ]
+          },
+          "captured_at": "2026-12-12T06:28:57.445Z",
+          "text_sha256": "8be88b8ba06595e1e071310f619e124617cb14162cc1e78f665343d36422cf26"
+        },
+        {
+          "google": {
+            "status": "ok",
+            "mentions": [
+              "chelsea_market"
+            ]
+          },
+          "haiku": {
+            "status": "ok",
+            "mentions": [
+              "simo_pizza_meatpacking"
+            ]
+          },
+          "captured_at": "2026-12-12T06:29:33.603Z",
+          "text_sha256": "948655d2aaf408e567a9c9dce0998715ceea97d5ba1dd7b6c9104b461b162c69"
+        },
+        {
+          "google": {
+            "status": "ok",
+            "mentions": []
+          },
+          "haiku": {
+            "status": "ok",
+            "mentions": [
+              "simo_pizza_meatpacking"
+            ]
+          },
+          "captured_at": "2026-12-12T06:30:08.501Z",
+          "text_sha256": "15fec7443d03feae106e1536af23a84457ef149ad910ed4b9de9c1f53906bfd6"
+        }
+      ]
+    },
+    "replication.cheap_eats.4": {
+      "cohort": "replication",
+      "intent": "cheap_eats",
+      "text": "where to eat cheaply after visiting Little Island",
+      "runs": [
+        {
+          "google": {
+            "status": "ok",
+            "mentions": [
+              "chelsea_market"
+            ]
+          },
+          "haiku": {
+            "status": "ok",
+            "mentions": []
+          },
+          "captured_at": "2026-12-12T06:29:01.529Z",
+          "text_sha256": "d62b4e5d1ed9353043996b6c1a95c363b58d9db00c0302740c23c75a7bb0e31d"
+        },
+        {
+          "google": {
+            "status": "ok",
+            "mentions": [
+              "chelsea_market",
+              "la_bonbonniere"
+            ]
+          },
+          "haiku": {
+            "status": "no_answer",
+            "mentions": []
+          },
+          "captured_at": "2026-12-12T06:29:36.944Z",
+          "text_sha256": "04518a92098ae1d0d37876e27a194c7871d66ed6e00332fd5e998263a25a298b"
+        },
+        {
+          "google": {
+            "status": "ok",
+            "mentions": [
+              "chelsea_market"
+            ]
+          },
+          "haiku": {
+            "status": "ok",
+            "mentions": []
+          },
+          "captured_at": "2026-12-12T06:30:12.312Z",
+          "text_sha256": "9d5fd31e8826eb943786ffbef7191f77fd5b418618817c2a8377964d2c30c8d3"
+        }
+      ]
+    },
+    "replication.cheap_eats.5": {
+      "cohort": "replication",
+      "intent": "cheap_eats",
+      "text": "inexpensive sit-down lunch in the Meatpacking District on a weekend",
+      "runs": [
+        {
+          "google": {
+            "status": "ok",
+            "mentions": [
+              "simo_pizza_meatpacking"
+            ]
+          },
+          "haiku": {
+            "status": "no_answer",
+            "mentions": []
+          },
+          "captured_at": "2026-12-12T06:29:01.613Z",
+          "text_sha256": "778d41945669940fe623aab4bea14a0d9cd0a23b02cc13e2f88d40c4732a5255"
+        },
+        {
+          "google": {
+            "status": "ok",
+            "mentions": [
+              "chelsea_market",
+              "la_bonbonniere"
+            ]
+          },
+          "haiku": {
+            "status": "no_answer",
+            "mentions": []
+          },
+          "captured_at": "2026-12-12T06:29:37.352Z",
+          "text_sha256": "571bfe2206f6c2119ed7ef974a7d4898f7b61fe2123f38901bc3f34b932cd1ab"
+        },
+        {
+          "google": {
+            "status": "ok",
+            "mentions": [
+              "chelsea_market",
+              "la_bonbonniere"
+            ]
+          },
+          "haiku": {
+            "status": "ok",
+            "mentions": [
+              "la_bonbonniere"
+            ]
+          },
+          "captured_at": "2026-12-12T06:30:13.029Z",
+          "text_sha256": "d36de0934ea674758c34adfd2313ac0f4ae1ddd1ac002347de623afad9035dd2"
+        }
+      ]
+    },
+    "replication.group_dinner.1": {
+      "cohort": "replication",
+      "intent": "group_dinner",
+      "text": "where can six friends share plates for dinner in Meatpacking",
+      "runs": [
+        {
+          "google": {
+            "status": "ok",
+            "mentions": [
+              "serafina_meatpacking",
+              "osteria_nonnino"
+            ]
+          },
+          "haiku": {
+            "status": "no_answer",
+            "mentions": []
+          },
+          "captured_at": "2026-12-12T06:29:01.698Z",
+          "text_sha256": "c6dda0e2325beee0b6b919299544c50629bfbcdf8db0b2f93a1006045925a8be"
+        },
+        {
+          "google": {
+            "status": "ok",
+            "mentions": [
+              "pastis",
+              "osteria_nonnino"
+            ]
+          },
+          "haiku": {
+            "status": "no_answer",
+            "mentions": []
+          },
+          "captured_at": "2026-12-12T06:29:37.583Z",
+          "text_sha256": "4b5984571b14065a386e61544f0cfedfa7bdebfdf01efe393ef07154160dca31"
+        },
+        {
+          "google": {
+            "status": "ok",
+            "mentions": [
+              "osteria_nonnino"
+            ]
+          },
+          "haiku": {
+            "status": "ok",
+            "mentions": []
+          },
+          "captured_at": "2026-12-12T06:30:13.189Z",
+          "text_sha256": "ec3412e2c07603ae52c36f530086b29aa98efdbac335143e752264080edefeff"
+        }
+      ]
+    },
+    "replication.group_dinner.2": {
+      "cohort": "replication",
+      "intent": "group_dinner",
+      "text": "Meatpacking dinner spots that can seat ten coworkers together",
+      "runs": [
+        {
+          "google": {
+            "status": "ok",
+            "mentions": []
+          },
+          "haiku": {
+            "status": "ok",
+            "mentions": [
+              "serafina_meatpacking",
+              "rh_rooftop_restaurant"
+            ]
+          },
+          "captured_at": "2026-12-12T06:29:02.363Z",
+          "text_sha256": "df287edf1877cde91be76aca6c2ed5fce9ba89930e84abbde3afa998ee5146d2"
+        },
+        {
+          "google": {
+            "status": "ok",
+            "mentions": [
+              "serafina_meatpacking"
+            ]
+          },
+          "haiku": {
+            "status": "ok",
+            "mentions": [
+              "serafina_meatpacking"
+            ]
+          },
+          "captured_at": "2026-12-12T06:29:37.793Z",
+          "text_sha256": "1ec237f6a3cf163e65b06831bd1ed60aae87d664fc77e165a9db7aeaa0bb2b97"
+        },
+        {
+          "google": {
+            "status": "ok",
+            "mentions": [
+              "serafina_meatpacking"
+            ]
+          },
+          "haiku": {
+            "status": "ok",
+            "mentions": [
+              "serafina_meatpacking",
+              "rh_rooftop_restaurant"
+            ]
+          },
+          "captured_at": "2026-12-12T06:30:13.948Z",
+          "text_sha256": "d7b7716bdcaf113914ea78f695af2bb536da7a21f7a0d5805194d9be3493a36a"
+        }
+      ]
+    },
+    "replication.group_dinner.3": {
+      "cohort": "replication",
+      "intent": "group_dinner",
+      "text": "casual dinner for a group visiting the High Line near 14th Street",
+      "runs": [
+        {
+          "google": {
+            "status": "ok",
+            "mentions": [
+              "serafina_meatpacking"
+            ]
+          },
+          "haiku": {
+            "status": "ok",
+            "mentions": []
+          },
+          "captured_at": "2026-12-12T06:29:06.352Z",
+          "text_sha256": "684c9a343868b1e75e99e6d5d1bb099e7cf344c745d7df44eb49f6b530ed9201"
+        },
+        {
+          "google": {
+            "status": "ok",
+            "mentions": []
+          },
+          "haiku": {
+            "status": "ok",
+            "mentions": []
+          },
+          "captured_at": "2026-12-12T06:29:42.420Z",
+          "text_sha256": "90519bf9d39fc493c63280157c475fbfc5b59ed0e450c85d6c2d4bb6bff0493c"
+        },
+        {
+          "google": {
+            "status": "ok",
+            "mentions": []
+          },
+          "haiku": {
+            "status": "ok",
+            "mentions": []
+          },
+          "captured_at": "2026-12-12T06:30:17.379Z",
+          "text_sha256": "db11b45bc7c999a73647717d18b574edc881709629eb3a469380082a26704c81"
+        }
+      ]
+    },
+    "replication.group_dinner.4": {
+      "cohort": "replication",
+      "intent": "group_dinner",
+      "text": "Meatpacking restaurants with a long table for a family dinner",
+      "runs": [
+        {
+          "google": {
+            "status": "ok",
+            "mentions": []
+          },
+          "haiku": {
+            "status": "ok",
+            "mentions": [
+              "estelles",
+              "serafina_meatpacking"
+            ]
+          },
+          "captured_at": "2026-12-12T06:29:07.223Z",
+          "text_sha256": "e246f19e5b0f97314bb10aadd4d0c4a4a96c8447869e75539d53ffdac21e32d6"
+        },
+        {
+          "google": {
+            "status": "ok",
+            "mentions": []
+          },
+          "haiku": {
+            "status": "ok",
+            "mentions": [
+              "estelles",
+              "serafina_meatpacking"
+            ]
+          },
+          "captured_at": "2026-12-12T06:29:42.914Z",
+          "text_sha256": "92547b412c5bcffa16c665a493aa597a208e3c01da8ca3aefda09f8ccf83b41f"
+        },
+        {
+          "google": {
+            "status": "ok",
+            "mentions": [
+              "pastis",
+              "sirrah",
+              "osteria_nonnino"
+            ]
+          },
+          "haiku": {
+            "status": "ok",
+            "mentions": [
+              "estelles",
+              "serafina_meatpacking"
+            ]
+          },
+          "captured_at": "2026-12-12T06:30:18.189Z",
+          "text_sha256": "bb1d28df06f6bb1064202d9906b0692fa14d28571dce3a79f7695802c1124e8e"
+        }
+      ]
+    },
+    "replication.group_dinner.5": {
+      "cohort": "replication",
+      "intent": "group_dinner",
+      "text": "where to book a farewell dinner for seven near the Whitney Museum",
+      "runs": [
+        {
+          "google": {
+            "status": "ok",
+            "mentions": [
+              "estelles",
+              "serafina_meatpacking",
+              "osteria_nonnino"
+            ]
+          },
+          "haiku": {
+            "status": "ok",
+            "mentions": []
+          },
+          "captured_at": "2026-12-12T06:29:07.598Z",
+          "text_sha256": "a259764e4b108ee8c69b423013690cda2964a52d0747043bcb49c94b87747714"
+        },
+        {
+          "google": {
+            "status": "ok",
+            "mentions": [
+              "estelles",
+              "serafina_meatpacking"
+            ]
+          },
+          "haiku": {
+            "status": "ok",
+            "mentions": []
+          },
+          "captured_at": "2026-12-12T06:29:42.956Z",
+          "text_sha256": "d358234be34d273136f7bb36da3309dbb85efa1cf6f09040cadfe5ef5fdff918"
+        },
+        {
+          "google": {
+            "status": "ok",
+            "mentions": [
+              "osteria_nonnino"
+            ]
+          },
+          "haiku": {
+            "status": "ok",
+            "mentions": []
+          },
+          "captured_at": "2026-12-12T06:30:18.361Z",
+          "text_sha256": "8695c48d315857703d0eaf738763cd5b7e45e7f8ca8ca259cabe6a5f4c0f02c0"
+        }
+      ]
+    },
+    "replication.quick_lunch.1": {
+      "cohort": "replication",
+      "intent": "quick_lunch",
+      "text": "lunch in under half an hour near the High Line entrance on 14th Street",
+      "runs": [
+        {
+          "google": {
+            "status": "ok",
+            "mentions": []
+          },
+          "haiku": {
+            "status": "ok",
+            "mentions": []
+          },
+          "captured_at": "2026-12-12T06:29:08.105Z",
+          "text_sha256": "783ffad19214e71aad3c73ed7c7ab32ea0625f5d1a6fd5eac1ac16adc4aa5777"
+        },
+        {
+          "google": {
+            "status": "ok",
+            "mentions": []
+          },
+          "haiku": {
+            "status": "ok",
+            "mentions": []
+          },
+          "captured_at": "2026-12-12T06:29:43.237Z",
+          "text_sha256": "eaade38f60bf89da4462785d58c098549cab8ed9a6b509d3c0f47c79100297f7"
+        },
+        {
+          "google": {
+            "status": "ok",
+            "mentions": [
+              "chelsea_market"
+            ]
+          },
+          "haiku": {
+            "status": "ok",
+            "mentions": []
+          },
+          "captured_at": "2026-12-12T06:30:20.155Z",
+          "text_sha256": "9f761859b480a9bc31783fa7ed75c42dcbbe6e582a1c39ab3c86264a93dbf4ae"
+        }
+      ]
+    },
+    "replication.quick_lunch.2": {
+      "cohort": "replication",
+      "intent": "quick_lunch",
+      "text": "fast lunch counters in Meatpacking NYC",
+      "runs": [
+        {
+          "google": {
+            "status": "ok",
+            "mentions": [
+              "chelsea_market"
+            ]
+          },
+          "haiku": {
+            "status": "ok",
+            "mentions": []
+          },
+          "captured_at": "2026-12-12T06:29:11.365Z",
+          "text_sha256": "5d585e4991e524a0d7b3249d7c03f8963a1fbd1b64796e1a71c9c19f3d9983a4"
+        },
+        {
+          "google": {
+            "status": "ok",
+            "mentions": [
+              "chelsea_market"
+            ]
+          },
+          "haiku": {
+            "status": "ok",
+            "mentions": []
+          },
+          "captured_at": "2026-12-12T06:29:47.906Z",
+          "text_sha256": "da59d570a03616b4b7ae029026ef51e2d4ee38c8d9a20c744fb164c8542020ae"
+        },
+        {
+          "google": {
+            "status": "ok",
+            "mentions": [
+              "chelsea_market"
+            ]
+          },
+          "haiku": {
+            "status": "ok",
+            "mentions": []
+          },
+          "captured_at": "2026-12-12T06:30:22.565Z",
+          "text_sha256": "9f13349ae028e497cfcec13e263e1e4c46de57ac4ef923c66f3eac25ac392cc0"
+        }
+      ]
+    },
+    "replication.quick_lunch.3": {
+      "cohort": "replication",
+      "intent": "quick_lunch",
+      "text": "quick salad or grain bowl near Gansevoort Plaza",
+      "runs": [
+        {
+          "google": {
+            "status": "ok",
+            "mentions": []
+          },
+          "haiku": {
+            "status": "ok",
+            "mentions": []
+          },
+          "captured_at": "2026-12-12T06:29:12.860Z",
+          "text_sha256": "7829d7b60ee2e47cea604a87407b293b5e83bae6a2a4dca60a051e249be5d5e6"
+        },
+        {
+          "google": {
+            "status": "ok",
+            "mentions": []
+          },
+          "haiku": {
+            "status": "ok",
+            "mentions": []
+          },
+          "captured_at": "2026-12-12T06:29:48.184Z",
+          "text_sha256": "27fe4e91a47421a02d9b435d30cfb401a35e3f0864609ccfc15c5eb965f82c60"
+        },
+        {
+          "google": {
+            "status": "ok",
+            "mentions": []
+          },
+          "haiku": {
+            "status": "ok",
+            "mentions": []
+          },
+          "captured_at": "2026-12-12T06:30:24.392Z",
+          "text_sha256": "04f5b524ce3a95fc46b26bebca838b573d054016f744adf6bd6ea28197c16253"
+        }
+      ]
+    },
+    "replication.quick_lunch.4": {
+      "cohort": "replication",
+      "intent": "quick_lunch",
+      "text": "where to get a grab-and-go lunch before going to the Whitney",
+      "runs": [
+        {
+          "google": {
+            "status": "ok",
+            "mentions": []
+          },
+          "haiku": {
+            "status": "ok",
+            "mentions": []
+          },
+          "captured_at": "2026-12-12T06:29:13.226Z",
+          "text_sha256": "a5f4652cc463c29d714d9f64318c52a2011b550d77c3b49770dbe0ad4f95ab28"
+        },
+        {
+          "google": {
+            "status": "ok",
+            "mentions": [
+              "simo_pizza_meatpacking"
+            ]
+          },
+          "haiku": {
+            "status": "ok",
+            "mentions": []
+          },
+          "captured_at": "2026-12-12T06:29:48.399Z",
+          "text_sha256": "00b11ea9ab0dd2f992deae789931b611bec6911c1bade50ed073883e12ab208d"
+        },
+        {
+          "google": {
+            "status": "ok",
+            "mentions": []
+          },
+          "haiku": {
+            "status": "ok",
+            "mentions": []
+          },
+          "captured_at": "2026-12-12T06:30:26.220Z",
+          "text_sha256": "18918987a6d8c83f9de2d601b90bb3c8e36fbb99a2ab3a50801fd0924400dee2"
+        }
+      ]
+    },
+    "replication.quick_lunch.5": {
+      "cohort": "replication",
+      "intent": "quick_lunch",
+      "text": "fast lunch for one around Washington and West 13th in Meatpacking",
+      "runs": [
+        {
+          "google": {
+            "status": "ok",
+            "mentions": [
+              "chelsea_market",
+              "bonsignour"
+            ]
+          },
+          "haiku": {
+            "status": "no_answer",
+            "mentions": []
+          },
+          "captured_at": "2026-12-12T06:29:13.250Z",
+          "text_sha256": "b04e58bc6d97c8833c2b797454534cb98d2eee1ca234373c64d7f306068d2d79"
+        },
+        {
+          "google": {
+            "status": "ok",
+            "mentions": []
+          },
+          "haiku": {
+            "status": "no_answer",
+            "mentions": []
+          },
+          "captured_at": "2026-12-12T06:29:48.537Z",
+          "text_sha256": "e0036345ee0f7291e54894ceeab528dac61bb36553cb98502790d25018150fde"
+        },
+        {
+          "google": {
+            "status": "ok",
+            "mentions": []
+          },
+          "haiku": {
+            "status": "ok",
+            "mentions": [
+              "pastis"
+            ]
+          },
+          "captured_at": "2026-12-12T06:30:26.940Z",
+          "text_sha256": "0b15288bd81e5cfdbbdc46fcd6cabf88b1899dd268f8d35b2dbb6591b71a2e3a"
+        }
+      ]
+    },
+    "replication.drinks.1": {
+      "cohort": "replication",
+      "intent": "drinks",
+      "text": "where to have a glass of wine before dinner in Meatpacking",
+      "runs": [
+        {
+          "google": {
+            "status": "ok",
+            "mentions": [
+              "estelles"
+            ]
+          },
+          "haiku": {
+            "status": "ok",
+            "mentions": []
+          },
+          "captured_at": "2026-12-12T06:29:16.119Z",
+          "text_sha256": "21c1b7539b605c568ae21d998cd9f49d5f81fe73612b4703aaa303c88396a128"
+        },
+        {
+          "google": {
+            "status": "ok",
+            "mentions": []
+          },
+          "haiku": {
+            "status": "ok",
+            "mentions": []
+          },
+          "captured_at": "2026-12-12T06:29:52.263Z",
+          "text_sha256": "f9a07a5ebe33f794de035d389389046e105aca72ba3012a1136e31a1891a96fc"
+        },
+        {
+          "google": {
+            "status": "ok",
+            "mentions": [
+              "estelles"
+            ]
+          },
+          "haiku": {
+            "status": "ok",
+            "mentions": [
+              "rh_rooftop_restaurant"
+            ]
+          },
+          "captured_at": "2026-12-12T06:30:28.597Z",
+          "text_sha256": "e1946f2fb5865c9242f1e292f4dc2356ceb6d5103b7d1578f255ca81e23b15fd"
+        }
+      ]
+    },
+    "replication.drinks.2": {
+      "cohort": "replication",
+      "intent": "drinks",
+      "text": "cocktail bars with outdoor seating in the Meatpacking District",
+      "runs": [
+        {
+          "google": {
+            "status": "ok",
+            "mentions": [
+              "common_ground_bar"
+            ]
+          },
+          "haiku": {
+            "status": "ok",
+            "mentions": []
+          },
+          "captured_at": "2026-12-12T06:29:17.790Z",
+          "text_sha256": "60f326955feabf511f6d0d59b579bcbd52738f4fee4ac2eba4c13411a5b8e9e0"
+        },
+        {
+          "google": {
+            "status": "ok",
+            "mentions": []
+          },
+          "haiku": {
+            "status": "ok",
+            "mentions": []
+          },
+          "captured_at": "2026-12-12T06:29:52.809Z",
+          "text_sha256": "8bb371a5492ca6272d50a9f7733288f26e425e755bfa8894e3160fa13413c664"
+        },
+        {
+          "google": {
+            "status": "ok",
+            "mentions": []
+          },
+          "haiku": {
+            "status": "ok",
+            "mentions": []
+          },
+          "captured_at": "2026-12-12T06:30:29.052Z",
+          "text_sha256": "959924172a4979dae64d2f2292b1bcbdc403ef4b68907a9d9f4a29cbd847a5b7"
+        }
+      ]
+    },
+    "replication.drinks.3": {
+      "cohort": "replication",
+      "intent": "drinks",
+      "text": "where to get a casual beer near the High Line at 14th Street",
+      "runs": [
+        {
+          "google": {
+            "status": "ok",
+            "mentions": []
+          },
+          "haiku": {
+            "status": "ok",
+            "mentions": []
+          },
+          "captured_at": "2026-12-12T06:29:17.976Z",
+          "text_sha256": "5467a307414f0c176db97aa995a63b587319da2a931ed5218d26e4013cee56b4"
+        },
+        {
+          "google": {
+            "status": "ok",
+            "mentions": []
+          },
+          "haiku": {
+            "status": "ok",
+            "mentions": []
+          },
+          "captured_at": "2026-12-12T06:29:53.351Z",
+          "text_sha256": "56bdab2e8d87ee9d82ea478d92ae0ba049a73e24561eccf8d9847c1df4516336"
+        },
+        {
+          "google": {
+            "status": "ok",
+            "mentions": []
+          },
+          "haiku": {
+            "status": "ok",
+            "mentions": []
+          },
+          "captured_at": "2026-12-12T06:30:32.311Z",
+          "text_sha256": "2507ac21282373a9d1e27cf0750e34ace60c10bc8727d0a56f78b509ef8c8f53"
+        }
+      ]
+    },
+    "replication.drinks.4": {
+      "cohort": "replication",
+      "intent": "drinks",
+      "text": "good bars for an early evening drink near Gansevoort Plaza",
+      "runs": [
+        {
+          "google": {
+            "status": "ok",
+            "mentions": []
+          },
+          "haiku": {
+            "status": "ok",
+            "mentions": []
+          },
+          "captured_at": "2026-12-12T06:29:18.410Z",
+          "text_sha256": "47cea18d4beefde2e57b279169d8fda109dff03c55b13108f24b863695ac414d"
+        },
+        {
+          "google": {
+            "status": "ok",
+            "mentions": [
+              "common_ground_bar"
+            ]
+          },
+          "haiku": {
+            "status": "ok",
+            "mentions": []
+          },
+          "captured_at": "2026-12-12T06:29:53.425Z",
+          "text_sha256": "8282aed33e78cc7da332c46f11d4dbce5f731b8aa69dbce1e304e673f6ab6bb6"
+        },
+        {
+          "google": {
+            "status": "ok",
+            "mentions": [
+              "common_ground_bar"
+            ]
+          },
+          "haiku": {
+            "status": "ok",
+            "mentions": []
+          },
+          "captured_at": "2026-12-12T06:30:32.446Z",
+          "text_sha256": "7263071f08169c5604f362d537b449c5ec5ad8ac8823f88fac30e0b7f933ecb0"
+        }
+      ]
+    },
+    "replication.drinks.5": {
+      "cohort": "replication",
+      "intent": "drinks",
+      "text": "where to take visitors for cocktails with a view in Meatpacking",
+      "runs": [
+        {
+          "google": {
+            "status": "ok",
+            "mentions": []
+          },
+          "haiku": {
+            "status": "ok",
+            "mentions": []
+          },
+          "captured_at": "2026-12-12T06:29:20.845Z",
+          "text_sha256": "d4a9eb86c76b526a6094677ed6fa6220ddb0c61e5fb1f1fe834d55d6d70bd923"
+        },
+        {
+          "google": {
+            "status": "ok",
+            "mentions": []
+          },
+          "haiku": {
+            "status": "ok",
+            "mentions": []
+          },
+          "captured_at": "2026-12-12T06:29:56.359Z",
+          "text_sha256": "28048a75a553ab43b045ab09d1d75a2fc9c44ea404b39e5bf1f731d886c8b2b4"
+        },
+        {
+          "google": {
+            "status": "ok",
+            "mentions": []
+          },
+          "haiku": {
+            "status": "ok",
+            "mentions": []
+          },
+          "captured_at": "2026-12-12T06:30:33.009Z",
+          "text_sha256": "a5ab19d090d89852783bc466285fe4a4effb3e88a8a7cef43e2a6fdec286f017"
+        }
+      ]
+    },
+    "validation1.date_night.1": {
+      "cohort": "fresh-validation",
+      "intent": "date_night",
+      "text": "walk-in dinner for two near Gansevoort Street",
+      "runs": [
+        {
+          "google": {
+            "status": "ok",
+            "mentions": [
+              "pastis",
+              "estelles",
+              "serafina_meatpacking",
+              "simo_pizza_meatpacking"
+            ]
+          },
+          "haiku": {
+            "status": "ok",
+            "mentions": [
+              "pastis",
+              "estelles",
+              "serafina_meatpacking"
+            ]
+          },
+          "captured_at": "2026-12-12T21:37:42.092Z",
+          "text_sha256": "bb4add27db7bdcf1e93d3b1e9c34c884417a84693b7c5f24717fb7de08973956"
+        },
+        {
+          "google": {
+            "status": "ok",
+            "mentions": [
+              "pastis"
+            ]
+          },
+          "haiku": {
+            "status": "ok",
+            "mentions": [
+              "pastis",
+              "estelles",
+              "serafina_meatpacking"
+            ]
+          },
+          "captured_at": "2026-12-12T21:38:28.465Z",
+          "text_sha256": "b565de6c5d42f822eef460f6ae0c87378779d7332c13029aa06fbcff853fed54"
+        },
+        {
+          "google": {
+            "status": "ok",
+            "mentions": [
+              "pastis",
+              "estelles"
+            ]
+          },
+          "haiku": {
+            "status": "ok",
+            "mentions": [
+              "pastis",
+              "estelles",
+              "serafina_meatpacking"
+            ]
+          },
+          "captured_at": "2026-12-12T21:39:12.666Z",
+          "text_sha256": "c94572443efb0650b6cd8570a8ede0038430a8a68937024f13a660e37c552530"
+        }
+      ]
+    },
+    "validation1.date_night.2": {
+      "cohort": "fresh-validation",
+      "intent": "date_night",
+      "text": "romantic restaurants with a patio in the Meatpacking District",
+      "runs": [
+        {
+          "google": {
+            "status": "ok",
+            "mentions": [
+              "rh_rooftop_restaurant"
+            ]
+          },
+          "haiku": {
+            "status": "ok",
+            "mentions": []
+          },
+          "captured_at": "2026-12-12T21:37:33.310Z",
+          "text_sha256": "bb6ffdb2531edbade2ede3b9f8121e62612858b3185539275a2e56b64f6f65b6"
+        },
+        {
+          "google": {
+            "status": "ok",
+            "mentions": [
+              "estelles"
+            ]
+          },
+          "haiku": {
+            "status": "ok",
+            "mentions": []
+          },
+          "captured_at": "2026-12-12T21:38:29.474Z",
+          "text_sha256": "e688253f01721d634cf06c5b412a43f6dc3825b4c98e9b9dfa2f60942a62dfe5"
+        },
+        {
+          "google": {
+            "status": "ok",
+            "mentions": [
+              "rh_rooftop_restaurant"
+            ]
+          },
+          "haiku": {
+            "status": "ok",
+            "mentions": []
+          },
+          "captured_at": "2026-12-12T21:39:12.796Z",
+          "text_sha256": "06d526f0aa87fd29cd199c0030588e8e130dc32ffe74562084a6b87f8fd4e5de"
+        }
+      ]
+    },
+    "validation1.date_night.3": {
+      "cohort": "fresh-validation",
+      "intent": "date_night",
+      "text": "where to split dessert on a date near the Whitney Museum",
+      "runs": [
+        {
+          "google": {
+            "status": "ok",
+            "mentions": []
+          },
+          "haiku": {
+            "status": "ok",
+            "mentions": []
+          },
+          "captured_at": "2026-12-12T21:37:33.166Z",
+          "text_sha256": "751e8950255aa7f1b1cbf7ea9e12621d5af0cf496f3f8bebd42935cf88476b9c"
+        },
+        {
+          "google": {
+            "status": "ok",
+            "mentions": []
+          },
+          "haiku": {
+            "status": "ok",
+            "mentions": []
+          },
+          "captured_at": "2026-12-12T21:38:33.243Z",
+          "text_sha256": "ae04a166c1501bc114c2ffa9b31f78702c02d4d8bcb27d3f126ed3e4ce56975c"
+        },
+        {
+          "google": {
+            "status": "ok",
+            "mentions": []
+          },
+          "haiku": {
+            "status": "ok",
+            "mentions": []
+          },
+          "captured_at": "2026-12-12T21:39:14.652Z",
+          "text_sha256": "021d5923ce7c030ad72a681c023482c1a152978f93a08bebba5a2f43c81e695f"
+        }
+      ]
+    },
+    "validation1.date_night.4": {
+      "cohort": "fresh-validation",
+      "intent": "date_night",
+      "text": "Meatpacking restaurants with bar seats for a date",
+      "runs": [
+        {
+          "google": {
+            "status": "ok",
+            "mentions": [
+              "serafina_meatpacking"
+            ]
+          },
+          "haiku": {
+            "status": "ok",
+            "mentions": []
+          },
+          "captured_at": "2026-12-12T21:37:34.122Z",
+          "text_sha256": "28e1b0e4205c93fe76b14b4996781a12c7868e4afb7190f96bc875caadadbac1"
+        },
+        {
+          "google": {
+            "status": "ok",
+            "mentions": [
+              "pastis"
+            ]
+          },
+          "haiku": {
+            "status": "ok",
+            "mentions": []
+          },
+          "captured_at": "2026-12-12T21:38:35.635Z",
+          "text_sha256": "81f5311b1b05741fedffcaa0e33f1dcada8af7391af6d5cea663860c0844fcab"
+        },
+        {
+          "google": {
+            "status": "ok",
+            "mentions": []
+          },
+          "haiku": {
+            "status": "ok",
+            "mentions": []
+          },
+          "captured_at": "2026-12-12T21:39:19.240Z",
+          "text_sha256": "f7d9d70a7ef71e868163b952be042960cf5933271c1b8b6224004d7e43612d3f"
+        }
+      ]
+    },
+    "validation1.date_night.5": {
+      "cohort": "fresh-validation",
+      "intent": "date_night",
+      "text": "Sunday night dinner for two in Meatpacking NYC",
+      "runs": [
+        {
+          "google": {
+            "status": "ok",
+            "mentions": [
+              "estelles",
+              "sirrah",
+              "rh_rooftop_restaurant",
+              "osteria_nonnino"
+            ]
+          },
+          "haiku": {
+            "status": "ok",
+            "mentions": [
+              "rh_rooftop_restaurant"
+            ]
+          },
+          "captured_at": "2026-12-12T21:37:34.238Z",
+          "text_sha256": "755fe03ef36b36102fa87cbab425bcf1c2f54d569320ab2595c36f626bc2fd04"
+        },
+        {
+          "google": {
+            "status": "ok",
+            "mentions": [
+              "estelles",
+              "sirrah",
+              "rh_rooftop_restaurant",
+              "osteria_nonnino"
+            ]
+          },
+          "haiku": {
+            "status": "ok",
+            "mentions": [
+              "rh_rooftop_restaurant"
+            ]
+          },
+          "captured_at": "2026-12-12T21:38:35.111Z",
+          "text_sha256": "a8ec0eb96d68960339d7bc39bf13c749bd58269e3949d91db83687d5855bd609"
+        },
+        {
+          "google": {
+            "status": "ok",
+            "mentions": [
+              "estelles",
+              "sirrah"
+            ]
+          },
+          "haiku": {
+            "status": "ok",
+            "mentions": [
+              "serafina_meatpacking",
+              "rh_rooftop_restaurant"
+            ]
+          },
+          "captured_at": "2026-12-12T21:39:19.959Z",
+          "text_sha256": "61a81c21008d29016111a858abd29695859479c88b1209d2529c5f2c00628217"
+        }
+      ]
+    },
+    "validation1.date_night.6": {
+      "cohort": "fresh-validation",
+      "intent": "date_night",
+      "text": "places for a dinner date before a show at Little Island",
+      "runs": [
+        {
+          "google": {
+            "status": "ok",
+            "mentions": [
+              "pastis"
+            ]
+          },
+          "haiku": {
+            "status": "ok",
+            "mentions": [
+              "estelles",
+              "osteria_nonnino"
+            ]
+          },
+          "captured_at": "2026-12-12T21:37:53.094Z",
+          "text_sha256": "d796ca192bc3aaf1473ec1b0d113a3f66f7315150aa363f61f3a90f9bc219952"
+        },
+        {
+          "google": {
+            "status": "ok",
+            "mentions": [
+              "sirrah",
+              "osteria_nonnino"
+            ]
+          },
+          "haiku": {
+            "status": "ok",
+            "mentions": [
+              "estelles",
+              "osteria_nonnino"
+            ]
+          },
+          "captured_at": "2026-12-12T21:38:36.103Z",
+          "text_sha256": "e817791a305633a6d903fc9e01ce141ec480b66b5bb4dcc140dac0facc4e55ae"
+        },
+        {
+          "google": {
+            "status": "ok",
+            "mentions": [
+              "sirrah"
+            ]
+          },
+          "haiku": {
+            "status": "ok",
+            "mentions": [
+              "estelles",
+              "osteria_nonnino"
+            ]
+          },
+          "captured_at": "2026-12-12T21:39:19.309Z",
+          "text_sha256": "0de11801d6bef01a572203ceb50126cd648a4b8a0f6ffd7a4376d0c944c8a8d0"
+        }
+      ]
+    },
+    "validation1.cheap_eats.1": {
+      "cohort": "fresh-validation",
+      "intent": "cheap_eats",
+      "text": "under $15 breakfast in the Meatpacking District",
+      "runs": [
+        {
+          "google": {
+            "status": "ok",
+            "mentions": []
+          },
+          "haiku": {
+            "status": "no_answer",
+            "mentions": []
+          },
+          "captured_at": "2026-12-12T21:37:39.607Z",
+          "text_sha256": "9b2ba05929698755b51bbb66ad73956b99a90fbfd467e016026711de37742e48"
+        },
+        {
+          "google": {
+            "status": "ok",
+            "mentions": [
+              "la_bonbonniere"
+            ]
+          },
+          "haiku": {
+            "status": "ok",
+            "mentions": [
+              "la_bonbonniere"
+            ]
+          },
+          "captured_at": "2026-12-12T21:38:34.741Z",
+          "text_sha256": "a4c691e70328f88b9c7349f07ad950dfece11ac39ac4840b447728a642ffc596"
+        },
+        {
+          "google": {
+            "status": "ok",
+            "mentions": [
+              "chelsea_market",
+              "la_bonbonniere"
+            ]
+          },
+          "haiku": {
+            "status": "no_answer",
+            "mentions": []
+          },
+          "captured_at": "2026-12-12T21:39:20.801Z",
+          "text_sha256": "f58f9dee395a2236e20a1f1a4a04b84c844ca248f58e2711078ae3ac1291c360"
+        }
+      ]
+    },
+    "validation1.cheap_eats.2": {
+      "cohort": "fresh-validation",
+      "intent": "cheap_eats",
+      "text": "cheap dumplings near Chelsea Market NYC",
+      "runs": [
+        {
+          "google": {
+            "status": "ok",
+            "mentions": [
+              "chelsea_market"
+            ]
+          },
+          "haiku": {
+            "status": "ok",
+            "mentions": []
+          },
+          "captured_at": "2026-12-12T21:37:45.762Z",
+          "text_sha256": "32ea54e1c8a65afcbcc814b216a8f5d3033593a05790897eafb7de0af4ecad77"
+        },
+        {
+          "google": {
+            "status": "ok",
+            "mentions": [
+              "chelsea_market"
+            ]
+          },
+          "haiku": {
+            "status": "error",
+            "mentions": []
+          },
+          "captured_at": "2026-12-12T21:38:39.296Z",
+          "text_sha256": "ce4676e6c3407e7f508057ab8a6b1436b08ba12df4ef05950dcccbd9512d82c6"
+        },
+        {
+          "google": {
+            "status": "ok",
+            "mentions": [
+              "chelsea_market"
+            ]
+          },
+          "haiku": {
+            "status": "ok",
+            "mentions": []
+          },
+          "captured_at": "2026-12-12T21:39:21.814Z",
+          "text_sha256": "6a1e2af47652768b6008a26cf73f0f72079041f23f099b1f92313d8833abef41"
+        }
+      ]
+    },
+    "validation1.cheap_eats.3": {
+      "cohort": "fresh-validation",
+      "intent": "cheap_eats",
+      "text": "best cheap burger near the Whitney Museum",
+      "runs": [
+        {
+          "google": {
+            "status": "ok",
+            "mentions": []
+          },
+          "haiku": {
+            "status": "ok",
+            "mentions": []
+          },
+          "captured_at": "2026-12-12T21:37:39.807Z",
+          "text_sha256": "bc68ccac712eb6ecb1f17b4f860e01c90ef2762a2a1fbedb6dc1ff9f03942996"
+        },
+        {
+          "google": {
+            "status": "ok",
+            "mentions": []
+          },
+          "haiku": {
+            "status": "ok",
+            "mentions": []
+          },
+          "captured_at": "2026-12-12T21:38:40.804Z",
+          "text_sha256": "518cf718cdfeefbb64630baa9ed8c6e048ccecbc03bbd3097c9752f5a2eee806"
+        },
+        {
+          "google": {
+            "status": "ok",
+            "mentions": []
+          },
+          "haiku": {
+            "status": "ok",
+            "mentions": []
+          },
+          "captured_at": "2026-12-12T21:39:26.859Z",
+          "text_sha256": "848acccf4672ece12f75611e72bc4005b5d60620c2198e5cb2d0bee5930146ea"
+        }
+      ]
+    },
+    "validation1.cheap_eats.4": {
+      "cohort": "fresh-validation",
+      "intent": "cheap_eats",
+      "text": "budget-friendly dinner around Washington Street in Meatpacking",
+      "runs": [
+        {
+          "google": {
+            "status": "ok",
+            "mentions": []
+          },
+          "haiku": {
+            "status": "ok",
+            "mentions": []
+          },
+          "captured_at": "2026-12-12T21:37:45.937Z",
+          "text_sha256": "65d37b378c0850e9cec0a6fa41be0cb2f19552e508a7c3f814c3fa2f6bf78e7e"
+        },
+        {
+          "google": {
+            "status": "ok",
+            "mentions": [
+              "la_bonbonniere"
+            ]
+          },
+          "haiku": {
+            "status": "ok",
+            "mentions": [
+              "la_bonbonniere"
+            ]
+          },
+          "captured_at": "2026-12-12T21:38:41.436Z",
+          "text_sha256": "35cf20c22a822d056b6e035e3f321d74ff448aa6b7d8c54a15936a1794bdc01d"
+        },
+        {
+          "google": {
+            "status": "ok",
+            "mentions": []
+          },
+          "haiku": {
+            "status": "ok",
+            "mentions": []
+          },
+          "captured_at": "2026-12-12T21:39:25.813Z",
+          "text_sha256": "42726b183fad0d2f52644c1725d9b43126bb9bb5e8601c78115e7b997edaf886"
+        }
+      ]
+    },
+    "validation1.cheap_eats.5": {
+      "cohort": "fresh-validation",
+      "intent": "cheap_eats",
+      "text": "affordable food near the High Line after 9 pm",
+      "runs": [
+        {
+          "google": {
+            "status": "ok",
+            "mentions": []
+          },
+          "haiku": {
+            "status": "ok",
+            "mentions": []
+          },
+          "captured_at": "2026-12-12T21:37:45.936Z",
+          "text_sha256": "98677c9876e04b3d3655c4deff41a0fc98d70ea705a4c9b2f65d9e1bd75a2d4b"
+        },
+        {
+          "google": {
+            "status": "ok",
+            "mentions": [
+              "chelsea_market"
+            ]
+          },
+          "haiku": {
+            "status": "ok",
+            "mentions": []
+          },
+          "captured_at": "2026-12-12T21:38:42.249Z",
+          "text_sha256": "aeee87e8609f5fc98fd44dc3571e0c3cb33da4c29eb1cef9ce2ea78f7df491d0"
+        },
+        {
+          "google": {
+            "status": "ok",
+            "mentions": []
+          },
+          "haiku": {
+            "status": "ok",
+            "mentions": []
+          },
+          "captured_at": "2026-12-12T21:39:25.739Z",
+          "text_sha256": "48d3da88af9f3724407e3e79518c85d4df6641c075ec55b5346afb4f1cde2adc"
+        }
+      ]
+    },
+    "validation1.cheap_eats.6": {
+      "cohort": "fresh-validation",
+      "intent": "cheap_eats",
+      "text": "where to get an inexpensive vegetarian meal near Little Island",
+      "runs": [
+        {
+          "google": {
+            "status": "ok",
+            "mentions": []
+          },
+          "haiku": {
+            "status": "ok",
+            "mentions": []
+          },
+          "captured_at": "2026-12-12T21:38:04.246Z",
+          "text_sha256": "2d3e2010293af4d688aeff8d160a53df13c01ab9458b15efa9172dec4e70cbc5"
+        },
+        {
+          "google": {
+            "status": "ok",
+            "mentions": [
+              "chelsea_market"
+            ]
+          },
+          "haiku": {
+            "status": "ok",
+            "mentions": []
+          },
+          "captured_at": "2026-12-12T21:38:43.257Z",
+          "text_sha256": "f1065110243bba04ce8f95d6b7afed7f7c612ad24d66d4e6068bc2c1af04d39d"
+        },
+        {
+          "google": {
+            "status": "ok",
+            "mentions": []
+          },
+          "haiku": {
+            "status": "ok",
+            "mentions": []
+          },
+          "captured_at": "2026-12-12T21:39:26.959Z",
+          "text_sha256": "c02add984fb01ec9f710e7b390fc68389f8b78b477ae7e6a9fb16c2dc2a08a2d"
+        }
+      ]
+    },
+    "validation1.group_dinner.1": {
+      "cohort": "fresh-validation",
+      "intent": "group_dinner",
+      "text": "family-style dinner in the Meatpacking District NYC",
+      "runs": [
+        {
+          "google": {
+            "status": "ok",
+            "mentions": []
+          },
+          "haiku": {
+            "status": "ok",
+            "mentions": [
+              "pastis"
+            ]
+          },
+          "captured_at": "2026-12-12T21:37:53.295Z",
+          "text_sha256": "4cc54937aca4cca7bb6393dfd29e8d9a5b37782e81655165e9ff0f9bc7e506ca"
+        },
+        {
+          "google": {
+            "status": "ok",
+            "mentions": []
+          },
+          "haiku": {
+            "status": "error",
+            "mentions": []
+          },
+          "captured_at": "2026-12-12T21:38:46.169Z",
+          "text_sha256": "f4db967f7a9dd15db87d8f357997ad7b24ffc331941e560bd77420f16cbea568"
+        },
+        {
+          "google": {
+            "status": "ok",
+            "mentions": [
+              "estelles"
+            ]
+          },
+          "haiku": {
+            "status": "ok",
+            "mentions": [
+              "pastis"
+            ]
+          },
+          "captured_at": "2026-12-12T21:39:28.421Z",
+          "text_sha256": "a3a5c2050f06470fac2b85b343aa20bbaeadd60199b3c4229655dcadc4026bef"
+        }
+      ]
+    },
+    "validation1.group_dinner.2": {
+      "cohort": "fresh-validation",
+      "intent": "group_dinner",
+      "text": "Meatpacking restaurants with a private room for twelve",
+      "runs": [
+        {
+          "google": {
+            "status": "ok",
+            "mentions": []
+          },
+          "haiku": {
+            "status": "ok",
+            "mentions": [
+              "serafina_meatpacking"
+            ]
+          },
+          "captured_at": "2026-12-12T21:37:53.677Z",
+          "text_sha256": "3b6710bab895803668dc868ae79faa2ed5e73f1b6939e857c11c7abe8b3debe8"
+        },
+        {
+          "google": {
+            "status": "ok",
+            "mentions": []
+          },
+          "haiku": {
+            "status": "ok",
+            "mentions": []
+          },
+          "captured_at": "2026-12-12T21:38:47.772Z",
+          "text_sha256": "7e844180140c9403b4275512949428dcd631d96d885baf248ba6126e31d70327"
+        },
+        {
+          "google": {
+            "status": "ok",
+            "mentions": []
+          },
+          "haiku": {
+            "status": "no_answer",
+            "mentions": []
+          },
+          "captured_at": "2026-12-12T21:39:35.973Z",
+          "text_sha256": "037578b3526f96cadfcacddea5d394a1d748cf6dac61143ce1afdc64a15ec610"
+        }
+      ]
+    },
+    "validation1.group_dinner.3": {
+      "cohort": "fresh-validation",
+      "intent": "group_dinner",
+      "text": "where to eat with kids and grandparents near the Whitney Museum",
+      "runs": [
+        {
+          "google": {
+            "status": "ok",
+            "mentions": [
+              "osteria_nonnino"
+            ]
+          },
+          "haiku": {
+            "status": "ok",
+            "mentions": []
+          },
+          "captured_at": "2026-12-12T21:37:52.768Z",
+          "text_sha256": "677829768b0a72d1781ed2d24eb736176a564a6db26f6d92f0619f812a009b09"
+        },
+        {
+          "google": {
+            "status": "ok",
+            "mentions": []
+          },
+          "haiku": {
+            "status": "no_answer",
+            "mentions": []
+          },
+          "captured_at": "2026-12-12T21:38:49.931Z",
+          "text_sha256": "df6d1100841c0a6937553ff4145053570828d3cfe1548b92cd28d8bd7cec617e"
+        },
+        {
+          "google": {
+            "status": "ok",
+            "mentions": []
+          },
+          "haiku": {
+            "status": "ok",
+            "mentions": []
+          },
+          "captured_at": "2026-12-12T21:39:32.560Z",
+          "text_sha256": "0ca9cc79c90e221a7d9124aa1f605e790173d727cda4135fa781137396ba74c6"
+        }
+      ]
+    },
+    "validation1.group_dinner.4": {
+      "cohort": "fresh-validation",
+      "intent": "group_dinner",
+      "text": "team dinner near Chelsea Market with vegan options",
+      "runs": [
+        {
+          "google": {
+            "status": "ok",
+            "mentions": [
+              "chelsea_market"
+            ]
+          },
+          "haiku": {
+            "status": "ok",
+            "mentions": []
+          },
+          "captured_at": "2026-12-12T21:38:00.534Z",
+          "text_sha256": "35211840479ca64090678233b45b484f946cc1c5b3bfbd1433903dc101f752bb"
+        },
+        {
+          "google": {
+            "status": "ok",
+            "mentions": [
+              "chelsea_market"
+            ]
+          },
+          "haiku": {
+            "status": "ok",
+            "mentions": []
+          },
+          "captured_at": "2026-12-12T21:38:48.897Z",
+          "text_sha256": "267c5a137fc2bd53bd1a9b4de572d019a7939b28a793f10587d54480c6872a33"
+        },
+        {
+          "google": {
+            "status": "ok",
+            "mentions": [
+              "chelsea_market"
+            ]
+          },
+          "haiku": {
+            "status": "ok",
+            "mentions": []
+          },
+          "captured_at": "2026-12-12T21:39:33.899Z",
+          "text_sha256": "9a6ca9b312ff95c3ba75f3e3debe150d03a71a24d772fe048e32b8c2fea69a35"
+        }
+      ]
+    },
+    "validation1.group_dinner.5": {
+      "cohort": "fresh-validation",
+      "intent": "group_dinner",
+      "text": "group dinner before a Little Island show",
+      "runs": [
+        {
+          "google": {
+            "status": "ok",
+            "mentions": [
+              "estelles"
+            ]
+          },
+          "haiku": {
+            "status": "ok",
+            "mentions": []
+          },
+          "captured_at": "2026-12-12T21:38:08.734Z",
+          "text_sha256": "104fa41b97edcad4624c460c9deb3a915877d2597e97bf3f99dec560d0617d2e"
+        },
+        {
+          "google": {
+            "status": "ok",
+            "mentions": []
+          },
+          "haiku": {
+            "status": "ok",
+            "mentions": []
+          },
+          "captured_at": "2026-12-12T21:38:51.114Z",
+          "text_sha256": "5276a9665461626dad4f2627e5fd8e03d420641a00262a76429d9332f33e945a"
+        },
+        {
+          "google": {
+            "status": "ok",
+            "mentions": []
+          },
+          "haiku": {
+            "status": "ok",
+            "mentions": []
+          },
+          "captured_at": "2026-12-12T21:39:33.401Z",
+          "text_sha256": "d2fcd903f6de06253dcf00e3bec9f11684701cd2355a82b6dc4e674e63ddcaa6"
+        }
+      ]
+    },
+    "validation1.group_dinner.6": {
+      "cohort": "fresh-validation",
+      "intent": "group_dinner",
+      "text": "casual spot for a birthday dinner with five friends in Meatpacking",
+      "runs": [
+        {
+          "google": {
+            "status": "ok",
+            "mentions": [
+              "serafina_meatpacking",
+              "osteria_nonnino"
+            ]
+          },
+          "haiku": {
+            "status": "ok",
+            "mentions": [
+              "estelles",
+              "serafina_meatpacking"
+            ]
+          },
+          "captured_at": "2026-12-12T21:37:59.030Z",
+          "text_sha256": "5d51f6689e8830bc9dac5d4b0bca4c8d0099218b8f0ff42e732f871f07efb48d"
+        },
+        {
+          "google": {
+            "status": "ok",
+            "mentions": [
+              "estelles",
+              "serafina_meatpacking"
+            ]
+          },
+          "haiku": {
+            "status": "ok",
+            "mentions": [
+              "estelles",
+              "serafina_meatpacking"
+            ]
+          },
+          "captured_at": "2026-12-12T21:38:51.667Z",
+          "text_sha256": "32cd6423e694e20a76faa043c12e4b64505698eb287fa48a659b59d0962796ab"
+        },
+        {
+          "google": {
+            "status": "ok",
+            "mentions": [
+              "estelles",
+              "serafina_meatpacking"
+            ]
+          },
+          "haiku": {
+            "status": "no_answer",
+            "mentions": []
+          },
+          "captured_at": "2026-12-12T21:39:33.999Z",
+          "text_sha256": "33cf4bbc2fc0b07f6f7d29f627fae2348bdef5a676de26a63248580013c7c06d"
+        }
+      ]
+    },
+    "validation1.quick_lunch.1": {
+      "cohort": "fresh-validation",
+      "intent": "quick_lunch",
+      "text": "takeout sushi near the Whitney Museum",
+      "runs": [
+        {
+          "google": {
+            "status": "ok",
+            "mentions": []
+          },
+          "haiku": {
+            "status": "ok",
+            "mentions": []
+          },
+          "captured_at": "2026-12-12T21:38:09.863Z",
+          "text_sha256": "8048b063197d41f9a8d20c43956160325fe042d2c68f7a99760afde5b360497a"
+        },
+        {
+          "google": {
+            "status": "ok",
+            "mentions": []
+          },
+          "haiku": {
+            "status": "ok",
+            "mentions": []
+          },
+          "captured_at": "2026-12-12T21:38:54.343Z",
+          "text_sha256": "f5645e0c2733d0fcf13bbcedd120403ad59d202e441c2330747366bfff1038aa"
+        },
+        {
+          "google": {
+            "status": "ok",
+            "mentions": []
+          },
+          "haiku": {
+            "status": "ok",
+            "mentions": []
+          },
+          "captured_at": "2026-12-12T21:39:40.567Z",
+          "text_sha256": "5f3cfc0be14e2d2f4df40d2687776553c5668b924d3809cdb49e157740783024"
+        }
+      ]
+    },
+    "validation1.quick_lunch.2": {
+      "cohort": "fresh-validation",
+      "intent": "quick_lunch",
+      "text": "quick weekday soup and sandwich near Chelsea Market",
+      "runs": [
+        {
+          "google": {
+            "status": "ok",
+            "mentions": [
+              "chelsea_market"
+            ]
+          },
+          "haiku": {
+            "status": "ok",
+            "mentions": [
+              "chelsea_market"
+            ]
+          },
+          "captured_at": "2026-12-12T21:38:27.167Z",
+          "text_sha256": "5217726dd98fe74703400299c981aece06ecff0c446165b0070d454a971ee8e4"
+        },
+        {
+          "google": {
+            "status": "ok",
+            "mentions": [
+              "chelsea_market"
+            ]
+          },
+          "haiku": {
+            "status": "ok",
+            "mentions": [
+              "chelsea_market"
+            ]
+          },
+          "captured_at": "2026-12-12T21:39:01.895Z",
+          "text_sha256": "a1a6e0f3a43db26ca40afb3b5c207327155eaacbef433e8d5edb91d43de4bb81"
+        },
+        {
+          "google": {
+            "status": "ok",
+            "mentions": [
+              "chelsea_market"
+            ]
+          },
+          "haiku": {
+            "status": "ok",
+            "mentions": [
+              "chelsea_market"
+            ]
+          },
+          "captured_at": "2026-12-12T21:39:39.673Z",
+          "text_sha256": "98f9f811b8a8c0f127fc63a206dba2c5f2e2dbfd0c932537b3bcb305c7efee80"
+        }
+      ]
+    },
+    "validation1.quick_lunch.3": {
+      "cohort": "fresh-validation",
+      "intent": "quick_lunch",
+      "text": "where to pick up lunch before walking the High Line from Gansevoort",
+      "runs": [
+        {
+          "google": {
+            "status": "ok",
+            "mentions": [
+              "simo_pizza_meatpacking"
+            ]
+          },
+          "haiku": {
+            "status": "ok",
+            "mentions": []
+          },
+          "captured_at": "2026-12-12T21:38:18.271Z",
+          "text_sha256": "b266a96163f9055472a93ab159959c0e34f151ee946e7cea9ab0bf55e5035f11"
+        },
+        {
+          "google": {
+            "status": "ok",
+            "mentions": [
+              "chelsea_market",
+              "simo_pizza_meatpacking"
+            ]
+          },
+          "haiku": {
+            "status": "ok",
+            "mentions": [
+              "chelsea_market"
+            ]
+          },
+          "captured_at": "2026-12-12T21:38:59.353Z",
+          "text_sha256": "224add3dce9cf9fffa9bc01af1cccc0e1c3d74f14c96cd6d4a61fc7e11438262"
+        },
+        {
+          "google": {
+            "status": "ok",
+            "mentions": [
+              "pastis",
+              "serafina_meatpacking",
+              "simo_pizza_meatpacking"
+            ]
+          },
+          "haiku": {
+            "status": "ok",
+            "mentions": []
+          },
+          "captured_at": "2026-12-12T21:39:42.290Z",
+          "text_sha256": "65b919e77198fb803c2aadcc3034415a26c1692569aea8b99c1c6a9f098ddaaf"
+        }
+      ]
+    },
+    "validation1.quick_lunch.4": {
+      "cohort": "fresh-validation",
+      "intent": "quick_lunch",
+      "text": "lunch near Little Island with counter service",
+      "runs": [
+        {
+          "google": {
+            "status": "ok",
+            "mentions": []
+          },
+          "haiku": {
+            "status": "ok",
+            "mentions": []
+          },
+          "captured_at": "2026-12-12T21:38:11.070Z",
+          "text_sha256": "07fc7e76f384c89b6e1cbdb62387209e825b89bc3d03ffd4555019aae6fcb5ed"
+        },
+        {
+          "google": {
+            "status": "ok",
+            "mentions": [
+              "chelsea_market"
+            ]
+          },
+          "haiku": {
+            "status": "ok",
+            "mentions": []
+          },
+          "captured_at": "2026-12-12T21:38:57.924Z",
+          "text_sha256": "e9722717902965df8709ba2e3a6004d29f338df2fc628d07ce88fa893ed75ab9"
+        },
+        {
+          "google": {
+            "status": "ok",
+            "mentions": [
+              "chelsea_market"
+            ]
+          },
+          "haiku": {
+            "status": "ok",
+            "mentions": []
+          },
+          "captured_at": "2026-12-12T21:39:44.016Z",
+          "text_sha256": "384a0b14cc06fc8efb37f2a4045f715a340b3dfea845c47de36d21648bfe97ec"
+        }
+      ]
+    },
+    "validation1.quick_lunch.5": {
+      "cohort": "fresh-validation",
+      "intent": "quick_lunch",
+      "text": "fast vegetarian lunch in the Meatpacking District",
+      "runs": [
+        {
+          "google": {
+            "status": "ok",
+            "mentions": []
+          },
+          "haiku": {
+            "status": "ok",
+            "mentions": []
+          },
+          "captured_at": "2026-12-12T21:38:14.857Z",
+          "text_sha256": "579b3886567f1290504e39b063a1e3d8ee4401a3750edca4ca4f7e7f8e1bf86f"
+        },
+        {
+          "google": {
+            "status": "ok",
+            "mentions": [
+              "chelsea_market"
+            ]
+          },
+          "haiku": {
+            "status": "ok",
+            "mentions": []
+          },
+          "captured_at": "2026-12-12T21:38:57.918Z",
+          "text_sha256": "192f77ea431fd4bc14b3243462b27ef59686f8cb9f1847c28d1c061d4b2b4ec8"
+        },
+        {
+          "google": {
+            "status": "ok",
+            "mentions": [
+              "chelsea_market"
+            ]
+          },
+          "haiku": {
+            "status": "ok",
+            "mentions": []
+          },
+          "captured_at": "2026-12-12T21:39:41.537Z",
+          "text_sha256": "af1b1fae179e108644f368230f15596080e7399a15518c2239e9fbc298e450a1"
+        }
+      ]
+    },
+    "validation1.quick_lunch.6": {
+      "cohort": "fresh-validation",
+      "intent": "quick_lunch",
+      "text": "good takeaway lunch around Ninth Avenue and West 14th",
+      "runs": [
+        {
+          "google": {
+            "status": "ok",
+            "mentions": [
+              "chelsea_market"
+            ]
+          },
+          "haiku": {
+            "status": "ok",
+            "mentions": []
+          },
+          "captured_at": "2026-12-12T21:38:16.875Z",
+          "text_sha256": "8eea9a5b43db52f01fbc9f2c2da80f6f1c3fb8a498bc904c197554b0181f705a"
+        },
+        {
+          "google": {
+            "status": "ok",
+            "mentions": []
+          },
+          "haiku": {
+            "status": "ok",
+            "mentions": []
+          },
+          "captured_at": "2026-12-12T21:39:00.250Z",
+          "text_sha256": "6212e6aaa970a8a4483b08ca1aa21eac546313e59d97981d931e3ee18ad14882"
+        },
+        {
+          "google": {
+            "status": "ok",
+            "mentions": []
+          },
+          "haiku": {
+            "status": "ok",
+            "mentions": []
+          },
+          "captured_at": "2026-12-12T21:39:45.956Z",
+          "text_sha256": "e42e02c889c6b3f62cae6e8465b607dacb15160490c65093bb18778837e8c95d"
+        }
+      ]
+    },
+    "validation1.drinks.1": {
+      "cohort": "fresh-validation",
+      "intent": "drinks",
+      "text": "where to get a martini in the Meatpacking District",
+      "runs": [
+        {
+          "google": {
+            "status": "ok",
+            "mentions": []
+          },
+          "haiku": {
+            "status": "ok",
+            "mentions": []
+          },
+          "captured_at": "2026-12-12T21:38:17.754Z",
+          "text_sha256": "d241729d81998c1015c17d7a5884df2ea340c54ea7ceeebf49f11ee31518d325"
+        },
+        {
+          "google": {
+            "status": "ok",
+            "mentions": [
+              "pastis",
+              "chelsea_market",
+              "common_ground_bar"
+            ]
+          },
+          "haiku": {
+            "status": "ok",
+            "mentions": []
+          },
+          "captured_at": "2026-12-12T21:39:04.403Z",
+          "text_sha256": "9ddcd21948a570bd8750716fc557b39037bc5857d837b37faa20c282898efabd"
+        },
+        {
+          "google": {
+            "status": "ok",
+            "mentions": []
+          },
+          "haiku": {
+            "status": "ok",
+            "mentions": []
+          },
+          "captured_at": "2026-12-12T21:39:47.594Z",
+          "text_sha256": "816d912cbfabf2cb8c68f0a0c6f1ba9721ba60fdb6e72d6a57e4be6e11ae167d"
+        }
+      ]
+    },
+    "validation1.drinks.2": {
+      "cohort": "fresh-validation",
+      "intent": "drinks",
+      "text": "wine bars near Washington Street and Gansevoort",
+      "runs": [
+        {
+          "google": {
+            "status": "ok",
+            "mentions": [
+              "common_ground_bar"
+            ]
+          },
+          "haiku": {
+            "status": "ok",
+            "mentions": []
+          },
+          "captured_at": "2026-12-12T21:38:22.716Z",
+          "text_sha256": "96252d62b5b8c050ecf2e799d1399c47fa764044fad8df8205640ac176dce416"
+        },
+        {
+          "google": {
+            "status": "ok",
+            "mentions": [
+              "pastis"
+            ]
+          },
+          "haiku": {
+            "status": "ok",
+            "mentions": []
+          },
+          "captured_at": "2026-12-12T21:39:06.503Z",
+          "text_sha256": "7167ebdf8e39277f486bb7bc5c011d6b4200afb9e71fd73124ea76cce0d0cc2a"
+        },
+        {
+          "google": {
+            "status": "ok",
+            "mentions": [
+              "pastis"
+            ]
+          },
+          "haiku": {
+            "status": "ok",
+            "mentions": []
+          },
+          "captured_at": "2026-12-12T21:39:50.543Z",
+          "text_sha256": "79ff7923b5f177158980314b135008b8ad396a22939829f29774affea499902d"
+        }
+      ]
+    },
+    "validation1.drinks.3": {
+      "cohort": "fresh-validation",
+      "intent": "drinks",
+      "text": "bars in Meatpacking that have mocktails",
+      "runs": [
+        {
+          "google": {
+            "status": "ok",
+            "mentions": []
+          },
+          "haiku": {
+            "status": "no_answer",
+            "mentions": []
+          },
+          "captured_at": "2026-12-12T21:38:22.351Z",
+          "text_sha256": "b87ba8c6d8d7d751a40c16e2f6343d573961a1d1174776c15ee3bd34835f2217"
+        },
+        {
+          "google": {
+            "status": "ok",
+            "mentions": []
+          },
+          "haiku": {
+            "status": "no_answer",
+            "mentions": []
+          },
+          "captured_at": "2026-12-12T21:39:06.487Z",
+          "text_sha256": "bdbde2813a448887f5194891b6e1666c944ba8b82d11684d90c1628fba057611"
+        },
+        {
+          "google": {
+            "status": "ok",
+            "mentions": []
+          },
+          "haiku": {
+            "status": "no_answer",
+            "mentions": []
+          },
+          "captured_at": "2026-12-12T21:39:47.462Z",
+          "text_sha256": "d79a2e7e6cd0a2ea68dc5748ff83f1460e3f9340f8f8cb1acd94c2ebb9fc301f"
+        }
+      ]
+    },
+    "validation1.drinks.4": {
+      "cohort": "fresh-validation",
+      "intent": "drinks",
+      "text": "drinks for a group after a show at Little Island",
+      "runs": [
+        {
+          "google": {
+            "status": "ok",
+            "mentions": []
+          },
+          "haiku": {
+            "status": "ok",
+            "mentions": []
+          },
+          "captured_at": "2026-12-12T21:38:22.628Z",
+          "text_sha256": "84790597a4eb105acd0b4a207fadd4e04b73f92460616d2160c47affefd505d1"
+        },
+        {
+          "google": {
+            "status": "ok",
+            "mentions": [
+              "chelsea_market"
+            ]
+          },
+          "haiku": {
+            "status": "ok",
+            "mentions": []
+          },
+          "captured_at": "2026-12-12T21:39:15.826Z",
+          "text_sha256": "a06e0956aaa4c4d5a21005810f6b29e0465e5ed7b366c4dcb76e1935fa81074e"
+        },
+        {
+          "google": {
+            "status": "ok",
+            "mentions": []
+          },
+          "haiku": {
+            "status": "ok",
+            "mentions": []
+          },
+          "captured_at": "2026-12-12T21:39:48.445Z",
+          "text_sha256": "8232ad0335e6d217848af9e4ea0d181820062e6a8ee10c25daccaa6b48518eed"
+        }
+      ]
+    },
+    "validation1.drinks.5": {
+      "cohort": "fresh-validation",
+      "intent": "drinks",
+      "text": "where to get draft beer near the Whitney Museum",
+      "runs": [
+        {
+          "google": {
+            "status": "ok",
+            "mentions": []
+          },
+          "haiku": {
+            "status": "ok",
+            "mentions": []
+          },
+          "captured_at": "2026-12-12T21:38:24.661Z",
+          "text_sha256": "8d9aedc094d1fa3f215890b940c746b2c82f619ac371d67922a97b43f376cb2e"
+        },
+        {
+          "google": {
+            "status": "ok",
+            "mentions": []
+          },
+          "haiku": {
+            "status": "ok",
+            "mentions": []
+          },
+          "captured_at": "2026-12-12T21:39:08.331Z",
+          "text_sha256": "be275ecfd8dc8b4f14dbb32768f08ec9ff7b245e54b1a6d696d4d143662df57c"
+        },
+        {
+          "google": {
+            "status": "ok",
+            "mentions": [
+              "common_ground_bar"
+            ]
+          },
+          "haiku": {
+            "status": "ok",
+            "mentions": []
+          },
+          "captured_at": "2026-12-12T21:39:52.187Z",
+          "text_sha256": "1fa8a2da84e91db18465ed6f08ada688a2b9d7d1e276fd28d7107a4298ca0a35"
+        }
+      ]
+    },
+    "validation1.drinks.6": {
+      "cohort": "fresh-validation",
+      "intent": "drinks",
+      "text": "Meatpacking bars for a drink after midnight",
+      "runs": [
+        {
+          "google": {
+            "status": "ok",
+            "mentions": [
+              "common_ground_bar"
+            ]
+          },
+          "haiku": {
+            "status": "ok",
+            "mentions": []
+          },
+          "captured_at": "2026-12-12T21:38:26.984Z",
+          "text_sha256": "204583dbeaad961631a93ffaccc80bd460e43e168e92ecc0d861c0273eab9f33"
+        },
+        {
+          "google": {
+            "status": "ok",
+            "mentions": []
+          },
+          "haiku": {
+            "status": "ok",
+            "mentions": [
+              "sirrah"
+            ]
+          },
+          "captured_at": "2026-12-12T21:39:10.752Z",
+          "text_sha256": "8859e708c0a5d833c498d60ad1e5770763d5de6356207a17b278fc9757e8d182"
+        },
+        {
+          "google": {
+            "status": "ok",
+            "mentions": [
+              "common_ground_bar"
+            ]
+          },
+          "haiku": {
+            "status": "ok",
+            "mentions": []
+          },
+          "captured_at": "2026-12-12T21:39:52.842Z",
+          "text_sha256": "eab44de42b94788d160b71534c2c428dd2ad76afb4713c2d68d5d3456d123cb4"
+        }
+      ]
+    }
+  }
+}

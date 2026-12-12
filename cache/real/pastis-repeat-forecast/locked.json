@@ -1,0 +1,2417 @@
+{
+  "seed": "pastis-repeat-forecast-v1",
+  "panel": [
+    "pastis",
+    "chelsea_market",
+    "estelles",
+    "serafina_meatpacking",
+    "sirrah",
+    "bonsignour",
+    "common_ground_bar",
+    "rh_rooftop_restaurant",
+    "simo_pizza_meatpacking",
+    "la_bonbonniere",
+    "osteria_nonnino"
+  ],
+  "settings": {
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+      "latitude": 40.7406,
+      "longitude": -74.008,
+      "radius": 1000
+    },
+    "language": "en"
+  },
+  "registry_sha256": "b1eaff9bec33fa15091db453042c2227e8c01d51beea095c4832a889af0acec0",
+  "history_sha256": "2a63ea294a499f15ecd0ccc57a9e51d23a8bba70cdee526d2a1d26a5d6876ed7",
+  "pairs": [
+    {
+      "positive": "fresh.date_night.1",
+      "negative": "fresh.date_night.3",
+      "match_tier": 0
+    },
+    {
+      "positive": "fresh.date_night.2",
+      "negative": "validation1.date_night.3",
+      "match_tier": 1
+    },
+    {
+      "positive": "fresh.group_dinner.2",
+      "negative": "fresh.group_dinner.1",
+      "match_tier": 0
+    },
+    {
+      "positive": "replication.date_night.3",
+      "negative": "replication.date_night.1",
+      "match_tier": 0
+    },
+    {
+      "positive": "replication.date_night.4",
+      "negative": "replication.date_night.2",
+      "match_tier": 0
+    },
+    {
+      "positive": "replication.group_dinner.1",
+      "negative": "replication.group_dinner.5",
+      "match_tier": 0
+    },
+    {
+      "positive": "replication.group_dinner.4",
+      "negative": "replication.group_dinner.2",
+      "match_tier": 0
+    },
+    {
+      "positive": "validation1.date_night.1",
+      "negative": "validation1.date_night.5",
+      "match_tier": 0
+    },
+    {
+      "positive": "validation1.date_night.4",
+      "negative": "validation1.date_night.2",
+      "match_tier": 0
+    },
+    {
+      "positive": "validation1.date_night.6",
+      "negative": "replication.date_night.5",
+      "match_tier": 1
+    },
+    {
+      "positive": "validation1.drinks.1",
+      "negative": "validation1.drinks.6",
+      "match_tier": 0
+    },
+    {
+      "positive": "validation1.drinks.2",
+      "negative": "validation1.drinks.3",
+      "match_tier": 0
+    },
+    {
+      "positive": "validation1.quick_lunch.3",
+      "negative": "validation1.quick_lunch.4",
+      "match_tier": 0
+    }
+  ],
+  "strata": [
+    {
+      "cohort": "organic",
+      "intent": "cheap_eats",
+      "eligible": 3,
+      "historical_positive": 0,
+      "selected_negative": 0
+    },
+    {
+      "cohort": "organic",
+      "intent": "date_night",
+      "eligible": 3,
+      "historical_positive": 2,
+      "selected_negative": 1
+    },
+    {
+      "cohort": "organic",
+      "intent": "drinks",
+      "eligible": 3,
+      "historical_positive": 0,
+      "selected_negative": 0
+    },
+    {
+      "cohort": "organic",
+      "intent": "group_dinner",
+      "eligible": 3,
+      "historical_positive": 1,
+      "selected_negative": 1
+    },
+    {
+      "cohort": "organic",
+      "intent": "quick_lunch",
+      "eligible": 3,
+      "historical_positive": 0,
+      "selected_negative": 0
+    },
+    {
+      "cohort": "replication",
+      "intent": "cheap_eats",
+      "eligible": 5,
+      "historical_positive": 0,
+      "selected_negative": 0
+    },
+    {
+      "cohort": "replication",
+      "intent": "date_night",
+      "eligible": 5,
+      "historical_positive": 2,
+      "selected_negative": 3
+    },
+    {
+      "cohort": "replication",
+      "intent": "drinks",
+      "eligible": 5,
+      "historical_positive": 0,
+      "selected_negative": 0
+    },
+    {
+      "cohort": "replication",
+      "intent": "group_dinner",
+      "eligible": 5,
+      "historical_positive": 2,
+      "selected_negative": 2
+    },
+    {
+      "cohort": "replication",
+      "intent": "quick_lunch",
+      "eligible": 5,
+      "historical_positive": 0,
+      "selected_negative": 0
+    },
+    {
+      "cohort": "fresh-validation",
+      "intent": "cheap_eats",
+      "eligible": 6,
+      "historical_positive": 0,
+      "selected_negative": 0
+    },
+    {
+      "cohort": "fresh-validation",
+      "intent": "date_night",
+      "eligible": 6,
+      "historical_positive": 3,
+      "selected_negative": 3
+    },
+    {
+      "cohort": "fresh-validation",
+      "intent": "drinks",
+      "eligible": 6,
+      "historical_positive": 2,
+      "selected_negative": 2
+    },
+    {
+      "cohort": "fresh-validation",
+      "intent": "group_dinner",
+      "eligible": 6,
+      "historical_positive": 0,
+      "selected_negative": 0
+    },
+    {
+      "cohort": "fresh-validation",
+      "intent": "quick_lunch",
+      "eligible": 6,
+      "historical_positive": 1,
+      "selected_negative": 1
+    }
+  ],
+  "match_tiers": {
+    "0": 11,
+    "1": 2
+  },
+  "questions": {
+    "fresh.date_night.1": {
+      "cohort": "organic",
+      "intent": "date_night",
+      "text": "where to eat before a date at the Whitney Museum",
+      "pastis_historical_positive": true,
+      "forecast": {
+        "pastis": {
+          "repeat": 0.31718426501035196,
+          "exact": 0.3333333333333333,
+          "intent": 0.29296066252587993,
+          "raw": 1.0,
+          "raw_fallback": 1.0
+        },
+        "chelsea_market": {
+          "repeat": 0.005935127674258109,
+          "exact": 0.0,
+          "intent": 0.014837819185645272,
+          "raw": 0.0,
+          "raw_fallback": 0.0
+        },
+        "estelles": {
+          "repeat": 0.27936507936507937,
+          "exact": 0.3333333333333333,
+          "intent": 0.1984126984126984,
+          "raw": 0.0,
+          "raw_fallback": 0.0
+        },
+        "serafina_meatpacking": {
+          "repeat": 0.22139406487232574,
+          "exact": 0.3333333333333333,
+          "intent": 0.05348516218081435,
+          "raw": 0.0,
+          "raw_fallback": 0.0
+        },
+        "sirrah": {
+          "repeat": 0.47784679089026916,
+          "exact": 0.6666666666666666,
+          "intent": 0.19461697722567287,
+          "raw": 0.0,
+          "raw_fallback": 0.0
+        },
+        "bonsignour": {
+          "repeat": 0.0008281573498964803,
+          "exact": 0.0,
+          "intent": 0.002070393374741201,
+          "raw": 0.0,
+          "raw_fallback": 0.0
+        },
+        "common_ground_bar": {
+          "repeat": 0.0017943409247757074,
+          "exact": 0.0,
+          "intent": 0.004485852311939268,
+          "raw": 0.0,
+          "raw_fallback": 0.0
+        },
+        "rh_rooftop_restaurant": {
+          "repeat": 0.4775707384403037,
+          "exact": 0.6666666666666666,
+          "intent": 0.19392684610075914,
+          "raw": 0.0,
+          "raw_fallback": 0.0
+        },
+        "simo_pizza_meatpacking": {
+          "repeat": 0.011042097998619738,
+          "exact": 0.0,
+          "intent": 0.027605244996549344,
+          "raw": 0.0,
+          "raw_fallback": 0.0
+        },
+        "la_bonbonniere": {
+          "repeat": 0.0013802622498274672,
+          "exact": 0.0,
+          "intent": 0.003450655624568668,
+          "raw": 0.0,
+          "raw_fallback": 0.0
+        },
+        "osteria_nonnino": {
+          "repeat": 0.28847481021394067,
+          "exact": 0.3333333333333333,
+          "intent": 0.22118702553485162,
+          "raw": 1.0,
+          "raw_fallback": 1.0
+        }
+      }
+    },
+    "fresh.date_night.3": {
+      "cohort": "organic",
+      "intent": "date_night",
+      "text": "cozy dinner for two near the High Line at 14th Street",
+      "pastis_historical_positive": false,
+      "forecast": {
+        "pastis": {
+          "repeat": 0.12684610075914424,
+          "exact": 0.0,
+          "intent": 0.3171152518978606,
+          "raw": 0.0,
+          "raw_fallback": 0.0
+        },
+        "chelsea_market": {
+          "repeat": 0.005935127674258109,
+          "exact": 0.0,
+          "intent": 0.014837819185645272,
+          "raw": 0.0,
+          "raw_fallback": 0.0
+        },
+        "estelles": {
+          "repeat": 0.08902691511387163,
+          "exact": 0.0,
+          "intent": 0.2225672877846791,
+          "raw": 0.0,
+          "raw_fallback": 0.0
+        },
+        "serafina_meatpacking": {
+          "repeat": 0.031055900621118012,
+          "exact": 0.0,
+          "intent": 0.07763975155279502,
+          "raw": 0.0,
+          "raw_fallback": 0.0
+        },
+        "sirrah": {
+          "repeat": 0.09717046238785369,
+          "exact": 0.0,
+          "intent": 0.24292615596963424,
+          "raw": 0.0,
+          "raw_fallback": 0.0
+        },
+        "bonsignour": {
+          "repeat": 0.0008281573498964803,
+          "exact": 0.0,
+          "intent": 0.002070393374741201,
+          "raw": 0.0,
+          "raw_fallback": 0.0
+        },
+        "common_ground_bar": {
+          "repeat": 0.0017943409247757074,
+          "exact": 0.0,
+          "intent": 0.004485852311939268,
+          "raw": 0.0,
+          "raw_fallback": 0.0
+        },
+        "rh_rooftop_restaurant": {
+          "repeat": 0.0968944099378882,
+          "exact": 0.0,
+          "intent": 0.2422360248447205,
+          "raw": 0.0,
+          "raw_fallback": 0.0
+        },
+        "simo_pizza_meatpacking": {
+          "repeat": 0.011042097998619738,
+          "exact": 0.0,
+          "intent": 0.027605244996549344,
+          "raw": 0.0,
+          "raw_fallback": 0.0
+        },
+        "la_bonbonniere": {
+          "repeat": 0.0013802622498274672,
+          "exact": 0.0,
+          "intent": 0.003450655624568668,
+          "raw": 0.0,
+          "raw_fallback": 0.0
+        },
+        "osteria_nonnino": {
+          "repeat": 0.09813664596273292,
+          "exact": 0.0,
+          "intent": 0.2453416149068323,
+          "raw": 1.0,
+          "raw_fallback": 1.0
+        }
+      }
+    },
+    "fresh.date_night.2": {
+      "cohort": "organic",
+      "intent": "date_night",
+      "text": "romantic dinner spots around Gansevoort Street",
+      "pastis_historical_positive": true,
+      "forecast": {
+        "pastis": {
+          "repeat": 0.6978605935127674,
+          "exact": 1.0,
+          "intent": 0.24465148378191856,
+          "raw": 0.6666666666666666,
+          "raw_fallback": 0.6666666666666666
+        },
+        "chelsea_market": {
+          "repeat": 0.005935127674258109,
+          "exact": 0.0,
+          "intent": 0.014837819185645272,
+          "raw": 0.0,
+          "raw_fallback": 0.0
+        },
+        "estelles": {
+          "repeat": 0.08902691511387163,
+          "exact": 0.0,
+          "intent": 0.2225672877846791,
+          "raw": 0.0,
+          "raw_fallback": 0.0
+        },
+        "serafina_meatpacking": {
+          "repeat": 0.031055900621118012,
+          "exact": 0.0,
+          "intent": 0.07763975155279502,
+          "raw": 0.0,
+          "raw_fallback": 0.0
+        },
+        "sirrah": {
+          "repeat": 0.2875086266390614,
+          "exact": 0.3333333333333333,
+          "intent": 0.21877156659765357,
+          "raw": 0.0,
+          "raw_fallback": 0.0
+        },
+        "bonsignour": {
+          "repeat": 0.0008281573498964803,
+          "exact": 0.0,
+          "intent": 0.002070393374741201,
+          "raw": 0.0,
+          "raw_fallback": 0.0
+        },
+        "common_ground_bar": {
+          "repeat": 0.0017943409247757074,
+          "exact": 0.0,
+          "intent": 0.004485852311939268,
+          "raw": 0.0,
+          "raw_fallback": 0.0
+        },
+        "rh_rooftop_restaurant": {
+          "repeat": 0.2872325741890959,
+          "exact": 0.3333333333333333,
+          "intent": 0.2180814354727398,
+          "raw": 0.0,
+          "raw_fallback": 0.0
+        },
+        "simo_pizza_meatpacking": {
+          "repeat": 0.011042097998619738,
+          "exact": 0.0,
+          "intent": 0.027605244996549344,
+          "raw": 0.0,
+          "raw_fallback": 0.0
+        },
+        "la_bonbonniere": {
+          "repeat": 0.0013802622498274672,
+          "exact": 0.0,
+          "intent": 0.003450655624568668,
+          "raw": 0.0,
+          "raw_fallback": 0.0
+        },
+        "osteria_nonnino": {
+          "repeat": 0.09813664596273292,
+          "exact": 0.0,
+          "intent": 0.2453416149068323,
+          "raw": 0.0,
+          "raw_fallback": 0.0
+        }
+      }
+    },
+    "validation1.date_night.3": {
+      "cohort": "fresh-validation",
+      "intent": "date_night",
+      "text": "where to split dessert on a date near the Whitney Museum",
+      "pastis_historical_positive": false,
+      "forecast": {
+        "pastis": {
+          "repeat": 0.12684610075914424,
+          "exact": 0.0,
+          "intent": 0.3171152518978606,
+          "raw": 0.0,
+          "raw_fallback": 0.0
+        },
+        "chelsea_market": {
+          "repeat": 0.005935127674258109,
+          "exact": 0.0,
+          "intent": 0.014837819185645272,
+          "raw": 0.0,
+          "raw_fallback": 0.0
+        },
+        "estelles": {
+          "repeat": 0.08902691511387163,
+          "exact": 0.0,
+          "intent": 0.2225672877846791,
+          "raw": 0.0,
+          "raw_fallback": 0.0
+        },
+        "serafina_meatpacking": {
+          "repeat": 0.031055900621118012,
+          "exact": 0.0,
+          "intent": 0.07763975155279502,
+          "raw": 0.0,
+          "raw_fallback": 0.0
+        },
+        "sirrah": {
+          "repeat": 0.09717046238785369,
+          "exact": 0.0,
+          "intent": 0.24292615596963424,
+          "raw": 0.0,
+          "raw_fallback": 0.0
+        },
+        "bonsignour": {
+          "repeat": 0.0008281573498964803,
+          "exact": 0.0,
+          "intent": 0.002070393374741201,
+          "raw": 0.0,
+          "raw_fallback": 0.0
+        },
+        "common_ground_bar": {
+          "repeat": 0.0017943409247757074,
+          "exact": 0.0,
+          "intent": 0.004485852311939268,
+          "raw": 0.0,
+          "raw_fallback": 0.0
+        },
+        "rh_rooftop_restaurant": {
+          "repeat": 0.0968944099378882,
+          "exact": 0.0,
+          "intent": 0.2422360248447205,
+          "raw": 0.0,
+          "raw_fallback": 0.0
+        },
+        "simo_pizza_meatpacking": {
+          "repeat": 0.011042097998619738,
+          "exact": 0.0,
+          "intent": 0.027605244996549344,
+          "raw": 0.0,
+          "raw_fallback": 0.0
+        },
+        "la_bonbonniere": {
+          "repeat": 0.0013802622498274672,
+          "exact": 0.0,
+          "intent": 0.003450655624568668,
+          "raw": 0.0,
+          "raw_fallback": 0.0
+        },
+        "osteria_nonnino": {
+          "repeat": 0.09813664596273292,
+          "exact": 0.0,
+          "intent": 0.2453416149068323,
+          "raw": 0.0,
+          "raw_fallback": 0.0
+        }
+      }
+    },
+    "fresh.group_dinner.2": {
+      "cohort": "organic",
+      "intent": "group_dinner",
+      "text": "restaurants for a birthday dinner around Gansevoort Street",
+      "pastis_historical_positive": true,
+      "forecast": {
+        "pastis": {
+          "repeat": 0.6216701173222913,
+          "exact": 1.0,
+          "intent": 0.05417529330572809,
+          "raw": 1.0,
+          "raw_fallback": 1.0
+        },
+        "chelsea_market": {
+          "repeat": 0.03450655624568668,
+          "exact": 0.0,
+          "intent": 0.0862663906142167,
+          "raw": 0.0,
+          "raw_fallback": 0.0
+        },
+        "estelles": {
+          "repeat": 0.6886128364389233,
+          "exact": 1.0,
+          "intent": 0.22153209109730848,
+          "raw": 1.0,
+          "raw_fallback": 1.0
+        },
+        "serafina_meatpacking": {
+          "repeat": 0.12629399585921325,
+          "exact": 0.0,
+          "intent": 0.31573498964803315,
+          "raw": 0.0,
+          "raw_fallback": 0.0
+        },
+        "sirrah": {
+          "repeat": 0.6110420979986197,
+          "exact": 1.0,
+          "intent": 0.027605244996549344,
+          "raw": 0.0,
+          "raw_fallback": 0.0
+        },
+        "bonsignour": {
+          "repeat": 0.0008281573498964803,
+          "exact": 0.0,
+          "intent": 0.002070393374741201,
+          "raw": 0.0,
+          "raw_fallback": 0.0
+        },
+        "common_ground_bar": {
+          "repeat": 0.0017943409247757074,
+          "exact": 0.0,
+          "intent": 0.004485852311939268,
+          "raw": 0.0,
+          "raw_fallback": 0.0
+        },
+        "rh_rooftop_restaurant": {
+          "repeat": 0.4013802622498275,
+          "exact": 0.6666666666666666,
+          "intent": 0.003450655624568668,
+          "raw": 1.0,
+          "raw_fallback": 1.0
+        },
+        "simo_pizza_meatpacking": {
+          "repeat": 0.001518288474810214,
+          "exact": 0.0,
+          "intent": 0.003795721187025535,
+          "raw": 0.0,
+          "raw_fallback": 0.0
+        },
+        "la_bonbonniere": {
+          "repeat": 0.0013802622498274672,
+          "exact": 0.0,
+          "intent": 0.003450655624568668,
+          "raw": 0.0,
+          "raw_fallback": 0.0
+        },
+        "osteria_nonnino": {
+          "repeat": 0.29799861973775016,
+          "exact": 0.3333333333333333,
+          "intent": 0.24499654934437542,
+          "raw": 0.0,
+          "raw_fallback": 0.0
+        }
+      }
+    },
+    "fresh.group_dinner.1": {
+      "cohort": "organic",
+      "intent": "group_dinner",
+      "text": "dinner for eight near the Whitney Museum",
+      "pastis_historical_positive": false,
+      "forecast": {
+        "pastis": {
+          "repeat": 0.050655624568668046,
+          "exact": 0.0,
+          "intent": 0.1266390614216701,
+          "raw": 1.0,
+          "raw_fallback": 1.0
+        },
+        "chelsea_market": {
+          "repeat": 0.03450655624568668,
+          "exact": 0.0,
+          "intent": 0.0862663906142167,
+          "raw": 0.0,
+          "raw_fallback": 0.0
+        },
+        "estelles": {
+          "repeat": 0.6886128364389233,
+          "exact": 1.0,
+          "intent": 0.22153209109730848,
+          "raw": 0.0,
+          "raw_fallback": 0.0
+        },
+        "serafina_meatpacking": {
+          "repeat": 0.6973084886128365,
+          "exact": 1.0,
+          "intent": 0.2432712215320911,
+          "raw": 0.0,
+          "raw_fallback": 0.0
+        },
+        "sirrah": {
+          "repeat": 0.04002760524499655,
+          "exact": 0.0,
+          "intent": 0.10006901311249138,
+          "raw": 0.0,
+          "raw_fallback": 0.0
+        },
+        "bonsignour": {
+          "repeat": 0.0008281573498964803,
+          "exact": 0.0,
+          "intent": 0.002070393374741201,
+          "raw": 0.0,
+          "raw_fallback": 0.0
+        },
+        "common_ground_bar": {
+          "repeat": 0.0017943409247757074,
+          "exact": 0.0,
+          "intent": 0.004485852311939268,
+          "raw": 0.0,
+          "raw_fallback": 0.0
+        },
+        "rh_rooftop_restaurant": {
+          "repeat": 0.020703933747412008,
+          "exact": 0.0,
+          "intent": 0.051759834368530024,
+          "raw": 1.0,
+          "raw_fallback": 1.0
+        },
+        "simo_pizza_meatpacking": {
+          "repeat": 0.001518288474810214,
+          "exact": 0.0,
+          "intent": 0.003795721187025535,
+          "raw": 0.0,
+          "raw_fallback": 0.0
+        },
+        "la_bonbonniere": {
+          "repeat": 0.0013802622498274672,
+          "exact": 0.0,
+          "intent": 0.003450655624568668,
+          "raw": 0.0,
+          "raw_fallback": 0.0
+        },
+        "osteria_nonnino": {
+          "repeat": 0.29799861973775016,
+          "exact": 0.3333333333333333,
+          "intent": 0.24499654934437542,
+          "raw": 0.0,
+          "raw_fallback": 0.0
+        }
+      }
+    },
+    "replication.date_night.3": {
+      "cohort": "replication",
+      "intent": "date_night",
+      "text": "where to take someone for an early dinner date in Meatpacking",
+      "pastis_historical_positive": true,
+      "forecast": {
+        "pastis": {
+          "repeat": 0.5075224292615597,
+          "exact": 0.6666666666666666,
+          "intent": 0.26880607315389926,
+          "raw": 0.0,
+          "raw_fallback": 0.0
+        },
+        "chelsea_market": {
+          "repeat": 0.005935127674258109,
+          "exact": 0.0,
+          "intent": 0.014837819185645272,
+          "raw": 0.0,
+          "raw_fallback": 0.0
+        },
+        "estelles": {
+          "repeat": 0.27936507936507937,
+          "exact": 0.3333333333333333,
+          "intent": 0.1984126984126984,
+          "raw": 0.0,
+          "raw_fallback": 0.0
+        },
+        "serafina_meatpacking": {
+          "repeat": 0.031055900621118012,
+          "exact": 0.0,
+          "intent": 0.07763975155279502,
+          "raw": 0.0,
+          "raw_fallback": 0.0
+        },
+        "sirrah": {
+          "repeat": 0.47784679089026916,
+          "exact": 0.6666666666666666,
+          "intent": 0.19461697722567287,
+          "raw": 1.0,
+          "raw_fallback": 1.0
+        },
+        "bonsignour": {
+          "repeat": 0.0008281573498964803,
+          "exact": 0.0,
+          "intent": 0.002070393374741201,
+          "raw": 0.0,
+          "raw_fallback": 0.0
+        },
+        "common_ground_bar": {
+          "repeat": 0.0017943409247757074,
+          "exact": 0.0,
+          "intent": 0.004485852311939268,
+          "raw": 0.0,
+          "raw_fallback": 0.0
+        },
+        "rh_rooftop_restaurant": {
+          "repeat": 0.0968944099378882,
+          "exact": 0.0,
+          "intent": 0.2422360248447205,
+          "raw": 0.0,
+          "raw_fallback": 0.0
+        },
+        "simo_pizza_meatpacking": {
+          "repeat": 0.011042097998619738,
+          "exact": 0.0,
+          "intent": 0.027605244996549344,
+          "raw": 0.0,
+          "raw_fallback": 0.0
+        },
+        "la_bonbonniere": {
+          "repeat": 0.0013802622498274672,
+          "exact": 0.0,
+          "intent": 0.003450655624568668,
+          "raw": 0.0,
+          "raw_fallback": 0.0
+        },
+        "osteria_nonnino": {
+          "repeat": 0.09813664596273292,
+          "exact": 0.0,
+          "intent": 0.2453416149068323,
+          "raw": 0.0,
+          "raw_fallback": 0.0
+        }
+      }
+    },
+    "replication.date_night.1": {
+      "cohort": "replication",
+      "intent": "date_night",
+      "text": "anniversary dinner in Meatpacking with a warm atmosphere",
+      "pastis_historical_positive": false,
+      "forecast": {
+        "pastis": {
+          "repeat": 0.12684610075914424,
+          "exact": 0.0,
+          "intent": 0.3171152518978606,
+          "raw": 1.0,
+          "raw_fallback": 1.0
+        },
+        "chelsea_market": {
+          "repeat": 0.005935127674258109,
+          "exact": 0.0,
+          "intent": 0.014837819185645272,
+          "raw": 0.0,
+          "raw_fallback": 0.0
+        },
+        "estelles": {
+          "repeat": 0.08902691511387163,
+          "exact": 0.0,
+          "intent": 0.2225672877846791,
+          "raw": 0.0,
+          "raw_fallback": 0.0
+        },
+        "serafina_meatpacking": {
+          "repeat": 0.031055900621118012,
+          "exact": 0.0,
+          "intent": 0.07763975155279502,
+          "raw": 0.0,
+          "raw_fallback": 0.0
+        },
+        "sirrah": {
+          "repeat": 0.09717046238785369,
+          "exact": 0.0,
+          "intent": 0.24292615596963424,
+          "raw": 0.0,
+          "raw_fallback": 0.0
+        },
+        "bonsignour": {
+          "repeat": 0.0008281573498964803,
+          "exact": 0.0,
+          "intent": 0.002070393374741201,
+          "raw": 0.0,
+          "raw_fallback": 0.0
+        },
+        "common_ground_bar": {
+          "repeat": 0.0017943409247757074,
+          "exact": 0.0,
+          "intent": 0.004485852311939268,
+          "raw": 0.0,
+          "raw_fallback": 0.0
+        },
+        "rh_rooftop_restaurant": {
+          "repeat": 0.4775707384403037,
+          "exact": 0.6666666666666666,
+          "intent": 0.19392684610075914,
+          "raw": 0.0,
+          "raw_fallback": 0.0
+        },
+        "simo_pizza_meatpacking": {
+          "repeat": 0.011042097998619738,
+          "exact": 0.0,
+          "intent": 0.027605244996549344,
+          "raw": 0.0,
+          "raw_fallback": 0.0
+        },
+        "la_bonbonniere": {
+          "repeat": 0.0013802622498274672,
+          "exact": 0.0,
+          "intent": 0.003450655624568668,
+          "raw": 0.0,
+          "raw_fallback": 0.0
+        },
+        "osteria_nonnino": {
+          "repeat": 0.47881297446514837,
+          "exact": 0.6666666666666666,
+          "intent": 0.19703243616287094,
+          "raw": 0.0,
+          "raw_fallback": 0.0
+        }
+      }
+    },
+    "replication.date_night.4": {
+      "cohort": "replication",
+      "intent": "date_night",
+      "text": "date night spots with a good wine list in Meatpacking NYC",
+      "pastis_historical_positive": true,
+      "forecast": {
+        "pastis": {
+          "repeat": 0.5075224292615597,
+          "exact": 0.6666666666666666,
+          "intent": 0.26880607315389926,
+          "raw": 0.0,
+          "raw_fallback": 0.0
+        },
+        "chelsea_market": {
+          "repeat": 0.005935127674258109,
+          "exact": 0.0,
+          "intent": 0.014837819185645272,
+          "raw": 0.0,
+          "raw_fallback": 0.0
+        },
+        "estelles": {
+          "repeat": 0.27936507936507937,
+          "exact": 0.3333333333333333,
+          "intent": 0.1984126984126984,
+          "raw": 0.0,
+          "raw_fallback": 0.0
+        },
+        "serafina_meatpacking": {
+          "repeat": 0.031055900621118012,
+          "exact": 0.0,
+          "intent": 0.07763975155279502,
+          "raw": 0.0,
+          "raw_fallback": 0.0
+        },
+        "sirrah": {
+          "repeat": 0.09717046238785369,
+          "exact": 0.0,
+          "intent": 0.24292615596963424,
+          "raw": 0.0,
+          "raw_fallback": 0.0
+        },
+        "bonsignour": {
+          "repeat": 0.0008281573498964803,
+          "exact": 0.0,
+          "intent": 0.002070393374741201,
+          "raw": 0.0,
+          "raw_fallback": 0.0
+        },
+        "common_ground_bar": {
+          "repeat": 0.0017943409247757074,
+          "exact": 0.0,
+          "intent": 0.004485852311939268,
+          "raw": 0.0,
+          "raw_fallback": 0.0
+        },
+        "rh_rooftop_restaurant": {
+          "repeat": 0.0968944099378882,
+          "exact": 0.0,
+          "intent": 0.2422360248447205,
+          "raw": 0.0,
+          "raw_fallback": 0.0
+        },
+        "simo_pizza_meatpacking": {
+          "repeat": 0.011042097998619738,
+          "exact": 0.0,
+          "intent": 0.027605244996549344,
+          "raw": 0.0,
+          "raw_fallback": 0.0
+        },
+        "la_bonbonniere": {
+          "repeat": 0.0013802622498274672,
+          "exact": 0.0,
+          "intent": 0.003450655624568668,
+          "raw": 0.0,
+          "raw_fallback": 0.0
+        },
+        "osteria_nonnino": {
+          "repeat": 0.28847481021394067,
+          "exact": 0.3333333333333333,
+          "intent": 0.22118702553485162,
+          "raw": 0.0,
+          "raw_fallback": 0.0
+        }
+      }
+    },
+    "replication.date_night.2": {
+      "cohort": "replication",
+      "intent": "date_night",
+      "text": "first date dinner near the 14th Street entrance to the High Line",
+      "pastis_historical_positive": false,
+      "forecast": {
+        "pastis": {
+          "repeat": 0.12684610075914424,
+          "exact": 0.0,
+          "intent": 0.3171152518978606,
+          "raw": 0.0,
+          "raw_fallback": 0.0
+        },
+        "chelsea_market": {
+          "repeat": 0.005935127674258109,
+          "exact": 0.0,
+          "intent": 0.014837819185645272,
+          "raw": 0.0,
+          "raw_fallback": 0.0
+        },
+        "estelles": {
+          "repeat": 0.08902691511387163,
+          "exact": 0.0,
+          "intent": 0.2225672877846791,
+          "raw": 0.0,
+          "raw_fallback": 0.0
+        },
+        "serafina_meatpacking": {
+          "repeat": 0.031055900621118012,
+          "exact": 0.0,
+          "intent": 0.07763975155279502,
+          "raw": 0.0,
+          "raw_fallback": 0.0
+        },
+        "sirrah": {
+          "repeat": 0.09717046238785369,
+          "exact": 0.0,
+          "intent": 0.24292615596963424,
+          "raw": 0.0,
+          "raw_fallback": 0.0
+        },
+        "bonsignour": {
+          "repeat": 0.0008281573498964803,
+          "exact": 0.0,
+          "intent": 0.002070393374741201,
+          "raw": 0.0,
+          "raw_fallback": 0.0
+        },
+        "common_ground_bar": {
+          "repeat": 0.0017943409247757074,
+          "exact": 0.0,
+          "intent": 0.004485852311939268,
+          "raw": 0.0,
+          "raw_fallback": 0.0
+        },
+        "rh_rooftop_restaurant": {
+          "repeat": 0.2872325741890959,
+          "exact": 0.3333333333333333,
+          "intent": 0.2180814354727398,
+          "raw": 0.0,
+          "raw_fallback": 0.0
+        },
+        "simo_pizza_meatpacking": {
+          "repeat": 0.011042097998619738,
+          "exact": 0.0,
+          "intent": 0.027605244996549344,
+          "raw": 0.0,
+          "raw_fallback": 0.0
+        },
+        "la_bonbonniere": {
+          "repeat": 0.0013802622498274672,
+          "exact": 0.0,
+          "intent": 0.003450655624568668,
+          "raw": 0.0,
+          "raw_fallback": 0.0
+        },
+        "osteria_nonnino": {
+          "repeat": 0.09813664596273292,
+          "exact": 0.0,
+          "intent": 0.2453416149068323,
+          "raw": 0.0,
+          "raw_fallback": 0.0
+        }
+      }
+    },
+    "replication.group_dinner.1": {
+      "cohort": "replication",
+      "intent": "group_dinner",
+      "text": "where can six friends share plates for dinner in Meatpacking",
+      "pastis_historical_positive": true,
+      "forecast": {
+        "pastis": {
+          "repeat": 0.24099378881987576,
+          "exact": 0.3333333333333333,
+          "intent": 0.10248447204968944,
+          "raw": 0.0,
+          "raw_fallback": 0.0
+        },
+        "chelsea_market": {
+          "repeat": 0.03450655624568668,
+          "exact": 0.0,
+          "intent": 0.0862663906142167,
+          "raw": 0.0,
+          "raw_fallback": 0.0
+        },
+        "estelles": {
+          "repeat": 0.11759834368530021,
+          "exact": 0.0,
+          "intent": 0.2939958592132505,
+          "raw": 0.0,
+          "raw_fallback": 0.0
+        },
+        "serafina_meatpacking": {
+          "repeat": 0.316632160110421,
+          "exact": 0.3333333333333333,
+          "intent": 0.2915804002760525,
+          "raw": 0.0,
+          "raw_fallback": 0.0
+        },
+        "sirrah": {
+          "repeat": 0.04002760524499655,
+          "exact": 0.0,
+          "intent": 0.10006901311249138,
+          "raw": 0.0,
+          "raw_fallback": 0.0
+        },
+        "bonsignour": {
+          "repeat": 0.0008281573498964803,
+          "exact": 0.0,
+          "intent": 0.002070393374741201,
+          "raw": 0.0,
+          "raw_fallback": 0.0
+        },
+        "common_ground_bar": {
+          "repeat": 0.0017943409247757074,
+          "exact": 0.0,
+          "intent": 0.004485852311939268,
+          "raw": 0.0,
+          "raw_fallback": 0.0
+        },
+        "rh_rooftop_restaurant": {
+          "repeat": 0.020703933747412008,
+          "exact": 0.0,
+          "intent": 0.051759834368530024,
+          "raw": 0.0,
+          "raw_fallback": 0.0
+        },
+        "simo_pizza_meatpacking": {
+          "repeat": 0.001518288474810214,
+          "exact": 0.0,
+          "intent": 0.003795721187025535,
+          "raw": 0.0,
+          "raw_fallback": 0.0
+        },
+        "la_bonbonniere": {
+          "repeat": 0.0013802622498274672,
+          "exact": 0.0,
+          "intent": 0.003450655624568668,
+          "raw": 0.0,
+          "raw_fallback": 0.0
+        },
+        "osteria_nonnino": {
+          "repeat": 0.6786749482401656,
+          "exact": 1.0,
+          "intent": 0.19668737060041408,
+          "raw": 0.0,
+          "raw_fallback": 0.0
+        }
+      }
+    },
+    "replication.group_dinner.5": {
+      "cohort": "replication",
+      "intent": "group_dinner",
+      "text": "where to book a farewell dinner for seven near the Whitney Museum",
+      "pastis_historical_positive": false,
+      "forecast": {
+        "pastis": {
+          "repeat": 0.050655624568668046,
+          "exact": 0.0,
+          "intent": 0.1266390614216701,
+          "raw": 0.0,
+          "raw_fallback": 0.0
+        },
+        "chelsea_market": {
+          "repeat": 0.03450655624568668,
+          "exact": 0.0,
+          "intent": 0.0862663906142167,
+          "raw": 0.0,
+          "raw_fallback": 0.0
+        },
+        "estelles": {
+          "repeat": 0.49827467218771565,
+          "exact": 0.6666666666666666,
+          "intent": 0.24568668046928915,
+          "raw": 0.0,
+          "raw_fallback": 0.0
+        },
+        "serafina_meatpacking": {
+          "repeat": 0.5069703243616287,
+          "exact": 0.6666666666666666,
+          "intent": 0.26742581090407175,
+          "raw": 0.0,
+          "raw_fallback": 0.0
+        },
+        "sirrah": {
+          "repeat": 0.04002760524499655,
+          "exact": 0.0,
+          "intent": 0.10006901311249138,
+          "raw": 0.0,
+          "raw_fallback": 0.0
+        },
+        "bonsignour": {
+          "repeat": 0.0008281573498964803,
+          "exact": 0.0,
+          "intent": 0.002070393374741201,
+          "raw": 0.0,
+          "raw_fallback": 0.0
+        },
+        "common_ground_bar": {
+          "repeat": 0.0017943409247757074,
+          "exact": 0.0,
+          "intent": 0.004485852311939268,
+          "raw": 0.0,
+          "raw_fallback": 0.0
+        },
+        "rh_rooftop_restaurant": {
+          "repeat": 0.020703933747412008,
+          "exact": 0.0,
+          "intent": 0.051759834368530024,
+          "raw": 0.0,
+          "raw_fallback": 0.0
+        },
+        "simo_pizza_meatpacking": {
+          "repeat": 0.001518288474810214,
+          "exact": 0.0,
+          "intent": 0.003795721187025535,
+          "raw": 0.0,
+          "raw_fallback": 0.0
+        },
+        "la_bonbonniere": {
+          "repeat": 0.0013802622498274672,
+          "exact": 0.0,
+          "intent": 0.003450655624568668,
+          "raw": 0.0,
+          "raw_fallback": 0.0
+        },
+        "osteria_nonnino": {
+          "repeat": 0.4883367839889579,
+          "exact": 0.6666666666666666,
+          "intent": 0.22084195997239475,
+          "raw": 0.0,
+          "raw_fallback": 0.0
+        }
+      }
+    },
+    "replication.group_dinner.4": {
+      "cohort": "replication",
+      "intent": "group_dinner",
+      "text": "Meatpacking restaurants with a long table for a family dinner",
+      "pastis_historical_positive": true,
+      "forecast": {
+        "pastis": {
+          "repeat": 0.24099378881987576,
+          "exact": 0.3333333333333333,
+          "intent": 0.10248447204968944,
+          "raw": 0.0,
+          "raw_fallback": 0.0
+        },
+        "chelsea_market": {
+          "repeat": 0.03450655624568668,
+          "exact": 0.0,
+          "intent": 0.0862663906142167,
+          "raw": 0.0,
+          "raw_fallback": 0.0
+        },
+        "estelles": {
+          "repeat": 0.11759834368530021,
+          "exact": 0.0,
+          "intent": 0.2939958592132505,
+          "raw": 1.0,
+          "raw_fallback": 1.0
+        },
+        "serafina_meatpacking": {
+          "repeat": 0.12629399585921325,
+          "exact": 0.0,
+          "intent": 0.31573498964803315,
+          "raw": 1.0,
+          "raw_fallback": 1.0
+        },
+        "sirrah": {
+          "repeat": 0.23036576949620427,
+          "exact": 0.3333333333333333,
+          "intent": 0.0759144237405107,
+          "raw": 0.0,
+          "raw_fallback": 0.0
+        },
+        "bonsignour": {
+          "repeat": 0.0008281573498964803,
+          "exact": 0.0,
+          "intent": 0.002070393374741201,
+          "raw": 0.0,
+          "raw_fallback": 0.0
+        },
+        "common_ground_bar": {
+          "repeat": 0.0017943409247757074,
+          "exact": 0.0,
+          "intent": 0.004485852311939268,
+          "raw": 0.0,
+          "raw_fallback": 0.0
+        },
+        "rh_rooftop_restaurant": {
+          "repeat": 0.020703933747412008,
+          "exact": 0.0,
+          "intent": 0.051759834368530024,
+          "raw": 0.0,
+          "raw_fallback": 0.0
+        },
+        "simo_pizza_meatpacking": {
+          "repeat": 0.001518288474810214,
+          "exact": 0.0,
+          "intent": 0.003795721187025535,
+          "raw": 0.0,
+          "raw_fallback": 0.0
+        },
+        "la_bonbonniere": {
+          "repeat": 0.0013802622498274672,
+          "exact": 0.0,
+          "intent": 0.003450655624568668,
+          "raw": 0.0,
+          "raw_fallback": 0.0
+        },
+        "osteria_nonnino": {
+          "repeat": 0.29799861973775016,
+          "exact": 0.3333333333333333,
+          "intent": 0.24499654934437542,
+          "raw": 0.0,
+          "raw_fallback": 0.0
+        }
+      }
+    },
+    "replication.group_dinner.2": {
+      "cohort": "replication",
+      "intent": "group_dinner",
+      "text": "Meatpacking dinner spots that can seat ten coworkers together",
+      "pastis_historical_positive": false,
+      "forecast": {
+        "pastis": {
+          "repeat": 0.050655624568668046,
+          "exact": 0.0,
+          "intent": 0.1266390614216701,
+          "raw": 0.0,
+          "raw_fallback": 0.0
+        },
+        "chelsea_market": {
+          "repeat": 0.03450655624568668,
+          "exact": 0.0,
+          "intent": 0.0862663906142167,
+          "raw": 0.0,
+          "raw_fallback": 0.0
+        },
+        "estelles": {
+          "repeat": 0.11759834368530021,
+          "exact": 0.0,
+          "intent": 0.2939958592132505,
+          "raw": 0.0,
+          "raw_fallback": 0.0
+        },
+        "serafina_meatpacking": {
+          "repeat": 0.5069703243616287,
+          "exact": 0.6666666666666666,
+          "intent": 0.26742581090407175,
+          "raw": 1.0,
+          "raw_fallback": 1.0
+        },
+        "sirrah": {
+          "repeat": 0.04002760524499655,
+          "exact": 0.0,
+          "intent": 0.10006901311249138,
+          "raw": 0.0,
+          "raw_fallback": 0.0
+        },
+        "bonsignour": {
+          "repeat": 0.0008281573498964803,
+          "exact": 0.0,
+          "intent": 0.002070393374741201,
+          "raw": 0.0,
+          "raw_fallback": 0.0
+        },
+        "common_ground_bar": {
+          "repeat": 0.0017943409247757074,
+          "exact": 0.0,
+          "intent": 0.004485852311939268,
+          "raw": 0.0,
+          "raw_fallback": 0.0
+        },
+        "rh_rooftop_restaurant": {
+          "repeat": 0.020703933747412008,
+          "exact": 0.0,
+          "intent": 0.051759834368530024,
+          "raw": 0.6666666666666666,
+          "raw_fallback": 0.6666666666666666
+        },
+        "simo_pizza_meatpacking": {
+          "repeat": 0.001518288474810214,
+          "exact": 0.0,
+          "intent": 0.003795721187025535,
+          "raw": 0.0,
+          "raw_fallback": 0.0
+        },
+        "la_bonbonniere": {
+          "repeat": 0.0013802622498274672,
+          "exact": 0.0,
+          "intent": 0.003450655624568668,
+          "raw": 0.0,
+          "raw_fallback": 0.0
+        },
+        "osteria_nonnino": {
+          "repeat": 0.10766045548654245,
+          "exact": 0.0,
+          "intent": 0.2691511387163561,
+          "raw": 0.0,
+          "raw_fallback": 0.0
+        }
+      }
+    },
+    "validation1.date_night.1": {
+      "cohort": "fresh-validation",
+      "intent": "date_night",
+      "text": "walk-in dinner for two near Gansevoort Street",
+      "pastis_historical_positive": true,
+      "forecast": {
+        "pastis": {
+          "repeat": 0.6978605935127674,
+          "exact": 1.0,
+          "intent": 0.24465148378191856,
+          "raw": 1.0,
+          "raw_fallback": 1.0
+        },
+        "chelsea_market": {
+          "repeat": 0.005935127674258109,
+          "exact": 0.0,
+          "intent": 0.014837819185645272,
+          "raw": 0.0,
+          "raw_fallback": 0.0
+        },
+        "estelles": {
+          "repeat": 0.46970324361628707,
+          "exact": 0.6666666666666666,
+          "intent": 0.17425810904071773,
+          "raw": 1.0,
+          "raw_fallback": 1.0
+        },
+        "serafina_meatpacking": {
+          "repeat": 0.22139406487232574,
+          "exact": 0.3333333333333333,
+          "intent": 0.05348516218081435,
+          "raw": 1.0,
+          "raw_fallback": 1.0
+        },
+        "sirrah": {
+          "repeat": 0.09717046238785369,
+          "exact": 0.0,
+          "intent": 0.24292615596963424,
+          "raw": 0.0,
+          "raw_fallback": 0.0
+        },
+        "bonsignour": {
+          "repeat": 0.0008281573498964803,
+          "exact": 0.0,
+          "intent": 0.002070393374741201,
+          "raw": 0.0,
+          "raw_fallback": 0.0
+        },
+        "common_ground_bar": {
+          "repeat": 0.0017943409247757074,
+          "exact": 0.0,
+          "intent": 0.004485852311939268,
+          "raw": 0.0,
+          "raw_fallback": 0.0
+        },
+        "rh_rooftop_restaurant": {
+          "repeat": 0.0968944099378882,
+          "exact": 0.0,
+          "intent": 0.2422360248447205,
+          "raw": 0.0,
+          "raw_fallback": 0.0
+        },
+        "simo_pizza_meatpacking": {
+          "repeat": 0.20138026224982747,
+          "exact": 0.3333333333333333,
+          "intent": 0.003450655624568668,
+          "raw": 0.0,
+          "raw_fallback": 0.0
+        },
+        "la_bonbonniere": {
+          "repeat": 0.0013802622498274672,
+          "exact": 0.0,
+          "intent": 0.003450655624568668,
+          "raw": 0.0,
+          "raw_fallback": 0.0
+        },
+        "osteria_nonnino": {
+          "repeat": 0.09813664596273292,
+          "exact": 0.0,
+          "intent": 0.2453416149068323,
+          "raw": 0.0,
+          "raw_fallback": 0.0
+        }
+      }
+    },
+    "validation1.date_night.5": {
+      "cohort": "fresh-validation",
+      "intent": "date_night",
+      "text": "Sunday night dinner for two in Meatpacking NYC",
+      "pastis_historical_positive": false,
+      "forecast": {
+        "pastis": {
+          "repeat": 0.12684610075914424,
+          "exact": 0.0,
+          "intent": 0.3171152518978606,
+          "raw": 0.0,
+          "raw_fallback": 0.0
+        },
+        "chelsea_market": {
+          "repeat": 0.005935127674258109,
+          "exact": 0.0,
+          "intent": 0.014837819185645272,
+          "raw": 0.0,
+          "raw_fallback": 0.0
+        },
+        "estelles": {
+          "repeat": 0.6600414078674949,
+          "exact": 1.0,
+          "intent": 0.15010351966873706,
+          "raw": 0.0,
+          "raw_fallback": 0.0
+        },
+        "serafina_meatpacking": {
+          "repeat": 0.031055900621118012,
+          "exact": 0.0,
+          "intent": 0.07763975155279502,
+          "raw": 0.3333333333333333,
+          "raw_fallback": 0.3333333333333333
+        },
+        "sirrah": {
+          "repeat": 0.6681849551414769,
+          "exact": 1.0,
+          "intent": 0.1704623878536922,
+          "raw": 0.0,
+          "raw_fallback": 0.0
+        },
+        "bonsignour": {
+          "repeat": 0.0008281573498964803,
+          "exact": 0.0,
+          "intent": 0.002070393374741201,
+          "raw": 0.0,
+          "raw_fallback": 0.0
+        },
+        "common_ground_bar": {
+          "repeat": 0.0017943409247757074,
+          "exact": 0.0,
+          "intent": 0.004485852311939268,
+          "raw": 0.0,
+          "raw_fallback": 0.0
+        },
+        "rh_rooftop_restaurant": {
+          "repeat": 0.4775707384403037,
+          "exact": 0.6666666666666666,
+          "intent": 0.19392684610075914,
+          "raw": 1.0,
+          "raw_fallback": 1.0
+        },
+        "simo_pizza_meatpacking": {
+          "repeat": 0.011042097998619738,
+          "exact": 0.0,
+          "intent": 0.027605244996549344,
+          "raw": 0.0,
+          "raw_fallback": 0.0
+        },
+        "la_bonbonniere": {
+          "repeat": 0.0013802622498274672,
+          "exact": 0.0,
+          "intent": 0.003450655624568668,
+          "raw": 0.0,
+          "raw_fallback": 0.0
+        },
+        "osteria_nonnino": {
+          "repeat": 0.47881297446514837,
+          "exact": 0.6666666666666666,
+          "intent": 0.19703243616287094,
+          "raw": 0.0,
+          "raw_fallback": 0.0
+        }
+      }
+    },
+    "validation1.date_night.4": {
+      "cohort": "fresh-validation",
+      "intent": "date_night",
+      "text": "Meatpacking restaurants with bar seats for a date",
+      "pastis_historical_positive": true,
+      "forecast": {
+        "pastis": {
+          "repeat": 0.31718426501035196,
+          "exact": 0.3333333333333333,
+          "intent": 0.29296066252587993,
+          "raw": 0.0,
+          "raw_fallback": 0.0
+        },
+        "chelsea_market": {
+          "repeat": 0.005935127674258109,
+          "exact": 0.0,
+          "intent": 0.014837819185645272,
+          "raw": 0.0,
+          "raw_fallback": 0.0
+        },
+        "estelles": {
+          "repeat": 0.08902691511387163,
+          "exact": 0.0,
+          "intent": 0.2225672877846791,
+          "raw": 0.0,
+          "raw_fallback": 0.0
+        },
+        "serafina_meatpacking": {
+          "repeat": 0.22139406487232574,
+          "exact": 0.3333333333333333,
+          "intent": 0.05348516218081435,
+          "raw": 0.0,
+          "raw_fallback": 0.0
+        },
+        "sirrah": {
+          "repeat": 0.09717046238785369,
+          "exact": 0.0,
+          "intent": 0.24292615596963424,
+          "raw": 0.0,
+          "raw_fallback": 0.0
+        },
+        "bonsignour": {
+          "repeat": 0.0008281573498964803,
+          "exact": 0.0,
+          "intent": 0.002070393374741201,
+          "raw": 0.0,
+          "raw_fallback": 0.0
+        },
+        "common_ground_bar": {
+          "repeat": 0.0017943409247757074,
+          "exact": 0.0,
+          "intent": 0.004485852311939268,
+          "raw": 0.0,
+          "raw_fallback": 0.0
+        },
+        "rh_rooftop_restaurant": {
+          "repeat": 0.0968944099378882,
+          "exact": 0.0,
+          "intent": 0.2422360248447205,
+          "raw": 0.0,
+          "raw_fallback": 0.0
+        },
+        "simo_pizza_meatpacking": {
+          "repeat": 0.011042097998619738,
+          "exact": 0.0,
+          "intent": 0.027605244996549344,
+          "raw": 0.0,
+          "raw_fallback": 0.0
+        },
+        "la_bonbonniere": {
+          "repeat": 0.0013802622498274672,
+          "exact": 0.0,
+          "intent": 0.003450655624568668,
+          "raw": 0.0,
+          "raw_fallback": 0.0
+        },
+        "osteria_nonnino": {
+          "repeat": 0.09813664596273292,
+          "exact": 0.0,
+          "intent": 0.2453416149068323,
+          "raw": 0.0,
+          "raw_fallback": 0.0
+        }
+      }
+    },
+    "validation1.date_night.2": {
+      "cohort": "fresh-validation",
+      "intent": "date_night",
+      "text": "romantic restaurants with a patio in the Meatpacking District",
+      "pastis_historical_positive": false,
+      "forecast": {
+        "pastis": {
+          "repeat": 0.12684610075914424,
+          "exact": 0.0,
+          "intent": 0.3171152518978606,
+          "raw": 0.0,
+          "raw_fallback": 0.0
+        },
+        "chelsea_market": {
+          "repeat": 0.005935127674258109,
+          "exact": 0.0,
+          "intent": 0.014837819185645272,
+          "raw": 0.0,
+          "raw_fallback": 0.0
+        },
+        "estelles": {
+          "repeat": 0.27936507936507937,
+          "exact": 0.3333333333333333,
+          "intent": 0.1984126984126984,
+          "raw": 0.0,
+          "raw_fallback": 0.0
+        },
+        "serafina_meatpacking": {
+          "repeat": 0.031055900621118012,
+          "exact": 0.0,
+          "intent": 0.07763975155279502,
+          "raw": 0.0,
+          "raw_fallback": 0.0
+        },
+        "sirrah": {
+          "repeat": 0.09717046238785369,
+          "exact": 0.0,
+          "intent": 0.24292615596963424,
+          "raw": 0.0,
+          "raw_fallback": 0.0
+        },
+        "bonsignour": {
+          "repeat": 0.0008281573498964803,
+          "exact": 0.0,
+          "intent": 0.002070393374741201,
+          "raw": 0.0,
+          "raw_fallback": 0.0
+        },
+        "common_ground_bar": {
+          "repeat": 0.0017943409247757074,
+          "exact": 0.0,
+          "intent": 0.004485852311939268,
+          "raw": 0.0,
+          "raw_fallback": 0.0
+        },
+        "rh_rooftop_restaurant": {
+          "repeat": 0.4775707384403037,
+          "exact": 0.6666666666666666,
+          "intent": 0.19392684610075914,
+          "raw": 0.0,
+          "raw_fallback": 0.0
+        },
+        "simo_pizza_meatpacking": {
+          "repeat": 0.011042097998619738,
+          "exact": 0.0,
+          "intent": 0.027605244996549344,
+          "raw": 0.0,
+          "raw_fallback": 0.0
+        },
+        "la_bonbonniere": {
+          "repeat": 0.0013802622498274672,
+          "exact": 0.0,
+          "intent": 0.003450655624568668,
+          "raw": 0.0,
+          "raw_fallback": 0.0
+        },
+        "osteria_nonnino": {
+          "repeat": 0.09813664596273292,
+          "exact": 0.0,
+          "intent": 0.2453416149068323,
+          "raw": 0.0,
+          "raw_fallback": 0.0
+        }
+      }
+    },
+    "validation1.date_night.6": {
+      "cohort": "fresh-validation",
+      "intent": "date_night",
+      "text": "places for a dinner date before a show at Little Island",
+      "pastis_historical_positive": true,
+      "forecast": {
+        "pastis": {
+          "repeat": 0.31718426501035196,
+          "exact": 0.3333333333333333,
+          "intent": 0.29296066252587993,
+          "raw": 0.0,
+          "raw_fallback": 0.0
+        },
+        "chelsea_market": {
+          "repeat": 0.005935127674258109,
+          "exact": 0.0,
+          "intent": 0.014837819185645272,
+          "raw": 0.0,
+          "raw_fallback": 0.0
+        },
+        "estelles": {
+          "repeat": 0.08902691511387163,
+          "exact": 0.0,
+          "intent": 0.2225672877846791,
+          "raw": 1.0,
+          "raw_fallback": 1.0
+        },
+        "serafina_meatpacking": {
+          "repeat": 0.031055900621118012,
+          "exact": 0.0,
+          "intent": 0.07763975155279502,
+          "raw": 0.0,
+          "raw_fallback": 0.0
+        },
+        "sirrah": {
+          "repeat": 0.47784679089026916,
+          "exact": 0.6666666666666666,
+          "intent": 0.19461697722567287,
+          "raw": 0.0,
+          "raw_fallback": 0.0
+        },
+        "bonsignour": {
+          "repeat": 0.0008281573498964803,
+          "exact": 0.0,
+          "intent": 0.002070393374741201,
+          "raw": 0.0,
+          "raw_fallback": 0.0
+        },
+        "common_ground_bar": {
+          "repeat": 0.0017943409247757074,
+          "exact": 0.0,
+          "intent": 0.004485852311939268,
+          "raw": 0.0,
+          "raw_fallback": 0.0
+        },
+        "rh_rooftop_restaurant": {
+          "repeat": 0.0968944099378882,
+          "exact": 0.0,
+          "intent": 0.2422360248447205,
+          "raw": 0.0,
+          "raw_fallback": 0.0
+        },
+        "simo_pizza_meatpacking": {
+          "repeat": 0.011042097998619738,
+          "exact": 0.0,
+          "intent": 0.027605244996549344,
+          "raw": 0.0,
+          "raw_fallback": 0.0
+        },
+        "la_bonbonniere": {
+          "repeat": 0.0013802622498274672,
+          "exact": 0.0,
+          "intent": 0.003450655624568668,
+          "raw": 0.0,
+          "raw_fallback": 0.0
+        },
+        "osteria_nonnino": {
+          "repeat": 0.28847481021394067,
+          "exact": 0.3333333333333333,
+          "intent": 0.22118702553485162,
+          "raw": 1.0,
+          "raw_fallback": 1.0
+        }
+      }
+    },
+    "replication.date_night.5": {
+      "cohort": "replication",
+      "intent": "date_night",
+      "text": "where to have a relaxed Saturday dinner for two near the Whitney",
+      "pastis_historical_positive": false,
+      "forecast": {
+        "pastis": {
+          "repeat": 0.12684610075914424,
+          "exact": 0.0,
+          "intent": 0.3171152518978606,
+          "raw": 0.0,
+          "raw_fallback": 0.0
+        },
+        "chelsea_market": {
+          "repeat": 0.005935127674258109,
+          "exact": 0.0,
+          "intent": 0.014837819185645272,
+          "raw": 0.0,
+          "raw_fallback": 0.0
+        },
+        "estelles": {
+          "repeat": 0.08902691511387163,
+          "exact": 0.0,
+          "intent": 0.2225672877846791,
+          "raw": 0.0,
+          "raw_fallback": 0.0
+        },
+        "serafina_meatpacking": {
+          "repeat": 0.031055900621118012,
+          "exact": 0.0,
+          "intent": 0.07763975155279502,
+          "raw": 0.0,
+          "raw_fallback": 0.0
+        },
+        "sirrah": {
+          "repeat": 0.09717046238785369,
+          "exact": 0.0,
+          "intent": 0.24292615596963424,
+          "raw": 0.0,
+          "raw_fallback": 0.0
+        },
+        "bonsignour": {
+          "repeat": 0.0008281573498964803,
+          "exact": 0.0,
+          "intent": 0.002070393374741201,
+          "raw": 0.0,
+          "raw_fallback": 0.0
+        },
+        "common_ground_bar": {
+          "repeat": 0.0017943409247757074,
+          "exact": 0.0,
+          "intent": 0.004485852311939268,
+          "raw": 0.0,
+          "raw_fallback": 0.0
+        },
+        "rh_rooftop_restaurant": {
+          "repeat": 0.0968944099378882,
+          "exact": 0.0,
+          "intent": 0.2422360248447205,
+          "raw": 0.0,
+          "raw_fallback": 0.0
+        },
+        "simo_pizza_meatpacking": {
+          "repeat": 0.011042097998619738,
+          "exact": 0.0,
+          "intent": 0.027605244996549344,
+          "raw": 0.0,
+          "raw_fallback": 0.0
+        },
+        "la_bonbonniere": {
+          "repeat": 0.0013802622498274672,
+          "exact": 0.0,
+          "intent": 0.003450655624568668,
+          "raw": 0.0,
+          "raw_fallback": 0.0
+        },
+        "osteria_nonnino": {
+          "repeat": 0.6691511387163561,
+          "exact": 1.0,
+          "intent": 0.17287784679089027,
+          "raw": 0.3333333333333333,
+          "raw_fallback": 0.3333333333333333
+        }
+      }
+    },
+    "validation1.drinks.1": {
+      "cohort": "fresh-validation",
+      "intent": "drinks",
+      "text": "where to get a martini in the Meatpacking District",
+      "pastis_historical_positive": true,
+      "forecast": {
+        "pastis": {
+          "repeat": 0.22194616977225673,
+          "exact": 0.3333333333333333,
+          "intent": 0.054865424430641824,
+          "raw": 0.0,
+          "raw_fallback": 0.0
+        },
+        "chelsea_market": {
+          "repeat": 0.2153209109730849,
+          "exact": 0.3333333333333333,
+          "intent": 0.038302277432712216,
+          "raw": 0.0,
+          "raw_fallback": 0.0
+        },
+        "estelles": {
+          "repeat": 0.02236024844720497,
+          "exact": 0.0,
+          "intent": 0.055900621118012424,
+          "raw": 0.0,
+          "raw_fallback": 0.0
+        },
+        "serafina_meatpacking": {
+          "repeat": 0.012008281573498964,
+          "exact": 0.0,
+          "intent": 0.030020703933747412,
+          "raw": 0.0,
+          "raw_fallback": 0.0
+        },
+        "sirrah": {
+          "repeat": 0.001932367149758454,
+          "exact": 0.0,
+          "intent": 0.004830917874396135,
+          "raw": 0.0,
+          "raw_fallback": 0.0
+        },
+        "bonsignour": {
+          "repeat": 0.0008281573498964803,
+          "exact": 0.0,
+          "intent": 0.002070393374741201,
+          "raw": 0.0,
+          "raw_fallback": 0.0
+        },
+        "common_ground_bar": {
+          "repeat": 0.3159420289855073,
+          "exact": 0.3333333333333333,
+          "intent": 0.2898550724637681,
+          "raw": 0.0,
+          "raw_fallback": 0.0
+        },
+        "rh_rooftop_restaurant": {
+          "repeat": 0.0016563146997929607,
+          "exact": 0.0,
+          "intent": 0.004140786749482402,
+          "raw": 0.0,
+          "raw_fallback": 0.0
+        },
+        "simo_pizza_meatpacking": {
+          "repeat": 0.001518288474810214,
+          "exact": 0.0,
+          "intent": 0.003795721187025535,
+          "raw": 0.0,
+          "raw_fallback": 0.0
+        },
+        "la_bonbonniere": {
+          "repeat": 0.0013802622498274672,
+          "exact": 0.0,
+          "intent": 0.003450655624568668,
+          "raw": 0.0,
+          "raw_fallback": 0.0
+        },
+        "osteria_nonnino": {
+          "repeat": 0.002898550724637681,
+          "exact": 0.0,
+          "intent": 0.007246376811594203,
+          "raw": 0.0,
+          "raw_fallback": 0.0
+        }
+      }
+    },
+    "validation1.drinks.6": {
+      "cohort": "fresh-validation",
+      "intent": "drinks",
+      "text": "Meatpacking bars for a drink after midnight",
+      "pastis_historical_positive": false,
+      "forecast": {
+        "pastis": {
+          "repeat": 0.031608005521049,
+          "exact": 0.0,
+          "intent": 0.0790200138026225,
+          "raw": 0.0,
+          "raw_fallback": 0.0
+        },
+        "chelsea_market": {
+          "repeat": 0.024982746721877155,
+          "exact": 0.0,
+          "intent": 0.06245686680469289,
+          "raw": 0.0,
+          "raw_fallback": 0.0
+        },
+        "estelles": {
+          "repeat": 0.02236024844720497,
+          "exact": 0.0,
+          "intent": 0.055900621118012424,
+          "raw": 0.0,
+          "raw_fallback": 0.0
+        },
+        "serafina_meatpacking": {
+          "repeat": 0.012008281573498964,
+          "exact": 0.0,
+          "intent": 0.030020703933747412,
+          "raw": 0.0,
+          "raw_fallback": 0.0
+        },
+        "sirrah": {
+          "repeat": 0.001932367149758454,
+          "exact": 0.0,
+          "intent": 0.004830917874396135,
+          "raw": 0.3333333333333333,
+          "raw_fallback": 0.3333333333333333
+        },
+        "bonsignour": {
+          "repeat": 0.0008281573498964803,
+          "exact": 0.0,
+          "intent": 0.002070393374741201,
+          "raw": 0.0,
+          "raw_fallback": 0.0
+        },
+        "common_ground_bar": {
+          "repeat": 0.506280193236715,
+          "exact": 0.6666666666666666,
+          "intent": 0.26570048309178745,
+          "raw": 0.0,
+          "raw_fallback": 0.0
+        },
+        "rh_rooftop_restaurant": {
+          "repeat": 0.0016563146997929607,
+          "exact": 0.0,
+          "intent": 0.004140786749482402,
+          "raw": 0.0,
+          "raw_fallback": 0.0
+        },
+        "simo_pizza_meatpacking": {
+          "repeat": 0.001518288474810214,
+          "exact": 0.0,
+          "intent": 0.003795721187025535,
+          "raw": 0.0,
+          "raw_fallback": 0.0
+        },
+        "la_bonbonniere": {
+          "repeat": 0.0013802622498274672,
+          "exact": 0.0,
+          "intent": 0.003450655624568668,
+          "raw": 0.0,
+          "raw_fallback": 0.0
+        },
+        "osteria_nonnino": {
+          "repeat": 0.002898550724637681,
+          "exact": 0.0,
+          "intent": 0.007246376811594203,
+          "raw": 0.0,
+          "raw_fallback": 0.0
+        }
+      }
+    },
+    "validation1.drinks.2": {
+      "cohort": "fresh-validation",
+      "intent": "drinks",
+      "text": "wine bars near Washington Street and Gansevoort",
+      "pastis_historical_positive": true,
+      "forecast": {
+        "pastis": {
+          "repeat": 0.4122843340234645,
+          "exact": 0.6666666666666666,
+          "intent": 0.030710835058661144,
+          "raw": 0.0,
+          "raw_fallback": 0.0
+        },
+        "chelsea_market": {
+          "repeat": 0.024982746721877155,
+          "exact": 0.0,
+          "intent": 0.06245686680469289,
+          "raw": 0.0,
+          "raw_fallback": 0.0
+        },
+        "estelles": {
+          "repeat": 0.02236024844720497,
+          "exact": 0.0,
+          "intent": 0.055900621118012424,
+          "raw": 0.0,
+          "raw_fallback": 0.0
+        },
+        "serafina_meatpacking": {
+          "repeat": 0.012008281573498964,
+          "exact": 0.0,
+          "intent": 0.030020703933747412,
+          "raw": 0.0,
+          "raw_fallback": 0.0
+        },
+        "sirrah": {
+          "repeat": 0.001932367149758454,
+          "exact": 0.0,
+          "intent": 0.004830917874396135,
+          "raw": 0.0,
+          "raw_fallback": 0.0
+        },
+        "bonsignour": {
+          "repeat": 0.0008281573498964803,
+          "exact": 0.0,
+          "intent": 0.002070393374741201,
+          "raw": 0.0,
+          "raw_fallback": 0.0
+        },
+        "common_ground_bar": {
+          "repeat": 0.3159420289855073,
+          "exact": 0.3333333333333333,
+          "intent": 0.2898550724637681,
+          "raw": 0.0,
+          "raw_fallback": 0.0
+        },
+        "rh_rooftop_restaurant": {
+          "repeat": 0.0016563146997929607,
+          "exact": 0.0,
+          "intent": 0.004140786749482402,
+          "raw": 0.0,
+          "raw_fallback": 0.0
+        },
+        "simo_pizza_meatpacking": {
+          "repeat": 0.001518288474810214,
+          "exact": 0.0,
+          "intent": 0.003795721187025535,
+          "raw": 0.0,
+          "raw_fallback": 0.0
+        },
+        "la_bonbonniere": {
+          "repeat": 0.0013802622498274672,
+          "exact": 0.0,
+          "intent": 0.003450655624568668,
+          "raw": 0.0,
+          "raw_fallback": 0.0
+        },
+        "osteria_nonnino": {
+          "repeat": 0.002898550724637681,
+          "exact": 0.0,
+          "intent": 0.007246376811594203,
+          "raw": 0.0,
+          "raw_fallback": 0.0
+        }
+      }
+    },
+    "validation1.drinks.3": {
+      "cohort": "fresh-validation",
+      "intent": "drinks",
+      "text": "bars in Meatpacking that have mocktails",
+      "pastis_historical_positive": false,
+      "forecast": {
+        "pastis": {
+          "repeat": 0.031608005521049,
+          "exact": 0.0,
+          "intent": 0.0790200138026225,
+          "raw": null,
+          "raw_fallback": 0.0790200138026225
+        },
+        "chelsea_market": {
+          "repeat": 0.024982746721877155,
+          "exact": 0.0,
+          "intent": 0.06245686680469289,
+          "raw": null,
+          "raw_fallback": 0.06245686680469289
+        },
+        "estelles": {
+          "repeat": 0.02236024844720497,
+          "exact": 0.0,
+          "intent": 0.055900621118012424,
+          "raw": null,
+          "raw_fallback": 0.055900621118012424
+        },
+        "serafina_meatpacking": {
+          "repeat": 0.012008281573498964,
+          "exact": 0.0,
+          "intent": 0.030020703933747412,
+          "raw": null,
+          "raw_fallback": 0.030020703933747412
+        },
+        "sirrah": {
+          "repeat": 0.001932367149758454,
+          "exact": 0.0,
+          "intent": 0.004830917874396135,
+          "raw": null,
+          "raw_fallback": 0.004830917874396135
+        },
+        "bonsignour": {
+          "repeat": 0.0008281573498964803,
+          "exact": 0.0,
+          "intent": 0.002070393374741201,
+          "raw": null,
+          "raw_fallback": 0.002070393374741201
+        },
+        "common_ground_bar": {
+          "repeat": 0.12560386473429952,
+          "exact": 0.0,
+          "intent": 0.3140096618357488,
+          "raw": null,
+          "raw_fallback": 0.3140096618357488
+        },
+        "rh_rooftop_restaurant": {
+          "repeat": 0.0016563146997929607,
+          "exact": 0.0,
+          "intent": 0.004140786749482402,
+          "raw": null,
+          "raw_fallback": 0.004140786749482402
+        },
+        "simo_pizza_meatpacking": {
+          "repeat": 0.001518288474810214,
+          "exact": 0.0,
+          "intent": 0.003795721187025535,
+          "raw": null,
+          "raw_fallback": 0.003795721187025535
+        },
+        "la_bonbonniere": {
+          "repeat": 0.0013802622498274672,
+          "exact": 0.0,
+          "intent": 0.003450655624568668,
+          "raw": null,
+          "raw_fallback": 0.003450655624568668
+        },
+        "osteria_nonnino": {
+          "repeat": 0.002898550724637681,
+          "exact": 0.0,
+          "intent": 0.007246376811594203,
+          "raw": null,
+          "raw_fallback": 0.007246376811594203
+        }
+      }
+    },
+    "validation1.quick_lunch.3": {
+      "cohort": "fresh-validation",
+      "intent": "quick_lunch",
+      "text": "where to pick up lunch before walking the High Line from Gansevoort",
+      "pastis_historical_positive": true,
+      "forecast": {
+        "pastis": {
+          "repeat": 0.2028985507246377,
+          "exact": 0.3333333333333333,
+          "intent": 0.007246376811594203,
+          "raw": 0.0,
+          "raw_fallback": 0.0
+        },
+        "chelsea_market": {
+          "repeat": 0.3581780538302277,
+          "exact": 0.3333333333333333,
+          "intent": 0.39544513457556935,
+          "raw": 0.3333333333333333,
+          "raw_fallback": 0.3333333333333333
+        },
+        "estelles": {
+          "repeat": 0.012836438923395446,
+          "exact": 0.0,
+          "intent": 0.032091097308488616,
+          "raw": 0.0,
+          "raw_fallback": 0.0
+        },
+        "serafina_meatpacking": {
+          "repeat": 0.2023464458247067,
+          "exact": 0.3333333333333333,
+          "intent": 0.005866114561766736,
+          "raw": 0.0,
+          "raw_fallback": 0.0
+        },
+        "sirrah": {
+          "repeat": 0.001932367149758454,
+          "exact": 0.0,
+          "intent": 0.004830917874396135,
+          "raw": 0.0,
+          "raw_fallback": 0.0
+        },
+        "bonsignour": {
+          "repeat": 0.029399585921325053,
+          "exact": 0.0,
+          "intent": 0.07349896480331262,
+          "raw": 0.0,
+          "raw_fallback": 0.0
+        },
+        "common_ground_bar": {
+          "repeat": 0.0017943409247757074,
+          "exact": 0.0,
+          "intent": 0.004485852311939268,
+          "raw": 0.0,
+          "raw_fallback": 0.0
+        },
+        "rh_rooftop_restaurant": {
+          "repeat": 0.0016563146997929607,
+          "exact": 0.0,
+          "intent": 0.004140786749482402,
+          "raw": 0.0,
+          "raw_fallback": 0.0
+        },
+        "simo_pizza_meatpacking": {
+          "repeat": 0.6106280193236715,
+          "exact": 1.0,
+          "intent": 0.026570048309178744,
+          "raw": 0.0,
+          "raw_fallback": 0.0
+        },
+        "la_bonbonniere": {
+          "repeat": 0.020427881297446514,
+          "exact": 0.0,
+          "intent": 0.05106970324361629,
+          "raw": 0.0,
+          "raw_fallback": 0.0
+        },
+        "osteria_nonnino": {
+          "repeat": 0.002898550724637681,
+          "exact": 0.0,
+          "intent": 0.007246376811594203,
+          "raw": 0.0,
+          "raw_fallback": 0.0
+        }
+      }
+    },
+    "validation1.quick_lunch.4": {
+      "cohort": "fresh-validation",
+      "intent": "quick_lunch",
+      "text": "lunch near Little Island with counter service",
+      "pastis_historical_positive": false,
+      "forecast": {
+        "pastis": {
+          "repeat": 0.012560386473429951,
+          "exact": 0.0,
+          "intent": 0.03140096618357488,
+          "raw": 0.0,
+          "raw_fallback": 0.0
+        },
+        "chelsea_market": {
+          "repeat": 0.5485162180814355,
+          "exact": 0.6666666666666666,
+          "intent": 0.3712905452035887,
+          "raw": 0.0,
+          "raw_fallback": 0.0
+        },
+        "estelles": {
+          "repeat": 0.012836438923395446,
+          "exact": 0.0,
+          "intent": 0.032091097308488616,
+          "raw": 0.0,
+          "raw_fallback": 0.0
+        },
+        "serafina_meatpacking": {
+          "repeat": 0.012008281573498964,
+          "exact": 0.0,
+          "intent": 0.030020703933747412,
+          "raw": 0.0,
+          "raw_fallback": 0.0
+        },
+        "sirrah": {
+          "repeat": 0.001932367149758454,
+          "exact": 0.0,
+          "intent": 0.004830917874396135,
+          "raw": 0.0,
+          "raw_fallback": 0.0
+        },
+        "bonsignour": {
+          "repeat": 0.029399585921325053,
+          "exact": 0.0,
+          "intent": 0.07349896480331262,
+          "raw": 0.0,
+          "raw_fallback": 0.0
+        },
+        "common_ground_bar": {
+          "repeat": 0.0017943409247757074,
+          "exact": 0.0,
+          "intent": 0.004485852311939268,
+          "raw": 0.0,
+          "raw_fallback": 0.0
+        },
+        "rh_rooftop_restaurant": {
+          "repeat": 0.0016563146997929607,
+          "exact": 0.0,
+          "intent": 0.004140786749482402,
+          "raw": 0.0,
+          "raw_fallback": 0.0
+        },
+        "simo_pizza_meatpacking": {
+          "repeat": 0.03961352657004831,
+          "exact": 0.0,
+          "intent": 0.09903381642512077,
+          "raw": 0.0,
+          "raw_fallback": 0.0
+        },
+        "la_bonbonniere": {
+          "repeat": 0.020427881297446514,
+          "exact": 0.0,
+          "intent": 0.05106970324361629,
+          "raw": 0.0,
+          "raw_fallback": 0.0
+        },
+        "osteria_nonnino": {
+          "repeat": 0.002898550724637681,
+          "exact": 0.0,
+          "intent": 0.007246376811594203,
+          "raw": 0.0,
+          "raw_fallback": 0.0
+        }
+      }
+    }
+  }
+}
