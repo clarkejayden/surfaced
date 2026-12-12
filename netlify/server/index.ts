@@ -12,8 +12,8 @@
  *
  * Without engine keys, a run replays the sample dashboard with a paced feed,
  * flagged `sample: true`, so the stage demo never depends on a live call.
- * Runs live in memory, so stickySessions keeps a client on the instance that
- * holds its run.
+ * Runs live in memory. Upstream uses stickySessions to keep a client on the
+ * instance that holds its run; that is Pro-only, so this fork leaves it off.
  */
 import { getWebSockets, onShutdown, upgradeWebSocket, type Config, type WebSocket } from "@netlify/server";
 import { sampleDashboard } from "../../src/fixtures/sample-dashboard.js";
@@ -24,7 +24,8 @@ import type { ProgressEvent } from "../../src/shared/types.js";
 
 export const config: Config = {
   region: "cmh", // US region; the other option is "fra"
-  stickySessions: true,
+  // stickySessions needs Netlify Pro; this fork deploys on Free, so a run's
+  // WebSocket can miss its instance on a cold start (see the polling fallback).
   // Curated demo caches, so CACHE_ONLY=1 runs need no live calls on stage.
   includedFiles: ["../../cache/**"],
 };
