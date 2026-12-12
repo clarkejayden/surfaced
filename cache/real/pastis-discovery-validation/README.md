@@ -6,6 +6,15 @@ This experiment compares the existing #35 simulator retrieval with a geographica
 
 The supplement starts with actual place-card names returned on two ordinary searches per intent. It requires a qualifying ranked publisher snippet containing the name and a descriptor from the original question. It adds up to four distinct corroborated venues when at least two qualify. The original context stays in the same order in all three paired schedules. The experiment keeps the target and scoring registry outside supplemental selection and keeps Google AI Mode out of retrieval. Source recall measures whether available evidence names a venue. It does not verify a publisher's claim or a recommendation's factual accuracy.
 
+## Related decisions for 2A
+
+| Use case | Finding | What to use |
+| --- | --- | --- |
+| New customer question | Raw Haiku missed both questions where Google named Pastis. It produced a scorable answer on 56/90 runs. | Show measured Google results as the current baseline. Use the calibration report to display caught, missed and unscorable questions. [2A CLI](../../../docs/2a-simulator.md) |
+| Forecasting the same question again | A same-day repeat test with 78 new Google answers reduced eleven-venue Brier loss from .0932 for intent history and .0812 for the last exact rate to .0714 for a discounted combination. Pastis alone was inconclusive. | Use this as an experimental forecast for a previously audited question in the same place. [Repeat test](../pastis-repeat-forecast/README.md) |
+| Picking a new calibration rule | The learned history weight worsened panel Brier to .03711 versus .03241 for the fixed blend. Adding source evidence produced .03238, with a paired interval spanning zero improvement. | Keep the fixed blend as the comparison for future tests. [Learned weight](../pastis-forecast-weight/README.md) · [Source evidence](../pastis-evidence-forecast/README.md) |
+| Forecasting a website edit | The full-page retrieval arm changed five inputs and recovered no additional Pastis-positive questions. These experiments observed unchanged sites. | Show conditional simulator output and verify lift through a later live audit. [Passage experiment](../pastis-passage-discovery/README.md) |
+
 ## Results
 
 Google AI Mode produced 90/90 scorable answers and three distinct visible texts per question. Upstream cache behavior was unobservable. Google named Pastis in 2/90 answers across two questions. Each Haiku arm returned 56/90 scorable answers, 32 abstentions and two invalid recommendations. The shared prompt sample was 23/30 and the shared run-slot sample was 56/90. Fourteen questions had all three repeats scorable in all arms. The required coverage was 29 prompts and 86 runs per arm. Groups and drinks had the lowest model coverage at 8/18 and 7/18.
