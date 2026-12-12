@@ -39,7 +39,7 @@ for (const id of Object.keys(PLAN_INPUTS)) {
     });
     await mkdir(OUT, { recursive: true });
     await writeFile(`${OUT}${id}.json`, JSON.stringify(plan, null, 2));
-    console.log(`[plan] ${id}: wrote plans/${id}.json in ${Math.round((Date.now() - started) / 1000)}s (verdict: ${plan.verdict})`);
+    console.log(`[plan] ${id}: wrote plans/${id}.json in ${Math.round((Date.now() - started) / 1000)}s (${plan.verdict ? (plan.verdict.real ? "real lift" : `not proven: ${plan.verdict.reasons.join("; ")}`) : "no verdict"}${plan.heldout ? `, held-out lift ${plan.heldout.lift_points} pts` : ""})`);
   } catch (err) {
     console.error(`[plan] ${id}: failed, deploying without a plan:`, err instanceof Error ? err.message : err);
   }
