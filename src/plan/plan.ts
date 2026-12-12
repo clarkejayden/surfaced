@@ -19,10 +19,10 @@ import type { FixView } from "../pipeline/dashboard.js";
 import { createSimulator, withEditedSnapshot } from "../simulator/simulate.js";
 import type { AnswerRecord, Business, Prompt, SimulateFn, SnapshotSet } from "../shared/types.js";
 
-import pastisBusinesses from "../../cache/real/pastis-meatpacking/businesses.json" with { type: "json" };
-import pastisDraft from "../../cache/real/pastis-meatpacking/facts-draft.json" with { type: "json" };
-import pastisFrozen from "../../cache/real/pastis-meatpacking/frozen.json" with { type: "json" };
-import pastisPrompts from "../../cache/real/pastis-meatpacking/prompts.json" with { type: "json" };
+import pastisBusinesses from "./data/pastis/businesses.json" with { type: "json" };
+import pastisDraft from "./data/pastis/facts-draft.json" with { type: "json" };
+import pastisFrozen from "./data/pastis/frozen.json" with { type: "json" };
+import pastisPrompts from "./data/pastis/prompts.json" with { type: "json" };
 
 const CACHE = fileURLToPath(new URL("../../cache/", import.meta.url));
 
