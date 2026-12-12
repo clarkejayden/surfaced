@@ -1,4 +1,5 @@
 import type { EngineId } from "../shared/types.js";
+import { providerUrl } from "../util/providers.js";
 import { DEFAULT_OPENAI_MODEL, openAIModel } from "../shared/openai-model.js";
 
 export interface GeneratorRequest {
@@ -95,7 +96,8 @@ function openAIResponsesGenerator(model: string, instructionsText: string): Gene
       const timeout = "GPT simulator request timed out";
       let response: Response;
       try {
-        response = await fetch(openAIResponsesUrl, {
+        // The cache identity keeps the public URL; the request honours OPENAI_BASE_URL.
+        response = await fetch(providerUrl("openai", "/responses"), {
           method: "POST",
           redirect: "error",
           headers: { "Content-Type": "application/json", Authorization: `Bearer ${key}` },
@@ -210,7 +212,7 @@ function haikuGenerator(): Generator {
       const { pages, evidence } = indexHaikuSources(sources);
       let response: Response;
       try {
-        response = await fetch("https://api.anthropic.com/v1/messages", {
+        response = await fetch(providerUrl("anthropic", "/v1/messages"), {
           method: "POST",
           redirect: "error",
           headers: {
@@ -284,7 +286,7 @@ export function modelGenerator(engine: EngineId): Generator {
       const user = JSON.stringify({ query: prompt, sources });
       const url = gemini
         ? `https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(model)}:generateContent`
-        : "https://api.openai.com/v1/chat/completions";
+        : providerUrl("openai", "/chat/completions");
       const body = gemini ? {
         systemInstruction: { parts: [{ text: instructionsText }] },
         contents: [{ role: "user", parts: [{ text: user }] }],

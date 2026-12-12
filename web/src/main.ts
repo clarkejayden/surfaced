@@ -13,6 +13,8 @@ import type { AnswerView, Count, DashboardData, FixView, Insight } from "../../s
 import type { ProgressEvent } from "../../src/shared/types.js";
 import { followRun, getReport, getSample, simulateChange, startRun } from "./api.js";
 import { esc, renderMarkdown } from "./md.js";
+import { mountActivity } from "./activity-view.js";
+import { mountPlan } from "./plan-view.js";
 import { countTo, growBars, lift, progressTo, reveal, sheetIn, tactile, wordsIn } from "./motion.js";
 
 const app = document.getElementById("app")!;
@@ -268,51 +270,31 @@ function previewBody(d: DashboardData | null): string {
 }
 
 // ---------------------------------------------------------------------------
-// Checking: one sentence, one bar, one short status line.
+// Checking: a live agent feed (activity-view.ts). The owner watches each AI
+// answer arrive with who it named and which sites it cited, and the findings
+// add up beside it, so the two minutes show results instead of a spinner.
 
 async function runLive(business: string, website?: string, sample = false) {
   document.body.className = "site";
   app.innerHTML = `
   ${siteBar()}
-  <main class="checking">
-    <div class="ck-art">${ill("detailed-answer")}</div>
-    <h1>Checking ${esc(business)}</h1>
-    <p class="hero-sub">We're asking Google AI Mode and ChatGPT what guests near you ask. This takes about two minutes.</p>
-    <div class="pbar" role="progressbar" aria-valuemin="0" aria-valuemax="100"><i id="pbar"></i></div>
-    <p class="pstatus" id="pstatus">Starting…</p>
+  <main class="checking live">
+    <header class="ck-h">
+      <h1>Checking ${esc(business)}</h1>
+      <p class="hero-sub">We're asking Google AI Mode and ChatGPT what guests near you ask. Findings show up as they come in.</p>
+    </header>
+    <div class="ck-grid" id="ck"></div>
   </main>`;
-  const bar = document.getElementById("pbar")!;
-  const status = document.getElementById("pstatus")!;
-  let answers = 0;
-  let expected = 20;
-  const setPct = (p: number) => {
-    progressTo(bar, p);
-    bar.parentElement!.setAttribute("aria-valuenow", String(Math.round(p)));
-  };
-  setPct(4);
   wordsIn(document.querySelector(".checking h1"));
-  const onEvent = (e: ProgressEvent) => {
-    const d = (e.data ?? {}) as { named_target?: boolean; total?: number };
-    if (typeof d.total === "number" && d.total > 0) expected = d.total;
-    if (e.step === "audit" && d.named_target !== undefined) {
-      answers++;
-      setPct(10 + (answers / expected) * 85);
-      status.textContent = `Read ${answers} of about ${expected} AI answers`;
-    } else if (e.step === "done") {
-      setPct(100);
-      status.textContent = "Done";
-    } else if (e.step === "error") {
-      status.textContent = e.message;
-    } else if (answers === 0) {
-      status.textContent = e.step === "scrape" ? "Looking up your business" : "Asking AI";
-    }
-  };
+  const feed = mountActivity(document.getElementById("ck")!, business);
   try {
     const { run_id } = await startRun(business, { website, sample });
-    const data = await followRun(run_id, onEvent);
-    await new Promise((r) => setTimeout(r, 400));
+    const data = await followRun(run_id, feed.onEvent);
+    feed.finish(true);
+    await new Promise((r) => setTimeout(r, 1600));
     renderDashboard(data);
   } catch (err) {
+    feed.finish(false);
     renderStart(err instanceof Error ? err.message : String(err));
   }
 }
@@ -370,7 +352,7 @@ function renderDashboard(d: DashboardData) {
     <main class="home" id="top">
       <section class="hello">
         <h1>${greeting()}</h1>
-        <p class="hello-s">AI recommended <b>${esc(me)}</b> in <b class="num">${v.mention.count} of ${v.mention.of}</b> searches${top ? `. ${esc(top.name)} was recommended in <b class="num">${top.count}</b>` : ""}.</p>
+        <p class="hello-s" id="hello-s">AI recommended <b>${esc(me)}</b> in <b class="num">${v.mention.count} of ${v.mention.of}</b> searches${top ? `. ${esc(top.name)} was recommended in <b class="num">${top.count}</b>` : ""}.</p>
         <p class="hello-m">${esc(cap(d.area))} · ${when}</p>
 
         <div class="actions">
@@ -381,6 +363,9 @@ function renderDashboard(d: DashboardData) {
         </div>
       </section>
 
+      <div id="plan-slot"></div>
+
+      ${d.source === "sample" ? "" : `<header class="block-h stand-h"><div><h2>Where you stand</h2><p>What Google AI Mode and ChatGPT say today, before any change.</p></div></header>`}
       <section class="tiles" data-stagger=".tile">
         ${tile("answers", "Recommended", `<span class="num">${v.mention.count}</span>`, `of ${v.mention.of} AI answers`, "me")}
         ${tile("rank", "Most recommended nearby", top ? esc(top.name) : "–", top ? `in ${top.count} of ${top.of} answers` : "")}
@@ -448,6 +433,7 @@ function renderDashboard(d: DashboardData) {
 
   wireAnswers(d);
   wireFixes(d);
+  void mountPlan(d, icon);
   wireFacts();
   wireRail();
   growBars(".br-bar i");

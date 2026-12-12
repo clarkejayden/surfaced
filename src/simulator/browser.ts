@@ -32,38 +32,8 @@ export interface BrowserClient {
   connectOverCDP(endpoint: string, options: { headers: Record<string, string>; timeout: number }): Promise<any>;
 }
 
-const hostOk = (host: string, domain: string) => host === domain || host.endsWith(`.${domain}`);
-const googleHosts = ["google.com", "www.google.com", "maps.google.com"];
-
-export function isGoogleDirectionsUrl(url: URL): boolean {
-  return googleHosts.includes(url.hostname) && /^\/maps\/dir(?:\/|$)/.test(url.pathname);
-}
-
-/** Only listing pages we can read from the public web. Returns the allowed asset hosts, or undefined if unsupported. */
-export function browserScope(input: string, kind: SnapshotKind): { origin: string; hosts: string[] } | undefined {
-  let url: URL;
-  try { url = new URL(input); } catch { return undefined; }
-  if (url.protocol !== "https:" || url.username || url.password || url.port) return undefined;
-  const host = url.hostname.toLowerCase();
-  if (kind === "yelp" && hostOk(host, "yelp.com") && url.pathname.startsWith("/biz/")) {
-    return { origin: url.origin, hosts: ["yelp.com", "yelpcdn.com"] };
-  }
-  if (kind === "google_business_profile") {
-    const maps = googleHosts.includes(host) && (/^\/(maps|search)(\/|$)/.test(url.pathname) ||
-      (host === "maps.google.com" && url.pathname === "/"));
-    if (maps) return { origin: url.origin, hosts: ["google.com", "gstatic.com", "googleusercontent.com"] };
-  }
-  return undefined;
-}
-
-/** Recognize publisher listing URLs in audit/organic results for browser rendering. */
-export function listingKind(input: string): SnapshotKind | undefined {
-  if (browserScope(input, "yelp")) return "yelp";
-  if (browserScope(input, "google_business_profile")) {
-    const url = new URL(input);
-    if (url.pathname.startsWith("/maps/place/") || url.searchParams.has("cid")) return "google_business_profile";
-  }
-}
+import { browserScope, googleHosts, hostOk, isGoogleDirectionsUrl, listingKind } from "./listing-urls.js";
+export { browserScope, isGoogleDirectionsUrl, listingKind };
 
 const BLOCKED_PATH = /\/(login|signin|sign-in|signup|captcha|challenge|consent|sorry)\b/i;
 const BLOCKED_TEXT = /(verify you are (a )?human|unusual traffic|are you a robot|enable javascript and cookies|access denied|captcha|before you continue to google|sign in to continue|log in to continue)/i;
