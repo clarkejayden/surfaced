@@ -1,0 +1,739 @@
+{
+  "any_mention_prompts": {
+    "both": 0,
+    "google": 4,
+    "google_only": 4,
+    "simulator": 2,
+    "simulator_only": 2
+  },
+  "by_prompt": [
+    {
+      "brier": {
+        "always_absent": 0.0,
+        "excess": 1.0,
+        "google_loo": 0.0,
+        "simulator": 1.0
+      },
+      "gap_pp": 100.0,
+      "google_mention_runs": [],
+      "google_mentions": 0,
+      "google_rate": 0.0,
+      "google_scored": 3,
+      "id": "replication.date_night.1",
+      "intent": "date_night",
+      "query": "anniversary dinner in Meatpacking with a warm atmosphere",
+      "simulator_mentions": 2,
+      "simulator_rate": 1.0,
+      "simulator_scored": 2
+    },
+    {
+      "brier": {
+        "always_absent": 0.0,
+        "excess": 0.0,
+        "google_loo": 0.0,
+        "simulator": 0.0
+      },
+      "gap_pp": 0.0,
+      "google_mention_runs": [],
+      "google_mentions": 0,
+      "google_rate": 0.0,
+      "google_scored": 3,
+      "id": "replication.date_night.2",
+      "intent": "date_night",
+      "query": "first date dinner near the 14th Street entrance to the High Line",
+      "simulator_mentions": 0,
+      "simulator_rate": 0.0,
+      "simulator_scored": 3
+    },
+    {
+      "brier": {
+        "always_absent": 0.6666666666666666,
+        "excess": 0.16666666666666666,
+        "google_loo": 0.5,
+        "simulator": 0.6666666666666666
+      },
+      "gap_pp": -66.66666666666667,
+      "google_mention_runs": [
+        1,
+        2
+      ],
+      "google_mentions": 2,
+      "google_rate": 0.6666666666666666,
+      "google_scored": 3,
+      "id": "replication.date_night.3",
+      "intent": "date_night",
+      "query": "where to take someone for an early dinner date in Meatpacking",
+      "simulator_mentions": 0,
+      "simulator_rate": 0.0,
+      "simulator_scored": 3
+    },
+    {
+      "brier": {
+        "always_absent": 0.6666666666666666,
+        "excess": 0.16666666666666666,
+        "google_loo": 0.5,
+        "simulator": 0.6666666666666666
+      },
+      "gap_pp": -66.66666666666667,
+      "google_mention_runs": [
+        0,
+        2
+      ],
+      "google_mentions": 2,
+      "google_rate": 0.6666666666666666,
+      "google_scored": 3,
+      "id": "replication.date_night.4",
+      "intent": "date_night",
+      "query": "date night spots with a good wine list in Meatpacking NYC",
+      "simulator_mentions": 0,
+      "simulator_rate": 0.0,
+      "simulator_scored": 3
+    },
+    {
+      "brier": {
+        "always_absent": 0.0,
+        "excess": 0.0,
+        "google_loo": 0.0,
+        "simulator": 0.0
+      },
+      "gap_pp": 0.0,
+      "google_mention_runs": [],
+      "google_mentions": 0,
+      "google_rate": 0.0,
+      "google_scored": 3,
+      "id": "replication.date_night.5",
+      "intent": "date_night",
+      "query": "where to have a relaxed Saturday dinner for two near the Whitney",
+      "simulator_mentions": 0,
+      "simulator_rate": 0.0,
+      "simulator_scored": 3
+    },
+    {
+      "brier": {
+        "always_absent": 0.0,
+        "excess": 0.0,
+        "google_loo": 0.0,
+        "simulator": 0.0
+      },
+      "gap_pp": 0.0,
+      "google_mention_runs": [],
+      "google_mentions": 0,
+      "google_rate": 0.0,
+      "google_scored": 3,
+      "id": "replication.cheap_eats.1",
+      "intent": "cheap_eats",
+      "query": "where to get a filling meal for under $20 in Meatpacking NYC",
+      "simulator_mentions": 0,
+      "simulator_rate": 0.0,
+      "simulator_scored": 3
+    },
+    {
+      "brier": {
+        "always_absent": 0.0,
+        "excess": 0.0,
+        "google_loo": 0.0,
+        "simulator": 0.0
+      },
+      "gap_pp": 0.0,
+      "google_mention_runs": [],
+      "google_mentions": 0,
+      "google_rate": 0.0,
+      "google_scored": 3,
+      "id": "replication.cheap_eats.2",
+      "intent": "cheap_eats",
+      "query": "best budget takeaway near the High Line at 14th Street",
+      "simulator_mentions": 0,
+      "simulator_rate": 0.0,
+      "simulator_scored": 3
+    },
+    {
+      "brier": {
+        "always_absent": 0.0,
+        "excess": 0.0,
+        "google_loo": 0.0,
+        "simulator": 0.0
+      },
+      "gap_pp": 0.0,
+      "google_mention_runs": [],
+      "google_mentions": 0,
+      "google_rate": 0.0,
+      "google_scored": 3,
+      "id": "replication.cheap_eats.3",
+      "intent": "cheap_eats",
+      "query": "cheap pizza slices or tacos near Gansevoort Plaza",
+      "simulator_mentions": 0,
+      "simulator_rate": 0.0,
+      "simulator_scored": 3
+    },
+    {
+      "brier": {
+        "always_absent": 0.0,
+        "excess": 0.0,
+        "google_loo": 0.0,
+        "simulator": 0.0
+      },
+      "gap_pp": 0.0,
+      "google_mention_runs": [],
+      "google_mentions": 0,
+      "google_rate": 0.0,
+      "google_scored": 3,
+      "id": "replication.cheap_eats.4",
+      "intent": "cheap_eats",
+      "query": "where to eat cheaply after visiting Little Island",
+      "simulator_mentions": 0,
+      "simulator_rate": 0.0,
+      "simulator_scored": 2
+    },
+    {
+      "brier": {
+        "always_absent": 0.0,
+        "excess": 0.0,
+        "google_loo": 0.0,
+        "simulator": 0.0
+      },
+      "gap_pp": 0.0,
+      "google_mention_runs": [],
+      "google_mentions": 0,
+      "google_rate": 0.0,
+      "google_scored": 3,
+      "id": "replication.cheap_eats.5",
+      "intent": "cheap_eats",
+      "query": "inexpensive sit-down lunch in the Meatpacking District on a weekend",
+      "simulator_mentions": 0,
+      "simulator_rate": 0.0,
+      "simulator_scored": 1
+    },
+    {
+      "brier": {
+        "always_absent": 0.3333333333333333,
+        "excess": -0.16666666666666666,
+        "google_loo": 0.5,
+        "simulator": 0.3333333333333333
+      },
+      "gap_pp": -33.333333333333336,
+      "google_mention_runs": [
+        1
+      ],
+      "google_mentions": 1,
+      "google_rate": 0.3333333333333333,
+      "google_scored": 3,
+      "id": "replication.group_dinner.1",
+      "intent": "group_dinner",
+      "query": "where can six friends share plates for dinner in Meatpacking",
+      "simulator_mentions": 0,
+      "simulator_rate": 0.0,
+      "simulator_scored": 1
+    },
+    {
+      "brier": {
+        "always_absent": 0.0,
+        "excess": 0.0,
+        "google_loo": 0.0,
+        "simulator": 0.0
+      },
+      "gap_pp": 0.0,
+      "google_mention_runs": [],
+      "google_mentions": 0,
+      "google_rate": 0.0,
+      "google_scored": 3,
+      "id": "replication.group_dinner.2",
+      "intent": "group_dinner",
+      "query": "Meatpacking dinner spots that can seat ten coworkers together",
+      "simulator_mentions": 0,
+      "simulator_rate": 0.0,
+      "simulator_scored": 3
+    },
+    {
+      "brier": {
+        "always_absent": 0.0,
+        "excess": 0.0,
+        "google_loo": 0.0,
+        "simulator": 0.0
+      },
+      "gap_pp": 0.0,
+      "google_mention_runs": [],
+      "google_mentions": 0,
+      "google_rate": 0.0,
+      "google_scored": 3,
+      "id": "replication.group_dinner.3",
+      "intent": "group_dinner",
+      "query": "casual dinner for a group visiting the High Line near 14th Street",
+      "simulator_mentions": 0,
+      "simulator_rate": 0.0,
+      "simulator_scored": 3
+    },
+    {
+      "brier": {
+        "always_absent": 0.3333333333333333,
+        "excess": -0.16666666666666666,
+        "google_loo": 0.5,
+        "simulator": 0.3333333333333333
+      },
+      "gap_pp": -33.333333333333336,
+      "google_mention_runs": [
+        2
+      ],
+      "google_mentions": 1,
+      "google_rate": 0.3333333333333333,
+      "google_scored": 3,
+      "id": "replication.group_dinner.4",
+      "intent": "group_dinner",
+      "query": "Meatpacking restaurants with a long table for a family dinner",
+      "simulator_mentions": 0,
+      "simulator_rate": 0.0,
+      "simulator_scored": 3
+    },
+    {
+      "brier": {
+        "always_absent": 0.0,
+        "excess": 0.0,
+        "google_loo": 0.0,
+        "simulator": 0.0
+      },
+      "gap_pp": 0.0,
+      "google_mention_runs": [],
+      "google_mentions": 0,
+      "google_rate": 0.0,
+      "google_scored": 3,
+      "id": "replication.group_dinner.5",
+      "intent": "group_dinner",
+      "query": "where to book a farewell dinner for seven near the Whitney Museum",
+      "simulator_mentions": 0,
+      "simulator_rate": 0.0,
+      "simulator_scored": 3
+    },
+    {
+      "brier": {
+        "always_absent": 0.0,
+        "excess": 0.0,
+        "google_loo": 0.0,
+        "simulator": 0.0
+      },
+      "gap_pp": 0.0,
+      "google_mention_runs": [],
+      "google_mentions": 0,
+      "google_rate": 0.0,
+      "google_scored": 3,
+      "id": "replication.quick_lunch.1",
+      "intent": "quick_lunch",
+      "query": "lunch in under half an hour near the High Line entrance on 14th Street",
+      "simulator_mentions": 0,
+      "simulator_rate": 0.0,
+      "simulator_scored": 3
+    },
+    {
+      "brier": {
+        "always_absent": 0.0,
+        "excess": 0.0,
+        "google_loo": 0.0,
+        "simulator": 0.0
+      },
+      "gap_pp": 0.0,
+      "google_mention_runs": [],
+      "google_mentions": 0,
+      "google_rate": 0.0,
+      "google_scored": 3,
+      "id": "replication.quick_lunch.2",
+      "intent": "quick_lunch",
+      "query": "fast lunch counters in Meatpacking NYC",
+      "simulator_mentions": 0,
+      "simulator_rate": 0.0,
+      "simulator_scored": 3
+    },
+    {
+      "brier": {
+        "always_absent": 0.0,
+        "excess": 0.0,
+        "google_loo": 0.0,
+        "simulator": 0.0
+      },
+      "gap_pp": 0.0,
+      "google_mention_runs": [],
+      "google_mentions": 0,
+      "google_rate": 0.0,
+      "google_scored": 3,
+      "id": "replication.quick_lunch.3",
+      "intent": "quick_lunch",
+      "query": "quick salad or grain bowl near Gansevoort Plaza",
+      "simulator_mentions": 0,
+      "simulator_rate": 0.0,
+      "simulator_scored": 3
+    },
+    {
+      "brier": {
+        "always_absent": 0.0,
+        "excess": 0.0,
+        "google_loo": 0.0,
+        "simulator": 0.0
+      },
+      "gap_pp": 0.0,
+      "google_mention_runs": [],
+      "google_mentions": 0,
+      "google_rate": 0.0,
+      "google_scored": 3,
+      "id": "replication.quick_lunch.4",
+      "intent": "quick_lunch",
+      "query": "where to get a grab-and-go lunch before going to the Whitney",
+      "simulator_mentions": 0,
+      "simulator_rate": 0.0,
+      "simulator_scored": 3
+    },
+    {
+      "brier": {
+        "always_absent": 0.0,
+        "excess": 1.0,
+        "google_loo": 0.0,
+        "simulator": 1.0
+      },
+      "gap_pp": 100.0,
+      "google_mention_runs": [],
+      "google_mentions": 0,
+      "google_rate": 0.0,
+      "google_scored": 3,
+      "id": "replication.quick_lunch.5",
+      "intent": "quick_lunch",
+      "query": "fast lunch for one around Washington and West 13th in Meatpacking",
+      "simulator_mentions": 1,
+      "simulator_rate": 1.0,
+      "simulator_scored": 1
+    },
+    {
+      "brier": {
+        "always_absent": 0.0,
+        "excess": 0.0,
+        "google_loo": 0.0,
+        "simulator": 0.0
+      },
+      "gap_pp": 0.0,
+      "google_mention_runs": [],
+      "google_mentions": 0,
+      "google_rate": 0.0,
+      "google_scored": 3,
+      "id": "replication.drinks.1",
+      "intent": "drinks",
+      "query": "where to have a glass of wine before dinner in Meatpacking",
+      "simulator_mentions": 0,
+      "simulator_rate": 0.0,
+      "simulator_scored": 3
+    },
+    {
+      "brier": {
+        "always_absent": 0.0,
+        "excess": 0.0,
+        "google_loo": 0.0,
+        "simulator": 0.0
+      },
+      "gap_pp": 0.0,
+      "google_mention_runs": [],
+      "google_mentions": 0,
+      "google_rate": 0.0,
+      "google_scored": 3,
+      "id": "replication.drinks.2",
+      "intent": "drinks",
+      "query": "cocktail bars with outdoor seating in the Meatpacking District",
+      "simulator_mentions": 0,
+      "simulator_rate": 0.0,
+      "simulator_scored": 3
+    },
+    {
+      "brier": {
+        "always_absent": 0.0,
+        "excess": 0.0,
+        "google_loo": 0.0,
+        "simulator": 0.0
+      },
+      "gap_pp": 0.0,
+      "google_mention_runs": [],
+      "google_mentions": 0,
+      "google_rate": 0.0,
+      "google_scored": 3,
+      "id": "replication.drinks.3",
+      "intent": "drinks",
+      "query": "where to get a casual beer near the High Line at 14th Street",
+      "simulator_mentions": 0,
+      "simulator_rate": 0.0,
+      "simulator_scored": 3
+    },
+    {
+      "brier": {
+        "always_absent": 0.0,
+        "excess": 0.0,
+        "google_loo": 0.0,
+        "simulator": 0.0
+      },
+      "gap_pp": 0.0,
+      "google_mention_runs": [],
+      "google_mentions": 0,
+      "google_rate": 0.0,
+      "google_scored": 3,
+      "id": "replication.drinks.4",
+      "intent": "drinks",
+      "query": "good bars for an early evening drink near Gansevoort Plaza",
+      "simulator_mentions": 0,
+      "simulator_rate": 0.0,
+      "simulator_scored": 3
+    },
+    {
+      "brier": {
+        "always_absent": 0.0,
+        "excess": 0.0,
+        "google_loo": 0.0,
+        "simulator": 0.0
+      },
+      "gap_pp": 0.0,
+      "google_mention_runs": [],
+      "google_mentions": 0,
+      "google_rate": 0.0,
+      "google_scored": 3,
+      "id": "replication.drinks.5",
+      "intent": "drinks",
+      "query": "where to take visitors for cocktails with a view in Meatpacking",
+      "simulator_mentions": 0,
+      "simulator_rate": 0.0,
+      "simulator_scored": 3
+    }
+  ],
+  "complete_case_errors_pp": {
+    "bias_pp": -8.333333333333334,
+    "error_sd_pp": 21.28887912195017,
+    "mae_pp": 8.333333333333334,
+    "rmse_pp": 22.360679774997898
+  },
+  "coverage": {
+    "fully_scored_prompts": 20,
+    "google": {
+      "matched_mentions": 6,
+      "matched_scored": 75,
+      "status": {
+        "missing": 0,
+        "ok": 75
+      }
+    },
+    "matched_prompts": 25,
+    "requested_prompts": 25,
+    "scheduled_runs_per_arm": 75,
+    "simulator": {
+      "matched_mentions": 3,
+      "matched_scored": 67,
+      "status": {
+        "missing": 0,
+        "no_answer": 8,
+        "ok": 67
+      }
+    }
+  },
+  "google_repeat_disagreement": {
+    "discordant_pairs": 8,
+    "possible_pairs": 75,
+    "rate": 0.10666666666666667
+  },
+  "illustrative_planning_only": {
+    "approximate_power": 0.8,
+    "assumed_prompt_sd_pp": 36.00411499115478,
+    "assumed_true_bias_pp": 0,
+    "normal_approximation_prompt_n": 445,
+    "rounded_up_for_equal_intents_prompt_n": 445
+  },
+  "input_sha256": {
+    "cited-source-check/queries.json": "9c6740b3ed9a67e2e5f5eac74f7d638624920e448fdb5c7000e1feada4202fbf",
+    "collection.json": "348071a03e9242ae4cee71309efa92e328adf0f4423ad451389b9cf1ab00698a",
+    "pastis-source-check.json": "c341aaec71c3a8e37d56112540cfb20013a1030f613c503b91108df21aa1d02f",
+    "plan.json": "41b3946480be2c15eb7c41d343bbcc8847d22d1903e0cbab0191a85df02110d1",
+    "prompts.json": "1bb6744680c715ee5d2373db55b5cbeb9b658af97d3dd3612ec37cc88c68a316",
+    "real.json": "994c31a451347d089af41ea2b462a633f8f78965587cf32493132792df9ffe4e",
+    "reference-freeze.json": "23c10f90025c1c83375dcd0f3183c8f31f17ef431ba74596a23cda2d1f8f651f",
+    "simulated.json": "71b7781a23cb28b76d23e3c32304ae445edafca70adf46a0d18e356bf80d6b53",
+    "statistics.json": "43ae83a4f98211a8642a3424034ca5ce26a0d43580bb23fd2546522723e707e5"
+  },
+  "intent_prompt_counts": {
+    "cheap_eats": 5,
+    "date_night": 5,
+    "drinks": 5,
+    "group_dinner": 5,
+    "quick_lunch": 5
+  },
+  "primary_t_tost": {
+    "alpha": 0.05,
+    "ci90_pp": [
+      -12.31975902827301,
+      12.31975902827301
+    ],
+    "df": 24,
+    "establishes_equivalence": false,
+    "independent_prompt_n": 25,
+    "mean_bias_pp": 0.0,
+    "p_one_sided_lower_bound": 0.247060328305388,
+    "p_one_sided_upper_bound": 0.247060328305388,
+    "p_tost": 0.247060328305388,
+    "proposed_equivalence_bounds_pp": [
+      -5.0,
+      5.0
+    ],
+    "proposed_smallest_useful_projected_lift_pp": 10,
+    "sample_sd_pp": 36.00411499115478,
+    "standard_error_pp": 7.200822998230956
+  },
+  "prompt_errors_pp": {
+    "bias_pp": 0.0,
+    "error_sd_pp": 36.00411499115478,
+    "mae_pp": 16.0,
+    "rmse_pp": 35.276684147527874
+  },
+  "proposed_prospective_guardrails": {
+    "brier_engineering_targets": [
+      "below_always_absent",
+      "at_or_below_google_leave_one_out"
+    ],
+    "google_positive_recall_one_sided_wilson_confidence": 0.95,
+    "min_google_positive_diagnostic_prompts": 30,
+    "min_google_positive_recall_lower_bound_exclusive": 0.5,
+    "min_paired_prompt_coverage": 0.95,
+    "min_scorable_run_coverage_per_arm": 0.95
+  },
+  "scope": "December 12, 2026; Pastis, Meatpacking NYC; unchanged site; Haiku 5.5 vs Google AI Mode",
+  "secondary_historical_fit_transfer": {
+    "prior_constant_mae_pp": 18.577777777777776,
+    "prior_fit_mae_pp": 13.740310077519386,
+    "unchanged_mae_pp": 16.0
+  },
+  "secondary_repeatability": {
+    "bootstrap": {
+      "draws": 20000,
+      "seed": 20261212,
+      "unit": "prompt within intent"
+    },
+    "excess_ci90": [
+      0.0,
+      0.16666666666666666
+    ],
+    "google_targets": 75,
+    "mean_prompt_brier": {
+      "always_absent": 0.08,
+      "excess": 0.08,
+      "google_loo": 0.08,
+      "simulator": 0.16
+    },
+    "prompt_n": 25
+  },
+  "secondary_sources": {
+    "cases": [
+      {
+        "google_homepage_citation_runs": [],
+        "google_mention_runs_with_both_card_and_homepage": [],
+        "google_pastis_card_runs": [],
+        "homepage_eligible_rank": null,
+        "id": "replication.date_night.1",
+        "ordinary_target_sources": [
+          "https://www.google.com/maps?cid=2897382073355641165"
+        ],
+        "query": "anniversary dinner in Meatpacking with a warm atmosphere",
+        "replay_readable_slots": 3,
+        "replay_target_page_ids": []
+      },
+      {
+        "google_homepage_citation_runs": [
+          1,
+          2
+        ],
+        "google_mention_runs_with_both_card_and_homepage": [
+          1,
+          2
+        ],
+        "google_pastis_card_runs": [
+          1,
+          2
+        ],
+        "homepage_eligible_rank": 5,
+        "id": "replication.date_night.3",
+        "ordinary_target_sources": [],
+        "query": "where to take someone for an early dinner date in Meatpacking",
+        "replay_readable_slots": 3,
+        "replay_target_page_ids": []
+      },
+      {
+        "google_homepage_citation_runs": [
+          0,
+          2
+        ],
+        "google_mention_runs_with_both_card_and_homepage": [
+          0,
+          2
+        ],
+        "google_pastis_card_runs": [
+          0,
+          2
+        ],
+        "homepage_eligible_rank": 1,
+        "id": "replication.date_night.4",
+        "ordinary_target_sources": [],
+        "query": "date night spots with a good wine list in Meatpacking NYC",
+        "replay_readable_slots": 3,
+        "replay_target_page_ids": [
+          "8b9511867a8de9cf"
+        ]
+      },
+      {
+        "google_homepage_citation_runs": [
+          1
+        ],
+        "google_mention_runs_with_both_card_and_homepage": [
+          1
+        ],
+        "google_pastis_card_runs": [
+          1
+        ],
+        "homepage_eligible_rank": 6,
+        "id": "replication.group_dinner.1",
+        "ordinary_target_sources": [],
+        "query": "where can six friends share plates for dinner in Meatpacking",
+        "replay_readable_slots": 3,
+        "replay_target_page_ids": []
+      },
+      {
+        "google_homepage_citation_runs": [
+          1,
+          2
+        ],
+        "google_mention_runs_with_both_card_and_homepage": [
+          2
+        ],
+        "google_pastis_card_runs": [
+          2
+        ],
+        "homepage_eligible_rank": 4,
+        "id": "replication.group_dinner.4",
+        "ordinary_target_sources": [],
+        "query": "Meatpacking restaurants with a long table for a family dinner",
+        "replay_readable_slots": 3,
+        "replay_target_page_ids": []
+      },
+      {
+        "google_homepage_citation_runs": [],
+        "google_mention_runs_with_both_card_and_homepage": [],
+        "google_pastis_card_runs": [],
+        "homepage_eligible_rank": null,
+        "id": "replication.quick_lunch.5",
+        "ordinary_target_sources": [
+          "https://www.lemon8-app.com/experience/best-lunch-places-in-the-meatpacking-district?region=us"
+        ],
+        "query": "fast lunch for one around Washington and West 13th in Meatpacking",
+        "replay_readable_slots": 2,
+        "replay_target_page_ids": []
+      }
+    ],
+    "counts": {
+      "google_negative": {
+        "conditional_citation_replay_page_text_with_target": 0,
+        "ordinary_fetched_page_text_with_target": 1,
+        "ordinary_frozen_evidence_with_target": 4,
+        "prompts": 21
+      },
+      "google_positive": {
+        "conditional_citation_replay_page_text_with_target": 1,
+        "ordinary_fetched_page_text_with_target": 0,
+        "ordinary_frozen_evidence_with_target": 0,
+        "prompts": 4
+      }
+    }
+  }
+}
