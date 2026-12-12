@@ -1,0 +1,13 @@
+{
+  "prompts": "prompts.json",
+  "businesses": "businesses.json",
+  "baseline": "frozen.json",
+  "target_business_id": "pastis",
+  "engines": [
+    "google_ai_mode"
+  ],
+  "orders": 3,
+  "seed": 19,
+  "real": "real-text-mentions.json",
+  "split": "tuning"
+}
