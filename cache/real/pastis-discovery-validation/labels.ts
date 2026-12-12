@@ -1,5 +1,5 @@
 import assert from "node:assert/strict";
-import { rename, readFile, writeFile } from "node:fs/promises";
+import { readdir, rename, readFile, writeFile } from "node:fs/promises";
 import { stripHighlights } from "../../../src/engines/string.js";
 import { findMentions } from "../../../src/scoring/match.js";
 import type { AnswerRecord, Business } from "../../../src/shared/types.js";
@@ -228,7 +228,30 @@ for (const [i,p] of prompts.entries()) {
 
 assert.equal(generation.requests,requestCount);
 assert.equal(generation.retries,retries);
+const budgetDirectory = raw+"/string-budget";
+const balances = [];
+for (const name of (await readdir(budgetDirectory)).filter(n=>/^20.*\.json$/.test(n)).sort()) {
+  const path = budgetDirectory+"/"+name;
+  const record = await read<{result?:{structuredContent?:{spent:number; asOf:string};isError?:boolean}}>(path);
+  const data = record.result?.structuredContent;
+  if (typeof data?.spent === "number" && !record.result?.isError) {
+    balances.push({spent:data.spent,as_of:data.asOf,sha256:await hashes(path)});
+  }
+}
+const opening = balances[0];
+const closing = balances.at(-1);
+const balanceSummary = opening && closing ? {
+  account_spend_delta_usd:Number((closing.spent-opening.spent).toFixed(6)),
+  opening_as_of:opening.as_of,closing_as_of:closing.as_of,verified_balance_reads:balances.length,
+  opening_sha256:opening.sha256,closing_sha256:closing.sha256,
+  scope:"Account-level metered change, which can include concurrent activity",
+} : null;
+const stringStages = Object.fromEntries(await Promise.all(["ordinary","pages","reference"].map(async stage=>{
+  const names = (await readdir(raw+"/"+stage).catch(()=>[])).filter(n=>n.startsWith("collection-")).sort();
+  return [stage,await Promise.all(names.map(name=>read(raw+"/"+stage+"/"+name)))] as const;
+})));
 const result = {
+  string_balance:balanceSummary, string_stages:stringStages,
   precollection_commit:"968be5b11e71b67588e7861d0d50ffc2d9da0409",
   registry_sha256:await hashes(raw+"/businesses.json"),registry_count:businesses.length,
   generation, predictions_seal:prediction, predictions_seal_sha256:await hashes(raw+"/predictions-seal.json"),

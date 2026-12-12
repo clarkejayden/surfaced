@@ -144,6 +144,16 @@ def analyze_packet(prompts, rows, sources, manifest):
     raw_membership = lambda key, arm: {v for r in grouped[key] if r[arm]["status"] == "ok" for v in r[arm]["mentions"]}
     hits = detection(matched, grouped, ["pastis"], raw_membership)
     all_hits = detection(grouped, grouped, ["pastis"], raw_membership)
+    standalone_detection = {}
+    for arm in ARMS[1:]:
+        ids = [key for key, slots in grouped.items() if any(r[arm]["status"] == "ok" for r in slots)]
+        result = detection(ids, grouped, ["pastis"], raw_membership)
+        standalone_detection[arm] = {
+            "reference_positive": result["reference_positive"], "reference_negative": result["reference_negative"],
+            "hits": result[arm+"_hits"], "false_positives": result[arm+"_false_inclusions"],
+            "reference_positive_without_scorable_model": all_hits["reference_positive"]-result["reference_positive"],
+            "reference_negative_without_scorable_model": all_hits["reference_negative"]-result["reference_negative"],
+        }
     scored_source = source_results["all_reference"]["pastis"]
     tost = (shared["tost"] or {}).get("candidate_calibrated")
     costs = shared["metrics"]
@@ -179,7 +189,8 @@ def analyze_packet(prompts, rows, sources, manifest):
         "paired_common_slots": analyze(slot_common,("baseline","candidate")),
         "complete_cases": analyze(questions(("baseline","candidate"), ids=complete_ids),("baseline","candidate")),
         "standalone": standalone,
-        "pastis_raw_detection_common": hits, "pastis_raw_detection_all_reference": all_hits,
+        "pastis_raw_detection_common": hits, "pastis_raw_detection_standalone": standalone_detection,
+        "pastis_raw_detection_all_reference_lower_bound": all_hits,
         "pastis_positive_prompts_excluded_from_common": all_hits["reference_positive"]-hits["reference_positive"],
         "deterministic_source_detection": source_results,
         "google_distinct_visible_texts_per_prompt": google_texts,
