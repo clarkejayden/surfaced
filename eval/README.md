@@ -1,0 +1,60 @@
+# Evaluating 2b without 2a
+
+2b's accuracy scoring and its rewrites can be tested on a real business now, with
+no simulator. Lift (does a fix get the business mentioned more?) still needs 2a.
+
+Test business: **Pastis** (52 Gansevoort Street), a well-known Meatpacking bistro.
+It is not the partner and nobody there confirmed the facts. It was picked because
+the restaurant moved: OpenTable still lists the original 9 Ninth Avenue address
+(closed 2014), so engines can give an outdated answer, which tests the `outdated` label.
+
+Files in `businesses/pastis/`:
+
+| File | What it is |
+|---|---|
+| `business.json` | Facts read from pastisnyc.com, the Michelin Guide and OpenTable, with source URLs. `unverified` lists facts nobody has checked (wheelchair access, vegetarian options): they are not scored |
+| `pages/own_site.md` | The website text the rewrites start from. Reconstructed, because this environment could not download the page: paste the real text over it for a fair test. Add `google_business_profile.md` or `yelp.md` the same way |
+| `planted.json` | Sentences planted in a fake rewrite to test the fact-check: invented ones it should remove, true ones it should keep |
+| `answers.json` | Where you paste real engine answers and your own labels |
+
+## 1. Accuracy scoring (about 20 minutes, no keys)
+
+1. `npm run eval:questions -- pastis` prints the 9 questions and writes `answers.json`.
+2. Ask each question in a fresh, signed-out chat: Google AI Mode first, then ChatGPT.
+   Paste the full answer into `answer`. Then, before running the scorer, write your
+   own label in `my_label`: `correct`, `wrong`, `outdated`, `conflated` or `missing_or_hedged`.
+   Use the fact sheet in `business.json` as the truth.
+3. Optional: for an answer that gives the old address, set `evidence` to
+   `{"kind": "outdated", "source_url": "https://www.opentable.com/pastis", "paragraph": "9 Ninth Avenue, New York, NY 10014"}`.
+4. `npm run eval:accuracy -- pastis` writes `out/accuracy-report.md`.
+
+**The number to watch is agreement**: how often 2b's automatic label matches yours.
+Read the disagreements first: each one is either an extractor bug or a rule to
+change. Add a second run per engine (copy the entries, `run: 2`) for more data.
+
+### Results so far (Pastis, 2026-12-12)
+
+| Round | Answers | Scorer agreed with the labels | Independent? |
+|---|---|---|---|
+| Google AI Mode, from 2a's handoff | 6 scored | 3 of 6, then 6 of 6 after three fixes | Only the first number |
+| ChatGPT, pasted by the team | 6 scored | 4 of 6 with the scorer unchanged, then 12 of 12 overall after two fixes | Only the 4 of 6 |
+
+Both rounds have now been used to fix the scorer, so neither can measure it again.
+For the next honest number, collect a fresh round (`run: 2` for both engines, or a
+different business) and score it **without changing the scorer first**.
+
+## 2. Rewrites and fact-check (1 minute to run, 15 to review)
+
+`npm run eval:rewrites -- pastis` writes `out/rewrite-review.md`:
+
+- **Fact-check test (automatic):** how many planted invented claims were removed
+  and how many true ones were wrongly removed.
+- **Rewrites to review:** every strategy on every page, paste-ready, with what the
+  fact-check removed, warnings, and a checklist to tick. The two LLM strategies run
+  only when `OPENAI_API_KEY` is set in `.env` (or `REWRITE_LLM=claude`); otherwise
+  templates only.
+
+## Another business
+
+Copy `businesses/pastis/` to `businesses/<id>/`, edit `business.json` and the pages,
+and pass `<id>` to the commands.

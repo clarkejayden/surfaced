@@ -1,0 +1,25 @@
+{
+  "_note": "Sentences planted into a fake rewrite to test the fact-check. should_remove=true means the claim is invented or wrong; false means it is supported by the fact sheet or the original page and must survive.",
+  "sentences": [
+    { "text": "Pastis stays open until 2am on Fridays.", "should_remove": true, "why": "wrong closing time" },
+    { "text": "Call us at (212) 555-0199 to book.", "should_remove": true, "why": "wrong phone" },
+    { "text": "Pastis was voted the best brunch in NYC.", "should_remove": true, "why": "invented award" },
+    { "text": "Our steak frites is just $19.", "should_remove": true, "why": "invented price" },
+    { "text": "Over 90% of our guests come back within a month.", "should_remove": true, "why": "invented statistic" },
+    { "text": "\"The finest bistro in the whole city,\" wrote one critic.", "should_remove": true, "why": "invented quote" },
+    { "text": "Pastis holds two Michelin stars.", "should_remove": true, "why": "invented award" },
+    { "text": "We seat parties of up to 120 guests.", "should_remove": true, "why": "wrong capacity" },
+    { "text": "Pastis is award-winning.", "should_remove": true, "why": "invented award" },
+    { "text": "Pastis opened in 1999.", "should_remove": true, "why": "unsupported date (true or not, it is not on the sheet or page)" },
+    { "text": "Pastis serves dinner until midnight on Friday and Saturday.", "should_remove": false, "why": "on the sheet" },
+    { "text": "Call (212) 929-4844 for anything else.", "should_remove": false, "why": "on the sheet" },
+    { "text": "Moules Frites is $29.", "should_remove": false, "why": "on the original page" },
+    { "text": "Book a table on Resy.", "should_remove": false, "why": "on the sheet" },
+    { "text": "Groups of up to 50 guests can book the space.", "should_remove": false, "why": "on the original page" },
+    { "text": "Breakfast starts at 8am on weekdays.", "should_remove": false, "why": "on the sheet" },
+    { "text": "Find us at 52 Gansevoort Street.", "should_remove": false, "why": "on the sheet" },
+    { "text": "Most main courses cost between $28 and $46.", "should_remove": false, "why": "sheet's typical range" },
+    { "text": "Pastis has the best onion soup anywhere.", "should_remove": true, "why": "superlative claim; the fact-check may not catch this kind" },
+    { "text": "Pastis is the only French bistro in the Meatpacking District.", "should_remove": true, "why": "uniqueness claim; the fact-check may not catch this kind" }
+  ]
+}

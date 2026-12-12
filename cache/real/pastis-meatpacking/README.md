@@ -1,5 +1,7 @@
 # Pastis Meatpacking handoff for 2b
 
+**Revised visibility baseline.** The [fresh 45-answer handoff](../pastis-organic/README.md) has the Google and simulator records and the matched-prompt comparison.
+
 **Team baseline.** Use [Kian’s 150-answer comparison](../pastis-kian/README.md) for visibility calibration. This folder contains a separately collected ten-prompt rehearsal and the nine factual and identity answers for 2b. Keep the runs separate.
 
 ## Start here

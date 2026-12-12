@@ -1,0 +1,6436 @@
+{
+ "tuning": {
+  "google": [
+   {
+    "prompt": "meatpacking.date_night.vegetarian.short",
+    "run": 0,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "pastis",
+     "serafina_meatpacking",
+     "shosh"
+    ],
+    "created_at": "2026-12-12T05:39:05.293Z"
+   },
+   {
+    "prompt": "meatpacking.date_night.reservations.short",
+    "run": 0,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "sirrah",
+     "rh_rooftop_restaurant_at_rh_new_york",
+     "rh_rooftop_restaurant",
+     "felice_on_hudson"
+    ],
+    "created_at": "2026-12-12T05:39:05.295Z"
+   },
+   {
+    "prompt": "meatpacking.date_night.quiet.short",
+    "run": 0,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "the_dining_room_at_rh_guesthouse_new_york",
+     "rh_rooftop_restaurant_at_rh_new_york",
+     "rh_rooftop_restaurant",
+     "felice_on_hudson",
+     "loulou"
+    ],
+    "created_at": "2026-12-12T05:39:05.296Z"
+   },
+   {
+    "prompt": "meatpacking.date_night.vegetarian.conversational",
+    "run": 0,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "osteria_nonnino"
+    ],
+    "created_at": "2026-12-12T05:38:32.272Z"
+   },
+   {
+    "prompt": "meatpacking.date_night.reservations.conversational",
+    "run": 0,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "felice_on_hudson",
+     "serafina_meatpacking",
+     "loulou"
+    ],
+    "created_at": "2026-12-12T05:39:05.298Z"
+   },
+   {
+    "prompt": "meatpacking.date_night.quiet.conversational",
+    "run": 0,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "felice_on_hudson",
+     "the_dining_room_at_rh_guesthouse_new_york",
+     "loulou"
+    ],
+    "created_at": "2026-12-12T05:39:05.299Z"
+   },
+   {
+    "prompt": "meatpacking.cheap_eats.open_late.short",
+    "run": 0,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "rosetta_pizza",
+     "bleecker_street_pizza",
+     "roma_pizza"
+    ],
+    "created_at": "2026-12-12T05:38:32.275Z"
+   },
+   {
+    "prompt": "meatpacking.cheap_eats.vegetarian.short",
+    "run": 0,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "simo_pizza_meatpacking",
+     "very_fresh_noodles",
+     "eat_offbeat_shawarma_and_co",
+     "chote_miya",
+     "sweetgreen",
+     "chelsea_market",
+     "los_tacos_no_1",
+     "kimbap_lab",
+     "ammi"
+    ],
+    "created_at": "2026-12-12T05:39:05.310Z"
+   },
+   {
+    "prompt": "meatpacking.cheap_eats.reservations.short",
+    "run": 0,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "estelles",
+     "serafina_meatpacking",
+     "feast_on_us",
+     "brass_monkey",
+     "simo_pizza_meatpacking",
+     "chelsea_market"
+    ],
+    "created_at": "2026-12-12T05:39:11.154Z"
+   },
+   {
+    "prompt": "meatpacking.cheap_eats.open_late.conversational",
+    "run": 0,
+    "status": "ok",
+    "businesses_mentioned_in_order": [],
+    "created_at": "2026-12-12T05:39:11.616Z"
+   },
+   {
+    "prompt": "meatpacking.cheap_eats.vegetarian.conversational",
+    "run": 0,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "chelsea_market",
+     "chote_miya"
+    ],
+    "created_at": "2026-12-12T05:39:11.892Z"
+   },
+   {
+    "prompt": "meatpacking.cheap_eats.reservations.conversational",
+    "run": 0,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "simo_pizza_meatpacking",
+     "feast_on_us",
+     "chelsea_market",
+     "los_tacos_no_1",
+     "takumi_taco"
+    ],
+    "created_at": "2026-12-12T05:38:32.273Z"
+   },
+   {
+    "prompt": "meatpacking.group_dinner.none.short",
+    "run": 0,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "the_standard_grill",
+     "catch",
+     "stk_steakhouse"
+    ],
+    "created_at": "2026-12-12T05:39:12.391Z"
+   },
+   {
+    "prompt": "meatpacking.group_dinner.open_late.short",
+    "run": 0,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "the_standard_grill",
+     "stk_steakhouse",
+     "the_standard_biergarten"
+    ],
+    "created_at": "2026-12-12T05:39:12.816Z"
+   },
+   {
+    "prompt": "meatpacking.group_dinner.vegetarian.short",
+    "run": 0,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "sappeisan",
+     "osteria_nonnino",
+     "wild"
+    ],
+    "created_at": "2026-12-12T05:38:32.274Z"
+   },
+   {
+    "prompt": "meatpacking.group_dinner.none.conversational",
+    "run": 0,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "sirrah",
+     "buddakan",
+     "lartusi",
+     "salinas_restaurant"
+    ],
+    "created_at": "2026-12-12T05:39:15.521Z"
+   },
+   {
+    "prompt": "meatpacking.group_dinner.open_late.conversational",
+    "run": 0,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "sirrah",
+     "meduza_mediterrania_new_york",
+     "pastis",
+     "the_standard_grill"
+    ],
+    "created_at": "2026-12-12T05:39:16.647Z"
+   },
+   {
+    "prompt": "meatpacking.group_dinner.vegetarian.conversational",
+    "run": 0,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "serafina_meatpacking",
+     "the_standard_grill",
+     "sirrah",
+     "wild"
+    ],
+    "created_at": "2026-12-12T05:39:17.750Z"
+   },
+   {
+    "prompt": "meatpacking.quick_lunch.none.short",
+    "run": 0,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "los_tacos_no_1",
+     "shake_shack_meatpacking_district",
+     "feast_on_us",
+     "bonsignour",
+     "dicksons_farmstand"
+    ],
+    "created_at": "2026-12-12T05:39:18.792Z"
+   },
+   {
+    "prompt": "meatpacking.quick_lunch.open_late.short",
+    "run": 0,
+    "status": "ok",
+    "businesses_mentioned_in_order": [],
+    "created_at": "2026-12-12T05:39:19.329Z"
+   },
+   {
+    "prompt": "meatpacking.quick_lunch.quiet.short",
+    "run": 0,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "chelsea_market"
+    ],
+    "created_at": "2026-12-12T05:39:23.495Z"
+   },
+   {
+    "prompt": "meatpacking.quick_lunch.none.conversational",
+    "run": 0,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "los_tacos_no_1",
+     "kimbap_lab",
+     "miznon",
+     "ny_grill_and_deli",
+     "creamline",
+     "chelsea_market"
+    ],
+    "created_at": "2026-12-12T05:38:32.276Z"
+   },
+   {
+    "prompt": "meatpacking.quick_lunch.open_late.conversational",
+    "run": 0,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "shake_shack_meatpacking_district",
+     "smacking_burger",
+     "bus_stop_cafe",
+     "serafina_meatpacking"
+    ],
+    "created_at": "2026-12-12T05:39:23.655Z"
+   },
+   {
+    "prompt": "meatpacking.quick_lunch.quiet.conversational",
+    "run": 0,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "frenchette_bakery_at_the_whitney",
+     "tavern_on_jane"
+    ],
+    "created_at": "2026-12-12T05:39:24.769Z"
+   },
+   {
+    "prompt": "meatpacking.drinks.none.short",
+    "run": 0,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "brass_monkey",
+     "common_ground_bar",
+     "the_tippler",
+     "the_standard_biergarten",
+     "rorys_rooftop_bar",
+     "gansevoort_rooftop",
+     "nbetween",
+     "le_bain"
+    ],
+    "created_at": "2026-12-12T05:39:26.821Z"
+   },
+   {
+    "prompt": "meatpacking.drinks.reservations.short",
+    "run": 0,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "common_ground_bar",
+     "terraza_standard_hotel",
+     "studio_bar"
+    ],
+    "created_at": "2026-12-12T05:39:29.630Z"
+   },
+   {
+    "prompt": "meatpacking.drinks.quiet.short",
+    "run": 0,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "chelsea_market"
+    ],
+    "created_at": "2026-12-12T05:38:32.277Z"
+   },
+   {
+    "prompt": "meatpacking.drinks.none.conversational",
+    "run": 0,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "brass_monkey",
+     "rorys_rooftop_bar",
+     "art_bar"
+    ],
+    "created_at": "2026-12-12T05:39:30.273Z"
+   },
+   {
+    "prompt": "meatpacking.drinks.reservations.conversational",
+    "run": 0,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "the_standard_grill",
+     "gansevoort_rooftop",
+     "rorys_rooftop_bar",
+     "common_ground_bar"
+    ],
+    "created_at": "2026-12-12T05:39:32.660Z"
+   },
+   {
+    "prompt": "meatpacking.drinks.quiet.conversational",
+    "run": 0,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "the_tippler",
+     "entwine_cocktail_bar",
+     "the_otheroom",
+     "chelsea_market"
+    ],
+    "created_at": "2026-12-12T05:39:32.662Z"
+   },
+   {
+    "prompt": "meatpacking.date_night.vegetarian.short",
+    "run": 1,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "pastis",
+     "serafina_meatpacking",
+     "rh_rooftop_restaurant_at_rh_new_york",
+     "rh_rooftop_restaurant",
+     "osteria_57"
+    ],
+    "created_at": "2026-12-12T05:39:34.301Z"
+   },
+   {
+    "prompt": "meatpacking.date_night.reservations.short",
+    "run": 1,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "sirrah",
+     "osteria_nonnino",
+     "felice_on_hudson",
+     "loulou"
+    ],
+    "created_at": "2026-12-12T05:39:37.105Z"
+   },
+   {
+    "prompt": "meatpacking.date_night.quiet.short",
+    "run": 1,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "the_dining_room_at_rh_guesthouse_new_york",
+     "salinas_restaurant",
+     "the_mary_lane",
+     "mino_brasserie"
+    ],
+    "created_at": "2026-12-12T05:39:37.311Z"
+   },
+   {
+    "prompt": "meatpacking.date_night.vegetarian.conversational",
+    "run": 1,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "salinas_restaurant",
+     "the_dining_room_at_rh_guesthouse_new_york",
+     "osteria_nonnino",
+     "loulou",
+     "wild"
+    ],
+    "created_at": "2026-12-12T05:39:39.687Z"
+   },
+   {
+    "prompt": "meatpacking.date_night.reservations.conversational",
+    "run": 1,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "rh_rooftop_restaurant_at_rh_new_york",
+     "rh_rooftop_restaurant",
+     "osteria_nonnino",
+     "felice_on_hudson",
+     "serafina_meatpacking"
+    ],
+    "created_at": "2026-12-12T05:39:40.179Z"
+   },
+   {
+    "prompt": "meatpacking.date_night.quiet.conversational",
+    "run": 1,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "felice_on_hudson",
+     "osteria_nonnino"
+    ],
+    "created_at": "2026-12-12T05:39:42.170Z"
+   },
+   {
+    "prompt": "meatpacking.cheap_eats.open_late.short",
+    "run": 1,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "village_square_pizza_west_village",
+     "el_jalapeno",
+     "greenwhich_cafe",
+     "roma_pizza",
+     "andiamo_pizza"
+    ],
+    "created_at": "2026-12-12T05:39:43.391Z"
+   },
+   {
+    "prompt": "meatpacking.cheap_eats.vegetarian.short",
+    "run": 1,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "desi_flavors_deli",
+     "los_tacos_no_1",
+     "kimbap_lab",
+     "chelsea_market"
+    ],
+    "created_at": "2026-12-12T05:39:43.746Z"
+   },
+   {
+    "prompt": "meatpacking.cheap_eats.reservations.short",
+    "run": 1,
+    "status": "ok",
+    "businesses_mentioned_in_order": [],
+    "created_at": "2026-12-12T05:39:45.386Z"
+   },
+   {
+    "prompt": "meatpacking.cheap_eats.open_late.conversational",
+    "run": 1,
+    "status": "ok",
+    "businesses_mentioned_in_order": [],
+    "created_at": "2026-12-12T05:39:47.520Z"
+   },
+   {
+    "prompt": "meatpacking.cheap_eats.vegetarian.conversational",
+    "run": 1,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "sweetgreen",
+     "wild",
+     "catch"
+    ],
+    "created_at": "2026-12-12T05:39:48.593Z"
+   },
+   {
+    "prompt": "meatpacking.cheap_eats.reservations.conversational",
+    "run": 1,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "simo_pizza_meatpacking",
+     "chelsea_market",
+     "feast_on_us",
+     "los_mariscos"
+    ],
+    "created_at": "2026-12-12T05:39:49.144Z"
+   },
+   {
+    "prompt": "meatpacking.group_dinner.none.short",
+    "run": 1,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "the_standard_grill",
+     "buddakan",
+     "catch",
+     "rh_rooftop_restaurant"
+    ],
+    "created_at": "2026-12-12T05:39:52.076Z"
+   },
+   {
+    "prompt": "meatpacking.group_dinner.open_late.short",
+    "run": 1,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "sirrah",
+     "mino_brasserie",
+     "barbuto",
+     "the_standard_grill"
+    ],
+    "created_at": "2026-12-12T05:39:52.819Z"
+   },
+   {
+    "prompt": "meatpacking.group_dinner.vegetarian.short",
+    "run": 1,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "serafina_meatpacking",
+     "sirrah",
+     "wild"
+    ],
+    "created_at": "2026-12-12T05:39:52.928Z"
+   },
+   {
+    "prompt": "meatpacking.group_dinner.none.conversational",
+    "run": 1,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "buddakan",
+     "the_standard_grill",
+     "catch"
+    ],
+    "created_at": "2026-12-12T05:39:53.708Z"
+   },
+   {
+    "prompt": "meatpacking.group_dinner.open_late.conversational",
+    "run": 1,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "sirrah"
+    ],
+    "created_at": "2026-12-12T05:39:54.650Z"
+   },
+   {
+    "prompt": "meatpacking.group_dinner.vegetarian.conversational",
+    "run": 1,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "serafina_meatpacking",
+     "wild",
+     "white_maize"
+    ],
+    "created_at": "2026-12-12T05:39:57.703Z"
+   },
+   {
+    "prompt": "meatpacking.quick_lunch.none.short",
+    "run": 1,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "feast_on_us",
+     "maman",
+     "shake_shack_meatpacking_district"
+    ],
+    "created_at": "2026-12-12T05:39:59.513Z"
+   },
+   {
+    "prompt": "meatpacking.quick_lunch.open_late.short",
+    "run": 1,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "los_tacos_no_1",
+     "miznon",
+     "the_grey_dog_chelsea",
+     "chelsea_market"
+    ],
+    "created_at": "2026-12-12T05:39:59.598Z"
+   },
+   {
+    "prompt": "meatpacking.quick_lunch.quiet.short",
+    "run": 1,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "the_living_room",
+     "the_living_room_at_the_standard",
+     "wild",
+     "catch",
+     "feast_on_us",
+     "petite_boucherie",
+     "chelsea_market"
+    ],
+    "created_at": "2026-12-12T05:40:01.987Z"
+   },
+   {
+    "prompt": "meatpacking.quick_lunch.none.conversational",
+    "run": 1,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "feast_on_us",
+     "shake_shack_meatpacking_district"
+    ],
+    "created_at": "2026-12-12T05:40:02.174Z"
+   },
+   {
+    "prompt": "meatpacking.quick_lunch.open_late.conversational",
+    "run": 1,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "smacking_burger"
+    ],
+    "created_at": "2026-12-12T05:40:05.956Z"
+   },
+   {
+    "prompt": "meatpacking.quick_lunch.quiet.conversational",
+    "run": 1,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "maman",
+     "frenchette_bakery_at_the_whitney",
+     "bonsignour"
+    ],
+    "created_at": "2026-12-12T05:40:07.403Z"
+   },
+   {
+    "prompt": "meatpacking.drinks.none.short",
+    "run": 1,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "the_standard_biergarten",
+     "brass_monkey",
+     "common_ground_bar",
+     "rorys_rooftop_bar",
+     "boom",
+     "gansevoort_rooftop",
+     "the_tippler",
+     "look_alive",
+     "art_bar"
+    ],
+    "created_at": "2026-12-12T05:40:08.576Z"
+   },
+   {
+    "prompt": "meatpacking.drinks.reservations.short",
+    "run": 1,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "the_standard_grill",
+     "common_ground_bar",
+     "seiren",
+     "jungle_bird"
+    ],
+    "created_at": "2026-12-12T05:40:12.697Z"
+   },
+   {
+    "prompt": "meatpacking.drinks.quiet.short",
+    "run": 1,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "chelsea_market"
+    ],
+    "created_at": "2026-12-12T05:40:13.208Z"
+   },
+   {
+    "prompt": "meatpacking.drinks.none.conversational",
+    "run": 1,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "brass_monkey",
+     "the_standard_biergarten",
+     "nbetween",
+     "the_tippler",
+     "look_alive"
+    ],
+    "created_at": "2026-12-12T05:40:13.405Z"
+   },
+   {
+    "prompt": "meatpacking.drinks.reservations.conversational",
+    "run": 1,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "entwine_cocktail_bar",
+     "chelsea_living_room",
+     "the_living_room",
+     "common_ground_bar",
+     "jungle_bird"
+    ],
+    "created_at": "2026-12-12T05:40:14.807Z"
+   },
+   {
+    "prompt": "meatpacking.drinks.quiet.conversational",
+    "run": 1,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "the_tippler",
+     "entwine_cocktail_bar",
+     "the_otheroom",
+     "chelsea_market"
+    ],
+    "created_at": "2026-12-12T05:40:17.692Z"
+   },
+   {
+    "prompt": "meatpacking.date_night.vegetarian.short",
+    "run": 2,
+    "status": "ok",
+    "businesses_mentioned_in_order": [],
+    "created_at": "2026-12-12T05:40:19.658Z"
+   },
+   {
+    "prompt": "meatpacking.date_night.reservations.short",
+    "run": 2,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "sirrah",
+     "rh_rooftop_restaurant_at_rh_new_york",
+     "rh_rooftop_restaurant",
+     "felice_on_hudson"
+    ],
+    "created_at": "2026-12-12T05:40:19.899Z"
+   },
+   {
+    "prompt": "meatpacking.date_night.quiet.short",
+    "run": 2,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "pastis",
+     "rh_rooftop_restaurant_at_rh_new_york",
+     "rh_rooftop_restaurant",
+     "the_mary_lane",
+     "palma",
+     "one_if_by_land_two_if_by_sea"
+    ],
+    "created_at": "2026-12-12T05:40:20.572Z"
+   },
+   {
+    "prompt": "meatpacking.date_night.vegetarian.conversational",
+    "run": 2,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "salinas_restaurant",
+     "osteria_nonnino",
+     "wild",
+     "loulou"
+    ],
+    "created_at": "2026-12-12T05:40:22.978Z"
+   },
+   {
+    "prompt": "meatpacking.date_night.reservations.conversational",
+    "run": 2,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "osteria_nonnino",
+     "felice_on_hudson",
+     "loulou",
+     "chelsea_living_room",
+     "the_living_room"
+    ],
+    "created_at": "2026-12-12T05:40:23.620Z"
+   },
+   {
+    "prompt": "meatpacking.date_night.quiet.conversational",
+    "run": 2,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "salinas_restaurant",
+     "marsanne",
+     "loulou"
+    ],
+    "created_at": "2026-12-12T05:40:24.402Z"
+   },
+   {
+    "prompt": "meatpacking.cheap_eats.open_late.short",
+    "run": 2,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "brass_monkey",
+     "coppelia"
+    ],
+    "created_at": "2026-12-12T05:40:26.464Z"
+   },
+   {
+    "prompt": "meatpacking.cheap_eats.vegetarian.short",
+    "run": 2,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "chelsea_market",
+     "desi_flavors_deli",
+     "kimbap_lab",
+     "los_tacos_no_1"
+    ],
+    "created_at": "2026-12-12T05:40:27.336Z"
+   },
+   {
+    "prompt": "meatpacking.cheap_eats.reservations.short",
+    "run": 2,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "lolos_on_the_water",
+     "serafina_meatpacking",
+     "simo_pizza_meatpacking",
+     "brass_monkey",
+     "feast_on_us"
+    ],
+    "created_at": "2026-12-12T05:40:28.340Z"
+   },
+   {
+    "prompt": "meatpacking.cheap_eats.open_late.conversational",
+    "run": 2,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "cookshop",
+     "skylight_diner"
+    ],
+    "created_at": "2026-12-12T05:40:29.305Z"
+   },
+   {
+    "prompt": "meatpacking.cheap_eats.vegetarian.conversational",
+    "run": 2,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "very_fresh_noodles",
+     "eat_offbeat_shawarma_and_co",
+     "sweetgreen"
+    ],
+    "created_at": "2026-12-12T05:40:29.631Z"
+   },
+   {
+    "prompt": "meatpacking.cheap_eats.reservations.conversational",
+    "run": 2,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "simo_pizza_meatpacking",
+     "feast_on_us",
+     "los_mariscos",
+     "mokbar"
+    ],
+    "created_at": "2026-12-12T05:40:30.822Z"
+   },
+   {
+    "prompt": "meatpacking.group_dinner.none.short",
+    "run": 2,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "catch",
+     "sirrah",
+     "serafina_meatpacking",
+     "estelles"
+    ],
+    "created_at": "2026-12-12T05:40:33.510Z"
+   },
+   {
+    "prompt": "meatpacking.group_dinner.open_late.short",
+    "run": 2,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "sirrah",
+     "the_standard_grill",
+     "serafina_meatpacking",
+     "barbuto"
+    ],
+    "created_at": "2026-12-12T05:40:35.333Z"
+   },
+   {
+    "prompt": "meatpacking.group_dinner.vegetarian.short",
+    "run": 2,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "wild"
+    ],
+    "created_at": "2026-12-12T05:40:35.397Z"
+   },
+   {
+    "prompt": "meatpacking.group_dinner.none.conversational",
+    "run": 2,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "pastis",
+     "serafina_meatpacking",
+     "osteria_nonnino",
+     "meduza_mediterrania_new_york"
+    ],
+    "created_at": "2026-12-12T05:40:36.463Z"
+   },
+   {
+    "prompt": "meatpacking.group_dinner.open_late.conversational",
+    "run": 2,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "chelsea_living_room",
+     "the_living_room",
+     "lady_delilah",
+     "brass_monkey"
+    ],
+    "created_at": "2026-12-12T05:40:36.798Z"
+   },
+   {
+    "prompt": "meatpacking.group_dinner.vegetarian.conversational",
+    "run": 2,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "sappeisan",
+     "osteria_nonnino",
+     "wild"
+    ],
+    "created_at": "2026-12-12T05:40:38.841Z"
+   },
+   {
+    "prompt": "meatpacking.quick_lunch.none.short",
+    "run": 2,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "feast_on_us",
+     "los_tacos_no_1",
+     "dicksons_farmstand",
+     "chelsea_market"
+    ],
+    "created_at": "2026-12-12T05:40:40.779Z"
+   },
+   {
+    "prompt": "meatpacking.quick_lunch.open_late.short",
+    "run": 2,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "coppelia"
+    ],
+    "created_at": "2026-12-12T05:40:41.355Z"
+   },
+   {
+    "prompt": "meatpacking.quick_lunch.quiet.short",
+    "run": 2,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "maman",
+     "frenchette_bakery_at_the_whitney",
+     "feast_on_us",
+     "catch",
+     "bonsignour",
+     "chelsea_market"
+    ],
+    "created_at": "2026-12-12T05:40:43.928Z"
+   },
+   {
+    "prompt": "meatpacking.quick_lunch.none.conversational",
+    "run": 2,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "feast_on_us",
+     "bonsignour",
+     "ny_grill_and_deli"
+    ],
+    "created_at": "2026-12-12T05:40:44.892Z"
+   },
+   {
+    "prompt": "meatpacking.quick_lunch.open_late.conversational",
+    "run": 2,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "coppelia",
+     "smacking_burger",
+     "brass_monkey",
+     "ny_grill_and_deli"
+    ],
+    "created_at": "2026-12-12T05:40:45.298Z"
+   },
+   {
+    "prompt": "meatpacking.quick_lunch.quiet.conversational",
+    "run": 2,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "feast_on_us",
+     "frenchette_bakery_at_the_whitney",
+     "cafe_luna_west_village"
+    ],
+    "created_at": "2026-12-12T05:40:46.138Z"
+   },
+   {
+    "prompt": "meatpacking.drinks.none.short",
+    "run": 2,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "brass_monkey",
+     "the_standard_biergarten",
+     "boom",
+     "nbetween",
+     "the_tippler",
+     "rorys_rooftop_bar",
+     "look_alive"
+    ],
+    "created_at": "2026-12-12T05:40:47.194Z"
+   },
+   {
+    "prompt": "meatpacking.drinks.reservations.short",
+    "run": 2,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "rorys_rooftop_bar",
+     "common_ground_bar"
+    ],
+    "created_at": "2026-12-12T05:40:50.303Z"
+   },
+   {
+    "prompt": "meatpacking.drinks.quiet.short",
+    "run": 2,
+    "status": "ok",
+    "businesses_mentioned_in_order": [],
+    "created_at": "2026-12-12T05:40:50.467Z"
+   },
+   {
+    "prompt": "meatpacking.drinks.none.conversational",
+    "run": 2,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "brass_monkey",
+     "art_bar",
+     "twist_bar"
+    ],
+    "created_at": "2026-12-12T05:40:51.649Z"
+   },
+   {
+    "prompt": "meatpacking.drinks.reservations.conversational",
+    "run": 2,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "rorys_rooftop_bar",
+     "chelsea_living_room",
+     "the_living_room",
+     "common_ground_bar"
+    ],
+    "created_at": "2026-12-12T05:40:53.420Z"
+   },
+   {
+    "prompt": "meatpacking.drinks.quiet.conversational",
+    "run": 2,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "entwine_cocktail_bar",
+     "chelsea_market",
+     "the_tippler"
+    ],
+    "created_at": "2026-12-12T05:40:54.059Z"
+   }
+  ],
+  "conditional": [
+   {
+    "prompt": "meatpacking.date_night.vegetarian.short",
+    "run": 0,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "serafina_meatpacking"
+    ],
+    "created_at": "2026-12-12T05:59:32.645Z"
+   },
+   {
+    "prompt": "meatpacking.date_night.vegetarian.short",
+    "run": 1,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "serafina_meatpacking"
+    ],
+    "created_at": "2026-12-12T05:59:33.200Z"
+   },
+   {
+    "prompt": "meatpacking.date_night.vegetarian.short",
+    "run": 2,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "serafina_meatpacking"
+    ],
+    "created_at": "2026-12-12T05:59:32.245Z"
+   },
+   {
+    "prompt": "meatpacking.date_night.reservations.short",
+    "run": 0,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "pastis"
+    ],
+    "created_at": "2026-12-12T05:59:34.799Z"
+   },
+   {
+    "prompt": "meatpacking.date_night.reservations.short",
+    "run": 1,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "pastis"
+    ],
+    "created_at": "2026-12-12T05:59:35.885Z"
+   },
+   {
+    "prompt": "meatpacking.date_night.reservations.short",
+    "run": 2,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "pastis"
+    ],
+    "created_at": "2026-12-12T05:59:37.064Z"
+   },
+   {
+    "prompt": "meatpacking.date_night.quiet.short",
+    "run": 0,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "pastis"
+    ],
+    "created_at": "2026-12-12T05:59:38.314Z"
+   },
+   {
+    "prompt": "meatpacking.date_night.quiet.short",
+    "run": 1,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "pastis"
+    ],
+    "created_at": "2026-12-12T05:59:39.519Z"
+   },
+   {
+    "prompt": "meatpacking.date_night.quiet.short",
+    "run": 2,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "pastis"
+    ],
+    "created_at": "2026-12-12T05:59:39.648Z"
+   },
+   {
+    "prompt": "meatpacking.date_night.vegetarian.conversational",
+    "run": 0,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "pastis"
+    ],
+    "created_at": "2026-12-12T05:59:41.487Z"
+   },
+   {
+    "prompt": "meatpacking.date_night.vegetarian.conversational",
+    "run": 1,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "osteria_57",
+     "pastis"
+    ],
+    "created_at": "2026-12-12T05:59:42.578Z"
+   },
+   {
+    "prompt": "meatpacking.date_night.vegetarian.conversational",
+    "run": 2,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "pastis"
+    ],
+    "created_at": "2026-12-12T05:59:42.084Z"
+   },
+   {
+    "prompt": "meatpacking.date_night.reservations.conversational",
+    "run": 0,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "pastis"
+    ],
+    "created_at": "2026-12-12T05:59:44.395Z"
+   },
+   {
+    "prompt": "meatpacking.date_night.reservations.conversational",
+    "run": 1,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "pastis"
+    ],
+    "created_at": "2026-12-12T05:59:44.430Z"
+   },
+   {
+    "prompt": "meatpacking.date_night.reservations.conversational",
+    "run": 2,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "pastis",
+     "serafina_meatpacking"
+    ],
+    "created_at": "2026-12-12T05:59:45.548Z"
+   },
+   {
+    "prompt": "meatpacking.date_night.quiet.conversational",
+    "run": 0,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "pastis"
+    ],
+    "created_at": "2026-12-12T05:59:47.391Z"
+   },
+   {
+    "prompt": "meatpacking.date_night.quiet.conversational",
+    "run": 1,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "pastis"
+    ],
+    "created_at": "2026-12-12T05:59:49.337Z"
+   },
+   {
+    "prompt": "meatpacking.date_night.quiet.conversational",
+    "run": 2,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "pastis"
+    ],
+    "created_at": "2026-12-12T05:59:48.825Z"
+   },
+   {
+    "prompt": "meatpacking.cheap_eats.open_late.short",
+    "run": 0,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "pastis"
+    ],
+    "created_at": "2026-12-12T05:59:50.169Z"
+   },
+   {
+    "prompt": "meatpacking.cheap_eats.open_late.short",
+    "run": 1,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "pastis"
+    ],
+    "created_at": "2026-12-12T05:59:51.265Z"
+   },
+   {
+    "prompt": "meatpacking.cheap_eats.open_late.short",
+    "run": 2,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "pastis"
+    ],
+    "created_at": "2026-12-12T05:59:52.614Z"
+   },
+   {
+    "prompt": "meatpacking.cheap_eats.vegetarian.short",
+    "run": 0,
+    "status": "no_answer",
+    "businesses_mentioned_in_order": [],
+    "created_at": "2026-12-12T05:59:53.701Z"
+   },
+   {
+    "prompt": "meatpacking.cheap_eats.vegetarian.short",
+    "run": 1,
+    "status": "no_answer",
+    "businesses_mentioned_in_order": [],
+    "created_at": "2026-12-12T05:59:53.902Z"
+   },
+   {
+    "prompt": "meatpacking.cheap_eats.vegetarian.short",
+    "run": 2,
+    "status": "ok",
+    "businesses_mentioned_in_order": [],
+    "created_at": "2026-12-12T05:59:55.429Z"
+   },
+   {
+    "prompt": "meatpacking.cheap_eats.reservations.short",
+    "run": 0,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "pastis",
+     "serafina_meatpacking"
+    ],
+    "created_at": "2026-12-12T05:59:58.759Z"
+   },
+   {
+    "prompt": "meatpacking.cheap_eats.reservations.short",
+    "run": 1,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "pastis"
+    ],
+    "created_at": "2026-12-12T05:59:57.938Z"
+   },
+   {
+    "prompt": "meatpacking.cheap_eats.reservations.short",
+    "run": 2,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "pastis"
+    ],
+    "created_at": "2026-12-12T05:59:59.269Z"
+   },
+   {
+    "prompt": "meatpacking.cheap_eats.open_late.conversational",
+    "run": 0,
+    "status": "no_answer",
+    "businesses_mentioned_in_order": [],
+    "created_at": "2026-12-12T06:03:39.605Z"
+   },
+   {
+    "prompt": "meatpacking.cheap_eats.open_late.conversational",
+    "run": 1,
+    "status": "no_answer",
+    "businesses_mentioned_in_order": [],
+    "created_at": "2026-12-12T06:03:39.605Z"
+   },
+   {
+    "prompt": "meatpacking.cheap_eats.open_late.conversational",
+    "run": 2,
+    "status": "no_answer",
+    "businesses_mentioned_in_order": [],
+    "created_at": "2026-12-12T06:03:39.605Z"
+   },
+   {
+    "prompt": "meatpacking.cheap_eats.vegetarian.conversational",
+    "run": 0,
+    "status": "no_answer",
+    "businesses_mentioned_in_order": [],
+    "created_at": "2026-12-12T06:03:39.605Z"
+   },
+   {
+    "prompt": "meatpacking.cheap_eats.vegetarian.conversational",
+    "run": 1,
+    "status": "no_answer",
+    "businesses_mentioned_in_order": [],
+    "created_at": "2026-12-12T06:03:39.605Z"
+   },
+   {
+    "prompt": "meatpacking.cheap_eats.vegetarian.conversational",
+    "run": 2,
+    "status": "no_answer",
+    "businesses_mentioned_in_order": [],
+    "created_at": "2026-12-12T06:03:39.605Z"
+   },
+   {
+    "prompt": "meatpacking.cheap_eats.reservations.conversational",
+    "run": 0,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "pastis"
+    ],
+    "created_at": "2026-12-12T06:00:00.703Z"
+   },
+   {
+    "prompt": "meatpacking.cheap_eats.reservations.conversational",
+    "run": 1,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "pastis"
+    ],
+    "created_at": "2026-12-12T06:00:01.115Z"
+   },
+   {
+    "prompt": "meatpacking.cheap_eats.reservations.conversational",
+    "run": 2,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "pastis"
+    ],
+    "created_at": "2026-12-12T06:00:01.629Z"
+   },
+   {
+    "prompt": "meatpacking.group_dinner.none.short",
+    "run": 0,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "pastis",
+     "sirrah"
+    ],
+    "created_at": "2026-12-12T06:00:03.645Z"
+   },
+   {
+    "prompt": "meatpacking.group_dinner.none.short",
+    "run": 1,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "pastis"
+    ],
+    "created_at": "2026-12-12T06:00:02.136Z"
+   },
+   {
+    "prompt": "meatpacking.group_dinner.none.short",
+    "run": 2,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "pastis",
+     "sirrah"
+    ],
+    "created_at": "2026-12-12T06:03:42.034Z"
+   },
+   {
+    "prompt": "meatpacking.group_dinner.open_late.short",
+    "run": 0,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "pastis",
+     "sirrah"
+    ],
+    "created_at": "2026-12-12T06:00:04.577Z"
+   },
+   {
+    "prompt": "meatpacking.group_dinner.open_late.short",
+    "run": 1,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "pastis",
+     "serafina_meatpacking"
+    ],
+    "created_at": "2026-12-12T06:00:06.968Z"
+   },
+   {
+    "prompt": "meatpacking.group_dinner.open_late.short",
+    "run": 2,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "pastis"
+    ],
+    "created_at": "2026-12-12T06:00:07.309Z"
+   },
+   {
+    "prompt": "meatpacking.group_dinner.vegetarian.short",
+    "run": 0,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "serafina_meatpacking",
+     "pastis"
+    ],
+    "created_at": "2026-12-12T06:00:07.380Z"
+   },
+   {
+    "prompt": "meatpacking.group_dinner.vegetarian.short",
+    "run": 1,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "pastis",
+     "serafina_meatpacking"
+    ],
+    "created_at": "2026-12-12T06:00:10.151Z"
+   },
+   {
+    "prompt": "meatpacking.group_dinner.vegetarian.short",
+    "run": 2,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "serafina_meatpacking",
+     "pastis"
+    ],
+    "created_at": "2026-12-12T06:00:10.452Z"
+   },
+   {
+    "prompt": "meatpacking.group_dinner.none.conversational",
+    "run": 0,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "pastis",
+     "sirrah",
+     "serafina_meatpacking"
+    ],
+    "created_at": "2026-12-12T06:00:11.716Z"
+   },
+   {
+    "prompt": "meatpacking.group_dinner.none.conversational",
+    "run": 1,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "pastis",
+     "sirrah"
+    ],
+    "created_at": "2026-12-12T06:03:42.541Z"
+   },
+   {
+    "prompt": "meatpacking.group_dinner.none.conversational",
+    "run": 2,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "pastis",
+     "sirrah"
+    ],
+    "created_at": "2026-12-12T06:00:13.083Z"
+   },
+   {
+    "prompt": "meatpacking.group_dinner.open_late.conversational",
+    "run": 0,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "pastis"
+    ],
+    "created_at": "2026-12-12T06:00:14.016Z"
+   },
+   {
+    "prompt": "meatpacking.group_dinner.open_late.conversational",
+    "run": 1,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "pastis",
+     "sirrah"
+    ],
+    "created_at": "2026-12-12T06:00:16.370Z"
+   },
+   {
+    "prompt": "meatpacking.group_dinner.open_late.conversational",
+    "run": 2,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "pastis",
+     "sirrah"
+    ],
+    "created_at": "2026-12-12T06:00:17.497Z"
+   },
+   {
+    "prompt": "meatpacking.group_dinner.vegetarian.conversational",
+    "run": 0,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "serafina_meatpacking",
+     "wild",
+     "pastis"
+    ],
+    "created_at": "2026-12-12T06:00:16.987Z"
+   },
+   {
+    "prompt": "meatpacking.group_dinner.vegetarian.conversational",
+    "run": 1,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "serafina_meatpacking",
+     "pastis"
+    ],
+    "created_at": "2026-12-12T06:00:20.037Z"
+   },
+   {
+    "prompt": "meatpacking.group_dinner.vegetarian.conversational",
+    "run": 2,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "serafina_meatpacking",
+     "pastis"
+    ],
+    "created_at": "2026-12-12T06:00:20.186Z"
+   },
+   {
+    "prompt": "meatpacking.quick_lunch.none.short",
+    "run": 0,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "pastis"
+    ],
+    "created_at": "2026-12-12T06:00:20.611Z"
+   },
+   {
+    "prompt": "meatpacking.quick_lunch.none.short",
+    "run": 1,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "pastis"
+    ],
+    "created_at": "2026-12-12T06:00:22.601Z"
+   },
+   {
+    "prompt": "meatpacking.quick_lunch.none.short",
+    "run": 2,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "pastis"
+    ],
+    "created_at": "2026-12-12T06:00:23.037Z"
+   },
+   {
+    "prompt": "meatpacking.quick_lunch.open_late.short",
+    "run": 0,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "pastis",
+     "serafina_meatpacking"
+    ],
+    "created_at": "2026-12-12T06:00:23.973Z"
+   },
+   {
+    "prompt": "meatpacking.quick_lunch.open_late.short",
+    "run": 1,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "pastis",
+     "serafina_meatpacking",
+     "coppelia"
+    ],
+    "created_at": "2026-12-12T06:00:25.719Z"
+   },
+   {
+    "prompt": "meatpacking.quick_lunch.open_late.short",
+    "run": 2,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "pastis",
+     "serafina_meatpacking",
+     "coppelia"
+    ],
+    "created_at": "2026-12-12T06:00:26.812Z"
+   },
+   {
+    "prompt": "meatpacking.quick_lunch.quiet.short",
+    "run": 0,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "pastis"
+    ],
+    "created_at": "2026-12-12T06:00:27.224Z"
+   },
+   {
+    "prompt": "meatpacking.quick_lunch.quiet.short",
+    "run": 1,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "pastis"
+    ],
+    "created_at": "2026-12-12T06:00:27.837Z"
+   },
+   {
+    "prompt": "meatpacking.quick_lunch.quiet.short",
+    "run": 2,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "pastis"
+    ],
+    "created_at": "2026-12-12T06:00:28.890Z"
+   },
+   {
+    "prompt": "meatpacking.quick_lunch.none.conversational",
+    "run": 0,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "pastis"
+    ],
+    "created_at": "2026-12-12T06:00:30.128Z"
+   },
+   {
+    "prompt": "meatpacking.quick_lunch.none.conversational",
+    "run": 1,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "pastis"
+    ],
+    "created_at": "2026-12-12T06:00:31.375Z"
+   },
+   {
+    "prompt": "meatpacking.quick_lunch.none.conversational",
+    "run": 2,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "pastis"
+    ],
+    "created_at": "2026-12-12T06:00:31.116Z"
+   },
+   {
+    "prompt": "meatpacking.quick_lunch.open_late.conversational",
+    "run": 0,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "pastis",
+     "serafina_meatpacking"
+    ],
+    "created_at": "2026-12-12T06:00:33.315Z"
+   },
+   {
+    "prompt": "meatpacking.quick_lunch.open_late.conversational",
+    "run": 1,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "pastis",
+     "serafina_meatpacking"
+    ],
+    "created_at": "2026-12-12T06:00:35.093Z"
+   },
+   {
+    "prompt": "meatpacking.quick_lunch.open_late.conversational",
+    "run": 2,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "pastis",
+     "serafina_meatpacking"
+    ],
+    "created_at": "2026-12-12T06:00:34.988Z"
+   },
+   {
+    "prompt": "meatpacking.quick_lunch.quiet.conversational",
+    "run": 0,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "pastis"
+    ],
+    "created_at": "2026-12-12T06:00:35.318Z"
+   },
+   {
+    "prompt": "meatpacking.quick_lunch.quiet.conversational",
+    "run": 1,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "pastis"
+    ],
+    "created_at": "2026-12-12T06:00:37.358Z"
+   },
+   {
+    "prompt": "meatpacking.quick_lunch.quiet.conversational",
+    "run": 2,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "pastis"
+    ],
+    "created_at": "2026-12-12T06:00:37.322Z"
+   },
+   {
+    "prompt": "meatpacking.drinks.none.short",
+    "run": 0,
+    "status": "no_answer",
+    "businesses_mentioned_in_order": [],
+    "created_at": "2026-12-12T06:03:39.606Z"
+   },
+   {
+    "prompt": "meatpacking.drinks.none.short",
+    "run": 1,
+    "status": "no_answer",
+    "businesses_mentioned_in_order": [],
+    "created_at": "2026-12-12T06:03:39.606Z"
+   },
+   {
+    "prompt": "meatpacking.drinks.none.short",
+    "run": 2,
+    "status": "no_answer",
+    "businesses_mentioned_in_order": [],
+    "created_at": "2026-12-12T06:03:39.606Z"
+   },
+   {
+    "prompt": "meatpacking.drinks.reservations.short",
+    "run": 0,
+    "status": "no_answer",
+    "businesses_mentioned_in_order": [],
+    "created_at": "2026-12-12T06:03:39.606Z"
+   },
+   {
+    "prompt": "meatpacking.drinks.reservations.short",
+    "run": 1,
+    "status": "no_answer",
+    "businesses_mentioned_in_order": [],
+    "created_at": "2026-12-12T06:03:39.606Z"
+   },
+   {
+    "prompt": "meatpacking.drinks.reservations.short",
+    "run": 2,
+    "status": "no_answer",
+    "businesses_mentioned_in_order": [],
+    "created_at": "2026-12-12T06:03:39.606Z"
+   },
+   {
+    "prompt": "meatpacking.drinks.quiet.short",
+    "run": 0,
+    "status": "ok",
+    "businesses_mentioned_in_order": [],
+    "created_at": "2026-12-12T06:00:39.664Z"
+   },
+   {
+    "prompt": "meatpacking.drinks.quiet.short",
+    "run": 1,
+    "status": "ok",
+    "businesses_mentioned_in_order": [],
+    "created_at": "2026-12-12T06:00:39.662Z"
+   },
+   {
+    "prompt": "meatpacking.drinks.quiet.short",
+    "run": 2,
+    "status": "no_answer",
+    "businesses_mentioned_in_order": [],
+    "created_at": "2026-12-12T06:00:40.181Z"
+   },
+   {
+    "prompt": "meatpacking.drinks.none.conversational",
+    "run": 0,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "brass_monkey",
+     "pastis"
+    ],
+    "created_at": "2026-12-12T06:00:43.263Z"
+   },
+   {
+    "prompt": "meatpacking.drinks.none.conversational",
+    "run": 1,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "pastis"
+    ],
+    "created_at": "2026-12-12T06:00:42.968Z"
+   },
+   {
+    "prompt": "meatpacking.drinks.none.conversational",
+    "run": 2,
+    "status": "no_answer",
+    "businesses_mentioned_in_order": [],
+    "created_at": "2026-12-12T06:00:43.235Z"
+   },
+   {
+    "prompt": "meatpacking.drinks.reservations.conversational",
+    "run": 0,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "pastis"
+    ],
+    "created_at": "2026-12-12T06:00:45.980Z"
+   },
+   {
+    "prompt": "meatpacking.drinks.reservations.conversational",
+    "run": 1,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "pastis"
+    ],
+    "created_at": "2026-12-12T06:00:46.684Z"
+   },
+   {
+    "prompt": "meatpacking.drinks.reservations.conversational",
+    "run": 2,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "pastis"
+    ],
+    "created_at": "2026-12-12T06:00:46.264Z"
+   },
+   {
+    "prompt": "meatpacking.drinks.quiet.conversational",
+    "run": 0,
+    "status": "no_answer",
+    "businesses_mentioned_in_order": [],
+    "created_at": "2026-12-12T06:00:50.481Z"
+   },
+   {
+    "prompt": "meatpacking.drinks.quiet.conversational",
+    "run": 1,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "pastis"
+    ],
+    "created_at": "2026-12-12T06:00:49.504Z"
+   },
+   {
+    "prompt": "meatpacking.drinks.quiet.conversational",
+    "run": 2,
+    "status": "no_answer",
+    "businesses_mentioned_in_order": [],
+    "created_at": "2026-12-12T06:00:49.301Z"
+   }
+  ],
+  "organic": [
+   {
+    "prompt": "meatpacking.date_night.vegetarian.short",
+    "run": 0,
+    "status": "no_answer",
+    "businesses_mentioned_in_order": [],
+    "created_at": "2026-12-12T06:00:36.755Z"
+   },
+   {
+    "prompt": "meatpacking.date_night.vegetarian.short",
+    "run": 1,
+    "status": "no_answer",
+    "businesses_mentioned_in_order": [],
+    "created_at": "2026-12-12T06:00:36.458Z"
+   },
+   {
+    "prompt": "meatpacking.date_night.vegetarian.short",
+    "run": 2,
+    "status": "no_answer",
+    "businesses_mentioned_in_order": [],
+    "created_at": "2026-12-12T06:00:37.603Z"
+   },
+   {
+    "prompt": "meatpacking.date_night.reservations.short",
+    "run": 0,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "the_dining_room_at_rh_guesthouse_new_york",
+     "rh_rooftop_restaurant_at_rh_new_york",
+     "rh_rooftop_restaurant",
+     "buddakan"
+    ],
+    "created_at": "2026-12-12T06:00:41.540Z"
+   },
+   {
+    "prompt": "meatpacking.date_night.reservations.short",
+    "run": 1,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "rh_rooftop_restaurant_at_rh_new_york",
+     "rh_rooftop_restaurant",
+     "the_dining_room_at_rh_guesthouse_new_york",
+     "buddakan",
+     "sirrah"
+    ],
+    "created_at": "2026-12-12T06:00:42.199Z"
+   },
+   {
+    "prompt": "meatpacking.date_night.reservations.short",
+    "run": 2,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "buddakan",
+     "the_dining_room_at_rh_guesthouse_new_york",
+     "rh_rooftop_restaurant_at_rh_new_york",
+     "rh_rooftop_restaurant"
+    ],
+    "created_at": "2026-12-12T06:00:43.227Z"
+   },
+   {
+    "prompt": "meatpacking.date_night.quiet.short",
+    "run": 0,
+    "status": "ok",
+    "businesses_mentioned_in_order": [],
+    "created_at": "2026-12-12T06:00:46.738Z"
+   },
+   {
+    "prompt": "meatpacking.date_night.quiet.short",
+    "run": 1,
+    "status": "ok",
+    "businesses_mentioned_in_order": [],
+    "created_at": "2026-12-12T06:00:48.087Z"
+   },
+   {
+    "prompt": "meatpacking.date_night.quiet.short",
+    "run": 2,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "the_dining_room_at_rh_guesthouse_new_york",
+     "meduza_mediterrania_new_york"
+    ],
+    "created_at": "2026-12-12T06:00:48.527Z"
+   },
+   {
+    "prompt": "meatpacking.date_night.vegetarian.conversational",
+    "run": 0,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "willow_vegan_bistro"
+    ],
+    "created_at": "2026-12-12T06:00:50.880Z"
+   },
+   {
+    "prompt": "meatpacking.date_night.vegetarian.conversational",
+    "run": 1,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "willow_vegan_bistro",
+     "wild"
+    ],
+    "created_at": "2026-12-12T06:00:51.250Z"
+   },
+   {
+    "prompt": "meatpacking.date_night.vegetarian.conversational",
+    "run": 2,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "wild",
+     "willow_vegan_bistro"
+    ],
+    "created_at": "2026-12-12T06:00:52.813Z"
+   },
+   {
+    "prompt": "meatpacking.date_night.reservations.conversational",
+    "run": 0,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "boom",
+     "the_standard_grill"
+    ],
+    "created_at": "2026-12-12T06:00:53.300Z"
+   },
+   {
+    "prompt": "meatpacking.date_night.reservations.conversational",
+    "run": 1,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "boom",
+     "the_standard_grill"
+    ],
+    "created_at": "2026-12-12T06:00:53.329Z"
+   },
+   {
+    "prompt": "meatpacking.date_night.reservations.conversational",
+    "run": 2,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "boom",
+     "the_standard_grill"
+    ],
+    "created_at": "2026-12-12T06:00:55.552Z"
+   },
+   {
+    "prompt": "meatpacking.date_night.quiet.conversational",
+    "run": 0,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "sirrah",
+     "genesis_house"
+    ],
+    "created_at": "2026-12-12T06:00:57.741Z"
+   },
+   {
+    "prompt": "meatpacking.date_night.quiet.conversational",
+    "run": 1,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "sirrah",
+     "genesis_house"
+    ],
+    "created_at": "2026-12-12T06:00:57.742Z"
+   },
+   {
+    "prompt": "meatpacking.date_night.quiet.conversational",
+    "run": 2,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "sirrah",
+     "genesis_house"
+    ],
+    "created_at": "2026-12-12T06:00:59.320Z"
+   },
+   {
+    "prompt": "meatpacking.cheap_eats.open_late.short",
+    "run": 0,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "coppelia"
+    ],
+    "created_at": "2026-12-12T06:01:02.915Z"
+   },
+   {
+    "prompt": "meatpacking.cheap_eats.open_late.short",
+    "run": 1,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "coppelia"
+    ],
+    "created_at": "2026-12-12T06:01:03.324Z"
+   },
+   {
+    "prompt": "meatpacking.cheap_eats.open_late.short",
+    "run": 2,
+    "status": "ok",
+    "businesses_mentioned_in_order": [],
+    "created_at": "2026-12-12T06:01:05.360Z"
+   },
+   {
+    "prompt": "meatpacking.cheap_eats.vegetarian.short",
+    "run": 0,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "desi_flavors_deli",
+     "eat_offbeat_shawarma_and_co"
+    ],
+    "created_at": "2026-12-12T06:01:08.837Z"
+   },
+   {
+    "prompt": "meatpacking.cheap_eats.vegetarian.short",
+    "run": 1,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "desi_flavors_deli",
+     "eat_offbeat_shawarma_and_co"
+    ],
+    "created_at": "2026-12-12T06:01:07.580Z"
+   },
+   {
+    "prompt": "meatpacking.cheap_eats.vegetarian.short",
+    "run": 2,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "eat_offbeat_shawarma_and_co",
+     "desi_flavors_deli"
+    ],
+    "created_at": "2026-12-12T06:01:10.161Z"
+   },
+   {
+    "prompt": "meatpacking.cheap_eats.reservations.short",
+    "run": 0,
+    "status": "no_answer",
+    "businesses_mentioned_in_order": [],
+    "created_at": "2026-12-12T06:01:10.295Z"
+   },
+   {
+    "prompt": "meatpacking.cheap_eats.reservations.short",
+    "run": 1,
+    "status": "no_answer",
+    "businesses_mentioned_in_order": [],
+    "created_at": "2026-12-12T06:01:11.913Z"
+   },
+   {
+    "prompt": "meatpacking.cheap_eats.reservations.short",
+    "run": 2,
+    "status": "no_answer",
+    "businesses_mentioned_in_order": [],
+    "created_at": "2026-12-12T06:01:12.832Z"
+   },
+   {
+    "prompt": "meatpacking.cheap_eats.open_late.conversational",
+    "run": 0,
+    "status": "no_answer",
+    "businesses_mentioned_in_order": [],
+    "created_at": "2026-12-12T06:01:13.217Z"
+   },
+   {
+    "prompt": "meatpacking.cheap_eats.open_late.conversational",
+    "run": 1,
+    "status": "no_answer",
+    "businesses_mentioned_in_order": [],
+    "created_at": "2026-12-12T06:01:17.406Z"
+   },
+   {
+    "prompt": "meatpacking.cheap_eats.open_late.conversational",
+    "run": 2,
+    "status": "no_answer",
+    "businesses_mentioned_in_order": [],
+    "created_at": "2026-12-12T06:01:16.915Z"
+   },
+   {
+    "prompt": "meatpacking.cheap_eats.vegetarian.conversational",
+    "run": 0,
+    "status": "no_answer",
+    "businesses_mentioned_in_order": [],
+    "created_at": "2026-12-12T06:03:43.561Z"
+   },
+   {
+    "prompt": "meatpacking.cheap_eats.vegetarian.conversational",
+    "run": 1,
+    "status": "no_answer",
+    "businesses_mentioned_in_order": [],
+    "created_at": "2026-12-12T06:01:20.269Z"
+   },
+   {
+    "prompt": "meatpacking.cheap_eats.vegetarian.conversational",
+    "run": 2,
+    "status": "no_answer",
+    "businesses_mentioned_in_order": [],
+    "created_at": "2026-12-12T06:01:21.093Z"
+   },
+   {
+    "prompt": "meatpacking.cheap_eats.reservations.conversational",
+    "run": 0,
+    "status": "no_answer",
+    "businesses_mentioned_in_order": [],
+    "created_at": "2026-12-12T06:01:21.702Z"
+   },
+   {
+    "prompt": "meatpacking.cheap_eats.reservations.conversational",
+    "run": 1,
+    "status": "no_answer",
+    "businesses_mentioned_in_order": [],
+    "created_at": "2026-12-12T06:01:24.569Z"
+   },
+   {
+    "prompt": "meatpacking.cheap_eats.reservations.conversational",
+    "run": 2,
+    "status": "no_answer",
+    "businesses_mentioned_in_order": [],
+    "created_at": "2026-12-12T06:01:24.739Z"
+   },
+   {
+    "prompt": "meatpacking.group_dinner.none.short",
+    "run": 0,
+    "status": "ok",
+    "businesses_mentioned_in_order": [],
+    "created_at": "2026-12-12T06:01:24.139Z"
+   },
+   {
+    "prompt": "meatpacking.group_dinner.none.short",
+    "run": 1,
+    "status": "ok",
+    "businesses_mentioned_in_order": [],
+    "created_at": "2026-12-12T06:01:27.746Z"
+   },
+   {
+    "prompt": "meatpacking.group_dinner.none.short",
+    "run": 2,
+    "status": "ok",
+    "businesses_mentioned_in_order": [],
+    "created_at": "2026-12-12T06:01:27.746Z"
+   },
+   {
+    "prompt": "meatpacking.group_dinner.open_late.short",
+    "run": 0,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "serafina_meatpacking",
+     "estelles",
+     "the_living_room"
+    ],
+    "created_at": "2026-12-12T06:01:28.667Z"
+   },
+   {
+    "prompt": "meatpacking.group_dinner.open_late.short",
+    "run": 1,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "serafina_meatpacking",
+     "estelles",
+     "the_living_room"
+    ],
+    "created_at": "2026-12-12T06:01:31.992Z"
+   },
+   {
+    "prompt": "meatpacking.group_dinner.open_late.short",
+    "run": 2,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "estelles",
+     "serafina_meatpacking",
+     "the_living_room"
+    ],
+    "created_at": "2026-12-12T06:01:31.875Z"
+   },
+   {
+    "prompt": "meatpacking.group_dinner.vegetarian.short",
+    "run": 0,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "wild",
+     "shosh"
+    ],
+    "created_at": "2026-12-12T06:01:33.588Z"
+   },
+   {
+    "prompt": "meatpacking.group_dinner.vegetarian.short",
+    "run": 1,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "wild"
+    ],
+    "created_at": "2026-12-12T06:01:35.819Z"
+   },
+   {
+    "prompt": "meatpacking.group_dinner.vegetarian.short",
+    "run": 2,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "wild"
+    ],
+    "created_at": "2026-12-12T06:01:35.315Z"
+   },
+   {
+    "prompt": "meatpacking.group_dinner.none.conversational",
+    "run": 0,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "sirrah",
+     "stk_steakhouse",
+     "genesis_house",
+     "the_dining_room_at_rh_guesthouse_new_york",
+     "the_standard_grill",
+     "serafina_meatpacking",
+     "pastis",
+     "lady_delilah",
+     "buddakan"
+    ],
+    "created_at": "2026-12-12T06:01:37.970Z"
+   },
+   {
+    "prompt": "meatpacking.group_dinner.none.conversational",
+    "run": 1,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "sirrah",
+     "stk_steakhouse",
+     "genesis_house",
+     "the_dining_room_at_rh_guesthouse_new_york",
+     "the_standard_grill",
+     "serafina_meatpacking"
+    ],
+    "created_at": "2026-12-12T06:01:39.928Z"
+   },
+   {
+    "prompt": "meatpacking.group_dinner.none.conversational",
+    "run": 2,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "sirrah",
+     "stk_steakhouse",
+     "genesis_house",
+     "the_dining_room_at_rh_guesthouse_new_york",
+     "the_standard_grill",
+     "serafina_meatpacking",
+     "pastis",
+     "lady_delilah",
+     "buddakan"
+    ],
+    "created_at": "2026-12-12T06:01:40.089Z"
+   },
+   {
+    "prompt": "meatpacking.group_dinner.open_late.conversational",
+    "run": 0,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "tavern_on_jane"
+    ],
+    "created_at": "2026-12-12T06:01:42.475Z"
+   },
+   {
+    "prompt": "meatpacking.group_dinner.open_late.conversational",
+    "run": 1,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "tavern_on_jane"
+    ],
+    "created_at": "2026-12-12T06:01:46.636Z"
+   },
+   {
+    "prompt": "meatpacking.group_dinner.open_late.conversational",
+    "run": 2,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "tavern_on_jane",
+     "loulou"
+    ],
+    "created_at": "2026-12-12T06:01:46.615Z"
+   },
+   {
+    "prompt": "meatpacking.group_dinner.vegetarian.conversational",
+    "run": 0,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "wild"
+    ],
+    "created_at": "2026-12-12T06:03:43.740Z"
+   },
+   {
+    "prompt": "meatpacking.group_dinner.vegetarian.conversational",
+    "run": 1,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "wild",
+     "serafina_meatpacking"
+    ],
+    "created_at": "2026-12-12T06:01:51.414Z"
+   },
+   {
+    "prompt": "meatpacking.group_dinner.vegetarian.conversational",
+    "run": 2,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "wild"
+    ],
+    "created_at": "2026-12-12T06:01:50.064Z"
+   },
+   {
+    "prompt": "meatpacking.quick_lunch.none.short",
+    "run": 0,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "the_standard_grill",
+     "rh_rooftop_restaurant_at_rh_new_york",
+     "rh_rooftop_restaurant",
+     "estelles"
+    ],
+    "created_at": "2026-12-12T06:01:51.414Z"
+   },
+   {
+    "prompt": "meatpacking.quick_lunch.none.short",
+    "run": 1,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "the_standard_grill",
+     "rh_rooftop_restaurant_at_rh_new_york",
+     "rh_rooftop_restaurant",
+     "estelles"
+    ],
+    "created_at": "2026-12-12T06:01:53.753Z"
+   },
+   {
+    "prompt": "meatpacking.quick_lunch.none.short",
+    "run": 2,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "the_standard_grill",
+     "rh_rooftop_restaurant_at_rh_new_york",
+     "rh_rooftop_restaurant"
+    ],
+    "created_at": "2026-12-12T06:01:56.305Z"
+   },
+   {
+    "prompt": "meatpacking.quick_lunch.open_late.short",
+    "run": 0,
+    "status": "no_answer",
+    "businesses_mentioned_in_order": [],
+    "created_at": "2026-12-12T06:01:53.949Z"
+   },
+   {
+    "prompt": "meatpacking.quick_lunch.open_late.short",
+    "run": 1,
+    "status": "no_answer",
+    "businesses_mentioned_in_order": [],
+    "created_at": "2026-12-12T06:01:56.705Z"
+   },
+   {
+    "prompt": "meatpacking.quick_lunch.open_late.short",
+    "run": 2,
+    "status": "no_answer",
+    "businesses_mentioned_in_order": [],
+    "created_at": "2026-12-12T06:01:57.785Z"
+   },
+   {
+    "prompt": "meatpacking.quick_lunch.quiet.short",
+    "run": 0,
+    "status": "no_answer",
+    "businesses_mentioned_in_order": [],
+    "created_at": "2026-12-12T06:03:43.116Z"
+   },
+   {
+    "prompt": "meatpacking.quick_lunch.quiet.short",
+    "run": 1,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "the_living_room"
+    ],
+    "created_at": "2026-12-12T06:02:01.702Z"
+   },
+   {
+    "prompt": "meatpacking.quick_lunch.quiet.short",
+    "run": 2,
+    "status": "no_answer",
+    "businesses_mentioned_in_order": [],
+    "created_at": "2026-12-12T06:02:02.384Z"
+   },
+   {
+    "prompt": "meatpacking.quick_lunch.none.conversational",
+    "run": 0,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "frenchette_bakery_at_the_whitney",
+     "genesis_house",
+     "rh_rooftop_restaurant",
+     "pastis",
+     "the_standard_grill",
+     "catch",
+     "chelsea_market",
+     "los_mariscos"
+    ],
+    "created_at": "2026-12-12T06:02:05.225Z"
+   },
+   {
+    "prompt": "meatpacking.quick_lunch.none.conversational",
+    "run": 1,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "frenchette_bakery_at_the_whitney",
+     "genesis_house",
+     "rh_rooftop_restaurant",
+     "pastis",
+     "the_standard_grill",
+     "catch",
+     "chelsea_market",
+     "los_mariscos"
+    ],
+    "created_at": "2026-12-12T06:02:06.664Z"
+   },
+   {
+    "prompt": "meatpacking.quick_lunch.none.conversational",
+    "run": 2,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "chelsea_market",
+     "los_mariscos",
+     "frenchette_bakery_at_the_whitney",
+     "genesis_house",
+     "rh_rooftop_restaurant",
+     "pastis",
+     "the_standard_grill",
+     "catch"
+    ],
+    "created_at": "2026-12-12T06:02:05.637Z"
+   },
+   {
+    "prompt": "meatpacking.quick_lunch.open_late.conversational",
+    "run": 0,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "tavern_on_jane"
+    ],
+    "created_at": "2026-12-12T06:02:09.248Z"
+   },
+   {
+    "prompt": "meatpacking.quick_lunch.open_late.conversational",
+    "run": 1,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "tavern_on_jane",
+     "the_standard_biergarten"
+    ],
+    "created_at": "2026-12-12T06:02:10.137Z"
+   },
+   {
+    "prompt": "meatpacking.quick_lunch.open_late.conversational",
+    "run": 2,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "the_standard_biergarten",
+     "tavern_on_jane"
+    ],
+    "created_at": "2026-12-12T06:02:10.399Z"
+   },
+   {
+    "prompt": "meatpacking.quick_lunch.quiet.conversational",
+    "run": 0,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "genesis_house"
+    ],
+    "created_at": "2026-12-12T06:02:12.230Z"
+   },
+   {
+    "prompt": "meatpacking.quick_lunch.quiet.conversational",
+    "run": 1,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "genesis_house"
+    ],
+    "created_at": "2026-12-12T06:02:13.621Z"
+   },
+   {
+    "prompt": "meatpacking.quick_lunch.quiet.conversational",
+    "run": 2,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "genesis_house",
+     "rh_rooftop_restaurant_at_rh_new_york",
+     "rh_rooftop_restaurant",
+     "tavern_on_jane",
+     "the_living_room"
+    ],
+    "created_at": "2026-12-12T06:02:15.261Z"
+   },
+   {
+    "prompt": "meatpacking.drinks.none.short",
+    "run": 0,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "brass_monkey",
+     "the_tippler",
+     "the_top_of_the_standard",
+     "common_ground_bar"
+    ],
+    "created_at": "2026-12-12T06:02:18.261Z"
+   },
+   {
+    "prompt": "meatpacking.drinks.none.short",
+    "run": 1,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "brass_monkey",
+     "common_ground_bar",
+     "the_tippler",
+     "the_top_of_the_standard"
+    ],
+    "created_at": "2026-12-12T06:02:17.282Z"
+   },
+   {
+    "prompt": "meatpacking.drinks.none.short",
+    "run": 2,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "brass_monkey",
+     "common_ground_bar",
+     "the_tippler",
+     "the_top_of_the_standard"
+    ],
+    "created_at": "2026-12-12T06:02:19.149Z"
+   },
+   {
+    "prompt": "meatpacking.drinks.reservations.short",
+    "run": 0,
+    "status": "no_answer",
+    "businesses_mentioned_in_order": [],
+    "created_at": "2026-12-12T06:02:21.608Z"
+   },
+   {
+    "prompt": "meatpacking.drinks.reservations.short",
+    "run": 1,
+    "status": "no_answer",
+    "businesses_mentioned_in_order": [],
+    "created_at": "2026-12-12T06:02:20.788Z"
+   },
+   {
+    "prompt": "meatpacking.drinks.reservations.short",
+    "run": 2,
+    "status": "no_answer",
+    "businesses_mentioned_in_order": [],
+    "created_at": "2026-12-12T06:02:22.678Z"
+   },
+   {
+    "prompt": "meatpacking.drinks.quiet.short",
+    "run": 0,
+    "status": "no_answer",
+    "businesses_mentioned_in_order": [],
+    "created_at": "2026-12-12T06:02:23.348Z"
+   },
+   {
+    "prompt": "meatpacking.drinks.quiet.short",
+    "run": 1,
+    "status": "no_answer",
+    "businesses_mentioned_in_order": [],
+    "created_at": "2026-12-12T06:02:24.269Z"
+   },
+   {
+    "prompt": "meatpacking.drinks.quiet.short",
+    "run": 2,
+    "status": "no_answer",
+    "businesses_mentioned_in_order": [],
+    "created_at": "2026-12-12T06:02:24.682Z"
+   },
+   {
+    "prompt": "meatpacking.drinks.none.conversational",
+    "run": 0,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "brass_monkey",
+     "the_standard_biergarten",
+     "le_bain"
+    ],
+    "created_at": "2026-12-12T06:02:28.059Z"
+   },
+   {
+    "prompt": "meatpacking.drinks.none.conversational",
+    "run": 1,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "brass_monkey",
+     "the_standard_biergarten",
+     "le_bain"
+    ],
+    "created_at": "2026-12-12T06:02:29.186Z"
+   },
+   {
+    "prompt": "meatpacking.drinks.none.conversational",
+    "run": 2,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "brass_monkey",
+     "the_standard_biergarten",
+     "le_bain"
+    ],
+    "created_at": "2026-12-12T06:02:31.951Z"
+   },
+   {
+    "prompt": "meatpacking.drinks.reservations.conversational",
+    "run": 0,
+    "status": "ok",
+    "businesses_mentioned_in_order": [],
+    "created_at": "2026-12-12T06:02:32.565Z"
+   },
+   {
+    "prompt": "meatpacking.drinks.reservations.conversational",
+    "run": 1,
+    "status": "ok",
+    "businesses_mentioned_in_order": [],
+    "created_at": "2026-12-12T06:02:33.181Z"
+   },
+   {
+    "prompt": "meatpacking.drinks.reservations.conversational",
+    "run": 2,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "common_ground_bar",
+     "sirrah",
+     "stk_steakhouse",
+     "genesis_house",
+     "the_standard_grill",
+     "meduza_mediterrania_new_york"
+    ],
+    "created_at": "2026-12-12T06:02:36.337Z"
+   },
+   {
+    "prompt": "meatpacking.drinks.quiet.conversational",
+    "run": 0,
+    "status": "no_answer",
+    "businesses_mentioned_in_order": [],
+    "created_at": "2026-12-12T06:02:36.762Z"
+   },
+   {
+    "prompt": "meatpacking.drinks.quiet.conversational",
+    "run": 1,
+    "status": "no_answer",
+    "businesses_mentioned_in_order": [],
+    "created_at": "2026-12-12T06:02:36.864Z"
+   },
+   {
+    "prompt": "meatpacking.drinks.quiet.conversational",
+    "run": 2,
+    "status": "no_answer",
+    "businesses_mentioned_in_order": [],
+    "created_at": "2026-12-12T06:02:40.244Z"
+   }
+  ],
+  "retrieval": [
+   {
+    "prompt": "meatpacking.date_night.vegetarian.short",
+    "query": "date night restaurants in the Meatpacking District with vegetarian options",
+    "fetched_at": "2026-12-12T05:57:57.761Z",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+     "latitude": 40.7406,
+     "longitude": -74.008,
+     "radius": 1000
+    },
+    "organic": 2,
+    "fetchedPages": 1,
+    "localCards": 3,
+    "skippedResults": 0,
+    "skippedPlaces": 0,
+    "invalidPageTimestamps": 0,
+    "editable_homepage": false,
+    "evidence": [
+     {
+      "channel": "organic",
+      "rank": 1,
+      "url": "https://www.yelp.com/search?find_desc=Vegetarian+Options&find_loc=New+York%2C+NY",
+      "sha256": "d4dd3534de8685ea5caa11c5a305380d985d2c05ca80660de089326bd020d3de"
+     },
+     {
+      "channel": "organic",
+      "rank": 2,
+      "url": "https://www.tripadvisor.com.my/Restaurants-g60763-zfz10665-New_York_City_New_York.html",
+      "sha256": "91eab9523296de84f78474d2a27d4a678e26b3da33319118377e923cce4271f7"
+     },
+     {
+      "channel": "local_pack",
+      "rank": 1,
+      "url": "https://www.google.com/maps?cid=7306341737550859982",
+      "sha256": "304cd1d278d2a2334a5e9ff9f0fbe77494501c68d00996246ada6ab641091de1"
+     },
+     {
+      "channel": "local_pack",
+      "rank": 2,
+      "url": "https://www.google.com/maps?cid=5107965182233351918",
+      "sha256": "3e9d2f20616a3ceda7daac246128b7fd3a65114bdcab307543628e797b7d64d6"
+     },
+     {
+      "channel": "local_pack",
+      "rank": 3,
+      "url": "https://www.google.com/maps?cid=12290558862799188646",
+      "sha256": "e97151f8e2b1e438a2d744d6914cbae586a3cb73335c05d1dca694a334c3a7b1"
+     }
+    ]
+   },
+   {
+    "prompt": "meatpacking.date_night.reservations.short",
+    "query": "date night restaurants in the Meatpacking District that take reservations",
+    "fetched_at": "2026-12-12T05:57:57.762Z",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+     "latitude": 40.7406,
+     "longitude": -74.008,
+     "radius": 1000
+    },
+    "organic": 2,
+    "fetchedPages": 2,
+    "localCards": 3,
+    "skippedResults": 0,
+    "skippedPlaces": 0,
+    "invalidPageTimestamps": 0,
+    "editable_homepage": false,
+    "evidence": [
+     {
+      "channel": "organic",
+      "rank": 1,
+      "url": "https://www.opentable.com/nearby/restaurants-near-me-meatpacking-district-ny",
+      "sha256": "1631d6c2e014aa34327914c759e19538b5506536bb3dbbb20d31ff0e9c1aa236"
+     },
+     {
+      "channel": "organic",
+      "rank": 2,
+      "url": "https://www.opentable.com/features/best-restaurants-with-great-bar-scene-meatpacking-district-ny",
+      "sha256": "be9796a991d9ae0d87efb7c814cdf1154fe1620d1eb1c1fd1c654fb0ded51e60"
+     },
+     {
+      "channel": "local_pack",
+      "rank": 1,
+      "url": "https://www.google.com/maps?cid=13987555211714347348",
+      "sha256": "98ad930a02274104ef001bdd3449033d2d6837f9f3325a845de49ca22c425a32"
+     },
+     {
+      "channel": "local_pack",
+      "rank": 2,
+      "url": "https://www.google.com/maps?cid=1791891900783710579",
+      "sha256": "fe9d3f58241a21e201d45b5bf2d827af5fe97035997871d14452fb2d6816f5e5"
+     },
+     {
+      "channel": "local_pack",
+      "rank": 3,
+      "url": "https://www.google.com/maps?cid=2897382073355641165",
+      "sha256": "f932092049f5c3e5231c6c762cd9522b871d0128f4ff37393c00e4e9ff57fe17"
+     }
+    ]
+   },
+   {
+    "prompt": "meatpacking.date_night.quiet.short",
+    "query": "date night restaurants in the Meatpacking District quiet enough to talk",
+    "fetched_at": "2026-12-12T05:57:57.762Z",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+     "latitude": 40.7406,
+     "longitude": -74.008,
+     "radius": 1000
+    },
+    "organic": 2,
+    "fetchedPages": 1,
+    "localCards": 3,
+    "skippedResults": 0,
+    "skippedPlaces": 0,
+    "invalidPageTimestamps": 0,
+    "editable_homepage": false,
+    "evidence": [
+     {
+      "channel": "organic",
+      "rank": 1,
+      "url": "https://tableagent.com/new-york-city/occasion/quiet-conversation/",
+      "sha256": "431e3ece12b1b6b229591476fd65d6a51aba82a4c84c77ad09818c5f2623af64"
+     },
+     {
+      "channel": "organic",
+      "rank": 2,
+      "url": "https://www.lemon8-app.com/experience/cozy-and-intimate-nyc-restaurants?region=us",
+      "sha256": "b1221b67a742a901844b7fb0c72be46e5b940d2786f67907fef49af206560725"
+     },
+     {
+      "channel": "local_pack",
+      "rank": 1,
+      "url": "https://www.google.com/maps?cid=12290558862799188646",
+      "sha256": "e97151f8e2b1e438a2d744d6914cbae586a3cb73335c05d1dca694a334c3a7b1"
+     },
+     {
+      "channel": "local_pack",
+      "rank": 2,
+      "url": "https://www.google.com/maps?cid=3977347426220601876",
+      "sha256": "203aff56aaee8663a6157d44e247570c0167e5a8804da9c87cd5ad094495f611"
+     },
+     {
+      "channel": "local_pack",
+      "rank": 3,
+      "url": "https://www.google.com/maps?cid=2952356239450109183",
+      "sha256": "bf8888314e70826a3a3850bbbf6d336c7702a803e4ffb224cc477f2ab9b6a907"
+     }
+    ]
+   },
+   {
+    "prompt": "meatpacking.date_night.vegetarian.conversational",
+    "query": "I'm looking for a good date night restaurant in the Meatpacking District with good vegetarian options. Where would you suggest?",
+    "fetched_at": "2026-12-12T05:57:57.762Z",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+     "latitude": 40.7406,
+     "longitude": -74.008,
+     "radius": 1000
+    },
+    "organic": 2,
+    "fetchedPages": 0,
+    "localCards": 3,
+    "skippedResults": 0,
+    "skippedPlaces": 0,
+    "invalidPageTimestamps": 0,
+    "editable_homepage": false,
+    "evidence": [
+     {
+      "channel": "organic",
+      "rank": 1,
+      "url": "https://willownewyork.com/vegan-date-night-nyc/",
+      "sha256": "942cc840ce6ad893ed12d178f99f38fe64ecb615ec4c4ec969cc3efbb94fd0d1"
+     },
+     {
+      "channel": "organic",
+      "rank": 2,
+      "url": "https://www.yelp.com/search?find_loc=Eleven+Madison+Ave%2C+New+York%2C+NY+10010&cflt=vegetarian",
+      "sha256": "e11c8d72b2dc42a63180e233ba58de2bd8e4451d57cdad4adc3d6b11443c2624"
+     },
+     {
+      "channel": "local_pack",
+      "rank": 1,
+      "url": "https://www.google.com/maps?cid=5107965182233351918",
+      "sha256": "3e9d2f20616a3ceda7daac246128b7fd3a65114bdcab307543628e797b7d64d6"
+     },
+     {
+      "channel": "local_pack",
+      "rank": 2,
+      "url": "https://www.google.com/maps?cid=7306341737550859982",
+      "sha256": "304cd1d278d2a2334a5e9ff9f0fbe77494501c68d00996246ada6ab641091de1"
+     },
+     {
+      "channel": "local_pack",
+      "rank": 3,
+      "url": "https://www.google.com/maps?cid=18175305289442408288",
+      "sha256": "b2a2bf8685e6ee2742b2a655cd2f2b934f0f920a4a096fc6792bb16e3feae7ef"
+     }
+    ]
+   },
+   {
+    "prompt": "meatpacking.date_night.reservations.conversational",
+    "query": "I'm looking for a good date night restaurant in the Meatpacking District that takes reservations. Where would you suggest?",
+    "fetched_at": "2026-12-12T05:58:14.698Z",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+     "latitude": 40.7406,
+     "longitude": -74.008,
+     "radius": 1000
+    },
+    "organic": 2,
+    "fetchedPages": 0,
+    "localCards": 0,
+    "skippedResults": 0,
+    "skippedPlaces": 0,
+    "invalidPageTimestamps": 0,
+    "editable_homepage": false,
+    "evidence": [
+     {
+      "channel": "organic",
+      "rank": 1,
+      "url": "https://www.tripadvisor.com/Restaurants-g60763-zfn7212958-zfp3-New_York_City_New_York.html",
+      "sha256": "83c56b211da4b3fdf8592857a33f585ff2de8c06892e08a8d8965d5264954f31"
+     },
+     {
+      "channel": "organic",
+      "rank": 2,
+      "url": "https://www.facebook.com/fb-answers/best-date-night-restaurants-charlottesville/",
+      "sha256": "d5bf9f2ae22309d90d5218903d6ba0dd16b5ae480cb4d672e94e31b4d0a84bea"
+     }
+    ]
+   },
+   {
+    "prompt": "meatpacking.date_night.quiet.conversational",
+    "query": "I'm looking for a good date night restaurant in the Meatpacking District that's quiet enough to have a conversation. Where would you suggest?",
+    "fetched_at": "2026-12-12T05:58:14.747Z",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+     "latitude": 40.7406,
+     "longitude": -74.008,
+     "radius": 1000
+    },
+    "organic": 2,
+    "fetchedPages": 1,
+    "localCards": 3,
+    "skippedResults": 0,
+    "skippedPlaces": 0,
+    "invalidPageTimestamps": 0,
+    "editable_homepage": false,
+    "evidence": [
+     {
+      "channel": "organic",
+      "rank": 1,
+      "url": "https://www.atly.com/united-states/new-york/new-york/meatpacking-district/best-relaxing-spot-unique",
+      "sha256": "4367bcebede0f841390e3a47b64c9f922f4f9bee692dfb8c6487251181362a6f"
+     },
+     {
+      "channel": "organic",
+      "rank": 2,
+      "url": "https://www.lemon8-app.com/experience/romantic-restaurants-in-meatpacking-district?region=us",
+      "sha256": "8f1b3a022c38413cb7324fe9a871bf25c689bd26ce87abf4f480278436d93c4f"
+     },
+     {
+      "channel": "local_pack",
+      "rank": 1,
+      "url": "https://www.google.com/maps?cid=7929946259465693744",
+      "sha256": "ffd6e83c128c7d12a6d8aa7bcda2efb743a61bb38e1a26166265ea49b28d2f43"
+     },
+     {
+      "channel": "local_pack",
+      "rank": 2,
+      "url": "https://www.google.com/maps?cid=3977347426220601876",
+      "sha256": "203aff56aaee8663a6157d44e247570c0167e5a8804da9c87cd5ad094495f611"
+     },
+     {
+      "channel": "local_pack",
+      "rank": 3,
+      "url": "https://www.google.com/maps?cid=5697715061645247856",
+      "sha256": "f2dc4cf900eccfaec023de012b12a5639de0c2299c9ee532a5dd7cd9595c0cc5"
+     }
+    ]
+   },
+   {
+    "prompt": "meatpacking.cheap_eats.open_late.short",
+    "query": "cheap eats in the Meatpacking District open late",
+    "fetched_at": "2026-12-12T05:58:15.125Z",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+     "latitude": 40.7406,
+     "longitude": -74.008,
+     "radius": 1000
+    },
+    "organic": 2,
+    "fetchedPages": 1,
+    "localCards": 3,
+    "skippedResults": 0,
+    "skippedPlaces": 0,
+    "invalidPageTimestamps": 0,
+    "editable_homepage": false,
+    "evidence": [
+     {
+      "channel": "organic",
+      "rank": 1,
+      "url": "https://www.dirtcheapnyc.com/cheap-late-night-eats-in-new-york-city/",
+      "sha256": "357ae321d8a90ded94adf339a887a2dc135c5cc3ba0c7ef47053261b2ed82d03"
+     },
+     {
+      "channel": "organic",
+      "rank": 2,
+      "url": "https://www.keemeatsb.com/late-night-nyc-eats-list",
+      "sha256": "adf00092ab1e213dfd93704fb47fe2e6338391df94b00e8493afc02ccd5ec5a8"
+     },
+     {
+      "channel": "local_pack",
+      "rank": 1,
+      "url": "https://www.google.com/maps?cid=2344270427332109724",
+      "sha256": "85147b5f1d7664f24c8016860047a3cebe762d6ac90c42e4013f17a9f9185ab7"
+     },
+     {
+      "channel": "local_pack",
+      "rank": 2,
+      "url": "https://www.google.com/maps?cid=14866075438674224979",
+      "sha256": "762f59f3674827a37d0d16c57b7e5e6f9102d4f572b4cd27a293ecb9f9e8fff4"
+     },
+     {
+      "channel": "local_pack",
+      "rank": 3,
+      "url": "https://www.google.com/maps?cid=5894877601649941087",
+      "sha256": "691205f949cc7ca8c24c6d7beda314a36624bd33520cf74c544c5d0c3c57b9b3"
+     }
+    ]
+   },
+   {
+    "prompt": "meatpacking.cheap_eats.vegetarian.short",
+    "query": "cheap eats in the Meatpacking District with vegetarian options",
+    "fetched_at": "2026-12-12T05:58:16.428Z",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+     "latitude": 40.7406,
+     "longitude": -74.008,
+     "radius": 1000
+    },
+    "organic": 2,
+    "fetchedPages": 1,
+    "localCards": 3,
+    "skippedResults": 0,
+    "skippedPlaces": 0,
+    "invalidPageTimestamps": 0,
+    "editable_homepage": false,
+    "evidence": [
+     {
+      "channel": "organic",
+      "rank": 1,
+      "url": "https://www.opentable.com/cuisine/best-vegan-restaurants-new-york-tri-state-area-manhattan-meatpacking-district",
+      "sha256": "f71f7fc3dd228d52cab1f1ccc9a60e982bbe776ebfed85fa54cdee52372da5c1"
+     },
+     {
+      "channel": "organic",
+      "rank": 2,
+      "url": "https://www.facebook.com/groups/newyorktraveltipsadviceandinspiration/posts/1809909619890886/",
+      "sha256": "5645595a6b184275b928a83211f427730fd292c7be37ebbf07194f70d5bb9103"
+     },
+     {
+      "channel": "local_pack",
+      "rank": 1,
+      "url": "https://www.google.com/maps?cid=6650409151579872092",
+      "sha256": "9142e33e6cc34ccb5e59b94ad1d34a899b1e7b790ae662194e8607827c67b8ff"
+     },
+     {
+      "channel": "local_pack",
+      "rank": 2,
+      "url": "https://www.google.com/maps?cid=13311393129938787980",
+      "sha256": "e29094e43ec109a2de43e315d520fcaf82255b9bfddda1d6ba45a86ecf64003e"
+     },
+     {
+      "channel": "local_pack",
+      "rank": 3,
+      "url": "https://www.google.com/maps?cid=4344974904450175919",
+      "sha256": "74e9e570316cc621604b3195f7c3282ed785878c329aaa98ebaa57c3aed46cde"
+     }
+    ]
+   },
+   {
+    "prompt": "meatpacking.cheap_eats.reservations.short",
+    "query": "cheap eats in the Meatpacking District that take reservations",
+    "fetched_at": "2026-12-12T05:58:31.668Z",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+     "latitude": 40.7406,
+     "longitude": -74.008,
+     "radius": 1000
+    },
+    "organic": 2,
+    "fetchedPages": 1,
+    "localCards": 3,
+    "skippedResults": 0,
+    "skippedPlaces": 0,
+    "invalidPageTimestamps": 0,
+    "editable_homepage": false,
+    "evidence": [
+     {
+      "channel": "organic",
+      "rank": 1,
+      "url": "https://www.tripadvisor.co.uk/Restaurants-g60763-zfn7212958-New_York_City_New_York.html",
+      "sha256": "dc414344ef3b1b7c7bdf0ab367bbb9f84fd47ad98c04cf04190e013b2f7b9c98"
+     },
+     {
+      "channel": "organic",
+      "rank": 2,
+      "url": "https://www.opentable.com/features/best-date-night-restaurants-meatpacking-district-ny",
+      "sha256": "7a914b09821c617a85509922f051884f71711a1a209c815f56c5da68b05754fe"
+     },
+     {
+      "channel": "local_pack",
+      "rank": 1,
+      "url": "https://www.google.com/maps?cid=7929946259465693744",
+      "sha256": "ffd6e83c128c7d12a6d8aa7bcda2efb743a61bb38e1a26166265ea49b28d2f43"
+     },
+     {
+      "channel": "local_pack",
+      "rank": 2,
+      "url": "https://www.google.com/maps?cid=13444301795238114692",
+      "sha256": "dffa9f54927b887750a55083244dccb71f2182eae684a0a4f6d65ddf2a412816"
+     },
+     {
+      "channel": "local_pack",
+      "rank": 3,
+      "url": "https://www.google.com/maps?cid=14163327791394332186",
+      "sha256": "8e42f49044d695f110caf030da17fd6a69a6cc9ac187ae7fe9084c40f4caa2cb"
+     }
+    ]
+   },
+   {
+    "prompt": "meatpacking.cheap_eats.open_late.conversational",
+    "query": "I'm a student on a budget and want somewhere cheap to eat in the Meatpacking District that's open late. Any recommendations?",
+    "fetched_at": "2026-12-12T05:58:32.732Z",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+     "latitude": 40.7406,
+     "longitude": -74.008,
+     "radius": 1000
+    },
+    "organic": 2,
+    "fetchedPages": 0,
+    "localCards": 3,
+    "skippedResults": 0,
+    "skippedPlaces": 0,
+    "invalidPageTimestamps": 0,
+    "editable_homepage": false,
+    "evidence": [
+     {
+      "channel": "organic",
+      "rank": 1,
+      "url": "https://www.facebook.com/fb-answers/nyc-late-night-eating-spots/",
+      "sha256": "f8bbeadeb3835ec3bac837a8cdcad52a34e076c605226db73d8c1ff5dad8e49f"
+     },
+     {
+      "channel": "organic",
+      "rank": 2,
+      "url": "https://www.yelp.com/search?find_desc=24+Hour+Food&find_loc=Financial+District%2C+Manhattan%2C+NY",
+      "sha256": "5cac974afc537438c2f7867694b3bf881afcf751b5bc7d3344e4daef4faf0f10"
+     },
+     {
+      "channel": "local_pack",
+      "rank": 1,
+      "url": "https://www.google.com/maps?cid=7929946259465693744",
+      "sha256": "ffd6e83c128c7d12a6d8aa7bcda2efb743a61bb38e1a26166265ea49b28d2f43"
+     },
+     {
+      "channel": "local_pack",
+      "rank": 2,
+      "url": "https://www.google.com/maps?cid=2344270427332109724",
+      "sha256": "85147b5f1d7664f24c8016860047a3cebe762d6ac90c42e4013f17a9f9185ab7"
+     },
+     {
+      "channel": "local_pack",
+      "rank": 3,
+      "url": "https://www.google.com/maps?cid=5154031549063042455",
+      "sha256": "6b9654311850e6ef89566baf8400150e896f4a3936b1469993ce04876839b9cc"
+     }
+    ]
+   },
+   {
+    "prompt": "meatpacking.cheap_eats.vegetarian.conversational",
+    "query": "I'm a student on a budget and want somewhere cheap to eat in the Meatpacking District with good vegetarian options. Any recommendations?",
+    "fetched_at": "2026-12-12T05:58:34.186Z",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+     "latitude": 40.7406,
+     "longitude": -74.008,
+     "radius": 1000
+    },
+    "organic": 2,
+    "fetchedPages": 0,
+    "localCards": 3,
+    "skippedResults": 0,
+    "skippedPlaces": 0,
+    "invalidPageTimestamps": 0,
+    "editable_homepage": false,
+    "evidence": [
+     {
+      "channel": "organic",
+      "rank": 1,
+      "url": "https://www.reddit.com/r/AskNYC/comments/y99gam/family_visiting_from_out_of_town_recommend/",
+      "sha256": "1761e8c6b31cf22ac21278d0c9732ad560e696206a8b54b423bebeaea0d1a39c"
+     },
+     {
+      "channel": "organic",
+      "rank": 2,
+      "url": "https://www.atly.com/united-states/new-york/new-york/park-slope/best-affordable-vegetarian",
+      "sha256": "6f8217902a77ea5d219adf84cfb79f32a79753a5bf3ed0ae0cfe1cf2e7ca883d"
+     },
+     {
+      "channel": "local_pack",
+      "rank": 1,
+      "url": "https://www.google.com/maps?cid=16818125685697655499",
+      "sha256": "fe19af356af4ad3d21f3869221c1e5b5dc8b220680bb62585c2551fc96040ab5"
+     },
+     {
+      "channel": "local_pack",
+      "rank": 2,
+      "url": "https://www.google.com/maps?cid=18175305289442408288",
+      "sha256": "b2a2bf8685e6ee2742b2a655cd2f2b934f0f920a4a096fc6792bb16e3feae7ef"
+     },
+     {
+      "channel": "local_pack",
+      "rank": 3,
+      "url": "https://www.google.com/maps?cid=3911981252534241010",
+      "sha256": "e790b2dacae6681338516512fdaeabbaee7743f3b905e1fc2661318e0146484f"
+     }
+    ]
+   },
+   {
+    "prompt": "meatpacking.cheap_eats.reservations.conversational",
+    "query": "I'm a student on a budget and want somewhere cheap to eat in the Meatpacking District that takes reservations. Any recommendations?",
+    "fetched_at": "2026-12-12T05:58:42.506Z",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+     "latitude": 40.7406,
+     "longitude": -74.008,
+     "radius": 1000
+    },
+    "organic": 2,
+    "fetchedPages": 2,
+    "localCards": 3,
+    "skippedResults": 0,
+    "skippedPlaces": 0,
+    "invalidPageTimestamps": 0,
+    "editable_homepage": false,
+    "evidence": [
+     {
+      "channel": "organic",
+      "rank": 1,
+      "url": "https://www.lemon8-app.com/discover/affordble%20restaurants%20with%20great%20food%20in%20nyc?region=au",
+      "sha256": "e2c523faab9144e5f037f89fcbe400718e1e5a8ad8e4e79330da42a30d337a0b"
+     },
+     {
+      "channel": "organic",
+      "rank": 2,
+      "url": "https://wanderlog.com/list/geoCategory/21439/best-cheap-eats-in-new-york-city",
+      "sha256": "bce591e755c09ae2edafd5cc1e6da12cd13dad6925171dff3f799f6f6039bdb3"
+     },
+     {
+      "channel": "local_pack",
+      "rank": 1,
+      "url": "https://www.google.com/maps?cid=7929946259465693744",
+      "sha256": "ffd6e83c128c7d12a6d8aa7bcda2efb743a61bb38e1a26166265ea49b28d2f43"
+     },
+     {
+      "channel": "local_pack",
+      "rank": 2,
+      "url": "https://www.google.com/maps?cid=11464704078040113292",
+      "sha256": "73b9bee39325ce3df6cd628a2c0ad2ea66864c55bbb1ff3734cd7ca302a7e959"
+     },
+     {
+      "channel": "local_pack",
+      "rank": 3,
+      "url": "https://www.google.com/maps?cid=17495734951415132173",
+      "sha256": "49a0f394ffe21f263a01bbc3d2f9cfc5b2c145fc795c0908c2112fb90e4d9219"
+     }
+    ]
+   },
+   {
+    "prompt": "meatpacking.group_dinner.none.short",
+    "query": "restaurants for a group of 8 in the Meatpacking District",
+    "fetched_at": "2026-12-12T05:58:48.754Z",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+     "latitude": 40.7406,
+     "longitude": -74.008,
+     "radius": 1000
+    },
+    "organic": 2,
+    "fetchedPages": 0,
+    "localCards": 3,
+    "skippedResults": 0,
+    "skippedPlaces": 0,
+    "invalidPageTimestamps": 0,
+    "editable_homepage": false,
+    "evidence": [
+     {
+      "channel": "organic",
+      "rank": 1,
+      "url": "https://blog.giftya.com/article/here-are-the-best-restaurants-in-the-meatpacking-district-nyc",
+      "sha256": "e071aa18c97be73a9cd0ea0aeb00e7441d415962a48dbb0f9328f9f0e16d112f"
+     },
+     {
+      "channel": "organic",
+      "rank": 2,
+      "url": "https://www.opentable.com/cuisine/best-international-restaurants-meatpacking-district-ny",
+      "sha256": "3975066ff1c358c382ec93cbace4e0fa664ba09c1db9eab27c5ba887d04894d2"
+     },
+     {
+      "channel": "local_pack",
+      "rank": 1,
+      "url": "https://www.google.com/maps?cid=7929946259465693744",
+      "sha256": "ffd6e83c128c7d12a6d8aa7bcda2efb743a61bb38e1a26166265ea49b28d2f43"
+     },
+     {
+      "channel": "local_pack",
+      "rank": 2,
+      "url": "https://www.google.com/maps?cid=910721562886259918",
+      "sha256": "cba6dc8885a6d03c86ca918fc03853c5353c8f75cb8622e703fbbeee9680d717"
+     },
+     {
+      "channel": "local_pack",
+      "rank": 3,
+      "url": "https://www.google.com/maps?cid=11571933353988408965",
+      "sha256": "3c71658ddd2178becb64319d4c83c42b5c599454231df7f5927af75ee849ca3e"
+     }
+    ]
+   },
+   {
+    "prompt": "meatpacking.group_dinner.open_late.short",
+    "query": "restaurants for a group of 8 in the Meatpacking District open late",
+    "fetched_at": "2026-12-12T05:58:59.116Z",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+     "latitude": 40.7406,
+     "longitude": -74.008,
+     "radius": 1000
+    },
+    "organic": 2,
+    "fetchedPages": 1,
+    "localCards": 3,
+    "skippedResults": 0,
+    "skippedPlaces": 0,
+    "invalidPageTimestamps": 0,
+    "editable_homepage": false,
+    "evidence": [
+     {
+      "channel": "organic",
+      "rank": 1,
+      "url": "https://www.yelp.com/collection/Nx_e7Y5e50uLMjbB20CXfQ",
+      "sha256": "02b2622f385c233cfeb5ce48c30be50032aa09e148ffae4287618e4291b93b77"
+     },
+     {
+      "channel": "organic",
+      "rank": 2,
+      "url": "https://www.yelp.com/search?find_desc=Large+Group+Dinner&find_loc=Manhattan%2C+NY",
+      "sha256": "80125792e530c93111016c84547fbaac11e7e9c88efc72aaef3e76b03c3ae183"
+     },
+     {
+      "channel": "local_pack",
+      "rank": 1,
+      "url": "https://www.google.com/maps?cid=5599932602647435555",
+      "sha256": "5294a9fcaa6f009cdea4e563545f7d1f47834c7832d9cfcf96965f1a6837944e"
+     },
+     {
+      "channel": "local_pack",
+      "rank": 2,
+      "url": "https://www.google.com/maps?cid=17586914493948206005",
+      "sha256": "627bd5822aa339b65fcb20fb2248e324d6b8b9c953d4ec886f00367931f7a5c0"
+     },
+     {
+      "channel": "local_pack",
+      "rank": 3,
+      "url": "https://www.google.com/maps?cid=17495734951415132173",
+      "sha256": "49a0f394ffe21f263a01bbc3d2f9cfc5b2c145fc795c0908c2112fb90e4d9219"
+     }
+    ]
+   },
+   {
+    "prompt": "meatpacking.group_dinner.vegetarian.short",
+    "query": "restaurants for a group of 8 in the Meatpacking District with vegetarian options",
+    "fetched_at": "2026-12-12T05:59:02.773Z",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+     "latitude": 40.7406,
+     "longitude": -74.008,
+     "radius": 1000
+    },
+    "organic": 6,
+    "fetchedPages": 1,
+    "localCards": 3,
+    "skippedResults": 0,
+    "skippedPlaces": 0,
+    "invalidPageTimestamps": 0,
+    "editable_homepage": false,
+    "evidence": [
+     {
+      "channel": "organic",
+      "rank": 1,
+      "url": "https://www.facebook.com/groups/what.to.do.in.new.york/posts/2329681930697767/",
+      "sha256": "344ed0ddf08a6cf8ebb07a7162c8351b57bfa780172602e2ef7a9b1661803585"
+     },
+     {
+      "channel": "organic",
+      "rank": 2,
+      "url": "https://www.tripadvisor.com/ShowTopic-g60763-i5-k5395609-Restaurant_for_vegetarians_and_meat_eaters-New_York_City_New_York.html",
+      "sha256": "2306921890604354a3f74e9607d9a5a5139ccdde1980a1f921548c9c74dc7da1"
+     },
+     {
+      "channel": "organic",
+      "rank": 3,
+      "url": "https://www.facebook.com/groups/3135585626680301/posts/3668371910068334/",
+      "sha256": "0c706e309f6db8ae354f2f12bc93e5502663d7125af7597bf7f075160c2c795a"
+     },
+     {
+      "channel": "organic",
+      "rank": 4,
+      "url": "https://www.yelp.com/search?find_desc=Birthday+Party+Vegetarian+Restaurant&find_loc=New+York%2C+NY",
+      "sha256": "dbeb3b4785ac2bacd3d93e03b76001dec333948407d1d52d0d25438d4d52b5b0"
+     },
+     {
+      "channel": "organic",
+      "rank": 5,
+      "url": "https://www.facebook.com/groups/what.to.do.in.new.york/posts/2551675868498371/",
+      "sha256": "7fdda3c121cacec458e103987e550577c2df01459bae82f5e0dad9cefc18f25d"
+     },
+     {
+      "channel": "organic",
+      "rank": 6,
+      "url": "https://www.yelp.com/search?find_desc=Restaurants+Vegetarian&find_loc=Gramercy%2C+Manhattan%2C+NY",
+      "sha256": "af76ede106e724851742aef9988e9c9535e9fc9749bbdc63915003ff62477baf"
+     },
+     {
+      "channel": "local_pack",
+      "rank": 1,
+      "url": "https://www.google.com/maps?cid=18175305289442408288",
+      "sha256": "255dd5a5fa8677626eed1585754640f5627f8961d023d5d669f1a8a019776e96"
+     },
+     {
+      "channel": "local_pack",
+      "rank": 2,
+      "url": "https://www.google.com/maps?cid=5107965182233351918",
+      "sha256": "3e9d2f20616a3ceda7daac246128b7fd3a65114bdcab307543628e797b7d64d6"
+     },
+     {
+      "channel": "local_pack",
+      "rank": 3,
+      "url": "https://www.google.com/maps?cid=17586914493948206005",
+      "sha256": "627bd5822aa339b65fcb20fb2248e324d6b8b9c953d4ec886f00367931f7a5c0"
+     }
+    ]
+   },
+   {
+    "prompt": "meatpacking.group_dinner.none.conversational",
+    "query": "I need a restaurant for a group dinner of about 8 people in the Meatpacking District. What are my best options?",
+    "fetched_at": "2026-12-12T05:59:02.912Z",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+     "latitude": 40.7406,
+     "longitude": -74.008,
+     "radius": 1000
+    },
+    "organic": 2,
+    "fetchedPages": 0,
+    "localCards": 3,
+    "skippedResults": 0,
+    "skippedPlaces": 0,
+    "invalidPageTimestamps": 0,
+    "editable_homepage": false,
+    "evidence": [
+     {
+      "channel": "organic",
+      "rank": 1,
+      "url": "https://www.yelp.com/search?find_desc=Client+Dinner&find_loc=Meatpacking+District%2C+Manhattan%2C+NY",
+      "sha256": "a36a9591ab255e495e0e12be8e0b9d1ae41b43fb98271fb316fdb454143662a9"
+     },
+     {
+      "channel": "organic",
+      "rank": 2,
+      "url": "https://www.atly.com/united-states/new-york/new-york/meatpacking-district/best-dinner-spots-food",
+      "sha256": "ca228f2e5961ea9059fca76185116c4e4cb764ad5f6c53b43ddfe643e3b6e86d"
+     },
+     {
+      "channel": "local_pack",
+      "rank": 1,
+      "url": "https://www.google.com/maps?cid=17586914493948206005",
+      "sha256": "627bd5822aa339b65fcb20fb2248e324d6b8b9c953d4ec886f00367931f7a5c0"
+     },
+     {
+      "channel": "local_pack",
+      "rank": 2,
+      "url": "https://www.google.com/maps?cid=16434010972841156326",
+      "sha256": "579f792c1871a8ee53f71c41b380309e9b315ab3e094b5630b4a0dcc07af6523"
+     },
+     {
+      "channel": "local_pack",
+      "rank": 3,
+      "url": "https://www.google.com/maps?cid=17495734951415132173",
+      "sha256": "49a0f394ffe21f263a01bbc3d2f9cfc5b2c145fc795c0908c2112fb90e4d9219"
+     }
+    ]
+   },
+   {
+    "prompt": "meatpacking.group_dinner.open_late.conversational",
+    "query": "I need a restaurant for a group dinner of about 8 people in the Meatpacking District that's open late. What are my best options?",
+    "fetched_at": "2026-12-12T05:59:04.498Z",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+     "latitude": 40.7406,
+     "longitude": -74.008,
+     "radius": 1000
+    },
+    "organic": 2,
+    "fetchedPages": 1,
+    "localCards": 3,
+    "skippedResults": 0,
+    "skippedPlaces": 0,
+    "invalidPageTimestamps": 0,
+    "editable_homepage": false,
+    "evidence": [
+     {
+      "channel": "organic",
+      "rank": 1,
+      "url": "https://www.yelp.com/search?find_desc=Restaurants+For+Large+Parties&find_loc=New+York%2C+NY&start=10",
+      "sha256": "d7112cbe2e8e9f4943051f8f4fa3c880d4976f565dab873d926f137d9c087d10"
+     },
+     {
+      "channel": "organic",
+      "rank": 2,
+      "url": "https://thevendry.com/discussions/yMO3Tnjm/which-are-the-ideal-nyc-restaurants-for-group-dining",
+      "sha256": "0ba4d6e4096b87d5660a72649009eb9bff1bf7846325503eb8690829d95d339c"
+     },
+     {
+      "channel": "local_pack",
+      "rank": 1,
+      "url": "https://www.google.com/maps?cid=5662111230785384436",
+      "sha256": "a2659bca75dd772f5e2e1ce211790aacb1c1304782de2e8c6a75a173d7c8bc52"
+     },
+     {
+      "channel": "local_pack",
+      "rank": 2,
+      "url": "https://www.google.com/maps?cid=7929946259465693744",
+      "sha256": "ffd6e83c128c7d12a6d8aa7bcda2efb743a61bb38e1a26166265ea49b28d2f43"
+     },
+     {
+      "channel": "local_pack",
+      "rank": 3,
+      "url": "https://www.google.com/maps?cid=16434010972841156326",
+      "sha256": "579f792c1871a8ee53f71c41b380309e9b315ab3e094b5630b4a0dcc07af6523"
+     }
+    ]
+   },
+   {
+    "prompt": "meatpacking.group_dinner.vegetarian.conversational",
+    "query": "I need a restaurant for a group dinner of about 8 people in the Meatpacking District with good vegetarian options. What are my best options?",
+    "fetched_at": "2026-12-12T05:59:16.247Z",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+     "latitude": 40.7406,
+     "longitude": -74.008,
+     "radius": 1000
+    },
+    "organic": 2,
+    "fetchedPages": 1,
+    "localCards": 3,
+    "skippedResults": 0,
+    "skippedPlaces": 0,
+    "invalidPageTimestamps": 0,
+    "editable_homepage": false,
+    "evidence": [
+     {
+      "channel": "organic",
+      "rank": 1,
+      "url": "https://www.lemon8-app.com/experience/where-to-have-a-vegan-dinner-with-friends-in-nyc?region=us",
+      "sha256": "ea85992133b8b2aa795e3f8ec6b4ce106fbc3ff0450ade3ce65e793b0e1c44f2"
+     },
+     {
+      "channel": "organic",
+      "rank": 2,
+      "url": "https://www.facebook.com/groups/newyorktraveltipsadviceandinspiration/posts/1753368888878293/",
+      "sha256": "526e75ac785289f6e7625e122e7017e97e3c9ccb94c81ff02400baa6701e9501"
+     },
+     {
+      "channel": "local_pack",
+      "rank": 1,
+      "url": "https://www.google.com/maps?cid=18175305289442408288",
+      "sha256": "b2a2bf8685e6ee2742b2a655cd2f2b934f0f920a4a096fc6792bb16e3feae7ef"
+     },
+     {
+      "channel": "local_pack",
+      "rank": 2,
+      "url": "https://www.google.com/maps?cid=17586914493948206005",
+      "sha256": "627bd5822aa339b65fcb20fb2248e324d6b8b9c953d4ec886f00367931f7a5c0"
+     },
+     {
+      "channel": "local_pack",
+      "rank": 3,
+      "url": "https://www.google.com/maps?cid=5107965182233351918",
+      "sha256": "3e9d2f20616a3ceda7daac246128b7fd3a65114bdcab307543628e797b7d64d6"
+     }
+    ]
+   },
+   {
+    "prompt": "meatpacking.quick_lunch.none.short",
+    "query": "quick lunch spots in the Meatpacking District",
+    "fetched_at": "2026-12-12T05:59:19.200Z",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+     "latitude": 40.7406,
+     "longitude": -74.008,
+     "radius": 1000
+    },
+    "organic": 2,
+    "fetchedPages": 1,
+    "localCards": 3,
+    "skippedResults": 0,
+    "skippedPlaces": 0,
+    "invalidPageTimestamps": 0,
+    "editable_homepage": false,
+    "evidence": [
+     {
+      "channel": "organic",
+      "rank": 1,
+      "url": "https://www.tripadvisor.se/Restaurants-g60763-zfn7212958-zfp30-New_York_City_New_York.html",
+      "sha256": "b90a82769968d01c31f5c3c9d22ac1536db8dde2b77312aa7657ffa1279880a3"
+     },
+     {
+      "channel": "organic",
+      "rank": 2,
+      "url": "https://www.atly.com/united-states/new-york/new-york/best-lunch-spot-meatloaf",
+      "sha256": "ddd662ac22d902cb192454cbdcf492ea21fda84e0efd84cbcfda3450aa2ab0fc"
+     },
+     {
+      "channel": "local_pack",
+      "rank": 1,
+      "url": "https://www.google.com/maps?cid=5599932602647435555",
+      "sha256": "5294a9fcaa6f009cdea4e563545f7d1f47834c7832d9cfcf96965f1a6837944e"
+     },
+     {
+      "channel": "local_pack",
+      "rank": 2,
+      "url": "https://www.google.com/maps?cid=1083487440259972062",
+      "sha256": "2345f1b191f09b0194752d31acb6f0d8dec177b6bb1585eeea7737c621ca2ef5"
+     },
+     {
+      "channel": "local_pack",
+      "rank": 3,
+      "url": "https://www.google.com/maps?cid=3655242218793449158",
+      "sha256": "221394fcb7bef4765b3d1811aff58bd56e2406f63afc6b9b3ae5db7ea49bd21b"
+     }
+    ]
+   },
+   {
+    "prompt": "meatpacking.quick_lunch.open_late.short",
+    "query": "quick lunch spots in the Meatpacking District open late",
+    "fetched_at": "2026-12-12T05:59:19.496Z",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+     "latitude": 40.7406,
+     "longitude": -74.008,
+     "radius": 1000
+    },
+    "organic": 6,
+    "fetchedPages": 2,
+    "localCards": 3,
+    "skippedResults": 0,
+    "skippedPlaces": 0,
+    "invalidPageTimestamps": 0,
+    "editable_homepage": false,
+    "evidence": [
+     {
+      "channel": "organic",
+      "rank": 1,
+      "url": "https://www.overherenewyork.com/the-best-spots-in-nyc-for-a-late-night-food-crawl/",
+      "sha256": "4bc7cefbc48b7a923a5b1edf87afacacbbc3dfc66913f3df111f56987a4db37d"
+     },
+     {
+      "channel": "organic",
+      "rank": 2,
+      "url": "https://simply5717.rssing.com/chan-78174594/article145.html",
+      "sha256": "f95aa6a7c7049909add8e717c7c73fffc986c75cc868bb72fa734c5c80840886"
+     },
+     {
+      "channel": "organic",
+      "rank": 3,
+      "url": "https://brooklynglutton.com/post/1404535466/after-midnight-a-guide-to-late-night-eating-in",
+      "sha256": "c8de95b6bde030ed547d79424c78a425c8da484559e161d1e6a5c5d7e3a3a4c8"
+     },
+     {
+      "channel": "organic",
+      "rank": 4,
+      "url": "https://m.yelp.com/search?find_desc=Fast+Casual&find_loc=City%2C+NY",
+      "sha256": "19572fd0cdadc8303bfe1f48898b50454fa451058ffd493f7912d8bd9e58c6da"
+     },
+     {
+      "channel": "organic",
+      "rank": 5,
+      "url": "https://www.seamless.com/browse/ny-queens-forest_hills/late_night",
+      "sha256": "d24c115f3e50dc16aafc4c089b02c6fd3b13d703a1971e7e14aa5b311ce2e716"
+     },
+     {
+      "channel": "organic",
+      "rank": 6,
+      "url": "https://www.facebook.com/fb-answers/top-late-night-food-spots-near-forest-hills-queens/",
+      "sha256": "2453ed3ab7c617e0b8f73e6105ab7db1ad3586ff858a7868f2cb5f0e7e00fa5f"
+     },
+     {
+      "channel": "local_pack",
+      "rank": 1,
+      "url": "https://www.google.com/maps?cid=5599932602647435555",
+      "sha256": "5294a9fcaa6f009cdea4e563545f7d1f47834c7832d9cfcf96965f1a6837944e"
+     },
+     {
+      "channel": "local_pack",
+      "rank": 2,
+      "url": "https://www.google.com/maps?cid=17495734951415132173",
+      "sha256": "49a0f394ffe21f263a01bbc3d2f9cfc5b2c145fc795c0908c2112fb90e4d9219"
+     },
+     {
+      "channel": "local_pack",
+      "rank": 3,
+      "url": "https://www.google.com/maps?cid=15430137721930107264",
+      "sha256": "84367ff86ceb5a366fd1c1423eb2556359e6fd9cdf1ecb2a23783f116b2f7211"
+     }
+    ]
+   },
+   {
+    "prompt": "meatpacking.quick_lunch.quiet.short",
+    "query": "quick lunch spots in the Meatpacking District quiet enough to talk",
+    "fetched_at": "2026-12-12T05:59:21.250Z",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+     "latitude": 40.7406,
+     "longitude": -74.008,
+     "radius": 1000
+    },
+    "organic": 2,
+    "fetchedPages": 0,
+    "localCards": 3,
+    "skippedResults": 0,
+    "skippedPlaces": 0,
+    "invalidPageTimestamps": 0,
+    "editable_homepage": false,
+    "evidence": [
+     {
+      "channel": "organic",
+      "rank": 1,
+      "url": "https://www.tripadvisor.co.za/ShowTopic-g60763-i5-k15014751-Lunch_in_NYC_Quiet_catch_up_Nomad_area-New_York_City_New_York.html",
+      "sha256": "56859e92227d6dd5d2d5f0246b011cdc607bf01fd8c5436326d059606ad142cf"
+     },
+     {
+      "channel": "organic",
+      "rank": 2,
+      "url": "https://tableagent.com/new-york-city/occasion/quiet-conversation/",
+      "sha256": "73f20479284f016b51e0f3f031f97b5d3d34095b55d1fbc79be7601fa8656ce3"
+     },
+     {
+      "channel": "local_pack",
+      "rank": 1,
+      "url": "https://www.google.com/maps?cid=17510617671039734499",
+      "sha256": "bba6b8de4ca6dc2f59a1f2ad79ae94f349fef9ee89af43e948f4d6324b7a5914"
+     },
+     {
+      "channel": "local_pack",
+      "rank": 2,
+      "url": "https://www.google.com/maps?cid=17495734951415132173",
+      "sha256": "49a0f394ffe21f263a01bbc3d2f9cfc5b2c145fc795c0908c2112fb90e4d9219"
+     },
+     {
+      "channel": "local_pack",
+      "rank": 3,
+      "url": "https://www.google.com/maps?cid=7929946259465693744",
+      "sha256": "ffd6e83c128c7d12a6d8aa7bcda2efb743a61bb38e1a26166265ea49b28d2f43"
+     }
+    ]
+   },
+   {
+    "prompt": "meatpacking.quick_lunch.none.conversational",
+    "query": "Where can I grab a quick lunch in the Meatpacking District. Give me a few options.",
+    "fetched_at": "2026-12-12T05:59:32.863Z",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+     "latitude": 40.7406,
+     "longitude": -74.008,
+     "radius": 1000
+    },
+    "organic": 2,
+    "fetchedPages": 1,
+    "localCards": 0,
+    "skippedResults": 0,
+    "skippedPlaces": 0,
+    "invalidPageTimestamps": 0,
+    "editable_homepage": false,
+    "evidence": [
+     {
+      "channel": "organic",
+      "rank": 1,
+      "url": "https://www.theinfatuation.com/new-york/guides/best-restaurants-meatpacking-nyc",
+      "sha256": "aa8fa7c99cbd877890a6df0b8e7367a6dcf5e5dce24a61469d7339a409f11ad0"
+     },
+     {
+      "channel": "organic",
+      "rank": 2,
+      "url": "https://thewanderbug.com/meatpacking-neighbourhood-guide-nyc/",
+      "sha256": "a58fae658df83dac8291ba523e939caf83a80c69a754dec224c41d398c9f5397"
+     }
+    ]
+   },
+   {
+    "prompt": "meatpacking.quick_lunch.open_late.conversational",
+    "query": "Where can I grab a quick lunch in the Meatpacking District that's open late. Give me a few options.",
+    "fetched_at": "2026-12-12T05:59:35.347Z",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+     "latitude": 40.7406,
+     "longitude": -74.008,
+     "radius": 1000
+    },
+    "organic": 1,
+    "fetchedPages": 1,
+    "localCards": 3,
+    "skippedResults": 0,
+    "skippedPlaces": 0,
+    "invalidPageTimestamps": 0,
+    "editable_homepage": false,
+    "evidence": [
+     {
+      "channel": "organic",
+      "rank": 1,
+      "url": "https://www.yelp.com/collection/Nx_e7Y5e50uLMjbB20CXfQ",
+      "sha256": "02b2622f385c233cfeb5ce48c30be50032aa09e148ffae4287618e4291b93b77"
+     },
+     {
+      "channel": "local_pack",
+      "rank": 1,
+      "url": "https://www.google.com/maps?cid=5154031549063042455",
+      "sha256": "6b9654311850e6ef89566baf8400150e896f4a3936b1469993ce04876839b9cc"
+     },
+     {
+      "channel": "local_pack",
+      "rank": 2,
+      "url": "https://www.google.com/maps?cid=7929946259465693744",
+      "sha256": "ffd6e83c128c7d12a6d8aa7bcda2efb743a61bb38e1a26166265ea49b28d2f43"
+     },
+     {
+      "channel": "local_pack",
+      "rank": 3,
+      "url": "https://www.google.com/maps?cid=9935001881136000817",
+      "sha256": "998ef7dc9f2e9293c92ef7d7d008778abf74dcb89d76fabe5607fc4cd2ab433f"
+     }
+    ]
+   },
+   {
+    "prompt": "meatpacking.quick_lunch.quiet.conversational",
+    "query": "Where can I grab a quick lunch in the Meatpacking District that's quiet enough to have a conversation. Give me a few options.",
+    "fetched_at": "2026-12-12T05:59:37.524Z",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+     "latitude": 40.7406,
+     "longitude": -74.008,
+     "radius": 1000
+    },
+    "organic": 2,
+    "fetchedPages": 1,
+    "localCards": 3,
+    "skippedResults": 0,
+    "skippedPlaces": 0,
+    "invalidPageTimestamps": 0,
+    "editable_homepage": false,
+    "evidence": [
+     {
+      "channel": "organic",
+      "rank": 1,
+      "url": "https://www.yelp.com/search?find_desc=Trendy+Quiet+Restaurants&find_loc=Meatpacking+District%2C+Manhattan%2C+NY",
+      "sha256": "971873a50b4953266a8238283dee1b6aa29f3c8d42390c4950dbf4a85f1e05e3"
+     },
+     {
+      "channel": "organic",
+      "rank": 2,
+      "url": "https://www.westsiderag.com/2024/04/29/quiet-restaurants-on-the-uws-a-few-suggestions",
+      "sha256": "07760e81ccca3433f2497ce527beaf11743e7681e3a2cc9f1326eaac46410ea3"
+     },
+     {
+      "channel": "local_pack",
+      "rank": 1,
+      "url": "https://www.google.com/maps?cid=7929946259465693744",
+      "sha256": "ffd6e83c128c7d12a6d8aa7bcda2efb743a61bb38e1a26166265ea49b28d2f43"
+     },
+     {
+      "channel": "local_pack",
+      "rank": 2,
+      "url": "https://www.google.com/maps?cid=17495734951415132173",
+      "sha256": "49a0f394ffe21f263a01bbc3d2f9cfc5b2c145fc795c0908c2112fb90e4d9219"
+     },
+     {
+      "channel": "local_pack",
+      "rank": 3,
+      "url": "https://www.google.com/maps?cid=17510617671039734499",
+      "sha256": "610d7eedad0c642048f1dbfa39f8d827be40997d43bbaaba13e58ae7538b2408"
+     }
+    ]
+   },
+   {
+    "prompt": "meatpacking.drinks.none.short",
+    "query": "bars in the Meatpacking District",
+    "fetched_at": "2026-12-12T05:59:38.511Z",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+     "latitude": 40.7406,
+     "longitude": -74.008,
+     "radius": 1000
+    },
+    "organic": 1,
+    "fetchedPages": 0,
+    "localCards": 3,
+    "skippedResults": 0,
+    "skippedPlaces": 0,
+    "invalidPageTimestamps": 0,
+    "editable_homepage": false,
+    "evidence": [
+     {
+      "channel": "organic",
+      "rank": 1,
+      "url": "https://www.yelp.com/search?find_desc=Singles+Bar+Scene&find_loc=Meatpacking+District%2C+Manhattan%2C+NY",
+      "sha256": "28885fa575fcfa74c01ec21802a5936600bb6362fd4bf9edd70412899555fc8d"
+     },
+     {
+      "channel": "local_pack",
+      "rank": 1,
+      "url": "https://www.google.com/maps?cid=5894877601649941087",
+      "sha256": "691205f949cc7ca8c24c6d7beda314a36624bd33520cf74c544c5d0c3c57b9b3"
+     },
+     {
+      "channel": "local_pack",
+      "rank": 2,
+      "url": "https://www.google.com/maps?cid=10976079243085511577",
+      "sha256": "79e19607da7a13b6be6b1e7d26c5f77a7d479b1adcc64bfe5d27fc3ce9f6323b"
+     },
+     {
+      "channel": "local_pack",
+      "rank": 3,
+      "url": "https://www.google.com/maps?cid=12496583555402672150",
+      "sha256": "61e55b30d0e9e1c77e328b5d1b19fc101bbbaa1ba03ce483df2466ed795cea9c"
+     }
+    ]
+   },
+   {
+    "prompt": "meatpacking.drinks.reservations.short",
+    "query": "bars in the Meatpacking District that take reservations",
+    "fetched_at": "2026-12-12T05:59:40.833Z",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+     "latitude": 40.7406,
+     "longitude": -74.008,
+     "radius": 1000
+    },
+    "organic": 6,
+    "fetchedPages": 2,
+    "localCards": 3,
+    "skippedResults": 0,
+    "skippedPlaces": 0,
+    "invalidPageTimestamps": 0,
+    "editable_homepage": false,
+    "evidence": [
+     {
+      "channel": "organic",
+      "rank": 1,
+      "url": "https://www.netwaiter.com/search/index/04404e90-2509-e511-941c-00155d06083c",
+      "sha256": "708ed1c8db210fb4042d5f6893c93875f37154a37c0719018cfa751f4732207a"
+     },
+     {
+      "channel": "organic",
+      "rank": 2,
+      "url": "https://instant.joinhideaway.com/",
+      "sha256": "a97b8e54e78f205ddd6cb6649c165ddbb62f7deaa931451c7d805081d736a58c"
+     },
+     {
+      "channel": "organic",
+      "rank": 3,
+      "url": "https://guinyc.com/bar92",
+      "sha256": "bea72caddfcdc8056d2bf078e008ae9e6a8ae9d126b1e29a8f40da3e7d9363dc"
+     },
+     {
+      "channel": "organic",
+      "rank": 4,
+      "url": "https://ny.eater.com/2013/6/29/6411685/the-last-minute-saturday-night-reservation-guide",
+      "sha256": "cbe69fca6169e03282d2f3fe920732e475f10cfb302f08b9e7dbdaef6489229d"
+     },
+     {
+      "channel": "organic",
+      "rank": 5,
+      "url": "https://www.waitlistwizard.com/restaurants/cities/new-york-ny/venues/bourbon-and-branch",
+      "sha256": "845e8a91365aca6afc3e060f9c3f4b5b68a4a2617b3ef87e7dcfe55391e19280"
+     },
+     {
+      "channel": "organic",
+      "rank": 6,
+      "url": "https://www.timessquarenyc.org/dining-cuisines/diner",
+      "sha256": "bcd54755ad7584fe963208f3a9d44fd650320ade21d1ff5b8996118a1d4b3ad3"
+     },
+     {
+      "channel": "local_pack",
+      "rank": 1,
+      "url": "https://www.google.com/maps?cid=4109088854584503401",
+      "sha256": "c1ac15d86fb801899af542f4443f166c532c62b6298f53af29c660c1d3307315"
+     },
+     {
+      "channel": "local_pack",
+      "rank": 2,
+      "url": "https://www.google.com/maps?cid=2897382073355641165",
+      "sha256": "f932092049f5c3e5231c6c762cd9522b871d0128f4ff37393c00e4e9ff57fe17"
+     },
+     {
+      "channel": "local_pack",
+      "rank": 3,
+      "url": "https://www.google.com/maps?cid=6271247293690903202",
+      "sha256": "b89eb459e385a628d30b6d7e54dc976091c33cb343d374bc1fd2358ad1829501"
+     }
+    ]
+   },
+   {
+    "prompt": "meatpacking.drinks.quiet.short",
+    "query": "bars in the Meatpacking District quiet enough to talk",
+    "fetched_at": "2026-12-12T05:59:49.589Z",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+     "latitude": 40.7406,
+     "longitude": -74.008,
+     "radius": 1000
+    },
+    "organic": 1,
+    "fetchedPages": 1,
+    "localCards": 0,
+    "skippedResults": 0,
+    "skippedPlaces": 0,
+    "invalidPageTimestamps": 0,
+    "editable_homepage": false,
+    "evidence": [
+     {
+      "channel": "organic",
+      "rank": 1,
+      "url": "https://m.yelp.com/search?find_desc=quiet+bar+near+times+square&find_loc=W+42nd+St%2C+New+York%2C+NY+10036",
+      "sha256": "543caea8395b3bac1f39e4292c06ebb681f24ad1f1e7536606f7efd9e7a88abc"
+     }
+    ]
+   },
+   {
+    "prompt": "meatpacking.drinks.none.conversational",
+    "query": "I want to go out for drinks with friends at a bar in the Meatpacking District. Which bars would you recommend?",
+    "fetched_at": "2026-12-12T05:59:52.405Z",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+     "latitude": 40.7406,
+     "longitude": -74.008,
+     "radius": 1000
+    },
+    "organic": 2,
+    "fetchedPages": 1,
+    "localCards": 3,
+    "skippedResults": 0,
+    "skippedPlaces": 0,
+    "invalidPageTimestamps": 0,
+    "editable_homepage": false,
+    "evidence": [
+     {
+      "channel": "organic",
+      "rank": 1,
+      "url": "https://www.atly.com/united-states/new-york/new-york/meatpacking-district/best-cocktails-outdoor-seating",
+      "sha256": "99d332d878ecf6fe5a6508968c9558fe86fc281b4a847e6b53da6ff6f6299ad8"
+     },
+     {
+      "channel": "organic",
+      "rank": 2,
+      "url": "https://birthdaysandbottles.tumblr.com/post/141201287890/the-5-best-bars-in-the-meatpacking-district",
+      "sha256": "cabf68a61cd8e0c3e9aad8e26896f8f52b5ada391fd37332952b99764ff4aa7b"
+     },
+     {
+      "channel": "local_pack",
+      "rank": 1,
+      "url": "https://www.google.com/maps?cid=5894877601649941087",
+      "sha256": "691205f949cc7ca8c24c6d7beda314a36624bd33520cf74c544c5d0c3c57b9b3"
+     },
+     {
+      "channel": "local_pack",
+      "rank": 2,
+      "url": "https://www.google.com/maps?cid=9957527372034215284",
+      "sha256": "b6338d85712f13739ec536ebb33e71b20ff2d5e351c59b526dfb287a3749a3e7"
+     },
+     {
+      "channel": "local_pack",
+      "rank": 3,
+      "url": "https://www.google.com/maps?cid=17600801241338848052",
+      "sha256": "2d2509ef617d20bf1e3d10bec52642df3b43129f1999f251e9e7f53d2a065e32"
+     }
+    ]
+   },
+   {
+    "prompt": "meatpacking.drinks.reservations.conversational",
+    "query": "I want to go out for drinks with friends at a bar in the Meatpacking District that takes reservations. Which bars would you recommend?",
+    "fetched_at": "2026-12-12T05:59:53.652Z",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+     "latitude": 40.7406,
+     "longitude": -74.008,
+     "radius": 1000
+    },
+    "organic": 2,
+    "fetchedPages": 1,
+    "localCards": 3,
+    "skippedResults": 0,
+    "skippedPlaces": 0,
+    "invalidPageTimestamps": 0,
+    "editable_homepage": false,
+    "evidence": [
+     {
+      "channel": "organic",
+      "rank": 1,
+      "url": "https://www.houstonhallny.com/best-pubs-meatpacking-district-new-york-city/",
+      "sha256": "d79da8ad3be61dac68e9f82a8b938aee727ec0886fdbfe8043f39c4aab1ff052"
+     },
+     {
+      "channel": "organic",
+      "rank": 2,
+      "url": "https://www.atly.com/united-states/new-york/new-york/meatpacking-district/best-cocktails-dinner-spots",
+      "sha256": "fa459be2f4aeded5540ede61b5130d9e08adddeca0c4e7a9a062d4de97e28f5a"
+     },
+     {
+      "channel": "local_pack",
+      "rank": 1,
+      "url": "https://www.google.com/maps?cid=5291030283341865841",
+      "sha256": "19769f3afe80e96dca1fa37affd0081bdfff53b4418cd7d3422562fbc7376a75"
+     },
+     {
+      "channel": "local_pack",
+      "rank": 2,
+      "url": "https://www.google.com/maps?cid=4109088854584503401",
+      "sha256": "c1ac15d86fb801899af542f4443f166c532c62b6298f53af29c660c1d3307315"
+     },
+     {
+      "channel": "local_pack",
+      "rank": 3,
+      "url": "https://www.google.com/maps?cid=12496583555402672150",
+      "sha256": "61e55b30d0e9e1c77e328b5d1b19fc101bbbaa1ba03ce483df2466ed795cea9c"
+     }
+    ]
+   },
+   {
+    "prompt": "meatpacking.drinks.quiet.conversational",
+    "query": "I want to go out for drinks with friends at a bar in the Meatpacking District that's quiet enough to have a conversation. Which bars would you recommend?",
+    "fetched_at": "2026-12-12T05:59:53.913Z",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+     "latitude": 40.7406,
+     "longitude": -74.008,
+     "radius": 1000
+    },
+    "organic": 6,
+    "fetchedPages": 1,
+    "localCards": 3,
+    "skippedResults": 0,
+    "skippedPlaces": 0,
+    "invalidPageTimestamps": 0,
+    "editable_homepage": false,
+    "evidence": [
+     {
+      "channel": "organic",
+      "rank": 1,
+      "url": "https://theculturetrip.com/north-america/usa/new-york/articles/the-10-best-bars-in-the-meatpacking-district",
+      "sha256": "b10db687a4ce3f178dc82384c290af36d0e200c8bd2ed147a8f8a428c526f10b"
+     },
+     {
+      "channel": "organic",
+      "rank": 2,
+      "url": "https://www.yelp.com/search?find_desc=Hangout+Spot&find_loc=Manhattan%2C+NY",
+      "sha256": "281f9fb7b7c5ddacca4fa22fe3d0f72cbaf46282e40d5639b7f85e9691bfc249"
+     },
+     {
+      "channel": "organic",
+      "rank": 3,
+      "url": "https://www.atly.com/united-states/new-york/new-york/meatpacking-district/best-bars-outdoor-seating",
+      "sha256": "df4a700ac52cb222897bf172d2e6b8f3b6c9c2db49a2b854470d5e5ad8788744"
+     },
+     {
+      "channel": "organic",
+      "rank": 4,
+      "url": "https://www.atly.com/united-states/new-york/new-york/meatpacking-district/best-cocktails-dinner-spots",
+      "sha256": "90a9ad01c84f2b6d20b4d1d6e17ff48a6d626230f4a20e0473e6ae1161d490a4"
+     },
+     {
+      "channel": "organic",
+      "rank": 5,
+      "url": "https://birthdaysandbottles.tumblr.com/post/141201287890/the-5-best-bars-in-the-meatpacking-district",
+      "sha256": "1fca9e367f2e60b182629b07e5c9f8b8ab97535c77cb1e6118253e693d0842c0"
+     },
+     {
+      "channel": "organic",
+      "rank": 6,
+      "url": "https://www.yelp.com/search?find_desc=Relaxed+Bars&find_loc=New+York%2C+NY",
+      "sha256": "160189d986aa5a9efac75d0f95bcdbd0207b4076f1bd91d4c24d8f70c2ff4b72"
+     },
+     {
+      "channel": "local_pack",
+      "rank": 1,
+      "url": "https://www.google.com/maps?cid=64616661199206757",
+      "sha256": "d570b27e7471d2a08a3e735bbfea8b3d9453a307eea823c45158800becd59497"
+     },
+     {
+      "channel": "local_pack",
+      "rank": 2,
+      "url": "https://www.google.com/maps?cid=9745385763831447010",
+      "sha256": "8e1365c64ed43cdc1b39687783a4f7b755d30e1f026c05f69dc659890ec4e558"
+     },
+     {
+      "channel": "local_pack",
+      "rank": 3,
+      "url": "https://www.google.com/maps?cid=16475470011679651148",
+      "sha256": "1e1e64162cfa26ed554f0e52a59cd7a63026b1daef2a3dfcd763da110013e78c"
+     }
+    ]
+   }
+  ]
+ },
+ "fresh": {
+  "google": [
+   {
+    "prompt": "fresh.date_night.1",
+    "run": 0,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "osteria_nonnino",
+     "rh_rooftop_restaurant",
+     "sirrah"
+    ],
+    "created_at": "2026-12-12T05:58:01.776Z"
+   },
+   {
+    "prompt": "fresh.date_night.1",
+    "run": 1,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "pastis",
+     "rh_rooftop_restaurant_at_rh_new_york",
+     "rh_rooftop_restaurant",
+     "estelles",
+     "serafina_meatpacking"
+    ],
+    "created_at": "2026-12-12T05:58:01.777Z"
+   },
+   {
+    "prompt": "fresh.date_night.1",
+    "run": 2,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "sirrah",
+     "the_mary_lane",
+     "loulou"
+    ],
+    "created_at": "2026-12-12T05:58:01.777Z"
+   },
+   {
+    "prompt": "fresh.date_night.2",
+    "run": 0,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "pastis",
+     "the_dining_room_at_rh_guesthouse_new_york",
+     "felice_on_hudson",
+     "rh_rooftop_restaurant_at_rh_new_york",
+     "rh_rooftop_restaurant",
+     "sirrah"
+    ],
+    "created_at": "2026-12-12T05:58:01.777Z"
+   },
+   {
+    "prompt": "fresh.date_night.2",
+    "run": 1,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "pastis",
+     "felice_on_hudson",
+     "nerea"
+    ],
+    "created_at": "2026-12-12T05:58:07.516Z"
+   },
+   {
+    "prompt": "fresh.date_night.2",
+    "run": 2,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "pastis",
+     "felice_on_hudson",
+     "nerea",
+     "salinas_restaurant",
+     "loulou"
+    ],
+    "created_at": "2026-12-12T05:58:07.851Z"
+   },
+   {
+    "prompt": "fresh.date_night.3",
+    "run": 0,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "the_standard_grill",
+     "chelsea_living_room",
+     "the_living_room",
+     "salinas_restaurant"
+    ],
+    "created_at": "2026-12-12T05:58:07.965Z"
+   },
+   {
+    "prompt": "fresh.date_night.3",
+    "run": 1,
+    "status": "ok",
+    "businesses_mentioned_in_order": [],
+    "created_at": "2026-12-12T05:58:08.157Z"
+   },
+   {
+    "prompt": "fresh.date_night.3",
+    "run": 2,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "chelsea_living_room",
+     "the_living_room",
+     "salinas_restaurant"
+    ],
+    "created_at": "2026-12-12T05:58:12.867Z"
+   },
+   {
+    "prompt": "fresh.cheap_eats.1",
+    "run": 0,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "simo_pizza_meatpacking",
+     "feast_on_us",
+     "bonsignour",
+     "la_bonbonniere",
+     "corner_bistro"
+    ],
+    "created_at": "2026-12-12T05:58:13.074Z"
+   },
+   {
+    "prompt": "fresh.cheap_eats.1",
+    "run": 1,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "simo_pizza_meatpacking",
+     "bonsignour",
+     "feast_on_us",
+     "chelsea_market"
+    ],
+    "created_at": "2026-12-12T05:58:13.153Z"
+   },
+   {
+    "prompt": "fresh.cheap_eats.1",
+    "run": 2,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "simo_pizza_meatpacking",
+     "feast_on_us"
+    ],
+    "created_at": "2026-12-12T05:58:13.436Z"
+   },
+   {
+    "prompt": "fresh.cheap_eats.2",
+    "run": 0,
+    "status": "ok",
+    "businesses_mentioned_in_order": [],
+    "created_at": "2026-12-12T05:58:18.068Z"
+   },
+   {
+    "prompt": "fresh.cheap_eats.2",
+    "run": 1,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "simo_pizza_meatpacking",
+     "los_tacos_no_1",
+     "la_sandwicherie_chelsea"
+    ],
+    "created_at": "2026-12-12T05:58:18.883Z"
+   },
+   {
+    "prompt": "fresh.cheap_eats.2",
+    "run": 2,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "simo_pizza_meatpacking",
+     "la_bonbonniere",
+     "bonsignour",
+     "chelsea_market"
+    ],
+    "created_at": "2026-12-12T05:58:23.139Z"
+   },
+   {
+    "prompt": "fresh.cheap_eats.3",
+    "run": 0,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "chelsea_market",
+     "chelsea_square_diner",
+     "eat_offbeat_shawarma_and_co"
+    ],
+    "created_at": "2026-12-12T05:58:25.817Z"
+   },
+   {
+    "prompt": "fresh.cheap_eats.3",
+    "run": 1,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "chelsea_market"
+    ],
+    "created_at": "2026-12-12T05:58:28.771Z"
+   },
+   {
+    "prompt": "fresh.cheap_eats.3",
+    "run": 2,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "chelsea_market",
+     "los_mariscos"
+    ],
+    "created_at": "2026-12-12T05:58:31.511Z"
+   },
+   {
+    "prompt": "fresh.group_dinner.1",
+    "run": 0,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "serafina_meatpacking",
+     "osteria_nonnino",
+     "estelles"
+    ],
+    "created_at": "2026-12-12T05:58:34.908Z"
+   },
+   {
+    "prompt": "fresh.group_dinner.1",
+    "run": 1,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "serafina_meatpacking",
+     "estelles",
+     "the_mary_lane"
+    ],
+    "created_at": "2026-12-12T05:58:37.308Z"
+   },
+   {
+    "prompt": "fresh.group_dinner.1",
+    "run": 2,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "estelles",
+     "serafina_meatpacking",
+     "the_mary_lane"
+    ],
+    "created_at": "2026-12-12T05:58:41.753Z"
+   },
+   {
+    "prompt": "fresh.group_dinner.2",
+    "run": 0,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "pastis",
+     "sirrah",
+     "estelles"
+    ],
+    "created_at": "2026-12-12T05:58:42.094Z"
+   },
+   {
+    "prompt": "fresh.group_dinner.2",
+    "run": 1,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "pastis",
+     "sirrah",
+     "estelles",
+     "osteria_nonnino",
+     "rh_rooftop_restaurant"
+    ],
+    "created_at": "2026-12-12T05:58:43.452Z"
+   },
+   {
+    "prompt": "fresh.group_dinner.2",
+    "run": 2,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "pastis",
+     "the_dining_room_at_rh_guesthouse_new_york",
+     "sirrah",
+     "rh_rooftop_restaurant_at_rh_new_york",
+     "rh_rooftop_restaurant",
+     "estelles"
+    ],
+    "created_at": "2026-12-12T05:58:46.943Z"
+   },
+   {
+    "prompt": "fresh.group_dinner.3",
+    "run": 0,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "wild",
+     "willow_vegan_bistro"
+    ],
+    "created_at": "2026-12-12T05:58:48.683Z"
+   },
+   {
+    "prompt": "fresh.group_dinner.3",
+    "run": 1,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "sappeisan",
+     "osteria_nonnino",
+     "wild"
+    ],
+    "created_at": "2026-12-12T05:58:49.889Z"
+   },
+   {
+    "prompt": "fresh.group_dinner.3",
+    "run": 2,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "serafina_meatpacking",
+     "wild"
+    ],
+    "created_at": "2026-12-12T05:58:51.309Z"
+   },
+   {
+    "prompt": "fresh.quick_lunch.1",
+    "run": 0,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "la_bonbonniere",
+     "chelsea_market",
+     "los_mariscos"
+    ],
+    "created_at": "2026-12-12T05:58:52.351Z"
+   },
+   {
+    "prompt": "fresh.quick_lunch.1",
+    "run": 1,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "chelsea_market",
+     "mokbar"
+    ],
+    "created_at": "2026-12-12T05:58:54.368Z"
+   },
+   {
+    "prompt": "fresh.quick_lunch.1",
+    "run": 2,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "la_bonbonniere",
+     "chelsea_market",
+     "los_mariscos",
+     "mokbar"
+    ],
+    "created_at": "2026-12-12T05:58:55.312Z"
+   },
+   {
+    "prompt": "fresh.quick_lunch.2",
+    "run": 0,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "ny_grill_and_deli",
+     "greenwhich_cafe",
+     "bonsignour"
+    ],
+    "created_at": "2026-12-12T05:58:57.374Z"
+   },
+   {
+    "prompt": "fresh.quick_lunch.2",
+    "run": 1,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "frenchette_bakery_at_the_whitney",
+     "bonsignour",
+     "greenwhich_cafe"
+    ],
+    "created_at": "2026-12-12T05:58:59.276Z"
+   },
+   {
+    "prompt": "fresh.quick_lunch.2",
+    "run": 2,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "frenchette_bakery_at_the_whitney",
+     "ny_grill_and_deli"
+    ],
+    "created_at": "2026-12-12T05:59:01.258Z"
+   },
+   {
+    "prompt": "fresh.quick_lunch.3",
+    "run": 0,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "lolos_on_the_water",
+     "the_grey_dog_chelsea",
+     "estelles",
+     "marsanne"
+    ],
+    "created_at": "2026-12-12T05:59:01.706Z"
+   },
+   {
+    "prompt": "fresh.quick_lunch.3",
+    "run": 1,
+    "status": "ok",
+    "businesses_mentioned_in_order": [],
+    "created_at": "2026-12-12T05:59:02.455Z"
+   },
+   {
+    "prompt": "fresh.quick_lunch.3",
+    "run": 2,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "lolos_on_the_water",
+     "cookshop",
+     "marsanne"
+    ],
+    "created_at": "2026-12-12T05:59:04.830Z"
+   },
+   {
+    "prompt": "fresh.drinks.1",
+    "run": 0,
+    "status": "ok",
+    "businesses_mentioned_in_order": [],
+    "created_at": "2026-12-12T05:59:07.501Z"
+   },
+   {
+    "prompt": "fresh.drinks.1",
+    "run": 1,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "entwine_cocktail_bar",
+     "turks_and_frogs"
+    ],
+    "created_at": "2026-12-12T05:59:07.624Z"
+   },
+   {
+    "prompt": "fresh.drinks.1",
+    "run": 2,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "the_otheroom"
+    ],
+    "created_at": "2026-12-12T05:59:10.338Z"
+   },
+   {
+    "prompt": "fresh.drinks.2",
+    "run": 0,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "common_ground_bar",
+     "art_bar",
+     "twist_bar",
+     "gadfly_bar",
+     "entwine_cocktail_bar",
+     "the_standard_grill"
+    ],
+    "created_at": "2026-12-12T05:59:10.679Z"
+   },
+   {
+    "prompt": "fresh.drinks.2",
+    "run": 1,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "common_ground_bar",
+     "serafina_meatpacking"
+    ],
+    "created_at": "2026-12-12T05:59:12.189Z"
+   },
+   {
+    "prompt": "fresh.drinks.2",
+    "run": 2,
+    "status": "ok",
+    "businesses_mentioned_in_order": [],
+    "created_at": "2026-12-12T05:59:13.441Z"
+   },
+   {
+    "prompt": "fresh.drinks.3",
+    "run": 0,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "art_bar",
+     "gadfly_bar",
+     "common_ground_bar"
+    ],
+    "created_at": "2026-12-12T05:59:16.071Z"
+   },
+   {
+    "prompt": "fresh.drinks.3",
+    "run": 1,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "brass_monkey",
+     "art_bar",
+     "jungle_bird",
+     "common_ground_bar"
+    ],
+    "created_at": "2026-12-12T05:59:17.016Z"
+   },
+   {
+    "prompt": "fresh.drinks.3",
+    "run": 2,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "entwine_cocktail_bar",
+     "twist_bar",
+     "gadfly_bar",
+     "brass_monkey",
+     "common_ground_bar"
+    ],
+    "created_at": "2026-12-12T05:59:17.341Z"
+   }
+  ],
+  "conditional": [
+   {
+    "prompt": "fresh.date_night.1",
+    "run": 0,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "pastis",
+     "sirrah",
+     "the_mary_lane"
+    ],
+    "created_at": "2026-12-12T06:01:46.416Z"
+   },
+   {
+    "prompt": "fresh.date_night.1",
+    "run": 1,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "pastis",
+     "the_mary_lane",
+     "sirrah"
+    ],
+    "created_at": "2026-12-12T06:01:46.874Z"
+   },
+   {
+    "prompt": "fresh.date_night.1",
+    "run": 2,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "pastis",
+     "sirrah",
+     "the_mary_lane"
+    ],
+    "created_at": "2026-12-12T06:01:46.756Z"
+   },
+   {
+    "prompt": "fresh.date_night.2",
+    "run": 0,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "sirrah",
+     "pastis",
+     "salinas_restaurant"
+    ],
+    "created_at": "2026-12-12T06:01:49.669Z"
+   },
+   {
+    "prompt": "fresh.date_night.2",
+    "run": 1,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "pastis",
+     "sirrah",
+     "salinas_restaurant"
+    ],
+    "created_at": "2026-12-12T06:01:50.695Z"
+   },
+   {
+    "prompt": "fresh.date_night.2",
+    "run": 2,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "pastis",
+     "salinas_restaurant",
+     "sirrah"
+    ],
+    "created_at": "2026-12-12T06:01:49.669Z"
+   },
+   {
+    "prompt": "fresh.date_night.3",
+    "run": 0,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "pastis",
+     "salinas_restaurant"
+    ],
+    "created_at": "2026-12-12T06:01:52.924Z"
+   },
+   {
+    "prompt": "fresh.date_night.3",
+    "run": 1,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "pastis"
+    ],
+    "created_at": "2026-12-12T06:01:52.526Z"
+   },
+   {
+    "prompt": "fresh.date_night.3",
+    "run": 2,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "pastis"
+    ],
+    "created_at": "2026-12-12T06:01:53.551Z"
+   },
+   {
+    "prompt": "fresh.cheap_eats.1",
+    "run": 0,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "pastis"
+    ],
+    "created_at": "2026-12-12T06:01:55.794Z"
+   },
+   {
+    "prompt": "fresh.cheap_eats.1",
+    "run": 1,
+    "status": "ok",
+    "businesses_mentioned_in_order": [],
+    "created_at": "2026-12-12T06:01:56.134Z"
+   },
+   {
+    "prompt": "fresh.cheap_eats.1",
+    "run": 2,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "pastis"
+    ],
+    "created_at": "2026-12-12T06:01:56.452Z"
+   },
+   {
+    "prompt": "fresh.cheap_eats.2",
+    "run": 0,
+    "status": "ok",
+    "businesses_mentioned_in_order": [],
+    "created_at": "2026-12-12T06:01:59.320Z"
+   },
+   {
+    "prompt": "fresh.cheap_eats.2",
+    "run": 1,
+    "status": "ok",
+    "businesses_mentioned_in_order": [],
+    "created_at": "2026-12-12T06:03:41.997Z"
+   },
+   {
+    "prompt": "fresh.cheap_eats.2",
+    "run": 2,
+    "status": "error",
+    "businesses_mentioned_in_order": [],
+    "created_at": "2026-12-12T06:03:39.603Z"
+   },
+   {
+    "prompt": "fresh.cheap_eats.3",
+    "run": 0,
+    "status": "no_answer",
+    "businesses_mentioned_in_order": [],
+    "created_at": "2026-12-12T06:03:39.603Z"
+   },
+   {
+    "prompt": "fresh.cheap_eats.3",
+    "run": 1,
+    "status": "no_answer",
+    "businesses_mentioned_in_order": [],
+    "created_at": "2026-12-12T06:03:39.603Z"
+   },
+   {
+    "prompt": "fresh.cheap_eats.3",
+    "run": 2,
+    "status": "no_answer",
+    "businesses_mentioned_in_order": [],
+    "created_at": "2026-12-12T06:03:39.603Z"
+   },
+   {
+    "prompt": "fresh.group_dinner.1",
+    "run": 0,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "pastis"
+    ],
+    "created_at": "2026-12-12T06:03:42.387Z"
+   },
+   {
+    "prompt": "fresh.group_dinner.1",
+    "run": 1,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "pastis"
+    ],
+    "created_at": "2026-12-12T06:02:03.185Z"
+   },
+   {
+    "prompt": "fresh.group_dinner.1",
+    "run": 2,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "pastis"
+    ],
+    "created_at": "2026-12-12T06:02:04.114Z"
+   },
+   {
+    "prompt": "fresh.group_dinner.2",
+    "run": 0,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "pastis",
+     "sirrah"
+    ],
+    "created_at": "2026-12-12T06:02:04.508Z"
+   },
+   {
+    "prompt": "fresh.group_dinner.2",
+    "run": 1,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "pastis",
+     "sirrah"
+    ],
+    "created_at": "2026-12-12T06:02:06.031Z"
+   },
+   {
+    "prompt": "fresh.group_dinner.2",
+    "run": 2,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "pastis",
+     "sirrah"
+    ],
+    "created_at": "2026-12-12T06:02:07.610Z"
+   },
+   {
+    "prompt": "fresh.group_dinner.3",
+    "run": 0,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "serafina_meatpacking",
+     "pastis"
+    ],
+    "created_at": "2026-12-12T06:02:07.476Z"
+   },
+   {
+    "prompt": "fresh.group_dinner.3",
+    "run": 1,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "pastis",
+     "serafina_meatpacking"
+    ],
+    "created_at": "2026-12-12T06:02:09.066Z"
+   },
+   {
+    "prompt": "fresh.group_dinner.3",
+    "run": 2,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "serafina_meatpacking",
+     "pastis"
+    ],
+    "created_at": "2026-12-12T06:02:10.957Z"
+   },
+   {
+    "prompt": "fresh.quick_lunch.1",
+    "run": 0,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "pastis"
+    ],
+    "created_at": "2026-12-12T06:02:09.540Z"
+   },
+   {
+    "prompt": "fresh.quick_lunch.1",
+    "run": 1,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "pastis"
+    ],
+    "created_at": "2026-12-12T06:02:12.242Z"
+   },
+   {
+    "prompt": "fresh.quick_lunch.1",
+    "run": 2,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "pastis"
+    ],
+    "created_at": "2026-12-12T06:02:12.083Z"
+   },
+   {
+    "prompt": "fresh.quick_lunch.2",
+    "run": 0,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "ny_grill_and_deli"
+    ],
+    "created_at": "2026-12-12T06:02:12.800Z"
+   },
+   {
+    "prompt": "fresh.quick_lunch.2",
+    "run": 1,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "ny_grill_and_deli"
+    ],
+    "created_at": "2026-12-12T06:02:14.439Z"
+   },
+   {
+    "prompt": "fresh.quick_lunch.2",
+    "run": 2,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "ny_grill_and_deli"
+    ],
+    "created_at": "2026-12-12T06:02:15.341Z"
+   },
+   {
+    "prompt": "fresh.quick_lunch.3",
+    "run": 0,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "pastis"
+    ],
+    "created_at": "2026-12-12T06:02:15.327Z"
+   },
+   {
+    "prompt": "fresh.quick_lunch.3",
+    "run": 1,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "pastis"
+    ],
+    "created_at": "2026-12-12T06:02:17.290Z"
+   },
+   {
+    "prompt": "fresh.quick_lunch.3",
+    "run": 2,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "pastis"
+    ],
+    "created_at": "2026-12-12T06:02:18.229Z"
+   },
+   {
+    "prompt": "fresh.drinks.1",
+    "run": 0,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "pastis"
+    ],
+    "created_at": "2026-12-12T06:02:19.969Z"
+   },
+   {
+    "prompt": "fresh.drinks.1",
+    "run": 1,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "pastis"
+    ],
+    "created_at": "2026-12-12T06:02:20.379Z"
+   },
+   {
+    "prompt": "fresh.drinks.1",
+    "run": 2,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "pastis"
+    ],
+    "created_at": "2026-12-12T06:02:21.904Z"
+   },
+   {
+    "prompt": "fresh.drinks.2",
+    "run": 0,
+    "status": "no_answer",
+    "businesses_mentioned_in_order": [],
+    "created_at": "2026-12-12T06:02:21.740Z"
+   },
+   {
+    "prompt": "fresh.drinks.2",
+    "run": 1,
+    "status": "no_answer",
+    "businesses_mentioned_in_order": [],
+    "created_at": "2026-12-12T06:02:22.529Z"
+   },
+   {
+    "prompt": "fresh.drinks.2",
+    "run": 2,
+    "status": "no_answer",
+    "businesses_mentioned_in_order": [],
+    "created_at": "2026-12-12T06:02:23.474Z"
+   },
+   {
+    "prompt": "fresh.drinks.3",
+    "run": 0,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "brass_monkey",
+     "pastis"
+    ],
+    "created_at": "2026-12-12T06:02:26.476Z"
+   },
+   {
+    "prompt": "fresh.drinks.3",
+    "run": 1,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "brass_monkey"
+    ],
+    "created_at": "2026-12-12T06:02:26.637Z"
+   },
+   {
+    "prompt": "fresh.drinks.3",
+    "run": 2,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "pastis",
+     "brass_monkey"
+    ],
+    "created_at": "2026-12-12T06:02:27.649Z"
+   }
+  ],
+  "organic": [
+   {
+    "prompt": "fresh.date_night.1",
+    "run": 0,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "osteria_nonnino",
+     "pastis"
+    ],
+    "created_at": "2026-12-12T06:03:32.839Z"
+   },
+   {
+    "prompt": "fresh.date_night.1",
+    "run": 1,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "pastis",
+     "osteria_nonnino"
+    ],
+    "created_at": "2026-12-12T06:03:31.849Z"
+   },
+   {
+    "prompt": "fresh.date_night.1",
+    "run": 2,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "pastis",
+     "osteria_nonnino"
+    ],
+    "created_at": "2026-12-12T06:03:32.437Z"
+   },
+   {
+    "prompt": "fresh.date_night.2",
+    "run": 0,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "pastis"
+    ],
+    "created_at": "2026-12-12T06:03:36.259Z"
+   },
+   {
+    "prompt": "fresh.date_night.2",
+    "run": 1,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "pastis",
+     "felice_on_hudson",
+     "nerea"
+    ],
+    "created_at": "2026-12-12T06:03:36.915Z"
+   },
+   {
+    "prompt": "fresh.date_night.2",
+    "run": 2,
+    "status": "ok",
+    "businesses_mentioned_in_order": [],
+    "created_at": "2026-12-12T06:03:35.851Z"
+   },
+   {
+    "prompt": "fresh.date_night.3",
+    "run": 0,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "osteria_nonnino",
+     "the_standard_grill",
+     "salinas_restaurant"
+    ],
+    "created_at": "2026-12-12T06:03:40.939Z"
+   },
+   {
+    "prompt": "fresh.date_night.3",
+    "run": 1,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "osteria_nonnino",
+     "the_standard_grill",
+     "salinas_restaurant",
+     "cookshop"
+    ],
+    "created_at": "2026-12-12T06:03:40.599Z"
+   },
+   {
+    "prompt": "fresh.date_night.3",
+    "run": 2,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "cookshop",
+     "osteria_nonnino",
+     "the_standard_grill",
+     "salinas_restaurant"
+    ],
+    "created_at": "2026-12-12T06:03:41.409Z"
+   },
+   {
+    "prompt": "fresh.cheap_eats.1",
+    "run": 0,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "corner_bistro",
+     "studio_bar"
+    ],
+    "created_at": "2026-12-12T06:03:45.169Z"
+   },
+   {
+    "prompt": "fresh.cheap_eats.1",
+    "run": 1,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "corner_bistro",
+     "studio_bar",
+     "la_bonbonniere",
+     "the_little_taco_house",
+     "yummy_stick"
+    ],
+    "created_at": "2026-12-12T06:03:44.350Z"
+   },
+   {
+    "prompt": "fresh.cheap_eats.1",
+    "run": 2,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "corner_bistro",
+     "studio_bar"
+    ],
+    "created_at": "2026-12-12T06:03:44.506Z"
+   },
+   {
+    "prompt": "fresh.cheap_eats.2",
+    "run": 0,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "la_bonbonniere",
+     "bonsignour",
+     "the_little_taco_house"
+    ],
+    "created_at": "2026-12-12T06:03:49.165Z"
+   },
+   {
+    "prompt": "fresh.cheap_eats.2",
+    "run": 1,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "la_bonbonniere",
+     "the_little_taco_house",
+     "bonsignour"
+    ],
+    "created_at": "2026-12-12T06:03:49.164Z"
+   },
+   {
+    "prompt": "fresh.cheap_eats.2",
+    "run": 2,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "the_little_taco_house",
+     "la_bonbonniere",
+     "bonsignour"
+    ],
+    "created_at": "2026-12-12T06:03:52.540Z"
+   },
+   {
+    "prompt": "fresh.cheap_eats.3",
+    "run": 0,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "coppelia"
+    ],
+    "created_at": "2026-12-12T06:03:52.920Z"
+   },
+   {
+    "prompt": "fresh.cheap_eats.3",
+    "run": 1,
+    "status": "ok",
+    "businesses_mentioned_in_order": [],
+    "created_at": "2026-12-12T06:03:54.175Z"
+   },
+   {
+    "prompt": "fresh.cheap_eats.3",
+    "run": 2,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "coppelia",
+     "chelsea_square_diner"
+    ],
+    "created_at": "2026-12-12T06:03:57.586Z"
+   },
+   {
+    "prompt": "fresh.group_dinner.1",
+    "run": 0,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "pastis",
+     "rh_rooftop_restaurant_at_rh_new_york",
+     "rh_rooftop_restaurant"
+    ],
+    "created_at": "2026-12-12T06:03:57.537Z"
+   },
+   {
+    "prompt": "fresh.group_dinner.1",
+    "run": 1,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "pastis",
+     "rh_rooftop_restaurant_at_rh_new_york",
+     "rh_rooftop_restaurant"
+    ],
+    "created_at": "2026-12-12T06:03:59.325Z"
+   },
+   {
+    "prompt": "fresh.group_dinner.1",
+    "run": 2,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "pastis",
+     "rh_rooftop_restaurant_at_rh_new_york",
+     "rh_rooftop_restaurant"
+    ],
+    "created_at": "2026-12-12T06:04:02.915Z"
+   },
+   {
+    "prompt": "fresh.group_dinner.2",
+    "run": 0,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "rh_rooftop_restaurant_at_rh_new_york",
+     "rh_rooftop_restaurant",
+     "estelles",
+     "pastis"
+    ],
+    "created_at": "2026-12-12T06:04:00.562Z"
+   },
+   {
+    "prompt": "fresh.group_dinner.2",
+    "run": 1,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "pastis",
+     "rh_rooftop_restaurant_at_rh_new_york",
+     "rh_rooftop_restaurant",
+     "estelles"
+    ],
+    "created_at": "2026-12-12T06:04:03.596Z"
+   },
+   {
+    "prompt": "fresh.group_dinner.2",
+    "run": 2,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "pastis",
+     "estelles",
+     "rh_rooftop_restaurant_at_rh_new_york",
+     "rh_rooftop_restaurant"
+    ],
+    "created_at": "2026-12-12T06:04:03.497Z"
+   },
+   {
+    "prompt": "fresh.group_dinner.3",
+    "run": 0,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "osteria_nonnino",
+     "serafina_meatpacking"
+    ],
+    "created_at": "2026-12-12T06:04:06.524Z"
+   },
+   {
+    "prompt": "fresh.group_dinner.3",
+    "run": 1,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "osteria_nonnino",
+     "serafina_meatpacking"
+    ],
+    "created_at": "2026-12-12T06:04:07.929Z"
+   },
+   {
+    "prompt": "fresh.group_dinner.3",
+    "run": 2,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "serafina_meatpacking",
+     "osteria_nonnino",
+     "wild"
+    ],
+    "created_at": "2026-12-12T06:04:08.589Z"
+   },
+   {
+    "prompt": "fresh.quick_lunch.1",
+    "run": 0,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "greenwhich_cafe",
+     "tavern_on_jane",
+     "osteria_nonnino",
+     "the_standard_grill"
+    ],
+    "created_at": "2026-12-12T06:04:12.193Z"
+   },
+   {
+    "prompt": "fresh.quick_lunch.1",
+    "run": 1,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "greenwhich_cafe",
+     "tavern_on_jane"
+    ],
+    "created_at": "2026-12-12T06:04:12.622Z"
+   },
+   {
+    "prompt": "fresh.quick_lunch.1",
+    "run": 2,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "greenwhich_cafe",
+     "osteria_nonnino",
+     "the_standard_grill",
+     "salinas_restaurant",
+     "tavern_on_jane"
+    ],
+    "created_at": "2026-12-12T06:04:13.232Z"
+   },
+   {
+    "prompt": "fresh.quick_lunch.2",
+    "run": 0,
+    "status": "ok",
+    "businesses_mentioned_in_order": [],
+    "created_at": "2026-12-12T06:04:15.991Z"
+   },
+   {
+    "prompt": "fresh.quick_lunch.2",
+    "run": 1,
+    "status": "ok",
+    "businesses_mentioned_in_order": [],
+    "created_at": "2026-12-12T06:04:16.348Z"
+   },
+   {
+    "prompt": "fresh.quick_lunch.2",
+    "run": 2,
+    "status": "ok",
+    "businesses_mentioned_in_order": [],
+    "created_at": "2026-12-12T06:04:17.772Z"
+   },
+   {
+    "prompt": "fresh.quick_lunch.3",
+    "run": 0,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "lolos_on_the_water"
+    ],
+    "created_at": "2026-12-12T06:04:20.203Z"
+   },
+   {
+    "prompt": "fresh.quick_lunch.3",
+    "run": 1,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "lolos_on_the_water"
+    ],
+    "created_at": "2026-12-12T06:04:20.874Z"
+   },
+   {
+    "prompt": "fresh.quick_lunch.3",
+    "run": 2,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "lolos_on_the_water"
+    ],
+    "created_at": "2026-12-12T06:04:22.241Z"
+   },
+   {
+    "prompt": "fresh.drinks.1",
+    "run": 0,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "entwine_cocktail_bar",
+     "hudson_bar_and_books",
+     "art_bar",
+     "brass_monkey"
+    ],
+    "created_at": "2026-12-12T06:04:24.138Z"
+   },
+   {
+    "prompt": "fresh.drinks.1",
+    "run": 1,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "hudson_bar_and_books",
+     "entwine_cocktail_bar",
+     "art_bar",
+     "brass_monkey"
+    ],
+    "created_at": "2026-12-12T06:04:24.079Z"
+   },
+   {
+    "prompt": "fresh.drinks.1",
+    "run": 2,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "hudson_bar_and_books",
+     "entwine_cocktail_bar",
+     "art_bar",
+     "brass_monkey"
+    ],
+    "created_at": "2026-12-12T06:04:26.099Z"
+   },
+   {
+    "prompt": "fresh.drinks.2",
+    "run": 0,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "the_happiest_hour",
+     "brass_monkey",
+     "common_ground_bar"
+    ],
+    "created_at": "2026-12-12T06:04:29.046Z"
+   },
+   {
+    "prompt": "fresh.drinks.2",
+    "run": 1,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "common_ground_bar",
+     "brass_monkey",
+     "the_happiest_hour"
+    ],
+    "created_at": "2026-12-12T06:04:29.573Z"
+   },
+   {
+    "prompt": "fresh.drinks.2",
+    "run": 2,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "the_happiest_hour",
+     "common_ground_bar",
+     "brass_monkey"
+    ],
+    "created_at": "2026-12-12T06:04:31.238Z"
+   },
+   {
+    "prompt": "fresh.drinks.3",
+    "run": 0,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "employees_only"
+    ],
+    "created_at": "2026-12-12T06:04:34.205Z"
+   },
+   {
+    "prompt": "fresh.drinks.3",
+    "run": 1,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "employees_only"
+    ],
+    "created_at": "2026-12-12T06:04:33.968Z"
+   },
+   {
+    "prompt": "fresh.drinks.3",
+    "run": 2,
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+     "employees_only"
+    ],
+    "created_at": "2026-12-12T06:04:36.870Z"
+   }
+  ],
+  "retrieval": [
+   {
+    "prompt": "fresh.date_night.1",
+    "query": "where to eat before a date at the Whitney Museum",
+    "fetched_at": "2026-12-12T06:00:10.510Z",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+     "latitude": 40.7406,
+     "longitude": -74.008,
+     "radius": 1000
+    },
+    "organic": 1,
+    "fetchedPages": 1,
+    "localCards": 3,
+    "skippedResults": 0,
+    "skippedPlaces": 0,
+    "invalidPageTimestamps": 0,
+    "editable_homepage": false,
+    "evidence": [
+     {
+      "channel": "organic",
+      "rank": 1,
+      "url": "https://gothamist.com/food/five-museum-restaurants-worth-visiting-even-if-you-dont-see-any-art",
+      "sha256": "bfb10fcf70e511b61098c014a5aeff7816a69bdc40795bde5b23884cd20368c2"
+     },
+     {
+      "channel": "local_pack",
+      "rank": 1,
+      "url": "https://www.google.com/maps?cid=8640688977964156173",
+      "sha256": "de89021992ceee3409377c514a3d5dda2659eeb4de9695afa3d2f6388835bbf6"
+     },
+     {
+      "channel": "local_pack",
+      "rank": 2,
+      "url": "https://www.google.com/maps?cid=6440032952394287432",
+      "sha256": "7f364b4d1ea04efec00ca288f132fd2a1e4a449c19ebb0da7dfa6598d9494232"
+     },
+     {
+      "channel": "local_pack",
+      "rank": 3,
+      "url": "https://www.google.com/maps?cid=2897382073355641165",
+      "sha256": "f932092049f5c3e5231c6c762cd9522b871d0128f4ff37393c00e4e9ff57fe17"
+     }
+    ]
+   },
+   {
+    "prompt": "fresh.date_night.2",
+    "query": "romantic dinner spots around Gansevoort Street",
+    "fetched_at": "2026-12-12T06:00:10.511Z",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+     "latitude": 40.7406,
+     "longitude": -74.008,
+     "radius": 1000
+    },
+    "organic": 2,
+    "fetchedPages": 1,
+    "localCards": 3,
+    "skippedResults": 0,
+    "skippedPlaces": 0,
+    "invalidPageTimestamps": 0,
+    "editable_homepage": false,
+    "evidence": [
+     {
+      "channel": "organic",
+      "rank": 1,
+      "url": "https://dejavunyc.com/top-romantic-dinner-places-nyc-special-nights/",
+      "sha256": "2fe214b885b6c253dafd940c5e33faa1a78175c5a45d00191ad15918f4cc3541"
+     },
+     {
+      "channel": "organic",
+      "rank": 2,
+      "url": "https://www.tripadvisor.com/Restaurants-g60763-zfn7212662-zfp3-New_York_City_New_York.html",
+      "sha256": "07ee5d34a7dbbd02de9dd05647353c1f3112f82bc433e376b132c2c317f08fdc"
+     },
+     {
+      "channel": "local_pack",
+      "rank": 1,
+      "url": "https://www.google.com/maps?cid=2897382073355641165",
+      "sha256": "f932092049f5c3e5231c6c762cd9522b871d0128f4ff37393c00e4e9ff57fe17"
+     },
+     {
+      "channel": "local_pack",
+      "rank": 2,
+      "url": "https://www.google.com/maps?cid=1791891900783710579",
+      "sha256": "fe9d3f58241a21e201d45b5bf2d827af5fe97035997871d14452fb2d6816f5e5"
+     },
+     {
+      "channel": "local_pack",
+      "rank": 3,
+      "url": "https://www.google.com/maps?cid=16354948927997331170",
+      "sha256": "a1cffbe667dcad0aab991ce26014d9fa882343125e693fc065da16d85c6d19a7"
+     }
+    ]
+   },
+   {
+    "prompt": "fresh.date_night.3",
+    "query": "cozy dinner for two near the High Line at 14th Street",
+    "fetched_at": "2026-12-12T06:00:10.511Z",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+     "latitude": 40.7406,
+     "longitude": -74.008,
+     "radius": 1000
+    },
+    "organic": 2,
+    "fetchedPages": 1,
+    "localCards": 3,
+    "skippedResults": 0,
+    "skippedPlaces": 0,
+    "invalidPageTimestamps": 0,
+    "editable_homepage": false,
+    "evidence": [
+     {
+      "channel": "organic",
+      "rank": 1,
+      "url": "https://www.tripadvisor.com/RestaurantsNear-g60763-d519474-The_High_Line-New_York_City_New_York.html",
+      "sha256": "75c752f55c743f161fc9c595c18527da0bf4a68cf7229c64303eb6b35e9d65cf"
+     },
+     {
+      "channel": "organic",
+      "rank": 2,
+      "url": "https://www.theinfatuation.com/new-york/guides/where-to-eat-best-restaurants-near-the-high-line",
+      "sha256": "e622f00c71e00eae93c56f7a340fd2c64f5a9ec1a90b2fc49ade901cef03f75e"
+     },
+     {
+      "channel": "local_pack",
+      "rank": 1,
+      "url": "https://www.google.com/maps?cid=3541935857283105607",
+      "sha256": "571486cace3e947cb2f8f60c77670acad504d089b0cc0b1401933cc9685735e5"
+     },
+     {
+      "channel": "local_pack",
+      "rank": 2,
+      "url": "https://www.google.com/maps?cid=728256180193949511",
+      "sha256": "55e6dd0477680bf6e12db6cef14135f7ee11ecddd87d46c832450dc1c5f051c0"
+     },
+     {
+      "channel": "local_pack",
+      "rank": 3,
+      "url": "https://www.google.com/maps?cid=11875603541942705926",
+      "sha256": "b4030dba0154e8ae15d2b6687ff3e063ec696ba6659e182b875e623608efd9da"
+     }
+    ]
+   },
+   {
+    "prompt": "fresh.cheap_eats.1",
+    "query": "cheap lunch by the Whitney Museum",
+    "fetched_at": "2026-12-12T06:00:10.511Z",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+     "latitude": 40.7406,
+     "longitude": -74.008,
+     "radius": 1000
+    },
+    "organic": 2,
+    "fetchedPages": 0,
+    "localCards": 3,
+    "skippedResults": 0,
+    "skippedPlaces": 0,
+    "invalidPageTimestamps": 0,
+    "editable_homepage": false,
+    "evidence": [
+     {
+      "channel": "organic",
+      "rank": 1,
+      "url": "https://www.tripadvisor.com/FAQ_Answers-g60763-d106189-t7807930-Types_of_eateries_nearby.html",
+      "sha256": "ca765eba4d351b612711cad00066abe6985ae0dfae27897efd2a8dc9863d8ac1"
+     },
+     {
+      "channel": "organic",
+      "rank": 2,
+      "url": "https://www.instagram.com/popular/restaurants-near-the-whitney-museum-nyc/",
+      "sha256": "20fb6e013f822a3214ef288c1abf7a0680c8a8af93d498327d41a1759a9339dd"
+     },
+     {
+      "channel": "local_pack",
+      "rank": 1,
+      "url": "https://www.google.com/maps?cid=5356894645403695975",
+      "sha256": "7f6fbe6f5b4a148df52c9cf40e90d342316c01ecdf031d1a255cce14d2877d23"
+     },
+     {
+      "channel": "local_pack",
+      "rank": 2,
+      "url": "https://www.google.com/maps?cid=868958707643186543",
+      "sha256": "b75a7ef25686ea43a0931798c6014e779d12e2d5aeb9b3fab736b044eba86db7"
+     },
+     {
+      "channel": "local_pack",
+      "rank": 3,
+      "url": "https://www.google.com/maps?cid=18405851698638288801",
+      "sha256": "c9ebfd7f274374046a220f1e2378f3b5fb728b767c6177ce8a6ef0f7ec9ae35a"
+     }
+    ]
+   },
+   {
+    "prompt": "fresh.cheap_eats.2",
+    "query": "affordable places to eat around Gansevoort Street",
+    "fetched_at": "2026-12-12T06:00:25.457Z",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+     "latitude": 40.7406,
+     "longitude": -74.008,
+     "radius": 1000
+    },
+    "organic": 6,
+    "fetchedPages": 1,
+    "localCards": 3,
+    "skippedResults": 0,
+    "skippedPlaces": 0,
+    "invalidPageTimestamps": 0,
+    "editable_homepage": false,
+    "evidence": [
+     {
+      "channel": "organic",
+      "rank": 1,
+      "url": "https://www.tripadvisor.in/Restaurants-g60763-zfn7102352-zfp16-New_York_City_New_York.html",
+      "sha256": "c03e819be5ddc58f796ec0a0957fa5c9371c55c0640a67f66286ead55e203acd"
+     },
+     {
+      "channel": "organic",
+      "rank": 2,
+      "url": "https://www.facebook.com/groups/2644667982512789/posts/4375328959446674/",
+      "sha256": "b9e02f0181c710fc39d776fea9896bb0250f8a60c95fa025e9469b7a50f1010c"
+     },
+     {
+      "channel": "organic",
+      "rank": 3,
+      "url": "https://www.atly.com/united-states/new-york/new-york/midtown-south/best-cheap-dinner-spots",
+      "sha256": "dd3c78378208b9c02923877203dd1d4181c5b2780c47dcd38a868dc750ae9d9a"
+     },
+     {
+      "channel": "organic",
+      "rank": 4,
+      "url": "https://www.facebook.com/groups/gkrfoodies/posts/3005416309644326/",
+      "sha256": "e0c234780ba26295bec6cb578858488467de0340c72e867c6f4f15f70f6b7741"
+     },
+     {
+      "channel": "organic",
+      "rank": 5,
+      "url": "https://www.streetdirectory.com/etoday/print_article.php?articleId=wpofjf",
+      "sha256": "bffdf352ab42f246b90fc6f689c46076908620afe274fd3a3a4bc87c1dad07df"
+     },
+     {
+      "channel": "organic",
+      "rank": 6,
+      "url": "https://www.tripadvisor.com.au/Restaurants-g60763-zfn7102352-zfp16-New_York_City_New_York.html",
+      "sha256": "e6f933a88c0e2d35793fbcde514e1e408b1098d04d1c83f20a05b50df3e403ef"
+     },
+     {
+      "channel": "local_pack",
+      "rank": 1,
+      "url": "https://www.google.com/maps?cid=18405851698638288801",
+      "sha256": "c9ebfd7f274374046a220f1e2378f3b5fb728b767c6177ce8a6ef0f7ec9ae35a"
+     },
+     {
+      "channel": "local_pack",
+      "rank": 2,
+      "url": "https://www.google.com/maps?cid=5356894645403695975",
+      "sha256": "7f6fbe6f5b4a148df52c9cf40e90d342316c01ecdf031d1a255cce14d2877d23"
+     },
+     {
+      "channel": "local_pack",
+      "rank": 3,
+      "url": "https://www.google.com/maps?cid=4394608504282725233",
+      "sha256": "2d4a4ea682e47f33309ac101bfb5d0b7a3722bedd2cc48ae82964e2f7c1a916e"
+     }
+    ]
+   },
+   {
+    "prompt": "fresh.cheap_eats.3",
+    "query": "where can I get dinner for under $25 near Chelsea Market",
+    "fetched_at": "2026-12-12T06:00:27.440Z",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+     "latitude": 40.7406,
+     "longitude": -74.008,
+     "radius": 1000
+    },
+    "organic": 6,
+    "fetchedPages": 2,
+    "localCards": 3,
+    "skippedResults": 0,
+    "skippedPlaces": 0,
+    "invalidPageTimestamps": 0,
+    "editable_homepage": false,
+    "evidence": [
+     {
+      "channel": "organic",
+      "rank": 1,
+      "url": "https://www.lemon8-app.com/discover/cheap%20brooklyn%20food%20spots?region=ca",
+      "sha256": "9283a883730a95f4e25557e8043a1e12b7293220979b5822d4bb080cf7819fe6"
+     },
+     {
+      "channel": "organic",
+      "rank": 2,
+      "url": "https://www.tripadvisor.com.sg/ShowTopic-g60763-i5-k5869417-Chelsea_NY_Good_food_and_drinks_on_the_cheap_side-New_York_City_New_York.html",
+      "sha256": "57d5aea1d12b49a1ba3c4cdc05b7da59fcc49db17f1bc66e4fb4fd5bab720c70"
+     },
+     {
+      "channel": "organic",
+      "rank": 3,
+      "url": "https://www.dirtcheapnyc.com/cheap-eats-in-chelsea-nyc/",
+      "sha256": "2711ce72652c957414982017df37fb7ceb5976a06351369a2f5c347f2ed9d86e"
+     },
+     {
+      "channel": "organic",
+      "rank": 4,
+      "url": "https://www.yelp.com/search?find_desc=Cheap+Food&find_loc=East+Village%2C+Manhattan%2C+NY",
+      "sha256": "a83102f442a6fb19312c76a49f23f81cc5c29c1ce1121c031fe2cd94d1af1b85"
+     },
+     {
+      "channel": "organic",
+      "rank": 5,
+      "url": "https://www.facebook.com/groups/newyorktraveltipsadviceandinspiration/posts/1584206619127855/",
+      "sha256": "41d4aa98de6821dfd7ed8e37c426f5a8f841014d6942bcec264d75d1f2d48b07"
+     },
+     {
+      "channel": "organic",
+      "rank": 6,
+      "url": "https://www.lemon8-app.com/discover/cheap%20midtown%20restaurants?region=us",
+      "sha256": "246d55b3330c2dc68c69862b0cd1dc405dd6d070c5aaac07be7370c29dcffe40"
+     },
+     {
+      "channel": "local_pack",
+      "rank": 1,
+      "url": "https://www.google.com/maps?cid=2344270427332109724",
+      "sha256": "85147b5f1d7664f24c8016860047a3cebe762d6ac90c42e4013f17a9f9185ab7"
+     },
+     {
+      "channel": "local_pack",
+      "rank": 2,
+      "url": "https://www.google.com/maps?cid=10340552474527640867",
+      "sha256": "0176b68da5696cb4e448a541f9fba1dd3f4b66885a759f7e16984d54aec73cab"
+     },
+     {
+      "channel": "local_pack",
+      "rank": 3,
+      "url": "https://www.google.com/maps?cid=10214235811599076831",
+      "sha256": "8e6b8a8c4638798f656a89b7bf3eb43a46090d31da4812675a31bc8835d3918c"
+     }
+    ]
+   },
+   {
+    "prompt": "fresh.group_dinner.1",
+    "query": "dinner for eight near the Whitney Museum",
+    "fetched_at": "2026-12-12T06:00:27.779Z",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+     "latitude": 40.7406,
+     "longitude": -74.008,
+     "radius": 1000
+    },
+    "organic": 6,
+    "fetchedPages": 2,
+    "localCards": 3,
+    "skippedResults": 0,
+    "skippedPlaces": 0,
+    "invalidPageTimestamps": 0,
+    "editable_homepage": false,
+    "evidence": [
+     {
+      "channel": "organic",
+      "rank": 1,
+      "url": "https://www.littlemavenrestaurant.com/",
+      "sha256": "70fe384f788032756bf99621725a1c8e3ac5e70c99216147d2ba66cdf063c99c"
+     },
+     {
+      "channel": "organic",
+      "rank": 2,
+      "url": "https://www.yelp.com/search?find_desc=Dinner+To+Go&find_loc=New+York%2C+NY",
+      "sha256": "a70917a976ce7176a050b49de86f47dac45bea3d78602d0a5981e8c7cbdecfe3"
+     },
+     {
+      "channel": "organic",
+      "rank": 3,
+      "url": "https://aquarellenyc.com/birthday-dinner-restaurants-nyc-aquarelle/",
+      "sha256": "a23d43dc0e3d46333a10d253c4c715b738c3141024e74b83ede9eeb4f5fe57cc"
+     },
+     {
+      "channel": "organic",
+      "rank": 4,
+      "url": "https://www.tripadvisor.com/Restaurants-g60763-zfp40-New_York_City_New_York.html",
+      "sha256": "994486067d2ee62d8a3a7ee85d8d777dc5251bdf6bbf71a0e339c42215520d82"
+     },
+     {
+      "channel": "organic",
+      "rank": 5,
+      "url": "https://www.yelp.com/search?find_desc=Restaurant+Nyc+Post+Matinee+For+Birthday+Dinner&find_loc=New+York%2C+NY",
+      "sha256": "e09d511e341a9560c6f2441c9ed31003ac236ba466cfe5ba0d508dd1757e92f1"
+     },
+     {
+      "channel": "organic",
+      "rank": 6,
+      "url": "https://www.instagram.com/places/c/ESb_d8K7e/Birthday-Dinner-Restaurants-near-West-Village-New-York-City-NY/",
+      "sha256": "517e3251ca9de9afa30d84526f8748cff6b370c501150850c7341eb127f7e150"
+     },
+     {
+      "channel": "local_pack",
+      "rank": 1,
+      "url": "https://www.google.com/maps?cid=9312603855358623759",
+      "sha256": "7817076bfcc0c04de58b370b36392811c717c4d222b38ab60f22b569cdf9f6c6"
+     },
+     {
+      "channel": "local_pack",
+      "rank": 2,
+      "url": "https://www.google.com/maps?cid=2897382073355641165",
+      "sha256": "f932092049f5c3e5231c6c762cd9522b871d0128f4ff37393c00e4e9ff57fe17"
+     },
+     {
+      "channel": "local_pack",
+      "rank": 3,
+      "url": "https://www.google.com/maps?cid=14366891226444778354",
+      "sha256": "f17a966bfd47d57c1ceb3fc8cc2fe4ad08aff809491aab018ef507085c593888"
+     }
+    ]
+   },
+   {
+    "prompt": "fresh.group_dinner.2",
+    "query": "restaurants for a birthday dinner around Gansevoort Street",
+    "fetched_at": "2026-12-12T06:00:30.472Z",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+     "latitude": 40.7406,
+     "longitude": -74.008,
+     "radius": 1000
+    },
+    "organic": 2,
+    "fetchedPages": 0,
+    "localCards": 3,
+    "skippedResults": 0,
+    "skippedPlaces": 0,
+    "invalidPageTimestamps": 0,
+    "editable_homepage": false,
+    "evidence": [
+     {
+      "channel": "organic",
+      "rank": 1,
+      "url": "https://allthingsnewyorkcity.com/55-best-restaurants-for-birthdays-nyc/",
+      "sha256": "8b148f162bb7edc5dbc9c97d62c07d02d80b1f666f8cf96beeb2feb050ee951b"
+     },
+     {
+      "channel": "organic",
+      "rank": 2,
+      "url": "https://www.tripadvisor.com/Restaurants-g60763-zfn7102347-zfp40-New_York_City_New_York.html",
+      "sha256": "37562405dd80498faceb4d6248eebf73eec1dbfb93953f73a300c0fdf9bd19a6"
+     },
+     {
+      "channel": "local_pack",
+      "rank": 1,
+      "url": "https://www.google.com/maps?cid=5599932602647435555",
+      "sha256": "5294a9fcaa6f009cdea4e563545f7d1f47834c7832d9cfcf96965f1a6837944e"
+     },
+     {
+      "channel": "local_pack",
+      "rank": 2,
+      "url": "https://www.google.com/maps?cid=9312603855358623759",
+      "sha256": "7817076bfcc0c04de58b370b36392811c717c4d222b38ab60f22b569cdf9f6c6"
+     },
+     {
+      "channel": "local_pack",
+      "rank": 3,
+      "url": "https://www.google.com/maps?cid=2897382073355641165",
+      "sha256": "f932092049f5c3e5231c6c762cd9522b871d0128f4ff37393c00e4e9ff57fe17"
+     }
+    ]
+   },
+   {
+    "prompt": "fresh.group_dinner.3",
+    "query": "Meatpacking restaurants for a group with a vegetarian",
+    "fetched_at": "2026-12-12T06:00:44.502Z",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+     "latitude": 40.7406,
+     "longitude": -74.008,
+     "radius": 1000
+    },
+    "organic": 6,
+    "fetchedPages": 2,
+    "localCards": 3,
+    "skippedResults": 0,
+    "skippedPlaces": 0,
+    "invalidPageTimestamps": 0,
+    "editable_homepage": false,
+    "evidence": [
+     {
+      "channel": "organic",
+      "rank": 1,
+      "url": "https://www.tripadvisor.com/ShowTopic-g60763-i5-k5395609-Restaurant_for_vegetarians_and_meat_eaters-New_York_City_New_York.html",
+      "sha256": "c9690649e0c983cdcd3bbc39bc5657f7326f22894a5b7175f53608be93d9ad96"
+     },
+     {
+      "channel": "organic",
+      "rank": 2,
+      "url": "https://www.yelp.com/search?find_desc=Birthday+Party+Vegetarian+Restaurant&find_loc=New+York%2C+NY",
+      "sha256": "015ab69114239f3fc5d86bb17f95a3b5ea3d9a9954a6061c30b49e40454c4e5c"
+     },
+     {
+      "channel": "organic",
+      "rank": 3,
+      "url": "https://www.yelp.com/search?find_desc=Vegetarian+Catering&find_loc=Union+Square%2C+Manhattan%2C+NY+10003",
+      "sha256": "597503c07acb93041005a68c877f913fbbf387804d3afe718abc03b8af21d882"
+     },
+     {
+      "channel": "organic",
+      "rank": 4,
+      "url": "https://www.verrazano-narrows-bridge.com/nyc-vegetarian-restaurants-guide",
+      "sha256": "e00bbe04c6fcd1d16237aefcbcfa92a7beac49f4383222c9d84b6382d7aa5ff2"
+     },
+     {
+      "channel": "organic",
+      "rank": 5,
+      "url": "https://www.opentable.com/cuisine/best-vegetarian-restaurants-meatpacking-district-ny?lang=es",
+      "sha256": "5ca4fafc604c65661f764b0679d381e81f6f9408733e3a4280cc1a2795286066"
+     },
+     {
+      "channel": "organic",
+      "rank": 6,
+      "url": "https://www.yelp.com/search?find_desc=Vegetarian+Friendly+Restaurant&find_loc=Midtown+East%2C+Manhattan%2C+NY",
+      "sha256": "39573a7ae991fb9b47f6fbd1d11cda41b6c3770bb7170972e4241b317904f43c"
+     },
+     {
+      "channel": "local_pack",
+      "rank": 1,
+      "url": "https://www.google.com/maps?cid=17586914493948206005",
+      "sha256": "627bd5822aa339b65fcb20fb2248e324d6b8b9c953d4ec886f00367931f7a5c0"
+     },
+     {
+      "channel": "local_pack",
+      "rank": 2,
+      "url": "https://www.google.com/maps?cid=18175305289442408288",
+      "sha256": "13e5635c01ae0d07318a3353e2654aa8bbd152a3f055c70c48d4b6704ef3c0b8"
+     },
+     {
+      "channel": "local_pack",
+      "rank": 3,
+      "url": "https://www.google.com/maps?cid=6440032952394287432",
+      "sha256": "7f364b4d1ea04efec00ca288f132fd2a1e4a449c19ebb0da7dfa6598d9494232"
+     }
+    ]
+   },
+   {
+    "prompt": "fresh.quick_lunch.1",
+    "query": "quick weekday lunch near the Whitney Museum",
+    "fetched_at": "2026-12-12T06:00:46.184Z",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+     "latitude": 40.7406,
+     "longitude": -74.008,
+     "radius": 1000
+    },
+    "organic": 6,
+    "fetchedPages": 3,
+    "localCards": 3,
+    "skippedResults": 0,
+    "skippedPlaces": 0,
+    "invalidPageTimestamps": 0,
+    "editable_homepage": false,
+    "evidence": [
+     {
+      "channel": "organic",
+      "rank": 1,
+      "url": "https://www.tripadvisor.com/RestaurantsNear-g60763-d106189-oa120-Whitney_Museum_of_American_Art-New_York_City_New_York.html",
+      "sha256": "2c7b853c0858a878d697dc09c5ce17622f67c9542c8ebeb3a8231d54ada87828"
+     },
+     {
+      "channel": "organic",
+      "rank": 2,
+      "url": "https://www.tripadvisor.it/RestaurantsNear-g60763-d106189-Whitney_Museum_of_American_Art-New_York_City_New_York.html",
+      "sha256": "2aa2fee8bae863eef9103003092584d3c361a12c9977ebd02cc22f3d6202aa13"
+     },
+     {
+      "channel": "organic",
+      "rank": 3,
+      "url": "https://www.tripadvisor.es/RestaurantsNear-g60763-d106189-Whitney_Museum_of_American_Art-New_York_City_New_York.html",
+      "sha256": "136f4fe933e8543e9507f3fa3e62c3ad074de9433b0692f52261a4067ddeee8c"
+     },
+     {
+      "channel": "organic",
+      "rank": 4,
+      "url": "https://www.wonderfulmuseums.com/museum/restaurants-near-tenement-museum-nyc/",
+      "sha256": "2de318a8cb46cfbfc6b0cb8f9cc1f465316f911dc5db0406a165b53b0930ba1b"
+     },
+     {
+      "channel": "organic",
+      "rank": 5,
+      "url": "https://www.atly.com/united-states/new-york/new-york/midtown-west/best-lunch-spot-nice-view",
+      "sha256": "88df9d0e61bec5ab2ab7912bf6dd1a666acb35622ea7661df8194b1ba34edbb6"
+     },
+     {
+      "channel": "organic",
+      "rank": 6,
+      "url": "https://www.tripadvisor.de/RestaurantsNear-g60763-d106189-Whitney_Museum_of_American_Art-New_York_City_New_York.html",
+      "sha256": "725e239683a0c58286a20098671c4c1041b3d30ba43d4a960d270c7a502129f1"
+     },
+     {
+      "channel": "local_pack",
+      "rank": 1,
+      "url": "https://www.google.com/maps?cid=5793429428146728591",
+      "sha256": "e2cb20fb1cbe6b32c3154d88687ac09c1e429af50d5a5229cb0cd82a374ec482"
+     },
+     {
+      "channel": "local_pack",
+      "rank": 2,
+      "url": "https://www.google.com/maps?cid=15806743882663694653",
+      "sha256": "8de1eaa8c8b921d3fa87e8849ab70305578c90db9cb15f4e1d79c5892676dd3d"
+     },
+     {
+      "channel": "local_pack",
+      "rank": 3,
+      "url": "https://www.google.com/maps?cid=7929946259465693744",
+      "sha256": "ffd6e83c128c7d12a6d8aa7bcda2efb743a61bb38e1a26166265ea49b28d2f43"
+     }
+    ]
+   },
+   {
+    "prompt": "fresh.quick_lunch.2",
+    "query": "where to grab a sandwich around Gansevoort Street",
+    "fetched_at": "2026-12-12T06:00:46.821Z",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+     "latitude": 40.7406,
+     "longitude": -74.008,
+     "radius": 1000
+    },
+    "organic": 2,
+    "fetchedPages": 0,
+    "localCards": 3,
+    "skippedResults": 0,
+    "skippedPlaces": 0,
+    "invalidPageTimestamps": 0,
+    "editable_homepage": false,
+    "evidence": [
+     {
+      "channel": "organic",
+      "rank": 1,
+      "url": "https://www.yelp.com/search?cflt=sandwiches&find_loc=Cortelyou+Rd%2C+Brooklyn%2C+NY",
+      "sha256": "dce503a3b626d290c948091a3efb5b75adaadc6e3626ea5b465af46c2d50e47f"
+     },
+     {
+      "channel": "organic",
+      "rank": 2,
+      "url": "https://m.yelp.com/search?find_desc=sandwhich+shops&find_loc=20th+Ave%2C+Brooklyn%2C+NY",
+      "sha256": "c518530297a5cd1323c41fb146126ae52140c6bb302c8c8f37d89ad745709de5"
+     },
+     {
+      "channel": "local_pack",
+      "rank": 1,
+      "url": "https://www.google.com/maps?cid=14238790357837720766",
+      "sha256": "808af0d0d3e92d5523489e0c59be97f93743fd4f46645b22a795085b46b1c960"
+     },
+     {
+      "channel": "local_pack",
+      "rank": 2,
+      "url": "https://www.google.com/maps?cid=12443939493513616055",
+      "sha256": "72e34063649d8e321defd4168537ee380b52c53a5e9c60204070bedf230f41ee"
+     },
+     {
+      "channel": "local_pack",
+      "rank": 3,
+      "url": "https://www.google.com/maps?cid=4605874878970830082",
+      "sha256": "b0b129745947b085bf533697d79da34a1d99951f0a5ba117d627b9b8bc4023a8"
+     }
+    ]
+   },
+   {
+    "prompt": "fresh.quick_lunch.3",
+    "query": "lunch within walking distance of Little Island NYC",
+    "fetched_at": "2026-12-12T06:00:56.963Z",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+     "latitude": 40.7406,
+     "longitude": -74.008,
+     "radius": 1000
+    },
+    "organic": 2,
+    "fetchedPages": 0,
+    "localCards": 3,
+    "skippedResults": 0,
+    "skippedPlaces": 0,
+    "invalidPageTimestamps": 0,
+    "editable_homepage": false,
+    "evidence": [
+     {
+      "channel": "organic",
+      "rank": 1,
+      "url": "https://www.facebook.com/groups/gkrfoodies/posts/2122242844628348/",
+      "sha256": "7571640621bb28429d1339228178a30112e0cfa1634f59b8d53e74053e61eeb0"
+     },
+     {
+      "channel": "organic",
+      "rank": 2,
+      "url": "https://www.unionsquareevents.com/little-island/",
+      "sha256": "0b959e6a1f9c4e2de8a79aa401339f83361aa83796469b57a358e882b818b3b2"
+     },
+     {
+      "channel": "local_pack",
+      "rank": 1,
+      "url": "https://www.google.com/maps?cid=2684466330937989324",
+      "sha256": "612b7dd9d063a888fadf5467bb9e683befe1d9e332e8cd3cfddbd07a574a3b13"
+     },
+     {
+      "channel": "local_pack",
+      "rank": 2,
+      "url": "https://www.google.com/maps?cid=11474939886169690106",
+      "sha256": "9305063b39f0fddf4e6e15e9c1f0045e5537ba85158d4c5785f558f509e36447"
+     },
+     {
+      "channel": "local_pack",
+      "rank": 3,
+      "url": "https://www.google.com/maps?cid=7068555513247154791",
+      "sha256": "2f77602740a159f3b0251a1a23b044a16d31051f13c998f37e91c23ed21e6f21"
+     }
+    ]
+   },
+   {
+    "prompt": "fresh.drinks.1",
+    "query": "quiet spot for cocktails by the Whitney Museum",
+    "fetched_at": "2026-12-12T06:00:58.084Z",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+     "latitude": 40.7406,
+     "longitude": -74.008,
+     "radius": 1000
+    },
+    "organic": 2,
+    "fetchedPages": 2,
+    "localCards": 3,
+    "skippedResults": 0,
+    "skippedPlaces": 0,
+    "invalidPageTimestamps": 0,
+    "editable_homepage": false,
+    "evidence": [
+     {
+      "channel": "organic",
+      "rank": 1,
+      "url": "https://www.yelp.com/search?cflt=bars&find_near=whitney-museum-of-american-art-new-york-4",
+      "sha256": "162676409e2f32580d384b2cb66eec3db1777bb6d966f60c7b0599a15685b3e5"
+     },
+     {
+      "channel": "organic",
+      "rank": 2,
+      "url": "https://www.reddit.com/r/FoodNYC/comments/yft92r/suggestions_for_a_quiet_bar_on_the_westside/",
+      "sha256": "5f4840bce9fa22f46f41c10b6096cacf89c4f155ff4fd2c21c0f5fdd2f341af9"
+     },
+     {
+      "channel": "local_pack",
+      "rank": 1,
+      "url": "https://www.google.com/maps?cid=9745385763831447010",
+      "sha256": "8e1365c64ed43cdc1b39687783a4f7b755d30e1f026c05f69dc659890ec4e558"
+     },
+     {
+      "channel": "local_pack",
+      "rank": 2,
+      "url": "https://www.google.com/maps?cid=13517382820701408758",
+      "sha256": "d98748eaaac38e4e4eb9ead2c743f322b95afa70907351cfa61bc6d3a536d598"
+     },
+     {
+      "channel": "local_pack",
+      "rank": 3,
+      "url": "https://www.google.com/maps?cid=17961513772784928377",
+      "sha256": "ef3f9ca671f691616ce28d6fd7296a4c33d53bf413302018fad279d5de126339"
+     }
+    ]
+   },
+   {
+    "prompt": "fresh.drinks.2",
+    "query": "happy hour around Gansevoort Street",
+    "fetched_at": "2026-12-12T06:01:02.256Z",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+     "latitude": 40.7406,
+     "longitude": -74.008,
+     "radius": 1000
+    },
+    "organic": 2,
+    "fetchedPages": 1,
+    "localCards": 3,
+    "skippedResults": 0,
+    "skippedPlaces": 0,
+    "invalidPageTimestamps": 0,
+    "editable_homepage": false,
+    "evidence": [
+     {
+      "channel": "organic",
+      "rank": 1,
+      "url": "https://www.yelp.com/search?find_desc=Fun+Happy+Hour&find_loc=New+York%2C+NY",
+      "sha256": "c91419c54fa0687bae4db97ef61994794acb0264f07f5b917930ec1128dcb9ff"
+     },
+     {
+      "channel": "organic",
+      "rank": 2,
+      "url": "https://www.yelp.com/search?find_desc=Happy+Hour&find_near=vol-de-nuit-new-york",
+      "sha256": "ca0b1dc6bd23abdda5eabfb1830724e44db2c3e4314e7c2a1257f5f037cd73e7"
+     },
+     {
+      "channel": "local_pack",
+      "rank": 1,
+      "url": "https://www.google.com/maps?cid=12496583555402672150",
+      "sha256": "61e55b30d0e9e1c77e328b5d1b19fc101bbbaa1ba03ce483df2466ed795cea9c"
+     },
+     {
+      "channel": "local_pack",
+      "rank": 2,
+      "url": "https://www.google.com/maps?cid=5894877601649941087",
+      "sha256": "691205f949cc7ca8c24c6d7beda314a36624bd33520cf74c544c5d0c3c57b9b3"
+     },
+     {
+      "channel": "local_pack",
+      "rank": 3,
+      "url": "https://www.google.com/maps?cid=5291030283341865841",
+      "sha256": "19769f3afe80e96dca1fa37affd0081bdfff53b4418cd7d3422562fbc7376a75"
+     }
+    ]
+   },
+   {
+    "prompt": "fresh.drinks.3",
+    "query": "bars near Little Island for drinks after dinner",
+    "fetched_at": "2026-12-12T06:01:13.128Z",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+     "latitude": 40.7406,
+     "longitude": -74.008,
+     "radius": 1000
+    },
+    "organic": 2,
+    "fetchedPages": 1,
+    "localCards": 3,
+    "skippedResults": 0,
+    "skippedPlaces": 0,
+    "invalidPageTimestamps": 0,
+    "editable_homepage": false,
+    "evidence": [
+     {
+      "channel": "organic",
+      "rank": 1,
+      "url": "https://www.yelp.com/search?find_desc=Cocktail+Bars&find_near=refinery-rooftop-new-york",
+      "sha256": "165cbb820eac881eca57e7cbbbe42b7bbe3266a075b187c1665872e420426da2"
+     },
+     {
+      "channel": "organic",
+      "rank": 2,
+      "url": "https://www.instagram.com/places/c/FrIRQm0lq/Bars-near-Little-Italy-New-York-City-NY/",
+      "sha256": "4b9ee564b9e94a5b9af3fdaea44231444c466b5c17834054de7fa74d1fb7d5d3"
+     },
+     {
+      "channel": "local_pack",
+      "rank": 1,
+      "url": "https://www.google.com/maps?cid=2176793428884481870",
+      "sha256": "75c02597b6a2c47a3674a48396bbea62acfba1d606b78d5b7dc8e7a38f1f9a98"
+     },
+     {
+      "channel": "local_pack",
+      "rank": 2,
+      "url": "https://www.google.com/maps?cid=5172420886863020591",
+      "sha256": "80133d8ef3840584de32d5e514285acb20ddfb1f05f65bbb1afea4d889f03c4a"
+     },
+     {
+      "channel": "local_pack",
+      "rank": 3,
+      "url": "https://www.google.com/maps?cid=14475267552738673220",
+      "sha256": "ee24cd30fec04c0098983f916d46998d9c680facf13b4d9e601a6818e5dfc858"
+     }
+    ]
+   }
+  ]
+ }
+}
