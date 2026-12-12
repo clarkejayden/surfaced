@@ -4,7 +4,7 @@
  *
  *   GET  /api/health                     -> { ok, engines }
  *   GET  /api/sample                     -> sample DashboardData (made-up business)
- *   POST /api/runs { business, website?, mode? } -> { run_id, sample }
+ *   POST /api/runs { business, website?, mode?, fresh? } -> { run_id, sample } (fresh: re-check, no cached answers)
  *   GET  /api/runs/:id                   -> { status, result?, error? }
  *   GET  /api/runs/:id/events (WS)       -> ProgressEvent stream, replaying past events first
  *   GET  /api/runs/:id/events (no WS)    -> ProgressEvent[] so far (polling fallback)
@@ -119,7 +119,7 @@ async function replaySample(runId: string): Promise<DashboardData> {
   return data;
 }
 
-async function startRun(runId: string, body: { business: string; website?: string; mode?: "fast" | "full" }) {
+async function startRun(runId: string, body: { business: string; website?: string; mode?: "fast" | "full"; fresh?: boolean }) {
   const run = runs.get(runId)!;
   try {
     run.result = run.sample
@@ -147,13 +147,13 @@ export default async (req: Request) => {
   if (url.pathname === "/api/sample") return json(sampleDashboard(await loadPrompts()));
 
   if (url.pathname === "/api/runs" && req.method === "POST") {
-    const body = (await req.json().catch(() => ({}))) as { business?: string; website?: string; mode?: "fast" | "full"; sample?: boolean };
+    const body = (await req.json().catch(() => ({}))) as { business?: string; website?: string; mode?: "fast" | "full"; sample?: boolean; fresh?: boolean };
     const business = body.business?.trim();
     if (!business) return json({ error: "business is required" }, 400);
     const runId = crypto.randomUUID();
     const sample = body.sample === true || pickEngines("fast").length === 0;
     runs.set(runId, { status: "running", sample, events: [], sockets: new Set() });
-    void startRun(runId, { business, website: body.website, mode: body.mode === "full" ? "full" : "fast" });
+    void startRun(runId, { business, website: body.website, mode: body.mode === "full" ? "full" : "fast", fresh: body.fresh === true });
     return json({ run_id: runId, sample }, 202);
   }
 

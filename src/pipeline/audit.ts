@@ -20,6 +20,8 @@ export interface AuditOptions {
   concurrency?: number;
   chatGptAttempts?: number;
   onAnswer?: (a: AuditAnswer, done: number, total: number) => void;
+  /** Set for a re-check: ask the engines again instead of replaying cached answers. */
+  asOf?: string;
 }
 
 export async function collectAnswers(opts: AuditOptions): Promise<AuditAnswer[]> {

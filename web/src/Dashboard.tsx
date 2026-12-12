@@ -13,6 +13,7 @@ import { countTo, growBars, reveal, sheetIn, tactile } from "./motion.js";
 import { mountPlan, type PlanVerdict } from "./plan-view.js";
 import { cap, ENGINE, fixIcon, greeting, host, icon, initials, INSIGHT_ICON, signed } from "./shared.js";
 import { type CitationItem, Citations } from "@/components/agents/citations";
+import { Recheck } from "./Recheck";
 
 /** The app's line icons (shared.ts), as React. */
 function Icon({ name, cls = "ic" }: { name: string; cls?: string }) {
@@ -27,7 +28,7 @@ const RAIL: Array<[string, string, string]> = [
   ["fixes", "spark", "Fixes"],
 ];
 
-export function Dashboard({ d, onHome }: { d: DashboardData; onHome: () => void }) {
+export function Dashboard({ d, onHome, onOpen }: { d: DashboardData; onHome: () => void; onOpen: (data: DashboardData) => void }) {
   const root = useRef<HTMLDivElement>(null);
   const find = useRef<HTMLInputElement>(null);
   const [query, setQuery] = useState("");
@@ -139,6 +140,8 @@ export function Dashboard({ d, onHome }: { d: DashboardData; onHome: () => void 
           </section>
 
           <PlanSlot d={d} onPlan={setPlan} />
+
+          <Recheck d={d} onOpen={onOpen} />
 
           {d.source !== "sample" && (
             <header className="block-h stand-h">
