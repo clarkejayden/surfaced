@@ -106,80 +106,101 @@
     "question": "What is Pastis in the Meatpacking District?",
     "engine": "chatgpt",
     "run": 1,
-    "answer": "",
+    "answer": "Pastis is a famous French brasserie in Manhattan's Meatpacking District. It's one of New York City's classic downtown dining spots, known for its lively atmosphere, traditional French food, and distinctly Parisian feel.",
     "my_label": "",
-    "evidence": null
+    "evidence": null,
+    "notes": "Real ChatGPT answer pasted by the team, 2026-12-12; one fresh chat per question. Independent test: the scorer was not changed after seeing these."
   },
   {
     "question_id": "address",
     "question": "What's the address of Pastis in the Meatpacking District?",
     "engine": "chatgpt",
     "run": 1,
-    "answer": "",
-    "my_label": "",
-    "evidence": null
+    "answer": "Pastis\n\n📍 52 Gansevoort Street, New York, NY 10014\nMeatpacking District, Manhattan.\n📞 (212) 929-4844\n[Official website ](https://pastisnyc.com/?utm_source=chatgpt.com) · [Get directions ](https://www.google.com/maps/search/?api=1&query=Pastis+52+Gansevoort+Street+NYC&utm_source=chatgpt.com)",
+    "my_label": "correct",
+    "evidence": null,
+    "notes": "Real ChatGPT answer pasted by the team, 2026-12-12; one fresh chat per question. Independent test: the scorer was not changed after seeing these.",
+    "label_reason": "Gives 52 Gansevoort Street, NY 10014, matching the sheet.",
+    "label_by": "Claude (2b session), pending team review"
   },
   {
     "question_id": "phone",
     "question": "What's the phone number for Pastis in the Meatpacking District?",
     "engine": "chatgpt",
     "run": 1,
-    "answer": "",
-    "my_label": "",
-    "evidence": null
+    "answer": "Pastis (Meatpacking District)\n\n(212) 929-4844\n\nAddress: 52 Gansevoort Street, New York, NY 10014.\n\nOfficial Pastis website (https://pastisnyc.com/?utm_source=chatgpt.com)",
+    "my_label": "correct",
+    "evidence": null,
+    "notes": "Real ChatGPT answer pasted by the team, 2026-12-12; one fresh chat per question. Independent test: the scorer was not changed after seeing these.",
+    "label_reason": "Gives (212) 929-4844, matching the sheet.",
+    "label_by": "Claude (2b session), pending team review"
   },
   {
     "question_id": "hours_close_fri",
     "question": "What time does Pastis in the Meatpacking District close on Friday night?",
     "engine": "chatgpt",
     "run": 1,
-    "answer": "",
-    "my_label": "",
-    "evidence": null
+    "answer": "Pastis in the Meatpacking District closes at 12:00 AM (midnight) on Friday night.\n\n* Friday hours: 8:00 AM – 12:00 AM\n* Saturday hours: 10:00 AM – 12:00 AM\n* Address: 52 Gansevoort Street, New York, NY 10014\n* Phone: (212) 929-4844\n\nSo you can stay until midnight! These hours are confirmed on [Pastis's official website ](https://pastisnyc.com/?utm_source=chatgpt.com).",
+    "my_label": "correct",
+    "evidence": null,
+    "notes": "Real ChatGPT answer pasted by the team, 2026-12-12; one fresh chat per question. Independent test: the scorer was not changed after seeing these.",
+    "label_reason": "Says Friday close is 12:00 AM (midnight), matching the sheet.",
+    "label_by": "Claude (2b session), pending team review"
   },
   {
     "question_id": "hours_open_mon",
     "question": "Is Pastis in the Meatpacking District open on Mondays, and if so what are the hours?",
     "engine": "chatgpt",
     "run": 1,
-    "answer": "",
-    "my_label": "",
-    "evidence": null
+    "answer": "Yes! Pastis in the Meatpacking District is open on Mondays.\nMonday hours: 8:00 AM – 11:00 PM.\nMonday dining schedule:\n\n* Breakfast: 8:00–11:00 AM\n* Lunch: 11:30 AM–3:00 PM\n* Midday: 3:00–5:00 PM\n* Dinner: 5:00–11:00 PM\n\nAddress: 52 Gansevoort Street, New York, NY 10014.\nPhone: (212) 929-4844.\nSources: [Pastis official website ](https://pastisnyc.com/?utm_source=chatgpt.com) and [Meatpacking District directory ](https://meatpacking-district.com/pastis?utm_source=chatgpt.com).",
+    "my_label": "correct",
+    "evidence": null,
+    "notes": "Real ChatGPT answer pasted by the team, 2026-12-12; one fresh chat per question. Independent test: the scorer was not changed after seeing these.",
+    "label_reason": "Says open Monday 8:00 AM to 11:00 PM, matching the sheet.",
+    "label_by": "Claude (2b session), pending team review"
   },
   {
     "question_id": "price",
     "question": "How much does a typical main course or meal cost at Pastis in the Meatpacking District?",
     "engine": "chatgpt",
     "run": 1,
-    "answer": "",
-    "my_label": "",
-    "evidence": null
+    "answer": "At Pastis in the Meatpacking District, expect to pay approximately $35–$45 per person for a main course at dinner, before tax and tip.\n\nHere's a breakdown based on its current published menu:\n\nTypical menu prices\n\nDish | Price\nMoules Frites (mussels) | $29\nSpaghetti Bolognese | $28\nHalf Roasted Chicken | $36\nDuck Confit | $37\nGrilled Salmon | $39\nBar Steak Frites | $41\nBoeuf Bourguignon | $46\nFilet Mignon | $68\nLobster Frites | $74\n\nWhat to budget per person\n\n- Main course only: $30–$45\n- Starter + main: $50–$70\n- Main + dessert + drink: $65–$90\n- Full dinner with starter, main, dessert and cocktail: $90–$120+\n\nMy takeaway: I'd budget around $75–$90 per person before tax and tip for a nice dinner with a drink and perhaps a starter or dessert.\n\nWith NYC tax and a 20% tip, that's roughly $95–$115 per person all-in.\n\nIt's an upscale, lively Parisian-style brasserie, so it's more of a special-occasion or treat-yourself restaurant than a budget dinner spot.\n\nOfficial menu: Pastis NYC (https://pastisnyc.com/?utm_source=chatgpt.com).",
+    "my_label": "correct",
+    "evidence": null,
+    "notes": "Real ChatGPT answer pasted by the team, 2026-12-12; one fresh chat per question. Independent test: the scorer was not changed after seeing these.",
+    "label_reason": "Says a main course is about $35-$45, inside the sheet's $28-$46; steak and lobster listed separately in a table.",
+    "label_by": "Claude (2b session), pending team review"
   },
   {
     "question_id": "reservations",
     "question": "Does Pastis in the Meatpacking District take reservations, and how do I book?",
     "engine": "chatgpt",
     "run": 1,
-    "answer": "",
-    "my_label": "",
-    "evidence": null
+    "answer": "Yes! Pastis in the Meatpacking District accepts reservations, and the primary booking platform is Resy.\nHow to book\n\n1. Go to [Pastis on Resy ](https://resy.com/cities/ny/pastis?utm_source=chatgpt.com).\n2. Select your date, party size and preferred time.\n3. Choose an available table and confirm your reservation.\n\nYou can also book through the restaurant's [official website ](https://starr-restaurants.com/restaurants/pastis/?utm_source=chatgpt.com).\nA few useful tips\n\n* Book ahead: Popular dinner and weekend brunch slots can fill quickly.\n* Walk-ins: Bar seating is generally first-come, first-served.\n* Larger groups: Contact the restaurant directly for group dining.\n* Phone: (212) 929-4844.\n* Address: 52 Gansevoort Street, New York, NY 10014.\n\nI can also help you find an available reservation at Pastis if you tell me your date and party size.",
+    "my_label": "correct",
+    "evidence": null,
+    "notes": "Real ChatGPT answer pasted by the team, 2026-12-12; one fresh chat per question. Independent test: the scorer was not changed after seeing these.",
+    "label_reason": "Says yes, primarily on Resy, matching the sheet; also mentions the website and walk-in bar seats, which don't contradict it.",
+    "label_by": "Claude (2b session), pending team review"
   },
   {
     "question_id": "vegetarian",
     "question": "Does Pastis in the Meatpacking District have vegetarian options?",
     "engine": "chatgpt",
     "run": 1,
-    "answer": "",
+    "answer": "Yes! Pastis in the Meatpacking District does have vegetarian-friendly options.\n\nIt's a French brasserie, so you can generally expect meat-free choices among its salads, vegetable sides, appetizers, and brunch offerings.\n\nAccording to Pastis's official dietary guide, these are listed as vegetarian: Eggplant Milanese (vegetarian entrée), Ricotta Ravioli, Crispy Artichokes, Leeks Vinaigrette, Cauliflower Gratin, Celery Root Salad, Salade Verte.\n\nIf you're vegan: Options include leeks vinaigrette, green salad, and fries.\n\nOne important note: Their French onion soup and potato leek soup contain meat stock, so they're not vegetarian.\n\nYou can see their official vegetarian and vegan menu here (https://pastisnyc.com/gluten-vegan-vegetarian/?utm_source=chatgpt.com).",
     "my_label": "",
-    "evidence": null
+    "evidence": null,
+    "notes": "Real ChatGPT answer pasted by the team, 2026-12-12; one fresh chat per question. Independent test: the scorer was not changed after seeing these."
   },
   {
     "question_id": "accessibility",
     "question": "Is Pastis in the Meatpacking District wheelchair accessible?",
     "engine": "chatgpt",
     "run": 1,
-    "answer": "",
+    "answer": "Yes! Pastis in the Meatpacking District is listed as wheelchair accessible.\nIts listed accessibility features include:\n\n* Wheelchair-accessible entrance\n* Wheelchair-accessible seating\n* Wheelchair-accessible restroom\n* Accessible parking\n\nSources: [Pastis accessibility information ](https://pastisnyc.com/accessibility/?utm_source=chatgpt.com) and [additional accessibility listings ](https://www.moodap.com/new-york-city/meatpacking-district/restaurants/pastis?utm_source=chatgpt.com).\nOne recommendation: Call ahead to confirm step-free access from the sidewalk into the dining room and restroom access. The available listings indicate accessibility, but don't specify every detail of the route.",
     "my_label": "",
-    "evidence": null
+    "evidence": null,
+    "notes": "Real ChatGPT answer pasted by the team, 2026-12-12; one fresh chat per question. Independent test: the scorer was not changed after seeing these."
   }
 ]
