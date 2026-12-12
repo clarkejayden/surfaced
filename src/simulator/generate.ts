@@ -45,6 +45,7 @@ function parseRecommendations(output: string, engine: EngineId): unknown {
 
 const openAIResponsesUrl = "https://api.openai.com/v1/responses";
 const openAIResponsesTimeoutMs = 120_000;
+const openAIInputPrefix = "JSON input:\n";
 const openAIResponsesSettings = {
   // The cap covers both reasoning and the visible JSON answer.
   max_output_tokens: 25_000,
@@ -88,7 +89,7 @@ function openAIResponsesText(result: OpenAIResponsesResult | null): string {
 
 function openAIResponsesGenerator(model: string, instructionsText: string): Generator {
   return {
-    id: JSON.stringify(["extractive-openai-responses-v1", model, openAIResponsesUrl, instructionsText, openAIResponsesSettings]),
+    id: JSON.stringify(["extractive-openai-responses-v2", model, openAIResponsesUrl, instructionsText, openAIResponsesSettings]),
     async generate({ prompt, sources }) {
       const key = process.env.OPENAI_API_KEY?.trim();
       if (!key) throw new Error("Missing OPENAI_API_KEY for simulator engine chatgpt");
@@ -104,7 +105,8 @@ function openAIResponsesGenerator(model: string, instructionsText: string): Gene
           body: JSON.stringify({
             model,
             instructions: instructionsText,
-            input: JSON.stringify({ query: prompt, sources }),
+            // JSON mode requires the word "json" in the input itself, not only the instructions.
+            input: openAIInputPrefix + JSON.stringify({ query: prompt, sources }),
             // Let the model use the API defaults for reasoning and sampling, as the audit does.
             ...openAIResponsesSettings,
           }),

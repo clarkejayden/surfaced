@@ -277,7 +277,8 @@ test("ChatGPT defaults to tool-free Terra Responses and scores only frozen evide
     assert.deepEqual(body.text, { format: { type: "json_object" } });
     assert.equal(body.store, false);
     assert.match(body.instructions, /using only the frozen sources/);
-    const input = JSON.parse(body.input);
+    assert.ok(body.input.startsWith("JSON input:\n"));
+    const input = JSON.parse(body.input.slice("JSON input:\n".length));
     assert.deepEqual(Object.keys(input).sort(), ["query", "sources"]);
     assert.equal(input.query, prompt.text);
     assert.deepEqual(new Set(input.sources), new Set(Object.values(frozen.snapshots)
