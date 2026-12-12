@@ -1,0 +1,258 @@
+{
+  "protocol_sha256": "23486890643eb814bae3219862c99b9e8d2390ff63cf189dd2b0f86180bd5754",
+  "persisted_fetches": 23,
+  "earlier_unpersisted_attempts": 17,
+  "candidates": [
+    {
+      "query": "replication.date_night.1",
+      "rank": 1,
+      "url": "https://www.felicerestaurants.com/felice-hudson/",
+      "acquisition": "ok",
+      "fetched_at": "2026-12-12T21:10:45.433Z",
+      "page_sha256": "ee6d2bf1951bb0ffafcb4be4dc994b197357777041e69a9a0dd19adb7f1243f7",
+      "review": "site_places_branch_in_west_village"
+    },
+    {
+      "query": "replication.date_night.1",
+      "rank": 1,
+      "url": "https://www.felicerestaurants.com/reservation/",
+      "parent": "https://www.felicerestaurants.com/felice-hudson/",
+      "acquisition": "ok",
+      "fetched_at": "2026-12-12T21:11:09.434Z",
+      "page_sha256": "40f20cbccbf90aae00f0a40b22288db59a2460545a23dc84ae7631ae967102ee",
+      "review": "chainwide_reservation_navigation"
+    },
+    {
+      "query": "replication.date_night.1",
+      "rank": 2,
+      "url": "https://pastisnyc.com/",
+      "acquisition": "ok",
+      "fetched_at": "2026-12-12T21:10:45.634Z",
+      "page_sha256": "270bcc1f340da08436e56dbcfd581f7b07a35453cd9bbd854589da4df604f3ad",
+      "review": "meatpacking_bistro_with_specific_warm_interior_details",
+      "source_sha256": "28d328c41f6bde94a1a9ac8ce91b741837f9eb62cb1cbff6de62416987a5deab"
+    },
+    {
+      "query": "replication.date_night.2",
+      "rank": 1,
+      "url": "https://www.thestandardgrill.com/",
+      "acquisition": "ok",
+      "fetched_at": "2026-12-12T21:10:45.832Z",
+      "page_sha256": "026ee75b34dfa61ff6fcb56a80ccd793cf579290d3f8711a1f459ec7d402733e",
+      "review": "two_branch_landing_page_without_nyc_atmosphere_details"
+    },
+    {
+      "query": "replication.date_night.2",
+      "rank": 2,
+      "url": "https://lanacional.org/",
+      "acquisition": "ok",
+      "fetched_at": "2026-12-12T21:10:46.143Z",
+      "page_sha256": "b43990c5bde9e81c9c0e193d0007fddc9f61b5a0774d90faecaa5fae6e13e740",
+      "review": "historic_brownstone_dinner_setting_on_west_14th",
+      "source_sha256": "c6cbef2b4cfd79d214c06276a880cfc77f4953dd47dce3669d3bd1286b4b2816"
+    },
+    {
+      "query": "replication.date_night.2",
+      "rank": 2,
+      "url": "https://lanacional.org/restaurant-menu",
+      "parent": "https://lanacional.org/",
+      "acquisition": "ok",
+      "fetched_at": "2026-12-12T21:11:09.615Z",
+      "page_sha256": "147aaa98fc1d86b365ae50054aec41870320a89e61f4f5c26c88eec8d586436f",
+      "review": "generic_intimate_dinner_promotion_without_specific_setting"
+    },
+    {
+      "query": "replication.cheap_eats.1",
+      "rank": 1,
+      "url": "http://readytoeatnyc.com/",
+      "acquisition": "ok",
+      "fetched_at": "2026-12-12T21:10:46.289Z",
+      "page_sha256": "b0b2a0cd61f7b8fbb47d4c48465e07ec1a2261eef7876648b327084fda2ebae7",
+      "review": "no_priced_main_and_site_places_branch_in_west_village"
+    },
+    {
+      "query": "replication.cheap_eats.1",
+      "rank": 2,
+      "url": "https://www.locanut.com/",
+      "acquisition": "ok",
+      "fetched_at": "2026-12-12T21:10:46.815Z",
+      "page_sha256": "0867d1a1dde7262a997b82fa46b336c5caca21d2dbb53272c29169ef8c2e1b6a",
+      "review": "no_visible_main_under_twenty"
+    },
+    {
+      "query": "replication.cheap_eats.2",
+      "rank": 1,
+      "url": null,
+      "acquisition": "no_eligible_website",
+      "fetched_at": null,
+      "page_sha256": null
+    },
+    {
+      "query": "replication.cheap_eats.2",
+      "rank": 2,
+      "url": "https://www.lostacos1.com/location/los-tacos-chelsea-market/",
+      "acquisition": "ok",
+      "fetched_at": "2026-12-12T21:10:46.960Z",
+      "page_sha256": "816dc5a9fe2dace6cc326f93714308a67f75a85ad570b5d5cdd9b05b2e5859c4",
+      "review": "no_visible_priced_main_and_takeaway_pair"
+    },
+    {
+      "query": "replication.cheap_eats.2",
+      "rank": 2,
+      "url": "https://www.lostacos1.com/menus/",
+      "parent": "https://www.lostacos1.com/location/los-tacos-chelsea-market/",
+      "acquisition": "ok",
+      "fetched_at": "2026-12-12T21:11:09.813Z",
+      "page_sha256": "e76f2db021ec414352cb7314129a55b887709c9735b9a3b983b497a721d82051",
+      "review": "no_visible_price_and_takeaway_pair_for_chelsea_market"
+    },
+    {
+      "query": "replication.group_dinner.1",
+      "rank": 1,
+      "url": "https://www.serafinarestaurant.com/meatpacking",
+      "acquisition": "ok",
+      "fetched_at": "2026-12-12T21:10:47.224Z",
+      "page_sha256": "29a3cc6cd998b02f68194caf7bba149418c582ed966a7ba960159a77b9e10500",
+      "review": "local_private_rooms_with_shareable_dinner_pizza_on_same_page",
+      "source_sha256": "505e1dca8d36beda8736dc0f370291f3d0a9dde0ecb8ef37d34a5a802d712f0e"
+    },
+    {
+      "query": "replication.group_dinner.1",
+      "rank": 1,
+      "url": "https://www.serafinarestaurant.com/private-events",
+      "parent": "https://www.serafinarestaurant.com/meatpacking",
+      "acquisition": "ok",
+      "fetched_at": "2026-12-12T21:11:10.087Z",
+      "page_sha256": "db1586209466d6a9a14bf084cdc3a63ed1c44250c5c7232825b9eb3a4a5bd47d",
+      "review": "chainwide_room_listing_without_branch_specific_shareable_menu"
+    },
+    {
+      "query": "replication.group_dinner.1",
+      "rank": 2,
+      "url": "https://www.standardhotels.com/new-york/features/the-living-room",
+      "acquisition": "ok",
+      "fetched_at": "2026-12-12T21:10:49.514Z",
+      "page_sha256": "4ef285c30cdd7f28772cc62a4fb258e1ee1460eb8014e24158c8c065be5cf567",
+      "review": "no_visible_group_and_shared_dinner_food_pair"
+    },
+    {
+      "query": "replication.group_dinner.2",
+      "rank": 1,
+      "url": "https://www.themarylanenyc.com/",
+      "acquisition": "ok",
+      "fetched_at": "2026-12-12T21:10:49.871Z",
+      "page_sha256": "8e75acacfc40a20c0e5568621617b0adfba514a7ac034421d2191f87195ff070",
+      "review": "site_places_branch_in_west_village"
+    },
+    {
+      "query": "replication.group_dinner.2",
+      "rank": 1,
+      "url": "https://www.themarylanenyc.com/private-events/",
+      "parent": "https://www.themarylanenyc.com/",
+      "acquisition": "ok",
+      "fetched_at": "2026-12-12T21:11:10.264Z",
+      "page_sha256": "cde643cfdd43360b0c370017509982a777b2941b561f2f9098069dcc59588304",
+      "review": "seated_capacity_supported_but_site_places_branch_in_west_village"
+    },
+    {
+      "query": "replication.group_dinner.2",
+      "rank": 2,
+      "url": "http://www.rh.com/newyork/restaurant",
+      "acquisition": "ok",
+      "fetched_at": "2026-12-12T21:10:50.648Z",
+      "page_sha256": "6c6b5f933e1daed75b6f93c5b1a7697879abdd4851e2f3a6178c6fc6791407fb",
+      "review": "no_visible_seated_party_capacity"
+    },
+    {
+      "query": "replication.quick_lunch.1",
+      "rank": 1,
+      "url": "https://www.wildflowernyc.com/",
+      "acquisition": "ok",
+      "fetched_at": "2026-12-12T21:10:51.032Z",
+      "page_sha256": "d98b4a6ec6b613acf71e9bcb2f80a8161ba45e60284cf737f0bb488c50c7019e",
+      "review": "west_23rd_location_and_no_sub30_service_evidence"
+    },
+    {
+      "query": "replication.quick_lunch.1",
+      "rank": 1,
+      "url": "https://www.wildflowernyc.com/food-menu",
+      "parent": "https://www.wildflowernyc.com/",
+      "acquisition": "ok",
+      "fetched_at": "2026-12-12T21:11:10.805Z",
+      "page_sha256": "d9c3b240e37e70aabcfd75b1eeec7e50b14d1ce570eec2205c35a3d1069633a3",
+      "review": "menu_without_fast_service_evidence"
+    },
+    {
+      "query": "replication.quick_lunch.1",
+      "rank": 2,
+      "url": "https://www.cookshopny.com/",
+      "acquisition": "ok",
+      "fetched_at": "2026-12-12T21:10:51.401Z",
+      "page_sha256": "396f11349ed666de6dabacf097cfcd415f2be9561f0cc91f5c351b2904a6c413",
+      "review": "no_sub30_or_fast_service_evidence"
+    },
+    {
+      "query": "replication.quick_lunch.1",
+      "rank": 2,
+      "url": "https://www.cookshopny.com/blank-3",
+      "parent": "https://www.cookshopny.com/",
+      "acquisition": "budget_limited",
+      "fetched_at": null,
+      "page_sha256": null
+    },
+    {
+      "query": "replication.quick_lunch.2",
+      "rank": 1,
+      "url": "http://shakeshack.com/",
+      "acquisition": "ok",
+      "fetched_at": "2026-12-12T21:10:51.564Z",
+      "page_sha256": "38a302ef86cb07fdfbec1445b97cae7b82e00ed06a38885b8c6ad301281af046",
+      "review": "generic_chain_page_without_meatpacking_branch_confirmation"
+    },
+    {
+      "query": "replication.drinks.1",
+      "rank": 1,
+      "url": "https://estellesnyc.com/",
+      "acquisition": "ok",
+      "fetched_at": "2026-12-12T21:10:51.974Z",
+      "page_sha256": "f2af2c5ef1ebe960075590ccab72306bb13c387937c7e4953223bc8428730064",
+      "review": "no_visible_wine_by_glass_or_early_wine_service"
+    },
+    {
+      "query": "replication.drinks.1",
+      "rank": 1,
+      "url": "https://estellesnyc.com/menus/",
+      "parent": "https://estellesnyc.com/",
+      "acquisition": "budget_limited",
+      "fetched_at": null,
+      "page_sha256": null
+    },
+    {
+      "query": "replication.drinks.1",
+      "rank": 2,
+      "url": "http://rorysrooftop.com/",
+      "acquisition": "ok",
+      "fetched_at": "2026-12-12T21:10:52.142Z",
+      "page_sha256": "0ec3d6dba310dd9a9f552a1a5fc809b4da28f5d9a73502044503f25c816b86f2",
+      "review": "rendered_title_and_navigation_only"
+    },
+    {
+      "query": "replication.drinks.2",
+      "rank": 1,
+      "url": "http://rorysrooftop.com/",
+      "acquisition": "ok",
+      "fetched_at": "2026-12-12T21:10:52.142Z",
+      "page_sha256": "0ec3d6dba310dd9a9f552a1a5fc809b4da28f5d9a73502044503f25c816b86f2",
+      "review": "rendered_title_and_navigation_only"
+    },
+    {
+      "query": "replication.drinks.2",
+      "rank": 2,
+      "url": "https://www.serpentinenyc.com/",
+      "acquisition": "ok",
+      "fetched_at": "2026-12-12T21:10:52.326Z",
+      "page_sha256": "0013e4c419041e32dc60d008292373fddeb30c87dc9430ab1106372cec691df4",
+      "review": "cocktail_menu_without_outdoor_seating"
+    }
+  ]
+}

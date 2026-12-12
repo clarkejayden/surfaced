@@ -1,0 +1,271 @@
+{
+  "generation": {
+    "id": "pastis-evidence-gated-2fa0eb257295",
+    "digest": "f4f2c264097e91faac110ce1d2d61eb598a43324c1db066693e34419f8545b7b",
+    "options": {
+      "engine": "google_ai_mode",
+      "orders": 3,
+      "seed": 19
+    },
+    "generator_sha256": "8f98192c7eaa614846d27a2dedd082985115431c6483d2d822414ae36fb244ca",
+    "retrieval_sha256": "2ab8d87fc117d691e3acc01e2aee157ea35ba607a24a5993fbe5a53b8326a02e"
+  },
+  "new_claude_attempts": 9,
+  "rows": [
+    {
+      "prompt": "replication.date_night.1",
+      "run": 0,
+      "gated": {
+        "status": "ok",
+        "mentions": [
+          "pastis"
+        ]
+      }
+    },
+    {
+      "prompt": "replication.date_night.1",
+      "run": 1,
+      "gated": {
+        "status": "ok",
+        "mentions": [
+          "pastis"
+        ]
+      }
+    },
+    {
+      "prompt": "replication.date_night.1",
+      "run": 2,
+      "gated": {
+        "status": "ok",
+        "mentions": [
+          "pastis"
+        ]
+      }
+    },
+    {
+      "prompt": "replication.date_night.2",
+      "run": 0,
+      "gated": {
+        "status": "no_answer",
+        "mentions": []
+      }
+    },
+    {
+      "prompt": "replication.date_night.2",
+      "run": 1,
+      "gated": {
+        "status": "ok",
+        "mentions": []
+      }
+    },
+    {
+      "prompt": "replication.date_night.2",
+      "run": 2,
+      "gated": {
+        "status": "no_answer",
+        "mentions": []
+      }
+    },
+    {
+      "prompt": "replication.cheap_eats.1",
+      "run": 0,
+      "gated": {
+        "status": "ok",
+        "mentions": []
+      }
+    },
+    {
+      "prompt": "replication.cheap_eats.1",
+      "run": 1,
+      "gated": {
+        "status": "ok",
+        "mentions": []
+      }
+    },
+    {
+      "prompt": "replication.cheap_eats.1",
+      "run": 2,
+      "gated": {
+        "status": "ok",
+        "mentions": []
+      }
+    },
+    {
+      "prompt": "replication.cheap_eats.2",
+      "run": 0,
+      "gated": {
+        "status": "ok",
+        "mentions": []
+      }
+    },
+    {
+      "prompt": "replication.cheap_eats.2",
+      "run": 1,
+      "gated": {
+        "status": "ok",
+        "mentions": []
+      }
+    },
+    {
+      "prompt": "replication.cheap_eats.2",
+      "run": 2,
+      "gated": {
+        "status": "ok",
+        "mentions": []
+      }
+    },
+    {
+      "prompt": "replication.group_dinner.1",
+      "run": 0,
+      "gated": {
+        "status": "ok",
+        "mentions": [
+          "serafina_meatpacking"
+        ]
+      }
+    },
+    {
+      "prompt": "replication.group_dinner.1",
+      "run": 1,
+      "gated": {
+        "status": "ok",
+        "mentions": [
+          "serafina_meatpacking"
+        ]
+      }
+    },
+    {
+      "prompt": "replication.group_dinner.1",
+      "run": 2,
+      "gated": {
+        "status": "ok",
+        "mentions": [
+          "serafina_meatpacking"
+        ]
+      }
+    },
+    {
+      "prompt": "replication.group_dinner.2",
+      "run": 0,
+      "gated": {
+        "status": "ok",
+        "mentions": []
+      }
+    },
+    {
+      "prompt": "replication.group_dinner.2",
+      "run": 1,
+      "gated": {
+        "status": "ok",
+        "mentions": []
+      }
+    },
+    {
+      "prompt": "replication.group_dinner.2",
+      "run": 2,
+      "gated": {
+        "status": "ok",
+        "mentions": [
+          "rh_rooftop_restaurant",
+          "serafina_meatpacking"
+        ]
+      }
+    },
+    {
+      "prompt": "replication.quick_lunch.1",
+      "run": 0,
+      "gated": {
+        "status": "ok",
+        "mentions": []
+      }
+    },
+    {
+      "prompt": "replication.quick_lunch.1",
+      "run": 1,
+      "gated": {
+        "status": "ok",
+        "mentions": []
+      }
+    },
+    {
+      "prompt": "replication.quick_lunch.1",
+      "run": 2,
+      "gated": {
+        "status": "ok",
+        "mentions": []
+      }
+    },
+    {
+      "prompt": "replication.quick_lunch.2",
+      "run": 0,
+      "gated": {
+        "status": "ok",
+        "mentions": []
+      }
+    },
+    {
+      "prompt": "replication.quick_lunch.2",
+      "run": 1,
+      "gated": {
+        "status": "ok",
+        "mentions": []
+      }
+    },
+    {
+      "prompt": "replication.quick_lunch.2",
+      "run": 2,
+      "gated": {
+        "status": "ok",
+        "mentions": []
+      }
+    },
+    {
+      "prompt": "replication.drinks.1",
+      "run": 0,
+      "gated": {
+        "status": "ok",
+        "mentions": []
+      }
+    },
+    {
+      "prompt": "replication.drinks.1",
+      "run": 1,
+      "gated": {
+        "status": "ok",
+        "mentions": []
+      }
+    },
+    {
+      "prompt": "replication.drinks.1",
+      "run": 2,
+      "gated": {
+        "status": "ok",
+        "mentions": []
+      }
+    },
+    {
+      "prompt": "replication.drinks.2",
+      "run": 0,
+      "gated": {
+        "status": "ok",
+        "mentions": []
+      }
+    },
+    {
+      "prompt": "replication.drinks.2",
+      "run": 1,
+      "gated": {
+        "status": "ok",
+        "mentions": []
+      }
+    },
+    {
+      "prompt": "replication.drinks.2",
+      "run": 2,
+      "gated": {
+        "status": "ok",
+        "mentions": []
+      }
+    }
+  ]
+}
