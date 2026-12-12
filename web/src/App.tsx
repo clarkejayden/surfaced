@@ -1,13 +1,14 @@
 /**
- * The app's screens. The checking screen is React (beUI Agent Activity); the
- * start page and the results are still the HTML-string renderers in
- * legacy.ts, mounted into a div React owns until they're ported.
+ * The app's screens. Checking (beUI Agent Activity) and the dashboard are
+ * React; the start page is still the HTML-string renderer in legacy.ts,
+ * mounted into a div React owns until it's ported.
  */
 import { useCallback, useEffect, useLayoutEffect, useRef, useState } from "react";
 import type { DashboardData } from "../../src/pipeline/dashboard.js";
 import { getReport, getSample } from "./api.js";
 import { Checking, type CheckRun } from "./Checking";
-import { intro, type Nav, renderDashboard, renderStart } from "./legacy.js";
+import { Dashboard } from "./Dashboard";
+import { intro, type Nav, renderStart } from "./legacy.js";
 
 type Screen =
   | { kind: "loading" }
@@ -55,7 +56,6 @@ export function App() {
   }, []);
 
   const start = useCallback((el: HTMLElement) => renderStart(el, to, screen.kind === "start" ? screen.error : undefined), [screen]);
-  const dashboard = useCallback((el: HTMLElement) => screen.kind === "dashboard" && renderDashboard(el, to, screen.data), [screen]);
 
   switch (screen.kind) {
     case "loading":
@@ -63,7 +63,7 @@ export function App() {
     case "start":
       return <Legacy render={start} />;
     case "dashboard":
-      return <Legacy render={dashboard} />;
+      return <Dashboard key={screen.data.generated_at} d={screen.data} onHome={() => to.home()} />;
     case "checking":
       return (
         <>
