@@ -17,8 +17,11 @@ unset GEMINI_API_KEY
 python3 list_models.py                           # smoke test
 ```
 
-The model ID is the same. Google Search grounding is available on Vertex. Google Maps grounding may not be,
-so `compare_grounding.py` falls back to search-only automatically.
+Enable the API once per project: `gcloud services enable aiplatform.googleapis.com --project=<your-project-id>`.
+
+Tested 12 Dec on Vertex (project on the trial billing account, location `global`): `gemini-3.8-flash` works, with both
+Google Search grounding and Google Maps grounding plus `lat_lng`. Maps returned place cards for the Meatpacking
+location. The model ID is the same as on AI Studio.
 
 ## What's here
 
