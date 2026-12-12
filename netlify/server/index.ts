@@ -17,6 +17,8 @@
  *   GET  /s/:key.js                      -> the snippet the owner pastes once; GET /s/:key/seen: install check
  *   POST /api/preview { url, fixes }     -> the real page, rendered via String, with the fixes applied
  *   GET  /demo/:business                 -> the demo restaurant's homepage, running the snippet
+ *   GET  /api/monitor/:business          -> { points (history), alerts (latest vs previous check), watching, next_check }
+ *   POST /api/monitor/:business/watch    -> { weekly } turn weekly watching on or off
  *   POST /api/simulate { report, text }  -> predicted before/after for an owner's change (2a simulator)
  *
  * Without engine keys, a run replays the sample dashboard with a paced feed,
@@ -283,6 +285,36 @@ export default async (req: Request) => {
     const [{ renderDemoSite }, { DEMO_SITE_KEY }] = await Promise.all([import("../../src/apply/apply.js"), import("../../src/sites/sites.js")]);
     const html = renderDemoSite(demo[1]!, `/s/${DEMO_SITE_KEY}.js`);
     return html ? new Response(html, { headers: { "content-type": "text/html; charset=utf-8", "cache-control": "no-store" } }) : json({ error: "not found" }, 404);
+  }
+
+  // Monitoring: history and alerts from a business's saved checks, and weekly watching.
+  const monitor = url.pathname.match(/^\/api\/monitor\/([a-z0-9_-]+)(\/watch)?$/);
+  if (monitor) {
+    const id = monitor[1]!;
+    const watch = await import("../../src/pipeline/watch.js");
+    if (monitor[2] && req.method === "POST") {
+      const body = (await req.json().catch(() => ({}))) as { weekly?: boolean };
+      return json(await watch.setWatch(id, body.weekly === true));
+    }
+    if (!monitor[2] && req.method === "GET") {
+      const [store, m] = await Promise.all([import("../../src/pipeline/audit-store.js"), import("../../src/pipeline/monitor.js")]);
+      let summaries: Awaited<ReturnType<typeof store.listBatches>> = [];
+      try {
+        summaries = (await store.listBatches()).filter((b) => b.business_id === id).slice(-12);
+      } catch {
+        // No audit store (local dev): no history yet.
+      }
+      const batches = (await Promise.all(summaries.map((b) => store.getBatch(b.key)))).filter((b): b is NonNullable<typeof b> => !!b);
+      const last = batches.at(-1);
+      const prev = batches.at(-2);
+      return json({
+        points: batches.map(m.historyPoint),
+        alerts: last && prev ? m.alertsBetween(prev, last, last.business_name) : [],
+        compared: last && prev ? { from: prev.created_at, to: last.created_at } : null,
+        watching: (await watch.getWatch(id))?.weekly ?? false,
+        next_check: m.nextWeeklyCheck().toISOString(),
+      });
+    }
   }
 
   if (url.pathname === "/api/simulate" && req.method === "POST") {
