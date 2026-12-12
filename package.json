@@ -9,7 +9,7 @@
     "typecheck": "tsc --noEmit",
     "test": "node --import tsx --test \"src/**/*.test.ts\"",
     "prompts": "python3 prompts/build_prompts.py",
-    "build:web": "vite build web",
+    "build:web": "vite build web && tsx scripts/prune-server-files.ts",
     "dev:web": "vite web",
     "dev:server": "NODE_USE_ENV_PROXY=1 tsx scripts/dev-server.ts",
     "dev": "npm run build:web && npm run dev:server",
