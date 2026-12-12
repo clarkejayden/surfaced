@@ -9,7 +9,7 @@ Code: `src/accuracy/` (fact sheet, extraction, accuracy scoring), `src/fixes/` (
 fact-check, strategies, JSON-LD, diagnosis, Claude rewriter), `src/fixtures/demo.ts`
 (made-up businesses used until the partner is picked). Tests: `npm test`.
 
-2b supports two business types (section 10): `restaurant_bar` (the agreed scope) and
+2b supports two business types (section 9): `restaurant_bar` (the agreed scope) and
 `online_service` (a website with no storefront, shaped like Quad). The simulator
 interface (section 1) is the same for both.
 
@@ -153,7 +153,7 @@ Each experiment runs paired, on the prompts whose frozen context holds the edite
 - **Rule choices to review:** reservations naming no channel still counts as a correct "yes"; Monday "open" without both times counts as wrong; price is correct if ranges overlap.
 - **Summary:** per fact, the most common label across engines and runs; ties go to the worse label (conflated > outdated > wrong > missing > correct). Headline: "6 of 8 facts correct". Error rows are skipped. Never mixed into the mention rate.
 
-## 10. Business types
+## 9. Business types
 
 | | `restaurant_bar` | `online_service` (e.g. Quad) |
 |---|---|---|
@@ -174,7 +174,7 @@ service are not written: the 50-prompt grid is food and drink in the Meatpacking
 District (Kian and the team own it). The shared name matcher would also count
 "the quad" as a mention of Quad; that needs a stricter alias rule agreed by the team.
 
-## 9. Still open
+## 10. Still open
 
 - Generator concurrency for fast mode (section 1a).
 - Partner business and the contact's role (Beat the Bomb is outside the restaurant-and-bar scope; section 1a). Until then 2b uses the made-up "Harbor Test Kitchen" in `src/fixtures/demo.ts`.
