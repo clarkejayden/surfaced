@@ -21,7 +21,7 @@ import { STRATEGIES, faqBlock, leadSentence, type FixPackage, type StrategyId } 
 import type { AccuracyLabel } from "../shared/types.js";
 import type { DashboardData, FactView, FixView } from "./dashboard.js";
 
-const FACT_LABELS: Record<string, string> = {
+export const FACT_LABELS: Record<string, string> = {
   address: "Address",
   phone: "Phone",
   hours: "Hours",

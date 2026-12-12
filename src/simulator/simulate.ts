@@ -15,6 +15,8 @@ interface SimulatorConfig {
   businesses: Business[];
   generators?: Partial<Record<EngineId, Generator>>;
   cacheDir?: string;
+  /** Add these sources after the shuffled shared evidence, in their input order. */
+  appendedSourceIds?: ReadonlySet<string>;
 }
 
 function registry(value: unknown): Business[] {
@@ -78,7 +80,7 @@ async function loadRegistry(): Promise<Business[]> {
 
 function buildSimulator(
   getBusinesses: () => Promise<Business[]>,
-  { generators, cacheDir }: Omit<SimulatorConfig, "businesses"> = {},
+  { generators, cacheDir, appendedSourceIds }: Omit<SimulatorConfig, "businesses"> = {},
 ): SimulateFn {
   return async (prompts, set, { engine, orders, seed }) => {
     if (!Number.isSafeInteger(orders) || orders < 1 || !Number.isSafeInteger(seed)) {
@@ -101,7 +103,11 @@ function buildSimulator(
         try {
           // Position-based shuffle with a seed independent of snapshot IDs/content.
           const orderSeed = createHash("sha256").update(JSON.stringify([seed, prompt.id, run])).digest().readUInt32BE();
-          const pages = seededShuffle(ids, orderSeed).map((id) => {
+          const ordered = appendedSourceIds
+            ? [...seededShuffle(ids.filter(id => !appendedSourceIds.has(id)), orderSeed),
+              ...ids.filter(id => appendedSourceIds.has(id))]
+            : seededShuffle(ids, orderSeed);
+          const pages = ordered.map((id) => {
             if (!Object.hasOwn(set.snapshots, id)) throw new Error(`Missing frozen snapshot "${id}" for prompt "${prompt.id}"`);
             const page = set.snapshots[id]!;
             const url = new URL(page.url);

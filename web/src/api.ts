@@ -12,11 +12,12 @@ export async function getSample(): Promise<DashboardData> {
 export async function getReport(id: string): Promise<DashboardData> {
   if (!/^[a-z0-9_-]+$/.test(id)) throw new Error("Unknown report");
   const r = await fetch(`/reports/${id}.json`);
-  if (!r.ok) throw new Error(`Couldn't open that report (HTTP ${r.status}).`);
+  // A missing file can come back as the app's own page with a 200, so check it's JSON.
+  if (!r.ok || !r.headers.get("content-type")?.includes("json")) throw new Error(`There's no saved report called “${id}”.`);
   return r.json();
 }
 
-export async function startRun(business: string, opts: { website?: string; sample?: boolean; mode?: "fast" | "full" } = {}) {
+export async function startRun(business: string, opts: { website?: string; sample?: boolean; mode?: "fast" | "full"; fresh?: boolean } = {}) {
   const r = await fetch("/api/runs", {
     method: "POST",
     headers: { "content-type": "application/json" },

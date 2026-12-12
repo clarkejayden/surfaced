@@ -1,14 +1,14 @@
 /**
- * The app's screens. Checking (beUI Agent Activity) and the dashboard are
- * React; the start page is still the HTML-string renderer in legacy.ts,
- * mounted into a div React owns until it's ported.
+ * The app's three screens, all React: the start page, the checking screen
+ * (beUI Agent Activity) and the results dashboard.
  */
-import { useCallback, useEffect, useLayoutEffect, useRef, useState } from "react";
+import { useEffect, useState } from "react";
 import type { DashboardData } from "../../src/pipeline/dashboard.js";
 import { getReport, getSample } from "./api.js";
 import { Checking, type CheckRun } from "./Checking";
 import { Dashboard } from "./Dashboard";
-import { intro, type Nav, renderStart } from "./legacy.js";
+import { intro } from "./intro.js";
+import { SiteBar, Start } from "./Start";
 
 type Screen =
   | { kind: "loading" }
@@ -16,29 +16,8 @@ type Screen =
   | { kind: "checking"; run: CheckRun; key: number }
   | { kind: "dashboard"; data: DashboardData };
 
-/** Mount a legacy renderer into an element React owns. */
-function Legacy({ render }: { render: (el: HTMLElement) => void }) {
-  const ref = useRef<HTMLDivElement>(null);
-  useLayoutEffect(() => {
-    if (ref.current) render(ref.current);
-  }, [render]);
-  return <div ref={ref} />;
-}
-
 export function App() {
   const [screen, setScreen] = useState<Screen>({ kind: "loading" });
-
-  const nav: Nav = {
-    check: (run) => {
-      document.body.className = "site";
-      window.scrollTo(0, 0);
-      setScreen({ kind: "checking", run, key: Date.now() });
-    },
-    home: (error) => setScreen({ kind: "start", error }),
-  };
-  const navRef = useRef(nav);
-  navRef.current = nav;
-  const to: Nav = { check: (r) => navRef.current.check(r), home: (e) => navRef.current.home(e) };
 
   // First screen from the URL: ?report=<id>, ?sample, or the start page.
   useEffect(() => {
@@ -55,15 +34,23 @@ export function App() {
     }
   }, []);
 
-  const start = useCallback((el: HTMLElement) => renderStart(el, to, screen.kind === "start" ? screen.error : undefined), [screen]);
+  const home = (error?: string) => {
+    window.scrollTo(0, 0);
+    setScreen({ kind: "start", error });
+  };
+  const check = (run: CheckRun) => {
+    document.body.className = "site";
+    window.scrollTo(0, 0);
+    setScreen({ kind: "checking", run, key: Date.now() });
+  };
 
   switch (screen.kind) {
     case "loading":
       return null;
     case "start":
-      return <Legacy render={start} />;
+      return <Start error={screen.error} onCheck={check} />;
     case "dashboard":
-      return <Dashboard key={screen.data.generated_at} d={screen.data} onHome={() => to.home()} />;
+      return <Dashboard key={screen.data.generated_at} d={screen.data} onHome={() => home()} onOpen={(data) => setScreen({ kind: "dashboard", data })} />;
     case "checking":
       return (
         <>
@@ -75,24 +62,9 @@ export function App() {
               window.scrollTo(0, 0);
               setScreen({ kind: "dashboard", data });
             }}
-            onFail={(error) => setScreen({ kind: "start", error })}
+            onFail={(error) => home(error)}
           />
         </>
       );
   }
-}
-
-/** The site's hairline top bar with the wordmark (legacy.ts siteBar, without links). */
-function SiteBar() {
-  return (
-    <header className="site-bar">
-      <div className="sb-in">
-        <a className="sb-brand" href="/">
-          <div className="brand">
-            <span className="mark">S</span>urfaced
-          </div>
-        </a>
-      </div>
-    </header>
-  );
 }
