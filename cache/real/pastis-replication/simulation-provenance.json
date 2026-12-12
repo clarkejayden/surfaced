@@ -1,0 +1,752 @@
+[
+  {
+    "prompt": "replication.date_night.1",
+    "run": 0,
+    "status": "no_answer",
+    "text_modified": false,
+    "mentions_changed": false,
+    "raw_url_count": 0,
+    "retained_unique_urls": 0,
+    "answer_sha256": null
+  },
+  {
+    "prompt": "replication.date_night.1",
+    "run": 1,
+    "status": "ok",
+    "text_modified": false,
+    "mentions_changed": false,
+    "raw_url_count": 3,
+    "retained_unique_urls": 1,
+    "answer_sha256": "caa800bf9e707dd7526dc50e9d84410d4073223b5d02c8739e21512ddf48059d"
+  },
+  {
+    "prompt": "replication.date_night.1",
+    "run": 2,
+    "status": "ok",
+    "text_modified": false,
+    "mentions_changed": false,
+    "raw_url_count": 3,
+    "retained_unique_urls": 1,
+    "answer_sha256": "8b766a1df53a1c3a4bd3bd9185bd3e74bdc0990e62d7fb7500a48925558c1071"
+  },
+  {
+    "prompt": "replication.date_night.2",
+    "run": 0,
+    "status": "ok",
+    "text_modified": false,
+    "mentions_changed": false,
+    "raw_url_count": 2,
+    "retained_unique_urls": 1,
+    "answer_sha256": "5d781737cc0843cfb07d15be1a12c47ffeb9502827076f91b000bdd377864992"
+  },
+  {
+    "prompt": "replication.date_night.2",
+    "run": 1,
+    "status": "ok",
+    "text_modified": false,
+    "mentions_changed": false,
+    "raw_url_count": 2,
+    "retained_unique_urls": 1,
+    "answer_sha256": "86ada95f1015ad1537463b149b44538e2c66b3a177d37ccad626d3d063a3e02c"
+  },
+  {
+    "prompt": "replication.date_night.2",
+    "run": 2,
+    "status": "ok",
+    "text_modified": false,
+    "mentions_changed": false,
+    "raw_url_count": 2,
+    "retained_unique_urls": 1,
+    "answer_sha256": "5386b109d7f31632f3df3a9fc14541b3bda7586d9685f1721913388d0e878559"
+  },
+  {
+    "prompt": "replication.date_night.3",
+    "run": 0,
+    "status": "ok",
+    "text_modified": true,
+    "mentions_changed": false,
+    "raw_url_count": 3,
+    "retained_unique_urls": 3,
+    "answer_sha256": "071d47453d961bbfac504a2de97f16bb062895cfb8c32c9f306abb0978d0540a"
+  },
+  {
+    "prompt": "replication.date_night.3",
+    "run": 1,
+    "status": "ok",
+    "text_modified": true,
+    "mentions_changed": false,
+    "raw_url_count": 2,
+    "retained_unique_urls": 2,
+    "answer_sha256": "7102abbd444d9af69a6883ec1bc9cf0b01c858ab52e394182ee92a07a4d192ff"
+  },
+  {
+    "prompt": "replication.date_night.3",
+    "run": 2,
+    "status": "ok",
+    "text_modified": true,
+    "mentions_changed": false,
+    "raw_url_count": 3,
+    "retained_unique_urls": 3,
+    "answer_sha256": "5659a40ce33384e639362e26d9ff8d925d52865d96753395c0de9d4d16a27484"
+  },
+  {
+    "prompt": "replication.date_night.4",
+    "run": 0,
+    "status": "ok",
+    "text_modified": false,
+    "mentions_changed": false,
+    "raw_url_count": 2,
+    "retained_unique_urls": 2,
+    "answer_sha256": "d8c9187205a02ccccb8efa6158875dd7142c28e9d54de83e2c462989ce01c086"
+  },
+  {
+    "prompt": "replication.date_night.4",
+    "run": 1,
+    "status": "ok",
+    "text_modified": false,
+    "mentions_changed": false,
+    "raw_url_count": 2,
+    "retained_unique_urls": 2,
+    "answer_sha256": "ee8dcef7f2a564b89610b1814e82c6741cd84e603d80158c9596cfd718239b23"
+  },
+  {
+    "prompt": "replication.date_night.4",
+    "run": 2,
+    "status": "ok",
+    "text_modified": false,
+    "mentions_changed": false,
+    "raw_url_count": 2,
+    "retained_unique_urls": 2,
+    "answer_sha256": "7fd0103184bad7e96f863adf1326767c84b1b47c817ea277df5d09d0b146b2e9"
+  },
+  {
+    "prompt": "replication.date_night.5",
+    "run": 0,
+    "status": "ok",
+    "text_modified": false,
+    "mentions_changed": false,
+    "raw_url_count": 3,
+    "retained_unique_urls": 2,
+    "answer_sha256": "f5056fea4d344a32872b1dc2f32200165a7dd44f19eec106d171a812ae832f01"
+  },
+  {
+    "prompt": "replication.date_night.5",
+    "run": 1,
+    "status": "ok",
+    "text_modified": false,
+    "mentions_changed": false,
+    "raw_url_count": 3,
+    "retained_unique_urls": 2,
+    "answer_sha256": "b58988514f8bae36c43c647847b4f73f18f9ba7ccccb44430d782d7d9dbcd975"
+  },
+  {
+    "prompt": "replication.date_night.5",
+    "run": 2,
+    "status": "ok",
+    "text_modified": false,
+    "mentions_changed": false,
+    "raw_url_count": 3,
+    "retained_unique_urls": 2,
+    "answer_sha256": "e52f50c980f11417aa5d5725ac76bfd6c48d3e18ddaa41d476195936f23c1c0c"
+  },
+  {
+    "prompt": "replication.cheap_eats.1",
+    "run": 0,
+    "status": "ok",
+    "text_modified": false,
+    "mentions_changed": false,
+    "raw_url_count": 1,
+    "retained_unique_urls": 1,
+    "answer_sha256": "54b9583544c73204cf94a860a0a712cbd32420db073d5b8b939b569188e26c5c"
+  },
+  {
+    "prompt": "replication.cheap_eats.1",
+    "run": 1,
+    "status": "ok",
+    "text_modified": false,
+    "mentions_changed": false,
+    "raw_url_count": 3,
+    "retained_unique_urls": 3,
+    "answer_sha256": "c59ea856aa833ec670d92f7a1316ed50b14b1c4443f10696dedbe592e6e31498"
+  },
+  {
+    "prompt": "replication.cheap_eats.1",
+    "run": 2,
+    "status": "ok",
+    "text_modified": false,
+    "mentions_changed": false,
+    "raw_url_count": 1,
+    "retained_unique_urls": 1,
+    "answer_sha256": "54b9583544c73204cf94a860a0a712cbd32420db073d5b8b939b569188e26c5c"
+  },
+  {
+    "prompt": "replication.cheap_eats.2",
+    "run": 0,
+    "status": "ok",
+    "text_modified": false,
+    "mentions_changed": false,
+    "raw_url_count": 2,
+    "retained_unique_urls": 2,
+    "answer_sha256": "7cb8ef2e2717f59cc6e314c244bf64010837206c06e08472caa7b0856d7d085b"
+  },
+  {
+    "prompt": "replication.cheap_eats.2",
+    "run": 1,
+    "status": "ok",
+    "text_modified": false,
+    "mentions_changed": false,
+    "raw_url_count": 4,
+    "retained_unique_urls": 2,
+    "answer_sha256": "ec3686f3306437f9744c4a5584bd67c064a1869e9d60a786b2aed06344b65cd6"
+  },
+  {
+    "prompt": "replication.cheap_eats.2",
+    "run": 2,
+    "status": "ok",
+    "text_modified": false,
+    "mentions_changed": false,
+    "raw_url_count": 5,
+    "retained_unique_urls": 3,
+    "answer_sha256": "2f51932cae5fed85f7c012421f8a1500ca9a431eb29562f8e2b4d4bab236178a"
+  },
+  {
+    "prompt": "replication.cheap_eats.3",
+    "run": 0,
+    "status": "ok",
+    "text_modified": false,
+    "mentions_changed": false,
+    "raw_url_count": 2,
+    "retained_unique_urls": 2,
+    "answer_sha256": "dfeec02e6252616458315456294b1b88a29921b7bd746911e3d325d5a1a244cf"
+  },
+  {
+    "prompt": "replication.cheap_eats.3",
+    "run": 1,
+    "status": "ok",
+    "text_modified": false,
+    "mentions_changed": false,
+    "raw_url_count": 3,
+    "retained_unique_urls": 2,
+    "answer_sha256": "a2e3700088b1f7360f5e6d046584859810e12fcd05a900467ed527e18e614cd8"
+  },
+  {
+    "prompt": "replication.cheap_eats.3",
+    "run": 2,
+    "status": "ok",
+    "text_modified": false,
+    "mentions_changed": false,
+    "raw_url_count": 3,
+    "retained_unique_urls": 2,
+    "answer_sha256": "b5d1cf45aa8243d888009e9bc40f66bd980303cac30346fd4c1b4cb51993a2ac"
+  },
+  {
+    "prompt": "replication.cheap_eats.4",
+    "run": 0,
+    "status": "ok",
+    "text_modified": false,
+    "mentions_changed": false,
+    "raw_url_count": 3,
+    "retained_unique_urls": 3,
+    "answer_sha256": "58513f0715958531d7985fcceadfd6320b8303f69febee393a97478ee320369f"
+  },
+  {
+    "prompt": "replication.cheap_eats.4",
+    "run": 1,
+    "status": "no_answer",
+    "text_modified": false,
+    "mentions_changed": false,
+    "raw_url_count": 0,
+    "retained_unique_urls": 0,
+    "answer_sha256": null
+  },
+  {
+    "prompt": "replication.cheap_eats.4",
+    "run": 2,
+    "status": "ok",
+    "text_modified": false,
+    "mentions_changed": false,
+    "raw_url_count": 2,
+    "retained_unique_urls": 2,
+    "answer_sha256": "3092833152a856e1f6923c483ea638fc138549ab726130d06a5749c836348b22"
+  },
+  {
+    "prompt": "replication.cheap_eats.5",
+    "run": 0,
+    "status": "no_answer",
+    "text_modified": false,
+    "mentions_changed": false,
+    "raw_url_count": 0,
+    "retained_unique_urls": 0,
+    "answer_sha256": null
+  },
+  {
+    "prompt": "replication.cheap_eats.5",
+    "run": 1,
+    "status": "no_answer",
+    "text_modified": false,
+    "mentions_changed": false,
+    "raw_url_count": 0,
+    "retained_unique_urls": 0,
+    "answer_sha256": null
+  },
+  {
+    "prompt": "replication.cheap_eats.5",
+    "run": 2,
+    "status": "ok",
+    "text_modified": false,
+    "mentions_changed": false,
+    "raw_url_count": 2,
+    "retained_unique_urls": 2,
+    "answer_sha256": "62caeb84da63dbdc08cccbbeb87c0fdf247f991a9efe9f40623c0b38d50b88c8"
+  },
+  {
+    "prompt": "replication.group_dinner.1",
+    "run": 0,
+    "status": "no_answer",
+    "text_modified": false,
+    "mentions_changed": false,
+    "raw_url_count": 0,
+    "retained_unique_urls": 0,
+    "answer_sha256": null
+  },
+  {
+    "prompt": "replication.group_dinner.1",
+    "run": 1,
+    "status": "no_answer",
+    "text_modified": false,
+    "mentions_changed": false,
+    "raw_url_count": 0,
+    "retained_unique_urls": 0,
+    "answer_sha256": null
+  },
+  {
+    "prompt": "replication.group_dinner.1",
+    "run": 2,
+    "status": "ok",
+    "text_modified": false,
+    "mentions_changed": false,
+    "raw_url_count": 2,
+    "retained_unique_urls": 2,
+    "answer_sha256": "68061b5dd4f8d2809df49f05dbcce4c16aff6a27dc80762232217c087a3e4470"
+  },
+  {
+    "prompt": "replication.group_dinner.2",
+    "run": 0,
+    "status": "ok",
+    "text_modified": false,
+    "mentions_changed": false,
+    "raw_url_count": 4,
+    "retained_unique_urls": 2,
+    "answer_sha256": "6772aa5d6744f654870cb51262f9142b38169daf4305e15ae5472f9f179967ae"
+  },
+  {
+    "prompt": "replication.group_dinner.2",
+    "run": 1,
+    "status": "ok",
+    "text_modified": false,
+    "mentions_changed": false,
+    "raw_url_count": 3,
+    "retained_unique_urls": 3,
+    "answer_sha256": "04ed5a0bb4a8590b75021cf020f3e2a6e5087743b914e13b61bcaf0dd8cfc072"
+  },
+  {
+    "prompt": "replication.group_dinner.2",
+    "run": 2,
+    "status": "ok",
+    "text_modified": false,
+    "mentions_changed": false,
+    "raw_url_count": 4,
+    "retained_unique_urls": 2,
+    "answer_sha256": "87d84c2a458f34347fa61dac4cf1af75711539ef953654912bab98a2bb132fef"
+  },
+  {
+    "prompt": "replication.group_dinner.3",
+    "run": 0,
+    "status": "ok",
+    "text_modified": false,
+    "mentions_changed": false,
+    "raw_url_count": 3,
+    "retained_unique_urls": 2,
+    "answer_sha256": "2e4d1b91e95c0bd521abb0267cdb3f109ae2ee207cb3066fb1195febf1b993db"
+  },
+  {
+    "prompt": "replication.group_dinner.3",
+    "run": 1,
+    "status": "ok",
+    "text_modified": false,
+    "mentions_changed": false,
+    "raw_url_count": 3,
+    "retained_unique_urls": 2,
+    "answer_sha256": "2a1a9f4179f00ac83fd081a9052292c8d69f0031a7c9b4d421dcf3f4b75952d9"
+  },
+  {
+    "prompt": "replication.group_dinner.3",
+    "run": 2,
+    "status": "ok",
+    "text_modified": false,
+    "mentions_changed": false,
+    "raw_url_count": 2,
+    "retained_unique_urls": 1,
+    "answer_sha256": "6e9eb5a96b93062595bf223b444309b535eb52efb7b589d1b26075eec0c1878f"
+  },
+  {
+    "prompt": "replication.group_dinner.4",
+    "run": 0,
+    "status": "ok",
+    "text_modified": false,
+    "mentions_changed": false,
+    "raw_url_count": 3,
+    "retained_unique_urls": 1,
+    "answer_sha256": "8cb1bcb58d73a7e53cac1b6f221f5997bc9467d7ba6c582fb34f8bb28cc93fcd"
+  },
+  {
+    "prompt": "replication.group_dinner.4",
+    "run": 1,
+    "status": "ok",
+    "text_modified": false,
+    "mentions_changed": false,
+    "raw_url_count": 3,
+    "retained_unique_urls": 1,
+    "answer_sha256": "8cb1bcb58d73a7e53cac1b6f221f5997bc9467d7ba6c582fb34f8bb28cc93fcd"
+  },
+  {
+    "prompt": "replication.group_dinner.4",
+    "run": 2,
+    "status": "ok",
+    "text_modified": false,
+    "mentions_changed": false,
+    "raw_url_count": 2,
+    "retained_unique_urls": 1,
+    "answer_sha256": "45e49bbbf6837f98e5c80514be0584d555fb839f77c7e25e47f6b20ff893d242"
+  },
+  {
+    "prompt": "replication.group_dinner.5",
+    "run": 0,
+    "status": "ok",
+    "text_modified": false,
+    "mentions_changed": false,
+    "raw_url_count": 3,
+    "retained_unique_urls": 1,
+    "answer_sha256": "de340ad963ab1994687416c11a05952c7d0f118a7f7d98381c2c68294030ee43"
+  },
+  {
+    "prompt": "replication.group_dinner.5",
+    "run": 1,
+    "status": "ok",
+    "text_modified": false,
+    "mentions_changed": false,
+    "raw_url_count": 3,
+    "retained_unique_urls": 1,
+    "answer_sha256": "c5ecdf826e18f7ddcf9622df1588a8bbd05b08effc12f01433aad688c4362e94"
+  },
+  {
+    "prompt": "replication.group_dinner.5",
+    "run": 2,
+    "status": "ok",
+    "text_modified": false,
+    "mentions_changed": false,
+    "raw_url_count": 3,
+    "retained_unique_urls": 1,
+    "answer_sha256": "c15037b29f8a43bb87de0d669b45fc5e08309417d29a09e82326d3954974368e"
+  },
+  {
+    "prompt": "replication.quick_lunch.1",
+    "run": 0,
+    "status": "ok",
+    "text_modified": false,
+    "mentions_changed": false,
+    "raw_url_count": 2,
+    "retained_unique_urls": 1,
+    "answer_sha256": "4d20f8d0b3c841631f4397f8f596a0f2cdaf0958f49cdcfa72e92d1bc2bc966e"
+  },
+  {
+    "prompt": "replication.quick_lunch.1",
+    "run": 1,
+    "status": "ok",
+    "text_modified": false,
+    "mentions_changed": false,
+    "raw_url_count": 2,
+    "retained_unique_urls": 1,
+    "answer_sha256": "4d20f8d0b3c841631f4397f8f596a0f2cdaf0958f49cdcfa72e92d1bc2bc966e"
+  },
+  {
+    "prompt": "replication.quick_lunch.1",
+    "run": 2,
+    "status": "ok",
+    "text_modified": false,
+    "mentions_changed": false,
+    "raw_url_count": 1,
+    "retained_unique_urls": 1,
+    "answer_sha256": "0be7fb3dca71e133ae1d96fdb9ccca5ef1c451c3b92d17d1049fda3937731d05"
+  },
+  {
+    "prompt": "replication.quick_lunch.2",
+    "run": 0,
+    "status": "ok",
+    "text_modified": false,
+    "mentions_changed": false,
+    "raw_url_count": 3,
+    "retained_unique_urls": 2,
+    "answer_sha256": "d1dad103ee6a5979e8cb7511ab270e1d73cc83a91ca3055247a0ce0434fe96b5"
+  },
+  {
+    "prompt": "replication.quick_lunch.2",
+    "run": 1,
+    "status": "ok",
+    "text_modified": false,
+    "mentions_changed": false,
+    "raw_url_count": 4,
+    "retained_unique_urls": 3,
+    "answer_sha256": "2fbfbf62d10f67e99c1a7057040662a873367bd01d940c6354f6b1626251146b"
+  },
+  {
+    "prompt": "replication.quick_lunch.2",
+    "run": 2,
+    "status": "ok",
+    "text_modified": false,
+    "mentions_changed": false,
+    "raw_url_count": 4,
+    "retained_unique_urls": 3,
+    "answer_sha256": "0a5a232a56b08293a2c5849c0493e32f070eff81ea8229816230c249acaeb356"
+  },
+  {
+    "prompt": "replication.quick_lunch.3",
+    "run": 0,
+    "status": "ok",
+    "text_modified": true,
+    "mentions_changed": false,
+    "raw_url_count": 4,
+    "retained_unique_urls": 2,
+    "answer_sha256": "a97fa4628b949bf59e7d82dd1268c18dc4110e950bc502decfa2f462cc7e2db7"
+  },
+  {
+    "prompt": "replication.quick_lunch.3",
+    "run": 1,
+    "status": "ok",
+    "text_modified": true,
+    "mentions_changed": false,
+    "raw_url_count": 3,
+    "retained_unique_urls": 1,
+    "answer_sha256": "7ef5e1242582b762f58ddff46e01c691e97e3e75c24ce9ce07649d0aeca0daf3"
+  },
+  {
+    "prompt": "replication.quick_lunch.3",
+    "run": 2,
+    "status": "ok",
+    "text_modified": true,
+    "mentions_changed": false,
+    "raw_url_count": 3,
+    "retained_unique_urls": 2,
+    "answer_sha256": "333ea55cdc352ae527ce9660879923f51644e1b52d632c1812c7fb9601df4513"
+  },
+  {
+    "prompt": "replication.quick_lunch.4",
+    "run": 0,
+    "status": "ok",
+    "text_modified": true,
+    "mentions_changed": false,
+    "raw_url_count": 3,
+    "retained_unique_urls": 2,
+    "answer_sha256": "ae07cef1186e9cf8e0643e4f14b1624105ef1abe0f3a49de12eb8b9605ca32e7"
+  },
+  {
+    "prompt": "replication.quick_lunch.4",
+    "run": 1,
+    "status": "ok",
+    "text_modified": true,
+    "mentions_changed": false,
+    "raw_url_count": 3,
+    "retained_unique_urls": 2,
+    "answer_sha256": "ae07cef1186e9cf8e0643e4f14b1624105ef1abe0f3a49de12eb8b9605ca32e7"
+  },
+  {
+    "prompt": "replication.quick_lunch.4",
+    "run": 2,
+    "status": "ok",
+    "text_modified": true,
+    "mentions_changed": false,
+    "raw_url_count": 2,
+    "retained_unique_urls": 2,
+    "answer_sha256": "08645b8202d93da9b2d53d8cb108a3082579131b8e3ef99d8d8b21d7ac7f1ced"
+  },
+  {
+    "prompt": "replication.quick_lunch.5",
+    "run": 0,
+    "status": "no_answer",
+    "text_modified": false,
+    "mentions_changed": false,
+    "raw_url_count": 0,
+    "retained_unique_urls": 0,
+    "answer_sha256": null
+  },
+  {
+    "prompt": "replication.quick_lunch.5",
+    "run": 1,
+    "status": "no_answer",
+    "text_modified": false,
+    "mentions_changed": false,
+    "raw_url_count": 0,
+    "retained_unique_urls": 0,
+    "answer_sha256": null
+  },
+  {
+    "prompt": "replication.quick_lunch.5",
+    "run": 2,
+    "status": "ok",
+    "text_modified": false,
+    "mentions_changed": false,
+    "raw_url_count": 1,
+    "retained_unique_urls": 1,
+    "answer_sha256": "37f736269cd5dff544e09e5dc37dee0562cb5afb3d60430a1c69f4a0285278fd"
+  },
+  {
+    "prompt": "replication.drinks.1",
+    "run": 0,
+    "status": "ok",
+    "text_modified": false,
+    "mentions_changed": false,
+    "raw_url_count": 3,
+    "retained_unique_urls": 2,
+    "answer_sha256": "ec6308e9e4201b4200e19879fa22cc4686e9b5f5c86f2724cfda04c74f96cf6b"
+  },
+  {
+    "prompt": "replication.drinks.1",
+    "run": 1,
+    "status": "ok",
+    "text_modified": false,
+    "mentions_changed": false,
+    "raw_url_count": 2,
+    "retained_unique_urls": 2,
+    "answer_sha256": "6a3152badf34e7981d26748a4666c88e272613ae33b66ef442c40d434350c517"
+  },
+  {
+    "prompt": "replication.drinks.1",
+    "run": 2,
+    "status": "ok",
+    "text_modified": false,
+    "mentions_changed": false,
+    "raw_url_count": 3,
+    "retained_unique_urls": 3,
+    "answer_sha256": "9ff320b6162f211f946a8bfd6e7fedc2e09df5d4ca573ae286b2a4ec84f8c848"
+  },
+  {
+    "prompt": "replication.drinks.2",
+    "run": 0,
+    "status": "ok",
+    "text_modified": false,
+    "mentions_changed": false,
+    "raw_url_count": 2,
+    "retained_unique_urls": 2,
+    "answer_sha256": "4562c179f21e2cf00f5354fda8df091cecebbb04e6267dc2f920736f0fdddfbd"
+  },
+  {
+    "prompt": "replication.drinks.2",
+    "run": 1,
+    "status": "ok",
+    "text_modified": false,
+    "mentions_changed": false,
+    "raw_url_count": 3,
+    "retained_unique_urls": 3,
+    "answer_sha256": "2c83444752c77f014af0711a3a695d91c2d9e4ccfb67589abb2bd8ae18770ce6"
+  },
+  {
+    "prompt": "replication.drinks.2",
+    "run": 2,
+    "status": "ok",
+    "text_modified": false,
+    "mentions_changed": false,
+    "raw_url_count": 3,
+    "retained_unique_urls": 3,
+    "answer_sha256": "2c83444752c77f014af0711a3a695d91c2d9e4ccfb67589abb2bd8ae18770ce6"
+  },
+  {
+    "prompt": "replication.drinks.3",
+    "run": 0,
+    "status": "ok",
+    "text_modified": false,
+    "mentions_changed": false,
+    "raw_url_count": 1,
+    "retained_unique_urls": 1,
+    "answer_sha256": "31dbb8da695f5c43c0e8720543b86d56db475402ff47b10a202fc303095c3c87"
+  },
+  {
+    "prompt": "replication.drinks.3",
+    "run": 1,
+    "status": "ok",
+    "text_modified": false,
+    "mentions_changed": false,
+    "raw_url_count": 1,
+    "retained_unique_urls": 1,
+    "answer_sha256": "31dbb8da695f5c43c0e8720543b86d56db475402ff47b10a202fc303095c3c87"
+  },
+  {
+    "prompt": "replication.drinks.3",
+    "run": 2,
+    "status": "ok",
+    "text_modified": false,
+    "mentions_changed": false,
+    "raw_url_count": 1,
+    "retained_unique_urls": 1,
+    "answer_sha256": "31dbb8da695f5c43c0e8720543b86d56db475402ff47b10a202fc303095c3c87"
+  },
+  {
+    "prompt": "replication.drinks.4",
+    "run": 0,
+    "status": "ok",
+    "text_modified": false,
+    "mentions_changed": false,
+    "raw_url_count": 3,
+    "retained_unique_urls": 1,
+    "answer_sha256": "056d03ff0ecf7b19e6e4a0348c629a843456f80ef57c8609e9d4622b78bab57f"
+  },
+  {
+    "prompt": "replication.drinks.4",
+    "run": 1,
+    "status": "ok",
+    "text_modified": false,
+    "mentions_changed": false,
+    "raw_url_count": 3,
+    "retained_unique_urls": 1,
+    "answer_sha256": "056d03ff0ecf7b19e6e4a0348c629a843456f80ef57c8609e9d4622b78bab57f"
+  },
+  {
+    "prompt": "replication.drinks.4",
+    "run": 2,
+    "status": "ok",
+    "text_modified": false,
+    "mentions_changed": false,
+    "raw_url_count": 3,
+    "retained_unique_urls": 1,
+    "answer_sha256": "056d03ff0ecf7b19e6e4a0348c629a843456f80ef57c8609e9d4622b78bab57f"
+  },
+  {
+    "prompt": "replication.drinks.5",
+    "run": 0,
+    "status": "ok",
+    "text_modified": false,
+    "mentions_changed": false,
+    "raw_url_count": 1,
+    "retained_unique_urls": 1,
+    "answer_sha256": "dd370b299fef235cf94e4fccf63228f914046d9b2dbcd47e2d5f94eaabde1cc6"
+  },
+  {
+    "prompt": "replication.drinks.5",
+    "run": 1,
+    "status": "ok",
+    "text_modified": false,
+    "mentions_changed": false,
+    "raw_url_count": 2,
+    "retained_unique_urls": 1,
+    "answer_sha256": "9b3cf50d5558096e86e046789e8fcd108f1dea446d578173d0014a6df6fb1026"
+  },
+  {
+    "prompt": "replication.drinks.5",
+    "run": 2,
+    "status": "ok",
+    "text_modified": false,
+    "mentions_changed": false,
+    "raw_url_count": 1,
+    "retained_unique_urls": 1,
+    "answer_sha256": "dd370b299fef235cf94e4fccf63228f914046d9b2dbcd47e2d5f94eaabde1cc6"
+  }
+]

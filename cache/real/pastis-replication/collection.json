@@ -1,0 +1,238 @@
+{
+  "verified_at": "2026-12-12T06:36:13.419Z",
+  "files_sha256": {
+    "prompts.json": "1bb6744680c715ee5d2373db55b5cbeb9b658af97d3dd3612ec37cc88c68a316",
+    "plan.json": "41b3946480be2c15eb7c41d343bbcc8847d22d1903e0cbab0191a85df02110d1",
+    "real.json": "994c31a451347d089af41ea2b462a633f8f78965587cf32493132792df9ffe4e",
+    "simulated.json": "71b7781a23cb28b76d23e3c32304ae445edafca70adf46a0d18e356bf80d6b53",
+    "reference-provenance.json": "221f4352cfe8cce0f043a4d7350c98c75de3f03edf530c19c56fe6c6a78d831e",
+    "reference-freeze.json": "23c10f90025c1c83375dcd0f3183c8f31f17ef431ba74596a23cda2d1f8f651f",
+    "simulation-provenance.json": "a80d2225c5ba6c6ac61a94e4a9f305ecd70247ac0ec87eb8e7aa304912b27d95",
+    "retrieval.json": "b63d12864c50e9a44c6a731bc089fdcd23d6472ba8684ba89ba426c1ef02f45d"
+  },
+  "join_keys": [
+    "prompt",
+    "engine",
+    "run"
+  ],
+  "prompts": 25,
+  "normalized_prior_query_collisions": 0,
+  "roster_count": 148,
+  "matched_keys": 75,
+  "matched_ok": 67,
+  "reference": {
+    "coverage": {
+      "ok": 75
+    },
+    "requests": 75,
+    "first_request_failures": [],
+    "final_failures": [],
+    "citation_count": 290,
+    "omitted_url_occurrences": 267,
+    "retained_answer_fingerprints_by_prompt": {
+      "3": 25
+    },
+    "exact_repeat_prompt_count": 0
+  },
+  "ordinary_retrieval": {
+    "requests": 42,
+    "first_request_failures": [
+      {
+        "prompt": "replication.cheap_eats.4",
+        "run": 0,
+        "attempt": 1,
+        "status": "connection_timeout"
+      },
+      {
+        "prompt": "replication.cheap_eats.5",
+        "run": 0,
+        "attempt": 1,
+        "status": "connection_timeout"
+      },
+      {
+        "prompt": "replication.group_dinner.1",
+        "run": 0,
+        "attempt": 1,
+        "status": "connection_timeout"
+      },
+      {
+        "prompt": "replication.group_dinner.2",
+        "run": 0,
+        "attempt": 1,
+        "status": "connection_timeout"
+      },
+      {
+        "prompt": "replication.group_dinner.3",
+        "run": 0,
+        "attempt": 1,
+        "status": "connection_timeout"
+      },
+      {
+        "prompt": "replication.group_dinner.4",
+        "run": 0,
+        "attempt": 1,
+        "status": "connection_timeout"
+      },
+      {
+        "prompt": "replication.group_dinner.5",
+        "run": 0,
+        "attempt": 1,
+        "status": "connection_timeout"
+      },
+      {
+        "prompt": "replication.quick_lunch.1",
+        "run": 0,
+        "attempt": 1,
+        "status": "connection_timeout"
+      },
+      {
+        "prompt": "replication.quick_lunch.2",
+        "run": 0,
+        "attempt": 1,
+        "status": "connection_timeout"
+      },
+      {
+        "prompt": "replication.quick_lunch.3",
+        "run": 0,
+        "attempt": 1,
+        "status": "connection_timeout"
+      },
+      {
+        "prompt": "replication.quick_lunch.4",
+        "run": 0,
+        "attempt": 1,
+        "status": "connection_timeout"
+      },
+      {
+        "prompt": "replication.quick_lunch.5",
+        "run": 0,
+        "attempt": 1,
+        "status": "connection_timeout"
+      },
+      {
+        "prompt": "replication.drinks.1",
+        "run": 0,
+        "attempt": 1,
+        "status": "connection_timeout"
+      },
+      {
+        "prompt": "replication.drinks.2",
+        "run": 0,
+        "attempt": 1,
+        "status": "connection_timeout"
+      },
+      {
+        "prompt": "replication.drinks.3",
+        "run": 0,
+        "attempt": 1,
+        "status": "connection_timeout"
+      },
+      {
+        "prompt": "replication.drinks.4",
+        "run": 0,
+        "attempt": 1,
+        "status": "connection_timeout"
+      },
+      {
+        "prompt": "replication.drinks.5",
+        "run": 0,
+        "attempt": 1,
+        "status": "connection_timeout"
+      }
+    ],
+    "final_failures": [],
+    "snapshot_count": 173,
+    "nonempty_contexts": 25,
+    "unique_page_fetch_requests": 55,
+    "page_fetch_results": {
+      "200": 51,
+      "connection_timeout": 4
+    },
+    "rate_limit_count": 0,
+    "retained_page_uses": 46,
+    "unique_retained_pages": 45,
+    "pastis_editable_homepage_contexts": 0
+  },
+  "simulation": {
+    "coverage": {
+      "no_answer": 8,
+      "ok": 67
+    },
+    "model": "claude-haiku-5-5",
+    "provider_http_attempts": 79,
+    "http_statuses": {
+      "200": 79
+    },
+    "rate_limit_retry_after": [],
+    "first_failures": [
+      {
+        "prompt": "replication.date_night.1",
+        "run": 1,
+        "error": "Invalid simulator recommendation: unknown passage or business"
+      },
+      {
+        "prompt": "replication.group_dinner.3",
+        "run": 1,
+        "error": "Invalid simulator recommendation: unknown passage or business"
+      },
+      {
+        "prompt": "replication.quick_lunch.4",
+        "run": 1,
+        "error": "Invalid simulator recommendation: expected a supported business, frozen source and verbatim excerpt"
+      },
+      {
+        "prompt": "replication.drinks.3",
+        "run": 1,
+        "error": "Invalid simulator recommendation: unknown passage or business"
+      }
+    ],
+    "retried_rows": [
+      {
+        "prompt": "replication.date_night.1",
+        "run": 1,
+        "first": "Invalid simulator recommendation: unknown passage or business",
+        "final": "ok"
+      },
+      {
+        "prompt": "replication.group_dinner.3",
+        "run": 1,
+        "first": "Invalid simulator recommendation: unknown passage or business",
+        "final": "ok"
+      },
+      {
+        "prompt": "replication.quick_lunch.4",
+        "run": 1,
+        "first": "Invalid simulator recommendation: expected a supported business, frozen source and verbatim excerpt",
+        "final": "ok"
+      },
+      {
+        "prompt": "replication.drinks.3",
+        "run": 1,
+        "first": "Invalid simulator recommendation: unknown passage or business",
+        "final": "ok"
+      }
+    ],
+    "final_failures": [],
+    "citation_count": 117,
+    "shared_text_redactions": 9,
+    "published_scoring_changes": 0,
+    "distinct_source_orders_by_prompt": {
+      "1": 1,
+      "2": 2,
+      "3": 22
+    }
+  },
+  "preflight_schema_rejections": {
+    "google": 150,
+    "organic": 50
+  },
+  "limitations": [
+    "The initial optional engine field was rejected by client argument validation before search execution. Removing it selected the String tool’s default Google surface and preserved every frozen query setting.",
+    "Each Google repeat was sent as an individual aiMode:true call with the exact same request parameters. String exposes no cache-bypass control or reliable upstream cache-hit metadata for this path. Identical hashes are compatible with cached or repeated answers; distinct hashes do not establish statistical independence.",
+    "The three simulator runs reuse the same frozen per-query evidence and vary seeded source order. Contexts with identical order hashes can still be distinct Haiku requests.",
+    "The generator had access only to independently collected ordinary Google snippets, local cards and optional top-three publisher excerpts. The captured AI Mode answers were kept in separate reference files. No owner page was forced into any context.",
+    "Requests were capped at four Google AI Mode, three organic search/fetch and three concurrent Haiku generations. The initial ordinary-search connection timeout closed the shared client. Each failed capture got one retry with a fresh connection. Successful generation cache entries were eligible for reuse on error retries. Failed publisher fetches fell back to their available ordinary search snippets. No alternate model or reference engine was used.",
+    "Place-card lists in the Google reference were neither included in answer text nor scored. Local cards fed the simulator as evidence. The shared matcher scores explicit venue names in resulting visible text, including the simulator’s displayed evidence quotes.",
+    "Public copies remove inline URL destinations and likely contact details. Cited links omit query parameters, credentials, fragments, unresolved String redirects, and unusable redirect destinations. Stored raw provider payloads and third-party snapshots remain in the ignored local cache."
+  ]
+}
