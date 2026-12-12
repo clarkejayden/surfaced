@@ -6,6 +6,8 @@ The Ninety Labs
 
 The product is a sandbox for AI visibility and accuracy aimed at local business owners: audit, diagnose, simulate fixes, present them, then monitor. The simulator is the technical core, and live onboarding of a business we've never seen is the target wow moment.
 
+**Code:** [clarkejayden/surfaced](https://github.com/clarkejayden/surfaced) (private GitHub repo). `docs/planning.md` there is a dated snapshot; this doc stays the source of truth.
+
 ## Decisions so far
 
 Seventeen design and scope questions are settled as of 2026-12-12; the hand-run baseline now only sets the calibration figure and which fixes the demo leads with.
@@ -46,7 +48,7 @@ The pitch in one line: a feedback loop for AI visibility that doesn't exist toda
 
 - **The product:** the simulator as a sandbox the owner uses, not just a back-end check. They get proposed fixes and can also test their own changes.
 - **The technical depth:** why the simulator can be trusted. Calibration against real engines, held-out prompts, shuffled source order, repeated runs and reported spread.
-- **The plumbing:** String scraping, SerpApi and the parsers. One sentence in the pitch, more for the String track.
+- **The plumbing:** String (scraping, search and Google AI Mode) and the parsers. One sentence in the pitch, more for the String track.
 
 **Live onboarding as the wow.** Onboard a business the tool has never seen, on stage, to show the pipeline is plug and play. The before-and-after score becomes the payoff at the end of that run. What it needs:
 
@@ -127,7 +129,7 @@ Three people across four workstreams, built around live onboarding; Kian works a
 
 | Workstream | Owner | Owns | Done when |
 | --- | --- | --- | --- |
-| 1. Pipeline and audit | Kian (working async) | Prompt grid, engine calls (SerpApi, OpenAI), String scraping and paragraph tracing, parser and name matching, shared scoring script, fast mode | Any unseen nearby business runs end to end in about 3 minutes; success rate measured on 10 to 15 rehearsal businesses |
+| 1. Pipeline and audit | Kian (working async) | Engine calls (Google AI Mode through String; ChatGPT through String or OpenAI web search), String scraping and paragraph tracing, parser and name matching, fast mode. The prompt grid and shared scoring script are already drafted in the repo; change them only by team agreement | Any unseen nearby business runs end to end in about 3 minutes; success rate measured on 10 to 15 rehearsal businesses |
 | 2a. Simulator engine | Kuljot | Snapshots (String search and fetch, stealth browser for Yelp and Google Business Profile), frozen and editable; answer generation with shuffled source order and the median over runs; calibration against the real audit | Calibration figure recorded |
 | 2b. Fixes and accuracy | Jayden | 3 to 5 rewrite strategies, fact-checking rewrites against the fact sheet, held-out lift, diagnosis experiments (e.g. remove a competitor's FAQ), the fact sheet and the 8 accuracy questions | Before-and-after lift on held-out prompts for the partner business |
 | 3. Owner sandbox, accuracy and pitch | Kian: UI/UX. Pitch and backup video: everyone | Dashboard (score, metrics, sentence, competitors, fixes), "test your own change" input, fact sheet confirm screen, pitch and backup video | The dashboard tells the full story for one business from cached data, and the live run streams into it |
