@@ -266,110 +266,141 @@ async function runLive(business: string, website?: string, sample = false) {
 }
 
 // ---------------------------------------------------------------------------
-// Results. Design rules for this page:
-//  1. One question per section, answered in its heading as a plain sentence.
-//  2. A number is always shown next to what it's compared with, never alone.
-//  3. One next step, always visible; everything else supports it.
-//  4. Left-aligned, one column of reading, a consistent 8px spacing grid.
-//  5. No navigation chrome: the page is short enough to scroll.
+// Results. Midday-like clarity, Seora identity (lavender next step, violet "you"): a white canvas with a thin icon rail, one search
+// bar, a greeting with the one sentence that matters, a few quick actions, a
+// grid of calm square tiles, then plain tables with hairline rows. Detail
+// opens in a sheet from the right. One accent colour, used only for "you".
+
+const RAIL: Array<[string, string, string]> = [
+  ["top", "pie", "Overview"],
+  ["answers", "chat", "What AI says"],
+  ["rank", "rank", "Who gets picked"],
+  ["facts", "check", "Your facts"],
+  ["fixes", "spark", "Fixes"],
+];
+
+function greeting(): string {
+  const h = new Date().getHours();
+  return h < 12 ? "Good morning" : h < 18 ? "Good afternoon" : "Good evening";
+}
 
 function renderDashboard(d: DashboardData) {
-  document.body.className = "";
+  document.body.className = "app";
   const v = d.visibility;
-  const ver = verdict(v.mention.rate);
   const me = d.business.name;
   const top = d.ladder.find((l) => !l.is_target);
-  const others = d.ladder.filter((l) => !l.is_target);
-  const avg = others.length ? Math.round(others.reduce((s, l) => s + l.count, 0) / others.length) : 0;
-  const fixes = (d.fixes ?? []).filter((f) => !f.what_if);
-  const best = d.fixes?.find((f) => f.id === d.simulation?.fix_id) ?? fixes[0];
+  const myPos = d.ladder.findIndex((l) => l.is_target) + 1;
+  const fixes = d.fixes ?? [];
+  const best = fixes.find((f) => f.id === d.simulation?.fix_id) ?? fixes.find((f) => !f.what_if);
   const wrong = d.accuracy?.items.filter((i) => i.label !== "correct") ?? [];
+  const when = d.source === "sample" ? "Sample report" : new Date(d.generated_at).toLocaleDateString(undefined, { weekday: "long", month: "long", day: "numeric" });
+  const sim = best && d.simulation?.fix_id === best.id ? d.simulation : undefined;
+
+  const tile = (href: string, label: string, value: string, sub: string, cls = "") =>
+    `<a class="tile ${cls}" href="#${href}"><span class="t-l">${label}</span><span class="t-v">${value}</span><span class="t-s">${sub}</span></a>`;
 
   app.innerHTML = `
-  ${navPill({ cta: { id: "again", label: "New check" } })}
+  <aside class="rail">
+    <a class="rail-logo" href="#top" title="Seora"><span class="mark"><i></i></span></a>
+    <nav>${RAIL.map(([id, ic, label]) => `<a href="#${id}" data-rail="${id}" title="${label}" aria-label="${label}">${icon(ic, "ic sm")}</a>`).join("")}</nav>
+    <button class="rail-new" id="again" title="New check" aria-label="New check">${icon("arrow", "ic sm")}</button>
+  </aside>
 
-  <main class="page">
-    <section class="summary">
-      <div class="sum-main">
-        <p class="kicker">${esc(cap(d.area))} · ${d.source === "sample" ? "sample report" : new Date(d.generated_at).toLocaleDateString(undefined, { month: "long", day: "numeric" })}</p>
-        <h1 class="sum-h">AI recommends you in <span class="num">${v.mention.count} of ${v.mention.of}</span> searches.${top ? ` <span class="muted">${esc(top.name)} gets ${top.count}.</span>` : ""}</h1>
-        <p class="sum-sub">${ver.line}</p>
-        ${best ? nextStep(d, best) : ""}
+  <div class="canvas">
+    <header class="topbar">
+      <label class="find">${icon("spark", "ic xs")}<input id="find" placeholder="Find a question, a place or a source…" autocomplete="off" /><kbd>⌘K</kbd></label>
+      <div class="top-r">
+        ${d.source === "sample" ? `<span class="badge">Sample data</span>` : ""}
+        <span class="who" title="${esc(me)}">${esc(initials(me))}</span>
       </div>
-      <aside class="sum-side">
-        <p class="side-h">Named in ${v.mention.of} AI answers</p>
-        <div class="cmp" data-bars>
-          ${cmpRow(top?.name ?? "Top nearby", top?.count ?? 0, v.mention.of, "lead")}
-          ${cmpRow("You", v.mention.count, v.mention.of, "me")}
-          ${cmpRow("Average nearby", avg, v.mention.of, "")}
-        </div>
-        <dl class="facts-mini">
-          ${v.engines
-            .map((e) => {
-              const c = v.by_engine[e];
-              return c ? `<div><dt>${ENGINE[e]}</dt><dd><span class="num">${c.count}</span> of ${c.of}</dd></div>` : "";
-            })
-            .join("")}
-          <div><dt>Linked your website</dt><dd><span class="num">${v.citation.count}</span> of ${v.citation.of}</dd></div>
-          ${d.accuracy ? `<div><dt>Facts AI gets right</dt><dd><span class="num">${d.accuracy.correct}</span> of ${d.accuracy.measured}${wrong.length ? ` <a href="#facts">Review</a>` : ""}</dd></div>` : ""}
-        </dl>
-        <button class="text-link small" id="how">How we count</button>
-        <p class="how-box" id="how-box" hidden>We asked ${v.engines.map((e) => ENGINE[e]).join(" and ")} ${v.prompts} questions guests ask${v.runs_per_prompt > 1 ? `, ${v.runs_per_prompt} times each` : ""}, and counted the answers that name you.${v.rows.error ? ` ${v.rows.error} answers failed and aren't counted.` : ""} Accuracy is scored separately.</p>
-      </aside>
-    </section>
-    ${d.source === "sample" ? `<p class="sample-note">${icon("alert", "ic xs")} Sample report: a made-up restaurant and made-up answers, run through the real scoring.</p>` : ""}
+    </header>
 
-    <section class="sec">
-      <header class="sec-h">
-        <h2>${top ? `${esc(top.name)} is recommended most nearby` : "Who AI recommends nearby"}</h2>
-        <p>How often each place is named, and which kinds of questions you're missing.</p>
-      </header>
-      <div class="two" data-stagger=".panel, .wrongs, .info-card">
-        <div class="panel" data-bars>${ladderRows(d)}</div>
-        <div class="panel">
-          <p class="panel-h">By what guests ask</p>
-          ${d.by_intent
+    <main class="home" id="top">
+      <section class="hello">
+        <h1>${greeting()}</h1>
+        <p class="hello-s">AI recommended <b>${esc(me)}</b> in <b class="num">${v.mention.count} of ${v.mention.of}</b> searches${top ? `. ${esc(top.name)} was recommended in <b class="num">${top.count}</b>` : ""}.</p>
+        <p class="hello-m">${esc(cap(d.area))} · ${when}</p>
+
+        <div class="actions">
+          <a class="act" href="#answers">${icon("chat", "ic xs")} Read the answers</a>
+          <a class="act" href="#rank">${icon("rank", "ic xs")} Compare with ${top ? esc(top.name) : "rivals"}</a>
+          ${wrong.length ? `<a class="act" href="#facts">${icon("alert", "ic xs")} Fix ${wrong.length} wrong fact${wrong.length > 1 ? "s" : ""}</a>` : ""}
+          ${best ? `<a class="act" href="#fixes">${icon("spark", "ic xs")} Test a change</a>` : ""}
+        </div>
+      </section>
+
+      <section class="tiles" data-stagger=".tile">
+        ${tile("answers", "Recommended", `<span class="num">${v.mention.count}</span>`, `of ${v.mention.of} AI answers`, "me")}
+        ${tile("rank", "Most recommended nearby", top ? esc(top.name) : "–", top ? `in ${top.count} of ${top.of} answers` : "")}
+        ${tile("rank", "Your place nearby", myPos ? `<span class="num">#${myPos}</span>` : "–", `of ${d.ladder.length} places named`)}
+        ${tile("answers", "By AI engine", v.engines.map((e) => `<span class="num">${v.by_engine[e]?.count ?? 0}</span>`).join('<span class="t-sep">/</span>'), v.engines.map((e) => `${ENGINE[e]} ${v.by_engine[e]?.count ?? 0} of ${v.by_engine[e]?.of ?? 0}`).join(" · "))}
+        ${tile("answers", "Linked your website", `<span class="num">${v.citation.count}</span>`, `of ${v.citation.of} answers`)}
+        ${d.accuracy ? tile("facts", "Facts AI gets right", `<span class="num">${d.accuracy.correct}</span>`, `of ${d.accuracy.measured}${wrong.length ? ` · ${wrong.length} to fix` : ""}`, wrong.length ? "warn" : "") : ""}
+      </section>
+
+      ${best ? `<a class="next" href="#fixes" data-goto-fix="${esc(best.id)}">
+        <span class="next-k">Next step</span>
+        <span class="next-t">${esc(best.title)}</span>
+        <span class="next-s">${sim ? `Predicted <b class="num">${sim.before.count} → ${sim.after.count}</b> of ${sim.after.of}` : best.lift_points !== undefined ? `Predicted <b class="num">${signed(best.lift_points)} pts</b>` : esc(best.where)}</span>
+        ${icon("arrow", "ic xs")}
+      </a>` : ""}
+
+      <section class="block" id="answers">
+        <header class="block-h">
+          <div><h2>What AI says</h2><p>Every answer we collected, word for word. Click one to read it in full.</p></div>
+          <div class="seg" role="tablist">
+            <button class="on" data-f="all">All</button>
+            <button data-f="you">Named you</button>
+            <button data-f="not">Didn't</button>
+          </div>
+        </header>
+        <div class="table" role="table">
+          <div class="tr th" role="row"><span>Question</span><span>Engine</span><span>You</span><span>Also recommended</span></div>
+          <div id="rows"></div>
+        </div>
+        <p class="t-foot" id="rows-foot"></p>
+      </section>
+
+      <section class="block two" id="rank">
+        <div>
+          <header class="block-h"><div><h2>Who gets picked</h2><p>How often each place is named across all answers.</p></div></header>
+          <div class="list" data-bars>${ladderRows(d)}</div>
+        </div>
+        <div>
+          <header class="block-h"><div><h2>By what guests ask</h2><p>Where you show up, and where you don't.</p></div></header>
+          <div class="list">${d.by_intent
             .map(
-              (i) => `<div class="intent-row ${i.count === 0 ? "zero" : ""}"><span>${esc(cap(i.label))}</span><span class="dots">${Array.from({ length: i.of }, (_, k) => `<i class="${k < i.count ? "on" : ""}"></i>`).join("")}</span><span class="num">${i.count}/${i.of}</span></div>`,
+              (i) => `<div class="li intent ${i.count === 0 ? "zero" : ""}"><span>${esc(cap(i.label))}</span><span class="dots">${Array.from({ length: i.of }, (_, k) => `<i class="${k < i.count ? "on" : ""}"></i>`).join("")}</span><span class="num">${i.count} of ${i.of}</span></div>`,
             )
-            .join("")}
+            .join("")}</div>
         </div>
-      </div>
-    </section>
+      </section>
 
-    ${d.insights.length ? `<section class="sec">
-      <header class="sec-h"><h2>Why others get picked</h2><p>What we found in the answers, and the pages AI read to write them.</p></header>
-      <div class="reasons" data-stagger=".reason">${d.insights.map(reasonRow).join("")}</div>
-    </section>` : ""}
+      ${d.insights.length ? `<section class="block">
+        <header class="block-h"><div><h2>Why others get picked</h2><p>What we found in the answers and the pages AI read to write them.</p></div></header>
+        <div class="list">${d.insights.map(reasonRow).join("")}</div>
+      </section>` : ""}
 
-    <section class="sec" id="answers">
-      <header class="sec-h row">
-        <div><h2>What AI actually says</h2><p>Real answers, word for word.</p></div>
-        <div class="seg" role="tablist">
-          <button class="on" data-f="all">All</button>
-          <button data-f="you">Named you</button>
-          <button data-f="not">Didn't</button>
-        </div>
-      </header>
-      <div class="quotes" id="reviews"></div>
-      <button class="outline-btn" id="more-answers" hidden>Show all answers</button>
-    </section>
+      ${d.facts || d.accuracy ? factsSection(d) : ""}
+      ${fixes.length ? fixSection(d) : ""}
 
-    ${d.facts || d.accuracy ? factsSection(d) : ""}
-    ${fixes.length || d.fixes?.length ? fixSection(d) : ""}
-
-    <footer class="foot">${d.source === "sample" ? "Sample data, made up for illustration." : `Checked ${new Date(d.generated_at).toLocaleString()}.`} Predicted numbers come from our simulator, which reads the same pages AI cites.</footer>
-  </main>
+      <footer class="foot">
+        <span>${d.source === "sample" ? "Sample data: a made-up restaurant, run through the real scoring." : `Checked ${new Date(d.generated_at).toLocaleString()}.`}</span>
+        <button class="link" id="how">How we count</button>
+      </footer>
+      <p class="how-box" id="how-box" hidden>We asked ${v.engines.map((e) => ENGINE[e]).join(" and ")} ${v.prompts} questions guests ask${v.runs_per_prompt > 1 ? `, ${v.runs_per_prompt} times each` : ""}, and counted the answers that name you.${v.rows.error ? ` ${v.rows.error} answers failed and aren't counted.` : ""} Facts are scored separately. Numbers marked predicted come from our simulator, which reads the same pages AI cites.</p>
+    </main>
+  </div>
   <div class="sheet" id="sheet" hidden><div class="sheet-card" role="dialog" aria-modal="true"><button class="sheet-x" id="sheet-x" aria-label="Close">×</button><div id="sheet-body"></div></div></div>`;
 
   wireAnswers(d);
   wireFixes(d);
   wireFacts();
-  wordsIn(document.querySelector(".sum-h"));
-  growBars(".cmp-bar i, .br-bar i");
-  reveal(".sum-side, .next, .sec-h, .two, .reasons, .quotes, .fix-wrap");
-  tactile(".round-btn, .dark-btn, .sm-btn, .outline-btn, .seg button, .fix-opt, .pill-btn");
-  magnetic(".next .dark-btn, #again");
+  wireRail();
+  growBars(".br-bar i");
+  reveal(".hello, .tiles, .next, .block");
+  tactile(".act, .tile, .seg button, .fix-opt, .sm-btn, .rail a, .rail-new, .next");
+
   document.getElementById("how")!.addEventListener("click", () => {
     const b = document.getElementById("how-box")!;
     b.hidden = !b.hidden;
@@ -381,27 +412,29 @@ function renderDashboard(d: DashboardData) {
   document.querySelectorAll<HTMLElement>("[data-goto-fix]").forEach((b) =>
     b.addEventListener("click", () => {
       document.querySelector<HTMLButtonElement>(`.fix-opt[data-fix="${b.dataset.gotoFix}"]`)?.click();
-      document.getElementById("fixes")?.scrollIntoView({ behavior: "smooth" });
     }),
   );
   window.scrollTo({ top: 0 });
 }
 
-function nextStep(d: DashboardData, f: FixView): string {
-  const s = d.simulation?.fix_id === f.id ? d.simulation : undefined;
-  return `<div class="next">
-    <span class="next-ic">${icon(fixIcon(f))}</span>
-    <div class="next-body">
-      <p class="next-k">Your best next step</p>
-      <p class="next-t">${esc(f.title)}</p>
-      <p class="next-s">${s ? `Predicted to take you from ${s.before.count} to ${s.after.count} of ${s.after.of} test questions.` : f.lift_points !== undefined ? `Predicted ${signed(f.lift_points)} points.` : esc(f.where)}</p>
-    </div>
-    <button class="dark-btn" data-goto-fix="${esc(f.id)}">See the change</button>
-  </div>`;
-}
-
-function cmpRow(name: string, count: number, of: number, cls: string): string {
-  return `<div class="cmp-row ${cls}"><span class="cmp-n">${esc(name)}</span><span class="cmp-bar"><i style="width:${Math.max(1.5, of ? (count / of) * 100 : 0)}%"></i></span><span class="num">${count}</span></div>`;
+/** Highlights the rail icon for the section in view. */
+function wireRail() {
+  const links = new Map([...document.querySelectorAll<HTMLElement>("[data-rail]")].map((a) => [a.dataset.rail!, a]));
+  const io = new IntersectionObserver(
+    (entries) => {
+      for (const e of entries) {
+        if (!e.isIntersecting) continue;
+        links.forEach((a) => a.classList.remove("on"));
+        links.get(e.target.id)?.classList.add("on");
+      }
+    },
+    { rootMargin: "-40% 0px -55% 0px" },
+  );
+  links.forEach((_, id) => {
+    const el = document.getElementById(id);
+    if (el) io.observe(el);
+  });
+  links.get("top")?.classList.add("on");
 }
 
 function ladderRows(d: DashboardData): string {
@@ -410,60 +443,68 @@ function ladderRows(d: DashboardData): string {
   const meRow = d.ladder.find((l) => l.is_target);
   const rows = shown.map((l, i) => ({ l, pos: i + 1 }));
   if (meRow && !shown.includes(meRow)) rows.push({ l: meRow, pos: d.ladder.indexOf(meRow) + 1 });
-  return `<p class="panel-h">Places named most</p>${rows
+  return rows
     .map(
-      ({ l, pos }) => `<div class="bench-row ${l.is_target ? "me" : ""}">
-      <span class="br-name"><span class="br-pos">${pos}</span>${esc(l.name)}${l.is_target ? ' <span class="you-tag">You</span>' : ""}</span>
+      ({ l, pos }) => `<div class="li bench ${l.is_target ? "me" : ""}">
+      <span class="br-pos num">${pos}</span>
+      <span class="br-name">${esc(l.name)}${l.is_target ? ' <span class="you-tag">You</span>' : ""}</span>
       <span class="br-bar"><i style="width:${Math.max(1.5, (l.count / max) * 100)}%"></i></span>
       <span class="num">${l.count}</span>
     </div>`,
     )
-    .join("")}`;
+    .join("");
 }
 
 function reasonRow(i: Insight): string {
   const ev = i.evidence?.[0];
-  return `<article class="reason">
-    <span class="reason-ic">${icon(INSIGHT_ICON[i.kind])}</span>
+  return `<div class="li reason">
+    <span class="r-ic">${icon(INSIGHT_ICON[i.kind], "ic sm")}</span>
     <div>
-      <h3>${esc(i.title)}</h3>
-      <p>${esc(i.why)}</p>
-      ${ev ? `<p class="reason-ev">${ev.quote ? `“${esc(ev.quote.length > 120 ? `${ev.quote.slice(0, 117)}…` : ev.quote)}” ` : ""}<a href="${esc(ev.url)}" target="_blank" rel="noopener">${esc(ev.title ?? host(ev.url))}</a></p>` : ""}
+      <p class="r-t">${esc(i.title)}</p>
+      <p class="r-w">${esc(i.why)}</p>
+      ${ev ? `<p class="r-ev">${ev.quote ? `“${esc(ev.quote.length > 120 ? `${ev.quote.slice(0, 117)}…` : ev.quote)}” · ` : ""}<a href="${esc(ev.url)}" target="_blank" rel="noopener">${esc(ev.title ?? host(ev.url))}</a></p>` : ""}
     </div>
-  </article>`;
+  </div>`;
 }
 
-// What AI says: quotes in two columns; "Show more" opens a sheet.
+// What AI says: a table of answers, filterable and searchable; a row opens the
+// full answer in the sheet.
 function wireAnswers(d: DashboardData) {
   const me = d.business.name;
   const others = d.ladder.filter((l) => !l.is_target).map((l) => l.name);
-  const box = document.getElementById("reviews")!;
-  const more = document.getElementById("more-answers")!;
+  const box = document.getElementById("rows")!;
+  const foot = document.getElementById("rows-foot")!;
+  const find = document.getElementById("find") as HTMLInputElement;
   let filter: "all" | "you" | "not" = "all";
   let all = false;
 
-  const highlight = (s: string) => {
-    let out = esc(s);
-    for (const n of others.slice(0, 20)) out = out.split(esc(n)).join(`<mark class="them">${esc(n)}</mark>`);
-    return out.split(esc(me)).join(`<mark class="you">${esc(me)}</mark>`);
-  };
-  const quote = (a: AnswerView) => {
+  const row = (a: AnswerView) => {
     const i = d.answers.indexOf(a);
-    const plain = a.text.replace(/[#*_>`]/g, "").replace(/\[([^\]]+)\]\([^)]*\)/g, "$1").replace(/\s+/g, " ").trim();
-    const excerpt = excerptAround(plain, a.named_target ? me : (a.named[0] ?? ""), 200);
-    return `<article class="quote">
-      <p class="q-meta"><span class="eng-dot ${a.engine}"></span>${ENGINE[a.engine]} · ${a.named_target ? `<span class="ok">named you</span>` : "didn't name you"}</p>
-      <p class="q-ask">“${esc(a.prompt)}”</p>
-      <p class="q-text">${highlight(excerpt)}</p>
-      <button class="text-link small" data-ans="${i}">Read the full answer</button>
-    </article>`;
+    const also = a.named.filter((n) => n !== me);
+    return `<button class="tr" role="row" data-ans="${i}">
+      <span class="q">${esc(a.prompt)}</span>
+      <span class="eng"><span class="eng-dot ${a.engine}"></span>${ENGINE[a.engine]}</span>
+      <span>${a.named_target ? `<span class="pill yes">Named</span>` : `<span class="pill no">Not named</span>`}</span>
+      <span class="also">${also.length ? `${esc(also.slice(0, 2).join(", "))}${also.length > 2 ? ` <span class="muted">+${also.length - 2}</span>` : ""}` : `<span class="muted">–</span>`}</span>
+    </button>`;
   };
   const draw = () => {
-    const list = d.answers.filter((a) => (filter === "all" ? true : filter === "you" ? a.named_target : !a.named_target));
-    const shown = all ? list : list.slice(0, 4);
-    box.innerHTML = shown.map(quote).join("") || `<p class="muted">No answers here.</p>`;
-    more.hidden = list.length <= 4 || all;
-    more.textContent = `Show all ${list.length}`;
+    const q = find.value.trim().toLowerCase();
+    const list = d.answers.filter(
+      (a) =>
+        (filter === "all" ? true : filter === "you" ? a.named_target : !a.named_target) &&
+        (!q || `${a.prompt} ${a.named.join(" ")} ${a.citations.map((c) => c.url).join(" ")}`.toLowerCase().includes(q)),
+    );
+    const shown = all || q ? list : list.slice(0, 8);
+    box.innerHTML = shown.map(row).join("") || `<p class="empty">No answers match.</p>`;
+    foot.innerHTML =
+      list.length > shown.length
+        ? `Showing ${shown.length} of ${list.length} · <button class="link" id="more-rows">Show all</button>`
+        : `${list.length} answer${list.length === 1 ? "" : "s"}`;
+    document.getElementById("more-rows")?.addEventListener("click", () => {
+      all = true;
+      draw();
+    });
     box.querySelectorAll<HTMLButtonElement>("[data-ans]").forEach((b) =>
       b.addEventListener("click", () => openAnswer(d.answers[Number(b.dataset.ans)]!, me, others)),
     );
@@ -477,31 +518,27 @@ function wireAnswers(d: DashboardData) {
       draw();
     }),
   );
-  more.addEventListener("click", () => {
-    all = true;
+  find.addEventListener("input", () => {
     draw();
+    if (find.value.trim()) document.getElementById("answers")!.scrollIntoView({ behavior: "smooth", block: "start" });
+  });
+  document.addEventListener("keydown", (e) => {
+    if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === "k") {
+      e.preventDefault();
+      find.focus();
+    }
   });
   draw();
 }
 
-function excerptAround(text: string, name: string, len = 230): string {
-  if (text.length <= len) return text;
-  const at = name ? text.indexOf(name) : -1;
-  if (at < 0) return `${text.slice(0, len).replace(/\s\S*$/, "")}…`;
-  const start = Math.max(0, at - 60);
-  let s = text.slice(start, start + len).replace(/\s\S*$/, "");
-  if (start > 0) s = `…${s.replace(/^\S*\s/, "")}`;
-  return `${s}…`;
-}
-
 function openAnswer(a: AnswerView, me: string, others: string[]) {
   document.getElementById("sheet-body")!.innerHTML = `
-    <p class="kicker">${ENGINE[a.engine]}</p>
-    <h3 class="sheet-h">“${esc(a.prompt)}”</h3>
+    <p class="s-k"><span class="eng-dot ${a.engine}"></span>${ENGINE[a.engine]} · ${a.named_target ? `<span class="pill yes">Named you</span>` : `<span class="pill no">Didn't name you</span>`}</p>
+    <h3 class="sheet-h">${esc(a.prompt)}</h3>
     <div class="md">${renderMarkdown(a.text, { you: [me], others })}</div>
-    ${a.citations.length ? `<p class="kicker">Sources it used</p><div class="src-chips">${a.citations
+    ${a.citations.length ? `<p class="s-k">Sources it used</p><div class="src-list">${a.citations
       .slice(0, 10)
-      .map((c) => `<a class="src" href="${esc(c.url)}" target="_blank" rel="noopener" title="${esc(c.snippet ?? c.title ?? "")}"><span class="fav">${esc(host(c.url).charAt(0).toUpperCase())}</span>${esc(host(c.url))}</a>`)
+      .map((c) => `<a class="src" href="${esc(c.url)}" target="_blank" rel="noopener" title="${esc(c.snippet ?? c.title ?? "")}"><span class="fav">${esc(host(c.url).charAt(0).toUpperCase())}</span><span>${esc(c.title ?? host(c.url))}<small>${esc(host(c.url))}</small></span></a>`)
       .join("")}</div>` : ""}`;
   openSheet();
 }
@@ -527,28 +564,25 @@ function openSheet() {
 function factsSection(d: DashboardData): string {
   const a = d.accuracy;
   const wrong = a?.items.filter((i) => i.label !== "correct") ?? [];
-  return `<section id="facts" class="sec">
-    <header class="sec-h"><h2>${a ? `AI gets ${a.correct} of ${a.measured} facts right about you` : "Your details"}</h2><p>Confirm what's true and we'll check AI against it. This is scored separately from how often you're recommended.</p></header>
-    <div class="two" data-stagger=".panel, .wrongs, .info-card">
-      <div class="wrongs" data-stagger=".wrong">${wrong
+  return `<section id="facts" class="block">
+    <header class="block-h"><div><h2>Your facts</h2><p>${a ? `AI gets ${a.correct} of ${a.measured} right. ` : ""}Confirm what's true and we'll check AI against it. Scored separately from being recommended.</p></div></header>
+    ${wrong.length ? `<div class="table facts-t">
+      <div class="tr th"><span>Issue</span><span>AI says</span><span>Actually</span><span>Seen on</span></div>
+      ${wrong
         .map(
-          (w) => `<article class="wrong">
-        <span class="w-tag ${w.label}">${esc(w.label_text)}</span>
-        <p>AI says <b>${w.said ? esc(w.said) : "it isn't sure"}</b>. It's actually <b>${esc(w.truth)}</b>.</p>
-        ${w.evidence ? `<p class="w-ev">From ${esc(host(w.evidence.url))}: “${esc(w.evidence.paragraph.length > 120 ? `${w.evidence.paragraph.slice(0, 117)}…` : w.evidence.paragraph)}”</p>` : ""}
-      </article>`,
+          (w) => `<div class="tr static"><span><span class="pill ${w.label === "missing_or_hedged" ? "no" : "bad"}">${esc(w.label_text)}</span></span><span>${w.said ? esc(w.said) : `<span class="muted">Not sure</span>`}</span><span><b>${esc(w.truth)}</b></span><span class="muted">${w.evidence ? `<a href="${esc(w.evidence.url)}" target="_blank" rel="noopener" title="${esc(w.evidence.paragraph)}">${esc(host(w.evidence.url))}</a>` : "–"}</span></div>`,
         )
-        .join("") || `<p class="muted">Nothing wrong found.</p>`}</div>
-      ${d.facts ? `<div class="info-card">${d.facts
-        .map(
-          (f) => `<div class="fact ${f.disagree ? "warn" : ""}">
-        <div class="f-main"><span class="f-k">${esc(f.label)}</span><span class="f-v">${esc(f.value)}</span>
-        ${f.disagree ? `<span class="f-dis">${icon("alert", "ic xs")} Sources disagree: ${f.sources.map((s) => `${esc(s.source)} ${esc(s.value)}`).join(" · ")}</span>` : ""}</div>
-        <div class="f-act">${f.disagree ? `<button class="sm-btn dark" data-confirm>Confirm</button>` : `<button class="sm-btn" data-confirm>Looks right</button>`}</div>
+        .join("")}
+    </div>` : ""}
+    ${d.facts ? `<div class="list facts-list">${d.facts
+      .map(
+        (f) => `<div class="li fact ${f.disagree ? "warn" : ""}">
+        <span class="f-k">${esc(f.label)}</span>
+        <span class="f-v">${esc(f.value)}${f.disagree ? `<small>Sources disagree: ${f.sources.map((s) => `${esc(s.source)} ${esc(s.value)}`).join(" · ")}</small>` : ""}</span>
+        <span class="f-act">${f.disagree ? `<button class="sm-btn dark" data-confirm>Confirm</button>` : `<button class="sm-btn" data-confirm>Looks right</button>`}</span>
       </div>`,
-        )
-        .join("")}</div>` : ""}
-    </div>
+      )
+      .join("")}</div>` : ""}
   </section>`;
 }
 
@@ -557,8 +591,8 @@ function factsSection(d: DashboardData): string {
 function fixSection(d: DashboardData): string {
   const list = d.fixes ?? [];
   const base = d.visibility.mention;
-  return `<section id="fixes" class="sec">
-    <header class="sec-h"><h2>Fixes, tested before you publish</h2><p>Pick one to see what it would change. Each was run through our simulator on questions it wasn't tuned on.</p></header>
+  return `<section id="fixes" class="block">
+    <header class="block-h"><div><h2>Fixes</h2><p>Pick one to see what it would change. Each was tested in our simulator on questions it wasn't tuned on, so the numbers are predictions.</p></div></header>
     <div class="fix-wrap">
       <div class="fix-list" role="radiogroup">
         ${list

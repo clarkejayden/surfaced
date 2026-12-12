@@ -44,7 +44,7 @@ export function renderMarkdown(md: string, highlight: { you: string[]; others: s
   let html = out.join("");
   const mark = (names: string[], cls: string) => {
     for (const n of names.filter((x) => x.length > 2).sort((a, b) => b.length - a.length)) {
-      const re = new RegExp(`(?<![\\w>])(${esc(n).replace(/[.*+?^${}()|[\]\\]/g, "\\$&")})(?![\\w<])`, "gi");
+      const re = new RegExp(`(?<![\\w])(${esc(n).replace(/[.*+?^${}()|[\]\\]/g, "\\$&")})(?![\\w])`, "gi");
       html = html.replace(re, `<mark class="${cls}">$1</mark>`);
     }
   };
