@@ -8,7 +8,10 @@
   "scripts": {
     "typecheck": "tsc --noEmit",
     "test": "node --import tsx --test \"src/**/*.test.ts\"",
-    "prompts": "python3 prompts/build_prompts.py"
+    "prompts": "python3 prompts/build_prompts.py",
+    "eval:questions": "tsx src/eval/accuracy-eval.ts questions",
+    "eval:accuracy": "tsx src/eval/accuracy-eval.ts score",
+    "eval:rewrites": "tsx src/eval/rewrite-eval.ts"
   },
   "dependencies": {
     "@anthropic-ai/sdk": "^1.20.0",
