@@ -134,27 +134,65 @@ export async function startPlan(businessId: string): Promise<{ run_id: string }>
   return body;
 }
 
-export interface AppliedFix {
-  fix_id: string;
-  title: string;
-  text: string;
-  applied_at: string;
+/** A site with the Surfaced snippet (src/sites/sites.ts), as the dashboard sees it. */
+export interface SiteInfo {
+  site_key: string;
+  business_id: string;
+  installed_on?: string;
+  last_seen?: string;
+  published: Array<{ id: string; title: string; text: string; published_at: string }>;
+  snippet_src: string;
 }
 
-/** Whether we host this business's site (so Apply can publish), and what's live on it. */
-export async function getApplied(businessId: string): Promise<{ can_publish: boolean; applied: AppliedFix[]; page: string }> {
-  const r = await fetch(`/api/apply/${encodeURIComponent(businessId)}`);
-  if (!r.ok) return { can_publish: false, applied: [], page: "" };
-  return r.json();
+/** Our demo restaurant's site: open, and already installed on /demo/harbor_test_kitchen. */
+export const DEMO_SITE = { business_id: "harbor_test_kitchen", site_key: "demo-harbor-test-kitchen", page: "/demo/harbor_test_kitchen" };
+
+/** The owner's install for this business in this browser: the public site key and the secret owner token. */
+export function savedSite(businessId: string): { site_key: string; owner_token?: string } | null {
+  if (businessId === DEMO_SITE.business_id) return { site_key: DEMO_SITE.site_key };
+  try {
+    return JSON.parse(localStorage.getItem(`surfaced:site:${businessId}`) ?? "null");
+  } catch {
+    return null;
+  }
 }
 
-/** Publish one fix to a site we host. The owner must have confirmed its facts. */
-export async function publishFix(businessId: string, fix: { fix_id: string; title: string; text: string; confirmed: boolean }): Promise<{ ok: true; page: string } | { ok: false; error: string }> {
-  const r = await fetch(`/api/apply/${encodeURIComponent(businessId)}`, { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify(fix) });
+export async function installSite(businessId: string, businessName: string): Promise<SiteInfo> {
+  const r = await fetch("/api/sites", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ business_id: businessId, business_name: businessName }) });
+  const body = await r.json();
+  if (!r.ok) throw new Error(body.error ?? `HTTP ${r.status}`);
+  localStorage.setItem(`surfaced:site:${businessId}`, JSON.stringify({ site_key: body.site_key, owner_token: body.owner_token }));
+  return body;
+}
+
+export async function getSite(siteKey: string): Promise<SiteInfo | null> {
+  const r = await fetch(`/api/sites/${encodeURIComponent(siteKey)}`);
+  return r.ok ? r.json() : null;
+}
+
+export async function publishToSite(
+  site: { site_key: string; owner_token?: string },
+  fix: { fix_id: string; title: string; text: string; confirmed: boolean },
+): Promise<{ ok: true; site: SiteInfo } | { ok: false; error: string }> {
+  const r = await fetch(`/api/sites/${encodeURIComponent(site.site_key)}/publish`, {
+    method: "POST",
+    headers: { "content-type": "application/json", ...(site.owner_token ? { "x-surfaced-token": site.owner_token } : {}) },
+    body: JSON.stringify(fix),
+  });
   const body = await r.json().catch(() => ({}));
-  return r.ok ? { ok: true, page: body.page } : { ok: false, error: body.error ?? `HTTP ${r.status}` };
+  return r.ok ? { ok: true, site: body } : { ok: false, error: body.error ?? `HTTP ${r.status}` };
 }
 
-export async function undoFix(businessId: string, fixId: string): Promise<void> {
-  await fetch(`/api/apply/${encodeURIComponent(businessId)}/${encodeURIComponent(fixId)}`, { method: "DELETE" });
+export async function unpublishFromSite(site: { site_key: string; owner_token?: string }, fixId: string): Promise<void> {
+  await fetch(`/api/sites/${encodeURIComponent(site.site_key)}/publish/${encodeURIComponent(fixId)}`, {
+    method: "DELETE",
+    headers: site.owner_token ? { "x-surfaced-token": site.owner_token } : {},
+  });
+}
+
+/** The real page, rendered via String, with these fixes applied by the snippet's own code. */
+export async function previewPage(url: string, fixes: Array<{ id: string; title: string; text: string }>): Promise<{ ok: true; html: string } | { ok: false; error: string }> {
+  const r = await fetch("/api/preview", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ url, fixes }) });
+  if (!r.ok) return { ok: false, error: ((await r.json().catch(() => ({}))) as { error?: string }).error ?? `HTTP ${r.status}` };
+  return { ok: true, html: await r.text() };
 }

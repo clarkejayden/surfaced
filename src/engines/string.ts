@@ -69,6 +69,16 @@ export async function fetchMarkdown(
 }
 
 /**
+ * A page's HTML after its scripts ran, as a visitor's browser would have it:
+ * the base for an exact preview of a change. Keyless calls may use executeJS.
+ */
+export async function fetchRenderedHtml(url: string): Promise<{ status: number; html: string }> {
+  const res = await post("/fetch", { url, format: "json", executeJS: true });
+  const env = (await res.json()) as { statusCode?: number; data?: unknown };
+  return { status: Number(env.statusCode ?? res.headers.get("x-status-code") ?? res.status), html: typeof env.data === "string" ? env.data : "" };
+}
+
+/**
  * A screenshot of the page as a visitor sees it, for the live feed's evidence.
  * Runs in String's browser (needs a key; keyless refuses screenshots) and is
  * billed as one browser fetch. The response is the JSON envelope with

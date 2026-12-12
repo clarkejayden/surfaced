@@ -10,10 +10,13 @@
  *   GET  /api/runs/:id/events (no WS)    -> ProgressEvent[] so far (polling fallback)
  *   GET  /api/audits                     -> saved live audit batches (summaries), for `npm run sync-audits`
  *   GET  /api/audits/:business/:stamp    -> one batch with its four export files
- *   POST /api/apply/:business { fix_id, title, text, confirmed } -> publish a fix to a site we host (403 otherwise)
- *   GET  /api/apply/:business            -> { can_publish, applied[], page }
- *   DELETE /api/apply/:business[/:fix]   -> undo
- *   GET  /demo/:business                 -> the demo restaurant homepage, with applied fixes
+ *   POST /api/sites { business_id, business_name } -> install: { site_key, owner_token, snippet_src }
+ *   GET  /api/sites/:key                 -> where it's installed and what's published
+ *   POST /api/sites/:key/publish         -> publish a fix (x-surfaced-token: the owner's token)
+ *   DELETE /api/sites/:key/publish[/:fix] -> undo
+ *   GET  /s/:key.js                      -> the snippet the owner pastes once; GET /s/:key/seen: install check
+ *   POST /api/preview { url, fixes }     -> the real page, rendered via String, with the fixes applied
+ *   GET  /demo/:business                 -> the demo restaurant's homepage, running the snippet
  *   POST /api/simulate { report, text }  -> predicted before/after for an owner's change (2a simulator)
  *
  * Without engine keys, a run replays the sample dashboard with a paced feed,
@@ -179,27 +182,79 @@ export default async (req: Request) => {
     return batch ? json(batch) : json({ error: "not found" }, 404);
   }
 
-  const apply = url.pathname.match(/^\/api\/apply\/([a-z0-9_-]+)(?:\/([a-z0-9_-]+))?$/);
-  if (apply) {
-    const m = await import("../../src/apply/apply.js");
-    const [, business, fix] = apply as unknown as [string, string, string | undefined];
-    if (req.method === "GET") return json({ can_publish: m.canPublish(business), applied: await m.listApplied(business), page: `/demo/${business}` });
-    if (req.method === "DELETE") return json({ applied: await m.undoApply(business, fix) });
+  // The Surfaced snippet (src/sites): install, publish, the script itself, and exact previews.
+  if (url.pathname === "/api/sites" && req.method === "POST") {
+    const sites = await import("../../src/sites/sites.js");
+    const body = (await req.json().catch(() => ({}))) as { business_id?: string; business_name?: string };
+    if (!body.business_id || !/^[a-z0-9_-]+$/.test(body.business_id)) return json({ error: "Missing business" }, 400);
+    const { site, owner_token } = await sites.createSite(body.business_id, body.business_name?.slice(0, 120) ?? body.business_id);
+    return json({ ...sites.publicSite(site), owner_token, snippet_src: `${url.origin}/s/${site.site_key}.js` }, 201);
+  }
+
+  const siteRoute = url.pathname.match(/^\/api\/sites\/([\w-]+)(?:\/publish(?:\/([\w-]+))?)?$/);
+  if (siteRoute) {
+    const sites = await import("../../src/sites/sites.js");
+    const site = await sites.getSite(siteRoute[1]!);
+    if (!site) return json({ error: "not found" }, 404);
+    if (req.method === "GET" && !url.pathname.includes("/publish")) return json({ ...sites.publicSite(site), snippet_src: `${url.origin}/s/${site.site_key}.js` });
+    if (!sites.mayPublish(site, req.headers.get("x-surfaced-token") ?? undefined)) return json({ error: "Only the site's owner can change it." }, 403);
+    if (req.method === "DELETE") return json(sites.publicSite(await sites.unpublish(site, siteRoute[2])));
     if (req.method === "POST") {
+      const { ApplyError, checkFix } = await import("../../src/apply/apply.js");
       try {
-        const fixReq = m.checkApply(business, (await req.json().catch(() => ({}))) as Record<string, never>);
-        return json({ applied: await m.applyFix(business, fixReq), page: `/demo/${business}` }, 201);
+        const fix = checkFix(site.business_id, (await req.json().catch(() => ({}))) as Record<string, never>);
+        return json(sites.publicSite(await sites.publish(site, fix)), 201);
       } catch (err) {
-        if (err instanceof m.ApplyError) return json({ error: err.message }, err.status);
+        if (err instanceof ApplyError) return json({ error: err.message }, err.status);
         throw err;
       }
     }
   }
 
+  const snippet = url.pathname.match(/^\/s\/([\w-]+)(\.js|\/seen)$/);
+  if (snippet && req.method === "GET") {
+    const sites = await import("../../src/sites/sites.js");
+    const site = await sites.getSite(snippet[1]!);
+    const cors = { "access-control-allow-origin": "*" };
+    if (snippet[2] === "/seen") {
+      if (site) await sites.markSeen(site, url.searchParams.get("o"));
+      return new Response(null, { status: 204, headers: cors });
+    }
+    if (!site) return new Response("/* Surfaced: unknown site key */", { status: 404, headers: { ...cors, "content-type": "application/javascript" } });
+    const { snippetScript } = await import("../../src/sites/inject.js");
+    return new Response(snippetScript(site.published, `${url.origin}/s/${site.site_key}/seen`), {
+      headers: { ...cors, "content-type": "application/javascript; charset=utf-8", "cache-control": "public, max-age=30" },
+    });
+  }
+
+  if (url.pathname === "/api/preview" && req.method === "POST") {
+    const body = (await req.json().catch(() => ({}))) as { url?: string; fixes?: Array<{ id: string; title: string; text: string }> };
+    let page: URL;
+    try {
+      page = new URL(body.url ?? "", url.origin);
+    } catch {
+      return json({ error: "That isn't a web address." }, 400);
+    }
+    if (!/^https?:$/.test(page.protocol)) return json({ error: "That isn't a web address." }, 400);
+    const { previewHtml } = await import("../../src/sites/inject.js");
+    let html: string;
+    const demo = page.origin === url.origin && page.pathname.match(/^\/demo\/([a-z0-9_-]+)\/?$/);
+    if (demo) {
+      const { renderDemoSite } = await import("../../src/apply/apply.js");
+      html = renderDemoSite(demo[1]!, "") ?? "";
+    } else {
+      const { fetchRenderedHtml } = await import("../../src/engines/string.js");
+      const got = await fetchRenderedHtml(page.toString()).catch(() => ({ status: 0, html: "" }));
+      if (!got.html || got.status >= 400) return json({ error: `We couldn't load ${page.host} to preview it.` }, 502);
+      html = got.html;
+    }
+    return new Response(previewHtml(html, page.toString(), (body.fixes ?? []).slice(0, 10)), { headers: { "content-type": "text/html; charset=utf-8" } });
+  }
+
   const demo = url.pathname.match(/^\/demo\/([a-z0-9_-]+)\/?$/);
   if (demo && req.method === "GET") {
-    const m = await import("../../src/apply/apply.js");
-    const html = m.renderDemoSite(demo[1]!, await m.listApplied(demo[1]!));
+    const [{ renderDemoSite }, { DEMO_SITE_KEY }] = await Promise.all([import("../../src/apply/apply.js"), import("../../src/sites/sites.js")]);
+    const html = renderDemoSite(demo[1]!, `/s/${DEMO_SITE_KEY}.js`);
     return html ? new Response(html, { headers: { "content-type": "text/html; charset=utf-8", "cache-control": "no-store" } }) : json({ error: "not found" }, 404);
   }
 
