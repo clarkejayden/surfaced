@@ -320,12 +320,6 @@
     "domains": []
   },
   {
-    "id": "chelsea_living_room",
-    "name": "Chelsea Living Room",
-    "aliases": [],
-    "domains": []
-  },
-  {
     "id": "the_dining_room_at_rh_guesthouse_new_york",
     "name": "The Dining Room at RH Guesthouse New York",
     "aliases": [
@@ -348,6 +342,12 @@
     "domains": []
   },
   {
+    "id": "chelsea_living_room",
+    "name": "Chelsea Living Room",
+    "aliases": [],
+    "domains": []
+  },
+  {
     "id": "felice_on_hudson",
     "name": "Felice on Hudson",
     "aliases": [],
@@ -364,32 +364,14 @@
     "domains": []
   },
   {
-    "id": "palma",
-    "name": "Palma",
-    "aliases": [],
-    "domains": []
-  },
-  {
     "id": "loulou",
     "name": "LOULOU",
     "aliases": [],
     "domains": []
   },
   {
-    "id": "los_mariscos",
-    "name": "Los Mariscos",
-    "aliases": [],
-    "domains": []
-  },
-  {
-    "id": "very_fresh_noodles",
-    "name": "Very Fresh Noodles",
-    "aliases": [],
-    "domains": []
-  },
-  {
-    "id": "feast_on_us",
-    "name": "Feast on Us",
+    "id": "palma",
+    "name": "Palma",
     "aliases": [],
     "domains": []
   },
@@ -408,6 +390,24 @@
   {
     "id": "roma_pizza",
     "name": "Roma Pizza",
+    "aliases": [],
+    "domains": []
+  },
+  {
+    "id": "los_mariscos",
+    "name": "Los Mariscos",
+    "aliases": [],
+    "domains": []
+  },
+  {
+    "id": "very_fresh_noodles",
+    "name": "Very Fresh Noodles",
+    "aliases": [],
+    "domains": []
+  },
+  {
+    "id": "feast_on_us",
+    "name": "Feast on Us",
     "aliases": [],
     "domains": []
   },
@@ -474,12 +474,6 @@
     "domains": []
   },
   {
-    "id": "mokbar",
-    "name": "mŏkbar",
-    "aliases": [],
-    "domains": []
-  },
-  {
     "id": "shake_shack_meatpacking_district",
     "name": "Shake Shack Meatpacking District",
     "aliases": [
@@ -496,6 +490,12 @@
   {
     "id": "mamouns_falafel",
     "name": "Mamoun's Falafel",
+    "aliases": [],
+    "domains": []
+  },
+  {
+    "id": "mokbar",
+    "name": "mŏkbar",
     "aliases": [],
     "domains": []
   },
@@ -529,6 +529,18 @@
     "aliases": [
       "Standard Biergarten"
     ],
+    "domains": []
+  },
+  {
+    "id": "sappeisan",
+    "name": "SAPPEISAN",
+    "aliases": [],
+    "domains": []
+  },
+  {
+    "id": "wild",
+    "name": "Wild",
+    "aliases": [],
     "domains": []
   },
   {
@@ -572,18 +584,6 @@
     "domains": []
   },
   {
-    "id": "sappeisan",
-    "name": "SAPPEISAN",
-    "aliases": [],
-    "domains": []
-  },
-  {
-    "id": "wild",
-    "name": "Wild",
-    "aliases": [],
-    "domains": []
-  },
-  {
     "id": "bonsignour",
     "name": "Bonsignour",
     "aliases": [],
@@ -592,12 +592,6 @@
   {
     "id": "dicksons_farmstand",
     "name": "Dickson's Farmstand",
-    "aliases": [],
-    "domains": []
-  },
-  {
-    "id": "miznon",
-    "name": "Miznon",
     "aliases": [],
     "domains": []
   },
@@ -613,6 +607,12 @@
     "aliases": [
       "Westville"
     ],
+    "domains": []
+  },
+  {
+    "id": "miznon",
+    "name": "Miznon",
+    "aliases": [],
     "domains": []
   },
   {
@@ -640,14 +640,6 @@
     "domains": []
   },
   {
-    "id": "cafe_luna_west_village",
-    "name": "Cafe Luna West Village",
-    "aliases": [
-      "Cafe Luna"
-    ],
-    "domains": []
-  },
-  {
     "id": "smacking_burger",
     "name": "Smacking Burger",
     "aliases": [],
@@ -657,6 +649,14 @@
     "id": "bus_stop_cafe",
     "name": "Bus Stop Cafe",
     "aliases": [],
+    "domains": []
+  },
+  {
+    "id": "cafe_luna_west_village",
+    "name": "Cafe Luna West Village",
+    "aliases": [
+      "Cafe Luna"
+    ],
     "domains": []
   },
   {
@@ -684,12 +684,6 @@
     "domains": []
   },
   {
-    "id": "white_maize",
-    "name": "White Maize +",
-    "aliases": [],
-    "domains": []
-  },
-  {
     "id": "terraza_standard_hotel",
     "name": "Terraza Standard Hotel",
     "aliases": [],
@@ -698,6 +692,12 @@
   {
     "id": "studio_bar",
     "name": "Studio Bar",
+    "aliases": [],
+    "domains": []
+  },
+  {
+    "id": "white_maize",
+    "name": "White Maize +",
     "aliases": [],
     "domains": []
   },
@@ -760,18 +760,6 @@
     "domains": []
   },
   {
-    "id": "lobster_place",
-    "name": "Lobster Place",
-    "aliases": [],
-    "domains": []
-  },
-  {
-    "id": "desi_flavors_deli",
-    "name": "Desi flavors Deli",
-    "aliases": [],
-    "domains": []
-  },
-  {
     "id": "8_bit_bites_chelsea",
     "name": "8-Bit Bites Chelsea",
     "aliases": [
@@ -785,6 +773,18 @@
     "aliases": [
       "La sandwicherie"
     ],
+    "domains": []
+  },
+  {
+    "id": "lobster_place",
+    "name": "Lobster Place",
+    "aliases": [],
+    "domains": []
+  },
+  {
+    "id": "desi_flavors_deli",
+    "name": "Desi flavors Deli",
+    "aliases": [],
     "domains": []
   },
   {
@@ -820,19 +820,19 @@
     "domains": []
   },
   {
-    "id": "the_living_room",
-    "name": "The Living Room",
-    "aliases": [
-      "Living Room"
-    ],
-    "domains": []
-  },
-  {
     "id": "the_grey_dog_chelsea",
     "name": "The Grey Dog - Chelsea",
     "aliases": [
       "The Grey Dog",
       "Grey Dog"
+    ],
+    "domains": []
+  },
+  {
+    "id": "the_living_room",
+    "name": "The Living Room",
+    "aliases": [
+      "Living Room"
     ],
     "domains": []
   },
@@ -879,14 +879,14 @@
     "domains": []
   },
   {
-    "id": "nerea",
-    "name": "Nerea",
+    "id": "one_if_by_land_two_if_by_sea",
+    "name": "One if by Land, Two if by Sea",
     "aliases": [],
     "domains": []
   },
   {
-    "id": "one_if_by_land_two_if_by_sea",
-    "name": "One if by Land, Two if by Sea",
+    "id": "nerea",
+    "name": "Nerea",
     "aliases": [],
     "domains": []
   },
@@ -909,17 +909,17 @@
     "domains": []
   },
   {
+    "id": "lolos_on_the_water",
+    "name": "Lolo’s on the Water",
+    "aliases": [],
+    "domains": []
+  },
+  {
     "id": "fellini_coffee_meatpacking",
     "name": "Fellini Coffee Meatpacking",
     "aliases": [
       "Fellini Coffee"
     ],
-    "domains": []
-  },
-  {
-    "id": "lolos_on_the_water",
-    "name": "Lolo’s on the Water",
-    "aliases": [],
     "domains": []
   },
   {
@@ -979,6 +979,12 @@
     "domains": []
   },
   {
+    "id": "the_canuck",
+    "name": "The Canuck",
+    "aliases": [],
+    "domains": []
+  },
+  {
     "id": "bar_tizio",
     "name": "Bar Tizio",
     "aliases": [],
@@ -1005,26 +1011,20 @@
     "domains": []
   },
   {
-    "id": "the_canuck",
-    "name": "The Canuck",
-    "aliases": [],
-    "domains": []
-  },
-  {
     "id": "turks_and_frogs",
     "name": "Turks & Frogs",
     "aliases": [],
     "domains": []
   },
   {
-    "id": "twist_bar",
-    "name": "Twist Bar",
+    "id": "district_local",
+    "name": "District Local",
     "aliases": [],
     "domains": []
   },
   {
-    "id": "district_local",
-    "name": "District Local",
+    "id": "twist_bar",
+    "name": "Twist Bar",
     "aliases": [],
     "domains": []
   }
