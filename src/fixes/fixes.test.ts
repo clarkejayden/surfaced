@@ -1,7 +1,7 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { factCheckRewrite } from "./factcheck.js";
-import { estimateLift, judgeLift, runFixTournament, type LiftEstimate } from "./lift.js";
+import { estimateLift, formatLift, judgeLift, runFixTournament, type LiftEstimate } from "./lift.js";
 import { STRATEGIES, buildFixPackage, generateRewrite, pickStrategies } from "./strategies.js";
 import { restaurantJsonLd } from "./jsonld.js";
 import { addMissingHours, footerControl, removeCompetitorFaq, removeSection, runExperiment, whatIfListed } from "./diagnosis.js";
@@ -140,6 +140,7 @@ test("estimateLift: identical runs give zero lift with a zero-width range", asyn
 test("judgeLift applies the 10-point bar and the negative-control gate", () => {
   const est = (lift: number, range: [number, number]): LiftEstimate => ({
     prompt_ids: [], before: { count: 0, of: 1, rate: 0 }, after: { count: 0, of: 1, rate: 0 }, lift_points: lift, range95: range,
+    coverage: { before: { total: 1, scored: 1, error: 0, no_answer: 0 }, after: { total: 1, scored: 1, error: 0, no_answer: 0 } },
   });
   assert.equal(judgeLift(est(25, [10, 40]), est(1, [-3, 4])).real, true);
   assert.equal(judgeLift(est(8, [2, 14]), est(1, [-3, 4])).real, false);
@@ -161,13 +162,18 @@ test("runFixTournament picks on tuning, reports held-out, and never runs losers 
   );
   const result = await runFixTournament({
     simulate: spy, prompts, target, baseline, candidates,
-    negativeControl: footerControl(baseline, "own").set, options,
+    negativeControl: footerControl(baseline, "own").set,
+    positiveControl: whatIfListed(baseline, "list", sheet),
+    options,
   });
   assert.equal(result.winner?.id, "answer_first_faq");
   assert.deepEqual(result.heldout!.prompt_ids, ["p6", "p7", "p8", "p9"]);
   assert.ok(result.heldout!.lift_points! >= 10);
   assert.equal(result.negative_control!.lift_points, 0);
   assert.equal(result.verdict!.real, true);
+  assert.ok(result.positive_control!.lift_points! >= 10);
+  assert.equal(result.positive_control!.prompt_ids.length, 10); // every prompt reads the list, both splits
+  assert.deepEqual(result.verdict!.warnings, []);
   const heldoutIds = new Set(["p6", "p7", "p8", "p9"]);
   const loserHeldout = calls.filter((c) => c.set === "base+structured_data" && c.prompts.some((p) => heldoutIds.has(p)));
   assert.equal(loserHeldout.length, 0);
@@ -190,4 +196,31 @@ test("diagnosis experiments edit only pages in the frozen set, with the right ro
   const exp = removeCompetitorFaq(baseline, "rival", target);
   const { lift } = await runExperiment({ simulate: fakeSimulate, prompts, target, baseline, experiment: exp, options });
   assert.ok(lift.lift_points! > 0); // without the rival's FAQ, the target is named more often
+});
+
+test("a positive control that fails to lift adds a warning, not a gate", async () => {
+  // A list edit the fake simulator ignores: the business is not named on it.
+  const list2 = withEditedSnapshot(baseline, list, `${list.markdown}\n\n## Someone Else`, "base+noop_list");
+  const result = await runFixTournament({
+    simulate: fakeSimulate, prompts, target, baseline,
+    candidates: [{ id: "answer_first_faq", label: "FAQ", set: withEditedSnapshot(baseline, own, (await generateRewrite(STRATEGIES.answer_first_faq, { snapshot: own, sheet })).markdown, "base+faq") }],
+    negativeControl: footerControl(baseline, "own").set,
+    positiveControl: { id: "pc", kind: "what_if", label: "noop", edited_snapshot_id: "list", set: list2 },
+    options,
+  });
+  assert.equal(result.verdict!.real, true);
+  assert.match(result.verdict!.warnings[0]!, /Positive control/);
+});
+
+test("lift reports coverage: errors and no-answer rows are shown, not scored", () => {
+  const row = (prompt: string, status: AnswerRecord["status"], named: boolean): AnswerRecord => ({
+    prompt, engine: "google_ai_mode", run: 0, businesses_mentioned_in_order: named ? [target.id] : [], cited_urls: [],
+    raw_text: "", status, source: "simulated", created_at: "",
+  });
+  const before = [row("p0", "ok", false), row("p1", "ok", false)];
+  const after = [row("p0", "ok", true), row("p1", "error", false)];
+  const l = estimateLift(before, after, ["p0", "p1"], target, 100, 1);
+  assert.equal(l.lift_points, 100);
+  assert.deepEqual(l.coverage.after, { total: 2, scored: 1, error: 1, no_answer: 0 });
+  assert.match(formatLift(l), /not scored: 0 of 2 before, 1 of 2 after/);
 });

@@ -13,6 +13,7 @@
  */
 import { scoreVisibility, type RateWithCounts } from "../scoring/score.js";
 import type { AnswerRecord, Business, EngineId, Prompt, SimulateFn, SnapshotSet } from "../shared/types.js";
+import type { Experiment } from "./diagnosis.js";
 
 export const MIN_REAL_LIFT_POINTS = 10;
 
@@ -48,6 +49,18 @@ export interface LiftEstimate {
   lift_points: number | null;
   /** 95% range from resampling prompts, in points. */
   range95: [number, number] | null;
+  /**
+   * Rows on each side: errors (failed calls or invalid citations) and no-answer
+   * rows are excluded from the rates but always shown, as 2a reports coverage.
+   */
+  coverage: { before: Coverage; after: Coverage };
+}
+
+export interface Coverage {
+  total: number;
+  scored: number;
+  error: number;
+  no_answer: number;
 }
 
 /** Small seeded PRNG (mulberry32) so ranges are reproducible. */
@@ -98,8 +111,10 @@ export function estimateLift(
   const ids = new Set(promptIds);
   const b = before.filter((r) => ids.has(r.prompt));
   const a = after.filter((r) => ids.has(r.prompt));
-  const sb = scoreVisibility(b, target).mention;
-  const sa = scoreVisibility(a, target).mention;
+  const vb = scoreVisibility(b, target);
+  const va = scoreVisibility(a, target);
+  const sb = vb.mention;
+  const sa = va.mention;
   const lift_points = sb.rate === null || sa.rate === null ? null : (sa.rate - sb.rate) * 100;
 
   let range95: [number, number] | null = null;
@@ -122,12 +137,17 @@ export function estimateLift(
     lifts.sort((p, q) => p - q);
     if (lifts.length) range95 = [quantile(lifts, 0.025), quantile(lifts, 0.975)];
   }
-  return { prompt_ids: promptIds, before: sb, after: sa, lift_points, range95 };
+  return { prompt_ids: promptIds, before: sb, after: sa, lift_points, range95, coverage: { before: vb.rows, after: va.rows } };
 }
 
 export interface LiftVerdict {
   real: boolean;
   reasons: string[];
+  /**
+   * Not gates: things to inspect in the paired answers before presenting the
+   * winner (2a's design, section 5), e.g. a positive control that did not lift.
+   */
+  warnings: string[];
 }
 
 /**
@@ -148,7 +168,7 @@ export function judgeLift(fix: LiftEstimate, negativeControl: LiftEstimate): Lif
   else if (c.range95 && (c.range95[0] > 0 || c.range95[1] < 0))
     reasons.push("Negative control's 95% range excludes zero");
 
-  return { real: reasons.length === 0, reasons };
+  return { real: reasons.length === 0, reasons, warnings: [] };
 }
 
 export interface Candidate {
@@ -164,15 +184,29 @@ export interface TournamentResult {
   /** The number to report: winner's lift on held-out prompts. */
   heldout: LiftEstimate | null;
   negative_control: LiftEstimate | null;
+  /** The "added to a cited best-of list" what-if, on every prompt that reads that list. */
+  positive_control: LiftEstimate | null;
   verdict: LiftVerdict | null;
   /** All answer records, so the dashboard can show traces. */
-  records: { baseline: AnswerRecord[]; candidates: Record<string, AnswerRecord[]>; negative_control: AnswerRecord[] };
+  records: {
+    baseline: AnswerRecord[];
+    candidates: Record<string, AnswerRecord[]>;
+    negative_control: AnswerRecord[];
+    positive_control: AnswerRecord[];
+  };
 }
 
 /**
  * Pick the best fix on tuning prompts, then measure it once on held-out prompts
  * next to the negative control. Call budget in fast mode (10 prompts, 3 orders,
- * AI Mode only, 3 candidates): 30 baseline + 54 tuning + 12 winner + 12 control = 108.
+ * AI Mode only, 3 candidates): 30 baseline + 54 tuning + 12 winner + 12 control = 108,
+ * plus 3 calls per prompt that reads the best-of list when a positive control is given.
+ *
+ * The positive control (a what-if from whatIfListed()) is a sanity check, not a
+ * gate: if it fails to lift by the 10-point bar, the verdict carries a warning to
+ * inspect the paired answers before presenting the winner. It runs on every prompt
+ * whose frozen context holds the list, both splits, since it judges the
+ * simulator rather than choosing a fix.
  */
 export async function runFixTournament(args: {
   simulate: SimulateFn;
@@ -181,19 +215,30 @@ export async function runFixTournament(args: {
   baseline: SnapshotSet;
   candidates: Candidate[];
   negativeControl: SnapshotSet;
+  positiveControl?: Experiment;
   options: PairedOptions;
 }): Promise<TournamentResult> {
-  const { simulate, prompts, target, baseline, candidates, negativeControl, options } = args;
+  const { simulate, prompts, target, baseline, candidates, negativeControl, positiveControl, options } = args;
   const tuningPrompts = prompts.filter((p) => p.split === "tuning");
   const heldoutPrompts = prompts.filter((p) => p.split === "holdout");
   const tuningIds = tuningPrompts.map((p) => p.id);
   const heldoutIds = heldoutPrompts.map((p) => p.id);
   const resamples = options.resamples ?? 2000;
 
-  const [base, ...candRecs] = await Promise.all([
+  const posIds = positiveControl
+    ? new Set(Object.entries(baseline.context).filter(([, ids]) => ids.includes(positiveControl.edited_snapshot_id)).map(([p]) => p))
+    : new Set<string>();
+  const posPrompts = prompts.filter((p) => posIds.has(p.id));
+
+  const [base, posRecs, ...candRecs] = await Promise.all([
     runSet(simulate, prompts, baseline, options),
+    positiveControl ? runSet(simulate, posPrompts, positiveControl.set, options) : Promise.resolve([]),
     ...candidates.map((c) => runSet(simulate, tuningPrompts, c.set, options)),
   ]);
+  const positive_control =
+    positiveControl && posPrompts.length
+      ? estimateLift(base!, posRecs!, posPrompts.map((p) => p.id), target, resamples, options.seed)
+      : null;
 
   const tuning = candidates.map((c, i) => ({
     id: c.id,
@@ -204,6 +249,7 @@ export async function runFixTournament(args: {
     baseline: base!,
     candidates: Object.fromEntries(candidates.map((c, i) => [c.id, candRecs[i]!])),
     negative_control: [] as AnswerRecord[],
+    positive_control: posRecs!,
   };
 
   let best = -1;
@@ -212,7 +258,7 @@ export async function runFixTournament(args: {
     if (best < 0 || l > (tuning[best]!.lift.lift_points ?? -Infinity)) best = i;
   });
   if (best < 0 || heldoutIds.length === 0) {
-    return { tuning, winner: null, heldout: null, negative_control: null, verdict: null, records };
+    return { tuning, winner: null, heldout: null, negative_control: null, positive_control, verdict: null, records };
   }
 
   const winner = candidates[best]!;
@@ -225,12 +271,21 @@ export async function runFixTournament(args: {
 
   const heldout = estimateLift(base!, winHeld, heldoutIds, target, resamples, options.seed);
   const negative_control = estimateLift(base!, ctrlHeld, heldoutIds, target, resamples, options.seed);
+  const verdict = judgeLift(heldout, negative_control);
+  if (positiveControl && !positive_control) {
+    verdict.warnings.push("Positive control not run: no prompt's frozen context holds the best-of list");
+  } else if (positive_control && (positive_control.lift_points ?? -Infinity) < MIN_REAL_LIFT_POINTS) {
+    verdict.warnings.push(
+      `Positive control lifted ${positive_control.lift_points?.toFixed(1) ?? "nothing"} points, under the ${MIN_REAL_LIFT_POINTS}-point bar: inspect the paired answers before presenting the winner`,
+    );
+  }
   return {
     tuning,
     winner: { id: winner.id, label: winner.label },
     heldout,
     negative_control,
-    verdict: judgeLift(heldout, negative_control),
+    positive_control,
+    verdict,
     records,
   };
 }
@@ -239,5 +294,10 @@ export function formatLift(l: LiftEstimate): string {
   if (l.lift_points === null) return "Not measured";
   const sign = l.lift_points >= 0 ? "+" : "";
   const range = l.range95 ? ` (95% range ${l.range95[0].toFixed(1)} to ${l.range95[1].toFixed(1)})` : "";
-  return `Predicted ${sign}${l.lift_points.toFixed(1)} points: named in ${l.before.count} of ${l.before.of} before, ${l.after.count} of ${l.after.of} after${range}`;
+  const skipped = (c: Coverage) => c.error + c.no_answer;
+  const cov =
+    skipped(l.coverage.before) + skipped(l.coverage.after) > 0
+      ? `; not scored: ${skipped(l.coverage.before)} of ${l.coverage.before.total} before, ${skipped(l.coverage.after)} of ${l.coverage.after.total} after`
+      : "";
+  return `Predicted ${sign}${l.lift_points.toFixed(1)} points: named in ${l.before.count} of ${l.before.of} before, ${l.after.count} of ${l.after.of} after${range}${cov}`;
 }
