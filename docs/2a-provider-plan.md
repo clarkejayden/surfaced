@@ -9,6 +9,17 @@ or replay of existing Gemini results. See the [simulator runbook](2a-simulator.m
 
 **Status.** A live Haiku run on five frozen Brooklyn pages returned a scored answer citing three sources. Replaying it with credentials removed and network disabled reproduced the same report. Both Google and the simulation mentioned Beat the Bomb for that one prompt. The [Pastis evaluation and 2b handoff](../cache/real/pastis-organic/README.md) covers 15 fresh questions and 45 scored answers on each side. The revised retrieval produced 11 Pastis mentions against 7 from Google. This measures baseline agreement with an unchanged website.
 
+## ChatGPT Search model status on December 12, 2026
+
+| Surface | Configuration in Git | What it measures |
+| --- | --- | --- |
+| OpenAI web-search audit on [Kian’s PR #4](https://github.com/clarkejayden/surfaced/blob/e22464224e48f22bc39252665e9baa4182b3b407/src/engines/chatgpt.ts) | `OPENAI_MODEL` defaults to `gpt-5-mini`. OpenAI shut down that model on December 11. | A working search-enabled Responses API run is an API reference. Record the actual model, a completed web search, and the URLs consulted. |
+| Frozen-page simulation | `SIMULATOR_GPT_MODEL` defaults to `gpt-4.1-mini`. | Predicts mentions from a dated set of supplied pages. The Pastis tests published so far measured the Google AI Mode target with Haiku. |
+
+OpenAI lists `gpt-6.1-terra` as the replacement for `gpt-5-mini`. Its Responses API supports web search and structured output. The API lifecycle also lists January 14, 2027 as the shutdown date for GPT-4.1 mini. A shared successor should be configured on both paths and checked with a live project key before being reported as operational. [OpenAI API deprecations](https://developers.openai.com/api/docs/deprecations) · [GPT-6.1 Terra model capabilities](https://developers.openai.com/api/docs/models/gpt-6.1-terra)
+
+For the first comparison, run the same unbranded prompts in the same locale. Save the `web_search_call` status, cited URLs and `web_search_call.action.sources` from each live reference. Count how often independent frozen sources contain venues the reference recommended, then measure whether the simulator picks them. Use held-out prompts and report mention counts, abstentions and missed positive queries. To claim agreement with the consumer ChatGPT Search product, collect a separate sample from that product with a consistent location and memory setting. [OpenAI web-search guide](https://developers.openai.com/api/docs/guides/tools-web-search) · [ChatGPT Search](https://help.openai.com/en/articles/9237897-chatgpt-search)
+
 ## Fresh answers and offline replay
 
 - **Kian owns the real audit.** Use String to measure real Google AI Mode answers
