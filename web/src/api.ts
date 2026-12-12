@@ -16,7 +16,7 @@ export async function getReport(id: string): Promise<DashboardData> {
   return r.json();
 }
 
-export async function startRun(business: string, opts: { website?: string; sample?: boolean } = {}) {
+export async function startRun(business: string, opts: { website?: string; sample?: boolean; mode?: "fast" | "full" } = {}) {
   const r = await fetch("/api/runs", {
     method: "POST",
     headers: { "content-type": "application/json" },
