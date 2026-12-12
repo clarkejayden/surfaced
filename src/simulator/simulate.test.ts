@@ -252,6 +252,119 @@ test("environment-configured entry uses the selected text model and handles prov
   assert.equal(requests.length, 3);
 });
 
+function terraResponse(content: unknown) {
+  return Response.json({
+    status: "completed",
+    output: [{ type: "reasoning" }, { type: "message", role: "assistant", status: "completed", content }],
+  });
+}
+
+test("ChatGPT defaults to tool-free Terra Responses and scores only frozen evidence", async (t) => {
+  configureEnv(t, { SIMULATOR_GPT_MODEL: " ", OPENAI_MODEL: " ", OPENAI_API_KEY: "fixture-openai" });
+  const directory = await mkdtemp(join(cacheDir, "terra-"));
+  const run = createSimulator({ cacheDir: directory, businesses: [business] });
+  const oneRun = { ...options, engine: "chatgpt", orders: 1 } as const;
+  const fetchMock = t.mock.method(globalThis, "fetch", async (url: string, init: RequestInit) => {
+    assert.equal(url, "https://api.openai.com/v1/responses");
+    assert.equal(init.method, "POST");
+    assert.equal(init.redirect, "error");
+    assert.ok(init.signal instanceof AbortSignal);
+    assert.equal(new Headers(init.headers).get("Authorization"), "Bearer fixture-openai");
+    const body = JSON.parse(init.body as string);
+    assert.deepEqual(Object.keys(body).sort(), ["input", "instructions", "max_output_tokens", "model", "store", "text"]);
+    assert.equal(body.model, "gpt-6.1-terra");
+    assert.equal(body.max_output_tokens, 25_000);
+    assert.deepEqual(body.text, { format: { type: "json_object" } });
+    assert.equal(body.store, false);
+    assert.match(body.instructions, /using only the frozen sources/);
+    const input = JSON.parse(body.input);
+    assert.deepEqual(Object.keys(input).sort(), ["query", "sources"]);
+    assert.equal(input.query, prompt.text);
+    assert.deepEqual(new Set(input.sources), new Set(Object.values(frozen.snapshots)
+      .map(({ url, markdown }) => ({ url, markdown }))));
+    const source = input.sources.findIndex((s: { url: string }) => s.url === page.url) + 1;
+    return terraResponse([{ type: "output_text", text: JSON.stringify({
+      recommendations: [{ name: business.name, source, excerpt: page.markdown }],
+    }) }]);
+  });
+  const cold = await run([prompt], frozen, oneRun);
+  assert.equal(cold[0]?.status, "ok");
+  assert.deepEqual(cold[0]?.businesses_mentioned_in_order, [business.id]);
+  assert.deepEqual(cold[0]?.cited_urls, [page.url]);
+  delete process.env.OPENAI_API_KEY;
+  configureEnv(t, { CACHE_ONLY: "1" });
+  assert.deepEqual(await run([prompt], frozen, oneRun), cold);
+  process.env.OPENAI_MODEL = " gpt-6.1-terra-2026-12-11 ";
+  const [otherModel] = await run([prompt], frozen, oneRun);
+  assert.match(otherModel?.error ?? "", /CACHE_ONLY/);
+  assert.equal(fetchMock.mock.callCount(), 1);
+});
+
+test("ChatGPT legacy overrides keep Chat Completions parameters and their offline caches", async (t) => {
+  configureEnv(t, {
+    SIMULATOR_GPT_MODEL: " gpt-4.1-mini ", OPENAI_MODEL: "gpt-6.1-terra", OPENAI_API_KEY: "fixture-openai",
+  });
+  const run = createSimulator({ cacheDir: await mkdtemp(join(cacheDir, "legacy-")), businesses: [business] });
+  const oneRun = { ...options, engine: "chatgpt", orders: 1 } as const;
+  const models = ["gpt-4.1-mini", "gpt-4o-mini"];
+  const fetchMock = t.mock.method(globalThis, "fetch", async (url: string, init: RequestInit) => {
+    assert.equal(url, "https://api.openai.com/v1/chat/completions");
+    const body = JSON.parse(init.body as string);
+    assert.equal(body.model, process.env.SIMULATOR_GPT_MODEL!.trim());
+    assert.deepEqual(body, {
+      model: body.model, messages: body.messages, temperature: 0,
+      response_format: { type: "json_object" }, max_completion_tokens: 1500,
+    });
+    assert.equal(modelGenerator("chatgpt").id, JSON.stringify(["extractive-v1", body.model, body.messages[0].content]));
+    return Response.json({ choices: [{ finish_reason: "stop", message: { content: JSON.stringify(blank) } }] });
+  });
+  const saved = [];
+  for (const model of models) {
+    process.env.SIMULATOR_GPT_MODEL = ` ${model} `;
+    saved.push(await run([prompt], frozen, oneRun));
+    assert.equal(saved.at(-1)?.[0]?.status, "no_answer");
+  }
+  delete process.env.OPENAI_API_KEY;
+  configureEnv(t, { CACHE_ONLY: "1" });
+  for (const [i, model] of models.entries()) {
+    process.env.SIMULATOR_GPT_MODEL = model;
+    assert.deepEqual(await run([prompt], frozen, oneRun), saved[i]);
+  }
+  delete process.env.SIMULATOR_GPT_MODEL;
+  const [terra] = await run([prompt], frozen, oneRun);
+  assert.match(terra?.error ?? "", /CACHE_ONLY/);
+  assert.equal(fetchMock.mock.callCount(), 2);
+});
+
+test("Terra refusals, truncation, malformed output and timeout are errors", async (t) => {
+  configureEnv(t, { SIMULATOR_GPT_MODEL: undefined, OPENAI_MODEL: " gpt-6.1-terra ", OPENAI_API_KEY: "fixture-openai" });
+  const run = createSimulator({ cacheDir: await mkdtemp(join(cacheDir, "terra-errors-")), businesses: [business] });
+  const oneRun = { ...options, engine: "chatgpt", orders: 1 } as const;
+  let reply: () => Response;
+  const fetchMock = t.mock.method(globalThis, "fetch", async (_url: string, init: RequestInit) => {
+    init.signal?.throwIfAborted();
+    return reply();
+  });
+  const cases = [
+    [() => Response.json({ status: "incomplete", incomplete_details: { reason: "max_output_tokens" } }), /truncated/],
+    [() => terraResponse([{ type: "refusal" }]), /refused/],
+    [() => terraResponse([{ type: "output_text", text: "{" }]), /Invalid JSON/],
+    [() => new Response("fixture-openai", { status: 429 }), /HTTP 429$/],
+    [() => new Response("not JSON"), /Malformed OpenAI Responses response/],
+  ] as const;
+  for (const [response, error] of cases) {
+    reply = response;
+    const [row] = await run([prompt], frozen, oneRun);
+    assert.equal(row?.status, "error");
+    assert.match(row?.error ?? "", error);
+  }
+  const timeout = t.mock.method(AbortSignal, "timeout", () => AbortSignal.abort());
+  const [row] = await run([prompt], frozen, oneRun);
+  assert.match(row?.error ?? "", /timed out/);
+  assert.deepEqual(timeout.mock.calls[0]?.arguments, [120_000]);
+  assert.equal(fetchMock.mock.callCount(), cases.length + 1);
+});
+
 function anthropicResponse(content: unknown, stopReason = "end_turn") {
   return Response.json({ type: "message", role: "assistant", stop_reason: stopReason, content });
 }

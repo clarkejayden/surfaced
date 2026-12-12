@@ -42,15 +42,23 @@ generations on the server with the following settings.
 | --- | --- |
 | `google_ai_mode` | `claude-haiku-5-5` by default (`SIMULATOR_GOOGLE_PROVIDER=anthropic`). Set `ANTHROPIC_API_KEY` and optionally `ANTHROPIC_WORKSPACE_ID` to select a workspace. |
 | `google_ai_mode` with `SIMULATOR_GOOGLE_PROVIDER=gemini` | `gemini-2.5-flash-lite` with `GEMINI_API_KEY`. Use `SIMULATOR_GEMINI_MODEL` to select a compatible model. |
-| `chatgpt` | `gpt-4.1-mini` with `OPENAI_API_KEY`. Use `SIMULATOR_GPT_MODEL` to select a compatible model. |
+| `chatgpt` | `gpt-6.1-terra` with `OPENAI_API_KEY`. Set `SIMULATOR_GPT_MODEL` for simulator-only experiments or `OPENAI_MODEL` for a shared override. Blank values fall through to the default. |
 
 Haiku selects a business name and an ID from the numbered passages on the frozen pages. The adapter copies a literal excerpt from that passage, and the shared renderer verifies the name, source and quote. Fenced structured data stays together as one passage. The generator has no network tools.
 
 Haiku uses Anthropic Messages API version `2026-10-21`, a JSON schema, a
 4,096-token output limit and a three-minute request timeout. Haiku requests
-omit sampling parameters and retrieval tools. Gemini and GPT model overrides
-must support temperature 0 and JSON mode on their existing APIs. A provider
-failure is reported for that generation. See the [2a provider plan](2a-provider-plan.md).
+omit sampling parameters and retrieval tools. Terra uses the Responses API
+with JSON mode, a 25,000-token output allowance covering reasoning and the answer,
+and a two-minute timeout. It sends the query and frozen pages without tools or
+sampling parameters. Provider failures, incomplete answers and refusals surface
+as generation errors.
+
+Legacy GPT overrides keep Chat Completions with temperature 0 and JSON mode.
+To replay a saved GPT generation without credentials, set `CACHE_ONLY=1` and
+`SIMULATOR_GPT_MODEL` to its original model (for example, `gpt-4.1-mini`). Use
+the same frozen input, prompt, seed, orders and cache directory. Terra uses its
+own cache identity. See the [2a provider plan](2a-provider-plan.md).
 
 For a different backend, pass a `generators` mapping to `createSimulator`. Each
 generator supplies a versioned `id` and returns an object with a `recommendations`

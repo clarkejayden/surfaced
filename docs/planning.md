@@ -28,8 +28,8 @@ The design and scope decisions below date to 2026-12-12. Simulator calibration a
 | Live onboarding scope | Restaurants and bars near the venue only; other categories are roadmap |
 | FDE and Peri | Partner with a real local business. The submission names the business and the role of the person there. Judged on real-world need, usability (could they adopt it immediately) and end-to-end execution |
 | Simulator context | Freeze cited pages plus the business's site and listings, with located String search for fill. Before and after use identical source selection and order. The generator has no live retrieval |
-| Real audit engines | String for Google AI Mode with location. ChatGPT through String if its endpoint takes a location, otherwise OpenAI web search. The audit branch still names the retired `gpt-5-mini`; see [model status and replacement](2a-provider-plan.md#chatgpt-search-model-status-on-december-12-2026). |
-| Simulator providers | The [2a simulator](2a-provider-plan.md) defaults to Claude Haiku 5.5 for Google AI Mode and GPT-4.1 mini for ChatGPT. Fresh answers use server-side credentials. Cache-only replay works without them. |
+| Real audit engines | String for Google AI Mode with location. ChatGPT through String if its endpoint takes a location, otherwise OpenAI Responses with required web search on `gpt-6.1-terra` in Kian’s audit worktree. See [model status and retirement history](2a-provider-plan.md#chatgpt-search-model-status-on-december-12-2026). |
+| Simulator providers | The [2a simulator](2a-provider-plan.md) defaults to Claude Haiku 5.5 for Google AI Mode and tool-free `gpt-6.1-terra` for ChatGPT. Fresh answers use server-side credentials. Cache-only replay works without them. |
 | Language | TypeScript by default; some Python allowed for isolated pieces, exchanging data through the shared JSON answer record |
 | Prompt grid | 50 prompts (5 intents, 5 qualifiers, 2 phrasings), 60/40 tuning and held-out split, 10-prompt fast mode |
 
