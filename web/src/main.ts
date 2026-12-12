@@ -594,7 +594,7 @@ function fixSection(d: DashboardData): string {
   const list = d.fixes ?? [];
   const base = d.visibility.mention;
   return `<section id="fixes" class="block">
-    <header class="block-h"><div><h2>Fixes</h2><p>Pick one to see what it would change. Each was tested in our simulator on questions it wasn't tuned on, so the numbers are predictions.</p></div></header>
+    <header class="block-h"><div><h2>Fixes</h2><p>${list.some((f) => f.lift_points !== undefined) ? "Pick one to see what it would change. Each was tested in our simulator on questions it wasn't tuned on, so the numbers are predictions." : "Ready to paste, written only from your confirmed facts. Not tested in the simulator yet, so there are no predictions."}</p></div></header>
     <div class="fix-wrap">
       <div class="fix-list" role="radiogroup">
         ${list
