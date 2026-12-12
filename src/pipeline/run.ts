@@ -9,7 +9,7 @@ import grid from "../../prompts/prompts.json" with { type: "json" };
 import { engineAvailable, type AreaSpec } from "../engines/index.js";
 import { byFastMode, loadPrompts } from "../shared/prompts.js";
 import type { EngineId, ProgressEvent } from "../shared/types.js";
-import { collectAnswers, discoverBusinesses, parseAnswers } from "./audit.js";
+import { collectAnswers, discoverBusinesses, mentionsWithPlaces, parseAnswers } from "./audit.js";
 import { buildDashboard, ENGINE_LABELS } from "./build.js";
 import type { DashboardData } from "./dashboard.js";
 import { onboardBusiness, snapshotOwnSite } from "./onboard.js";
@@ -99,7 +99,7 @@ export async function runOnboarding(opts: RunOptions): Promise<DashboardData> {
         return;
       }
       discoverBusinesses([a], roster);
-      const named = roster.mentions(a.text);
+      const named = mentionsWithPlaces(a, roster);
       const you = named.includes(business.id);
       const others = named.filter((id) => id !== business.id).length;
       emit(

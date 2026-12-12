@@ -38,6 +38,9 @@ function located(where: Where): Record<string, unknown> {
   return hasStringKey() ? { country: "us", ...where } : {};
 }
 
+/** AI Mode marks its highlighted phrases inline; drop the markers, keep the words. */
+export const stripHighlights = (s: string) => s.replace(/\s*\[Highlight (?:start|end)\]\s*/g, (m) => (/^\s|\s$/.test(m) ? " " : "")).replace(/ {2,}/g, " ");
+
 async function post(path: string, body: unknown, timeoutMs = 90_000): Promise<Response> {
   return withRetry(() => fetchOk(`${BASE}${path}`, { method: "POST", headers: headers(), body: JSON.stringify(body), timeoutMs }));
 }
@@ -137,8 +140,8 @@ export async function askAiMode(query: string, where: Where): Promise<AiModeAnsw
   const raw = (await res.json()) as SearchAiModeResponse;
   if (!raw.aiMode) throw new HttpError("String AI Mode returned no aiMode block", 502);
   return {
-    text: raw.aiMode.text ?? "",
-    markdown: raw.aiMode.markdown ?? raw.aiMode.text ?? "",
+    text: stripHighlights(raw.aiMode.text ?? ""),
+    markdown: stripHighlights(raw.aiMode.markdown ?? raw.aiMode.text ?? ""),
     sources: await resolveAll(raw.aiMode.sources ?? []),
     places: await resolveAll(raw.aiMode.places ?? []),
   };

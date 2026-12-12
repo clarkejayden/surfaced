@@ -74,3 +74,17 @@ test("sample dashboard runs through the real parser and scoring", async () => {
   assert.ok(d.insights.some((i) => i.kind === "top_rival"));
   assert.equal(d.by_intent.length, 5);
 });
+
+test("AI Mode: place cards count as mentions, headings like 'Quick Comparison' aren't names", async () => {
+  const { mentionsWithPlaces } = await import("./audit.js");
+  const { stripHighlights } = await import("../engines/string.js");
+  const r = new Roster(makeBusiness("Pastis"), [makeBusiness("The Tippler"), makeBusiness("Bathtub Gin")]);
+  const a = {
+    ok: true as const, prompt_id: "p", engine: "google_ai_mode" as const, query: "q", run: 0, fetched_at: "",
+    text: "Tucked beneath Chelsea Market. Try **Bathtub Gin** too.", citations: [],
+    places: [{ name: "The Tippler" }, { name: "Bathtub Gin" }],
+  };
+  assert.deepEqual(mentionsWithPlaces(a, r), ["bathtub_gin", "the_tippler"]);
+  assert.deepEqual(extractCandidateNames("## Quick Comparison\n- **Sirrah** – wine bar"), ["Sirrah"]);
+  assert.equal(stripHighlights("from [Highlight start] buzzy bistros [Highlight end] to"), "from buzzy bistros to");
+});

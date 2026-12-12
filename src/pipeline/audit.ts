@@ -55,6 +55,19 @@ export function discoverBusinesses(answers: AuditAnswer[], roster: Roster): void
   }
 }
 
+/**
+ * Who an answer names, in order. AI Mode sometimes shows a place only as a
+ * card (its name isn't in the text), so cards the text missed are added after.
+ */
+export function mentionsWithPlaces(a: Extract<AuditAnswer, { ok: true }>, roster: Roster): string[] {
+  const ids = roster.mentions(a.text);
+  for (const p of a.places) {
+    const id = roster.mentions(p.name)[0];
+    if (id && !ids.includes(id)) ids.push(id);
+  }
+  return ids;
+}
+
 export function toRecord(a: AuditAnswer, roster: Roster): AnswerRecord {
   const base = { prompt: a.prompt_id, engine: a.engine, run: a.run, source: "real" as const };
   if (!a.ok) {
@@ -70,7 +83,7 @@ export function toRecord(a: AuditAnswer, roster: Roster): AnswerRecord {
   }
   return {
     ...base,
-    businesses_mentioned_in_order: roster.mentions(a.text),
+    businesses_mentioned_in_order: mentionsWithPlaces(a, roster),
     cited_urls: a.citations.map((c) => c.url),
     raw_text: a.text,
     status: a.text.trim() ? "ok" : "no_answer",

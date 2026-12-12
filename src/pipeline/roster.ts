@@ -139,7 +139,7 @@ export class Roster {
 }
 
 const NOT_NAMES =
-  /^(why|vibe|price|prices|best for|tip|tips|note|notes|budget|location|hours|what to order|must[- ]try|atmosphere|highlights?|pros|cons|top picks?|summary|overview|reservations?|address|good for|cuisine|ambiance|ambience|recommended|bottom line)\b/i;
+  /^(why|vibe|price|prices|best for|tip|tips|note|notes|budget|location|hours|what to order|must[- ]try|atmosphere|highlights?|pros|cons|top picks?|summary|overview|reservations?|address|good for|cuisine|ambiance|ambience|recommended|bottom line|quick (?:comparison|picks?|guide|take)|comparison|at a glance|key takeaways?|final thoughts|in short|options|more options|other options|also consider|honou?rable mentions?|best (?:overall|options|bets?)|for (?:groups|dates?|drinks|lunch|dinner|brunch))\b/i;
 
 /**
  * Business names an answer lists without us knowing them yet: bold text that

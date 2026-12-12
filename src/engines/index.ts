@@ -6,7 +6,7 @@
 import { cached } from "../cache/cache.js";
 import type { EngineId } from "../shared/types.js";
 import { askChatGpt, hasChatGpt, NYC, stripUtm } from "./chatgpt.js";
-import { askAiMode, hasStringKey, type Coordinates } from "./string.js";
+import { askAiMode, hasStringKey, stripHighlights, type Coordinates } from "./string.js";
 
 export interface Citation {
   url: string;
@@ -39,7 +39,7 @@ export function engineAvailable(engine: EngineId): boolean {
 /** Ask one engine once. `run` is part of the cache key, so repeats are separate answers. */
 export async function askEngine(engine: EngineId, query: string, area: AreaSpec, run: number): Promise<EngineAnswer> {
   const key = { v: 1, engine, query, location: area.location, coordinates: area.coordinates, run };
-  return cached("real", key, async () => {
+  const answer = await cached("real", key, async (): Promise<EngineAnswer> => {
     const fetched_at = new Date().toISOString();
     if (engine === "google_ai_mode") {
       const a = await askAiMode(query, { location: area.location, coordinates: area.coordinates });
@@ -66,4 +66,6 @@ export async function askEngine(engine: EngineId, query: string, area: AreaSpec,
       fetched_at,
     };
   });
+  // Answers cached before highlight markers were stripped get cleaned here too.
+  return { ...answer, text: stripHighlights(answer.text) };
 }
