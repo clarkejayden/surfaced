@@ -5,6 +5,7 @@
  * visible text only. It never signs in, solves challenges, or retries blocked pages.
  */
 import type { SnapshotKind } from "../shared/types.js";
+import { hasStringKey, stringKeyViaProxy } from "../engines/string.js";
 
 const ENDPOINT = "wss://browser.usestring.ai/v1/connect?timeout=2m";
 const MAX_CHARS = 2 * 1024 * 1024;
@@ -45,7 +46,7 @@ export function signedInListingBrowser(
   return async (url, kind, { geolocation } = {}) => {
     if (!browserScope(url, kind)) throw new BrowserCaptureError("unsupported", "Use a full public listing URL");
     if (geolocation) {
-      if (process.env.STRING_API_KEY) return stringBrowser()(url, kind, { geolocation });
+      if (hasStringKey()) return stringBrowser()(url, kind, { geolocation });
       throw new BrowserCaptureError("unsupported", "Precise browser coordinates need STRING_API_KEY. For an identified listing use a textual search location with signed-in String.");
     }
     const result = await interact(url);
@@ -86,13 +87,13 @@ export function stringBrowser(
   return async (url, kind, options = {}) => {
     const scope = browserScope(url, kind);
     if (!scope) throw new BrowserCaptureError("unsupported", `Browser capture is not supported for ${kind} URL`);
-    if (!key?.trim()) throw new BrowserCaptureError("unsupported", "STRING_API_KEY is required for browser capture");
+    if (!key?.trim() && !stringKeyViaProxy()) throw new BrowserCaptureError("unsupported", "STRING_API_KEY (or STRING_KEY_VIA_PROXY=1) is required for browser capture");
     const chromium = client ?? ((await import("playwright-core")).chromium as unknown as BrowserClient);
     let browser: any;
     let context: any;
     try {
       try {
-        browser = await chromium.connectOverCDP(ENDPOINT, { headers: { Authorization: `Bearer ${key}` }, timeout: 25_000 });
+        browser = await chromium.connectOverCDP(ENDPOINT, { headers: key?.trim() ? { Authorization: `Bearer ${key.trim()}` } : {}, timeout: 25_000 });
       } catch {
         throw new BrowserCaptureError("failed", "Could not connect to String Browser");
       }

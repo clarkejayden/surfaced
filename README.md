@@ -44,7 +44,13 @@ Set `STRING_API_KEY` (and `OPENAI_API_KEY`) in the site's environment variables.
 keys the site still works and replays the sample run. Netlify Server is in Early Access;
 local builds need Netlify CLI 27.17.0 or later (`netlify dev`).
 
-Copy `.env.example` to `.env` and fill in the keys. TypeScript by default; some Python
+Copy `.env.example` to `.env` and fill in the keys.
+
+In a Claude Code cloud session the String key can be a network secret instead of an
+environment variable: add it for `*.usestring.ai` (Bearer, `Authorization` header),
+leave `STRING_API_KEY` unset and set `STRING_KEY_VIA_PROXY=1`. The proxy adds the
+header after each request leaves the container, so the key never appears in the
+session. TypeScript by default; some Python
 is fine for isolated pieces as long as it reads and writes the shared JSON records.
 
 ## Simulator (2a)

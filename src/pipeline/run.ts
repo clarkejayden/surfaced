@@ -39,7 +39,7 @@ export interface RunOptions {
 
 export class NoEnginesError extends Error {
   constructor() {
-    super("No engine keys set: add STRING_API_KEY (Google AI Mode) or OPENAI_API_KEY (ChatGPT)");
+    super("No engine keys set: add STRING_API_KEY or STRING_KEY_VIA_PROXY=1 (Google AI Mode), or OPENAI_API_KEY (ChatGPT)");
   }
 }
 

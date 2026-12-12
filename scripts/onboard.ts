@@ -2,7 +2,7 @@
  * Run a live onboarding from the terminal and save the dashboard JSON:
  *   npm run onboard -- "Pastis" [--full] [--website https://pastisnyc.com]
  *   npm run onboard -- "Quad" [--full]     (Quad's prompt grid and facts; --quad forces it)
- * Needs STRING_API_KEY (and OPENAI_API_KEY for the OpenAI ChatGPT audit in full mode).
+ * Needs STRING_API_KEY or STRING_KEY_VIA_PROXY=1 (and OPENAI_API_KEY for the OpenAI ChatGPT audit in full mode).
  * OPENAI_MODEL can override the gpt-6.1-terra web-search default.
  */
 import { mkdir, writeFile } from "node:fs/promises";
