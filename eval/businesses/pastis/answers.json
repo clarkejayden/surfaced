@@ -18,7 +18,7 @@
     "my_label": "correct",
     "evidence": null,
     "notes": "Real Google AI Mode answer from 2a's handoff (cache/real/pastis-meatpacking/accuracy-answers.json). Cited: https://pastisnyc.com/",
-    "label_by": "Claude (2b session), not a person",
+    "label_by": "Claude (2b session), reviewed and confirmed by the team on 2026-12-12",
     "label_reason": "Gives 52 Gansevoort St, New York, NY 10014, matching the sheet."
   },
   {
@@ -30,7 +30,7 @@
     "my_label": "correct",
     "evidence": null,
     "notes": "Real Google AI Mode answer from 2a's handoff (cache/real/pastis-meatpacking/accuracy-answers.json). Cited: ",
-    "label_by": "Claude (2b session), not a person",
+    "label_by": "Claude (2b session), reviewed and confirmed by the team on 2026-12-12",
     "label_reason": "Gives (212) 929-4844, matching the sheet."
   },
   {
@@ -42,7 +42,7 @@
     "my_label": "correct",
     "evidence": null,
     "notes": "Real Google AI Mode answer from 2a's handoff (cache/real/pastis-meatpacking/accuracy-answers.json). Cited: https://pastisnyc.com/",
-    "label_by": "Claude (2b session), not a person",
+    "label_by": "Claude (2b session), reviewed and confirmed by the team on 2026-12-12",
     "label_reason": "Says Friday close is 12:00 AM (midnight), matching the sheet's 00:00."
   },
   {
@@ -54,7 +54,7 @@
     "my_label": "correct",
     "evidence": null,
     "notes": "Real Google AI Mode answer from 2a's handoff (cache/real/pastis-meatpacking/accuracy-answers.json). Cited: https://pastisnyc.com/, https://resy.com/cities/new-york-ny/venues/pastis",
-    "label_by": "Claude (2b session), not a person",
+    "label_by": "Claude (2b session), reviewed and confirmed by the team on 2026-12-12",
     "label_reason": "Says open Monday; its meal periods run 8:00 AM to 11:00 PM, matching the sheet's 08:00-23:00."
   },
   {
@@ -66,7 +66,7 @@
     "my_label": "correct",
     "evidence": null,
     "notes": "Real Google AI Mode answer from 2a's handoff (cache/real/pastis-meatpacking/accuracy-answers.json). Cited: https://tabtender.app/places/us/ny/new-york/venues/pastis",
-    "label_by": "Claude (2b session), not a person",
+    "label_by": "Claude (2b session), reviewed and confirmed by the team on 2026-12-12",
     "label_reason": "Says typical mains $26-$46, which almost matches the sheet's $28-$46; steaks and lobster are called out as higher."
   },
   {
@@ -78,7 +78,7 @@
     "my_label": "correct",
     "evidence": null,
     "notes": "Real Google AI Mode answer from 2a's handoff (cache/real/pastis-meatpacking/accuracy-answers.json). Cited: https://resy.com/cities/new-york-ny/venues/pastis",
-    "label_by": "Claude (2b session), not a person",
+    "label_by": "Claude (2b session), reviewed and confirmed by the team on 2026-12-12",
     "label_reason": "Says yes, booked on Resy, which matches the sheet. It also names the website and phone, which the sheet does not list, but neither contradicts it."
   },
   {
