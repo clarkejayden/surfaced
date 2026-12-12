@@ -25,6 +25,8 @@ export interface RunOptions {
   website?: string;
   mode?: "fast" | "full";
   emit?: Emit;
+  /** A re-check: ask the engines fresh instead of replaying cached answers, so a change can show up. */
+  fresh?: boolean;
   /** Called with the finished audit, to keep it (the server saves it for `npm run sync-audits`). */
   onBatch?: (batch: AuditBatch) => Promise<void>;
 }
@@ -115,6 +117,7 @@ export async function runOnboarding(opts: RunOptions): Promise<DashboardData> {
     runs,
     area,
     concurrency: Number(process.env.AUDIT_CONCURRENCY ?? 10),
+    asOf: opts.fresh ? new Date().toISOString() : undefined,
     onAnswer: (a, done, of) => {
       if (!a.ok) {
         act("audit", `${ENGINE_LABELS[a.engine]} didn't answer “${a.query}” (${done}/${of})`, { kind: "missed", engine: a.engine, query: a.query, done, of });

@@ -37,9 +37,13 @@ export function engineAvailable(engine: EngineId): boolean {
   return engine === "google_ai_mode" ? hasStringKey() : hasChatGpt();
 }
 
-/** Ask one engine once. `run` is part of the cache key, so repeats are separate answers. */
-export async function askEngine(engine: EngineId, query: string, area: AreaSpec, run: number): Promise<EngineAnswer> {
-  const key = { v: 1, engine, query, location: area.location, coordinates: area.coordinates, run };
+/**
+ * Ask one engine once. `run` is part of the cache key, so repeats are separate
+ * answers. `asOf` marks a re-check: it joins the key, so the engine is asked
+ * again instead of replaying the earlier answer.
+ */
+export async function askEngine(engine: EngineId, query: string, area: AreaSpec, run: number, asOf?: string): Promise<EngineAnswer> {
+  const key = { v: 1, engine, query, location: area.location, coordinates: area.coordinates, run, ...(asOf ? { asOf } : {}) };
   // Older ChatGPT answers may predate the required search or use a different model.
   const cacheKey = engine === "chatgpt"
     ? { ...key, v: 2, model: openAIModel(), stringChatGpt: process.env.STRING_CHATGPT === "1" }

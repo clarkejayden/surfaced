@@ -63,7 +63,7 @@ export function App() {
     case "start":
       return <Legacy render={start} />;
     case "dashboard":
-      return <Dashboard key={screen.data.generated_at} d={screen.data} onHome={() => to.home()} />;
+      return <Dashboard key={screen.data.generated_at} d={screen.data} onHome={() => to.home()} onOpen={(data) => setScreen({ kind: "dashboard", data })} />;
     case "checking":
       return (
         <>
