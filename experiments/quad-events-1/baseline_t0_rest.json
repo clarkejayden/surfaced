@@ -1,0 +1,407 @@
+[
+ {
+  "k": "4.1",
+  "cited": false,
+  "named": false,
+  "uf": false,
+  "ex": "ia Group of Language-Oriented Thinkers at Columbia doing this week? There are  [Highlight start] no upcoming events publicly listed for this week [Highlight end]  for the Columbia Group of Language-",
+  "checkpoint": 0,
+  "probed_at": "2026-12-12T15:15:50-05:00"
+ },
+ {
+  "k": "5.0",
+  "cited": false,
+  "named": false,
+  "uf": false,
+  "ex": " is The Etiquette of Divine Conversation at NYU? I couldn't find any current public listings or scheduled dates for an event titled \"The Etiquette of Divine Conversation\" at NYU. Because many campus",
+  "checkpoint": 0,
+  "probed_at": "2026-12-12T15:15:50-05:00"
+ },
+ {
+  "k": "5.1",
+  "cited": false,
+  "named": false,
+  "uf": true,
+  "ex": "lamic Center at NYU at NYU doing this week? Because today is Saturday, December 12, 2026, the Islamic Center at NYU (ICNYU) is currently closed for the weekend, and its weekly schedule for the upcom",
+  "checkpoint": 0,
+  "probed_at": "2026-12-12T15:15:50-05:00"
+ },
+ {
+  "k": "6.0",
+  "cited": false,
+  "named": false,
+  "uf": true,
+  "ex": " is Alice By Heart at Northeastern? NU Stage's production of Alice By Heart at Northeastern University takes place at  [Highlight start] 7:30 PM on December 17, 18, and 19, 2026, in the Curry Ballro",
+  "checkpoint": 0,
+  "probed_at": "2026-12-12T15:15:50-05:00"
+ },
+ {
+  "k": "6.1",
+  "cited": false,
+  "named": false,
+  "uf": true,
+  "ex": "ge Musical Theater Company at Northeastern doing this week? This week, NU Stage Musical Theater Company is  [Highlight start] presenting its Fall 2026 concert production of Alice By Heart, running [",
+  "checkpoint": 0,
+  "probed_at": "2026-12-12T15:15:50-05:00"
+ },
+ {
+  "k": "7.0",
+  "cited": false,
+  "named": false,
+  "uf": false,
+  "ex": " is MSA Study Break at Columbia? Columbia MSA’s Finals Study Break is scheduled for Tuesday, December 15, 2026. The exact room and start time are not listed in the public announcement text on Columb",
+  "checkpoint": 0,
+  "probed_at": "2026-12-12T15:15:50-05:00"
+ },
+ {
+  "k": "7.1",
+  "cited": false,
+  "named": false,
+  "uf": false,
+  "ex": "ia Muslim Students Association at Columbia doing this week? This week, the Columbia Muslim Students Association (MSA) is wrapping up the Fall 2026 semester with a  [Highlight start] finals study bre",
+  "checkpoint": 0,
+  "probed_at": "2026-12-12T15:15:50-05:00"
+ },
+ {
+  "k": "8.0",
+  "cited": false,
+  "named": false,
+  "uf": true,
+  "ex": " is Entry-Level OTD Info Session at NYU? The next NYU Steinhardt Entry-Level Doctor of Occupational Therapy (OTD) Information Session is held online on Tuesday, December 15, 2026, from 5:15 PM to 6:",
+  "checkpoint": 0,
+  "probed_at": "2026-12-12T15:15:50-05:00"
+ },
+ {
+  "k": "8.1",
+  "cited": false,
+  "named": false,
+  "uf": true,
+  "ex": "udent Occupational Therapy Association at NYU doing this week? I couldn't find any publicly posted events for the NYU Student Occupational Therapy Association (SOTA) for this week (mid-December 2026",
+  "checkpoint": 0,
+  "probed_at": "2026-12-12T15:15:50-05:00"
+ },
+ {
+  "k": "9.0",
+  "cited": false,
+  "named": false,
+  "uf": true,
+  "ex": " is Hackday at NYU? Tech@NYU Hackday is a recurring weekly open build night held on  [Highlight start] Tuesdays from 5:00 PM to 7:00 PM at the Global Center for Academic and Spiritual Life (GCASL), ",
+  "checkpoint": 0,
+  "probed_at": "2026-12-12T15:17:50-05:00"
+ },
+ {
+  "k": "9.1",
+  "cited": false,
+  "named": false,
+  "uf": false,
+  "ex": "t NYU at NYU doing this week? Tech@NYU wrapped up its semester showcases earlier this week, with no additional events listed on its public calendars for the remainder of the week as NYU heads into f",
+  "checkpoint": 0,
+  "probed_at": "2026-12-12T15:17:50-05:00"
+ },
+ {
+  "k": "10.0",
+  "cited": false,
+  "named": false,
+  "uf": true,
+  "ex": " is Avengers: Doomsday Private Screening at NYU? The exact date, time, and theater location for NYU's private screening of Avengers: Doomsday are  [Highlight start] not listed publicly and are share",
+  "checkpoint": 0,
+  "probed_at": "2026-12-12T15:17:50-05:00"
+ },
+ {
+  "k": "10.1",
+  "cited": false,
+  "named": false,
+  "uf": true,
+  "ex": "udent Government at NYU doing this week? As the Fall 2026 semester wraps up (with the last day of classes on Monday, December 14, 2026 and Reading Day on Tuesday, December 15, 2026), the NYU Student",
+  "checkpoint": 0,
+  "probed_at": "2026-12-12T15:17:50-05:00"
+ },
+ {
+  "k": "11.0",
+  "cited": false,
+  "named": false,
+  "uf": null,
+  "ex": " is Winter Study Hall at Johns Hopkins? At Johns Hopkins University, expanded Reading and Exam Day study spaces run from  [Highlight start] December 14–23, 2026 across multiple locations on the Home",
+  "checkpoint": 0,
+  "probed_at": "2026-12-12T15:17:50-05:00"
+ },
+ {
+  "k": "11.1",
+  "cited": false,
+  "named": false,
+  "uf": null,
+  "ex": "Student Union at Johns Hopkins doing this week? The Johns Hopkins Black Student Union (BSU) is  [Highlight start] wrapping up the fall semester with a Winter Study Hall on Monday, December 14, 2026 ",
+  "checkpoint": 0,
+  "probed_at": "2026-12-12T15:17:50-05:00"
+ },
+ {
+  "k": "12.0",
+  "cited": false,
+  "named": false,
+  "uf": null,
+  "ex": " is Swap Shop Clothing Drop-Off at NYU? The NYU Swap Shop has two upcoming clothing drop-off opportunities at its Washington Square campus in Manhattan: Winter 2026 Bin Drop-Off (This Week) Dates & ",
+  "checkpoint": 0,
+  "probed_at": "2026-12-12T15:17:50-05:00"
+ },
+ {
+  "k": "12.1",
+  "cited": false,
+  "named": false,
+  "uf": null,
+  "ex": "udent Government at NYU doing this week? NYU's Student Government Assembly (SGA) does not have specific public event listings published for the upcoming week (December 13–19, 2026), as the universit",
+  "checkpoint": 0,
+  "probed_at": "2026-12-12T15:17:50-05:00"
+ },
+ {
+  "k": "13.0",
+  "cited": false,
+  "named": false,
+  "uf": null,
+  "ex": " is ARTIFICIAL advance screening at NYU? The free advance screening of Luca Guadagnino's ARTIFICIAL at NYU takes place on Monday, December 14, 2026, at 8:30 PM at  [Highlight start] Angelika Film Ce",
+  "checkpoint": 0,
+  "probed_at": "2026-12-12T15:17:50-05:00"
+ },
+ {
+  "k": "13.1",
+  "cited": false,
+  "named": false,
+  "uf": null,
+  "ex": "ogram Board at NYU doing this week? NYU Program Board has no public campus events listed on its official calendar for this week (around December 12–19, 2026), as NYU's Fall semester is wrapping up i",
+  "checkpoint": 0,
+  "probed_at": "2026-12-12T15:19:49-05:00"
+ },
+ {
+  "k": "14.0",
+  "cited": false,
+  "named": false,
+  "uf": null,
+  "ex": " is ZEMI: Zamana's Semi-Formal at Columbia? ZEMI: Zamana's Annual Semi-Formal takes place on Monday, December 14, 2026 at 10:30 PM at  [Highlight start] Amity Hall Downtown (80 W 3rd St, New York, N",
+  "checkpoint": 0,
+  "probed_at": "2026-12-12T15:19:49-05:00"
+ },
+ {
+  "k": "14.1",
+  "cited": false,
+  "named": false,
+  "uf": null,
+  "ex": "amana at Columbia doing this week? Club Zamana is  [Highlight start] hosting ZEMI: Zamana's Annual Semi-Formal [Highlight end]  this upcoming week on Monday, December 14, 2026, at 10:30 PM.⁠ Instagr",
+  "checkpoint": 0,
+  "probed_at": "2026-12-12T15:19:49-05:00"
+ },
+ {
+  "k": "15.0",
+  "cited": false,
+  "named": false,
+  "uf": null,
+  "ex": " is Leading Together: Own Your Voice at Johns Hopkins? Public event listings for \"Leading Together: Own Your Voice\" at Johns Hopkins do not appear in university calendars or announcements, suggestin",
+  "checkpoint": 0,
+  "probed_at": "2026-12-12T15:19:49-05:00"
+ },
+ {
+  "k": "15.1",
+  "cited": false,
+  "named": false,
+  "uf": null,
+  "ex": "in Business at Johns Hopkins at Johns Hopkins doing this week? There are  [Highlight start] no upcoming events listed for the remainder of this week [Highlight end]  (through Sunday, December 13, 20",
+  "checkpoint": 0,
+  "probed_at": "2026-12-12T15:19:49-05:00"
+ },
+ {
+  "k": "16.0",
+  "cited": false,
+  "named": false,
+  "uf": null,
+  "ex": " is Hot Choco Night at Columbia? [Highlight start] There is no single official campus-wide event titled \"Hot Choco Night\" currently listed on Columbia University's public event calendars [Highlight ",
+  "checkpoint": 0,
+  "probed_at": "2026-12-12T15:19:49-05:00"
+ },
+ {
+  "k": "16.1",
+  "cited": false,
+  "named": false,
+  "uf": null,
+  "ex": "ia Queer and Asian (Q&A) at Columbia doing this week? [Highlight start] There are no publicly posted special events for Columbia Queer and Asian (Q&A) for this upcoming week [Highlight end]  (the we",
+  "checkpoint": 0,
+  "probed_at": "2026-12-12T15:19:49-05:00"
+ },
+ {
+  "k": "17.0",
+  "cited": false,
+  "named": false,
+  "uf": null,
+  "ex": " is Midnight Breakfast at Johns Hopkins? Midnight Breakfast at Johns Hopkins is hosted by the Center for Diversity and Inclusion (CDI) on Monday, December 14, 2026, from 11:00 PM to 1:00 AM at  [Hig",
+  "checkpoint": 0,
+  "probed_at": "2026-12-12T15:19:49-05:00"
+ },
+ {
+  "k": "17.1",
+  "cited": false,
+  "named": false,
+  "uf": null,
+  "ex": " for Diversity and Inclusion at Johns Hopkins doing this week? The Center for Diversity and Inclusion (CDI) at Johns Hopkins is  [Highlight start] hosting its annual Midnight Breakfast for finals we",
+  "checkpoint": 0,
+  "probed_at": "2026-12-12T15:19:49-05:00"
+ },
+ {
+  "k": "18.0",
+  "cited": true,
+  "named": false,
+  "uf": null,
+  "ex": " is End-of-Semester Dinner at Columbia? The upcoming End-of-Semester Dinner hosted by the Columbia University College Republicans (CUCR) takes place on Monday, December 14, 2026 at 6:30 PM at  [High",
+  "checkpoint": 0,
+  "probed_at": "2026-12-12T15:21:48-05:00"
+ },
+ {
+  "k": "18.1",
+  "cited": false,
+  "named": false,
+  "uf": null,
+  "ex": "ia University College Republicans at Columbia doing this week? According to the Columbia University College Republicans Facebook page, the club is hosting an End-of-Semester Dinner at V&T Pizzeria o",
+  "checkpoint": 0,
+  "probed_at": "2026-12-12T15:21:48-05:00"
+ },
+ {
+  "k": "19.0",
+  "cited": false,
+  "named": false,
+  "uf": null,
+  "ex": " is Fruit Paunch Improv formal show at Columbia? The Fruit Paunch Improv Formal Show at Columbia University takes place on  [Highlight start] Monday, December 14, 2026, at 8:00 PM in Lerner 555 (loc",
+  "checkpoint": 0,
+  "probed_at": "2026-12-12T15:21:48-05:00"
+ },
+ {
+  "k": "19.1",
+  "cited": false,
+  "named": false,
+  "uf": null,
+  "ex": "Paunch Improv at Columbia doing this week? Fruit Paunch Improv is  [Highlight start] hosting their Winter Formal Show [Highlight end]  (themed \"Fruit Paunch's wedding\") on Monday, December 14, 2026,",
+  "checkpoint": 0,
+  "probed_at": "2026-12-12T15:21:48-05:00"
+ },
+ {
+  "k": "20.0",
+  "cited": false,
+  "named": false,
+  "uf": null,
+  "ex": " is CLEFMAS Final Concert at Columbia? The Columbia Clefhangers' CLEFMAS Final Concert takes place on  [Highlight start] Monday, December 14, 2026, at 7:30 PM at St. Paul's Chapel on Columbia Univer",
+  "checkpoint": 0,
+  "probed_at": "2026-12-12T15:21:48-05:00"
+ },
+ {
+  "k": "20.1",
+  "cited": false,
+  "named": false,
+  "uf": null,
+  "ex": "ngers at Columbia doing this week? The Columbia Clefhangers are  [Highlight start] hosting their Fall 2026 Final Concert (\"Clefmas\") on Monday, December 14, 2026 at 7:30 PM [Highlight end]  at St. P",
+  "checkpoint": 0,
+  "probed_at": "2026-12-12T15:21:48-05:00"
+ },
+ {
+  "k": "21.0",
+  "cited": false,
+  "named": false,
+  "uf": null,
+  "ex": " is Japan-America Student Conference info session at Columbia? The upcoming Japan-America Student Conference (JASC79) information session promoted with Columbia University is taking place online on ",
+  "checkpoint": 0,
+  "probed_at": "2026-12-12T15:21:48-05:00"
+ },
+ {
+  "k": "21.1",
+  "cited": false,
+  "named": false,
+  "uf": null,
+  "ex": "ia Japanese Student Association at Columbia doing this week? The Columbia University Japanese Students Association (JSA) is  [Highlight start] co-hosting an upcoming 79th Japan-America Student Confe",
+  "checkpoint": 0,
+  "probed_at": "2026-12-12T15:21:48-05:00"
+ },
+ {
+  "k": "22.0",
+  "cited": false,
+  "named": false,
+  "uf": null,
+  "ex": " is Affirming Neurodiversity in Scholarly Spaces at Northeastern? The online panel Culturally Competent Change Agency: A Conversation on Affirming Neurodiversity in Scholarly Spaces takes place on T",
+  "checkpoint": 0,
+  "probed_at": "2026-12-12T15:21:48-05:00"
+ },
+ {
+  "k": "22.1",
+  "cited": false,
+  "named": false,
+  "uf": null,
+  "ex": "te Student Education Research Association at Northeastern doing this week? This week, Northeastern’s Graduate Student Education Research Association (GSERA) is  [Highlight start] hosting an online p",
+  "checkpoint": 0,
+  "probed_at": "2026-12-12T15:23:52-05:00"
+ },
+ {
+  "k": "23.0",
+  "cited": false,
+  "named": false,
+  "uf": null,
+  "ex": " is RATROCK Fall 2026 Exhibition at Columbia? The RATROCK Fall 2026 Exhibition (Featured Artists Show) takes place on Tuesday, December 15, 2026, from 6:00 PM to 9:00 PM at  [Highlight start] 526 W ",
+  "checkpoint": 0,
+  "probed_at": "2026-12-12T15:23:52-05:00"
+ },
+ {
+  "k": "23.1",
+  "cited": false,
+  "named": false,
+  "uf": null,
+  "ex": "K Magazine at Columbia doing this week? RATROCK Magazine is hosting its Fall 2026 Featured Artist (FA) Show on Tuesday, December 15, 2026, from 6:00 PM to 9:00 PM.⁠ Instagram ·ratrockmag Event Detai",
+  "checkpoint": 0,
+  "probed_at": "2026-12-12T15:23:52-05:00"
+ },
+ {
+  "k": "24.0",
+  "cited": false,
+  "named": false,
+  "uf": null,
+  "ex": " is Mujeres Lounge study session at Columbia? The  [Highlight start] Mujeres Lounge is located in Brooks Hall on the Barnard College campus [Highlight end] , though no specific date or time for an u",
+  "checkpoint": 0,
+  "probed_at": "2026-12-12T15:23:52-05:00"
+ },
+ {
+  "k": "24.1",
+  "cited": false,
+  "named": false,
+  "uf": null,
+  "ex": "s at Columbia doing this week? [Highlight start] Mujeres at Barnard/Columbia does not have any public events listed for this week [Highlight end] , as the Fall 2026 semester is wrapping up.  Accordi",
+  "checkpoint": 0,
+  "probed_at": "2026-12-12T15:23:52-05:00"
+ },
+ {
+  "k": "25.0",
+  "cited": false,
+  "named": false,
+  "uf": null,
+  "ex": " is GradSWE End of Semester Party at Columbia? The GradSWE End of Semester Party at Columbia is on  [Highlight start] Wednesday, December 16, 2026, from 5:00 PM to 7:00 PM at Amity Hall Uptown [High",
+  "checkpoint": 0,
+  "probed_at": "2026-12-12T15:23:52-05:00"
+ },
+ {
+  "k": "25.1",
+  "cited": false,
+  "named": false,
+  "uf": null,
+  "ex": "ia Graduate Society of Women Engineers at Columbia doing this week? The Columbia Graduate Society of Women Engineers (GradSWE) is  [Highlight start] hosting an End of the Semester Celebration on Wed",
+  "checkpoint": 0,
+  "probed_at": "2026-12-12T15:23:52-05:00"
+ },
+ {
+  "k": "26.0",
+  "cited": false,
+  "named": false,
+  "uf": null,
+  "ex": " is Fuel Your Finals breakfast at NYU? [Highlight start] There is no public schedule listed for a \"Fuel Your Finals\" breakfast at NYU for the Fall 2026 exam period. [Highlight end]  While NYU's Heal",
+  "checkpoint": 0,
+  "probed_at": "2026-12-12T15:23:52-05:00"
+ },
+ {
+  "k": "26.1",
+  "cited": false,
+  "named": false,
+  "uf": null,
+  "ex": "lamic Center at NYU at NYU doing this week? The Islamic Center at NYU (ICNYU) has not published a public calendar specifically for this week (December 12–19, 2026), as mid-December typically marks N",
+  "checkpoint": 0,
+  "probed_at": "2026-12-12T15:23:52-05:00"
+ }
+]
