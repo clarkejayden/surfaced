@@ -1,0 +1,852 @@
+{
+  "planned_slots_per_arm": 30,
+  "cached_control_slots": 60,
+  "changed_queries": [
+    "replication.date_night.1",
+    "replication.date_night.2",
+    "replication.group_dinner.1"
+  ],
+  "changed_slots": 9,
+  "gated_slots_reusing_raw": 21,
+  "new_claude_attempts": 9,
+  "acquisition": {
+    "planned_unique_urls": 25,
+    "persisted_fetches": 23,
+    "earlier_unpersisted_attempts": 17,
+    "fetched_unique_urls": 23,
+    "useful_unique_urls": 3,
+    "accepted_page_query_instances": 3,
+    "page_query_instances_by_status": {
+      "budget_limited": 2,
+      "no_eligible_website": 1,
+      "ok": 24
+    }
+  },
+  "statuses": {
+    "google": {
+      "ok": 30
+    },
+    "baseline": {
+      "ok": 30
+    },
+    "candidate": {
+      "no_answer": 1,
+      "ok": 29
+    },
+    "gated": {
+      "no_answer": 2,
+      "ok": 28
+    }
+  },
+  "pastis_run_mentions_all_confirmed": {
+    "google": [
+      1,
+      30
+    ],
+    "baseline": [
+      3,
+      30
+    ],
+    "candidate": [
+      5,
+      29
+    ],
+    "gated": [
+      3,
+      28
+    ]
+  },
+  "pastis_google_positive_slots_full": [
+    [
+      "replication.group_dinner.1",
+      1
+    ]
+  ],
+  "all_arm_match": {
+    "matched_slots": 27,
+    "questions": 10,
+    "question_venue_cells": 110,
+    "binary_reference_observations": 297,
+    "google_panel_positive_runs": 21,
+    "slots_by_question": {
+      "replication.date_night.1": 3,
+      "replication.date_night.2": 1,
+      "replication.cheap_eats.1": 3,
+      "replication.cheap_eats.2": 3,
+      "replication.group_dinner.1": 2,
+      "replication.group_dinner.2": 3,
+      "replication.quick_lunch.1": 3,
+      "replication.quick_lunch.2": 3,
+      "replication.drinks.1": 3,
+      "replication.drinks.2": 3
+    },
+    "mae": {
+      "baseline": 0.08333333333333333,
+      "candidate": 0.09545454545454546,
+      "gated": 0.08333333333333333,
+      "intent_history": 0.0904040404040404
+    },
+    "brier": {
+      "baseline": 0.08131313131313131,
+      "candidate": 0.09545454545454546,
+      "gated": 0.08131313131313131,
+      "intent_history": 0.06178451178451179
+    },
+    "gated_minus_raw_mae": 0.0,
+    "pastis_run_mentions": {
+      "google": [
+        0,
+        27
+      ],
+      "baseline": [
+        3,
+        27
+      ],
+      "candidate": [
+        5,
+        27
+      ],
+      "gated": [
+        3,
+        27
+      ]
+    },
+    "pastis_question_inclusion": {
+      "baseline": {
+        "positive_recall": [
+          0,
+          0
+        ],
+        "false_inclusion": [
+          1,
+          10
+        ]
+      },
+      "candidate": {
+        "positive_recall": [
+          0,
+          0
+        ],
+        "false_inclusion": [
+          2,
+          10
+        ]
+      },
+      "gated": {
+        "positive_recall": [
+          0,
+          0
+        ],
+        "false_inclusion": [
+          1,
+          10
+        ]
+      }
+    },
+    "per_question": [
+      {
+        "prompt": "replication.date_night.1",
+        "matched_slots": 3,
+        "mae": {
+          "baseline": 0.21212121212121213,
+          "candidate": 0.24242424242424243,
+          "gated": 0.21212121212121213,
+          "intent_history": 0.1616161616161616
+        },
+        "brier": {
+          "baseline": 0.21212121212121213,
+          "candidate": 0.26262626262626265,
+          "gated": 0.21212121212121213,
+          "intent_history": 0.1122334455667789
+        }
+      },
+      {
+        "prompt": "replication.date_night.2",
+        "matched_slots": 1,
+        "mae": {
+          "baseline": 0.09090909090909091,
+          "candidate": 0.0,
+          "gated": 0.09090909090909091,
+          "intent_history": 0.21212121212121213
+        },
+        "brier": {
+          "baseline": 0.09090909090909091,
+          "candidate": 0.0,
+          "gated": 0.09090909090909091,
+          "intent_history": 0.13580246913580246
+        }
+      },
+      {
+        "prompt": "replication.cheap_eats.1",
+        "matched_slots": 3,
+        "mae": {
+          "baseline": 0.0606060606060606,
+          "candidate": 0.0606060606060606,
+          "gated": 0.0606060606060606,
+          "intent_history": 0.0404040404040404
+        },
+        "brier": {
+          "baseline": 0.06060606060606061,
+          "candidate": 0.06060606060606061,
+          "gated": 0.06060606060606061,
+          "intent_history": 0.031425364758698095
+        }
+      },
+      {
+        "prompt": "replication.cheap_eats.2",
+        "matched_slots": 3,
+        "mae": {
+          "baseline": 0.0606060606060606,
+          "candidate": 0.0606060606060606,
+          "gated": 0.0606060606060606,
+          "intent_history": 0.0404040404040404
+        },
+        "brier": {
+          "baseline": 0.06060606060606061,
+          "candidate": 0.06060606060606061,
+          "gated": 0.06060606060606061,
+          "intent_history": 0.031425364758698095
+        }
+      },
+      {
+        "prompt": "replication.group_dinner.1",
+        "matched_slots": 2,
+        "mae": {
+          "baseline": 0.13636363636363635,
+          "candidate": 0.3181818181818182,
+          "gated": 0.13636363636363635,
+          "intent_history": 0.11616161616161617
+        },
+        "brier": {
+          "baseline": 0.13636363636363635,
+          "candidate": 0.3181818181818182,
+          "gated": 0.13636363636363635,
+          "intent_history": 0.07239057239057241
+        }
+      },
+      {
+        "prompt": "replication.group_dinner.2",
+        "matched_slots": 3,
+        "mae": {
+          "baseline": 0.0606060606060606,
+          "candidate": 0.0606060606060606,
+          "gated": 0.0606060606060606,
+          "intent_history": 0.10101010101010101
+        },
+        "brier": {
+          "baseline": 0.04040404040404041,
+          "candidate": 0.04040404040404041,
+          "gated": 0.04040404040404041,
+          "intent_history": 0.047138047138047146
+        }
+      },
+      {
+        "prompt": "replication.quick_lunch.1",
+        "matched_slots": 3,
+        "mae": {
+          "baseline": 0.0303030303030303,
+          "candidate": 0.0303030303030303,
+          "gated": 0.0303030303030303,
+          "intent_history": 0.0404040404040404
+        },
+        "brier": {
+          "baseline": 0.030303030303030304,
+          "candidate": 0.030303030303030304,
+          "gated": 0.030303030303030304,
+          "intent_history": 0.026936026936026935
+        }
+      },
+      {
+        "prompt": "replication.quick_lunch.2",
+        "matched_slots": 3,
+        "mae": {
+          "baseline": 0.09090909090909091,
+          "candidate": 0.09090909090909091,
+          "gated": 0.09090909090909091,
+          "intent_history": 0.10101010101010101
+        },
+        "brier": {
+          "baseline": 0.09090909090909091,
+          "candidate": 0.09090909090909091,
+          "gated": 0.09090909090909091,
+          "intent_history": 0.07407407407407407
+        }
+      },
+      {
+        "prompt": "replication.drinks.1",
+        "matched_slots": 3,
+        "mae": {
+          "baseline": 0.0606060606060606,
+          "candidate": 0.0606060606060606,
+          "gated": 0.0606060606060606,
+          "intent_history": 0.0808080808080808
+        },
+        "brier": {
+          "baseline": 0.06060606060606061,
+          "candidate": 0.06060606060606061,
+          "gated": 0.06060606060606061,
+          "intent_history": 0.06509539842873176
+        }
+      },
+      {
+        "prompt": "replication.drinks.2",
+        "matched_slots": 3,
+        "mae": {
+          "baseline": 0.0303030303030303,
+          "candidate": 0.0303030303030303,
+          "gated": 0.0303030303030303,
+          "intent_history": 0.0101010101010101
+        },
+        "brier": {
+          "baseline": 0.030303030303030304,
+          "candidate": 0.030303030303030304,
+          "gated": 0.030303030303030304,
+          "intent_history": 0.02132435465768799
+        }
+      }
+    ]
+  },
+  "raw_gated_match": {
+    "matched_slots": 28,
+    "questions": 10,
+    "question_venue_cells": 110,
+    "binary_reference_observations": 308,
+    "google_panel_positive_runs": 23,
+    "slots_by_question": {
+      "replication.date_night.1": 3,
+      "replication.date_night.2": 1,
+      "replication.cheap_eats.1": 3,
+      "replication.cheap_eats.2": 3,
+      "replication.group_dinner.1": 3,
+      "replication.group_dinner.2": 3,
+      "replication.quick_lunch.1": 3,
+      "replication.quick_lunch.2": 3,
+      "replication.drinks.1": 3,
+      "replication.drinks.2": 3
+    },
+    "mae": {
+      "baseline": 0.08484848484848485,
+      "gated": 0.08787878787878788,
+      "intent_history": 0.0898989898989899
+    },
+    "brier": {
+      "baseline": 0.08282828282828283,
+      "gated": 0.08585858585858586,
+      "intent_history": 0.06363636363636363
+    },
+    "gated_minus_raw_mae": 0.003030303030303022,
+    "pastis_run_mentions": {
+      "google": [
+        1,
+        28
+      ],
+      "baseline": [
+        3,
+        28
+      ],
+      "gated": [
+        3,
+        28
+      ]
+    },
+    "pastis_question_inclusion": {
+      "baseline": {
+        "positive_recall": [
+          0,
+          1
+        ],
+        "false_inclusion": [
+          1,
+          9
+        ]
+      },
+      "gated": {
+        "positive_recall": [
+          0,
+          1
+        ],
+        "false_inclusion": [
+          1,
+          9
+        ]
+      }
+    },
+    "per_question": [
+      {
+        "prompt": "replication.date_night.1",
+        "matched_slots": 3,
+        "mae": {
+          "baseline": 0.21212121212121213,
+          "gated": 0.21212121212121213,
+          "intent_history": 0.1616161616161616
+        },
+        "brier": {
+          "baseline": 0.21212121212121213,
+          "gated": 0.21212121212121213,
+          "intent_history": 0.1122334455667789
+        }
+      },
+      {
+        "prompt": "replication.date_night.2",
+        "matched_slots": 1,
+        "mae": {
+          "baseline": 0.09090909090909091,
+          "gated": 0.09090909090909091,
+          "intent_history": 0.21212121212121213
+        },
+        "brier": {
+          "baseline": 0.09090909090909091,
+          "gated": 0.09090909090909091,
+          "intent_history": 0.13580246913580246
+        }
+      },
+      {
+        "prompt": "replication.cheap_eats.1",
+        "matched_slots": 3,
+        "mae": {
+          "baseline": 0.0606060606060606,
+          "gated": 0.0606060606060606,
+          "intent_history": 0.0404040404040404
+        },
+        "brier": {
+          "baseline": 0.06060606060606061,
+          "gated": 0.06060606060606061,
+          "intent_history": 0.031425364758698095
+        }
+      },
+      {
+        "prompt": "replication.cheap_eats.2",
+        "matched_slots": 3,
+        "mae": {
+          "baseline": 0.0606060606060606,
+          "gated": 0.0606060606060606,
+          "intent_history": 0.0404040404040404
+        },
+        "brier": {
+          "baseline": 0.06060606060606061,
+          "gated": 0.06060606060606061,
+          "intent_history": 0.031425364758698095
+        }
+      },
+      {
+        "prompt": "replication.group_dinner.1",
+        "matched_slots": 3,
+        "mae": {
+          "baseline": 0.15151515151515152,
+          "gated": 0.18181818181818182,
+          "intent_history": 0.11111111111111112
+        },
+        "brier": {
+          "baseline": 0.15151515151515152,
+          "gated": 0.18181818181818182,
+          "intent_history": 0.09090909090909091
+        }
+      },
+      {
+        "prompt": "replication.group_dinner.2",
+        "matched_slots": 3,
+        "mae": {
+          "baseline": 0.0606060606060606,
+          "gated": 0.0606060606060606,
+          "intent_history": 0.10101010101010101
+        },
+        "brier": {
+          "baseline": 0.04040404040404041,
+          "gated": 0.04040404040404041,
+          "intent_history": 0.047138047138047146
+        }
+      },
+      {
+        "prompt": "replication.quick_lunch.1",
+        "matched_slots": 3,
+        "mae": {
+          "baseline": 0.0303030303030303,
+          "gated": 0.0303030303030303,
+          "intent_history": 0.0404040404040404
+        },
+        "brier": {
+          "baseline": 0.030303030303030304,
+          "gated": 0.030303030303030304,
+          "intent_history": 0.026936026936026935
+        }
+      },
+      {
+        "prompt": "replication.quick_lunch.2",
+        "matched_slots": 3,
+        "mae": {
+          "baseline": 0.09090909090909091,
+          "gated": 0.09090909090909091,
+          "intent_history": 0.10101010101010101
+        },
+        "brier": {
+          "baseline": 0.09090909090909091,
+          "gated": 0.09090909090909091,
+          "intent_history": 0.07407407407407407
+        }
+      },
+      {
+        "prompt": "replication.drinks.1",
+        "matched_slots": 3,
+        "mae": {
+          "baseline": 0.0606060606060606,
+          "gated": 0.0606060606060606,
+          "intent_history": 0.0808080808080808
+        },
+        "brier": {
+          "baseline": 0.06060606060606061,
+          "gated": 0.06060606060606061,
+          "intent_history": 0.06509539842873176
+        }
+      },
+      {
+        "prompt": "replication.drinks.2",
+        "matched_slots": 3,
+        "mae": {
+          "baseline": 0.0303030303030303,
+          "gated": 0.0303030303030303,
+          "intent_history": 0.0101010101010101
+        },
+        "brier": {
+          "baseline": 0.030303030303030304,
+          "gated": 0.030303030303030304,
+          "intent_history": 0.02132435465768799
+        }
+      }
+    ]
+  },
+  "complete_question_match": {
+    "matched_slots": 24,
+    "questions": 8,
+    "question_venue_cells": 88,
+    "binary_reference_observations": 264,
+    "google_panel_positive_runs": 17,
+    "slots_by_question": {
+      "replication.date_night.1": 3,
+      "replication.cheap_eats.1": 3,
+      "replication.cheap_eats.2": 3,
+      "replication.group_dinner.2": 3,
+      "replication.quick_lunch.1": 3,
+      "replication.quick_lunch.2": 3,
+      "replication.drinks.1": 3,
+      "replication.drinks.2": 3
+    },
+    "mae": {
+      "baseline": 0.07575757575757576,
+      "candidate": 0.07954545454545454,
+      "gated": 0.07575757575757576,
+      "intent_history": 0.07196969696969696
+    },
+    "brier": {
+      "baseline": 0.07323232323232323,
+      "candidate": 0.07954545454545454,
+      "gated": 0.07323232323232323,
+      "intent_history": 0.051206509539842876
+    },
+    "gated_minus_raw_mae": 0.0,
+    "pastis_run_mentions": {
+      "google": [
+        0,
+        24
+      ],
+      "baseline": [
+        3,
+        24
+      ],
+      "candidate": [
+        3,
+        24
+      ],
+      "gated": [
+        3,
+        24
+      ]
+    },
+    "pastis_question_inclusion": {
+      "baseline": {
+        "positive_recall": [
+          0,
+          0
+        ],
+        "false_inclusion": [
+          1,
+          8
+        ]
+      },
+      "candidate": {
+        "positive_recall": [
+          0,
+          0
+        ],
+        "false_inclusion": [
+          1,
+          8
+        ]
+      },
+      "gated": {
+        "positive_recall": [
+          0,
+          0
+        ],
+        "false_inclusion": [
+          1,
+          8
+        ]
+      }
+    },
+    "per_question": [
+      {
+        "prompt": "replication.date_night.1",
+        "matched_slots": 3,
+        "mae": {
+          "baseline": 0.21212121212121213,
+          "candidate": 0.24242424242424243,
+          "gated": 0.21212121212121213,
+          "intent_history": 0.1616161616161616
+        },
+        "brier": {
+          "baseline": 0.21212121212121213,
+          "candidate": 0.26262626262626265,
+          "gated": 0.21212121212121213,
+          "intent_history": 0.1122334455667789
+        }
+      },
+      {
+        "prompt": "replication.cheap_eats.1",
+        "matched_slots": 3,
+        "mae": {
+          "baseline": 0.0606060606060606,
+          "candidate": 0.0606060606060606,
+          "gated": 0.0606060606060606,
+          "intent_history": 0.0404040404040404
+        },
+        "brier": {
+          "baseline": 0.06060606060606061,
+          "candidate": 0.06060606060606061,
+          "gated": 0.06060606060606061,
+          "intent_history": 0.031425364758698095
+        }
+      },
+      {
+        "prompt": "replication.cheap_eats.2",
+        "matched_slots": 3,
+        "mae": {
+          "baseline": 0.0606060606060606,
+          "candidate": 0.0606060606060606,
+          "gated": 0.0606060606060606,
+          "intent_history": 0.0404040404040404
+        },
+        "brier": {
+          "baseline": 0.06060606060606061,
+          "candidate": 0.06060606060606061,
+          "gated": 0.06060606060606061,
+          "intent_history": 0.031425364758698095
+        }
+      },
+      {
+        "prompt": "replication.group_dinner.2",
+        "matched_slots": 3,
+        "mae": {
+          "baseline": 0.0606060606060606,
+          "candidate": 0.0606060606060606,
+          "gated": 0.0606060606060606,
+          "intent_history": 0.10101010101010101
+        },
+        "brier": {
+          "baseline": 0.04040404040404041,
+          "candidate": 0.04040404040404041,
+          "gated": 0.04040404040404041,
+          "intent_history": 0.047138047138047146
+        }
+      },
+      {
+        "prompt": "replication.quick_lunch.1",
+        "matched_slots": 3,
+        "mae": {
+          "baseline": 0.0303030303030303,
+          "candidate": 0.0303030303030303,
+          "gated": 0.0303030303030303,
+          "intent_history": 0.0404040404040404
+        },
+        "brier": {
+          "baseline": 0.030303030303030304,
+          "candidate": 0.030303030303030304,
+          "gated": 0.030303030303030304,
+          "intent_history": 0.026936026936026935
+        }
+      },
+      {
+        "prompt": "replication.quick_lunch.2",
+        "matched_slots": 3,
+        "mae": {
+          "baseline": 0.09090909090909091,
+          "candidate": 0.09090909090909091,
+          "gated": 0.09090909090909091,
+          "intent_history": 0.10101010101010101
+        },
+        "brier": {
+          "baseline": 0.09090909090909091,
+          "candidate": 0.09090909090909091,
+          "gated": 0.09090909090909091,
+          "intent_history": 0.07407407407407407
+        }
+      },
+      {
+        "prompt": "replication.drinks.1",
+        "matched_slots": 3,
+        "mae": {
+          "baseline": 0.0606060606060606,
+          "candidate": 0.0606060606060606,
+          "gated": 0.0606060606060606,
+          "intent_history": 0.0808080808080808
+        },
+        "brier": {
+          "baseline": 0.06060606060606061,
+          "candidate": 0.06060606060606061,
+          "gated": 0.06060606060606061,
+          "intent_history": 0.06509539842873176
+        }
+      },
+      {
+        "prompt": "replication.drinks.2",
+        "matched_slots": 3,
+        "mae": {
+          "baseline": 0.0303030303030303,
+          "candidate": 0.0303030303030303,
+          "gated": 0.0303030303030303,
+          "intent_history": 0.0101010101010101
+        },
+        "brier": {
+          "baseline": 0.030303030303030304,
+          "candidate": 0.030303030303030304,
+          "gated": 0.030303030303030304,
+          "intent_history": 0.02132435465768799
+        }
+      }
+    ]
+  },
+  "changed_question_match": {
+    "matched_slots": 6,
+    "questions": 3,
+    "question_venue_cells": 33,
+    "binary_reference_observations": 66,
+    "google_panel_positive_runs": 8,
+    "slots_by_question": {
+      "replication.date_night.1": 3,
+      "replication.date_night.2": 1,
+      "replication.group_dinner.1": 2
+    },
+    "mae": {
+      "baseline": 0.14646464646464646,
+      "candidate": 0.18686868686868688,
+      "gated": 0.14646464646464646,
+      "intent_history": 0.1632996632996633
+    },
+    "brier": {
+      "baseline": 0.14646464646464646,
+      "candidate": 0.1936026936026936,
+      "gated": 0.14646464646464646,
+      "intent_history": 0.10680882903105125
+    },
+    "gated_minus_raw_mae": 0.0,
+    "pastis_run_mentions": {
+      "google": [
+        0,
+        6
+      ],
+      "baseline": [
+        3,
+        6
+      ],
+      "candidate": [
+        5,
+        6
+      ],
+      "gated": [
+        3,
+        6
+      ]
+    },
+    "pastis_question_inclusion": {
+      "baseline": {
+        "positive_recall": [
+          0,
+          0
+        ],
+        "false_inclusion": [
+          1,
+          3
+        ]
+      },
+      "candidate": {
+        "positive_recall": [
+          0,
+          0
+        ],
+        "false_inclusion": [
+          2,
+          3
+        ]
+      },
+      "gated": {
+        "positive_recall": [
+          0,
+          0
+        ],
+        "false_inclusion": [
+          1,
+          3
+        ]
+      }
+    },
+    "per_question": [
+      {
+        "prompt": "replication.date_night.1",
+        "matched_slots": 3,
+        "mae": {
+          "baseline": 0.21212121212121213,
+          "candidate": 0.24242424242424243,
+          "gated": 0.21212121212121213,
+          "intent_history": 0.1616161616161616
+        },
+        "brier": {
+          "baseline": 0.21212121212121213,
+          "candidate": 0.26262626262626265,
+          "gated": 0.21212121212121213,
+          "intent_history": 0.1122334455667789
+        }
+      },
+      {
+        "prompt": "replication.date_night.2",
+        "matched_slots": 1,
+        "mae": {
+          "baseline": 0.09090909090909091,
+          "candidate": 0.0,
+          "gated": 0.09090909090909091,
+          "intent_history": 0.21212121212121213
+        },
+        "brier": {
+          "baseline": 0.09090909090909091,
+          "candidate": 0.0,
+          "gated": 0.09090909090909091,
+          "intent_history": 0.13580246913580246
+        }
+      },
+      {
+        "prompt": "replication.group_dinner.1",
+        "matched_slots": 2,
+        "mae": {
+          "baseline": 0.13636363636363635,
+          "candidate": 0.3181818181818182,
+          "gated": 0.13636363636363635,
+          "intent_history": 0.11616161616161617
+        },
+        "brier": {
+          "baseline": 0.13636363636363635,
+          "candidate": 0.3181818181818182,
+          "gated": 0.13636363636363635,
+          "intent_history": 0.07239057239057241
+        }
+      }
+    ]
+  }
+}
