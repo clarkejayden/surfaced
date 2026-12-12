@@ -156,6 +156,25 @@ def score(discovery_packet=ORIGINAL):
     diagnostics = {subset: {region: detection_deltas(questions, venues)
                              for region, venues in original.REGIONS.items()}
                    for subset, questions in groups.items()}
+    changed_questions = [candidate_rows[i:i+3] for i in range(0, len(rows), 3)
+                         if labels["slots"][i]["changed"]]
+    changed_attempts = [row for question in changed_questions for row in question]
+    differences = {
+        "changed_question_reference_positive_pastis": sum(
+            "pastis" in memberships(question, "google") for question in changed_questions),
+        "changed_question_reference_positive_panel_pairs": sum(
+            len(memberships(question, "google")) for question in changed_questions),
+        "changed_question_model_panel_pairs": {
+            arm: sum(len(memberships(question, arm)) for question in changed_questions)
+            for arm in ("baseline", "candidate")},
+        "changed_slot_status_transitions": dict(Counter(
+            row["baseline"]["status"] + "_to_" + row["candidate"]["status"]
+            for row in changed_attempts)),
+        "shared_scorable_slots_with_different_panel_labels": sum(
+            row["baseline"]["status"] == row["candidate"]["status"] == "ok" and
+            set(row["baseline"]["mentions"]) != set(row["candidate"]["mentions"])
+            for row in candidate_rows),
+    } if generated else None
     attempts = [attempt for row in manifest["slots"] for attempt in row["google"]["attempts"]]
     starts = [timestamp(attempt["started_at"]) for attempt in attempts]
     finishes = [timestamp(attempt["captured_at"]) for attempt in attempts]
@@ -170,7 +189,7 @@ def score(discovery_packet=ORIGINAL):
             "reference_last_captured_at": max(finishes).isoformat() if finishes else None,
             "reference_attempts_before_treatment_seal": sum(start < treatment_seal for start in starts),
             "reference_attempts_before_prediction_seal": sum(start < prediction_seal for start in starts),
-            "scoring": report if generated else None,
+            "scoring": report if generated else None, "input_differences": differences,
             "diagnostics": diagnostics if generated else {"sources_all_reference": diagnostics["sources_all_reference"]}}
 
 
