@@ -9,8 +9,9 @@
  * - percentages and statistics: must appear verbatim in the original (LIVE-GEO
  *   flagged every rewrite that added statistics)
  * - quotes: must appear verbatim in the original (no made-up reviews)
- * - awards and rankings ("award-winning", "Michelin", "#1", "best in NYC"): the
- *   phrase must appear in the original
+ * - awards and rankings ("award-winning", "Michelin", "#1", "best in NYC") and
+ *   superlatives ("best", "finest", "the only", "the first"): the phrase must
+ *   appear in the original
  * - online services that are not official: any sentence calling the service
  *   "official" (an easy, harmful conflation with the university's own portal)
  * Fenced code blocks (the JSON-LD we generate from the fact sheet) are skipped.
@@ -35,6 +36,9 @@ const QUOTE_RE = /[“"]([^”"]{12,})[”"]/g;
 const NUMBER_RE = /\b\d+(?:[.,]\d+)?\b/g;
 const PRAISE_RE =
   /\b(?:award[- ]winning|michelin(?:[- ]starred)?|james beard|zagat|top[- ]rated|highest[- ]rated|best[- ]rated|world[- ]famous|voted|#\s?1|number one|no\.\s?1|best (?:\w+ ){0,3}in (?:nyc|new york|manhattan|the city|town|the neighborhood|the meatpacking district)|rated \d(?:\.\d)? stars?)/gi;
+
+/** Superlatives and uniqueness claims with no number in them ("best onion soup anywhere", "the only French bistro"). */
+const SUPERLATIVE_RE = /\b(?:best|finest|greatest|unrivall?ed|unmatched|unbeatable|unparalleled|the only|the first)\b/gi;
 
 const norm = (s: string) => s.toLowerCase().replace(/\s+/g, " ");
 
@@ -101,6 +105,9 @@ export function unsupportedClaims(
     if (!orig.includes(norm(m[1]!))) reasons.push("quote not in the original");
   }
   for (const m of sentence.matchAll(PRAISE_RE)) {
+    if (!orig.includes(norm(m[0]))) reasons.push(`claim "${m[0]}" not in the original`);
+  }
+  for (const m of sentence.matchAll(SUPERLATIVE_RE)) {
     if (!orig.includes(norm(m[0]))) reasons.push(`claim "${m[0]}" not in the original`);
   }
   let rest = sentence;

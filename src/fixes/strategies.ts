@@ -67,6 +67,14 @@ function hoursLines(sheet: RestaurantFactSheet): string[] {
 }
 
 /** One plain sentence that answers "what and where" first, as engines quote it. */
+const VENUE_WORDS = /\b(?:restaurant|bistro|brasserie|bar|caf[eé]|tavern|pub|diner|steakhouse|trattoria|pizzeria|eatery|lounge|grill)\b/i;
+
+/** "French bistro" stays as written; "Italian" becomes "Italian restaurant". */
+function venuePhrase(cuisine: string): string {
+  return VENUE_WORDS.test(cuisine) ? cuisine : `${cuisine} restaurant`;
+}
+const withArticle = (phrase: string) => `${/^[aeiou]/i.test(phrase) ? "an" : "a"} ${phrase}`;
+
 export function leadSentence(sheet: FactSheet): string {
   if (sheet.type === "online_service") {
     const status = sheet.facts.official
@@ -74,7 +82,7 @@ export function leadSentence(sheet: FactSheet): string {
       : `It is independent and is not an official ${sheet.affiliation} service.`;
     return `${sheet.name} (${normalizeDomain(sheet.facts.website)}) is ${sheet.description.replace(/\.$/, "")}. ${status}`;
   }
-  const kind = sheet.cuisine ? `a ${sheet.cuisine.toLowerCase()} restaurant` : "a restaurant";
+  const kind = sheet.cuisine ? withArticle(venuePhrase(sheet.cuisine)) : "a restaurant";
   return `${sheet.name} is ${kind} at ${formatAddress(sheet.facts.address)} in ${sheet.area_name}.`;
 }
 
@@ -311,7 +319,9 @@ export async function generateRewrite(
   if (kind === "google_business_profile") markdown = clip(markdown, 750);
   const warnings: string[] = [];
   const before = input.snapshot.markdown.length;
-  if (before > 0 && markdown.length > before * MAX_GROWTH) {
+  // Template strategies insert their block right after the title, so a budget cut
+  // removes the original's tail, never the fix: no warning for them.
+  if (!strategy.template && before > 0 && markdown.length > before * MAX_GROWTH) {
     warnings.push(
       `Rewrite is ${(markdown.length / before).toFixed(2)}x the original length: 2a's per-page budget (fixed from the baseline) may clip the end, so check the edit is not flagged as clipped`,
     );

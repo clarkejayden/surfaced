@@ -2,7 +2,7 @@ import { test } from "node:test";
 import assert from "node:assert/strict";
 import { factCheckRewrite } from "./factcheck.js";
 import { estimateLift, formatLift, judgeLift, runFixTournament, type LiftEstimate } from "./lift.js";
-import { STRATEGIES, buildFixPackage, generateRewrite, pickStrategies } from "./strategies.js";
+import { STRATEGIES, buildFixPackage, generateRewrite, leadSentence, pickStrategies } from "./strategies.js";
 import { restaurantJsonLd } from "./jsonld.js";
 import { claudeRewriter, gptRewriter, rewriterFromEnv } from "./llm.js";
 import { addMissingHours, footerControl, removeCompetitorFaq, removeSection, runExperiment, whatIfListed } from "./diagnosis.js";
@@ -302,9 +302,29 @@ test("structured data goes near the top so 2a's page budget cannot clip it", asy
 });
 
 test("a rewrite much longer than the original carries a clipping warning", async () => {
-  const short = await generateRewrite(STRATEGIES.answer_first_faq, { snapshot: own, sheet });
-  assert.match(short.warnings[0]!, /page budget/);
+  const faq = await generateRewrite(STRATEGIES.answer_first_faq, { snapshot: own, sheet });
+  assert.deepEqual(faq.warnings, []); // templates insert at the top: a cut never reaches the fix
+  const longer = async () => `${own.markdown}\n\n${"Seafood by the river. ".repeat(10)}`;
+  const grown = await generateRewrite(STRATEGIES.content_improvement, { snapshot: own, sheet }, longer);
+  assert.match(grown.warnings[0]!, /page budget/);
   const llm = async () => own.markdown;
   const same = await generateRewrite(STRATEGIES.content_improvement, { snapshot: own, sheet }, llm);
   assert.deepEqual(same.warnings, []);
+});
+
+test("fact-check removes superlatives and 'the only' claims not in the original", () => {
+  const r = factCheckRewrite("Fresh fish daily. The best oysters anywhere. The only seafood spot on the river.", sheet, own.markdown);
+  assert.equal(r.removed.length, 2);
+  assert.equal(r.text.trim(), "Fresh fish daily.");
+  assert.equal(factCheckRewrite("The best oysters anywhere.", sheet, "We serve the best oysters anywhere.").removed.length, 0);
+});
+
+test("lead sentence keeps the cuisine as written and does not double the venue word", () => {
+  const s = (cuisine: string) => leadSentence({ ...sheet, cuisine });
+  assert.match(s("French bistro"), /is a French bistro at/);
+  assert.match(s("Italian"), /is an Italian restaurant at/);
+});
+
+test("structured data does not list vegetarian options as a cuisine", () => {
+  assert.doesNotMatch(JSON.stringify(restaurantJsonLd(sheet)), /Vegetarian options/);
 });

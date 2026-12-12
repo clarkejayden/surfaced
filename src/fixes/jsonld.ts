@@ -47,7 +47,8 @@ export function restaurantJsonLd(sheet: RestaurantFactSheet, extra: { sameAs?: s
     acceptsReservations: f.reservations.accepts,
     ...(extra.sameAs?.length ? { sameAs: extra.sameAs } : {}),
   };
-  if (f.menu.vegetarian_options) ld.servesCuisine = [sheet.cuisine, "Vegetarian options"].filter(Boolean);
+  // Vegetarian options are not a cuisine, and schema.org has no business-level diet
+  // field (suitableForDiet is per menu item), so the FAQ states it instead.
   if (f.accessibility.wheelchair) {
     ld.amenityFeature = [{ "@type": "LocationFeatureSpecification", name: "Wheelchair accessible", value: true }];
   }
