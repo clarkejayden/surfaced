@@ -1,5 +1,7 @@
 # Pastis calibration and handoff
 
+**Revised visibility baseline.** The [fresh 45-answer handoff](../pastis-organic/README.md) has the Google and simulator records and the matched-prompt comparison.
+
 The compact rehearsal overpredicts Pastis. On 18 matched held-out prompts, Google named it in 14 of 54 answers (25.9%). Claude Haiku named it in 43 of 49 scored answers (87.8%), a gap of +61.8 percentage points. The correlation across business mention rates was 0.650. This configuration is suitable for integration checks. Its lift estimates are too biased for a business-facing ranking claim.
 
 [Kian’s pinned real audit](https://github.com/clarkejayden/surfaced/tree/8c736dd5c0ed96178b1b418fe5a1cb589330f863/cache/exports/pastis) · [Full calibration results](heldout-result.json) · [Jayden’s factual-answer and edit bundle](../pastis-meatpacking/README.md)

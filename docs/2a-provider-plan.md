@@ -7,7 +7,7 @@ per target. A failed call returns an error for that answer. Select Gemini
 explicitly with `SIMULATOR_GOOGLE_PROVIDER=gemini` for fresh Gemini generations
 or replay of existing Gemini results. See the [simulator runbook](2a-simulator.md).
 
-**Status.** A live Haiku run on five frozen Brooklyn pages returned a scored answer citing three sources. Replaying it with credentials removed and network disabled reproduced the same report. Both Google and the simulation mentioned Beat the Bomb for that one prompt. Broader held-out calibration is pending.
+**Status.** A live Haiku run on five frozen Brooklyn pages returned a scored answer citing three sources. Replaying it with credentials removed and network disabled reproduced the same report. Both Google and the simulation mentioned Beat the Bomb for that one prompt. The [Pastis evaluation and 2b handoff](../cache/real/pastis-organic/README.md) covers 15 fresh questions and 45 scored answers on each side. The revised retrieval produced 11 Pastis mentions against 7 from Google. This measures baseline agreement with an unchanged website.
 
 ## Fresh answers and offline replay
 
