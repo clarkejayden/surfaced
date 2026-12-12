@@ -1,9 +1,18 @@
 import type { DashboardData } from "../../src/pipeline/dashboard.js";
+import type { Plan } from "../../src/plan/plan.js";
 import type { ProgressEvent } from "../../src/shared/types.js";
 
 export async function getSample(): Promise<DashboardData> {
   const r = await fetch("/api/sample");
   if (!r.ok) throw new Error(`Sample failed: HTTP ${r.status}`);
+  return r.json();
+}
+
+/** A saved real report, published as a static file in web/public/reports/<id>.json. */
+export async function getReport(id: string): Promise<DashboardData> {
+  if (!/^[a-z0-9_-]+$/.test(id)) throw new Error("Unknown report");
+  const r = await fetch(`/reports/${id}.json`);
+  if (!r.ok) throw new Error(`Couldn't open that report (HTTP ${r.status}).`);
   return r.json();
 }
 
@@ -22,13 +31,13 @@ export async function startRun(business: string, opts: { website?: string; sampl
  * Stream a run's progress: WebSocket on Netlify, polling elsewhere. Resolves
  * with the dashboard once the run is done.
  */
-export function followRun(runId: string, onEvent: (e: ProgressEvent) => void): Promise<DashboardData> {
+export function followRun<T = DashboardData>(runId: string, onEvent: (e: ProgressEvent) => void): Promise<T> {
   let seen = 0;
   const handle = (e: ProgressEvent) => {
     seen++;
     onEvent(e);
   };
-  const finish = async (): Promise<DashboardData> => {
+  const finish = async (): Promise<T> => {
     for (;;) {
       const r = await (await fetch(`/api/runs/${runId}`)).json();
       if (r.status === "done") return r.result;
@@ -83,4 +92,28 @@ export async function simulateChange(text: string): Promise<{ ok: boolean; messa
   const r = await fetch("/api/simulate", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ text }) });
   const body = await r.json().catch(() => ({}));
   return { ok: r.ok, message: body.error ?? body.message ?? "" };
+}
+
+/**
+ * The action plan for a business: computed at build time (scripts/build-plan.ts)
+ * and served as a static file. `available` is for live runs (POST /api/plan),
+ * which the deployed server doesn't offer yet.
+ */
+export async function getPlan(businessId: string): Promise<{ available: boolean; plan?: Plan }> {
+  if (!/^[a-z0-9_-]+$/.test(businessId)) return { available: false };
+  const r = await fetch(`/plans/${businessId}.json`);
+  const isJson = r.headers.get("content-type")?.includes("json");
+  return { available: false, plan: r.ok && isJson ? ((await r.json()) as Plan) : undefined };
+}
+
+/** Run the fix tournament live; follow it with followRun<Plan>(run_id, …). */
+export async function startPlan(businessId: string): Promise<{ run_id: string }> {
+  const r = await fetch("/api/plan", {
+    method: "POST",
+    headers: { "content-type": "application/json" },
+    body: JSON.stringify({ business_id: businessId }),
+  });
+  const body = await r.json();
+  if (!r.ok) throw new Error(body.error ?? `HTTP ${r.status}`);
+  return body;
 }

@@ -264,7 +264,7 @@ button.tr:hover { background: var(--soft); }
 .fd-k { font-size: 12px; color: var(--ink-3); margin: 20px 0 4px; }
 .fd-v { margin: 0; }
 .paste { border-radius: 8px; display: flex; gap: 14px; align-items: flex-start; background: var(--soft); border: 1px solid var(--line); padding: 14px 16px; }
-.paste p { margin: 0; flex: 1; }
+.paste p { margin: 0; flex: 1; white-space: pre-wrap; overflow-wrap: anywhere; max-height: 420px; overflow: auto; }
 
 .foot { display: flex; justify-content: space-between; gap: 16px; margin-top: 72px; padding-top: 16px; border-top: 1px solid var(--line); font-size: 12px; color: var(--ink-3); }
 .foot .link { color: var(--ink-3); }
@@ -353,3 +353,36 @@ mark.them { background: none; color: inherit; font-weight: 600; }
 .md table { border-collapse: collapse; width: 100%; margin: 8px 0 20px; font-size: 13px; }
 .md th, .md td { text-align: left; border-bottom: 1px solid var(--line); padding: 8px 8px 8px 0; vertical-align: top; }
 .md th { color: var(--ink-3); font-weight: 500; }
+
+/* ---- Your plan (results first) ---- */
+.stand-h { padding-top: 64px; }
+.plan { padding-top: 32px; }
+.plan-warn { display: flex; gap: 8px; align-items: center; font-size: 13px; color: var(--amber); background: #fdf6ea; border: 1px solid #f1e0bf; border-radius: 8px; padding: 10px 14px; margin: 0 0 12px; }
+.plan-list { display: grid; gap: 10px; }
+.plan-card { border: 1px solid var(--line); border-radius: 12px; padding: 18px 20px; display: grid; gap: 12px; background: #fff; }
+.plan-card.lead { border-color: #d7d0fb; box-shadow: 0 0 0 3px var(--you-soft); }
+.plan-card.done { opacity: .55; }
+.pc-h { display: grid; grid-template-columns: auto 1fr auto; gap: 14px; align-items: center; }
+.pc-n { width: 28px; height: 28px; border-radius: 999px; display: grid; place-items: center; background: #121212; color: #fff; font-size: 13px; }
+.plan-card.lead .pc-n { background: var(--you); }
+.pc-t h3 { margin: 0; font-size: 15px; font-weight: 600; }
+.pc-t p { margin: 2px 0 0; font-size: 12px; color: var(--ink-3); }
+.pc-eff { font-size: 13px; color: var(--ink-2); white-space: nowrap; }
+.pc-eff b { font-size: 18px; font-weight: 600; color: #121212; }
+.pc-eff.up b { color: var(--up); }
+.pc-why { margin: 0; font-size: 14px; color: var(--ink-2); }
+.pc-text summary { cursor: pointer; font-size: 13px; color: var(--ink-2); }
+.pc-text .paste { margin-top: 8px; white-space: pre-wrap; font-size: 13px; max-height: 280px; overflow: auto; }
+.pc-act { display: flex; gap: 8px; }
+.plan-offer { display: flex; justify-content: space-between; align-items: center; gap: 20px; border: 1px solid #d7d0fb; background: var(--you-soft); border-radius: 12px; padding: 20px 22px; }
+.plan-offer h2 { margin: 0 0 4px; font-size: 16px; font-weight: 600; }
+.plan-offer p { margin: 0; font-size: 13px; color: var(--ink-2); max-width: 520px; }
+.plan .pbar { margin-top: 14px; }
+.pf { display: grid; gap: 10px; }
+.pf-q { margin: 0; font-size: 14px; font-weight: 500; }
+.pf-row { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.pf-side { border: 1px solid var(--line); border-radius: 8px; padding: 10px 12px; display: grid; gap: 8px; }
+.pf-side.yes { border-color: #d7d0fb; }
+.pf-k { font-size: 12px; color: var(--ink-3); }
+.pf-ctl { margin-top: 10px; }
+@media (max-width: 720px) { .pf-row { grid-template-columns: 1fr; } .plan-offer { flex-direction: column; align-items: flex-start; } }
