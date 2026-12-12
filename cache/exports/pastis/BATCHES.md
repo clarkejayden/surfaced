@@ -1,0 +1,9 @@
+# Live audit batches: Pastis
+
+Every live check the site ran, newest last, pulled by `npm run sync-audits`.
+Each folder holds the shared export format (prompts.json, real.json,
+businesses.json, raw.json with answer text and citations) plus batch.json.
+
+| Batch | Engines | Mode | Runs | Answered | Named Pastis |
+| --- | --- | --- | ---: | ---: | ---: |
+| [2026-12-12 20:34 UTC](2026-12-12T20-34-02-646Z/) | Google AI Mode | fast | 1 | 10/10 | 1 |
