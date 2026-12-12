@@ -9,7 +9,17 @@
  * has confirmed.
  */
 import questionsFile from "../../prompts/accuracy_questions.json" with { type: "json" };
-import { confirmFactSheet, type FactSheet, type FactSheetDraft } from "../accuracy/factsheet.js";
+import onlineQuestionsFile from "../../prompts/accuracy_questions_online_service.json" with { type: "json" };
+import quadFile from "../../eval/businesses/quad/business.json" with { type: "json" };
+import {
+  confirmFactSheet,
+  draftFactSheet,
+  type BusinessInfo,
+  type BusinessType,
+  type FactSheet,
+  type FactSheetDraft,
+  type FactSourceReading,
+} from "../accuracy/factsheet.js";
 import { labelAnswer, renderQuestion, type AccuracyQuestion, type AccuracyResult } from "../accuracy/score.js";
 import { askEngine, type AreaSpec } from "../engines/index.js";
 import { PLAN_INPUTS } from "../plan/inputs.js";
@@ -28,6 +38,15 @@ export const QUESTION_LABELS: Record<string, string> = {
   reservations: "Reservations",
   vegetarian: "Vegetarian options",
   accessibility: "Wheelchair access",
+  // Online services (Quad)
+  website: "Website",
+  official: "Official status",
+  free: "Price (free or paid)",
+  signup: "How to sign up",
+  deadlines: "Application deadlines",
+  events: "Event listings",
+  mobile_app: "Mobile app",
+  contact: "Contact email",
 };
 
 export interface ConfirmedFacts {
@@ -36,8 +55,26 @@ export interface ConfirmedFacts {
   unverified: Set<string>;
 }
 
+interface FactFile {
+  business: BusinessInfo;
+  readings: FactSourceReading[];
+  corrections?: Record<string, unknown>;
+  unverified?: string[];
+}
+
+/**
+ * Confirmed facts for businesses with no frozen simulator set yet (so not in
+ * PLAN_INPUTS). Quad: eval/businesses/quad/business.json, confirmed by the team.
+ */
+const LIVE_FACTS: Record<string, FactFile> = { quad: quadFile as unknown as FactFile };
+
 /** The owner's confirmed facts, when we hold them for this business. */
 export function confirmedFactsFor(businessId: string): ConfirmedFacts | undefined {
+  const live = LIVE_FACTS[businessId];
+  if (live) {
+    const draft = draftFactSheet(live.business, live.readings);
+    return { draft, sheet: confirmFactSheet(draft, live.corrections as never), unverified: new Set(live.unverified ?? []) };
+  }
   const inputs = PLAN_INPUTS[businessId];
   if (!inputs) return undefined;
   const draft = inputs.data.draft as FactSheetDraft;
@@ -45,8 +82,9 @@ export function confirmedFactsFor(businessId: string): ConfirmedFacts | undefine
 }
 
 /** The fact questions we score: every question tied to a fact (not the identity probe). */
-export function factQuestions(): AccuracyQuestion[] {
-  return (questionsFile as { questions: AccuracyQuestion[] }).questions.filter((q) => q.fact !== null && q.id in QUESTION_LABELS);
+export function factQuestions(type: BusinessType = "restaurant_bar"): AccuracyQuestion[] {
+  const file = type === "online_service" ? onlineQuestionsFile : questionsFile;
+  return (file as { questions: AccuracyQuestion[] }).questions.filter((q) => q.fact !== null && q.id in QUESTION_LABELS);
 }
 
 /** One scored answer as a feed event. */
@@ -73,7 +111,7 @@ export async function checkFacts(opts: {
   concurrency?: number;
 }): Promise<AccuracyResult[]> {
   const out: AccuracyResult[] = [];
-  await mapPool(factQuestions(), opts.concurrency ?? 4, async (q) => {
+  await mapPool(factQuestions(opts.facts.sheet.type), opts.concurrency ?? 4, async (q) => {
     const question = renderQuestion(q, opts.facts.sheet);
     let result: AccuracyResult | null;
     try {
