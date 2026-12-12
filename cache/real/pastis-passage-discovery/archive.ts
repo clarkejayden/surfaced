@@ -37,7 +37,8 @@ async function capture<T extends Ordinary|PageBody>(directory: string, kind: "or
     return;
   }
   assert.notEqual(expectedSha,null);
-  assert.equal(item.id,key);
+  if (directory===discovery || item.id!==undefined) assert.equal(item.id,key);
+  else assert(typeof expectedSha==="string","Legacy capture requires sealed file identity");
   assert.deepEqual(item.args,args);
   assert(time(item.captured_at)<=time(frozenAt));
   if (expectedTime!==undefined) assert.equal(item.captured_at,expectedTime);
