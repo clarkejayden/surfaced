@@ -8,7 +8,7 @@ type Ordinary = {places?:Card[] | null};
 type PageBody = {statusCode:number; body:string};
 type Capture<T> = {
   id:string; args:unknown; captured_at:string; status:string; data:T|null;
-  attempt?:number; receipt_sha256?:string; attempts?:Array<{captured_at:string;started_at:string;status:string}>;
+  attempt?:number; started_at?:string; receipt_sha256?:string; attempts?:Array<{captured_at:string;started_at:string;status:string}>;
 };
 type Seal = {
   frozen_at:string; sha256:string; ranked_evidence_sha256:string;
@@ -62,7 +62,9 @@ async function capture<T extends Ordinary|PageBody>(directory: string, kind: "or
       }
     }
   } else {
-    const attempt = item.attempts?.at(-1);
+    const attempt = item.attempts?.at(-1) ?? (item.started_at && Number.isInteger(item.attempt) ? {
+      started_at:item.started_at,captured_at:item.captured_at,status:item.status,
+    } : undefined);
     assert(attempt && time(attempt.started_at)<=time(attempt.captured_at));
     assert.equal(item.captured_at,attempt.captured_at);
     assert.equal(item.status,attempt.status);
