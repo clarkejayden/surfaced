@@ -35,6 +35,12 @@ On all 30 planned prompts, both arms detected 1/6 Google-positive Pastis prompts
 
 The citation audit kept only explicit recommended names with a name match in the exact cited descriptive publisher passage. Under that audit, panel positive coverage was 1/40 → 3/40 and spurious pairs were 1/257 → 2/257. Pastis positive coverage was 0/6 → 1/6, and spurious pairs held at 1/21. Across all scorable runs, 5 of 32 baseline explicit panel recommendations and 10 of 26 candidate recommendations passed the citation audit. The audit also excludes local cards and search snippets from publisher support. The primary benchmark retains the original prose labels and abstention handling.
 
+## How much Google itself varied
+
+The [fast audits in PR #39](../../exports/pastis/BATCHES.md) cover the same ten prompt IDs. The 21:56 UTC export reproduces the morning run-0 answer text exactly on all ten. The 22:02 UTC export contains ten fresh answers. Comparing the first venue ID in each export’s ordered list, five questions kept the same first pick and five changed. Pastis appeared on one question in the morning and two in the fresh check. The added appearance was on the vegetarian group-dinner query.
+
+These are two captures per question, with place cards included in the audit’s lists. They give the demo a concrete example of natural variation. The 30-question simulator experiment above measures visible prose on a different question set, and this recheck alone cannot attribute a visibility change to an edit.
+
 ## Reproduce
 
 The public replay uses Python's standard library and runs without a key, raw page text, archived replies or a network connection.
