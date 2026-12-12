@@ -14,9 +14,10 @@
  * Every rewrite is cached by (provider, model, prompt), so a demo replays the
  * exact text the owner approved; CACHE_ONLY=1 turns a cache miss into an error.
  */
-import Anthropic from "@anthropic-ai/sdk";
+import type Anthropic from "@anthropic-ai/sdk";
 import { cached } from "../cache/cache.js";
 import type { LlmRewriter } from "./strategies.js";
+import { providerUrl } from "../util/providers.js";
 
 export const DEFAULT_CLAUDE_REWRITE_MODEL = "claude-opus-5-5";
 /** REWRITE_MODEL selects the workstream 2b rewriter model. */
@@ -38,7 +39,7 @@ export function gptRewriter(
   const call = async (prompt: { system: string; user: string }): Promise<string> => {
     const key = (opts.apiKey ?? process.env.OPENAI_API_KEY)?.trim();
     if (!key) throw new Error("Missing OPENAI_API_KEY for the GPT rewriter");
-    const response = await doFetch("https://api.openai.com/v1/chat/completions", {
+    const response = await doFetch(providerUrl("openai", "/chat/completions"), {
       method: "POST",
       headers: { "Content-Type": "application/json", Authorization: `Bearer ${key}` },
       body: JSON.stringify({
@@ -79,7 +80,11 @@ export function claudeRewriter(
   let client = opts.client;
 
   const call = async (prompt: { system: string; user: string }): Promise<string> => {
-    client ??= new Anthropic();
+    // Loaded on first use, through a variable so bundlers leave it out: the SDK is
+    // ~1.2 MB and only REWRITE_LLM=claude needs it. Bundling it into Netlify Server
+    // kept the server from starting within its 10 s limit.
+    const sdk: string = "@anthropic-ai/sdk";
+    client ??= new ((await import(sdk)) as typeof import("@anthropic-ai/sdk")).default();
     const res = await client.beta.messages.create({
       model,
       max_tokens: 16000,

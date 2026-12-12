@@ -16,6 +16,9 @@ Hackathon build. Venue: Bilt NYC, 837 Washington Street (Meatpacking District).
 | `src/scoring/` | The one scoring script: name matching, headline mention rate, metrics behind it | Everyone (change by agreement) |
 | `src/engines/` | String client (fetch, search, places, Google AI Mode with location, redirect-link resolution); ChatGPT (String endpoint opt-in, OpenAI web search fallback); cached `askEngine()` | Kian (1) |
 | `src/pipeline/` | Onboarding, roster and name discovery, audit, paragraph tracing, dashboard builder, live run | Kian (1, 3) |
+| `src/simulator/` | `simulate()` stub, paired-shuffle and edited-snapshot helpers | Kuljot (2a), Jayden (2b) |
+| `src/engines/` | String client (fetch, search, Google AI Mode with location); ChatGPT stub | Kian (1) |
+| `src/simulator/` | [2a design and 2b handoff](docs/2a-design.md) · [Simulator commands](docs/2a-simulator.md) | Kuljot (2a) |
 | `src/simulator/` | `simulate()`, paired-shuffle and edited-snapshot helpers. [2a design and 2b handoff](docs/2a-design.md) · [Simulator commands](docs/2a-simulator.md) | Kuljot (2a), Jayden (2b) |
 | `src/cache/` | File cache so the demo runs without live API calls (`CACHE_ONLY=1`) | Everyone |
 | `netlify/server/` | Netlify Server entry: run API and WebSocket progress feed; sample replay without keys | Kian (1) |
@@ -60,6 +63,7 @@ and `CACHE_ONLY=1`. Set
 `SIMULATOR_GOOGLE_PROVIDER=gemini` to generate with Gemini or replay saved Gemini
 results. Copy `.env.example` to `.env` and fill in the keys for the fresh paths
 you use. See the [simulator commands](docs/2a-simulator.md) and
+[held-out calibration plan](docs/2a-provider-plan.md).
 [provider plan and ChatGPT Search model status](docs/2a-provider-plan.md#chatgpt-search-model-status-on-december-12-2026). Jayden can use the
 [Pastis baseline and editable 2b handoff](cache/real/pastis-organic/README.md).
 
