@@ -150,6 +150,10 @@ export function extractPriceRange(
   // First range wins, so "mains are $26-$46, steaks $68-$74" reads as the mains.
   const range = /\$\s?(\d{1,4}(?:\.\d{2})?)\s*(?:-|–|—|to|and)\s*\$?\s?(\d{1,4}(?:\.\d{2})?)/.exec(text);
   if (range) return [Number(range[1]), Number(range[2])];
+  // A bare range with no $ ("costs around 35–45 per person") still beats a menu table's
+  // min-max. Two or three digits each side, not part of a time ("8:00–11:00"), phone or zip.
+  const bare = /(?<![\d:.$])(\d{2,3})\s*(?:-|–|—|to)\s*(\d{2,3})(?![\d:])(?!\s*(?:am|pm|a\.m|p\.m)\b)/i.exec(text);
+  if (bare && Number(bare[1]) < Number(bare[2])) return [Number(bare[1]), Number(bare[2])];
   const amounts = [...text.matchAll(/\$\s?(\d{1,4}(?:\.\d{2})?)(?!\d)/g)].map((m) => Number(m[1]));
   if (amounts.length) return [Math.min(...amounts), Math.max(...amounts)];
   const band = /(?:^|[\s(])(\${1,4})(?=[\s).,]|$)/.exec(text);

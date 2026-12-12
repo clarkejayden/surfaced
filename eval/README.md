@@ -46,7 +46,9 @@ first held-out number. It is small (6 answers, one engine, all correct, so it ne
 tests `wrong`/`outdated`), and one of the six is right for the wrong reason: the
 price answer writes "35–45" without a `$`, so the extractor skipped it and read the
 whole menu table ($29-$74), which still overlaps the sheet's $28-$46. Treat it as
-6 of 6 on labels, 5 of 6 on extraction.
+6 of 6 on labels, 5 of 6 on extraction. That held-out result stays as recorded; the
+no-`$` range was fixed afterwards (team OK, 2026-12-12), so round 2 is now in-sample too
+and the extractor reads its price as $35-$45.
 For the next honest number, collect a fresh round (`run: 2` for both engines, or a
 different business) and score it **without changing the scorer first**.
 
