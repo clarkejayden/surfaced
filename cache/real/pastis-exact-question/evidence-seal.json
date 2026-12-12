@@ -1,0 +1,21 @@
+{
+  "rules": {
+    "protocol.md": "f9d511969804e91e6ded74a85c995dd6102a9c088eebb70a8943c3c132bb23dc",
+    "passages.ts": "0bbe6d50b7812d4cf0ee55e186f76f28d02f53a7b8eef57b20d8f030e73de41c",
+    "archive.ts": "a0c9cb4cb1877de1e865775047aa43420fb661c09fb9ab70bbf4b23a65e273c7",
+    "treatment.ts": "8aa8ba0cb597b678f82ea95774211382ecc9d6f7063f8260f29dfd57c71fce37",
+    "freeze.ts": "9008392e9be024334a1ac3db8c50a0db520691c679125eda62764134ab15a8a0"
+  },
+  "archives": {
+    "fresh-validation": "e14259f4e2e18592786e051658eb2a3997511cb49f585d1c73797bbeebbfbbbf",
+    "discovery-validation": "a9a5c565451cd1d8303259f625c9988038b594fb6b4eee8a1ecc1418985e3921"
+  },
+  "files": {
+    "fresh-validation-primary.json": "f87085cee8868e4f50f00787b50b441d8455e50b0a1bf5904fe03aa5d9bfabdf",
+    "fresh-validation-original.json": "b288715839aacd02b1f35fa2c3ad2e3e49d62be91c653e06652b1e7ed7f9d480",
+    "fresh-validation-receipt.json": "5ec5925da43aa18ab69b28cb86b5610364646b258fef94dd4cba11d4bbbe864c",
+    "discovery-validation-primary.json": "004d648fbfdbb170793b922b142c65832c0eb47ea5fc48b51312886bf2abab7e",
+    "discovery-validation-original.json": "f27113e69a94cafd80a3ba7ae6f65f3316012b191113c745868216aa83e1b447",
+    "discovery-validation-receipt.json": "57cce129e1b5135261ccf5e2d880b8e4002ce5c597a7497ffef4701ae6c1e6ca"
+  }
+}

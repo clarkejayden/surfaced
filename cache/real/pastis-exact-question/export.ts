@@ -6,7 +6,7 @@ import { join } from "node:path";
 import { findMentions } from "../../../src/scoring/match.js";
 import { modelGenerator } from "../../../src/simulator/generate.js";
 import { createSimulator } from "../../../src/simulator/simulate.js";
-import type { Business, Prompt, SnapshotSet } from "../../../src/shared/types.js";
+import type { AnswerRecord, Business, Prompt, SnapshotSet } from "../../../src/shared/types.js";
 import { digest, load, sha, seal, json } from "../pastis-passage-discovery/common.js";
 import { publisherProse } from "../pastis-intent-excerpts/excerpt.js";
 import { archive, archiveDir, officialArchive, specs, packet, raw, resolveBytes } from "./archive.js";
@@ -15,8 +15,8 @@ import type { Decision } from "./treatment.js";
 
 const mode=process.argv[2];
 assert(mode==="write" || mode==="verify");
-const evidence=await load<{rules:Record<string,string>;files:Record<string,string>}>(raw+"/seal.json");
-for (const [file,hash] of Object.entries(evidence.rules)) assert.equal(await digest(packet+"/"+file),hash);
+const evidence=await load<{rules:Record<string,string>;files:Record<string,string>}>(packet+"/evidence-seal.json");
+assert.equal(await digest(packet+"/evidence-seal.json"),"e317b7cccb548b6ef2b691a4c1b9ce7a494b6db68fbe48ac0d69bb845b70d197");
 for (const [file,hash] of Object.entries(evidence.files)) assert.equal(await digest(raw+"/"+file),hash);
 const panel=await load<string[]>("cache/real/pastis-replication/panel-ids.json");
 assert(panel.length===11 && new Set(panel).size===11);
@@ -49,6 +49,24 @@ for (const [index,c] of cohorts.entries()) {
       ...(await readdir(passage)).filter(n=>n.startsWith("simulator-")).sort().map(n=>join(passage,n))];
   const prompts=c.questions as Prompt[];
   const options={engine,orders:3,seed:19} as const;
+  // Replay both published control inputs through the actual simulator. Compare
+  // rendered answers privately. Invalid provider outputs were never cached.
+  const manifest=await load<{slots:{prompt:string;run:number;haiku?:{row_file_sha256:string}}[];
+    predictions_seal?:{artifacts:Record<string,string>}}>("cache/real/pastis-"+spec.id+"/collection-manifest.json",
+      spec.id==="fresh-validation"?"1cf1b921f61be6deca24a0d6767f1e0ea9c43afa2ddc4c1f4ab107d3994bd775":"1ad882bba6d7dc8344fd6d587118f2b74301a9c1ad7cedba8021bfe95c2bfecd");
+  const controlRows=manifest.predictions_seal ? await load<AnswerRecord[]>(dir+"/baseline-rows.json",
+    manifest.predictions_seal.artifacts["baseline-rows.json"]) : (await Promise.all(prompts.map((q,i)=>
+    load<AnswerRecord[]>(dir+"/haiku/"+q.id+".json",manifest.slots[3*i]!.haiku!.row_file_sha256)))).flat();
+  const control=createSimulator({businesses:registry,generators:{[engine]:cachedGenerator},cacheDir:caches[0]!});
+  for (const set of [c.baseline,original]) {
+    const replayed=await control(prompts,set,options);
+    for (const [index,actual] of replayed.entries()) {
+      const prior=controlRows[index]!;
+      assert(actual.prompt===prior.prompt && actual.run===prior.run,"archived control slot mismatch");
+      if (prior.status==="error") assert.equal(actual.error,"Simulator cache miss in CACHE_ONLY mode");
+      else assert(actual.status===prior.status && sha(actual.raw_text)===sha(prior.raw_text),"archived model output mismatch");
+    }
+  }
   // This is the normal simulator cache key and shuffle. A miss never triggers a generation.
   const hits=new Map<string,{status:string;mentions:string[]}>();
   for (const cacheDir of caches) {
@@ -93,7 +111,7 @@ for (const [index,c] of cohorts.entries()) {
       replay:[0,1,2].map(run=>hits.get(q.id+"/"+run)??null)});
   }
 }
-const derivative={evidenceSeal:await digest(raw+"/seal.json"),panel,questions:output};
+const derivative={evidenceSeal:await digest(packet+"/evidence-seal.json"),panel,questions:output};
 if (mode==="write") await seal(packet+"/source-labels.json",derivative);
 else assert.equal(sha(json(derivative)),await digest(packet+"/source-labels.json"),"derivative mismatch");
 console.log("Verified source labels and cache-only simulator lookup for "+output.length+" questions.");

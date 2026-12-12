@@ -1,0 +1,1055 @@
+{
+  "source_labels_sha256": "9720800bfae48063cbc14b06701753af23323f7d8a59272cb1712e27d6c59166",
+  "cohorts": {
+    "fresh-validation": {
+      "questions": 30,
+      "ordinary_ok": 30,
+      "source_slots": 316,
+      "baseline_page_characters": 213324,
+      "primary_page_characters": 56435,
+      "primary_changed": 30,
+      "original_plan_changed": 0,
+      "questions_with_zero_primary_page_bytes": 8,
+      "questions_with_a_missing_primary_URL": 26,
+      "primary_acquisition": {
+        "statuses": {
+          "fetch-error": 1,
+          "missing-bytes": 47,
+          "no-bound-passage": 40
+        },
+        "channelStatuses": {
+          "card/missing-bytes": 28,
+          "card/no-bound-passage": 16,
+          "organic/fetch-error": 1,
+          "organic/missing-bytes": 19,
+          "organic/no-bound-passage": 24
+        },
+        "byteSources": {
+          "fresh-validation": 24,
+          "official": 16
+        }
+      },
+      "original_plan_acquisition": {
+        "statuses": {
+          "excluded-host": 60,
+          "fetch-error": 1,
+          "no-bound-passage": 29
+        },
+        "channelStatuses": {
+          "organic/excluded-host": 60,
+          "organic/fetch-error": 1,
+          "organic/no-bound-passage": 29
+        },
+        "byteSources": {
+          "fresh-validation": 29
+        }
+      },
+      "primary_sources": {
+        "target": {
+          "positive": 6,
+          "negative": 24,
+          "baseTP": 2,
+          "baseFP": 5,
+          "armTP": 2,
+          "armFP": 5,
+          "gainedTP": 0,
+          "lostTP": 0,
+          "gainedFP": 0,
+          "lostFP": 0
+        },
+        "panel": {
+          "positive": 44,
+          "negative": 286,
+          "baseTP": 17,
+          "baseFP": 18,
+          "armTP": 16,
+          "armFP": 18,
+          "gainedTP": 0,
+          "lostTP": 1,
+          "gainedFP": 0,
+          "lostFP": 0
+        }
+      },
+      "bound_target_gains": 0,
+      "original_plan_sources": {
+        "target": {
+          "positive": 6,
+          "negative": 24,
+          "baseTP": 2,
+          "baseFP": 5,
+          "armTP": 2,
+          "armFP": 5,
+          "gainedTP": 0,
+          "lostTP": 0,
+          "gainedFP": 0,
+          "lostFP": 0
+        },
+        "panel": {
+          "positive": 44,
+          "negative": 286,
+          "baseTP": 17,
+          "baseFP": 18,
+          "armTP": 17,
+          "armFP": 18,
+          "gainedTP": 0,
+          "lostTP": 0,
+          "gainedFP": 0,
+          "lostFP": 0
+        }
+      },
+      "scaffold_sources": {
+        "target": {
+          "positive": 6,
+          "negative": 24,
+          "baseTP": 2,
+          "baseFP": 5,
+          "armTP": 2,
+          "armFP": 4,
+          "gainedTP": 0,
+          "lostTP": 0,
+          "gainedFP": 0,
+          "lostFP": 1
+        },
+        "panel": {
+          "positive": 44,
+          "negative": 286,
+          "baseTP": 17,
+          "baseFP": 18,
+          "armTP": 16,
+          "armFP": 16,
+          "gainedTP": 0,
+          "lostTP": 1,
+          "gainedFP": 0,
+          "lostFP": 2
+        }
+      },
+      "primary_page_bound": {
+        "target": {
+          "positive": 6,
+          "negative": 24,
+          "baseTP": 2,
+          "baseFP": 5,
+          "armTP": 0,
+          "armFP": 0,
+          "gainedTP": 0,
+          "lostTP": 2,
+          "gainedFP": 0,
+          "lostFP": 5
+        },
+        "panel": {
+          "positive": 44,
+          "negative": 286,
+          "baseTP": 17,
+          "baseFP": 18,
+          "armTP": 0,
+          "armFP": 0,
+          "gainedTP": 0,
+          "lostTP": 17,
+          "gainedFP": 0,
+          "lostFP": 18
+        }
+      },
+      "original_page_bound": {
+        "target": {
+          "positive": 6,
+          "negative": 24,
+          "baseTP": 2,
+          "baseFP": 5,
+          "armTP": 0,
+          "armFP": 0,
+          "gainedTP": 0,
+          "lostTP": 2,
+          "gainedFP": 0,
+          "lostFP": 5
+        },
+        "panel": {
+          "positive": 44,
+          "negative": 286,
+          "baseTP": 17,
+          "baseFP": 18,
+          "armTP": 0,
+          "armFP": 0,
+          "gainedTP": 0,
+          "lostTP": 17,
+          "gainedFP": 0,
+          "lostFP": 18
+        }
+      },
+      "primary_full_prose_lexical": {
+        "target": {
+          "positive": 6,
+          "negative": 24,
+          "baseTP": 2,
+          "baseFP": 5,
+          "armTP": 0,
+          "armFP": 2,
+          "gainedTP": 0,
+          "lostTP": 2,
+          "gainedFP": 0,
+          "lostFP": 3
+        },
+        "panel": {
+          "positive": 44,
+          "negative": 286,
+          "baseTP": 17,
+          "baseFP": 18,
+          "armTP": 4,
+          "armFP": 8,
+          "gainedTP": 0,
+          "lostTP": 13,
+          "gainedFP": 0,
+          "lostFP": 10
+        }
+      },
+      "original_full_prose_lexical": {
+        "target": {
+          "positive": 6,
+          "negative": 24,
+          "baseTP": 2,
+          "baseFP": 5,
+          "armTP": 1,
+          "armFP": 1,
+          "gainedTP": 0,
+          "lostTP": 1,
+          "gainedFP": 0,
+          "lostFP": 4
+        },
+        "panel": {
+          "positive": 44,
+          "negative": 286,
+          "baseTP": 17,
+          "baseFP": 18,
+          "armTP": 2,
+          "armFP": 3,
+          "gainedTP": 0,
+          "lostTP": 15,
+          "gainedFP": 0,
+          "lostFP": 15
+        }
+      },
+      "exact_snippet_bound": {
+        "target": {
+          "positive": 6,
+          "negative": 24,
+          "baseTP": 2,
+          "baseFP": 5,
+          "armTP": 0,
+          "armFP": 0,
+          "gainedTP": 0,
+          "lostTP": 2,
+          "gainedFP": 0,
+          "lostFP": 5
+        },
+        "panel": {
+          "positive": 44,
+          "negative": 286,
+          "baseTP": 17,
+          "baseFP": 18,
+          "armTP": 0,
+          "armFP": 0,
+          "gainedTP": 0,
+          "lostTP": 17,
+          "gainedFP": 0,
+          "lostFP": 18
+        }
+      },
+      "exact_snippet_passages": 0,
+      "google_runs": {
+        "ok": 90
+      },
+      "baseline_runs": {
+        "error": 2,
+        "no_answer": 8,
+        "ok": 80
+      },
+      "primary_runs": {
+        "missing": 90
+      },
+      "baseline_scorable_questions": 29,
+      "primary_scorable_questions": 0,
+      "primary_render_cache_hits": 0,
+      "changed_render_cache_hits": 0,
+      "actual_baseline": {
+        "target": {
+          "positive": 6,
+          "negative": 23,
+          "baseTP": 1,
+          "baseFP": 1,
+          "armTP": 1,
+          "armFP": 1,
+          "gainedTP": 0,
+          "lostTP": 0,
+          "gainedFP": 0,
+          "lostFP": 0
+        },
+        "panel": {
+          "positive": 44,
+          "negative": 275,
+          "baseTP": 11,
+          "baseFP": 5,
+          "armTP": 11,
+          "armFP": 5,
+          "gainedTP": 0,
+          "lostTP": 0,
+          "gainedFP": 0,
+          "lostFP": 0
+        }
+      },
+      "actual_matched": {
+        "target": {
+          "positive": 0,
+          "negative": 0,
+          "baseTP": 0,
+          "baseFP": 0,
+          "armTP": 0,
+          "armFP": 0,
+          "gainedTP": 0,
+          "lostTP": 0,
+          "gainedFP": 0,
+          "lostFP": 0
+        },
+        "panel": {
+          "positive": 0,
+          "negative": 0,
+          "baseTP": 0,
+          "baseFP": 0,
+          "armTP": 0,
+          "armFP": 0,
+          "gainedTP": 0,
+          "lostTP": 0,
+          "gainedFP": 0,
+          "lostFP": 0
+        }
+      },
+      "actual_matched_changed": {
+        "target": {
+          "positive": 0,
+          "negative": 0,
+          "baseTP": 0,
+          "baseFP": 0,
+          "armTP": 0,
+          "armFP": 0,
+          "gainedTP": 0,
+          "lostTP": 0,
+          "gainedFP": 0,
+          "lostFP": 0
+        },
+        "panel": {
+          "positive": 0,
+          "negative": 0,
+          "baseTP": 0,
+          "baseFP": 0,
+          "armTP": 0,
+          "armFP": 0,
+          "gainedTP": 0,
+          "lostTP": 0,
+          "gainedFP": 0,
+          "lostFP": 0
+        }
+      }
+    },
+    "discovery-validation": {
+      "questions": 30,
+      "ordinary_ok": 30,
+      "source_slots": 276,
+      "baseline_page_characters": 192768,
+      "primary_page_characters": 50256,
+      "primary_changed": 29,
+      "original_plan_changed": 0,
+      "questions_with_zero_primary_page_bytes": 9,
+      "questions_with_a_missing_primary_URL": 25,
+      "primary_acquisition": {
+        "statuses": {
+          "missing-bytes": 44,
+          "no-bound-passage": 30
+        },
+        "channelStatuses": {
+          "card/missing-bytes": 33,
+          "card/no-bound-passage": 8,
+          "organic/missing-bytes": 11,
+          "organic/no-bound-passage": 22
+        },
+        "byteSources": {
+          "discovery-validation": 22,
+          "official": 8
+        }
+      },
+      "original_plan_acquisition": {
+        "statuses": {
+          "excluded-host": 60,
+          "no-bound-passage": 23
+        },
+        "channelStatuses": {
+          "organic/excluded-host": 60,
+          "organic/no-bound-passage": 23
+        },
+        "byteSources": {
+          "discovery-validation": 23
+        }
+      },
+      "primary_sources": {
+        "target": {
+          "positive": 2,
+          "negative": 28,
+          "baseTP": 0,
+          "baseFP": 1,
+          "armTP": 0,
+          "armFP": 1,
+          "gainedTP": 0,
+          "lostTP": 0,
+          "gainedFP": 0,
+          "lostFP": 0
+        },
+        "panel": {
+          "positive": 21,
+          "negative": 309,
+          "baseTP": 5,
+          "baseFP": 10,
+          "armTP": 5,
+          "armFP": 10,
+          "gainedTP": 0,
+          "lostTP": 0,
+          "gainedFP": 0,
+          "lostFP": 0
+        }
+      },
+      "bound_target_gains": 0,
+      "original_plan_sources": {
+        "target": {
+          "positive": 2,
+          "negative": 28,
+          "baseTP": 0,
+          "baseFP": 1,
+          "armTP": 0,
+          "armFP": 1,
+          "gainedTP": 0,
+          "lostTP": 0,
+          "gainedFP": 0,
+          "lostFP": 0
+        },
+        "panel": {
+          "positive": 21,
+          "negative": 309,
+          "baseTP": 5,
+          "baseFP": 10,
+          "armTP": 5,
+          "armFP": 10,
+          "gainedTP": 0,
+          "lostTP": 0,
+          "gainedFP": 0,
+          "lostFP": 0
+        }
+      },
+      "scaffold_sources": {
+        "target": {
+          "positive": 2,
+          "negative": 28,
+          "baseTP": 0,
+          "baseFP": 1,
+          "armTP": 0,
+          "armFP": 1,
+          "gainedTP": 0,
+          "lostTP": 0,
+          "gainedFP": 0,
+          "lostFP": 0
+        },
+        "panel": {
+          "positive": 21,
+          "negative": 309,
+          "baseTP": 5,
+          "baseFP": 10,
+          "armTP": 5,
+          "armFP": 10,
+          "gainedTP": 0,
+          "lostTP": 0,
+          "gainedFP": 0,
+          "lostFP": 0
+        }
+      },
+      "primary_page_bound": {
+        "target": {
+          "positive": 2,
+          "negative": 28,
+          "baseTP": 0,
+          "baseFP": 1,
+          "armTP": 0,
+          "armFP": 0,
+          "gainedTP": 0,
+          "lostTP": 0,
+          "gainedFP": 0,
+          "lostFP": 1
+        },
+        "panel": {
+          "positive": 21,
+          "negative": 309,
+          "baseTP": 5,
+          "baseFP": 10,
+          "armTP": 0,
+          "armFP": 0,
+          "gainedTP": 0,
+          "lostTP": 5,
+          "gainedFP": 0,
+          "lostFP": 10
+        }
+      },
+      "original_page_bound": {
+        "target": {
+          "positive": 2,
+          "negative": 28,
+          "baseTP": 0,
+          "baseFP": 1,
+          "armTP": 0,
+          "armFP": 0,
+          "gainedTP": 0,
+          "lostTP": 0,
+          "gainedFP": 0,
+          "lostFP": 1
+        },
+        "panel": {
+          "positive": 21,
+          "negative": 309,
+          "baseTP": 5,
+          "baseFP": 10,
+          "armTP": 0,
+          "armFP": 0,
+          "gainedTP": 0,
+          "lostTP": 5,
+          "gainedFP": 0,
+          "lostFP": 10
+        }
+      },
+      "primary_full_prose_lexical": {
+        "target": {
+          "positive": 2,
+          "negative": 28,
+          "baseTP": 0,
+          "baseFP": 1,
+          "armTP": 0,
+          "armFP": 0,
+          "gainedTP": 0,
+          "lostTP": 0,
+          "gainedFP": 0,
+          "lostFP": 1
+        },
+        "panel": {
+          "positive": 21,
+          "negative": 309,
+          "baseTP": 5,
+          "baseFP": 10,
+          "armTP": 2,
+          "armFP": 1,
+          "gainedTP": 0,
+          "lostTP": 3,
+          "gainedFP": 0,
+          "lostFP": 9
+        }
+      },
+      "original_full_prose_lexical": {
+        "target": {
+          "positive": 2,
+          "negative": 28,
+          "baseTP": 0,
+          "baseFP": 1,
+          "armTP": 0,
+          "armFP": 0,
+          "gainedTP": 0,
+          "lostTP": 0,
+          "gainedFP": 0,
+          "lostFP": 1
+        },
+        "panel": {
+          "positive": 21,
+          "negative": 309,
+          "baseTP": 5,
+          "baseFP": 10,
+          "armTP": 1,
+          "armFP": 0,
+          "gainedTP": 0,
+          "lostTP": 4,
+          "gainedFP": 0,
+          "lostFP": 10
+        }
+      },
+      "exact_snippet_bound": {
+        "target": {
+          "positive": 2,
+          "negative": 28,
+          "baseTP": 0,
+          "baseFP": 1,
+          "armTP": 0,
+          "armFP": 0,
+          "gainedTP": 0,
+          "lostTP": 0,
+          "gainedFP": 0,
+          "lostFP": 1
+        },
+        "panel": {
+          "positive": 21,
+          "negative": 309,
+          "baseTP": 5,
+          "baseFP": 10,
+          "armTP": 0,
+          "armFP": 0,
+          "gainedTP": 0,
+          "lostTP": 5,
+          "gainedFP": 0,
+          "lostFP": 10
+        }
+      },
+      "exact_snippet_passages": 0,
+      "google_runs": {
+        "ok": 90
+      },
+      "baseline_runs": {
+        "error": 2,
+        "no_answer": 32,
+        "ok": 56
+      },
+      "primary_runs": {
+        "missing": 87,
+        "ok": 3
+      },
+      "baseline_scorable_questions": 23,
+      "primary_scorable_questions": 1,
+      "primary_render_cache_hits": 3,
+      "changed_render_cache_hits": 0,
+      "actual_baseline": {
+        "target": {
+          "positive": 1,
+          "negative": 22,
+          "baseTP": 0,
+          "baseFP": 0,
+          "armTP": 0,
+          "armFP": 0,
+          "gainedTP": 0,
+          "lostTP": 0,
+          "gainedFP": 0,
+          "lostFP": 0
+        },
+        "panel": {
+          "positive": 14,
+          "negative": 239,
+          "baseTP": 2,
+          "baseFP": 2,
+          "armTP": 2,
+          "armFP": 2,
+          "gainedTP": 0,
+          "lostTP": 0,
+          "gainedFP": 0,
+          "lostFP": 0
+        }
+      },
+      "actual_matched": {
+        "target": {
+          "positive": 0,
+          "negative": 1,
+          "baseTP": 0,
+          "baseFP": 0,
+          "armTP": 0,
+          "armFP": 0,
+          "gainedTP": 0,
+          "lostTP": 0,
+          "gainedFP": 0,
+          "lostFP": 0
+        },
+        "panel": {
+          "positive": 1,
+          "negative": 10,
+          "baseTP": 0,
+          "baseFP": 0,
+          "armTP": 0,
+          "armFP": 0,
+          "gainedTP": 0,
+          "lostTP": 0,
+          "gainedFP": 0,
+          "lostFP": 0
+        }
+      },
+      "actual_matched_changed": {
+        "target": {
+          "positive": 0,
+          "negative": 0,
+          "baseTP": 0,
+          "baseFP": 0,
+          "armTP": 0,
+          "armFP": 0,
+          "gainedTP": 0,
+          "lostTP": 0,
+          "gainedFP": 0,
+          "lostFP": 0
+        },
+        "panel": {
+          "positive": 0,
+          "negative": 0,
+          "baseTP": 0,
+          "baseFP": 0,
+          "armTP": 0,
+          "armFP": 0,
+          "gainedTP": 0,
+          "lostTP": 0,
+          "gainedFP": 0,
+          "lostFP": 0
+        }
+      }
+    }
+  },
+  "pooled": {
+    "questions": 60,
+    "ordinary_ok": 60,
+    "source_slots": 592,
+    "baseline_page_characters": 406092,
+    "primary_page_characters": 106691,
+    "primary_changed": 59,
+    "original_plan_changed": 0,
+    "questions_with_zero_primary_page_bytes": 17,
+    "questions_with_a_missing_primary_URL": 51,
+    "primary_acquisition": {
+      "statuses": {
+        "fetch-error": 1,
+        "missing-bytes": 91,
+        "no-bound-passage": 70
+      },
+      "channelStatuses": {
+        "card/missing-bytes": 61,
+        "card/no-bound-passage": 24,
+        "organic/fetch-error": 1,
+        "organic/missing-bytes": 30,
+        "organic/no-bound-passage": 46
+      },
+      "byteSources": {
+        "discovery-validation": 22,
+        "fresh-validation": 24,
+        "official": 24
+      }
+    },
+    "original_plan_acquisition": {
+      "statuses": {
+        "excluded-host": 120,
+        "fetch-error": 1,
+        "no-bound-passage": 52
+      },
+      "channelStatuses": {
+        "organic/excluded-host": 120,
+        "organic/fetch-error": 1,
+        "organic/no-bound-passage": 52
+      },
+      "byteSources": {
+        "discovery-validation": 23,
+        "fresh-validation": 29
+      }
+    },
+    "primary_sources": {
+      "target": {
+        "positive": 8,
+        "negative": 52,
+        "baseTP": 2,
+        "baseFP": 6,
+        "armTP": 2,
+        "armFP": 6,
+        "gainedTP": 0,
+        "lostTP": 0,
+        "gainedFP": 0,
+        "lostFP": 0
+      },
+      "panel": {
+        "positive": 65,
+        "negative": 595,
+        "baseTP": 22,
+        "baseFP": 28,
+        "armTP": 21,
+        "armFP": 28,
+        "gainedTP": 0,
+        "lostTP": 1,
+        "gainedFP": 0,
+        "lostFP": 0
+      }
+    },
+    "bound_target_gains": 0,
+    "original_plan_sources": {
+      "target": {
+        "positive": 8,
+        "negative": 52,
+        "baseTP": 2,
+        "baseFP": 6,
+        "armTP": 2,
+        "armFP": 6,
+        "gainedTP": 0,
+        "lostTP": 0,
+        "gainedFP": 0,
+        "lostFP": 0
+      },
+      "panel": {
+        "positive": 65,
+        "negative": 595,
+        "baseTP": 22,
+        "baseFP": 28,
+        "armTP": 22,
+        "armFP": 28,
+        "gainedTP": 0,
+        "lostTP": 0,
+        "gainedFP": 0,
+        "lostFP": 0
+      }
+    },
+    "scaffold_sources": {
+      "target": {
+        "positive": 8,
+        "negative": 52,
+        "baseTP": 2,
+        "baseFP": 6,
+        "armTP": 2,
+        "armFP": 5,
+        "gainedTP": 0,
+        "lostTP": 0,
+        "gainedFP": 0,
+        "lostFP": 1
+      },
+      "panel": {
+        "positive": 65,
+        "negative": 595,
+        "baseTP": 22,
+        "baseFP": 28,
+        "armTP": 21,
+        "armFP": 26,
+        "gainedTP": 0,
+        "lostTP": 1,
+        "gainedFP": 0,
+        "lostFP": 2
+      }
+    },
+    "primary_page_bound": {
+      "target": {
+        "positive": 8,
+        "negative": 52,
+        "baseTP": 2,
+        "baseFP": 6,
+        "armTP": 0,
+        "armFP": 0,
+        "gainedTP": 0,
+        "lostTP": 2,
+        "gainedFP": 0,
+        "lostFP": 6
+      },
+      "panel": {
+        "positive": 65,
+        "negative": 595,
+        "baseTP": 22,
+        "baseFP": 28,
+        "armTP": 0,
+        "armFP": 0,
+        "gainedTP": 0,
+        "lostTP": 22,
+        "gainedFP": 0,
+        "lostFP": 28
+      }
+    },
+    "original_page_bound": {
+      "target": {
+        "positive": 8,
+        "negative": 52,
+        "baseTP": 2,
+        "baseFP": 6,
+        "armTP": 0,
+        "armFP": 0,
+        "gainedTP": 0,
+        "lostTP": 2,
+        "gainedFP": 0,
+        "lostFP": 6
+      },
+      "panel": {
+        "positive": 65,
+        "negative": 595,
+        "baseTP": 22,
+        "baseFP": 28,
+        "armTP": 0,
+        "armFP": 0,
+        "gainedTP": 0,
+        "lostTP": 22,
+        "gainedFP": 0,
+        "lostFP": 28
+      }
+    },
+    "primary_full_prose_lexical": {
+      "target": {
+        "positive": 8,
+        "negative": 52,
+        "baseTP": 2,
+        "baseFP": 6,
+        "armTP": 0,
+        "armFP": 2,
+        "gainedTP": 0,
+        "lostTP": 2,
+        "gainedFP": 0,
+        "lostFP": 4
+      },
+      "panel": {
+        "positive": 65,
+        "negative": 595,
+        "baseTP": 22,
+        "baseFP": 28,
+        "armTP": 6,
+        "armFP": 9,
+        "gainedTP": 0,
+        "lostTP": 16,
+        "gainedFP": 0,
+        "lostFP": 19
+      }
+    },
+    "original_full_prose_lexical": {
+      "target": {
+        "positive": 8,
+        "negative": 52,
+        "baseTP": 2,
+        "baseFP": 6,
+        "armTP": 1,
+        "armFP": 1,
+        "gainedTP": 0,
+        "lostTP": 1,
+        "gainedFP": 0,
+        "lostFP": 5
+      },
+      "panel": {
+        "positive": 65,
+        "negative": 595,
+        "baseTP": 22,
+        "baseFP": 28,
+        "armTP": 3,
+        "armFP": 3,
+        "gainedTP": 0,
+        "lostTP": 19,
+        "gainedFP": 0,
+        "lostFP": 25
+      }
+    },
+    "exact_snippet_bound": {
+      "target": {
+        "positive": 8,
+        "negative": 52,
+        "baseTP": 2,
+        "baseFP": 6,
+        "armTP": 0,
+        "armFP": 0,
+        "gainedTP": 0,
+        "lostTP": 2,
+        "gainedFP": 0,
+        "lostFP": 6
+      },
+      "panel": {
+        "positive": 65,
+        "negative": 595,
+        "baseTP": 22,
+        "baseFP": 28,
+        "armTP": 0,
+        "armFP": 0,
+        "gainedTP": 0,
+        "lostTP": 22,
+        "gainedFP": 0,
+        "lostFP": 28
+      }
+    },
+    "exact_snippet_passages": 0,
+    "google_runs": {
+      "ok": 180
+    },
+    "baseline_runs": {
+      "error": 4,
+      "no_answer": 40,
+      "ok": 136
+    },
+    "primary_runs": {
+      "missing": 177,
+      "ok": 3
+    },
+    "baseline_scorable_questions": 52,
+    "primary_scorable_questions": 1,
+    "primary_render_cache_hits": 3,
+    "changed_render_cache_hits": 0,
+    "actual_baseline": {
+      "target": {
+        "positive": 7,
+        "negative": 45,
+        "baseTP": 1,
+        "baseFP": 1,
+        "armTP": 1,
+        "armFP": 1,
+        "gainedTP": 0,
+        "lostTP": 0,
+        "gainedFP": 0,
+        "lostFP": 0
+      },
+      "panel": {
+        "positive": 58,
+        "negative": 514,
+        "baseTP": 13,
+        "baseFP": 7,
+        "armTP": 13,
+        "armFP": 7,
+        "gainedTP": 0,
+        "lostTP": 0,
+        "gainedFP": 0,
+        "lostFP": 0
+      }
+    },
+    "actual_matched": {
+      "target": {
+        "positive": 0,
+        "negative": 1,
+        "baseTP": 0,
+        "baseFP": 0,
+        "armTP": 0,
+        "armFP": 0,
+        "gainedTP": 0,
+        "lostTP": 0,
+        "gainedFP": 0,
+        "lostFP": 0
+      },
+      "panel": {
+        "positive": 1,
+        "negative": 10,
+        "baseTP": 0,
+        "baseFP": 0,
+        "armTP": 0,
+        "armFP": 0,
+        "gainedTP": 0,
+        "lostTP": 0,
+        "gainedFP": 0,
+        "lostFP": 0
+      }
+    },
+    "actual_matched_changed": {
+      "target": {
+        "positive": 0,
+        "negative": 0,
+        "baseTP": 0,
+        "baseFP": 0,
+        "armTP": 0,
+        "armFP": 0,
+        "gainedTP": 0,
+        "lostTP": 0,
+        "gainedFP": 0,
+        "lostFP": 0
+      },
+      "panel": {
+        "positive": 0,
+        "negative": 0,
+        "baseTP": 0,
+        "baseFP": 0,
+        "armTP": 0,
+        "armFP": 0,
+        "gainedTP": 0,
+        "lostTP": 0,
+        "gainedFP": 0,
+        "lostFP": 0
+      }
+    }
+  },
+  "gate": {
+    "positive_and_negative_target_in_each_cohort": true,
+    "bound_target_gain": false,
+    "no_lost_target_positive": true,
+    "at_most_one_new_target_false_inclusion": true,
+    "net_panel_positive_gain": false,
+    "new_panel_false_inclusions_within_gain": true
+  },
+  "prospective_eligible": false
+}

@@ -132,6 +132,17 @@ def main():
     panel = read(HERE.parent / "pastis-replication/panel-ids.json")
     assert panel == packet["panel"] and len(set(panel)) == 11 and "pastis" in panel
     all_rows = join(packet)
+    if sys.argv[1:] == ["--landmark"]:
+        # The panel includes Chelsea Market. Four original search questions use
+        # that name as a geographic landmark. This sensitivity cannot affect the gate.
+        named = {p["id"] for cohort in OBS for p in read(HERE.parent / ("pastis-" + cohort) / "prompts.json")
+                 if "chelsea market" in p["text"].lower()}
+        def compare(rows, venues):
+            return detection(rows, venues, lambda q: q["baseline"], lambda q: q["candidate"])
+        full = compare(all_rows, panel)
+        excluded = compare([q for q in all_rows if q["id"] in named], ["chelsea_market"])
+        print(json.dumps({"excluded_cells": len(named), "remaining": {k: v-excluded[k] for k, v in full.items()}}, indent=2))
+        return
     cohorts = {k: aggregate([r for r in all_rows if r["cohort"] == k], panel) for k in OBS}
     pooled = aggregate(all_rows, panel)
     gate = spend_gate(pooled["primary_sources"]["target"], pooled["primary_sources"]["panel"], pooled["bound_target_gains"],

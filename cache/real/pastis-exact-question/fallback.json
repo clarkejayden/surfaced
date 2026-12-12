@@ -1,0 +1,30 @@
+{
+  "primarySeal": "e317b7cccb548b6ef2b691a4c1b9ce7a494b6db68fbe48ac0d69bb845b70d197",
+  "legacySearchHashes": [
+    "434b780e0fe9bb4146c9b82e4ebc85edb9db46b1a4f463f30ff567e54d6f7f04",
+    "a198751bb3d0be34f0ed5e96b79ceb68a082db459659831f525f5def04b737a3",
+    "a750838793f5d04d1becfdc5d24be7d040c22d8cf660dbac9ce40a59c8c8131d"
+  ],
+  "cohorts": [
+    {
+      "cohort": "fresh-validation",
+      "primaryMissingOrFailed": 48,
+      "recoveredPartial": 1,
+      "partialPassages": 0,
+      "officialRootsWithBytes": 16,
+      "childPlanned": 13,
+      "childWithBytes": 6,
+      "childPassages": 0
+    },
+    {
+      "cohort": "discovery-validation",
+      "primaryMissingOrFailed": 44,
+      "recoveredPartial": 0,
+      "partialPassages": 0,
+      "officialRootsWithBytes": 8,
+      "childPlanned": 3,
+      "childWithBytes": 1,
+      "childPassages": 0
+    }
+  ]
+}

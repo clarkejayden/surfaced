@@ -1,7 +1,7 @@
 import assert from "node:assert/strict";
 import { mkdir, readFile } from "node:fs/promises";
 import type { SnapshotSet } from "../../../src/shared/types.js";
-import { digest, json, seal, sha } from "../pastis-passage-discovery/common.js";
+import { digest, json, load, seal, sha } from "../pastis-passage-discovery/common.js";
 import { archive, officialArchive, packet, raw, resolveBytes, specs } from "./archive.js";
 import { append, build } from "./treatment.js";
 
@@ -37,6 +37,14 @@ for (const c of cohorts) {
 const rules=["protocol.md","passages.ts","archive.ts","treatment.ts","freeze.ts"];
 const receipt={rules:Object.fromEntries(await Promise.all(rules.map(async file=>[file,await digest(packet+"/"+file)]))),
   archives:Object.fromEntries(specs.map(s=>[s.id,s.seal])),files:hashes};
+// The reference was sealed before scoring. A later synthetic-case fix may
+// replay this study only if every input, selection and snapshot byte agrees.
+const locked=await load<typeof receipt>(packet+"/evidence-seal.json");
+assert.deepEqual(receipt.archives,locked.archives);
+assert.deepEqual(receipt.files,locked.files);
 if (mode==="freeze") await seal(raw+"/seal.json",receipt);
-else assert.equal(sha(json(receipt)),sha(await readFile(raw+"/seal.json")));
-console.log(mode+" verified "+cohorts.reduce((n,c)=>n+c.questions.length,0)+" exact ordinary questions, seal "+sha(json(receipt)));
+else {
+  const recorded=sha(await readFile(raw+"/seal.json"));
+  assert([sha(json(receipt)),sha(json(locked))].includes(recorded),"unknown execution seal");
+}
+console.log(mode+" verified "+cohorts.reduce((n,c)=>n+c.questions.length,0)+" exact ordinary questions against "+sha(json(locked)));

@@ -1,0 +1,3247 @@
+{
+  "evidenceSeal": "e317b7cccb548b6ef2b691a4c1b9ce7a494b6db68fbe48ac0d69bb845b70d197",
+  "panel": [
+    "pastis",
+    "chelsea_market",
+    "estelles",
+    "serafina_meatpacking",
+    "sirrah",
+    "bonsignour",
+    "common_ground_bar",
+    "rh_rooftop_restaurant",
+    "simo_pizza_meatpacking",
+    "la_bonbonniere",
+    "osteria_nonnino"
+  ],
+  "questions": [
+    {
+      "cohort": "fresh-validation",
+      "id": "validation1.date_night.1",
+      "ordinaryOK": true,
+      "slots": 11,
+      "budget": 5000,
+      "used": 2500,
+      "same": false,
+      "baseline": [
+        "estelles",
+        "pastis",
+        "serafina_meatpacking"
+      ],
+      "candidate": [
+        "estelles",
+        "pastis",
+        "serafina_meatpacking"
+      ],
+      "originalPlan": [
+        "estelles",
+        "pastis",
+        "serafina_meatpacking"
+      ],
+      "originalSame": true,
+      "scaffold": [
+        "estelles",
+        "pastis",
+        "serafina_meatpacking"
+      ],
+      "primary": {
+        "statuses": {
+          "fetch-error": 1,
+          "no-bound-passage": 2
+        },
+        "channelStatuses": {
+          "organic/fetch-error": 1,
+          "card/no-bound-passage": 1,
+          "organic/no-bound-passage": 1
+        },
+        "byteSources": {
+          "official": 1,
+          "fresh-validation": 1
+        },
+        "bound": [],
+        "eligibleFullProse": [
+          "estelles"
+        ]
+      },
+      "original": {
+        "statuses": {
+          "fetch-error": 1,
+          "no-bound-passage": 2
+        },
+        "channelStatuses": {
+          "organic/fetch-error": 1,
+          "organic/no-bound-passage": 2
+        },
+        "byteSources": {
+          "fresh-validation": 2
+        },
+        "bound": [],
+        "eligibleFullProse": [
+          "pastis"
+        ]
+      },
+      "exactSnippetBound": [],
+      "exactSnippetCount": 0,
+      "replay": [
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "cohort": "fresh-validation",
+      "id": "validation1.date_night.2",
+      "ordinaryOK": true,
+      "slots": 11,
+      "budget": 7499,
+      "used": 0,
+      "same": false,
+      "baseline": [
+        "pastis",
+        "rh_rooftop_restaurant",
+        "serafina_meatpacking"
+      ],
+      "candidate": [
+        "pastis",
+        "rh_rooftop_restaurant",
+        "serafina_meatpacking"
+      ],
+      "originalPlan": [
+        "pastis",
+        "rh_rooftop_restaurant",
+        "serafina_meatpacking"
+      ],
+      "originalSame": true,
+      "scaffold": [
+        "pastis",
+        "rh_rooftop_restaurant",
+        "serafina_meatpacking"
+      ],
+      "primary": {
+        "statuses": {
+          "missing-bytes": 3
+        },
+        "channelStatuses": {
+          "organic/missing-bytes": 2,
+          "card/missing-bytes": 1
+        },
+        "byteSources": {},
+        "bound": [],
+        "eligibleFullProse": []
+      },
+      "original": {
+        "statuses": {
+          "excluded-host": 3
+        },
+        "channelStatuses": {
+          "organic/excluded-host": 3
+        },
+        "byteSources": {},
+        "bound": [],
+        "eligibleFullProse": []
+      },
+      "exactSnippetBound": [],
+      "exactSnippetCount": 0,
+      "replay": [
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "cohort": "fresh-validation",
+      "id": "validation1.date_night.3",
+      "ordinaryOK": true,
+      "slots": 10,
+      "budget": 7500,
+      "used": 2500,
+      "same": false,
+      "baseline": [],
+      "candidate": [],
+      "originalPlan": [],
+      "originalSame": true,
+      "scaffold": [],
+      "primary": {
+        "statuses": {
+          "no-bound-passage": 1,
+          "missing-bytes": 2
+        },
+        "channelStatuses": {
+          "organic/no-bound-passage": 1,
+          "card/missing-bytes": 2
+        },
+        "byteSources": {
+          "fresh-validation": 1
+        },
+        "bound": [],
+        "eligibleFullProse": []
+      },
+      "original": {
+        "statuses": {
+          "excluded-host": 2,
+          "no-bound-passage": 1
+        },
+        "channelStatuses": {
+          "organic/excluded-host": 2,
+          "organic/no-bound-passage": 1
+        },
+        "byteSources": {
+          "fresh-validation": 1
+        },
+        "bound": [],
+        "eligibleFullProse": []
+      },
+      "exactSnippetBound": [],
+      "exactSnippetCount": 0,
+      "replay": [
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "cohort": "fresh-validation",
+      "id": "validation1.date_night.4",
+      "ordinaryOK": true,
+      "slots": 11,
+      "budget": 6915,
+      "used": 1915,
+      "same": false,
+      "baseline": [
+        "pastis",
+        "serafina_meatpacking",
+        "sirrah"
+      ],
+      "candidate": [
+        "pastis",
+        "serafina_meatpacking",
+        "sirrah"
+      ],
+      "originalPlan": [
+        "pastis",
+        "serafina_meatpacking",
+        "sirrah"
+      ],
+      "originalSame": true,
+      "scaffold": [
+        "pastis",
+        "serafina_meatpacking",
+        "sirrah"
+      ],
+      "primary": {
+        "statuses": {
+          "no-bound-passage": 2,
+          "missing-bytes": 1
+        },
+        "channelStatuses": {
+          "organic/no-bound-passage": 1,
+          "card/no-bound-passage": 1,
+          "organic/missing-bytes": 1
+        },
+        "byteSources": {
+          "fresh-validation": 1,
+          "official": 1
+        },
+        "bound": [],
+        "eligibleFullProse": []
+      },
+      "original": {
+        "statuses": {
+          "excluded-host": 2,
+          "no-bound-passage": 1
+        },
+        "channelStatuses": {
+          "organic/excluded-host": 2,
+          "organic/no-bound-passage": 1
+        },
+        "byteSources": {
+          "fresh-validation": 1
+        },
+        "bound": [],
+        "eligibleFullProse": []
+      },
+      "exactSnippetBound": [],
+      "exactSnippetCount": 0,
+      "replay": [
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "cohort": "fresh-validation",
+      "id": "validation1.date_night.5",
+      "ordinaryOK": true,
+      "slots": 11,
+      "budget": 7500,
+      "used": 0,
+      "same": false,
+      "baseline": [
+        "estelles",
+        "pastis",
+        "rh_rooftop_restaurant",
+        "serafina_meatpacking"
+      ],
+      "candidate": [
+        "estelles",
+        "pastis",
+        "rh_rooftop_restaurant",
+        "serafina_meatpacking"
+      ],
+      "originalPlan": [
+        "estelles",
+        "pastis",
+        "rh_rooftop_restaurant",
+        "serafina_meatpacking"
+      ],
+      "originalSame": true,
+      "scaffold": [
+        "estelles",
+        "pastis",
+        "rh_rooftop_restaurant",
+        "serafina_meatpacking"
+      ],
+      "primary": {
+        "statuses": {
+          "missing-bytes": 1,
+          "no-bound-passage": 2
+        },
+        "channelStatuses": {
+          "organic/missing-bytes": 1,
+          "card/no-bound-passage": 2
+        },
+        "byteSources": {
+          "official": 2
+        },
+        "bound": [],
+        "eligibleFullProse": [
+          "estelles",
+          "pastis"
+        ]
+      },
+      "original": {
+        "statuses": {
+          "excluded-host": 3
+        },
+        "channelStatuses": {
+          "organic/excluded-host": 3
+        },
+        "byteSources": {},
+        "bound": [],
+        "eligibleFullProse": []
+      },
+      "exactSnippetBound": [],
+      "exactSnippetCount": 0,
+      "replay": [
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "cohort": "fresh-validation",
+      "id": "validation1.date_night.6",
+      "ordinaryOK": true,
+      "slots": 10,
+      "budget": 7500,
+      "used": 0,
+      "same": false,
+      "baseline": [
+        "estelles",
+        "osteria_nonnino"
+      ],
+      "candidate": [
+        "estelles",
+        "osteria_nonnino"
+      ],
+      "originalPlan": [
+        "estelles",
+        "osteria_nonnino"
+      ],
+      "originalSame": true,
+      "scaffold": [
+        "estelles",
+        "osteria_nonnino"
+      ],
+      "primary": {
+        "statuses": {
+          "missing-bytes": 1,
+          "no-bound-passage": 2
+        },
+        "channelStatuses": {
+          "card/missing-bytes": 1,
+          "card/no-bound-passage": 2
+        },
+        "byteSources": {
+          "official": 2
+        },
+        "bound": [],
+        "eligibleFullProse": [
+          "estelles"
+        ]
+      },
+      "original": {
+        "statuses": {
+          "excluded-host": 3
+        },
+        "channelStatuses": {
+          "organic/excluded-host": 3
+        },
+        "byteSources": {},
+        "bound": [],
+        "eligibleFullProse": []
+      },
+      "exactSnippetBound": [],
+      "exactSnippetCount": 0,
+      "replay": [
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "cohort": "fresh-validation",
+      "id": "validation1.cheap_eats.1",
+      "ordinaryOK": true,
+      "slots": 10,
+      "budget": 7500,
+      "used": 0,
+      "same": false,
+      "baseline": [
+        "la_bonbonniere"
+      ],
+      "candidate": [
+        "la_bonbonniere"
+      ],
+      "originalPlan": [
+        "la_bonbonniere"
+      ],
+      "originalSame": true,
+      "scaffold": [
+        "la_bonbonniere"
+      ],
+      "primary": {
+        "statuses": {
+          "missing-bytes": 2
+        },
+        "channelStatuses": {
+          "card/missing-bytes": 2
+        },
+        "byteSources": {},
+        "bound": [],
+        "eligibleFullProse": []
+      },
+      "original": {
+        "statuses": {
+          "excluded-host": 3
+        },
+        "channelStatuses": {
+          "organic/excluded-host": 3
+        },
+        "byteSources": {},
+        "bound": [],
+        "eligibleFullProse": []
+      },
+      "exactSnippetBound": [],
+      "exactSnippetCount": 0,
+      "replay": [
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "cohort": "fresh-validation",
+      "id": "validation1.cheap_eats.2",
+      "ordinaryOK": true,
+      "slots": 8,
+      "budget": 5558,
+      "used": 0,
+      "same": false,
+      "baseline": [
+        "chelsea_market"
+      ],
+      "candidate": [],
+      "originalPlan": [
+        "chelsea_market"
+      ],
+      "originalSame": true,
+      "scaffold": [],
+      "primary": {
+        "statuses": {
+          "missing-bytes": 3
+        },
+        "channelStatuses": {
+          "organic/missing-bytes": 3
+        },
+        "byteSources": {},
+        "bound": [],
+        "eligibleFullProse": []
+      },
+      "original": {
+        "statuses": {
+          "excluded-host": 3
+        },
+        "channelStatuses": {
+          "organic/excluded-host": 3
+        },
+        "byteSources": {},
+        "bound": [],
+        "eligibleFullProse": []
+      },
+      "exactSnippetBound": [],
+      "exactSnippetCount": 0,
+      "replay": [
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "cohort": "fresh-validation",
+      "id": "validation1.cheap_eats.3",
+      "ordinaryOK": true,
+      "slots": 9,
+      "budget": 7500,
+      "used": 0,
+      "same": false,
+      "baseline": [],
+      "candidate": [],
+      "originalPlan": [],
+      "originalSame": true,
+      "scaffold": [],
+      "primary": {
+        "statuses": {
+          "missing-bytes": 3
+        },
+        "channelStatuses": {
+          "organic/missing-bytes": 2,
+          "card/missing-bytes": 1
+        },
+        "byteSources": {},
+        "bound": [],
+        "eligibleFullProse": []
+      },
+      "original": {
+        "statuses": {
+          "excluded-host": 3
+        },
+        "channelStatuses": {
+          "organic/excluded-host": 3
+        },
+        "byteSources": {},
+        "bound": [],
+        "eligibleFullProse": []
+      },
+      "exactSnippetBound": [],
+      "exactSnippetCount": 0,
+      "replay": [
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "cohort": "fresh-validation",
+      "id": "validation1.cheap_eats.4",
+      "ordinaryOK": true,
+      "slots": 10,
+      "budget": 7500,
+      "used": 0,
+      "same": false,
+      "baseline": [
+        "estelles",
+        "la_bonbonniere"
+      ],
+      "candidate": [
+        "estelles",
+        "la_bonbonniere"
+      ],
+      "originalPlan": [
+        "estelles",
+        "la_bonbonniere"
+      ],
+      "originalSame": true,
+      "scaffold": [
+        "estelles",
+        "la_bonbonniere"
+      ],
+      "primary": {
+        "statuses": {
+          "missing-bytes": 1,
+          "no-bound-passage": 2
+        },
+        "channelStatuses": {
+          "organic/missing-bytes": 1,
+          "card/no-bound-passage": 2
+        },
+        "byteSources": {
+          "official": 2
+        },
+        "bound": [],
+        "eligibleFullProse": [
+          "estelles"
+        ]
+      },
+      "original": {
+        "statuses": {
+          "excluded-host": 3
+        },
+        "channelStatuses": {
+          "organic/excluded-host": 3
+        },
+        "byteSources": {},
+        "bound": [],
+        "eligibleFullProse": []
+      },
+      "exactSnippetBound": [],
+      "exactSnippetCount": 0,
+      "replay": [
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "cohort": "fresh-validation",
+      "id": "validation1.cheap_eats.5",
+      "ordinaryOK": true,
+      "slots": 10,
+      "budget": 7500,
+      "used": 0,
+      "same": false,
+      "baseline": [],
+      "candidate": [],
+      "originalPlan": [],
+      "originalSame": true,
+      "scaffold": [],
+      "primary": {
+        "statuses": {
+          "missing-bytes": 2,
+          "no-bound-passage": 1
+        },
+        "channelStatuses": {
+          "organic/missing-bytes": 1,
+          "card/no-bound-passage": 1,
+          "card/missing-bytes": 1
+        },
+        "byteSources": {
+          "official": 1
+        },
+        "bound": [],
+        "eligibleFullProse": []
+      },
+      "original": {
+        "statuses": {
+          "excluded-host": 3
+        },
+        "channelStatuses": {
+          "organic/excluded-host": 3
+        },
+        "byteSources": {},
+        "bound": [],
+        "eligibleFullProse": []
+      },
+      "exactSnippetBound": [],
+      "exactSnippetCount": 0,
+      "replay": [
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "cohort": "fresh-validation",
+      "id": "validation1.cheap_eats.6",
+      "ordinaryOK": true,
+      "slots": 10,
+      "budget": 7500,
+      "used": 5000,
+      "same": false,
+      "baseline": [],
+      "candidate": [],
+      "originalPlan": [],
+      "originalSame": true,
+      "scaffold": [],
+      "primary": {
+        "statuses": {
+          "no-bound-passage": 2,
+          "missing-bytes": 1
+        },
+        "channelStatuses": {
+          "organic/no-bound-passage": 2,
+          "card/missing-bytes": 1
+        },
+        "byteSources": {
+          "fresh-validation": 2
+        },
+        "bound": [],
+        "eligibleFullProse": []
+      },
+      "original": {
+        "statuses": {
+          "no-bound-passage": 2,
+          "excluded-host": 1
+        },
+        "channelStatuses": {
+          "organic/no-bound-passage": 2,
+          "organic/excluded-host": 1
+        },
+        "byteSources": {
+          "fresh-validation": 2
+        },
+        "bound": [],
+        "eligibleFullProse": []
+      },
+      "exactSnippetBound": [],
+      "exactSnippetCount": 0,
+      "replay": [
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "cohort": "fresh-validation",
+      "id": "validation1.group_dinner.1",
+      "ordinaryOK": true,
+      "slots": 11,
+      "budget": 7500,
+      "used": 5000,
+      "same": false,
+      "baseline": [
+        "osteria_nonnino",
+        "pastis",
+        "rh_rooftop_restaurant",
+        "serafina_meatpacking"
+      ],
+      "candidate": [
+        "osteria_nonnino",
+        "pastis",
+        "rh_rooftop_restaurant",
+        "serafina_meatpacking"
+      ],
+      "originalPlan": [
+        "osteria_nonnino",
+        "pastis",
+        "rh_rooftop_restaurant",
+        "serafina_meatpacking"
+      ],
+      "originalSame": true,
+      "scaffold": [
+        "osteria_nonnino",
+        "rh_rooftop_restaurant",
+        "serafina_meatpacking"
+      ],
+      "primary": {
+        "statuses": {
+          "no-bound-passage": 3
+        },
+        "channelStatuses": {
+          "organic/no-bound-passage": 2,
+          "card/no-bound-passage": 1
+        },
+        "byteSources": {
+          "fresh-validation": 2,
+          "official": 1
+        },
+        "bound": [],
+        "eligibleFullProse": [
+          "pastis",
+          "rh_rooftop_restaurant",
+          "serafina_meatpacking"
+        ]
+      },
+      "original": {
+        "statuses": {
+          "no-bound-passage": 2,
+          "excluded-host": 1
+        },
+        "channelStatuses": {
+          "organic/no-bound-passage": 2,
+          "organic/excluded-host": 1
+        },
+        "byteSources": {
+          "fresh-validation": 2
+        },
+        "bound": [],
+        "eligibleFullProse": [
+          "pastis",
+          "rh_rooftop_restaurant"
+        ]
+      },
+      "exactSnippetBound": [],
+      "exactSnippetCount": 0,
+      "replay": [
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "cohort": "fresh-validation",
+      "id": "validation1.group_dinner.2",
+      "ordinaryOK": true,
+      "slots": 10,
+      "budget": 5761,
+      "used": 3261,
+      "same": false,
+      "baseline": [
+        "serafina_meatpacking"
+      ],
+      "candidate": [
+        "serafina_meatpacking"
+      ],
+      "originalPlan": [
+        "serafina_meatpacking"
+      ],
+      "originalSame": true,
+      "scaffold": [
+        "serafina_meatpacking"
+      ],
+      "primary": {
+        "statuses": {
+          "no-bound-passage": 3
+        },
+        "channelStatuses": {
+          "organic/no-bound-passage": 2,
+          "card/no-bound-passage": 1
+        },
+        "byteSources": {
+          "fresh-validation": 2,
+          "official": 1
+        },
+        "bound": [],
+        "eligibleFullProse": [
+          "serafina_meatpacking"
+        ]
+      },
+      "original": {
+        "statuses": {
+          "no-bound-passage": 3
+        },
+        "channelStatuses": {
+          "organic/no-bound-passage": 3
+        },
+        "byteSources": {
+          "fresh-validation": 3
+        },
+        "bound": [],
+        "eligibleFullProse": []
+      },
+      "exactSnippetBound": [],
+      "exactSnippetCount": 0,
+      "replay": [
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "cohort": "fresh-validation",
+      "id": "validation1.group_dinner.3",
+      "ordinaryOK": true,
+      "slots": 10,
+      "budget": 7500,
+      "used": 2500,
+      "same": false,
+      "baseline": [],
+      "candidate": [],
+      "originalPlan": [],
+      "originalSame": true,
+      "scaffold": [],
+      "primary": {
+        "statuses": {
+          "no-bound-passage": 1,
+          "missing-bytes": 2
+        },
+        "channelStatuses": {
+          "organic/no-bound-passage": 1,
+          "card/missing-bytes": 2
+        },
+        "byteSources": {
+          "fresh-validation": 1
+        },
+        "bound": [],
+        "eligibleFullProse": []
+      },
+      "original": {
+        "statuses": {
+          "excluded-host": 2,
+          "no-bound-passage": 1
+        },
+        "channelStatuses": {
+          "organic/excluded-host": 2,
+          "organic/no-bound-passage": 1
+        },
+        "byteSources": {
+          "fresh-validation": 1
+        },
+        "bound": [],
+        "eligibleFullProse": []
+      },
+      "exactSnippetBound": [],
+      "exactSnippetCount": 0,
+      "replay": [
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "cohort": "fresh-validation",
+      "id": "validation1.group_dinner.4",
+      "ordinaryOK": true,
+      "slots": 11,
+      "budget": 7500,
+      "used": 5000,
+      "same": false,
+      "baseline": [
+        "chelsea_market"
+      ],
+      "candidate": [
+        "chelsea_market"
+      ],
+      "originalPlan": [
+        "chelsea_market"
+      ],
+      "originalSame": true,
+      "scaffold": [
+        "chelsea_market"
+      ],
+      "primary": {
+        "statuses": {
+          "no-bound-passage": 2,
+          "missing-bytes": 1
+        },
+        "channelStatuses": {
+          "organic/no-bound-passage": 2,
+          "card/missing-bytes": 1
+        },
+        "byteSources": {
+          "fresh-validation": 2
+        },
+        "bound": [],
+        "eligibleFullProse": [
+          "chelsea_market"
+        ]
+      },
+      "original": {
+        "statuses": {
+          "no-bound-passage": 3
+        },
+        "channelStatuses": {
+          "organic/no-bound-passage": 3
+        },
+        "byteSources": {
+          "fresh-validation": 3
+        },
+        "bound": [],
+        "eligibleFullProse": [
+          "chelsea_market"
+        ]
+      },
+      "exactSnippetBound": [],
+      "exactSnippetCount": 0,
+      "replay": [
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "cohort": "fresh-validation",
+      "id": "validation1.group_dinner.5",
+      "ordinaryOK": true,
+      "slots": 11,
+      "budget": 5995,
+      "used": 1960,
+      "same": false,
+      "baseline": [],
+      "candidate": [],
+      "originalPlan": [],
+      "originalSame": true,
+      "scaffold": [],
+      "primary": {
+        "statuses": {
+          "no-bound-passage": 1,
+          "missing-bytes": 2
+        },
+        "channelStatuses": {
+          "organic/no-bound-passage": 1,
+          "card/missing-bytes": 2
+        },
+        "byteSources": {
+          "fresh-validation": 1
+        },
+        "bound": [],
+        "eligibleFullProse": []
+      },
+      "original": {
+        "statuses": {
+          "no-bound-passage": 1,
+          "excluded-host": 2
+        },
+        "channelStatuses": {
+          "organic/no-bound-passage": 1,
+          "organic/excluded-host": 2
+        },
+        "byteSources": {
+          "fresh-validation": 1
+        },
+        "bound": [],
+        "eligibleFullProse": []
+      },
+      "exactSnippetBound": [],
+      "exactSnippetCount": 0,
+      "replay": [
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "cohort": "fresh-validation",
+      "id": "validation1.group_dinner.6",
+      "ordinaryOK": true,
+      "slots": 11,
+      "budget": 7500,
+      "used": 2500,
+      "same": false,
+      "baseline": [
+        "estelles",
+        "serafina_meatpacking"
+      ],
+      "candidate": [
+        "estelles",
+        "serafina_meatpacking"
+      ],
+      "originalPlan": [
+        "estelles",
+        "serafina_meatpacking"
+      ],
+      "originalSame": true,
+      "scaffold": [
+        "estelles",
+        "serafina_meatpacking"
+      ],
+      "primary": {
+        "statuses": {
+          "no-bound-passage": 2,
+          "missing-bytes": 1
+        },
+        "channelStatuses": {
+          "organic/no-bound-passage": 1,
+          "card/no-bound-passage": 1,
+          "organic/missing-bytes": 1
+        },
+        "byteSources": {
+          "fresh-validation": 1,
+          "official": 1
+        },
+        "bound": [],
+        "eligibleFullProse": [
+          "estelles"
+        ]
+      },
+      "original": {
+        "statuses": {
+          "no-bound-passage": 1,
+          "excluded-host": 2
+        },
+        "channelStatuses": {
+          "organic/no-bound-passage": 1,
+          "organic/excluded-host": 2
+        },
+        "byteSources": {
+          "fresh-validation": 1
+        },
+        "bound": [],
+        "eligibleFullProse": []
+      },
+      "exactSnippetBound": [],
+      "exactSnippetCount": 0,
+      "replay": [
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "cohort": "fresh-validation",
+      "id": "validation1.quick_lunch.1",
+      "ordinaryOK": true,
+      "slots": 11,
+      "budget": 6800,
+      "used": 4300,
+      "same": false,
+      "baseline": [],
+      "candidate": [],
+      "originalPlan": [],
+      "originalSame": true,
+      "scaffold": [],
+      "primary": {
+        "statuses": {
+          "no-bound-passage": 2,
+          "missing-bytes": 1
+        },
+        "channelStatuses": {
+          "organic/no-bound-passage": 2,
+          "card/missing-bytes": 1
+        },
+        "byteSources": {
+          "fresh-validation": 2
+        },
+        "bound": [],
+        "eligibleFullProse": []
+      },
+      "original": {
+        "statuses": {
+          "excluded-host": 1,
+          "no-bound-passage": 2
+        },
+        "channelStatuses": {
+          "organic/excluded-host": 1,
+          "organic/no-bound-passage": 2
+        },
+        "byteSources": {
+          "fresh-validation": 2
+        },
+        "bound": [],
+        "eligibleFullProse": []
+      },
+      "exactSnippetBound": [],
+      "exactSnippetCount": 0,
+      "replay": [
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "cohort": "fresh-validation",
+      "id": "validation1.quick_lunch.2",
+      "ordinaryOK": true,
+      "slots": 10,
+      "budget": 7500,
+      "used": 0,
+      "same": false,
+      "baseline": [
+        "chelsea_market"
+      ],
+      "candidate": [
+        "chelsea_market"
+      ],
+      "originalPlan": [
+        "chelsea_market"
+      ],
+      "originalSame": true,
+      "scaffold": [
+        "chelsea_market"
+      ],
+      "primary": {
+        "statuses": {
+          "missing-bytes": 2
+        },
+        "channelStatuses": {
+          "card/missing-bytes": 2
+        },
+        "byteSources": {},
+        "bound": [],
+        "eligibleFullProse": []
+      },
+      "original": {
+        "statuses": {
+          "excluded-host": 3
+        },
+        "channelStatuses": {
+          "organic/excluded-host": 3
+        },
+        "byteSources": {},
+        "bound": [],
+        "eligibleFullProse": []
+      },
+      "exactSnippetBound": [],
+      "exactSnippetCount": 0,
+      "replay": [
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "cohort": "fresh-validation",
+      "id": "validation1.quick_lunch.3",
+      "ordinaryOK": true,
+      "slots": 11,
+      "budget": 6424,
+      "used": 0,
+      "same": false,
+      "baseline": [
+        "chelsea_market"
+      ],
+      "candidate": [
+        "chelsea_market"
+      ],
+      "originalPlan": [
+        "chelsea_market"
+      ],
+      "originalSame": true,
+      "scaffold": [
+        "chelsea_market"
+      ],
+      "primary": {
+        "statuses": {
+          "missing-bytes": 2,
+          "no-bound-passage": 1
+        },
+        "channelStatuses": {
+          "organic/missing-bytes": 2,
+          "card/no-bound-passage": 1
+        },
+        "byteSources": {
+          "official": 1
+        },
+        "bound": [],
+        "eligibleFullProse": []
+      },
+      "original": {
+        "statuses": {
+          "excluded-host": 3
+        },
+        "channelStatuses": {
+          "organic/excluded-host": 3
+        },
+        "byteSources": {},
+        "bound": [],
+        "eligibleFullProse": []
+      },
+      "exactSnippetBound": [],
+      "exactSnippetCount": 0,
+      "replay": [
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "cohort": "fresh-validation",
+      "id": "validation1.quick_lunch.4",
+      "ordinaryOK": true,
+      "slots": 11,
+      "budget": 7499,
+      "used": 0,
+      "same": false,
+      "baseline": [],
+      "candidate": [],
+      "originalPlan": [],
+      "originalSame": true,
+      "scaffold": [],
+      "primary": {
+        "statuses": {
+          "missing-bytes": 2,
+          "no-bound-passage": 1
+        },
+        "channelStatuses": {
+          "card/missing-bytes": 2,
+          "card/no-bound-passage": 1
+        },
+        "byteSources": {
+          "official": 1
+        },
+        "bound": [],
+        "eligibleFullProse": []
+      },
+      "original": {
+        "statuses": {
+          "excluded-host": 3
+        },
+        "channelStatuses": {
+          "organic/excluded-host": 3
+        },
+        "byteSources": {},
+        "bound": [],
+        "eligibleFullProse": []
+      },
+      "exactSnippetBound": [],
+      "exactSnippetCount": 0,
+      "replay": [
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "cohort": "fresh-validation",
+      "id": "validation1.quick_lunch.5",
+      "ordinaryOK": true,
+      "slots": 11,
+      "budget": 7500,
+      "used": 5000,
+      "same": false,
+      "baseline": [],
+      "candidate": [],
+      "originalPlan": [],
+      "originalSame": true,
+      "scaffold": [],
+      "primary": {
+        "statuses": {
+          "no-bound-passage": 2,
+          "missing-bytes": 1
+        },
+        "channelStatuses": {
+          "organic/no-bound-passage": 2,
+          "card/missing-bytes": 1
+        },
+        "byteSources": {
+          "fresh-validation": 2
+        },
+        "bound": [],
+        "eligibleFullProse": []
+      },
+      "original": {
+        "statuses": {
+          "no-bound-passage": 3
+        },
+        "channelStatuses": {
+          "organic/no-bound-passage": 3
+        },
+        "byteSources": {
+          "fresh-validation": 3
+        },
+        "bound": [],
+        "eligibleFullProse": []
+      },
+      "exactSnippetBound": [],
+      "exactSnippetCount": 0,
+      "replay": [
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "cohort": "fresh-validation",
+      "id": "validation1.quick_lunch.6",
+      "ordinaryOK": true,
+      "slots": 11,
+      "budget": 7500,
+      "used": 0,
+      "same": false,
+      "baseline": [
+        "pastis",
+        "rh_rooftop_restaurant"
+      ],
+      "candidate": [
+        "pastis",
+        "rh_rooftop_restaurant"
+      ],
+      "originalPlan": [
+        "pastis",
+        "rh_rooftop_restaurant"
+      ],
+      "originalSame": true,
+      "scaffold": [
+        "pastis",
+        "rh_rooftop_restaurant"
+      ],
+      "primary": {
+        "statuses": {
+          "missing-bytes": 3
+        },
+        "channelStatuses": {
+          "card/missing-bytes": 3
+        },
+        "byteSources": {},
+        "bound": [],
+        "eligibleFullProse": []
+      },
+      "original": {
+        "statuses": {
+          "excluded-host": 3
+        },
+        "channelStatuses": {
+          "organic/excluded-host": 3
+        },
+        "byteSources": {},
+        "bound": [],
+        "eligibleFullProse": []
+      },
+      "exactSnippetBound": [],
+      "exactSnippetCount": 0,
+      "replay": [
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "cohort": "fresh-validation",
+      "id": "validation1.drinks.1",
+      "ordinaryOK": true,
+      "slots": 11,
+      "budget": 7500,
+      "used": 2500,
+      "same": false,
+      "baseline": [
+        "rh_rooftop_restaurant",
+        "sirrah"
+      ],
+      "candidate": [
+        "rh_rooftop_restaurant",
+        "sirrah"
+      ],
+      "originalPlan": [
+        "rh_rooftop_restaurant",
+        "sirrah"
+      ],
+      "originalSame": true,
+      "scaffold": [
+        "rh_rooftop_restaurant"
+      ],
+      "primary": {
+        "statuses": {
+          "no-bound-passage": 2,
+          "missing-bytes": 1
+        },
+        "channelStatuses": {
+          "organic/no-bound-passage": 1,
+          "card/no-bound-passage": 1,
+          "organic/missing-bytes": 1
+        },
+        "byteSources": {
+          "fresh-validation": 1,
+          "official": 1
+        },
+        "bound": [],
+        "eligibleFullProse": [
+          "sirrah"
+        ]
+      },
+      "original": {
+        "statuses": {
+          "excluded-host": 2,
+          "no-bound-passage": 1
+        },
+        "channelStatuses": {
+          "organic/excluded-host": 2,
+          "organic/no-bound-passage": 1
+        },
+        "byteSources": {
+          "fresh-validation": 1
+        },
+        "bound": [],
+        "eligibleFullProse": [
+          "sirrah"
+        ]
+      },
+      "exactSnippetBound": [],
+      "exactSnippetCount": 0,
+      "replay": [
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "cohort": "fresh-validation",
+      "id": "validation1.drinks.2",
+      "ordinaryOK": true,
+      "slots": 11,
+      "budget": 7500,
+      "used": 0,
+      "same": false,
+      "baseline": [],
+      "candidate": [],
+      "originalPlan": [],
+      "originalSame": true,
+      "scaffold": [],
+      "primary": {
+        "statuses": {
+          "missing-bytes": 3
+        },
+        "channelStatuses": {
+          "organic/missing-bytes": 1,
+          "card/missing-bytes": 2
+        },
+        "byteSources": {},
+        "bound": [],
+        "eligibleFullProse": []
+      },
+      "original": {
+        "statuses": {
+          "excluded-host": 3
+        },
+        "channelStatuses": {
+          "organic/excluded-host": 3
+        },
+        "byteSources": {},
+        "bound": [],
+        "eligibleFullProse": []
+      },
+      "exactSnippetBound": [],
+      "exactSnippetCount": 0,
+      "replay": [
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "cohort": "fresh-validation",
+      "id": "validation1.drinks.3",
+      "ordinaryOK": true,
+      "slots": 11,
+      "budget": 7024,
+      "used": 5000,
+      "same": false,
+      "baseline": [],
+      "candidate": [],
+      "originalPlan": [],
+      "originalSame": true,
+      "scaffold": [],
+      "primary": {
+        "statuses": {
+          "no-bound-passage": 2,
+          "missing-bytes": 1
+        },
+        "channelStatuses": {
+          "organic/no-bound-passage": 2,
+          "card/missing-bytes": 1
+        },
+        "byteSources": {
+          "fresh-validation": 2
+        },
+        "bound": [],
+        "eligibleFullProse": []
+      },
+      "original": {
+        "statuses": {
+          "no-bound-passage": 3
+        },
+        "channelStatuses": {
+          "organic/no-bound-passage": 3
+        },
+        "byteSources": {
+          "fresh-validation": 3
+        },
+        "bound": [],
+        "eligibleFullProse": []
+      },
+      "exactSnippetBound": [],
+      "exactSnippetCount": 0,
+      "replay": [
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "cohort": "fresh-validation",
+      "id": "validation1.drinks.4",
+      "ordinaryOK": true,
+      "slots": 11,
+      "budget": 6349,
+      "used": 4999,
+      "same": false,
+      "baseline": [
+        "pastis"
+      ],
+      "candidate": [
+        "pastis"
+      ],
+      "originalPlan": [
+        "pastis"
+      ],
+      "originalSame": true,
+      "scaffold": [
+        "pastis"
+      ],
+      "primary": {
+        "statuses": {
+          "no-bound-passage": 3
+        },
+        "channelStatuses": {
+          "organic/no-bound-passage": 2,
+          "card/no-bound-passage": 1
+        },
+        "byteSources": {
+          "fresh-validation": 2,
+          "official": 1
+        },
+        "bound": [],
+        "eligibleFullProse": []
+      },
+      "original": {
+        "statuses": {
+          "excluded-host": 1,
+          "no-bound-passage": 2
+        },
+        "channelStatuses": {
+          "organic/excluded-host": 1,
+          "organic/no-bound-passage": 2
+        },
+        "byteSources": {
+          "fresh-validation": 2
+        },
+        "bound": [],
+        "eligibleFullProse": []
+      },
+      "exactSnippetBound": [],
+      "exactSnippetCount": 0,
+      "replay": [
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "cohort": "fresh-validation",
+      "id": "validation1.drinks.5",
+      "ordinaryOK": true,
+      "slots": 11,
+      "budget": 7500,
+      "used": 0,
+      "same": false,
+      "baseline": [],
+      "candidate": [],
+      "originalPlan": [],
+      "originalSame": true,
+      "scaffold": [],
+      "primary": {
+        "statuses": {
+          "missing-bytes": 3
+        },
+        "channelStatuses": {
+          "organic/missing-bytes": 2,
+          "card/missing-bytes": 1
+        },
+        "byteSources": {},
+        "bound": [],
+        "eligibleFullProse": []
+      },
+      "original": {
+        "statuses": {
+          "excluded-host": 3
+        },
+        "channelStatuses": {
+          "organic/excluded-host": 3
+        },
+        "byteSources": {},
+        "bound": [],
+        "eligibleFullProse": []
+      },
+      "exactSnippetBound": [],
+      "exactSnippetCount": 0,
+      "replay": [
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "cohort": "fresh-validation",
+      "id": "validation1.drinks.6",
+      "ordinaryOK": true,
+      "slots": 11,
+      "budget": 7500,
+      "used": 2500,
+      "same": false,
+      "baseline": [
+        "sirrah"
+      ],
+      "candidate": [
+        "sirrah"
+      ],
+      "originalPlan": [
+        "sirrah"
+      ],
+      "originalSame": true,
+      "scaffold": [
+        "sirrah"
+      ],
+      "primary": {
+        "statuses": {
+          "no-bound-passage": 1,
+          "missing-bytes": 2
+        },
+        "channelStatuses": {
+          "organic/no-bound-passage": 1,
+          "card/missing-bytes": 1,
+          "organic/missing-bytes": 1
+        },
+        "byteSources": {
+          "fresh-validation": 1
+        },
+        "bound": [],
+        "eligibleFullProse": []
+      },
+      "original": {
+        "statuses": {
+          "excluded-host": 2,
+          "no-bound-passage": 1
+        },
+        "channelStatuses": {
+          "organic/excluded-host": 2,
+          "organic/no-bound-passage": 1
+        },
+        "byteSources": {
+          "fresh-validation": 1
+        },
+        "bound": [],
+        "eligibleFullProse": []
+      },
+      "exactSnippetBound": [],
+      "exactSnippetCount": 0,
+      "replay": [
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "cohort": "discovery-validation",
+      "id": "discovery.date_night.1",
+      "ordinaryOK": true,
+      "slots": 11,
+      "budget": 7499,
+      "used": 4999,
+      "same": false,
+      "baseline": [],
+      "candidate": [],
+      "originalPlan": [],
+      "originalSame": true,
+      "scaffold": [],
+      "primary": {
+        "statuses": {
+          "no-bound-passage": 2,
+          "missing-bytes": 1
+        },
+        "channelStatuses": {
+          "organic/no-bound-passage": 2,
+          "card/missing-bytes": 1
+        },
+        "byteSources": {
+          "discovery-validation": 2
+        },
+        "bound": [],
+        "eligibleFullProse": []
+      },
+      "original": {
+        "statuses": {
+          "excluded-host": 1,
+          "no-bound-passage": 2
+        },
+        "channelStatuses": {
+          "organic/excluded-host": 1,
+          "organic/no-bound-passage": 2
+        },
+        "byteSources": {
+          "discovery-validation": 2
+        },
+        "bound": [],
+        "eligibleFullProse": []
+      },
+      "exactSnippetBound": [],
+      "exactSnippetCount": 0,
+      "replay": [
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "cohort": "discovery-validation",
+      "id": "discovery.date_night.2",
+      "ordinaryOK": true,
+      "slots": 11,
+      "budget": 7500,
+      "used": 0,
+      "same": false,
+      "baseline": [],
+      "candidate": [],
+      "originalPlan": [],
+      "originalSame": true,
+      "scaffold": [],
+      "primary": {
+        "statuses": {
+          "missing-bytes": 3
+        },
+        "channelStatuses": {
+          "card/missing-bytes": 3
+        },
+        "byteSources": {},
+        "bound": [],
+        "eligibleFullProse": []
+      },
+      "original": {
+        "statuses": {
+          "excluded-host": 3
+        },
+        "channelStatuses": {
+          "organic/excluded-host": 3
+        },
+        "byteSources": {},
+        "bound": [],
+        "eligibleFullProse": []
+      },
+      "exactSnippetBound": [],
+      "exactSnippetCount": 0,
+      "replay": [
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "cohort": "discovery-validation",
+      "id": "discovery.date_night.3",
+      "ordinaryOK": true,
+      "slots": 8,
+      "budget": 2074,
+      "used": 544,
+      "same": false,
+      "baseline": [],
+      "candidate": [],
+      "originalPlan": [],
+      "originalSame": true,
+      "scaffold": [],
+      "primary": {
+        "statuses": {
+          "no-bound-passage": 1
+        },
+        "channelStatuses": {
+          "organic/no-bound-passage": 1
+        },
+        "byteSources": {
+          "discovery-validation": 1
+        },
+        "bound": [],
+        "eligibleFullProse": []
+      },
+      "original": {
+        "statuses": {
+          "no-bound-passage": 1,
+          "excluded-host": 1
+        },
+        "channelStatuses": {
+          "organic/no-bound-passage": 1,
+          "organic/excluded-host": 1
+        },
+        "byteSources": {
+          "discovery-validation": 1
+        },
+        "bound": [],
+        "eligibleFullProse": []
+      },
+      "exactSnippetBound": [],
+      "exactSnippetCount": 0,
+      "replay": [
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "cohort": "discovery-validation",
+      "id": "discovery.date_night.4",
+      "ordinaryOK": true,
+      "slots": 11,
+      "budget": 6424,
+      "used": 1424,
+      "same": false,
+      "baseline": [
+        "rh_rooftop_restaurant",
+        "serafina_meatpacking"
+      ],
+      "candidate": [
+        "rh_rooftop_restaurant",
+        "serafina_meatpacking"
+      ],
+      "originalPlan": [
+        "rh_rooftop_restaurant",
+        "serafina_meatpacking"
+      ],
+      "originalSame": true,
+      "scaffold": [
+        "rh_rooftop_restaurant",
+        "serafina_meatpacking"
+      ],
+      "primary": {
+        "statuses": {
+          "no-bound-passage": 2,
+          "missing-bytes": 1
+        },
+        "channelStatuses": {
+          "organic/no-bound-passage": 1,
+          "card/no-bound-passage": 1,
+          "organic/missing-bytes": 1
+        },
+        "byteSources": {
+          "discovery-validation": 1,
+          "official": 1
+        },
+        "bound": [],
+        "eligibleFullProse": [
+          "serafina_meatpacking"
+        ]
+      },
+      "original": {
+        "statuses": {
+          "excluded-host": 2,
+          "no-bound-passage": 1
+        },
+        "channelStatuses": {
+          "organic/excluded-host": 2,
+          "organic/no-bound-passage": 1
+        },
+        "byteSources": {
+          "discovery-validation": 1
+        },
+        "bound": [],
+        "eligibleFullProse": []
+      },
+      "exactSnippetBound": [],
+      "exactSnippetCount": 0,
+      "replay": [
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "cohort": "discovery-validation",
+      "id": "discovery.date_night.5",
+      "ordinaryOK": true,
+      "slots": 11,
+      "budget": 7499,
+      "used": 2500,
+      "same": false,
+      "baseline": [],
+      "candidate": [],
+      "originalPlan": [],
+      "originalSame": true,
+      "scaffold": [],
+      "primary": {
+        "statuses": {
+          "no-bound-passage": 1,
+          "missing-bytes": 2
+        },
+        "channelStatuses": {
+          "organic/no-bound-passage": 1,
+          "card/missing-bytes": 1,
+          "organic/missing-bytes": 1
+        },
+        "byteSources": {
+          "discovery-validation": 1
+        },
+        "bound": [],
+        "eligibleFullProse": []
+      },
+      "original": {
+        "statuses": {
+          "excluded-host": 2,
+          "no-bound-passage": 1
+        },
+        "channelStatuses": {
+          "organic/excluded-host": 2,
+          "organic/no-bound-passage": 1
+        },
+        "byteSources": {
+          "discovery-validation": 1
+        },
+        "bound": [],
+        "eligibleFullProse": []
+      },
+      "exactSnippetBound": [],
+      "exactSnippetCount": 0,
+      "replay": [
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "cohort": "discovery-validation",
+      "id": "discovery.date_night.6",
+      "ordinaryOK": true,
+      "slots": 11,
+      "budget": 7500,
+      "used": 0,
+      "same": false,
+      "baseline": [
+        "rh_rooftop_restaurant"
+      ],
+      "candidate": [
+        "rh_rooftop_restaurant"
+      ],
+      "originalPlan": [
+        "rh_rooftop_restaurant"
+      ],
+      "originalSame": true,
+      "scaffold": [
+        "rh_rooftop_restaurant"
+      ],
+      "primary": {
+        "statuses": {
+          "missing-bytes": 1,
+          "no-bound-passage": 2
+        },
+        "channelStatuses": {
+          "card/missing-bytes": 1,
+          "card/no-bound-passage": 2
+        },
+        "byteSources": {
+          "official": 2
+        },
+        "bound": [],
+        "eligibleFullProse": []
+      },
+      "original": {
+        "statuses": {
+          "excluded-host": 3
+        },
+        "channelStatuses": {
+          "organic/excluded-host": 3
+        },
+        "byteSources": {},
+        "bound": [],
+        "eligibleFullProse": []
+      },
+      "exactSnippetBound": [],
+      "exactSnippetCount": 0,
+      "replay": [
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "cohort": "discovery-validation",
+      "id": "discovery.cheap_eats.1",
+      "ordinaryOK": true,
+      "slots": 8,
+      "budget": 2585,
+      "used": 0,
+      "same": false,
+      "baseline": [],
+      "candidate": [],
+      "originalPlan": [],
+      "originalSame": true,
+      "scaffold": [],
+      "primary": {
+        "statuses": {
+          "missing-bytes": 2
+        },
+        "channelStatuses": {
+          "organic/missing-bytes": 2
+        },
+        "byteSources": {},
+        "bound": [],
+        "eligibleFullProse": []
+      },
+      "original": {
+        "statuses": {
+          "excluded-host": 3
+        },
+        "channelStatuses": {
+          "organic/excluded-host": 3
+        },
+        "byteSources": {},
+        "bound": [],
+        "eligibleFullProse": []
+      },
+      "exactSnippetBound": [],
+      "exactSnippetCount": 0,
+      "replay": [
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "cohort": "discovery-validation",
+      "id": "discovery.cheap_eats.2",
+      "ordinaryOK": true,
+      "slots": 11,
+      "budget": 7500,
+      "used": 0,
+      "same": false,
+      "baseline": [],
+      "candidate": [],
+      "originalPlan": [],
+      "originalSame": true,
+      "scaffold": [],
+      "primary": {
+        "statuses": {
+          "missing-bytes": 2
+        },
+        "channelStatuses": {
+          "card/missing-bytes": 2
+        },
+        "byteSources": {},
+        "bound": [],
+        "eligibleFullProse": []
+      },
+      "original": {
+        "statuses": {
+          "excluded-host": 3
+        },
+        "channelStatuses": {
+          "organic/excluded-host": 3
+        },
+        "byteSources": {},
+        "bound": [],
+        "eligibleFullProse": []
+      },
+      "exactSnippetBound": [],
+      "exactSnippetCount": 0,
+      "replay": [
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "cohort": "discovery-validation",
+      "id": "discovery.cheap_eats.3",
+      "ordinaryOK": true,
+      "slots": 11,
+      "budget": 7499,
+      "used": 2499,
+      "same": false,
+      "baseline": [],
+      "candidate": [],
+      "originalPlan": [],
+      "originalSame": true,
+      "scaffold": [],
+      "primary": {
+        "statuses": {
+          "no-bound-passage": 1,
+          "missing-bytes": 2
+        },
+        "channelStatuses": {
+          "organic/no-bound-passage": 1,
+          "card/missing-bytes": 2
+        },
+        "byteSources": {
+          "discovery-validation": 1
+        },
+        "bound": [],
+        "eligibleFullProse": []
+      },
+      "original": {
+        "statuses": {
+          "excluded-host": 2,
+          "no-bound-passage": 1
+        },
+        "channelStatuses": {
+          "organic/excluded-host": 2,
+          "organic/no-bound-passage": 1
+        },
+        "byteSources": {
+          "discovery-validation": 1
+        },
+        "bound": [],
+        "eligibleFullProse": []
+      },
+      "exactSnippetBound": [],
+      "exactSnippetCount": 0,
+      "replay": [
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "cohort": "discovery-validation",
+      "id": "discovery.cheap_eats.4",
+      "ordinaryOK": true,
+      "slots": 11,
+      "budget": 7499,
+      "used": 2499,
+      "same": false,
+      "baseline": [],
+      "candidate": [],
+      "originalPlan": [],
+      "originalSame": true,
+      "scaffold": [],
+      "primary": {
+        "statuses": {
+          "no-bound-passage": 1,
+          "missing-bytes": 2
+        },
+        "channelStatuses": {
+          "organic/no-bound-passage": 1,
+          "card/missing-bytes": 2
+        },
+        "byteSources": {
+          "discovery-validation": 1
+        },
+        "bound": [],
+        "eligibleFullProse": []
+      },
+      "original": {
+        "statuses": {
+          "excluded-host": 2,
+          "no-bound-passage": 1
+        },
+        "channelStatuses": {
+          "organic/excluded-host": 2,
+          "organic/no-bound-passage": 1
+        },
+        "byteSources": {
+          "discovery-validation": 1
+        },
+        "bound": [],
+        "eligibleFullProse": []
+      },
+      "exactSnippetBound": [],
+      "exactSnippetCount": 0,
+      "replay": [
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "cohort": "discovery-validation",
+      "id": "discovery.cheap_eats.5",
+      "ordinaryOK": true,
+      "slots": 4,
+      "budget": 2500,
+      "used": 0,
+      "same": false,
+      "baseline": [],
+      "candidate": [],
+      "originalPlan": [],
+      "originalSame": true,
+      "scaffold": [],
+      "primary": {
+        "statuses": {
+          "missing-bytes": 3
+        },
+        "channelStatuses": {
+          "card/missing-bytes": 3
+        },
+        "byteSources": {},
+        "bound": [],
+        "eligibleFullProse": []
+      },
+      "original": {
+        "statuses": {
+          "excluded-host": 1
+        },
+        "channelStatuses": {
+          "organic/excluded-host": 1
+        },
+        "byteSources": {},
+        "bound": [],
+        "eligibleFullProse": []
+      },
+      "exactSnippetBound": [],
+      "exactSnippetCount": 0,
+      "replay": [
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "cohort": "discovery-validation",
+      "id": "discovery.cheap_eats.6",
+      "ordinaryOK": true,
+      "slots": 4,
+      "budget": 2500,
+      "used": 2500,
+      "same": true,
+      "baseline": [
+        "chelsea_market"
+      ],
+      "candidate": [
+        "chelsea_market"
+      ],
+      "originalPlan": [
+        "chelsea_market"
+      ],
+      "originalSame": true,
+      "scaffold": [
+        "chelsea_market"
+      ],
+      "primary": {
+        "statuses": {
+          "no-bound-passage": 1,
+          "missing-bytes": 2
+        },
+        "channelStatuses": {
+          "organic/no-bound-passage": 1,
+          "card/missing-bytes": 2
+        },
+        "byteSources": {
+          "discovery-validation": 1
+        },
+        "bound": [],
+        "eligibleFullProse": [
+          "chelsea_market"
+        ]
+      },
+      "original": {
+        "statuses": {
+          "no-bound-passage": 1
+        },
+        "channelStatuses": {
+          "organic/no-bound-passage": 1
+        },
+        "byteSources": {
+          "discovery-validation": 1
+        },
+        "bound": [],
+        "eligibleFullProse": [
+          "chelsea_market"
+        ]
+      },
+      "exactSnippetBound": [],
+      "exactSnippetCount": 0,
+      "replay": [
+        {
+          "status": "ok",
+          "mentions": []
+        },
+        {
+          "status": "ok",
+          "mentions": []
+        },
+        {
+          "status": "ok",
+          "mentions": []
+        }
+      ]
+    },
+    {
+      "cohort": "discovery-validation",
+      "id": "discovery.group_dinner.1",
+      "ordinaryOK": true,
+      "slots": 8,
+      "budget": 7499,
+      "used": 4999,
+      "same": false,
+      "baseline": [],
+      "candidate": [],
+      "originalPlan": [],
+      "originalSame": true,
+      "scaffold": [],
+      "primary": {
+        "statuses": {
+          "no-bound-passage": 2
+        },
+        "channelStatuses": {
+          "organic/no-bound-passage": 2
+        },
+        "byteSources": {
+          "discovery-validation": 2
+        },
+        "bound": [],
+        "eligibleFullProse": []
+      },
+      "original": {
+        "statuses": {
+          "no-bound-passage": 2,
+          "excluded-host": 1
+        },
+        "channelStatuses": {
+          "organic/no-bound-passage": 2,
+          "organic/excluded-host": 1
+        },
+        "byteSources": {
+          "discovery-validation": 2
+        },
+        "bound": [],
+        "eligibleFullProse": []
+      },
+      "exactSnippetBound": [],
+      "exactSnippetCount": 0,
+      "replay": [
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "cohort": "discovery-validation",
+      "id": "discovery.group_dinner.2",
+      "ordinaryOK": true,
+      "slots": 11,
+      "budget": 7500,
+      "used": 0,
+      "same": false,
+      "baseline": [],
+      "candidate": [],
+      "originalPlan": [],
+      "originalSame": true,
+      "scaffold": [],
+      "primary": {
+        "statuses": {
+          "no-bound-passage": 2,
+          "missing-bytes": 1
+        },
+        "channelStatuses": {
+          "card/no-bound-passage": 2,
+          "card/missing-bytes": 1
+        },
+        "byteSources": {
+          "official": 2
+        },
+        "bound": [],
+        "eligibleFullProse": []
+      },
+      "original": {
+        "statuses": {
+          "excluded-host": 3
+        },
+        "channelStatuses": {
+          "organic/excluded-host": 3
+        },
+        "byteSources": {},
+        "bound": [],
+        "eligibleFullProse": []
+      },
+      "exactSnippetBound": [],
+      "exactSnippetCount": 0,
+      "replay": [
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "cohort": "discovery-validation",
+      "id": "discovery.group_dinner.3",
+      "ordinaryOK": true,
+      "slots": 1,
+      "budget": 2500,
+      "used": 0,
+      "same": false,
+      "baseline": [],
+      "candidate": [],
+      "originalPlan": [],
+      "originalSame": true,
+      "scaffold": [],
+      "primary": {
+        "statuses": {},
+        "channelStatuses": {},
+        "byteSources": {},
+        "bound": [],
+        "eligibleFullProse": []
+      },
+      "original": {
+        "statuses": {
+          "excluded-host": 1
+        },
+        "channelStatuses": {
+          "organic/excluded-host": 1
+        },
+        "byteSources": {},
+        "bound": [],
+        "eligibleFullProse": []
+      },
+      "exactSnippetBound": [],
+      "exactSnippetCount": 0,
+      "replay": [
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "cohort": "discovery-validation",
+      "id": "discovery.group_dinner.4",
+      "ordinaryOK": true,
+      "slots": 11,
+      "budget": 4746,
+      "used": 1980,
+      "same": false,
+      "baseline": [
+        "rh_rooftop_restaurant",
+        "serafina_meatpacking"
+      ],
+      "candidate": [
+        "rh_rooftop_restaurant",
+        "serafina_meatpacking"
+      ],
+      "originalPlan": [
+        "rh_rooftop_restaurant",
+        "serafina_meatpacking"
+      ],
+      "originalSame": true,
+      "scaffold": [
+        "rh_rooftop_restaurant",
+        "serafina_meatpacking"
+      ],
+      "primary": {
+        "statuses": {
+          "no-bound-passage": 1,
+          "missing-bytes": 2
+        },
+        "channelStatuses": {
+          "organic/no-bound-passage": 1,
+          "card/missing-bytes": 1,
+          "organic/missing-bytes": 1
+        },
+        "byteSources": {
+          "discovery-validation": 1
+        },
+        "bound": [],
+        "eligibleFullProse": []
+      },
+      "original": {
+        "statuses": {
+          "excluded-host": 2,
+          "no-bound-passage": 1
+        },
+        "channelStatuses": {
+          "organic/excluded-host": 2,
+          "organic/no-bound-passage": 1
+        },
+        "byteSources": {
+          "discovery-validation": 1
+        },
+        "bound": [],
+        "eligibleFullProse": []
+      },
+      "exactSnippetBound": [],
+      "exactSnippetCount": 0,
+      "replay": [
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "cohort": "discovery-validation",
+      "id": "discovery.group_dinner.5",
+      "ordinaryOK": true,
+      "slots": 11,
+      "budget": 7500,
+      "used": 0,
+      "same": false,
+      "baseline": [],
+      "candidate": [],
+      "originalPlan": [],
+      "originalSame": true,
+      "scaffold": [],
+      "primary": {
+        "statuses": {
+          "missing-bytes": 3
+        },
+        "channelStatuses": {
+          "card/missing-bytes": 3
+        },
+        "byteSources": {},
+        "bound": [],
+        "eligibleFullProse": []
+      },
+      "original": {
+        "statuses": {
+          "excluded-host": 3
+        },
+        "channelStatuses": {
+          "organic/excluded-host": 3
+        },
+        "byteSources": {},
+        "bound": [],
+        "eligibleFullProse": []
+      },
+      "exactSnippetBound": [],
+      "exactSnippetCount": 0,
+      "replay": [
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "cohort": "discovery-validation",
+      "id": "discovery.group_dinner.6",
+      "ordinaryOK": true,
+      "slots": 8,
+      "budget": 7500,
+      "used": 0,
+      "same": false,
+      "baseline": [
+        "pastis",
+        "rh_rooftop_restaurant",
+        "sirrah"
+      ],
+      "candidate": [
+        "pastis",
+        "rh_rooftop_restaurant",
+        "sirrah"
+      ],
+      "originalPlan": [
+        "pastis",
+        "rh_rooftop_restaurant",
+        "sirrah"
+      ],
+      "originalSame": true,
+      "scaffold": [
+        "pastis",
+        "rh_rooftop_restaurant",
+        "sirrah"
+      ],
+      "primary": {
+        "statuses": {
+          "missing-bytes": 1
+        },
+        "channelStatuses": {
+          "organic/missing-bytes": 1
+        },
+        "byteSources": {},
+        "bound": [],
+        "eligibleFullProse": []
+      },
+      "original": {
+        "statuses": {
+          "excluded-host": 3
+        },
+        "channelStatuses": {
+          "organic/excluded-host": 3
+        },
+        "byteSources": {},
+        "bound": [],
+        "eligibleFullProse": []
+      },
+      "exactSnippetBound": [],
+      "exactSnippetCount": 0,
+      "replay": [
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "cohort": "discovery-validation",
+      "id": "discovery.quick_lunch.1",
+      "ordinaryOK": true,
+      "slots": 8,
+      "budget": 7500,
+      "used": 0,
+      "same": false,
+      "baseline": [
+        "rh_rooftop_restaurant",
+        "serafina_meatpacking"
+      ],
+      "candidate": [
+        "rh_rooftop_restaurant",
+        "serafina_meatpacking"
+      ],
+      "originalPlan": [
+        "rh_rooftop_restaurant",
+        "serafina_meatpacking"
+      ],
+      "originalSame": true,
+      "scaffold": [
+        "rh_rooftop_restaurant",
+        "serafina_meatpacking"
+      ],
+      "primary": {
+        "statuses": {
+          "missing-bytes": 1
+        },
+        "channelStatuses": {
+          "organic/missing-bytes": 1
+        },
+        "byteSources": {},
+        "bound": [],
+        "eligibleFullProse": []
+      },
+      "original": {
+        "statuses": {
+          "excluded-host": 3
+        },
+        "channelStatuses": {
+          "organic/excluded-host": 3
+        },
+        "byteSources": {},
+        "bound": [],
+        "eligibleFullProse": []
+      },
+      "exactSnippetBound": [],
+      "exactSnippetCount": 0,
+      "replay": [
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "cohort": "discovery-validation",
+      "id": "discovery.quick_lunch.2",
+      "ordinaryOK": true,
+      "slots": 11,
+      "budget": 7500,
+      "used": 0,
+      "same": false,
+      "baseline": [],
+      "candidate": [],
+      "originalPlan": [],
+      "originalSame": true,
+      "scaffold": [],
+      "primary": {
+        "statuses": {
+          "missing-bytes": 3
+        },
+        "channelStatuses": {
+          "card/missing-bytes": 3
+        },
+        "byteSources": {},
+        "bound": [],
+        "eligibleFullProse": []
+      },
+      "original": {
+        "statuses": {
+          "excluded-host": 3
+        },
+        "channelStatuses": {
+          "organic/excluded-host": 3
+        },
+        "byteSources": {},
+        "bound": [],
+        "eligibleFullProse": []
+      },
+      "exactSnippetBound": [],
+      "exactSnippetCount": 0,
+      "replay": [
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "cohort": "discovery-validation",
+      "id": "discovery.quick_lunch.3",
+      "ordinaryOK": true,
+      "slots": 11,
+      "budget": 7500,
+      "used": 0,
+      "same": false,
+      "baseline": [],
+      "candidate": [],
+      "originalPlan": [],
+      "originalSame": true,
+      "scaffold": [],
+      "primary": {
+        "statuses": {
+          "missing-bytes": 2,
+          "no-bound-passage": 1
+        },
+        "channelStatuses": {
+          "card/missing-bytes": 2,
+          "card/no-bound-passage": 1
+        },
+        "byteSources": {
+          "official": 1
+        },
+        "bound": [],
+        "eligibleFullProse": []
+      },
+      "original": {
+        "statuses": {
+          "excluded-host": 3
+        },
+        "channelStatuses": {
+          "organic/excluded-host": 3
+        },
+        "byteSources": {},
+        "bound": [],
+        "eligibleFullProse": []
+      },
+      "exactSnippetBound": [],
+      "exactSnippetCount": 0,
+      "replay": [
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "cohort": "discovery-validation",
+      "id": "discovery.quick_lunch.4",
+      "ordinaryOK": true,
+      "slots": 10,
+      "budget": 7500,
+      "used": 0,
+      "same": false,
+      "baseline": [
+        "rh_rooftop_restaurant",
+        "serafina_meatpacking"
+      ],
+      "candidate": [
+        "rh_rooftop_restaurant",
+        "serafina_meatpacking"
+      ],
+      "originalPlan": [
+        "rh_rooftop_restaurant",
+        "serafina_meatpacking"
+      ],
+      "originalSame": true,
+      "scaffold": [
+        "rh_rooftop_restaurant",
+        "serafina_meatpacking"
+      ],
+      "primary": {
+        "statuses": {
+          "no-bound-passage": 2,
+          "missing-bytes": 1
+        },
+        "channelStatuses": {
+          "card/no-bound-passage": 2,
+          "card/missing-bytes": 1
+        },
+        "byteSources": {
+          "official": 2
+        },
+        "bound": [],
+        "eligibleFullProse": [
+          "serafina_meatpacking"
+        ]
+      },
+      "original": {
+        "statuses": {
+          "excluded-host": 3
+        },
+        "channelStatuses": {
+          "organic/excluded-host": 3
+        },
+        "byteSources": {},
+        "bound": [],
+        "eligibleFullProse": []
+      },
+      "exactSnippetBound": [],
+      "exactSnippetCount": 0,
+      "replay": [
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "cohort": "discovery-validation",
+      "id": "discovery.quick_lunch.5",
+      "ordinaryOK": true,
+      "slots": 7,
+      "budget": 7499,
+      "used": 2499,
+      "same": false,
+      "baseline": [],
+      "candidate": [],
+      "originalPlan": [],
+      "originalSame": true,
+      "scaffold": [],
+      "primary": {
+        "statuses": {
+          "no-bound-passage": 1
+        },
+        "channelStatuses": {
+          "organic/no-bound-passage": 1
+        },
+        "byteSources": {
+          "discovery-validation": 1
+        },
+        "bound": [],
+        "eligibleFullProse": []
+      },
+      "original": {
+        "statuses": {
+          "no-bound-passage": 1,
+          "excluded-host": 2
+        },
+        "channelStatuses": {
+          "organic/no-bound-passage": 1,
+          "organic/excluded-host": 2
+        },
+        "byteSources": {
+          "discovery-validation": 1
+        },
+        "bound": [],
+        "eligibleFullProse": []
+      },
+      "exactSnippetBound": [],
+      "exactSnippetCount": 0,
+      "replay": [
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "cohort": "discovery-validation",
+      "id": "discovery.quick_lunch.6",
+      "ordinaryOK": true,
+      "slots": 10,
+      "budget": 7157,
+      "used": 2157,
+      "same": false,
+      "baseline": [],
+      "candidate": [],
+      "originalPlan": [],
+      "originalSame": true,
+      "scaffold": [],
+      "primary": {
+        "statuses": {
+          "no-bound-passage": 1,
+          "missing-bytes": 2
+        },
+        "channelStatuses": {
+          "organic/no-bound-passage": 1,
+          "card/missing-bytes": 1,
+          "organic/missing-bytes": 1
+        },
+        "byteSources": {
+          "discovery-validation": 1
+        },
+        "bound": [],
+        "eligibleFullProse": []
+      },
+      "original": {
+        "statuses": {
+          "excluded-host": 2,
+          "no-bound-passage": 1
+        },
+        "channelStatuses": {
+          "organic/excluded-host": 2,
+          "organic/no-bound-passage": 1
+        },
+        "byteSources": {
+          "discovery-validation": 1
+        },
+        "bound": [],
+        "eligibleFullProse": []
+      },
+      "exactSnippetBound": [],
+      "exactSnippetCount": 0,
+      "replay": [
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "cohort": "discovery-validation",
+      "id": "discovery.drinks.1",
+      "ordinaryOK": true,
+      "slots": 5,
+      "budget": 6573,
+      "used": 2500,
+      "same": false,
+      "baseline": [],
+      "candidate": [],
+      "originalPlan": [],
+      "originalSame": true,
+      "scaffold": [],
+      "primary": {
+        "statuses": {
+          "no-bound-passage": 1
+        },
+        "channelStatuses": {
+          "organic/no-bound-passage": 1
+        },
+        "byteSources": {
+          "discovery-validation": 1
+        },
+        "bound": [],
+        "eligibleFullProse": []
+      },
+      "original": {
+        "statuses": {
+          "excluded-host": 2,
+          "no-bound-passage": 1
+        },
+        "channelStatuses": {
+          "organic/excluded-host": 2,
+          "organic/no-bound-passage": 1
+        },
+        "byteSources": {
+          "discovery-validation": 1
+        },
+        "bound": [],
+        "eligibleFullProse": []
+      },
+      "exactSnippetBound": [],
+      "exactSnippetCount": 0,
+      "replay": [
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "cohort": "discovery-validation",
+      "id": "discovery.drinks.2",
+      "ordinaryOK": true,
+      "slots": 8,
+      "budget": 7499,
+      "used": 2500,
+      "same": false,
+      "baseline": [],
+      "candidate": [],
+      "originalPlan": [],
+      "originalSame": true,
+      "scaffold": [],
+      "primary": {
+        "statuses": {
+          "no-bound-passage": 1,
+          "missing-bytes": 2
+        },
+        "channelStatuses": {
+          "organic/no-bound-passage": 1,
+          "organic/missing-bytes": 2
+        },
+        "byteSources": {
+          "discovery-validation": 1
+        },
+        "bound": [],
+        "eligibleFullProse": []
+      },
+      "original": {
+        "statuses": {
+          "excluded-host": 2,
+          "no-bound-passage": 1
+        },
+        "channelStatuses": {
+          "organic/excluded-host": 2,
+          "organic/no-bound-passage": 1
+        },
+        "byteSources": {
+          "discovery-validation": 1
+        },
+        "bound": [],
+        "eligibleFullProse": []
+      },
+      "exactSnippetBound": [],
+      "exactSnippetCount": 0,
+      "replay": [
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "cohort": "discovery-validation",
+      "id": "discovery.drinks.3",
+      "ordinaryOK": true,
+      "slots": 11,
+      "budget": 7499,
+      "used": 4999,
+      "same": false,
+      "baseline": [],
+      "candidate": [],
+      "originalPlan": [],
+      "originalSame": true,
+      "scaffold": [],
+      "primary": {
+        "statuses": {
+          "no-bound-passage": 2,
+          "missing-bytes": 1
+        },
+        "channelStatuses": {
+          "organic/no-bound-passage": 2,
+          "card/missing-bytes": 1
+        },
+        "byteSources": {
+          "discovery-validation": 2
+        },
+        "bound": [],
+        "eligibleFullProse": []
+      },
+      "original": {
+        "statuses": {
+          "excluded-host": 1,
+          "no-bound-passage": 2
+        },
+        "channelStatuses": {
+          "organic/excluded-host": 1,
+          "organic/no-bound-passage": 2
+        },
+        "byteSources": {
+          "discovery-validation": 2
+        },
+        "bound": [],
+        "eligibleFullProse": []
+      },
+      "exactSnippetBound": [],
+      "exactSnippetCount": 0,
+      "replay": [
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "cohort": "discovery-validation",
+      "id": "discovery.drinks.4",
+      "ordinaryOK": true,
+      "slots": 11,
+      "budget": 5717,
+      "used": 4157,
+      "same": false,
+      "baseline": [
+        "chelsea_market"
+      ],
+      "candidate": [
+        "chelsea_market"
+      ],
+      "originalPlan": [
+        "chelsea_market"
+      ],
+      "originalSame": true,
+      "scaffold": [
+        "chelsea_market"
+      ],
+      "primary": {
+        "statuses": {
+          "no-bound-passage": 2,
+          "missing-bytes": 1
+        },
+        "channelStatuses": {
+          "organic/no-bound-passage": 2,
+          "card/missing-bytes": 1
+        },
+        "byteSources": {
+          "discovery-validation": 2
+        },
+        "bound": [],
+        "eligibleFullProse": []
+      },
+      "original": {
+        "statuses": {
+          "no-bound-passage": 2,
+          "excluded-host": 1
+        },
+        "channelStatuses": {
+          "organic/no-bound-passage": 2,
+          "organic/excluded-host": 1
+        },
+        "byteSources": {
+          "discovery-validation": 2
+        },
+        "bound": [],
+        "eligibleFullProse": []
+      },
+      "exactSnippetBound": [],
+      "exactSnippetCount": 0,
+      "replay": [
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "cohort": "discovery-validation",
+      "id": "discovery.drinks.5",
+      "ordinaryOK": true,
+      "slots": 11,
+      "budget": 7500,
+      "used": 2500,
+      "same": false,
+      "baseline": [],
+      "candidate": [],
+      "originalPlan": [],
+      "originalSame": true,
+      "scaffold": [],
+      "primary": {
+        "statuses": {
+          "no-bound-passage": 1,
+          "missing-bytes": 2
+        },
+        "channelStatuses": {
+          "organic/no-bound-passage": 1,
+          "card/missing-bytes": 1,
+          "organic/missing-bytes": 1
+        },
+        "byteSources": {
+          "discovery-validation": 1
+        },
+        "bound": [],
+        "eligibleFullProse": []
+      },
+      "original": {
+        "statuses": {
+          "excluded-host": 2,
+          "no-bound-passage": 1
+        },
+        "channelStatuses": {
+          "organic/excluded-host": 2,
+          "organic/no-bound-passage": 1
+        },
+        "byteSources": {
+          "discovery-validation": 1
+        },
+        "bound": [],
+        "eligibleFullProse": []
+      },
+      "exactSnippetBound": [],
+      "exactSnippetCount": 0,
+      "replay": [
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "cohort": "discovery-validation",
+      "id": "discovery.drinks.6",
+      "ordinaryOK": true,
+      "slots": 11,
+      "budget": 7500,
+      "used": 5000,
+      "same": false,
+      "baseline": [
+        "rh_rooftop_restaurant"
+      ],
+      "candidate": [
+        "rh_rooftop_restaurant"
+      ],
+      "originalPlan": [
+        "rh_rooftop_restaurant"
+      ],
+      "originalSame": true,
+      "scaffold": [
+        "rh_rooftop_restaurant"
+      ],
+      "primary": {
+        "statuses": {
+          "no-bound-passage": 2,
+          "missing-bytes": 1
+        },
+        "channelStatuses": {
+          "organic/no-bound-passage": 2,
+          "card/missing-bytes": 1
+        },
+        "byteSources": {
+          "discovery-validation": 2
+        },
+        "bound": [],
+        "eligibleFullProse": []
+      },
+      "original": {
+        "statuses": {
+          "no-bound-passage": 3
+        },
+        "channelStatuses": {
+          "organic/no-bound-passage": 3
+        },
+        "byteSources": {
+          "discovery-validation": 3
+        },
+        "bound": [],
+        "eligibleFullProse": []
+      },
+      "exactSnippetBound": [],
+      "exactSnippetCount": 0,
+      "replay": [
+        null,
+        null,
+        null
+      ]
+    }
+  ]
+}

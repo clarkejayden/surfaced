@@ -77,3 +77,20 @@ test("grounded menu entries and affirmative amenity fields work without a senten
   assert.equal(extract("Where has a patio?",guide,[card],"## Cedar Table\n**Outdoor seating:** Patio")[0]?.anchor,"section field");
   assert.equal(extract("Where has a patio?",guide,[card],"## Cedar Table\n**Outdoor seating:** No patio").length,0);
 });
+test("nonvisible bodies, negative suffixes, merchandise and other cities cannot establish availability",()=>{
+  for (const input of ["<script>\nCedar Table serves seasonal mocktails.\n</script>",
+    "<template>\n## Cedar Table\nOur bar serves seasonal mocktails.\n</template>",
+    "---\nCedar Table serves seasonal mocktails.\n---", "Cedar Table is mocktail-free.",
+    "Cedar Table offers mocktail classes."]) assert.equal(read(input).length,0,input);
+  const site:Destination={channel:"card",title:card.name,url:card.url!,rank:1,card};
+  assert.equal(extract(q,site,[card],"Cedar Table serves mocktails.\n72 West 14th Street, Austin, TX").length,0);
+});
+test("an official passage needs a matching business host and a visible local address",()=>{
+  const site:Destination={channel:"card",title:card.name,url:card.url!,rank:1,card};
+  const claim="Cedar Table serves mocktails.";
+  const street="72 West 14th Street, New York, NY";
+  assert.equal(extract(q,{...site,url:"https://directory.example/listing"},[card],claim+"\n"+street).length,0);
+  assert.equal(extract(q,site,[card],claim+"\n```\n"+street+"\n```").length,0);
+  assert.equal(extract(q,site,[card],claim+"\n"+street+"\n72 West 14th Street, Austin, TX").length,0);
+  assert.equal(read("    Cedar Table serves mocktails.").length,0);
+});

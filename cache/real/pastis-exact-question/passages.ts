@@ -98,6 +98,8 @@ const action = /^(?:is|are|offers?|serves?|features?|has|have|includes?|accepts?
 function supports(predicate:string, term:RegExp) {
   const match=term.exec(predicate);
   if (!match) return false;
+  const tail=predicate.slice(match.index+match[0].length);
+  if (/^[-\s]+(?:free|themed|flavou?red|glasses|glassware|classes|workshops|recipes|posters|photos|merchandise)\b/i.test(tail)) return false;
   if (match.index===0) return true;
   const before=predicate.slice(0,match.index).replace(action,"").trim().toLowerCase();
   return !before || /^(?:(?:a|an|the|our|its|their|both|several|signature|classic|house|daily|fresh|handmade|seasonal|heated|outdoor|covered|full|private|dedicated|special|traditional|small|large|extensive|wide|selection|range|variety|of|delicious|frozen|local|craft|on|with)\s*)+$/.test(before);
@@ -134,27 +136,48 @@ export function extract(question:string,src:Destination,cards:Card[],body:string
   if (!body || challenge.test(body.trimStart().replace(/^[#*\s]+/,""))) return [];
   const active = features.filter(([,trigger])=>trigger.test(question.toLowerCase()));
   if (!active.length) return [];
-  const content=body.replace(/<!--[\s\S]*?(?:-->|$)/g,s=>s.replace(/[^\n]/g," "));
-  const rendered=content.split(/\r?\n/).map(visible).join("\n");
-  if (src.card && (!src.card.address || !addressAppears(src.card.address,rendered))) return [];
+  // Preserve physical line numbers and reset attribution across hidden blocks.
+  const mask=(s:string)=>s.split("\n").map(()=>"---").join("\n");
+  const content=body.replace(/<!--[\s\S]*?(?:-->|$)/g,mask)
+    .replace(/<(script|style|template|noscript)\b[^>]*>[\s\S]*?(?:<\/\1\s*>|$)/gi,mask)
+    .replace(/^---[ \t]*\r?\n[\s\S]*?(?:\r?\n---[ \t]*(?=\r?$)|$(?![\s\S]))/m,(s,offset)=>offset===0?mask(s):s);
+  const lines=content.split(/\r?\n/);
+  let codeFence:string|undefined;
+  const identityLines=lines.map(raw=>{
+    const marker=raw.trimStart().match(/^(`{3,}|~{3,})/)?.[1];
+    if (marker) {
+      if (!codeFence) codeFence=marker;
+      else if (marker[0]===codeFence[0] && marker.length>=codeFence.length) codeFence=undefined;
+      return "";
+    }
+    return codeFence || /^(?: {4}|\t|\s*>|\s*!\[|\s*<)/.test(raw) ? "" : visible(raw);
+  });
+  const rendered=identityLines.join("\n");
+  if (src.card) {
+    const address=src.card.address;
+    if (!address || !brandMatches(src.card.name,src.url)) return [];
+    const zip=address.match(/\b\d{5}\b/)?.[0];
+    const addresses=identityLines.flatMap((line,i)=>addressAppears(address,line)?[line+" "+(identityLines[i+1]??"")]:[]);
+    if (!addresses.length || addresses.some(loc=>!/\b(?:new york(?: city)?|nyc)\b/i.test(loc) && !(zip && tokens(loc).includes(zip)))) return [];
+  }
   const names = [...new Set([...cards.map(c=>c.name.trim()),...otherOwners].filter(x=>normalize(x).length>=4))];
   const title = ownerTitle(src);
   if (title && !names.includes(title)) names.push(title);
   const hits:Hit[] = [];
   let section:{name:string; text:string; at:number}|undefined;
   let fence:string|undefined;
-  const lines=content.split(/\r?\n/);
   // A host alone cannot attribute a menu to a particular branch. Bind the
   // displayed brand to a nearby street address and reject multi-address menus.
   const streets=rendered.match(/\b\d{1,5}\s+(?:(?:W(?:est)?|E(?:ast)?)\.?\s+)?(?:[\w'-]+\s+){1,3}(?:Street|St|Avenue|Ave|Road|Rd)\b/gi)??[];
   if (src.card && (!streets.length || streets.some(a=>!addressAppears(src.card!.address!,a)))) return [];
-  const officialName=src.card && brandMatches(src.card.name,src.url) ? src.card.name : undefined;
-  const brandLine=officialName ? lines.findIndex((l,i)=>normalize(visible(l).replace(/^#+\s*/,""))===normalize(officialName) &&
-    addressAppears(src.card!.address!,lines.slice(Math.max(0,i-6),i+7).map(visible).join(" "))) : -1;
+  const officialName=src.card?.name;
+  const brandLine=officialName ? identityLines.findIndex((label,i)=>normalize(label.replace(/^#+\s*/,""))===normalize(officialName) &&
+    addressAppears(src.card!.address!,identityLines.slice(Math.max(0,i-6),i+7).join(" "))) : -1;
   let menu:{name:string;brandLine:number;at:number;label:string}|undefined;
   for (const [index,raw] of lines.entries()) {
     const line=index+1, trimmed=raw.trim();
     if (!trimmed) continue;
+    if (/^(?: {4}|\t)/.test(raw)) { section=undefined; menu=undefined; continue; }
     const marker=trimmed.match(/^(`{3,}|~{3,})/)?.[1];
     if (marker) {
       if (!fence) fence=marker;
