@@ -1,17 +1,11 @@
 /**
- * Seora owner dashboard.
+ * Seora owner dashboard: start page, checking screen and results.
  *
- * Visual references (from the "Seora UI references" board), followed closely:
- *  - Start: the Standout hero. Warm off-white, a two-tone serif headline, one
- *    dark-green pill button, three small product cards on a green band.
- *  - Checking: one plain sentence and one progress bar. No feeds or counters.
- *  - Results: the Airbnb host app. White, plain sans, hairline dividers, a big
- *    centred score with a row of category columns, review-style answer
- *    quotes, "Your next steps" cards, and the weekend-price screen for testing
- *    a change.
- *  - Inside it: Bland's ranked bars (your row in colour) and Wispr's two
- *    panels for before and after, sized by the numbers.
- * References only: no app's branding is copied.
+ * One design language throughout: white, General Sans, 1px hairlines, 10px
+ * tiles and pill buttons. Lavender marks the next step; violet marks "you".
+ * The results view is laid out like a calm finance app (rail, search bar,
+ * greeting, tiles, tables). The start page uses the same parts, a live
+ * preview of the real Pastis report, and unDraw illustrations (MIT).
  */
 import "./fonts.css";
 import "./styles.css";
@@ -19,7 +13,7 @@ import type { AnswerView, Count, DashboardData, FixView, Insight } from "../../s
 import type { ProgressEvent } from "../../src/shared/types.js";
 import { followRun, getReport, getSample, simulateChange, startRun } from "./api.js";
 import { esc, renderMarkdown } from "./md.js";
-import { countTo, floatChips, growBars, lift, magnetic, progressTo, reveal, sheetIn, tactile, wordsIn } from "./motion.js";
+import { countTo, growBars, lift, progressTo, reveal, sheetIn, tactile, wordsIn } from "./motion.js";
 
 const app = document.getElementById("app")!;
 const ENGINE: Record<string, string> = { google_ai_mode: "Google AI Mode", chatgpt: "ChatGPT" };
@@ -100,96 +94,124 @@ const INSIGHT_ICON: Record<Insight["kind"], string> = {
 const brand = () => `<div class="brand"><span class="mark"><i></i></span>Seora</div>`;
 
 // ---------------------------------------------------------------------------
-// Start (Standout hero)
+// Start. Same language as the app: white, General Sans, hairlines, 10px tiles,
+// lavender for the next step and violet only for "you". Illustrations are
+// unDraw (MIT), recoloured to the brand palette.
 
-/** The floating dark menu: high contrast against the light page. */
-function navPill(opts: { links?: Array<[string, string]>; cta?: { id: string; label: string } }) {
-  return `<header class="nav-wrap"><nav class="nav-pill">
-    ${brand()}
-    ${opts.links?.length ? `<div class="nav-links">${opts.links.map(([href, label]) => `<a href="${href}">${label}</a>`).join("")}</div>` : ""}
-    ${opts.cta ? `<button class="nav-cta" id="${opts.cta.id}">${opts.cta.label}</button>` : ""}
-  </nav></header>`;
+const ill = (name: string, alt = "") => `<img class="ill" src="/illustrations/${name}.svg" alt="${alt}" loading="lazy" />`;
+
+/** The site's top bar: the app's hairline bar, with the brand and one CTA. */
+function siteBar(opts: { links?: boolean; cta?: boolean } = {}) {
+  return `<header class="site-bar"><div class="sb-in">
+    <a class="sb-brand" href="/">${brand()}</a>
+    ${opts.links ? `<nav class="sb-links"><a href="#how">How it works</a><a href="#preview">Sample results</a><a href="?report=pastis">Real report: Pastis</a></nav>` : ""}
+    ${opts.cta ? `<button class="pill-btn dark" id="nav-check">Check my business</button>` : ""}
+  </div></header>`;
 }
 
-// Questions guests ask, floating around the hero card.
-const HERO_CHIPS: Array<[string, string, string]> = [
-  ["Date night", "star", "c1"],
-  ["Late-night eats", "clock", "c2"],
-  ["Group dinners", "chat", "c3"],
-  ["Cheap eats", "tag", "c4"],
-  ["Natural wine", "spark", "c5"],
-  ["Brunch", "pin", "c6"],
+// Questions guests really ask (from the Pastis prompt set).
+const ASKS = [
+  "date night restaurants in the Meatpacking District",
+  "cheap eats in the Meatpacking District open late",
+  "restaurants for a group of 8 in the Meatpacking District",
+  "quick lunch spots in the Meatpacking District",
+  "bars in the Meatpacking District open late",
+  "date night restaurants in the Meatpacking District quiet enough to talk",
+  "restaurants for a group of 8 in the Meatpacking District that take reservations",
+  "cheap eats in the Meatpacking District with vegetarian options",
 ];
 
 function renderStart(error?: string) {
-  document.body.className = "warm";
+  document.body.className = "site";
   app.innerHTML = `
-  ${navPill({ links: [["#how", "How it works"], ["?report=pastis", "Real report: Pastis"]], cta: { id: "nav-check", label: "Check my business" } })}
+  ${siteBar({ links: true, cta: true })}
   <main>
-    <section class="hero">
-      <h1 class="display">Be the place<br/>AI recommends.</h1>
-      <p class="hero-sub mono">Guests now ask Google and ChatGPT where to eat. Seora shows what they hear about you, who gets picked instead, and what to change.</p>
-      <form id="start-form" class="hero-form" autocomplete="off">
-        <label class="hf-field"><span>Restaurant or bar</span><input id="biz" name="business" placeholder="e.g. Pastis" required /></label>
-        <label class="hf-field"><span>Website, optional</span><input id="site" name="website" placeholder="yourplace.com" /></label>
-        <button class="cta" type="submit">Check my business</button>
-      </form>
-      ${error ? `<p class="hero-error">${icon("alert", "ic sm")} ${esc(error)}</p>` : ""}
-      <p class="hero-meta mono">Free · About two minutes · Nothing is published · <a href="?report=pastis">See a real report (Pastis)</a></p>
+    <section class="s-hero">
+      <div class="s-hero-t">
+        <a class="s-tag" href="?report=pastis"><span>New</span>Real report: Pastis, 150 Google AI answers ${icon("arrow", "ic xs")}</a>
+        <h1>Be the place<br/>AI recommends.</h1>
+        <p class="s-lead">Guests now ask Google and ChatGPT where to eat. Seora shows what they hear about you, who gets picked instead, and what to change.</p>
+        <form id="start-form" class="s-form" autocomplete="off">
+          <label><span>Restaurant or bar</span><input id="biz" name="business" placeholder="e.g. Pastis" required /></label>
+          <label><span>Website, optional</span><input id="site" name="website" placeholder="yourplace.com" /></label>
+          <button class="pill-btn lav" type="submit">Check my business</button>
+        </form>
+        ${error ? `<p class="s-error">${icon("alert", "ic sm")} ${esc(error)}</p>` : ""}
+        <p class="s-meta">Free · About two minutes · Nothing is published</p>
+      </div>
+      <div class="s-hero-art">${ill("location-search", "Someone searching a map for a place to eat")}</div>
     </section>
 
-    <section class="stage" aria-hidden="true">
-      ${HERO_CHIPS.map(([label, ic, pos]) => `<span class="float-chip ${pos}">${icon(ic, "ic xs")}${label}</span>`).join("")}
-      <div class="stage-card">
-        <video class="stage-video" src="/media/hero.mp4" poster="/media/hero.jpg" autoplay muted loop playsinline preload="metadata"></video>
-        <div class="stage-shade"></div>
-        <div class="stage-chat">
-          <div class="bubble q">Best date-night spot near the Meatpacking District?</div>
-          <div class="bubble a"><b>Lantern Room</b> for candlelight, or <b>Cobble &amp; Vine</b> for natural wine…</div>
-        </div>
+    <section class="s-asks" aria-label="Questions guests ask">
+      <div class="marquee"><div class="mq-track">${[...ASKS, ...ASKS].map((q) => `<span class="ask">${icon("chat", "ic xs")}${esc(q)}</span>`).join("")}</div></div>
+    </section>
+
+    <section class="s-preview" id="preview">
+      <div class="s-head">
+        <p class="s-eyebrow">Sample results</p>
+        <h2>One page. What AI says, who it picks, what to fix.</h2>
+      </div>
+      <a class="window" href="?report=pastis" aria-label="Open the real Pastis report">
+        <div class="w-bar"><i></i><i></i><i></i><span>seora · Pastis</span></div>
+        <div class="w-body" id="w-body">${previewBody(null)}</div>
+      </a>
+      <p class="s-cap">Real data: 50 guest questions asked 3 times on Google AI Mode. <a href="?report=pastis">Open the full report</a></p>
+    </section>
+
+    <section class="s-how" id="how">
+      <div class="s-head">
+        <p class="s-eyebrow">How it works</p>
+        <h2>Three steps, about two minutes.</h2>
+      </div>
+      <div class="s-steps">
+        ${[
+          ["chat-with-ai", "01", "We ask what your guests ask.", "Dozens of real questions on Google AI Mode and ChatGPT, written for your neighbourhood."],
+          ["detailed-answer", "02", "You see who gets picked, and why.", "Every answer, every place named, and the sources AI trusted over you."],
+          ["business-shop", "03", "You fix it, and test before you ship.", "Correct wrong facts, then preview how a change to your site moves the answers."],
+        ]
+          .map(
+            ([img, n, h, p]) => `<article class="s-step">
+          <div class="s-art">${ill(img!)}</div>
+          <span class="s-n">${n}</span><h3>${h}</h3><p>${p}</p>
+        </article>`,
+          )
+          .join("")}
       </div>
     </section>
 
-    <section class="how" id="how">
-      <p class="eyebrow mono">How it works</p>
-      <h2 class="h-lg">Three steps, about two minutes.</h2>
-      <div class="how-grid" data-stagger=".how-card">
-        <article class="how-card">
-          <span class="step mono">01</span>
-          <h3>We ask what your guests ask.</h3>
-          <p>Dozens of real questions, on Google AI Mode and ChatGPT, from your neighbourhood.</p>
-        </article>
-        <article class="how-card">
-          <span class="step mono">02</span>
-          <h3>You see who gets picked, and why.</h3>
-          <div class="mini bars" data-bars>
-            ${(
-              [
-                ["Lantern Room", 60, false],
-                ["Pier Nine", 40, false],
-                ["Your place", 20, true],
-              ] as const
-            )
-              .map(([n, w, me]) => `<div class="mb ${me ? "me" : ""}"><span>${n}</span><i><b style="width:${w}%"></b></i></div>`)
-              .join("")}
-          </div>
-        </article>
-        <article class="how-card">
-          <span class="step mono">03</span>
-          <h3>You test a fix before it goes live.</h3>
-          <div class="mini fx"><span>Add your late hours</span><b>2 → 3 of 8</b></div>
-        </article>
+    <section class="s-for">
+      <div class="s-for-art">
+        <div class="fa a1">${ill("chef")}</div>
+        <div class="fa a2">${ill("eating-together")}</div>
+        <div class="fa a3">${ill("barista")}</div>
+      </div>
+      <div class="s-for-t">
+        <p class="s-eyebrow">Built for restaurants and bars</p>
+        <h2>You run the room. We watch what AI says about it.</h2>
+        <ul class="s-list">
+          <li>${icon("check", "ic sm")}<span><b>Plain answers.</b> How often you're recommended, in one sentence.</span></li>
+          <li>${icon("check", "ic sm")}<span><b>Your real rivals.</b> The places AI names instead of you, nearby.</span></li>
+          <li>${icon("check", "ic sm")}<span><b>Facts AI gets wrong.</b> Hours, prices, dress code, flagged for you to confirm.</span></li>
+        </ul>
       </div>
     </section>
 
-    <section class="closer">
-      <h2 class="h-lg">Find out what AI tells your guests.</h2>
-      <button class="cta" id="closer-check">Check my business</button>
+    <section class="s-cta">
+      <div class="s-cta-in">
+        <div><h2>Find out what AI tells your guests.</h2><p>Free, about two minutes, nothing is published.</p></div>
+        <button class="pill-btn dark" id="closer-check">Check my business</button>
+      </div>
     </section>
-  </main>`;
+  </main>
+  <footer class="s-foot">
+    ${brand()}
+    <span>Made in New York for the Meatpacking District.</span>
+    <span>Illustrations: <a href="https://undraw.co" rel="noopener">unDraw</a> (MIT)</span>
+  </footer>`;
+
   const focusForm = () => {
-    document.getElementById("biz")!.focus();
-    document.querySelector(".hero-form")!.scrollIntoView({ behavior: "smooth", block: "center" });
+    document.querySelector(".s-form")!.scrollIntoView({ behavior: "smooth", block: "center" });
+    document.getElementById("biz")!.focus({ preventScroll: true });
   };
   document.getElementById("nav-check")!.addEventListener("click", focusForm);
   document.getElementById("closer-check")!.addEventListener("click", focusForm);
@@ -205,26 +227,56 @@ function renderStart(error?: string) {
       e.preventDefault();
       void runLive("Harbor Test Kitchen", undefined, true);
     });
-  // No video file yet: keep the card's gradient instead of a broken player.
-  const video = document.querySelector<HTMLVideoElement>(".stage-video")!;
-  video.addEventListener("error", () => video.remove(), { once: true });
-  wordsIn(document.querySelector(".hero .display"));
-  reveal(".hero-sub, .hero-form, .hero-meta, .stage-card, .how .eyebrow, .how .h-lg, .how-grid, .closer");
-  floatChips(".float-chip");
-  growBars(".mini.bars .mb b");
-  tactile(".cta, .nav-cta");
-  magnetic(".nav-cta, .hero-form .cta");
+
+  // Fill the preview with the real Pastis report; keep the skeleton if it can't load.
+  getReport("pastis")
+    .then((d) => {
+      const body = document.getElementById("w-body");
+      if (!body) return;
+      body.innerHTML = previewBody(d);
+      growBars(".w-bars b", body);
+    })
+    .catch(() => {});
+
+  wordsIn(document.querySelector(".s-hero h1"));
+  reveal(".s-tag, .s-lead, .s-form, .s-meta, .s-hero-art, .s-preview .s-head, .window, .s-how .s-head, .s-steps, .s-for-art, .s-for-t, .s-cta-in");
+  tactile(".pill-btn");
+}
+
+/** The app in miniature: greeting sentence, three tiles, who gets picked. */
+function previewBody(d: DashboardData | null): string {
+  if (!d) return `<div class="w-skel"><i></i><i></i><div><b></b><b></b><b></b></div></div>`;
+  const v = d.visibility.mention;
+  const me = d.business.name;
+  const ladder = d.ladder.slice(0, 5);
+  const max = Math.max(1, ...ladder.map((l) => l.count));
+  const top = d.ladder.find((l) => !l.is_target);
+  const pos = d.ladder.findIndex((l) => l.is_target) + 1;
+  return `
+    <div class="w-rail"><span class="mark"><i></i></span>${["pie", "chat", "rank", "check", "spark"].map((i, n) => `<span class="${n ? "" : "on"}">${icon(i, "ic xs")}</span>`).join("")}</div>
+    <div class="w-main">
+      <p class="w-hello">AI recommended <b>${esc(me)}</b> in ${v.count} of ${v.of} searches.${top ? ` ${esc(top.name)} was recommended in ${top.count}.` : ""}</p>
+      <div class="w-tiles">
+        <div class="w-tile me"><span>Recommended</span><b>${pct(v)}</b><small>${v.count} of ${v.of}</small></div>
+        <div class="w-tile"><span>Most recommended nearby</span><b>${esc(top?.name ?? "–")}</b><small>${top ? `${top.count} times` : ""}</small></div>
+        <div class="w-tile"><span>Your place nearby</span><b>#${pos || "–"}</b><small>of ${d.ladder.length}</small></div>
+      </div>
+      <div class="w-bars">${ladder
+        .map((l) => `<div class="${l.is_target ? "me" : ""}"><span>${esc(l.name)}</span><i><b style="width:${(l.count / max) * 100}%"></b></i><em>${l.count}</em></div>`)
+        .join("")}</div>
+    </div>`;
 }
 
 // ---------------------------------------------------------------------------
 // Checking: one sentence, one bar, one short status line.
 
 async function runLive(business: string, website?: string, sample = false) {
-  document.body.className = "warm";
+  document.body.className = "site";
   app.innerHTML = `
-  ${navPill({})}
+  ${siteBar()}
   <main class="checking">
-    <h1 class="display sm">Checking ${esc(business)}</h1>
+    <div class="ck-art">${ill("detailed-answer")}</div>
+    <h1>Checking ${esc(business)}</h1>
     <p class="hero-sub">We're asking Google AI Mode and ChatGPT what guests near you ask. This takes about two minutes.</p>
     <div class="pbar" role="progressbar" aria-valuemin="0" aria-valuemax="100"><i id="pbar"></i></div>
     <p class="pstatus" id="pstatus">Starting…</p>
@@ -238,7 +290,7 @@ async function runLive(business: string, website?: string, sample = false) {
     bar.parentElement!.setAttribute("aria-valuenow", String(Math.round(p)));
   };
   setPct(4);
-  wordsIn(document.querySelector(".checking .display"));
+  wordsIn(document.querySelector(".checking h1"));
   const onEvent = (e: ProgressEvent) => {
     const d = (e.data ?? {}) as { named_target?: boolean; total?: number };
     if (typeof d.total === "number" && d.total > 0) expected = d.total;
