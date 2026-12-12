@@ -1,5 +1,5 @@
 import assert from "node:assert/strict";
-import { readdir, rename, readFile, writeFile } from "node:fs/promises";
+import { copyFile, readdir, rename, readFile, writeFile } from "node:fs/promises";
 import { stripHighlights } from "../../../src/engines/string.js";
 import { findMentions } from "../../../src/scoring/match.js";
 import type { AnswerRecord, Business } from "../../../src/shared/types.js";
@@ -300,4 +300,5 @@ for (const [name,value] of [["observations",observations],["source-check",source
   await writeFile(stage,json(value));
   await rename(stage,packet+"/"+name+".json");
 }
+await copyFile(raw+"/calibrated-predictions.json",packet+"/calibrated-predictions.json");
 console.log("Exported",observations.length,"planned slots after verifying private envelopes.");

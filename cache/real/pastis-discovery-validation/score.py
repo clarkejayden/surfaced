@@ -229,7 +229,27 @@ def score():
     manifest = load(HERE/"collection-manifest.json")
     observations = load(HERE/"observations.json", manifest["observations_sha256"])
     sources = load(HERE/"source-check.json", manifest["sources_sha256"])
+    predictions = load(HERE/"calibrated-predictions.json",
+                       manifest["forecast_seal"]["artifacts"]["calibrated-predictions.json"])
+    priors = prior_study.history_rates(REGIONS["panel"], prompts)
+    assert predictions == predictions_from_labels(prompts, observations, priors)
     return analyze_packet(prompts, observations, sources, manifest)
+
+
+def predictions_from_labels(prompts, labels, prior):
+    assert [(r["prompt"],r["run"]) for r in labels] == [(p["id"], i) for p in prompts for i in range(3)]
+    forecasts = []
+    for i, prompt in enumerate(prompts):
+        model = {}
+        for arm in ARMS[1:]:
+            rows = [r[arm]["mentions"] for r in labels[3*i:3*i+3] if r[arm]["status"] == "ok"]
+            scores = {}
+            for venue in REGIONS["panel"] if rows else []:
+                rate = run_rate(rows, venue)
+                scores[venue] = {"raw": str(rate), "calibrated": str((rate+prior[prompt["intent"]][venue])/2)}
+            model[arm] = scores or None
+        forecasts.append({"prompt":prompt["id"],"model":model})
+    return forecasts
 
 
 def freeze_forecast():
@@ -238,20 +258,8 @@ def freeze_forecast():
     for path, digest in HISTORY_MANIFESTS.items():
         load(HERE.parent / path, digest)
     prior = prior_study.history_rates(REGIONS["panel"], prompts)
-    prediction_seal = raw / "predictions-seal.json"
-    assert prediction_seal.is_file()
-    labels = load(raw/"model-labels.json")
-    assert [(r["prompt"],r["run"]) for r in labels] == [(p["id"], i) for p in prompts for i in range(3)]
-    forecasts = []
-    for i,prompt in enumerate(prompts):
-        model = {}
-        for arm in ARMS[1:]:
-            rows = [r[arm]["mentions"] for r in labels[3*i:3*i+3] if r[arm]["status"] == "ok"]
-            model[arm] = {venue: {
-                "raw": str(rate := run_rate(rows,venue)),
-                "calibrated": str((rate+prior[prompt["intent"]][venue])/2),
-            } for venue in REGIONS["panel"]} if rows else None
-        forecasts.append({"prompt":prompt["id"],"model":model})
+    assert (raw/"predictions-seal.json").is_file()
+    forecasts = predictions_from_labels(prompts, load(raw/"model-labels.json"), prior)
     with (raw/"calibrated-predictions.json").open("x") as out:
         json.dump(forecasts,out,indent=2)
         out.write("\n")
