@@ -1,0 +1,66 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "I need a restaurant for a group dinner of about 8 people in the Meatpacking District that's quiet enough to have a conversation. What are my best options?",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+      "latitude": 40.7406,
+      "longitude": -74.008,
+      "radius": 1000
+    },
+    "run": 0
+  },
+  "saved_at": "2026-12-12T05:38:42.912Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "I need a restaurant for a group dinner of about 8 people in the Meatpacking District that's quiet enough to have a conversation. What are my best options?",
+    "run": 0,
+    "text": "For a group of 8 in the Meatpacking District where you can actually hear each other talk, aim for spots with private or semi-private rooms or calmer dining rooms—since much of the neighborhood leans loud and clubby.\n\nThe Dining Room at RH Guesthouse New York (55 Gansevoort St) offers a refined, intimate setting with private group dining options and a calmer atmosphere than typical Meatpacking nightlife spots, making it a strong pick for conversation. Check out The Dining Room at RH Guesthouse New York for menu and dining room details.\n\nSerafina Meatpacking (7 9th Ave) has private dining spaces and a multi-story townhouse layout with exposed brick and warm lighting, which helps carve out a more contained setting for a group of 8. Visit Serafina Meatpacking to check group seating and menu options.\n\nEstelle’s (18 9th Ave) features a main dining room alongside private dining space and a shareable menu of comfort classics and small plates that works well for groups. Browse Estelle's for hours, menu highlights, and event/group details.\n\nA quick tip for 8 people in this neighborhood: request an enclosed or semi-private space when booking, and aim for an earlier dinner seating before peak evening bar crowds build.\n\nTo help narrow this down, share your:\n\n- Budget per person or preferred price tier\n- Vibe (upscale and polished vs. relaxed and casual)\n- Dietary needs or preferred cuisine\n\nI can also check reservation availability if you share your target date and time.\n\nTo get more features, update your settings\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://www.yelp.com/search?find_desc=Trendy+Quiet+Restaurants&find_loc=Meatpacking+District%2C+Manhattan%2C+NY",
+        "title": "Meatpacking District, Manhattan, NY - Trendy Quiet Restaurants"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//55+Gansevoort+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259baaaa4d065:0x3732606948317214?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://rhguesthouse.com/diningroom",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//7+9th+Ave,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259c0099e6e47:0xf411458d82f39bb5?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.serafinarestaurant.com/meatpacking",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//18+9th+Ave,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259c3717e62ab:0x4db6f5084aedd923?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://estellesnyc.com/",
+        "title": "Website"
+      }
+    ],
+    "places": [
+      {
+        "name": "The Dining Room at RH Guesthouse New York",
+        "address": "55 Gansevoort St"
+      },
+      {
+        "name": "Serafina Meatpacking",
+        "address": "7 9th Ave"
+      },
+      {
+        "name": "Estelle’s",
+        "address": "18 9th Ave"
+      }
+    ],
+    "fetched_at": "2026-12-12T05:38:32.274Z"
+  }
+}

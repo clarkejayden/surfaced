@@ -1,0 +1,62 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "cheap eats in the Meatpacking District quiet enough to talk",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+      "latitude": 40.7406,
+      "longitude": -74.008,
+      "radius": 1000
+    },
+    "run": 2
+  },
+  "saved_at": "2026-12-12T05:40:33.507Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "cheap eats in the Meatpacking District quiet enough to talk",
+    "run": 2,
+    "text": "The Meatpacking District leans upscale and lively, so true budget spots with room to chat are mostly daytime cafés and casual counters on the edge of the neighborhood.\n\nA low-key lunch spot at 645 Hudson St serving sandwiches, wraps, and daily specials generally around $12–$16. It runs Monday–Friday from 11:30 AM to 3:00 PM, making it a calm, unpretentious option when you want to talk without nightclub noise.\n\nLocated at 420 W 14th St (open daily 8:00 AM–8:00 PM), this Italian-style café has marble tables and high-top seating that work well for catching up over espresso and light bites in the $10–$20 range.\n\nJust south in the West Village at 49 Carmine St (open daily 8:00 AM–9:00 PM), it offers hearty plates, a daily 4:00–6:30 PM happy hour with discounted drinks and bar bites, and a much calmer feel on weekday mornings, late lunches, or Monday/Tuesday nights than during peak brunch.\n\nTo help narrow down the best spot, tell me:\n\n- Day and time you plan to go (daytime vs. evening)\n- Target budget per person\n- Nearby cross street or walking limit\n\nTo get more features, update your settings\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://www.google.com/maps/dir//645+Hudson+St+%23+A,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259bfe5804bbf:0xc48e3f95f37a1e1a?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.feastonus.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//420w+W+14th+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c2590008ca8629:0xfe10524a6865a4b7?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.fellinicoffee.com/meatpacking",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//49+Carmine+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25992f1520ae3:0x9f1acf9dca8da08c?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.thegreydog.com/location/the-grey-dog-west-village/",
+        "title": "Website"
+      }
+    ],
+    "places": [
+      {
+        "name": "Feast on Us",
+        "address": "645 Hudson St # A"
+      },
+      {
+        "name": "Fellini Coffee Meatpacking",
+        "address": "420w W 14th St"
+      },
+      {
+        "name": "The Grey Dog - West Village",
+        "address": "49 Carmine St"
+      }
+    ],
+    "fetched_at": "2026-12-12T05:40:28.832Z"
+  }
+}

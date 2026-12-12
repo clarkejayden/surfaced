@@ -1,0 +1,62 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "I need a restaurant for a group dinner of about 8 people in the Meatpacking District that's open late. What are my best options?",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+      "latitude": 40.7406,
+      "longitude": -74.008,
+      "radius": 1000
+    },
+    "run": 2
+  },
+  "saved_at": "2026-12-12T05:40:43.924Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "I need a restaurant for a group dinner of about 8 people in the Meatpacking District that's open late. What are my best options?",
+    "run": 2,
+    "text": "For a group of about 8 in the Meatpacking District with late-night hours, Chelsea Living Room, Lady Delilah, and Brass Monkey stand out depending on the vibe and budget you want.\n\nAn upscale, cozy lounge-style bistro on the edge of the Meatpacking District with a late-night food and cocktail menu. It stays open until 2:00 AM on Thursdays and 3:00 AM on Fridays and Saturdays, with shareable dishes like caviar spaghetti, wagyu and caviar toast, and burgers alongside a DJ on weekend nights. Check out the Chelsea Living Room website to book ahead for a group.\n\nA high-energy, glitzy late-night dining spot open Tuesday through Sunday until 2:00 AM. It works well for groups looking to split plates—like tuna tartare, oysters, pigs in a blanket, or a 40 oz prime porterhouse—in a lively scene. You can view menus and booking details on the Delilah Restaurants website.\n\nA casual, multi-level pub open until 2:00 AM–4:00 AM depending on the night, offering hearty pub food, a huge beer selection, and no velvet-rope dress code. Keep in mind it doesn't take reservations on Fridays, Saturdays, or Sundays, so groups do best arriving earlier in the evening. More details are available on the Brass Monkey NYC website.\n\nIf you share a bit more about your plans, I can help narrow these down or check alternatives:\n\n- Day of the week and target dining time\n- Vibe and budget (upscale lounge vs. casual pub)\n- Whether you need a set reservation in advance\n\nTo get more features, update your settings\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://www.google.com/maps/dir//243+W+14th+St,+New+York,+NY+10011/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25900ef3d490f:0x3f64ec858a3d8440?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.chelsealivingroomnyc.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//353+W+14th+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c2597af5beb601:0x8251fd1c42f5a42c?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://www.delilahrestaurants.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//55+Little+W+12th+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259c044713729:0x51cecff240c05a5f?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://brassmonkeynyc.com/",
+        "title": "Website"
+      }
+    ],
+    "places": [
+      {
+        "name": "Chelsea Living Room",
+        "address": "243 W 14th St"
+      },
+      {
+        "name": "Lady Delilah",
+        "address": "353 W 14th St"
+      },
+      {
+        "name": "Brass Monkey",
+        "address": "55 Little W 12th St"
+      }
+    ],
+    "fetched_at": "2026-12-12T05:40:36.798Z"
+  }
+}

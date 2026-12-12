@@ -1,0 +1,50 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "bars in the Meatpacking District with vegetarian options",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+      "latitude": 40.7406,
+      "longitude": -74.008,
+      "radius": 1000
+    },
+    "run": 0
+  },
+  "saved_at": "2026-12-12T05:39:34.299Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "bars in the Meatpacking District with vegetarian options",
+    "run": 0,
+    "text": "Here are a couple of spots right in or just steps from the Meatpacking District with a full bar and solid vegetarian options:\n\nA lively multi-story Italian restaurant and bar with cocktails, wine, and beer. Vegetarian highlights include Pizza All Vodka, Spaghetti Aglio & Olio, Risotto Porcini, and a vegan Spaghetti Squash with sautéed vegetables. Check details on Serafina Meatpacking.\n\nA casual, cozy Venezuelan spot with an active bar and creative cocktails. It offers plenty of vegetarian bites, including tequeños, mandocas, and vegetarian arepas. Explore the menu at White Maize +.\n\nTo help narrow down the best spot, let me know:\n\n- Vibe (casual lounge, lively night out, date night, or sit-down dinner)\n- Drink preference (craft cocktails, wine, or beer)\n- Strictness (strictly vegetarian, vegan-friendly, or mixed group with meat-eaters)\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://www.google.com/maps/dir//7+9th+Ave,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259c0099e6e47:0xf411458d82f39bb5?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.serafinarestaurant.com/meatpacking",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//228+W+18th+St,+New+York,+NY+10011/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25916f66ff543:0x7b493f73a53bde4d?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.whitemaizechelsea.com/",
+        "title": "Website"
+      }
+    ],
+    "places": [
+      {
+        "name": "Serafina Meatpacking",
+        "address": "7 9th Ave"
+      },
+      {
+        "name": "White Maize +",
+        "address": "228 W 18th St"
+      }
+    ],
+    "fetched_at": "2026-12-12T05:39:29.202Z"
+  }
+}

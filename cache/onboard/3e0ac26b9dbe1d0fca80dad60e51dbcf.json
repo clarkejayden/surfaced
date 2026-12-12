@@ -1,0 +1,234 @@
+{
+  "key": {
+    "v": 1,
+    "q": "bars",
+    "where": {
+      "location": "Meatpacking District, New York, NY",
+      "coordinates": {
+        "latitude": 40.7406,
+        "longitude": -74.008,
+        "radius": 1000
+      }
+    }
+  },
+  "saved_at": "2026-12-12T05:38:31.209Z",
+  "value": [
+    {
+      "position": 1,
+      "name": "Art Bar",
+      "category": "Bar",
+      "rating": 4.4,
+      "reviews": 1700,
+      "address": "52 8th Ave, New York, NY 10014",
+      "phone": "(212) 727-0244",
+      "url": "https://www.artbar.com/",
+      "mapsUrl": "https://www.google.com/maps?cid=9745385763831447010"
+    },
+    {
+      "position": 2,
+      "name": "The Tippler",
+      "category": "Cocktail bar",
+      "rating": 4.3,
+      "reviews": 997,
+      "address": "425 W 15th St, New York, NY 10011",
+      "phone": "(212) 206-0000",
+      "url": "http://www.thetippler.com/",
+      "mapsUrl": "https://www.google.com/maps?cid=64616661199206757"
+    },
+    {
+      "position": 3,
+      "name": "Common Ground Bar",
+      "category": "Bar",
+      "rating": 3.4,
+      "reviews": 841,
+      "address": "63 Gansevoort St, New York, NY 10014",
+      "phone": "(212) 255-7484",
+      "url": "http://commongroundnyc.com/",
+      "mapsUrl": "https://www.google.com/maps?cid=12496583555402672150"
+    },
+    {
+      "position": 4,
+      "name": "Katana Kitten",
+      "category": "Bar",
+      "rating": 4.5,
+      "reviews": 1300,
+      "address": "531 Hudson St, New York, NY 10014",
+      "phone": "(347) 866-7739",
+      "url": "http://www.katanakitten.com/",
+      "mapsUrl": "https://www.google.com/maps?cid=1155330259879136181"
+    },
+    {
+      "position": 5,
+      "name": "Johnny's Bar",
+      "category": "Bar",
+      "rating": 4.5,
+      "reviews": 512,
+      "address": "90 Greenwich Ave, New York, NY 10011",
+      "phone": "(212) 741-5279",
+      "mapsUrl": "https://www.google.com/maps?cid=9545435996565626445"
+    },
+    {
+      "position": 6,
+      "name": "Gadfly Bar",
+      "category": "Bar",
+      "rating": 4.6,
+      "reviews": 273,
+      "address": "258 W 15th St, New York, NY 10011",
+      "phone": "(212) 466-6372",
+      "url": "https://gadflybar.com/",
+      "mapsUrl": "https://www.google.com/maps?cid=17600801241338848052"
+    },
+    {
+      "position": 7,
+      "name": "Brass Monkey",
+      "category": "Bar",
+      "rating": 4.1,
+      "reviews": 2100,
+      "address": "55 Little W 12th St, New York, NY 10014",
+      "phone": "(212) 675-6686",
+      "url": "https://brassmonkeynyc.com/",
+      "mapsUrl": "https://www.google.com/maps?cid=5894877601649941087"
+    },
+    {
+      "position": 8,
+      "name": "The Otheroom",
+      "category": "Bar",
+      "rating": 4.2,
+      "reviews": 268,
+      "address": "143 Perry St, New York, NY 10014",
+      "phone": "(212) 645-9758",
+      "mapsUrl": "https://www.google.com/maps?cid=16475470011679651148"
+    },
+    {
+      "position": 9,
+      "name": "Bathtub Gin",
+      "category": "Bar",
+      "rating": 4.3,
+      "reviews": 2400,
+      "address": "132 9th Ave, New York, NY 10011",
+      "phone": "(646) 559-1671",
+      "url": "http://www.bathtubginnyc.com/",
+      "mapsUrl": "https://www.google.com/maps?cid=896988001401816655"
+    },
+    {
+      "position": 10,
+      "name": "Greenwich Treehouse",
+      "category": "Bar",
+      "rating": 4.1,
+      "reviews": 514,
+      "address": "46 Greenwich Ave, New York, NY 10011",
+      "phone": "(212) 675-0395",
+      "url": "http://www.greenwichtreehouse.com/",
+      "mapsUrl": "https://www.google.com/maps?cid=14137731194840627162"
+    },
+    {
+      "position": 11,
+      "name": "Hudson Bar and Books",
+      "category": "Bar tabac",
+      "rating": 4.4,
+      "reviews": 476,
+      "address": "636 Hudson St, New York, NY 10014",
+      "phone": "(212) 229-2642",
+      "url": "http://www.barandbooks.cz/hudson/",
+      "mapsUrl": "https://www.google.com/maps?cid=17961513772784928377"
+    },
+    {
+      "position": 12,
+      "name": "Entwine Cocktail Bar",
+      "category": "Cocktail bar",
+      "rating": 4.6,
+      "reviews": 455,
+      "address": "765 Washington St, New York, NY 10014",
+      "phone": "(212) 727-8765",
+      "url": "http://www.entwinenyc.com/",
+      "mapsUrl": "https://www.google.com/maps?cid=13517382820701408758"
+    },
+    {
+      "position": 13,
+      "name": "Employees Only",
+      "category": "Bar",
+      "rating": 4.2,
+      "reviews": 3300,
+      "address": "510 Hudson St, New York, NY 10014",
+      "phone": "(212) 242-3021",
+      "url": "http://www.employeesonlynyc.com/",
+      "mapsUrl": "https://www.google.com/maps?cid=2176793428884481870"
+    },
+    {
+      "position": 14,
+      "name": "The Happiest Hour",
+      "category": "Bar",
+      "rating": 4.1,
+      "reviews": 1200,
+      "address": "121 W 10th St, New York, NY 10011",
+      "phone": "Add phone number",
+      "url": "http://happiesthournyc.com/",
+      "mapsUrl": "https://www.google.com/maps?cid=5291030283341865841"
+    },
+    {
+      "position": 15,
+      "name": "Crown Alley",
+      "category": "Bar",
+      "rating": 4.7,
+      "reviews": 351,
+      "address": "263 W 19th St, New York, NY 10011",
+      "phone": "Add phone number",
+      "url": "https://www.crownalleynyc.com/",
+      "mapsUrl": "https://www.google.com/maps?cid=9924757324835085126"
+    },
+    {
+      "position": 16,
+      "name": "Hudson Hound",
+      "category": "Bar",
+      "rating": 4.4,
+      "reviews": 598,
+      "address": "575 Hudson St, New York, NY 10014",
+      "phone": "(929) 658-9396",
+      "url": "http://hudsonhoundnyc.com/",
+      "mapsUrl": "https://www.google.com/maps?cid=11571933353988408965"
+    },
+    {
+      "position": 17,
+      "name": "Bar Bonobo",
+      "category": "Cocktail bar",
+      "rating": 4.2,
+      "reviews": 299,
+      "address": "184 8th Ave, New York, NY 10011",
+      "phone": "(251) 217-9992",
+      "url": "https://barbonobo.com/",
+      "mapsUrl": "https://www.google.com/maps?cid=3872694057170071351"
+    },
+    {
+      "position": 18,
+      "name": "Orient Express Cocktail Bar",
+      "category": "Cocktail bar",
+      "rating": 4.4,
+      "reviews": 326,
+      "address": "325 W 11th St, New York, NY 10014",
+      "phone": "(212) 691-8845",
+      "url": "http://www.orientexpressnyc.com/",
+      "mapsUrl": "https://www.google.com/maps?cid=3786538191643080048"
+    },
+    {
+      "position": 19,
+      "name": "Le Bain",
+      "category": "Bar",
+      "rating": 3.4,
+      "reviews": 2100,
+      "address": "The Standard, High Line, 848 Washington St, New York, NY 10014",
+      "phone": "(212) 645-7600",
+      "url": "https://www.lebainnewyork.com/?utm_source=google&utm_campaign=google_my_business&utm_medium=organic",
+      "mapsUrl": "https://www.google.com/maps?cid=11875529594337372839"
+    },
+    {
+      "position": 20,
+      "name": "WXOU Bar",
+      "category": "Bar",
+      "rating": 4.1,
+      "reviews": 324,
+      "address": "558 Hudson St, New York, NY 10014",
+      "phone": "(212) 206-0381",
+      "mapsUrl": "https://www.google.com/maps?cid=3910693669807698391"
+    }
+  ]
+}

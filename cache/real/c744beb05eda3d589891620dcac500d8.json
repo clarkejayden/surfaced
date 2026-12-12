@@ -1,0 +1,78 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "quick lunch spots in the Meatpacking District open late",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+      "latitude": 40.7406,
+      "longitude": -74.008,
+      "radius": 1000
+    },
+    "run": 0
+  },
+  "saved_at": "2026-12-12T05:39:24.766Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "quick lunch spots in the Meatpacking District open late",
+    "run": 0,
+    "text": "Here are a few quick, casual spots in and right next to the Meatpacking District that stay open past standard lunch hours:\n\nCounter-service street tacos on hand-pressed corn or flour tortillas with fast turnaround. Open 11:00 AM–10:00 PM daily.\n\nStuffed Mediterranean pitas and roasted vegetables ordered at the counter or bar. Open 11:00 AM–9:00 PM Sun–Thu and 11:00 AM–10:00 PM Fri–Sat.\n\nCasual sit-down Italian with thin-crust pizza and pasta that serves continuously through the afternoon into the evening. Open 11:00 AM–11:00 PM Sat, 11:00 AM–10:00 PM Sun, 11:30 AM–10:00 PM Mon–Wed, and 11:30 AM–11:00 PM Thu–Fri.\n\nHigh-energy French bistro where grabbing a seat at the bar works well for a quick bite like a steak sandwich or croque madame. Open until 11:00 PM Sun–Thu and until midnight Fri–Sat.\n\nIf you narrow down a few details, I can point you to the best fit:\n\n- Dining style (counter/standing quick bite vs. sit-down or bar seat)\n- Dietary preferences (vegetarian, vegan, gluten-free, etc.)\n- Target time (late afternoon vs. evening)\n\nTo get more features, update your settings\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://m.yelp.com/search?find_desc=Great+Lunch+Spots&find_loc=Meatpacking+District%2C+Manhattan%2C+NY",
+        "title": "Great Lunch Spots near Meatpacking District, Manhattan, NY - Yelp"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//75+9th+Ave,+New+York,+NY+10011/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25b5ac3fc353f:0xfe04b102174ebfc0?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.lostacos1.com/location/los-tacos-chelsea-market/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//435+W+15th+St,+New+York,+NY+10011/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259bf5c1654f1:0xfe3413ce38f637bf?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://miznonusa.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//7+9th+Ave,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259c0099e6e47:0xf411458d82f39bb5?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.serafinarestaurant.com/meatpacking",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//52+Gansevoort+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259bff5c54ff1:0x283591a50cf2a14d?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://pastisnyc.com/?utm_source=GoogleBusinessProfile&utm_medium=Website&utm_campaign=MapLabs",
+        "title": "Website"
+      }
+    ],
+    "places": [
+      {
+        "name": "LOS TACOS No.1",
+        "address": "· Opens 11 AM"
+      },
+      {
+        "name": "Miznon",
+        "address": "· Opens 11 AM"
+      },
+      {
+        "name": "Serafina Meatpacking",
+        "address": "· Opens 11 AM"
+      },
+      {
+        "name": "Pastis",
+        "address": "· Opens 10 AM"
+      }
+    ],
+    "fetched_at": "2026-12-12T05:39:19.329Z"
+  }
+}

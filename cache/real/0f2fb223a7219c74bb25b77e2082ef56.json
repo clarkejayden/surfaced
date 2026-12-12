@@ -1,0 +1,62 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "date night restaurants in the Meatpacking District that take reservations",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+      "latitude": 40.7406,
+      "longitude": -74.008,
+      "radius": 1000
+    },
+    "run": 2
+  },
+  "saved_at": "2026-12-12T05:40:26.462Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "date night restaurants in the Meatpacking District that take reservations",
+    "run": 2,
+    "text": "Great date night restaurants in and right around the Meatpacking District that take reservations include Sirrah, RH Rooftop Restaurant at RH New York, and Felice on Hudson .\n\nSirrah (1 Little W 12th St): Moody, stylish French steakhouse with velvet drapes and supper-club energy, known for steaks, branzino, and prix fixe menus with unlimited fries; reservations are recommended for the dining room.\n\nRH Rooftop Restaurant at RH New York (9 9th Ave): Glass-enclosed rooftop atrium with crystal chandeliers and greenery, serving American classics like lobster rolls, shaved ribeye sandwiches, and roasted chicken; booking well ahead is recommended.\n\nFelice on Hudson (615 Hudson St, just south in the West Village): Cozy, candlelit Tuscan spot with exposed brick and green velvet banquettes, offering handmade pasta like carbonara and a deep Italian wine list; reservations cover the dining room.\n\nWant help checking availability for a specific night or party size, or looking for a different vibe like cocktails or sushi?\n\nTo get more features, update your settings\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://www.google.com/maps/dir//1+Little+W+12th+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259e78625555d:0xc21dc75b1665c154?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://sirrahny.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//9+9th+Ave,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259f337272b95:0x813d03ddbc95800f?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://www.rh.com/newyork/restaurant",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//615+Hudson+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25932896b79cb:0x18de14309e1cd173?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.felicerestaurants.com/felice-hudson/",
+        "title": "Website"
+      }
+    ],
+    "places": [
+      {
+        "name": "Sirrah",
+        "address": "1 Little W 12th St"
+      },
+      {
+        "name": "RH Rooftop Restaurant at RH New York",
+        "address": "9 9th Ave"
+      },
+      {
+        "name": "Felice on Hudson",
+        "address": "615 Hudson St"
+      }
+    ],
+    "fetched_at": "2026-12-12T05:40:19.899Z"
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "Where can I grab a quick lunch in the Meatpacking District that's quiet enough to have a conversation. Give me a few options.",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+      "latitude": 40.7406,
+      "longitude": -74.008,
+      "radius": 1000
+    },
+    "run": 2
+  },
+  "saved_at": "2026-12-12T05:40:53.250Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "Where can I grab a quick lunch in the Meatpacking District that's quiet enough to have a conversation. Give me a few options.",
+    "run": 2,
+    "text": "For a quick, conversation-friendly lunch in or right next to the Meatpacking District, aim for casual daytime spots outside peak weekend brunch rush hours .\n\nFeast on Us (645 Hudson St # A): A low-key, quick daytime spot known for fresh daily rotating sandwiches, wraps, and salads at reasonable prices ($10–$20). Open Monday–Friday, 11:30 AM–3:00 PM.\n\nFrenchette Bakery at the Whitney (99 Gansevoort St, First Floor): A bright, relaxed museum-adjacent bakery and café offering pastries, simple sandwiches, and light plates ($20–$30). The kitchen typically opens at 10:30 AM.\n\nCafe Luna West Village (628 Hudson St): A cozy, casual café just on the edge of the district serving sandwiches, salads, and all-day breakfast items ($20–$30). It is noticeably calmer on weekdays or outside peak weekend brunch hours.\n\nIf you share what day of the week you're going and any dietary preferences, I can narrow this down to the easiest fit.\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://www.google.com/maps/dir//645+Hudson+St+%23+A,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259bfe5804bbf:0xc48e3f95f37a1e1a?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.feastonus.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//99+Gansevoort+St+First+Floor,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c2593bb389af93:0x3d0791eb833ed8da?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.frenchettebakerywhitney.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//628+Hudson+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c2596fcedfcf91:0xf0952161b4afbde?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://www.cafelunanewyork.com/",
+        "title": "Website"
+      }
+    ],
+    "places": [
+      {
+        "name": "Feast on Us",
+        "address": "645 Hudson St # A"
+      },
+      {
+        "name": "Frenchette Bakery at the Whitney",
+        "address": "99 Gansevoort St First Floor"
+      },
+      {
+        "name": "Cafe Luna West Village",
+        "address": "628 Hudson St"
+      }
+    ],
+    "fetched_at": "2026-12-12T05:40:46.138Z"
+  }
+}

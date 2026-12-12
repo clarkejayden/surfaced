@@ -1,0 +1,90 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "date night restaurants in the Meatpacking District with vegetarian options",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+      "latitude": 40.7406,
+      "longitude": -74.008,
+      "radius": 1000
+    },
+    "run": 0
+  },
+  "saved_at": "2026-12-12T05:39:15.518Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "date night restaurants in the Meatpacking District with vegetarian options",
+    "run": 0,
+    "text": " Pastis, Serafina Meatpacking, and SHŌSH (just across the border in the West Village) offer strong date-night atmospheres with dedicated vegetarian or plant-based dishes.\n\n### In the Meatpacking District\n\nPastis (52 Gansevoort St) — Bustling, classic French brasserie energy with subway tile, cocktails, and lively tables. Vegetarian options include eggplant Milanese, ricotta ravioli, crispy artichokes, leeks vinaigrette, and cauliflower gratin.\n\nSerafina Meatpacking (7 9th Ave) — Exposed-brick townhouse setting with cozy, upbeat Italian dining. Features a dedicated vegetarian and vegan section alongside classic pastas and pizzas, such as eggplant parmigiana, spaghetti squash, pasta norma, and porcini ravioli.\n\nSleek, design-forward hotel dining room suited for a dressier or more polished night out. Offers plant-based mains like maitake mushroom alongside salads and sides.\n\n### Just Outside (West Village & Chelsea)\n\nSHŌSH (41 Greenwich Ave) — Intimate, softly lit plant-based wine bar a short walk south in the West Village. Great for sharing small plates like celeriac shawarma, roasted eggplant, grilled artichoke, or truffle tagliatelle with wine.\n\nCandlelit, rustic Italian spot nearby with a pescatarian and vegetarian focus. Standout meat-free dishes include truffle ricotta toast, paccheri pomodoro with burrata, and crispy cauliflower.\n\nTo narrow this down, let me know:\n\n- Preferred vibe (lively scene, quiet and candlelit, or upscale)\n- Whether you want strictly vegetarian/vegan or a mixed menu\n- Any specific night or time you're aiming for\n\nI can tailor the best picks and check availability for you.\n\nTo get more features, update your settings\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://pastisnyc.com/gluten-vegan-vegetarian/",
+        "title": "Gluten-Free, Vegan & Vegetarian - Pastis NYC - Pastis NYC"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//52+Gansevoort+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259bff5c54ff1:0x283591a50cf2a14d?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://pastisnyc.com/?utm_source=GoogleBusinessProfile&utm_medium=Website&utm_campaign=MapLabs",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//7+9th+Ave,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259c0099e6e47:0xf411458d82f39bb5?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.serafinarestaurant.com/meatpacking",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//55+Gansevoort+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259baaaa4d065:0x3732606948317214?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://rhguesthouse.com/diningroom",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//41+Greenwich+Ave,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25979d1b7d6e5:0x46e32345241516ee?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.shosh.nyc/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//453+6th+Ave,+New+York,+NY+10011/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25996fc4503e7:0x9760794f08ff7774?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://www.osteria57.com/",
+        "title": "Website"
+      }
+    ],
+    "places": [
+      {
+        "name": "Pastis",
+        "address": "52 Gansevoort St"
+      },
+      {
+        "name": "Serafina Meatpacking",
+        "address": "7 9th Ave"
+      },
+      {
+        "name": "The Dining Room at RH Guesthouse New York",
+        "address": "55 Gansevoort St"
+      },
+      {
+        "name": "SHŌSH",
+        "address": "41 Greenwich Ave"
+      },
+      {
+        "name": "Osteria 57",
+        "address": "453 6th Ave"
+      }
+    ],
+    "fetched_at": "2026-12-12T05:39:05.293Z"
+  }
+}

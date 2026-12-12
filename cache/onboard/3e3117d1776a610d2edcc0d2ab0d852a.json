@@ -1,0 +1,29 @@
+{
+  "key": {
+    "v": 1,
+    "q": "Pastis",
+    "where": {
+      "location": "Meatpacking District, New York, NY",
+      "coordinates": {
+        "latitude": 40.7406,
+        "longitude": -74.008,
+        "radius": 1000
+      }
+    }
+  },
+  "saved_at": "2026-12-12T05:38:29.072Z",
+  "value": [
+    {
+      "position": 1,
+      "name": "Pastis",
+      "category": "Restaurant",
+      "rating": 4.6,
+      "reviews": 3400,
+      "address": "52 Gansevoort St, New York, NY 10014",
+      "phone": "(212) 929-4844",
+      "hours": "Closed · Opens 10 AM",
+      "url": "https://pastisnyc.com/?utm_source=GoogleBusinessProfile&utm_medium=Website&utm_campaign=MapLabs",
+      "mapsUrl": "https://www.google.com/maps?cid=2897382073355641165"
+    }
+  ]
+}

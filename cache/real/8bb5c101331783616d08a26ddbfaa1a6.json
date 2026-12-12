@@ -1,0 +1,62 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "I need a restaurant for a group dinner of about 8 people in the Meatpacking District with good vegetarian options. What are my best options?",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+      "latitude": 40.7406,
+      "longitude": -74.008,
+      "radius": 1000
+    },
+    "run": 2
+  },
+  "saved_at": "2026-12-12T05:40:44.889Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "I need a restaurant for a group dinner of about 8 people in the Meatpacking District with good vegetarian options. What are my best options?",
+    "run": 2,
+    "text": "For a group of about 8 in or right next to the Meatpacking District with strong vegetarian options, SAPPEISAN and Osteria Nonnino are top picks.\n\nA high-energy Thai Isan spot built for sharing, with plant-forward dishes like Laab Mushroom and Fried Enoki Mushroom alongside meat dishes for non-vegetarians. It has a private dining room for up to 10 guests (parties of 1–8 have a $500 minimum spend for a 2-hour slot). Check details on the SAPPEISAN website.\n\nA cozy Italian spot with plenty of vegetarian pastas and mains (like Melanzane Al Forno, Fettuccine Di Emma, and tableside Cacio e Pepe) plus a private party room and chef's table for groups. More info is on the Osteria Nonnino website.\n\nA great casual backup if your group includes gluten-free or vegan diners, with a dedicated gluten-free menu and vegetarian/vegan pizzas and pastas like Butternut Squash Ravioli and Poached Truffle White Pizza. Visit the Wild website for group and event options.\n\nTo narrow down the best fit and booking approach, let me know your:\n\n- Target budget per person\n- Preferred vibe (lively/loud vs. cozy/conversation-friendly)\n- Whether you need a private room or are happy in the main dining room\n\nTo get more features, update your settings\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://www.google.com/maps/dir//240+W+14th+St,+New+York,+NY+10011/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c2597db0087787:0xe5ceecfa9801c9a6?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://sappeisan.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//637+Hudson+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c2593ffb8575bb:0x595f97d975458948?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://www.osterianonnino.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//535+Hudson+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25994b4f25379:0xfc3ba7dd257e3760?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.wildrestaurantnyc.com/",
+        "title": "Website"
+      }
+    ],
+    "places": [
+      {
+        "name": "SAPPEISAN",
+        "address": "240 W 14th St"
+      },
+      {
+        "name": "Osteria Nonnino",
+        "address": "637 Hudson St"
+      },
+      {
+        "name": "Wild",
+        "address": "535 Hudson St"
+      }
+    ],
+    "fetched_at": "2026-12-12T05:40:38.841Z"
+  }
+}

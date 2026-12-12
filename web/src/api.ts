@@ -1,0 +1,110 @@
+import type { DashboardData } from "../../src/pipeline/dashboard.js";
+import type { ProgressEvent } from "../../src/shared/types.js";
+
+export async function getSample(): Promise<DashboardData> {
+  const r = await fetch("/api/sample");
+  if (!r.ok) throw new Error(`Sample failed: HTTP ${r.status}`);
+  return r.json();
+}
+
+/** A saved real report, published as a static file in web/public/reports/<id>.json. */
+export async function getReport(id: string): Promise<DashboardData> {
+  if (!/^[a-z0-9_-]+$/.test(id)) throw new Error("Unknown report");
+  const r = await fetch(`/reports/${id}.json`);
+  if (!r.ok) throw new Error(`Couldn't open that report (HTTP ${r.status}).`);
+  return r.json();
+}
+
+export async function startRun(business: string, opts: { website?: string; sample?: boolean } = {}) {
+  const r = await fetch("/api/runs", {
+    method: "POST",
+    headers: { "content-type": "application/json" },
+    body: JSON.stringify({ business, ...opts }),
+  });
+  const body = await r.json();
+  if (!r.ok) throw new Error(body.error ?? `HTTP ${r.status}`);
+  return body as { run_id: string; sample: boolean };
+}
+
+/**
+ * Stream a run's progress: WebSocket on Netlify, polling elsewhere. Resolves
+ * with the dashboard once the run is done.
+ */
+export function followRun(runId: string, onEvent: (e: ProgressEvent) => void): Promise<DashboardData> {
+  let seen = 0;
+  const handle = (e: ProgressEvent) => {
+    seen++;
+    onEvent(e);
+  };
+  const finish = async (): Promise<DashboardData> => {
+    for (;;) {
+      const r = await (await fetch(`/api/runs/${runId}`)).json();
+      if (r.status === "done") return r.result;
+      if (r.status === "error") throw new Error(r.error ?? "Run failed");
+      await new Promise((res) => setTimeout(res, 600));
+    }
+  };
+
+  return new Promise((resolve, reject) => {
+    let polling = false;
+    const poll = async () => {
+      if (polling) return;
+      polling = true;
+      try {
+        for (;;) {
+          const events = (await (await fetch(`/api/runs/${runId}/events`)).json()) as ProgressEvent[];
+          for (const e of events.slice(seen)) handle(e);
+          const last = events[events.length - 1];
+          if (last && (last.step === "done" || last.step === "error")) break;
+          await new Promise((res) => setTimeout(res, 500));
+        }
+        resolve(await finish());
+      } catch (err) {
+        reject(err);
+      }
+    };
+    try {
+      const ws = new WebSocket(`${location.protocol === "https:" ? "wss" : "ws"}://${location.host}/api/runs/${runId}/events`);
+      let opened = false;
+      ws.onopen = () => (opened = true);
+      ws.onmessage = (m) => {
+        const e = JSON.parse(m.data) as ProgressEvent;
+        handle(e);
+        if (e.step === "done" || e.step === "error") {
+          ws.close();
+          finish().then(resolve, reject);
+        }
+      };
+      ws.onerror = () => {
+        if (!opened) void poll();
+      };
+      ws.onclose = () => {
+        if (!opened) void poll();
+      };
+    } catch {
+      void poll();
+    }
+  });
+}
+
+export interface ChangeResult {
+  before: { count: number; of: number };
+  after: { count: number; of: number };
+  lift_points: number | null;
+  questions: number;
+  orders: number;
+  failed: number;
+  note: string;
+}
+
+/** Ask the simulator what an owner's change would do. Takes about a minute on a fresh change. */
+export async function simulateChange(report: string, text: string): Promise<{ ok: true; result: ChangeResult } | { ok: false; message: string }> {
+  try {
+    const r = await fetch("/api/simulate", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ report, text }) });
+    const body = await r.json().catch(() => ({}));
+    if (!r.ok) return { ok: false, message: body.error ?? `Couldn't test that change (HTTP ${r.status}).` };
+    return { ok: true, result: body as ChangeResult };
+  } catch {
+    return { ok: false, message: "Couldn't reach the server." };
+  }
+}

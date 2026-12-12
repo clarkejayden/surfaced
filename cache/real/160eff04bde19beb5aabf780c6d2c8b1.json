@@ -1,0 +1,78 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "I'm a student on a budget and want somewhere cheap to eat in the Meatpacking District. Any recommendations?",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+      "latitude": 40.7406,
+      "longitude": -74.008,
+      "radius": 1000
+    },
+    "run": 2
+  },
+  "saved_at": "2026-12-12T05:40:35.393Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "I'm a student on a budget and want somewhere cheap to eat in the Meatpacking District. Any recommendations?",
+    "run": 2,
+    "text": "The Meatpacking District itself leans pricey, so the best budget student spots are right on its southern and eastern edges in the West Village and Chelsea —where you can grab filling meals around or under $10–$15.\n\nRight on the edge of the Meatpacking District, this local deli is known for super budget-friendly hot plates and sandwiches (often around $7–$11+) with solid portions. Open Mon–Sat, 7 AM–5 PM.\n\nA handy, no-frills spot right near the action for cheap slices, heroes, and calzones, especially if you need food late at night (open until 5 AM Thu–Sat).\n\nCasual fresh pasta spot that offers a student deal (including pasta, garlic bread, and a drink—around $12.90–$14.90 depending on the promotion) with a valid student ID. Open Mon–Fri 11 AM–10 PM, Sat–Sun 12 PM–10 PM.\n\nA tiny, high-rated counter spot a short walk south with individual tacos around $5–$5.50 and affordable burritos/bowls if you want something hearty without a sit-down bill. Open Mon–Sat 11 AM–10 PM, Sun 11 AM–6:30 PM.\n\nA bit further south/east, but tough to beat for ultra-cheap slices ($1.50 cheese slices and cheap slice/soda or beef patty combos). Open daily, 9 AM–1 AM.\n\nQuick tip: If you don't mind a 15–20 minute walk or quick subway hop toward Greenwich Village/MacDougal Street, spots like Mamoun's Falafel and The Kati Roll Company have long been student staples for cheap, filling wraps and sandwiches.\n\nIf you tell me your target budget per meal and preferred food type or time of day (lunch, dinner, or late-night), I can narrow this down to the best exact spots and order ideas for you.\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://www.google.com/maps/dir//690+Washington+St+%232,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259eb649a2b69:0x81404aba8885c782?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//110+9th+Ave,+New+York,+NY+10011/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259bed5e36061:0x99a5240435fb9ac4?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://orderstellaspizzameny.com/?utm_source=gbp",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//177+8th+Ave,+New+York,+NY+10011/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259183fb853ff:0x10c4167b24b0432a?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://pastasoleny.com/locations/chelsea/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//246+W+4th+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259a8465213b5:0xff6eb899fddaf7a1?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//206+Varick+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259a4d37338a1:0xae89a2991efad74b?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://fiveboysfreshpizza.com/",
+        "title": "Website"
+      }
+    ],
+    "places": [
+      {
+        "name": "Charles West Delicatessen",
+        "address": "690 Washington St #2"
+      },
+      {
+        "name": "Stella's Pizza",
+        "address": "110 9th Ave"
+      },
+      {
+        "name": "Pastasole",
+        "address": "177 8th Ave"
+      },
+      {
+        "name": "The Little Taco House",
+        "address": "246 W 4th St"
+      },
+      {
+        "name": "Five Boys Fresh Pizza",
+        "address": "206 Varick St"
+      }
+    ],
+    "fetched_at": "2026-12-12T05:40:28.956Z"
+  }
+}

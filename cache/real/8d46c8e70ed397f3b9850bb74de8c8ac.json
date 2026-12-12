@@ -1,0 +1,86 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "quick lunch spots in the Meatpacking District",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+      "latitude": 40.7406,
+      "longitude": -74.008,
+      "radius": 1000
+    },
+    "run": 1
+  },
+  "saved_at": "2026-12-12T05:40:06.098Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "quick lunch spots in the Meatpacking District",
+    "run": 1,
+    "text": "Great spots for a quick lunch in and around the Meatpacking District include Feast on Us, maman, and Shake Shack .\n\nA cozy counter spot serving fresh sandwiches, wraps, and daily specials like sea bass or mozzarella eggplant. Usually around $10–$20, open Mon–Fri from 11:30 AM to 3 PM (check the Feast on Us website for daily rotating specials).\n\nA convenient café right near the Whitney Museum for quick sandwiches, pastries, and coffee. Expect $10–$20; the kitchen typically runs until 4 PM daily.\n\nCounter-serve burgers, crinkle-cut fries, and shakes under the High Line. Usually $10–$20, with kiosk ordering that helps keep things moving (see options on Shake Shack).\n\nJust south in the West Village, this snug counter offers baguettes, paninis, salads, and soups to go. Around $10–$20, open daily from 8 AM to 5 PM.\n\nA reliable nearby deli for fast sandwiches, wraps, and salads at $10–$20, open 24/7.\n\nIf you share what you're craving (sandwiches, salads, burgers, etc.), any dietary needs, or how much time you have, I can narrow this down to your best bet.\n\nTo get more features, update your settings\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://www.google.com/maps/dir//645+Hudson+St+%23+A,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259bfe5804bbf:0xc48e3f95f37a1e1a?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.feastonus.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//800+Washington+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c2590381553405:0xf86ec2722e609909?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://mamannyc.com/locations/meatpacking",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//820+Washington+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259be2d461dc7:0xb668445cb228a55e?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://shakeshack.com/?utm_source=google&utm_medium=listing",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//35+Jane+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c2599562d4755d:0x3cfcc926a8aebb71?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.instagram.com/bonsignourcafe/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//79+Greenwich+Ave,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259c0b4ad76f3:0xae8251c31a068f13?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://nygrillanddeli79.dine.online/",
+        "title": "Website"
+      }
+    ],
+    "places": [
+      {
+        "name": "Feast on Us",
+        "address": "645 Hudson St # A"
+      },
+      {
+        "name": "maman",
+        "address": "800 Washington St"
+      },
+      {
+        "name": "Shake Shack",
+        "address": "820 Washington St"
+      },
+      {
+        "name": "Bonsignour",
+        "address": "35 Jane St"
+      },
+      {
+        "name": "NY Grill and Deli",
+        "address": "79 Greenwich Ave"
+      }
+    ],
+    "fetched_at": "2026-12-12T05:39:59.513Z"
+  }
+}

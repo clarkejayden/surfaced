@@ -1,0 +1,74 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "I'm looking for a good date night restaurant in the Meatpacking District that takes reservations. Where would you suggest?",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+      "latitude": 40.7406,
+      "longitude": -74.008,
+      "radius": 1000
+    },
+    "run": 2
+  },
+  "saved_at": "2026-12-12T05:40:29.628Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "I'm looking for a good date night restaurant in the Meatpacking District that takes reservations. Where would you suggest?",
+    "run": 2,
+    "text": "Osteria Nonnino on Hudson Street is a standout option right where the Meatpacking District meets the West Village, offering a cozy, intimate dining room that takes reservations and features theatrical tableside pasta and tiramisu.\n\nHere are a few strong date night spots nearby that accept reservations:\n\nOsteria Nonnino (637 Hudson St): A warm, candlelit Italian spot ($40–$100) famous for Bucatini Cacio e Pepe tossed in a Pecorino cheese wheel and tableside tiramisu. Dinner reservations are recommended.\n\nFelice on Hudson (615 Hudson St): A romantic, dimly lit Tuscan wine bar and restaurant ($30–$90) with exposed brick, green velvet banquettes, handmade pastas, and an extensive Italian wine list. Reservations are accepted for the dining room.\n\nLOULOU (176 8th Ave): A lively two-level Parisian-style bistro nearby in Chelsea serving classic French dishes like Steak Frites, Duck Leg Confit, and French Onion Soup, with a downstairs speakeasy for live music or late-night drinks. Reservations are recommended.\n\nChelsea Living Room (243 W 14th St): A chic, moody American bistro ($100+) with fireplace warmth, craft cocktails, and comfort staples like Caviar Spaghetti and Lobster Pasta. Dinner reservations are recommended.\n\nIf you share your preferred vibe (quiet and intimate vs. lively with drinks/music), budget, or cuisine preference, I can narrow this down to the best fit for your night.\n\nTo get more features, update your settings\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://www.google.com/maps/dir//637+Hudson+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c2593ffb8575bb:0x595f97d975458948?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://www.osterianonnino.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//615+Hudson+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25932896b79cb:0x18de14309e1cd173?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.felicerestaurants.com/felice-hudson/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//176+8th+Ave,+New+York,+NY+10011/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259ca86d93f2d:0xe41155e89f119ee6?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.loulounyc.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//243+W+14th+St,+New+York,+NY+10011/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25900ef3d490f:0x3f64ec858a3d8440?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.chelsealivingroomnyc.com/",
+        "title": "Website"
+      }
+    ],
+    "places": [
+      {
+        "name": "Osteria Nonnino",
+        "address": "637 Hudson St"
+      },
+      {
+        "name": "Felice on Hudson",
+        "address": "615 Hudson St"
+      },
+      {
+        "name": "LOULOU",
+        "address": "176 8th Ave"
+      },
+      {
+        "name": "Chelsea Living Room",
+        "address": "243 W 14th St"
+      }
+    ],
+    "fetched_at": "2026-12-12T05:40:23.620Z"
+  }
+}

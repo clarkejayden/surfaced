@@ -1,0 +1,66 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "date night restaurants in the Meatpacking District quiet enough to talk",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+      "latitude": 40.7406,
+      "longitude": -74.008,
+      "radius": 1000
+    },
+    "run": 0
+  },
+  "saved_at": "2026-12-12T05:39:11.613Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "date night restaurants in the Meatpacking District quiet enough to talk",
+    "run": 0,
+    "text": "If you're looking for a date night spot around the Meatpacking District where you can actually hear each other talk without shouting over thumping music, The Dining Room at RH Guesthouse New York and RH Rooftop Restaurant at RH New York sit right in the neighborhood, while Felice on Hudson is just on the West Village border. (Note: LOULOU is nearby in Chelsea and feels romantic, though some diners mention the music can get loud at night.)\n\n#### Top Picks for Easy Conversation\n\nThe Dining Room at RH Guesthouse New York (55 Gansevoort St, New York, NY 10014)\n\n- Vibe & Noise: Intimate, \"quiet luxury\" feel designed like a private home on cobblestone Gansevoort Street, though peak hours can pick up in the main dining space.\n- Food & Price: Live-fire kitchen with Wagyu steak, whole grilled branzino, caviar and housemade chips, and crème brûlée; typical dinner runs $50–$100+ per person (roughly $350 for two with drinks/upscale plates).\n\nRH Rooftop Restaurant at RH New York (9 9th Ave, New York, NY 10014)\n\n- Vibe & Noise: Glass-enclosed skylit atrium with chandeliers and a landscaped terrace; reviewers note the outdoor tables feel especially conversational and relaxed compared to typical Meatpacking nightlife.\n- Food & Price: American classics like broiled salmon, lobster roll, roasted half chicken, and truffle fries ($18).\n\nFelice on Hudson (615 Hudson St, New York, NY 10014)\n\n- Vibe & Noise: Right on the edge of the Meatpacking District/West Village with brick walls, warm lighting, and a calm, romantic Italian enoteca feel—great for unhurried conversation.\n- Food & Price: Handmade pastas like Pappardelle Salsiccia ($29) and Lobster Ravioli ($44), plus mains like Swordfish Pizzaiola ($38); typical range is $30–$90 per person (with bar happy hour specials earlier in the evening).\n\n#### Side-by-Side Comparison\n\n| Restaurant | Neighborhood | Est. Price / Person | Conversation & Vibe Notes |\n| --- | --- | --- | --- |\n| The Dining Room at RH Guesthouse | Meatpacking District | $50–$100+ | Intimate, upscale, quiet feel (can get busier at peak times) |\n| RH Rooftop Restaurant | Meatpacking District | Upscale American | Skylit atrium & terrace; conversational outdoor seating |\n| Felice on Hudson | West Village / Meatpacking edge | $30–$90 | Cozy, romantic, calming lighting; paced so you aren't rushed |\n\nIf you share your target budget per person, preferred cuisine, and whether you're going on a weeknight or weekend, I can narrow down the best table options and timing for a quieter meal.\n\nTo get more features, update your settings\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://www.opentable.com/features/best-romantic-restaurants-meatpacking-district-ny",
+        "title": "Best Romantic Restaurants in Meatpacking District - OpenTable"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//55+Gansevoort+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259baaaa4d065:0x3732606948317214?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://rhguesthouse.com/diningroom",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//9+9th+Ave,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259f337272b95:0x813d03ddbc95800f?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://www.rh.com/newyork/restaurant",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//615+Hudson+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25932896b79cb:0x18de14309e1cd173?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.felicerestaurants.com/felice-hudson/",
+        "title": "Website"
+      }
+    ],
+    "places": [
+      {
+        "name": "The Dining Room at RH Guesthouse New York",
+        "address": "55 Gansevoort St"
+      },
+      {
+        "name": "RH Rooftop Restaurant at RH New York",
+        "address": "9 9th Ave"
+      },
+      {
+        "name": "Felice on Hudson",
+        "address": "615 Hudson St"
+      }
+    ],
+    "fetched_at": "2026-12-12T05:39:05.296Z"
+  }
+}

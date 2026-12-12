@@ -1,0 +1,78 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "I need a restaurant for a group dinner of about 8 people in the Meatpacking District that's open late. What are my best options?",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+      "latitude": 40.7406,
+      "longitude": -74.008,
+      "radius": 1000
+    },
+    "run": 0
+  },
+  "saved_at": "2026-12-12T05:39:23.650Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "I need a restaurant for a group dinner of about 8 people in the Meatpacking District that's open late. What are my best options?",
+    "run": 0,
+    "text": "For a group of about 8 in Manhattan's Meatpacking District staying open late, Sirrah (open until 1:00 AM on Thursdays–Saturdays) and Mēdüzā Mediterrania (venue open until 1:30 AM on Fridays–Saturdays, with kitchen hours running until 11:30 PM) are strong late-night options, while Pastis and The Standard Grill offer classic group dining open until 11:00 PM or midnight.\n\nSeveral solid picks fit a lively group dinner in the neighborhood:\n\nA moody, music-driven French steakhouse with dry-aged steaks, unlimited beef-tallow fries, and a four-course dinner prix fixe. It's well-suited for groups and stays open until 10:00 PM Sun–Wed and 1:00 AM Thu–Sat. Check out Sirrah's official site for bookings and menus.\n\nA high-energy Mediterranean spot in the heart of the district. The venue stays open late (midnight Sun–Tue, 12:30 AM Wed–Thu, 1:30 AM Fri–Sat), though kitchen hours wrap up a bit earlier (10:00 PM Sun–Tue, 10:30 PM Wed–Thu, 11:30 PM Fri–Sat), so plan dinner accordingly before it shifts to late drinks.\n\nAn iconic French bistro with a lively dining room and bar. Open until 11:00 PM Sun–Thu and midnight Fri–Sat.\n\nSet under the High Line with a classic steakhouse-and-bistro menu, raw bar, and group-friendly layout. Open daily until 11:00 PM; see The Standard Grill for details and group booking info.\n\nFor a party of around 8—especially late at night—call ahead or check group reservation policies directly, as many spots require large-party bookings or have specific seating windows. Browse additional late-night listings on Tripadvisor's Meatpacking District guide.\n\nIf you share a bit more detail, I can narrow down the best fit and check specifics:\n\n- Day of the week and roughly what time you want to eat\n- Vibe and budget (upscale steakhouse vs. lively bistro or shareable plates)\n- Dietary needs in the group\n\nTo get more features, update your settings\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://www.tripadvisor.com/Restaurants-g60763-zfn7212958-zfp8-New_York_City_New_York.html",
+        "title": "Late Night Restaurants in Meatpacking District - Tripadvisor"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//1+Little+W+12th+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259e78625555d:0xc21dc75b1665c154?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://sirrahny.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//657+Hudson+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259220ba10179:0xaa90d62ae42cb2a6?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://restaurants.meduza33.com/en/meduza-mediterranean-cuisine/657-hudson-st-new-york/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//52+Gansevoort+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259bff5c54ff1:0x283591a50cf2a14d?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://pastisnyc.com/?utm_source=GoogleBusinessProfile&utm_medium=Website&utm_campaign=MapLabs",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//The+Standard,+High+Line,+848+Washington+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259c06677ef37:0x5707f22fe7137aa2?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.thestandardgrill.com/?utm_source=google&utm_campaign=google_my_business&utm_medium=organic",
+        "title": "Website"
+      }
+    ],
+    "places": [
+      {
+        "name": "Sirrah",
+        "address": "1 Little W 12th St"
+      },
+      {
+        "name": "Mēdüzā Mediterrania",
+        "address": "657 Hudson St"
+      },
+      {
+        "name": "Pastis",
+        "address": "52 Gansevoort St"
+      },
+      {
+        "name": "The Standard Grill",
+        "address": "The Standard, High Line, 848 Washington St"
+      }
+    ],
+    "fetched_at": "2026-12-12T05:39:16.647Z"
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "cheap eats in the Meatpacking District open late",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+      "latitude": 40.7406,
+      "longitude": -74.008,
+      "radius": 1000
+    },
+    "run": 1
+  },
+  "saved_at": "2026-12-12T05:39:52.923Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "cheap eats in the Meatpacking District open late",
+    "run": 1,
+    "text": "Right inside the Meatpacking District, most late-night spots lean upscale, so the best cheap late-night eats are a short walk east into the West Village (about 12–16 minutes on foot), with spots like Village Square Pizza, El Jalapeño, and Greenwhich Café open late or 24 hours.\n\nKnown for crisp square slices like vodka and pepperoni. Open until 4:00 AM on Friday and Saturday nights. Check out the Village Square Pizza Website for slice options.\n\nA late-night food truck near Sheridan Square serving budget-friendly tacos, burritos, and flautas. Open 24 hours on Saturday and Sunday; bring cash since it's cash-only.\n\nA 24-hour neighborhood deli and bodega spot offering affordable sandwiches, omelets, and platters. Visit the Greenwhich Café Website to browse menu items.\n\nCasual slice shop serving classic and specialty slices late into the night (open until 3:30 AM on Friday and Saturday nights). See the Roma Pizza 6th Ave Website for current slice pricing.\n\nLate-night slice spot open until 5:00 AM on Friday and Saturday nights, handy if you're out extra late. Check the ANDIAMO PIZZA Website for details.\n\nIf you tell me your exact walking limit or food cravings (like pizza, tacos, or deli sandwiches), I can narrow this down to the quickest or best-fitting stop right now.\n\nTo get more features, update your settings\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://www.google.com/maps/dir//118+Christopher+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259dda85c72cf:0xb9b88c14b88cbd2c?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://villagesquarepizzanyc.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//72+Grove+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c2597f025627bd:0x8e2aa86aeca49490?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//58+Greenwich+Ave,+New+York,+NY+10011/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259a209330bb9:0x5066655eb7faee8f?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.greenwhichcafe.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//465+6th+Ave,+New+York,+NY+10011/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c2590a96e2cdb5:0xd9b6f5749225e8c8?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://romapizza6thave.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//402+6th+Ave,+New+York,+NY+10011/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c2590f6adfa9a1:0x24e7864553e635a7?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://andiamopizzanewyork.com/",
+        "title": "Website"
+      }
+    ],
+    "places": [
+      {
+        "name": "Village Square Pizza - West Village",
+        "address": "118 Christopher St"
+      },
+      {
+        "name": "El Jalapeño",
+        "address": "72 Grove St"
+      },
+      {
+        "name": "Greenwhich Café",
+        "address": "58 Greenwich Ave"
+      },
+      {
+        "name": "Roma Pizza",
+        "address": "465 6th Ave"
+      },
+      {
+        "name": "ANDIAMO PIZZA",
+        "address": "402 6th Ave"
+      }
+    ],
+    "fetched_at": "2026-12-12T05:39:43.391Z"
+  }
+}

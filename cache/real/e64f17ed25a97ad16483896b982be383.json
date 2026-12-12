@@ -1,0 +1,86 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "date night restaurants in the Meatpacking District with vegetarian options",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+      "latitude": 40.7406,
+      "longitude": -74.008,
+      "radius": 1000
+    },
+    "run": 2
+  },
+  "saved_at": "2026-12-12T05:40:28.826Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "date night restaurants in the Meatpacking District with vegetarian options",
+    "run": 2,
+    "text": "Several romantic spots in and right around the Meatpacking District feature strong vegetarian menus and cozy date-night vibes.\n\nAn intimate, lively Italian spot right on the Meatpacking/West Village border known for theatrical tableside pasta and tiramisu. Vegetarian highlights include Pasta Cacio e Pepe (tossed in a cheese wheel), Melanzane al Forno, Caprese di Bufala, and vegan/gluten-free options. Typical range is $40–$100.\n\nSet inside an exposed-brick townhouse with a trendy, warm atmosphere and plenty of vegetarian and vegan dishes. Standouts include Eggplant Parmigiana, Ravioli Tartufo Nero, Pizza all Vodka, and Farfalle al Limoncello. Typical range is $30–$90.\n\nJust a short walk into the West Village, offering seasonal farm-to-table New American fare in a cozy, candlelit-friendly space. Vegetarian options include King Trumpet Mushroom Tartare, sweet potato or eggplant lasagna, and desserts like Olive Oil-Almond Cake. Typical range is $40–$100.\n\nA stylish, intimate spot nearby serving refined pasta and Mediterranean plates with a good selection of vegetarian and vegan dishes, such as truffle cacio e pepe. Typical range is $40–$100.\n\nA cozy, romantic Italian restaurant slightly further east with a dedicated vegetarian and pescatarian menu. Features dishes like Spaghetti Cacio e Pepe, Grilled Maitake mushrooms, and crispy cauliflower. Typical range is $30–$90.\n\nIf you share a bit more about what you're looking for, I can narrow these down or check options:\n\n- Your target budget or vibe (quiet and candlelit vs. lively and trendy)\n- Any additional dietary needs (vegan, gluten-free, etc.)\n- The night of the week you plan to go so I can flag busy nights or happy hours\n\nTo get more features, update your settings\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://www.google.com/maps/dir//637+Hudson+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c2593ffb8575bb:0x595f97d975458948",
+        "title": "Directions"
+      },
+      {
+        "url": "http://www.osterianonnino.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//7+9th+Ave,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259c0099e6e47:0xf411458d82f39bb5",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.serafinarestaurant.com/meatpacking",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//99+Bank+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c2596adc65fabd:0xfcbb8a5e97323af4",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.themarylanenyc.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//89+Greenwich+Ave,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259830de8aa3f:0xe2f87365d4efc6e2",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.nereanyc.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//453+6th+Ave,+New+York,+NY+10011/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25996fc4503e7:0x9760794f08ff7774",
+        "title": "Directions"
+      },
+      {
+        "url": "http://www.osteria57.com/",
+        "title": "Website"
+      }
+    ],
+    "places": [
+      {
+        "name": "Osteria Nonnino",
+        "address": "637 Hudson St"
+      },
+      {
+        "name": "Serafina Meatpacking",
+        "address": "7 9th Ave"
+      },
+      {
+        "name": "The Mary Lane",
+        "address": "99 Bank St"
+      },
+      {
+        "name": "Nerea",
+        "address": "89 Greenwich Ave"
+      },
+      {
+        "name": "Osteria 57",
+        "address": "453 6th Ave"
+      }
+    ],
+    "fetched_at": "2026-12-12T05:40:19.658Z"
+  }
+}

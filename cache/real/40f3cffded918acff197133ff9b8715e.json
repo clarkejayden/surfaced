@@ -1,0 +1,74 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "Where can I grab a quick lunch in the Meatpacking District with good vegetarian options. Give me a few options.",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+      "latitude": 40.7406,
+      "longitude": -74.008,
+      "radius": 1000
+    },
+    "run": 1
+  },
+  "saved_at": "2026-12-12T05:40:13.205Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "Where can I grab a quick lunch in the Meatpacking District with good vegetarian options. Give me a few options.",
+    "run": 1,
+    "text": "Here are a few quick, vegetarian-friendly lunch spots in and right around the Meatpacking District:\n\nSIMÒ PIZZA - MEATPACKING (90-92 Gansevoort St): Fast Neapolitan-style pizzas and salads right across from the Whitney Museum, with vegetarian options like Margherita, Cacio & Pepe, and Pesto Verdura. Open daily from 11 AM to 10 PM (closed Dec 25).\n\nKimbap Lab (Lower Level, 75 9th Ave, inside Chelsea Market): Hand-rolled Korean kimbap and bibimbap bowls that are quick, fresh, and gluten-free, including Mushroom/Avocado and Yubu (tofu) options. Open Wednesday–Sunday, 11 AM to 7 PM.\n\nDesi flavors Deli (165 9th Ave, just north on the border of Chelsea): No-frills counter-serve spot with fast, budget-friendly Indian vegetarian curries, lentils, flatbreads, and combo plates. Open 24 hours for dine-in (takeout/delivery Mon–Sat, 10 AM–10 PM).\n\nCafe Luna West Village (628 Hudson St, just south in the West Village): Cozy café with sandwiches, bowls, and all-day breakfast/brunch items plus plenty of vegetarian and vegan substitutions. Open 8 AM daily (closes at 5 PM Mon–Thu, 7 PM Fri, midnight Sat, and 6:30 PM Sun).\n\nIf you let me know your budget, seating preference (grab-and-go vs. sit-down), or dietary extras (like vegan or gluten-free), I can help you narrow down the best fit.\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://www.google.com/maps/dir//90-92+Gansevoort+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25905b0f252f9:0x194beeb43d09013?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://simopizza.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//Lower+Level,+75+9th+Ave,+New+York,+NY+10011/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c2590e7f4a26eb:0x59185b060fff8e39?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://www.kimbaplab.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//165+9th+Ave,+New+York,+NY+10011/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259b90d8842af:0x5c4affe352ecdb5c?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://desiflavorsdeli.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//628+Hudson+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c2596fcedfcf91:0xf0952161b4afbde?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://www.cafelunanewyork.com/",
+        "title": "Website"
+      }
+    ],
+    "places": [
+      {
+        "name": "SIMÒ PIZZA - MEATPACKING",
+        "address": "90-92 Gansevoort St"
+      },
+      {
+        "name": "Kimbap Lab",
+        "address": "Lower Level, 75 9th Ave"
+      },
+      {
+        "name": "Desi flavors Deli",
+        "address": "165 9th Ave"
+      },
+      {
+        "name": "Cafe Luna West Village",
+        "address": "628 Hudson St"
+      }
+    ],
+    "fetched_at": "2026-12-12T05:40:06.102Z"
+  }
+}

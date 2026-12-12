@@ -1,0 +1,94 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "cheap eats in the Meatpacking District that take reservations",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+      "latitude": 40.7406,
+      "longitude": -74.008,
+      "radius": 1000
+    },
+    "run": 2
+  },
+  "saved_at": "2026-12-12T05:40:36.794Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "cheap eats in the Meatpacking District that take reservations",
+    "run": 2,
+    "text": "Lolo’s on the Water ($10–$20) and Serafina Meatpacking ($30–$90, with moderate pastas and pizzas) are strong options in the Meatpacking District that accept reservations. True budget spots in the neighborhood like Simò Pizza and Brass Monkey typically rely on walk-ins rather than standard reservations.\n\n### Spots That Take Reservations\n\nCaribbean-inspired seafood and grill spot at 25 11th Ave serving items like burgers, fish tacos, and jerk dishes generally in the $10–$20 range; check Lolo’s on the Water for booking details and hours.\n\nMulti-level Italian restaurant at 7 9th Ave with pizzas, pastas, and burgers (many entrées land in the $20s–$40s, though full meals and steaks push higher); you can book via Serafina Meatpacking on OpenTable.\n\n### Budget-Friendly Walk-In Alternatives Nearby\n\nFast-casual Neapolitan pizza at 90–92 Gansevoort St (around $10–$20 per person); per SIMÒ Pizza, no reservations are needed and it's walk-in only.\n\nLaid-back pub at 55 Little W 12th St offering burgers, pub fare, and drinks ($10–$40), welcoming walk-ins without standard table reservations.\n\nWeekday lunch spot (Mon–Fri, 11:30 AM–3:00 PM) at 645 Hudson St #A with sandwiches, wraps, and rotating mains around $10–$20; check Feast on Us for daily menus.\n\nIf you share your party size, day of the week, and budget cap per person, I can narrow this down further.\n\nTo get more features, update your settings\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://www.opentable.com/serafina-meatpacking",
+        "title": "Serafina Meatpacking Restaurant - New York, NY | OpenTable"
+      },
+      {
+        "url": "https://simopizza.com/",
+        "title": "SIMÒ Pizza"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//25+11th+Ave,+New+York,+NY+10011/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259a16ff65f27:0x62188dc9da39c267?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.lolosonthewater.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//7+9th+Ave,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259c0099e6e47:0xf411458d82f39bb5?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.serafinarestaurant.com/meatpacking",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//90-92+Gansevoort+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25905b0f252f9:0x194beeb43d09013?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://simopizza.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//55+Little+W+12th+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259c044713729:0x51cecff240c05a5f?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://brassmonkeynyc.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//645+Hudson+St+%23+A,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259bfe5804bbf:0xc48e3f95f37a1e1a?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.feastonus.com/",
+        "title": "Website"
+      }
+    ],
+    "places": [
+      {
+        "name": "Lolo’s on the Water",
+        "address": "25 11th Ave"
+      },
+      {
+        "name": "Serafina Meatpacking",
+        "address": "7 9th Ave"
+      },
+      {
+        "name": "Simò Pizza",
+        "address": "90-92 Gansevoort St"
+      },
+      {
+        "name": "Brass Monkey",
+        "address": "55 Little W 12th St"
+      },
+      {
+        "name": "Feast on Us",
+        "address": "645 Hudson St # A"
+      }
+    ],
+    "fetched_at": "2026-12-12T05:40:28.340Z"
+  }
+}

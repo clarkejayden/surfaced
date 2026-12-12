@@ -1,0 +1,74 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "quick lunch spots in the Meatpacking District open late",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+      "latitude": 40.7406,
+      "longitude": -74.008,
+      "radius": 1000
+    },
+    "run": 1
+  },
+  "saved_at": "2026-12-12T05:40:12.643Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "quick lunch spots in the Meatpacking District open late",
+    "run": 1,
+    "text": "For quick lunch-style food open into the evening in and around the Meatpacking District (bordering Chelsea in New York City), LOS TACOS No.1, Miznon, and The Grey Dog - Chelsea are solid options that stay open until 9:00 PM or 10:00 PM.\n\n#### Top Quick Lunch & Evening Spots\n\nOpen 11:00 AM–10:00 PM daily. Fast, counter-style Tijuana street tacos (adobada, carne asada, pollo asado, and nopal) on handmade tortillas, usually running $10–$20 per person. Lines look long at peak times but move quickly.\n\nOpen 11:00 AM–10:00 PM Fri–Sat and 11:00 AM–9:00 PM Sun–Thu. Counter and bar-style Mediterranean street food with stuffed pitas and roasted veggies, typically $20–$30 per person.\n\nOpen 8:00 AM–9:00 PM daily. Casual New American cafe with fast order-at-the-register service, sandwiches, wraps, salads, and bowls, typically $20–$30 per person.\n\n#### Quick Comparison\n\n| Spot | Address | Hours | Typical Price | Vibe / Setup |\n| --- | --- | --- | --- | --- |\n| LOS TACOS No.1 | 75 9th Ave (Chelsea Market) | Mon–Sun: 11:00 AM–10:00 PM | $10–$20 | Stand-up / counter street tacos |\n| Miznon | 435 W 15th St (Chelsea Market) | Fri–Sat: 11:00 AM–10:00 PM; Sun–Thu: 11:00 AM–9:00 PM | $20–$30 | Counter & bar Mediterranean pitas |\n| The Grey Dog - Chelsea | 242 W 16th St | Mon–Sun: 8:00 AM–9:00 PM | $20–$30 | Laid-back cafe, order at register |\n\nIf you share your budget, dietary preferences (like vegetarian, gluten-free, or halal/kosher-friendly), and whether you want sit-down seating or grab-and-go, I can narrow down the best pick and check nearby alternatives.\n\nTo get more features, update your settings\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://www.reddit.com/r/FoodNYC/comments/1sjmimj/good_quick_lunch_spots_near_the_whitney/",
+        "title": "Good quick lunch spots near the Whitney / Meatpacking?"
+      },
+      {
+        "url": "https://m.yelp.com/search?find_desc=Great+Lunch+Spots&find_loc=Meatpacking+District%2C+Manhattan%2C+NY",
+        "title": "Great Lunch Spots Meatpacking District, Manhattan, NY"
+      },
+      {
+        "url": "https://www.chelseamarket.com/visit",
+        "title": "Visit — Chelsea Market"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//75+9th+Ave,+New+York,+NY+10011/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25b5ac3fc353f:0xfe04b102174ebfc0",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.lostacos1.com/location/los-tacos-chelsea-market/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//435+W+15th+St,+New+York,+NY+10011/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259bf5c1654f1:0xfe3413ce38f637bf",
+        "title": "Directions"
+      },
+      {
+        "url": "http://miznonusa.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//242+W+16th+St,+New+York,+NY+10011/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259be81f8a8f9:0x8dc0415a726fcddf",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.thegreydog.com/location/the-grey-dog-chelsea/",
+        "title": "Website"
+      }
+    ],
+    "places": [
+      {
+        "name": "LOS TACOS No.1",
+        "address": "· Opens 11 AM"
+      },
+      {
+        "name": "Miznon",
+        "address": "· Opens 11 AM"
+      },
+      {
+        "name": "The Grey Dog - Chelsea",
+        "address": "· Opens 8 AM"
+      }
+    ],
+    "fetched_at": "2026-12-12T05:39:59.598Z"
+  }
+}

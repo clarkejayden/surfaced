@@ -1,0 +1,24 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "I want to go out for drinks with friends at a bar in the Meatpacking District with good vegetarian options. Which bars would you recommend?",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+      "latitude": 40.7406,
+      "longitude": -74.008,
+      "radius": 1000
+    },
+    "run": 2
+  },
+  "saved_at": "2026-12-12T05:40:58.714Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "I want to go out for drinks with friends at a bar in the Meatpacking District with good vegetarian options. Which bars would you recommend?",
+    "run": 2,
+    "text": "Great spots near Manhattan's Meatpacking District and adjacent Chelsea/West Village for drinks with friends and solid vegetarian bar food include Jungle Bird and District Local.\n\n- Jungle Bird (174 8th Ave, New York, NY 10011): A lively two-story cocktail lounge serving tropical drinks and punch bowls alongside Southeast Asian-inspired small plates. Vegetarian and vegan options include mushroom bao, crispy vegetable spring rolls, edamame dumplings, smashed cucumbers, and crunchy chickpeas.\n- District Local (72 7th Ave, New York, NY 10011): A casual, group-friendly bar with craft cocktails, a wide beer selection, and shareable bites. Vegetarian options include goat cheese croquettes, corn and parmesan risotto croquettes, Brussels sprouts, jalapeño poppers, and guacamole with chips.\n\nIf you tell me your group size, preferred vibe (lively cocktail lounge, casual sports/beer bar, etc.), and whether you prefer full meals or light bar snacks, I can narrow down more nearby options.\n\nAI can make mistakes, so double-check responses",
+    "citations": [],
+    "places": [],
+    "fetched_at": "2026-12-12T05:40:53.253Z"
+  }
+}

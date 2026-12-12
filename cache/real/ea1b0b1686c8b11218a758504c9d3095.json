@@ -1,0 +1,74 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "Where can I grab a quick lunch in the Meatpacking District that's open late. Give me a few options.",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+      "latitude": 40.7406,
+      "longitude": -74.008,
+      "radius": 1000
+    },
+    "run": 2
+  },
+  "saved_at": "2026-12-12T05:40:54.056Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "Where can I grab a quick lunch in the Meatpacking District that's open late. Give me a few options.",
+    "run": 2,
+    "text": "For a quick lunch that stays open late into the night in and around the Meatpacking District, check out these spots:\n\nCoppelia — Open 24/7 on West 14th Street, this Pan-Latin luncheonette offers fast counter and booth service with quick lunch and late-night staples like Cubano sandwiches, empanadas, and lomo saltado.\n\nSmacking Burger — Located just south in the West Village on 8th Avenue inside a gas station, it serves fast smash burgers and loaded fries from noon until 11 PM (Mon–Thu), 1 AM (Fri–Sat), and 10 PM (Sun).\n\nBrass Monkey — Right in the Meatpacking District on Little West 12th Street, this multi-level pub opens at noon (1 PM on Sundays) and stays open until 2 AM–4 AM with casual pub fare and fast service.\n\nNY Grill and Deli — A quick 24-hour deli option nearby on Greenwich Avenue for made-to-order sandwiches, chopped cheese, and smoothies anytime.\n\nTo get more features, update your settings\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://www.google.com/maps/dir//207+W+14th+St,+New+York,+NY+10011/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259bde7aeae67:0x208885887e95659c?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://ilovecoppelia.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//51-63+8th+Ave,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25964d0675fbd:0x19281d0da07e9dda?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://smackingburger.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//55+Little+W+12th+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259c044713729:0x51cecff240c05a5f?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://brassmonkeynyc.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//79+Greenwich+Ave,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259c0b4ad76f3:0xae8251c31a068f13?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://nygrillanddeli79.dine.online/",
+        "title": "Website"
+      }
+    ],
+    "places": [
+      {
+        "name": "Coppelia",
+        "address": "207 W 14th St"
+      },
+      {
+        "name": "Smacking Burger",
+        "address": "51-63 8th Ave"
+      },
+      {
+        "name": "Brass Monkey",
+        "address": "55 Little W 12th St"
+      },
+      {
+        "name": "NY Grill and Deli",
+        "address": "79 Greenwich Ave"
+      }
+    ],
+    "fetched_at": "2026-12-12T05:40:45.298Z"
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "I'm a student on a budget and want somewhere cheap to eat in the Meatpacking District. Any recommendations?",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+      "latitude": 40.7406,
+      "longitude": -74.008,
+      "radius": 1000
+    },
+    "run": 1
+  },
+  "saved_at": "2026-12-12T05:39:53.478Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "I'm a student on a budget and want somewhere cheap to eat in the Meatpacking District. Any recommendations?",
+    "run": 1,
+    "text": "You can find solid, filling budget meals right around the Meatpacking District in Manhattan without blowing your student budget.\n\nDesi flavors Deli (165 9th Ave, New York, NY 10011): A casual, 24-hour counter-serve spot with strong vegetarian and vegan value. Dishes like Samosa Chaat (~$6), Sarso Ka Saag (~$6.99), and Palak Paneer (~$7.99) keep things well under $10. Check their Desi flavors Deli website for menu options.\n\nSmacking Burger (51-63 8th Ave, New York, NY 10014): Located in a former gas station with casual outdoor seating. Reviewers regularly call it a great value for burgers and fries in the area, with items like the \"All The Way\" double smash burger around $15 and smaller/side options to keep costs down. View their menu on the Smacking Burger website.\n\nTakumi Taco (75 9th Ave, New York, NY 10011): Situated inside Chelsea Market, serving Japanese-Mexican street food. You can grab individual tacos (like the Japanese Curry Beef Taco around $4.82) or build a filling salad/bowl for around $11–$13. Browse offerings on the Takumi Taco website.\n\nIf you are willing to walk or take the subway a bit further, budget-minded diners on Reddit's r/FoodNYC thread on cheap student eats note that Chinatown offers some of the lowest prices in Manhattan for dumplings, noodles, and roast meat plates under $10, and Pisillo Italian Panini serves oversized sandwiches that can be split or stretched across meals.\n\nIf you'd like to narrow down options, let me know your:\n\n- Per-meal budget (e.g., under $10 or around $15)\n- Dietary preferences (vegetarian, vegan, halal, no restrictions)\n- Dining vibe (grab-and-go, quick counter seat, late-night)\n\nI can help you pick the best spots for what you're craving right now.\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://www.reddit.com/r/FoodNYC/comments/14ykmw6/cheap_eats_for_a_three_day_weekend_for_a_broke/",
+        "title": "cheap eats for a three day weekend for a broke student who ..."
+      },
+      {
+        "url": "https://www.google.com/maps/dir//165+9th+Ave,+New+York,+NY+10011/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259b90d8842af:0x5c4affe352ecdb5c",
+        "title": "Directions"
+      },
+      {
+        "url": "https://desiflavorsdeli.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//51-63+8th+Ave,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25964d0675fbd:0x19281d0da07e9dda",
+        "title": "Directions"
+      },
+      {
+        "url": "http://smackingburger.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//75+9th+Ave,+New+York,+NY+10011/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259bf5cc935ab:0x14374b11034f050",
+        "title": "Directions"
+      },
+      {
+        "url": "http://takumitaco.com/",
+        "title": "Website"
+      }
+    ],
+    "places": [
+      {
+        "name": "Desi flavors Deli",
+        "address": "165 9th Ave"
+      },
+      {
+        "name": "Smacking Burger",
+        "address": "51-63 8th Ave"
+      },
+      {
+        "name": "Takumi Taco",
+        "address": "75 9th Ave"
+      }
+    ],
+    "fetched_at": "2026-12-12T05:39:47.469Z"
+  }
+}

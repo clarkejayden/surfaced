@@ -1,0 +1,66 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "restaurants for a group of 8 in the Meatpacking District open late",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+      "latitude": 40.7406,
+      "longitude": -74.008,
+      "radius": 1000
+    },
+    "run": 0
+  },
+  "saved_at": "2026-12-12T05:39:19.326Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "restaurants for a group of 8 in the Meatpacking District open late",
+    "run": 0,
+    "text": "For a group of 8 looking for late-night food and drinks in or right next to the Meatpacking District, The Standard Grill and STK Steakhouse are top bets—both stay open until 1:00 AM and midnight on weekend nights, respectively, and accommodate larger parties.\n\nThe Standard Grill (848 Washington St) — Open until 1:00 AM Thursday–Saturday (last call at 12:30 AM), this New American bistro under the High Line serves steaks, burgers, a raw bar, and late-night cocktails in a lively, upscale room that welcomes groups.\n\nSTK Steakhouse (412 W 15th St) — Open until 12:00 AM Thursday–Saturday on the edge of the Meatpacking District and Chelsea, offering a high-energy lounge vibe, live DJs, steaks, seafood, and late-night happy hour bites in the bar/high-top area.\n\nThe Standard Biergarten (848 Washington St) — Open until 2:00 AM on Fridays and Saturdays (21+ after 6:00 PM on Fridays and all day Saturday), this casual beer hall under the High Line is built for big groups with communal seating, pretzels, sausages, and ping-pong rather than sit-down full meals.\n\nBecause it is just past midnight right now, most full-service kitchens in the area are either at last call or closed for the night, so call ahead to confirm seating for 8 before heading over.\n\nTo get more features, update your settings\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://www.thestandardgrill.com/the-standard-grill-new-york",
+        "title": "The Standard Grill NYC Traditional Steakhouse & New American ..."
+      },
+      {
+        "url": "https://www.google.com/maps/dir//The+Standard,+High+Line,+848+Washington+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259c06677ef37:0x5707f22fe7137aa2?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.thestandardgrill.com/?utm_source=google&utm_campaign=google_my_business&utm_medium=organic",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//412+W+15th+St,+New+York,+NY+10011/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259c012e7ed43:0xfd48015ba4abad66?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://stksteakhouse.com/location/nyc-chelsea/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//848+Washington+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259c06677ef37:0x89e03792aff2ef31?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.standardhotels.com/new-york/features/biergarten-nyc/?utm_source=google&utm_campaign=google_my_business&utm_medium=organic",
+        "title": "Website"
+      }
+    ],
+    "places": [
+      {
+        "name": "The Standard Grill",
+        "address": "· Opens 7 AM"
+      },
+      {
+        "name": "STK Steakhouse",
+        "address": "· Opens 10 AM"
+      },
+      {
+        "name": "The Standard Biergarten",
+        "address": "· Closes 2 AM"
+      }
+    ],
+    "fetched_at": "2026-12-12T05:39:12.816Z"
+  }
+}

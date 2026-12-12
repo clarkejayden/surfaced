@@ -1,0 +1,24 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "I need a restaurant for a group dinner of about 8 people in the Meatpacking District that's quiet enough to have a conversation. What are my best options?",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+      "latitude": 40.7406,
+      "longitude": -74.008,
+      "radius": 1000
+    },
+    "run": 2
+  },
+  "saved_at": "2026-12-12T05:40:45.670Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "I need a restaurant for a group dinner of about 8 people in the Meatpacking District that's quiet enough to have a conversation. What are my best options?",
+    "run": 2,
+    "text": "Felice on Hudson is one of the best options right by the Meatpacking District for an 8-person dinner where you can actually hear each other talk.\n\nMeatpacking is known for loud nightlife and high-energy spots, so aiming for intimate dining rooms or spaces with private/semi-private options helps keep the noise down.\n\n- Felice on Hudson (615 Hudson St): Reviewers specifically note that it is quiet enough to talk with a large group, offering a cozy Tuscan wine-bar feel with brick walls, ambient lighting, pasta, and group-friendly hosting platters.\n- Serafina Meatpacking (7 9th Ave): Features a multi-story townhouse layout with private dining spaces and a second floor for a more tucked-away feel alongside thin-crust pizzas and homemade pasta.\n- The Mary Lane (99 Bank St): Just outside the core Meatpacking hustle on the edge of the West Village, offering a warm, comfortable dining room suited to sit-down group conversation.\n\nTip: For a party of 8, booking an earlier dinner seating (around 5:30 PM–6:30 PM) or asking for a private/corner room usually keeps ambient table chatter lower than peak Friday/Saturday late-evening hours.\n\nIf you share your target date, preferred cuisine or budget, and whether you want a private room, I can narrow down the best fit and check reservation availability.\n\nTo get more features, update your settings\n\nAI can make mistakes, so double-check responses",
+    "citations": [],
+    "places": [],
+    "fetched_at": "2026-12-12T05:40:40.653Z"
+  }
+}

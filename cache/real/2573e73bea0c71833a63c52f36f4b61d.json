@@ -1,0 +1,74 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "quick lunch spots in the Meatpacking District that take reservations",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+      "latitude": 40.7406,
+      "longitude": -74.008,
+      "radius": 1000
+    },
+    "run": 2
+  },
+  "saved_at": "2026-12-12T05:40:50.464Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "quick lunch spots in the Meatpacking District that take reservations",
+    "run": 2,
+    "text": "For a quick lunch in or right next to the Meatpacking District that takes reservations, Cafe Luna West Village and Jack's Wife Freda are top casual bets, while Pastis and The Standard Grill work well if you want faster bistro service in a livelier setting.\n\nCasual cafe with sidewalk tables, sandwiches, salads, and strong vegan options. Reviewers note fast food service on many visits, and reservations are encouraged (tables are held for 10 minutes). Check the Cafe Luna West Village website.\n\nLively American-Mediterranean bistro with all-day service, quick-bite plates like fried zucchini chips and green shakshuka, and Resy reservations for Jack's Wife Freda.\n\nClassic French brasserie in the heart of the district with salads, sandwiches, and counter/bar spots alongside dining room tables. Lunch runs Monday–Friday (11:30 AM–3:00 PM) and weekend brunch runs Saturday–Sunday (10:00 AM–3:00 PM); book via Resy reservations for Pastis or see Pastis NYC.\n\nAmerican bistro with salads, sandwiches, and raw bar items for an easy lunch or weekend brunch (11:00 AM–4:00 PM). Book on Resy reservations for The Standard Grill or check The Standard Grill website.\n\nTo get more features, update your settings",
+    "citations": [
+      {
+        "url": "https://www.google.com/maps/dir//628+Hudson+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c2596fcedfcf91:0xf0952161b4afbde?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://www.cafelunanewyork.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//116+8th+Ave,+New+York,+NY+10011/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c2593cea7360c9:0x604ef6b70d1e3541?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://jackswifefreda.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//52+Gansevoort+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259bff5c54ff1:0x283591a50cf2a14d?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://pastisnyc.com/?utm_source=GoogleBusinessProfile&utm_medium=Website&utm_campaign=MapLabs",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//The+Standard,+High+Line,+848+Washington+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259c06677ef37:0x5707f22fe7137aa2?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.thestandardgrill.com/?utm_source=google&utm_campaign=google_my_business&utm_medium=organic",
+        "title": "Website"
+      }
+    ],
+    "places": [
+      {
+        "name": "Cafe Luna West Village",
+        "address": "628 Hudson St"
+      },
+      {
+        "name": "Jack's Wife Freda",
+        "address": "116 8th Ave"
+      },
+      {
+        "name": "Pastis",
+        "address": "52 Gansevoort St"
+      },
+      {
+        "name": "The Standard Grill",
+        "address": "The Standard, High Line, 848 Washington St"
+      }
+    ],
+    "fetched_at": "2026-12-12T05:40:42.536Z"
+  }
+}

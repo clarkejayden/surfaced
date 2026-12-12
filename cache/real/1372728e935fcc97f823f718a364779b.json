@@ -1,0 +1,74 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "date night restaurants in the Meatpacking District quiet enough to talk",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+      "latitude": 40.7406,
+      "longitude": -74.008,
+      "radius": 1000
+    },
+    "run": 1
+  },
+  "saved_at": "2026-12-12T05:39:43.383Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "date night restaurants in the Meatpacking District quiet enough to talk",
+    "run": 1,
+    "text": "For a date night in or right on the edge of the Meatpacking District where you can actually hear each other talk, The Dining Room at RH Guesthouse New York and Salinas Restaurant are strong picks right nearby, with a few calm West Village options just a short walk away. Because Meatpacking nightlife gets loud, booking an early seating or asking for a table away from the bar helps keep the conversation easy.\n\nTucked on a cobblestone block in Meatpacking, this intimate, design-forward spot feels more like a private residence than a noisy scene. Expect refined American plates like wagyu steak, whole branzino, and caviar service on the pricier side ($100+). You can check tables and menus through The Dining Room at RH Guesthouse New York.\n\nJust north in West Chelsea/Meatpacking territory, it offers low-lit, moody Spanish dining with a glass-roofed garden room that feels tucked away from street bustle. Standouts include pulpo con cenizas, croquetas, and paella (typically $50–$100 per person). See hours and reservations on Salinas Restaurant.\n\nA short walk into the West Village, this cozy seasonal American spot features a warm room and a heated, sky-lit patio. Menus lean farm-to-table with dishes like hiramasa crudo, pasta, and steak frites (around $40–$100), though the room can pick up when full. Browse offerings at The Mary Lane.\n\nLocated just north near the West Village/Meatpacking border, this candlelit French bistro offers booths and classic comfort dishes like steak frites, boeuf bourguignon, and escargot at moderate prices. Check current menus and booking details on Mino Brasserie.\n\nTo narrow this down for your night, share:\n\n- Budget per person\n- Cuisine preferences or dietary needs\n- Day and time you plan to go\n\nI can help you pick the best fit and avoid peak-hour noise.\n\nTo get more features, update your settings\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://www.google.com/maps/dir//55+Gansevoort+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259baaaa4d065:0x3732606948317214?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://rhguesthouse.com/diningroom",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//136+9th+Ave,+New+York,+NY+10011/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259b92fa3c71d:0xb8dbc9965cf2d536?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://www.salinasnyc.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//99+Bank+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c2596adc65fabd:0xfcbb8a5e97323af4?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.themarylanenyc.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//225+W+12th+St,+New+York,+NY+10011/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259fd91254187:0xa5bc8f4456c855ac?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://minobrasserie.com/",
+        "title": "Website"
+      }
+    ],
+    "places": [
+      {
+        "name": "The Dining Room at RH Guesthouse New York",
+        "address": "55 Gansevoort St"
+      },
+      {
+        "name": "Salinas Restaurant",
+        "address": "136 9th Ave"
+      },
+      {
+        "name": "The Mary Lane",
+        "address": "99 Bank St"
+      },
+      {
+        "name": "Mino Brasserie",
+        "address": "225 W 12th St"
+      }
+    ],
+    "fetched_at": "2026-12-12T05:39:37.311Z"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "bars in the Meatpacking District",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+      "latitude": 40.7406,
+      "longitude": -74.008,
+      "radius": 1000
+    },
+    "run": 2
+  },
+  "saved_at": "2026-12-12T05:40:53.417Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "bars in the Meatpacking District",
+    "run": 2,
+    "text": "Some of the top bars in the Meatpacking District include Brass Monkey, The Standard Biergarten, BOOM, NBetween, The Tippler, and Rory's Rooftop Bar .\n\n#### Casual & Beer Spots\n\n- Brass Monkey (55 Little W 12th St): Multi-level staple with a laid-back vibe, rooftop/deck space, and late hours (open until 4 AM on Fridays and Saturdays).\n- The Standard Biergarten (848 Washington St): Outdoor Munich-style beer hall tucked beneath the High Line with draft pours, pretzels, bratwursts, and Ping-Pong (The Standard Biergarten).\n- The Tippler (425 W 15th St): Underground bar with a classic NYC feel, easygoing drinks, and late-night hours on weekends.\n\n#### Cocktails, Lounges & Views\n\n- BOOM (848 Washington St, The Standard, High Line): Upscale bar with floor-to-ceiling skyline and river views, craft cocktails, and small plates.\n- NBetween (443 W 15th St): Japanese cocktail bar offering drinks, small bites, and happy hour specials.\n- Rory's Rooftop Bar (446 W 14th St): Rooftop spot serving craft cocktails, brunch on weekends, and food options.\n- Look Alive (446 W 14th St, 3rd Floor): Dimly lit, high-rated cocktail spot with an intimate vibe.\n\nTell me what you're in the mood for so I can narrow this down:\n\n- Vibe or scene (casual dive, beer garden, upscale cocktails, rooftop, late-night)\n- Group size or occasion\n- Day or time you plan to go\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://www.standardhotels.com/new-york/features/biergarten-nyc/?utm_source=google&utm_campaign=google_my_business&utm_medium=organic",
+        "title": "The Standard Biergarten"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-12T05:40:47.194Z"
+  }
+}

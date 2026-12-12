@@ -1,0 +1,94 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "bars in the Meatpacking District open late",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+      "latitude": 40.7406,
+      "longitude": -74.008,
+      "radius": 1000
+    },
+    "run": 2
+  },
+  "saved_at": "2026-12-12T05:40:54.268Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "bars in the Meatpacking District open late",
+    "run": 2,
+    "text": "Here are several late-night bars in and right around the Meatpacking District in Manhattan that stay open late (many until 2:00 AM or 4:00 AM):\n\nMulti-level bar with a rooftop deck, casual drinks, and late-night crowd. Browse listings and reviews on Yelp.\n\nHigh-up lounge with city views and late-night cocktails. Check details on Yelp.\n\nBasement cocktail bar near Chelsea Market with moody lighting and late-night drinks. More details on Yelp.\n\nSpeakeasy-style spot just north of the core district known for gin cocktails and late hours. See more on Yelp.\n\nLaid-back neighborhood bar nearby offering late-night drinks. View listings on Yelp.\n\nNote: Exact closing times can vary by day of the week and season, so it's worth checking hours before heading out.\n\nTell me your preferred vibe (rooftop views, dive/casual, cocktail lounge) and group size so I can narrow down the best spots to check out right now.",
+    "citations": [
+      {
+        "url": "https://www.yelp.com/search?find_desc=4am+Bars&find_loc=Meatpacking+District%2C+Manhattan%2C+NY",
+        "title": "Best 4am Bars near Meatpacking District, Manhattan, NY"
+      },
+      {
+        "url": "https://m.yelp.com/search?find_desc=Open+Late&find_loc=Meatpacking+District%2C+Manhattan%2C+NY",
+        "title": "Best Open Late near Meatpacking District, Manhattan, NY - Yelp"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//55+Little+W+12th+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259c044713729:0x51cecff240c05a5f?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://brassmonkeynyc.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//The+Standard,+High+Line,+848+Washington+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259c067e6ab05:0x8da17043f7877003?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.thestandardevents.com/high-line#boom",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//425+W+15th+St,+New+York,+NY+10011/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259bf605766c3:0xe59082d159b965?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://www.thetippler.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//132+9th+Ave,+New+York,+NY+10011/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259b928d13971:0xc72bdd5b757c64f?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://www.bathtubginnyc.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//202+9th+Ave,+New+York,+NY+10011/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259cc2553d2d9:0xdc339202b9781bde?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://www.thecanucknyc.com/",
+        "title": "Website"
+      }
+    ],
+    "places": [
+      {
+        "name": "Brass Monkey",
+        "address": "· Closes 4 AM"
+      },
+      {
+        "name": "The Top of the Standard",
+        "address": "· Opens 4 PM"
+      },
+      {
+        "name": "The Tippler",
+        "address": "· Closes 3 AM"
+      },
+      {
+        "name": "Bathtub Gin",
+        "address": "· Closes 3 AM"
+      },
+      {
+        "name": "The Canuck",
+        "address": "· Closes 2 AM"
+      }
+    ],
+    "fetched_at": "2026-12-12T05:40:48.373Z"
+  }
+}

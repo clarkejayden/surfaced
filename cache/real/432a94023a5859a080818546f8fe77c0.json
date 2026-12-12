@@ -1,0 +1,33 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "cheap eats in the Meatpacking District with vegetarian options",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+      "latitude": 40.7406,
+      "longitude": -74.008,
+      "radius": 1000
+    },
+    "run": 1
+  },
+  "saved_at": "2026-12-12T05:39:49.843Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "cheap eats in the Meatpacking District with vegetarian options",
+    "run": 1,
+    "text": "You can find great budget-friendly vegetarian eats in and right around the Meatpacking District—including Desi Flavors Deli, LOS TACOS No.1, and Kimbap Lab —where most meals or combos run roughly $7 to $18.\n\n#### Quick Comparison\n\n| Spot | Address | Typical Price / Vegetarian Highlights | Hours |\n| --- | --- | --- | --- |\n| Desi Flavors Deli | 165 9th Ave, New York, NY 10011 | ~$7–$12 combos; curried chickpeas, aloo gobhi, palak paneer, samosas | Open 24 hours |\n| LOS TACOS No.1 | 75 9th Ave, New York, NY 10011 (Chelsea Market) | ~$4.25–$10; grilled nopal (cactus) tacos, quesadillas, nopal plates | Mon–Sun: 11 AM–10 PM (Breakfast Mon–Fri: 8–11 AM) |\n| Kimbap Lab | Lower Level, 75 9th Ave, New York, NY 10011 (Chelsea Market) | ~$9–$15+ in-store; yubu tofu & mushroom avocado kimbap rolls or rice bowls (100% gluten-free) | Wed–Sun: 11 AM–7 PM |\n\n#### Top Picks & Why They Work\n\n##### Best Value & Late-Night / Any-Hour Indian\n\n- Desi Flavors Deli (165 9th Ave) Budget-friendly portions: Half combos run around $7 and full combos around $12, with individual veggie dishes listed around $6.99–$7.99. Plenty of meat-free choices: Offers rotating vegetarian curries and staples like curried chickpeas (choley), aloo gobhi, palak paneer, daal, and samosas. Open around the clock: Handy if you're eating late or off-hours.\n\n##### Best Quick Street Tacos (Chelsea Market / Meatpacking Edge)\n\n- LOS TACOS No.1 (75 9th Ave) Low per-item prices: Tacos typically run around $4.25–$5.95, quesadillas/mulas around $5.25–$8, and a nopal plate around $10. Vegetarian staples: Grilled nopal (cactus) on freshly pressed corn tortillas or in a quesadilla, plus chips with guacamole or salsa. Fast & casual: Stand-up counter inside Chelsea Market (expect lines at peak meal times and no dedicated sit-down tables).\n\n##### Best Gluten-Free & Veggie Rolls/Bowls (Chelsea Market Lower Level)\n\n- Kimbap Lab (Lower Level, 75 9th Ave, inside Pearl River Mart Foods) Hearty, customizable veggie options: Known for mushroom avocado and yubu (tofu skin) kimbap rolls and bibimbap rice bowls, with the menu noted as gluten-free. Tucked-away spot: Located downstairs in Chelsea Market, making it a solid alternative when the main concourse feels packed.\n\nIf you share what time of day you're going, whether you want sit-down seating or grab-and-go, and any stricter dietary needs (like vegan or gluten-free), I can narrow these down to the best fit for your outing.\n\nTo get more features, update your settings\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://www.lostacos1.com/location/los-tacos-chelsea-market/",
+        "title": "LOS TACOS No.1"
+      },
+      {
+        "url": "http://www.kimbaplab.com/",
+        "title": "Kimbap Lab"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-12T05:39:43.746Z"
+  }
+}

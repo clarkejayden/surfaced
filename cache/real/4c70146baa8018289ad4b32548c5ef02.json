@@ -1,0 +1,62 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "quick lunch spots in the Meatpacking District with vegetarian options",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+      "latitude": 40.7406,
+      "longitude": -74.008,
+      "radius": 1000
+    },
+    "run": 0
+  },
+  "saved_at": "2026-12-12T05:39:28.157Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "quick lunch spots in the Meatpacking District with vegetarian options",
+    "run": 0,
+    "text": "Here are a few quick, veggie-friendly lunch spots in and right around the Meatpacking District:\n\nCounter-serve spot with grab-and-go and customizable bowls, wraps, and salads like the Quinoa Veggie Power Bowl ($16.95) and Roasted Veggies & Tzatziki Bowl ($18.95). Open Mon–Fri 9 AM–9:45 PM, Sat–Sun 10 AM–9:45 PM. Check out the Locanut website for full menu details.\n\nCasual neighborhood favorite right by the district with a big lineup of vegetable sides, bowls, and salads, plus a Lunch Market Plate. Open Mon–Fri 11:30 AM–10 PM, Sat–Sun 10 AM–4 PM and 5–10 PM. See hours and details on the Westville Chelsea page.\n\nA short walk into the West Village with a dedicated gluten-free kitchen and plenty of vegetarian pizzas, pastas, and small plates. Open daily 10 AM–10:30 PM. Browse the menu on the Wild website.\n\nTo help narrow down the best fit, tell me:\n\n- Dine-in or grab-and-go preference\n- Dietary extras (vegan, gluten-free, nut-free, etc.)\n- Budget target\n\nTo get more features, update your settings\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://www.google.com/maps/dir//361+W+17th+St,+New+York,+NY+10011/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c2597b417d095d:0xf715c6a6e4f1d746?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.locanut.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//88+7th+Ave,+New+York,+NY+10011/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259bc1a6a517d:0x1b6d707be8b9f6aa?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://westvillenyc.com/locations/westville-chelsea/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//535+Hudson+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25994b4f25379:0xfc3ba7dd257e3760?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.wildrestaurantnyc.com/",
+        "title": "Website"
+      }
+    ],
+    "places": [
+      {
+        "name": "Locanut",
+        "address": "361 W 17th St"
+      },
+      {
+        "name": "Westville Chelsea",
+        "address": "88 7th Ave"
+      },
+      {
+        "name": "Wild",
+        "address": "535 Hudson St"
+      }
+    ],
+    "fetched_at": "2026-12-12T05:39:21.686Z"
+  }
+}

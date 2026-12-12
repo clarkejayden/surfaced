@@ -1,0 +1,74 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "cheap eats in the Meatpacking District",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+      "latitude": 40.7406,
+      "longitude": -74.008,
+      "radius": 1000
+    },
+    "run": 1
+  },
+  "saved_at": "2026-12-12T05:39:47.518Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "cheap eats in the Meatpacking District",
+    "run": 1,
+    "text": "You can find budget-friendly eats around the Meatpacking District and Chelsea Market without blowing your budget on a sit-down dinner.\n\nLOS TACOS No.1 (inside Chelsea Market at 75 9th Ave): Street-style tacos, mulas, and quesadillas usually run around $4.50 to $8.00. Expect a line at peak hours, though it moves fast and there’s mostly standing room.\n\n8-Bit Bites Chelsea (197 7th Ave): Casual spot with smashburgers, chicken sandwiches, snack wraps, and retro video games. Many menu items sit right around $7 to $12.\n\nKimbap Lab (lower level of Chelsea Market inside Pearl River Mart Foods, 75 9th Ave): Dedicated gluten-free Korean kimbap rolls, triangle kimbap, and rice bowls. Triangle kimbap sets are around $12.30, and bowls run closer to $20.\n\nLa sandwicherie chelsea (239 W 15th St): French baguette sandwiches and crepes just north of the district. Classic sandwiches start around $12–$16, and crepes are around $6–$7.\n\nIf you tell me your target budget per person, time of day you're eating, and any dietary preferences, I can narrow this down to the best options for your plans.\n\nTo get more features, update your settings\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://www.google.com/maps/dir//75+9th+Ave,+New+York,+NY+10011/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25b5ac3fc353f:0xfe04b102174ebfc0?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.lostacos1.com/location/los-tacos-chelsea-market/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//197+7th+Ave,+New+York,+NY+10012/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c2591c6b91fd17:0xf7c21dd6301ab61a?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.8bitbites.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//Lower+Level,+75+9th+Ave,+New+York,+NY+10011/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c2590e7f4a26eb:0x59185b060fff8e39?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://www.kimbaplab.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//239+W+15th+St,+New+York,+NY+10011/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259f2e5a9ae49:0x32ba076e8331b6c6?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.lasandwicherienyc.com/",
+        "title": "Website"
+      }
+    ],
+    "places": [
+      {
+        "name": "LOS TACOS No.1",
+        "address": "75 9th Ave"
+      },
+      {
+        "name": "8-Bit Bites Chelsea",
+        "address": "197 7th Ave"
+      },
+      {
+        "name": "Kimbap Lab",
+        "address": "Lower Level, 75 9th Ave"
+      },
+      {
+        "name": "La sandwicherie chelsea",
+        "address": "239 W 15th St"
+      }
+    ],
+    "fetched_at": "2026-12-12T05:39:42.513Z"
+  }
+}

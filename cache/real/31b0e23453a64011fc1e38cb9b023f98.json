@@ -1,0 +1,62 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "I need a restaurant for a group dinner of about 8 people in the Meatpacking District with good vegetarian options. What are my best options?",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+      "latitude": 40.7406,
+      "longitude": -74.008,
+      "radius": 1000
+    },
+    "run": 1
+  },
+  "saved_at": "2026-12-12T05:40:06.955Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "I need a restaurant for a group dinner of about 8 people in the Meatpacking District with good vegetarian options. What are my best options?",
+    "run": 1,
+    "text": "For a group of 8 people with strong vegetarian options in or right next to the Meatpacking District, Serafina Meatpacking is directly in the neighborhood, while Wild and White Maize + sit just outside its borders.\n\n#### Comparison of Top Picks\n\n| Restaurant | Neighborhood | Typical Price / Person | Est. Total for 8 (Food & Drinks) | Vegetarian Highlights | Group Booking Notes |\n| --- | --- | --- | --- | --- | --- |\n| Serafina Meatpacking | Meatpacking District | $30–$90 | ~$240–$720+ | Eggplant Parmigiana, Spaghetti Squash, Ravioli Porcini, Pizza All Vodka | Multi-floor townhouse with group/private dining options; reservations recommended. |\n| Wild | West Village / Greenwich Village | $20–$70 | ~$160–$560+ | Poached Truffle White Pizza, Butternut Squash Ravioli, GF Mozzarella Sticks | Accommodates groups of 8 and offers private event rooms; book early. |\n| White Maize + | Chelsea (near Meatpacking) | $20–$70 | ~$160–$560+ | Pabellón Vegetariano Arepa, Parrilla Vegetariana Arepa, Tequeños, Tostones | Parties of 8+ require booking via email; 20% automatic gratuity for 5+ guests. |\n\n#### Detailed Breakdown\n\n##### 1. Right in the Meatpacking District\n\nSerafina Meatpacking (7 9th Ave, New York, NY 10014)\n\n- Why it works for 8: Set across four floors in an exposed-brick townhouse right in the heart of the Meatpacking District, it handles larger parties well and offers a dedicated vegetarian/vegan section alongside classic Italian pastas and pizzas.\n- Vegetarian & group perks: Features dishes like Eggplant Parmigiana ($27), Spaghetti Squash ($27), Ravioli Porcini ($27), and Pizza All Vodka, plus meat/seafood options so omnivores in your group have plenty to choose from.\n\n##### 2. Just Across the Border (West Village & Chelsea)\n\nWild (535 Hudson St, New York, NY 10014)\n\n- Why it works for 8: Reviewers specifically note dining with parties of 8 with mixed dietary needs (vegetarian, vegan, gluten-free, nut-free) without hassle. The kitchen is 100% gluten-free with abundant plant-based and vegetarian comfort food.\n- Vegetarian & group perks: Standouts include Butternut Squash Ravioli ($26), Wild Mushroom Garganelli ($28), Poached Truffle White Pizza, and GF Mozzarella Sticks. Offers both main dining room tables and private event spaces.\n\nWhite Maize + (228 W 18th St, New York, NY 10011)\n\n- Why it works for 8: A lively, design-forward Venezuelan spot just north of the Meatpacking District with strong vegetarian and gluten-free offerings.\n- Vegetarian & group perks: Great shareable starters and mains like Tequeños, Tostones Vegetarianos ($12), Pabellón Vegetariano Arepa ($15), and Parrilla Vegetariana Arepa ($16). Because the dining room is compact, email ahead for a party of 8 and factor in a 20% automatic gratuity for groups of 5 or more.\n\nTo help narrow this down or check availability, let me know:\n\n- Preferred day of the week and dinner time\n- Whether anyone in the group needs vegan or gluten-free dishes\n- Desired vibe and budget (casual vs. lively/upscale)\n\nTo get more features, update your settings\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://www.google.com/maps/dir//7+9th+Ave,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259c0099e6e47:0xf411458d82f39bb5?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.serafinarestaurant.com/meatpacking",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//535+Hudson+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25994b4f25379:0xfc3ba7dd257e3760?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.wildrestaurantnyc.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//228+W+18th+St,+New+York,+NY+10011/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25916f66ff543:0x7b493f73a53bde4d?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.whitemaizechelsea.com/",
+        "title": "Website"
+      }
+    ],
+    "places": [
+      {
+        "name": "Serafina Meatpacking",
+        "address": "7 9th Ave"
+      },
+      {
+        "name": "Wild",
+        "address": "535 Hudson St"
+      },
+      {
+        "name": "White Maize +",
+        "address": "228 W 18th St"
+      }
+    ],
+    "fetched_at": "2026-12-12T05:39:57.703Z"
+  }
+}

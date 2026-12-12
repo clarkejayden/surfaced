@@ -1,0 +1,70 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "cheap eats in the Meatpacking District",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+      "latitude": 40.7406,
+      "longitude": -74.008,
+      "radius": 1000
+    },
+    "run": 2
+  },
+  "saved_at": "2026-12-12T05:40:30.819Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "cheap eats in the Meatpacking District",
+    "run": 2,
+    "text": "You can get solid, budget-friendly food around the Meatpacking District (and right next door in Chelsea Market) mostly around $5 to $15 per item .\n\nAuthentic Tijuana-style tacos and quesadillas. Tacos run roughly $4.25–$5.95 each and quesadillas or mulas sit around $5.25–$8.00. Expect a line, though it moves fast, and seating is mostly standing-room counters. Check the LOS TACOS No.1 Chelsea Market page for hours and menu details.\n\nCounter-service Japanese-Mexican mash-ups with tacos, burritos, and bowls typically in the $10–$20 range, including salad bowls around $11.02. See more on the Takumi Taco website.\n\nTiny takeout counter just north of the district serving sushi burritos, noodle soups, and dumplings. Sushi wraps (\"Yummy Sticks\") run about $8.50–$13.50, and shumai is around $6 (open weekdays for lunch, 11 AM–4 PM).\n\nFrench baguette sandwiches and crepes a short walk away. Sweet crepes start around $6–$7 and baguettes run roughly $12–$20—portions can be large enough to split. Browse the menu at La Sandwicherie NYC.\n\nIf you share your target budget per person, mealtime (lunch, dinner, late night), and any dietary preferences, I can help narrow down the best options.\n\nTo get more features, update your settings\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://www.google.com/maps/dir//75+9th+Ave,+New+York,+NY+10011/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25b5ac3fc353f:0xfe04b102174ebfc0?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.lostacos1.com/location/los-tacos-chelsea-market/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//75+9th+Ave,+New+York,+NY+10011/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259bf5cc935ab:0x14374b11034f050?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://takumitaco.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//267+W+17th+St,+New+York,+NY+10011/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259bea0104027:0xc0f2957358dfd6f?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//239+W+15th+St,+New+York,+NY+10011/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259f2e5a9ae49:0x32ba076e8331b6c6?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.lasandwicherienyc.com/",
+        "title": "Website"
+      }
+    ],
+    "places": [
+      {
+        "name": "LOS TACOS No.1",
+        "address": "75 9th Ave"
+      },
+      {
+        "name": "Takumi Taco",
+        "address": "75 9th Ave"
+      },
+      {
+        "name": "Yummy Stick",
+        "address": "267 W 17th St"
+      },
+      {
+        "name": "La Sandwicherie Chelsea",
+        "address": "239 W 15th St"
+      }
+    ],
+    "fetched_at": "2026-12-12T05:40:24.951Z"
+  }
+}

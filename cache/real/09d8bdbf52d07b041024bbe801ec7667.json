@@ -1,0 +1,74 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "date night restaurants in the Meatpacking District",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+      "latitude": 40.7406,
+      "longitude": -74.008,
+      "radius": 1000
+    },
+    "run": 1
+  },
+  "saved_at": "2026-12-12T05:39:39.683Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "date night restaurants in the Meatpacking District",
+    "run": 1,
+    "text": "Great date night spots in and right around the Meatpacking District include Sirrah for a moody French steakhouse supper-club vibe, Felice on Hudson for a cozy candlelit Italian dinner, RH Rooftop Restaurant at RH New York for chandelier-lit glass-atrium romance, and Mēdüzā Mediterrania New York for a lively Mediterranean night out .\n\nA stylish, dimly lit modern French steakhouse with velvet accents, chandeliers, and a supper-club feel. Known for dry-aged steaks, unlimited beef-tallow fries, martinis, and a four-course dinner prix fixe. Check out Sirrah for reservations and menus.\n\nAn intimate Tuscan-style spot right on the Meatpacking/West Village border with exposed brick, green velvet banquettes, and candlelit tables. Great for handmade pasta, Italian wines, and classic comfort dishes like carbonara and tiramisu. View details on Felice on Hudson.\n\nPerched atop a design gallery inside a glass-enclosed atrium with olive trees, fountains, and crystal chandeliers. Ideal if you want a glamorous setting with American classics like broiled salmon, lobster rolls, and truffle fries. Book through RH Rooftop Restaurant.\n\nA lively pan-Mediterranean restaurant with a skylight atrium, lush greenery, cocktails, and live music or DJ energy later in the evening. Good if you want a higher-energy date night rather than a quiet corner table. See more at Mēdüzā Mediterrania New York.\n\nIf you share a bit more about what you're looking for, I can narrow this down or check options:\n\n- Vibe preference (quiet and candlelit vs. buzzy and energetic)\n- Budget or cuisine cravings\n- Target date or time to see what fits your schedule\n\nTo get more features, update your settings\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://www.google.com/maps/dir//1+Little+W+12th+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259e78625555d:0xc21dc75b1665c154?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://sirrahny.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//615+Hudson+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25932896b79cb:0x18de14309e1cd173?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.felicerestaurants.com/felice-hudson/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//9+9th+Ave,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259f337272b95:0x813d03ddbc95800f?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://www.rh.com/newyork/restaurant",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//657+Hudson+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259220ba10179:0xaa90d62ae42cb2a6?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://restaurants.meduza33.com/en/meduza-mediterranean-cuisine/657-hudson-st-new-york/",
+        "title": "Website"
+      }
+    ],
+    "places": [
+      {
+        "name": "Sirrah",
+        "address": "1 Little W 12th St"
+      },
+      {
+        "name": "Felice on Hudson",
+        "address": "615 Hudson St"
+      },
+      {
+        "name": "RH Rooftop Restaurant at RH New York",
+        "address": "9 9th Ave"
+      },
+      {
+        "name": "Mēdüzā Mediterrania New York",
+        "address": "657 Hudson St"
+      }
+    ],
+    "fetched_at": "2026-12-12T05:39:32.990Z"
+  }
+}

@@ -1,0 +1,90 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "I'm looking for a good date night restaurant in the Meatpacking District. Where would you suggest?",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+      "latitude": 40.7406,
+      "longitude": -74.008,
+      "radius": 1000
+    },
+    "run": 2
+  },
+  "saved_at": "2026-12-12T05:40:28.950Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "I'm looking for a good date night restaurant in the Meatpacking District. Where would you suggest?",
+    "run": 2,
+    "text": "For a date night in or right on the edge of the Meatpacking District, Pastis is a classic, lively bistro choice, while Estelle's gives you a newer, buzzy neighborhood spot right on Gansevoort Plaza .\n\nClassic French bistro energy with warm lighting, bustling tables, and easy sophistication. Great if you want a quintessential Meatpacking dinner where the room feels alive. Check the Pastis website or reserve on Google Maps.\n\nContemporary American and French-inspired comfort food on Gansevoort Plaza with craft cocktails and dishes like duck fat tots with caviar and hanger steak frites. A fun pick if you want something fresh and lively. Details and bookings are on the Estelle's website.\n\nLow-lit, moody Spanish Mediterranean dining just north in Chelsea/Meatpacking territory, complete with a fireplace and garden room. Ideal if you want something sexier and more intimate for sharing tapas and paella. Look at menus and hours on the Salinas Restaurant website.\n\nDimly lit, glam lounge-style dining right nearby with booths, table lamps, martinis, and shareable plates like caviar spaghetti. Good when you want dinner and late-night drinks in one spot. More info is on the Chelsea Living Room website.\n\nCozy, candlelit Tuscan wine bar and pasta spot just south on the Meatpacking/West Village border. Strong choice if you prefer a quieter, more relaxed romantic vibe over Meatpacking's party energy. Book or check hours on the Felice on Hudson website.\n\nIf you share a bit more about what you're looking for, I can narrow this down to the best fit:\n\n- Vibe (lively and buzzy vs. quiet and intimate)\n- Cuisine or drink focus (wine bar, craft cocktails, classic bistro, etc.)\n- Budget or night of the week\n\nTo get more features, update your settings\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://www.google.com/maps/dir//52+Gansevoort+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259bff5c54ff1:0x283591a50cf2a14d?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://pastisnyc.com/?utm_source=GoogleBusinessProfile&utm_medium=Website&utm_campaign=MapLabs",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//18+9th+Ave,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259c3717e62ab:0x4db6f5084aedd923?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://estellesnyc.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//136+9th+Ave,+New+York,+NY+10011/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259b92fa3c71d:0xb8dbc9965cf2d536?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://www.salinasnyc.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//243+W+14th+St,+New+York,+NY+10011/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25900ef3d490f:0x3f64ec858a3d8440?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.chelsealivingroomnyc.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//615+Hudson+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25932896b79cb:0x18de14309e1cd173?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.felicerestaurants.com/felice-hudson/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps",
+        "title": "Google Maps"
+      }
+    ],
+    "places": [
+      {
+        "name": "Pastis",
+        "address": "52 Gansevoort St"
+      },
+      {
+        "name": "Estelle's",
+        "address": "18 9th Ave"
+      },
+      {
+        "name": "Salinas Restaurant",
+        "address": "136 9th Ave"
+      },
+      {
+        "name": "Chelsea Living Room",
+        "address": "243 W 14th St"
+      },
+      {
+        "name": "Felice on Hudson",
+        "address": "615 Hudson St"
+      }
+    ],
+    "fetched_at": "2026-12-12T05:40:21.648Z"
+  }
+}

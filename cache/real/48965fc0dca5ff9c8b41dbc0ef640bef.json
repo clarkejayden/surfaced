@@ -1,0 +1,62 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "cheap eats in the Meatpacking District",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+      "latitude": 40.7406,
+      "longitude": -74.008,
+      "radius": 1000
+    },
+    "run": 0
+  },
+  "saved_at": "2026-12-12T05:39:11.216Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "cheap eats in the Meatpacking District",
+    "run": 0,
+    "text": "The Meatpacking District and adjacent Chelsea Market have a few great spots where you can eat well for around $10 to $20 , including Los Mariscos, Very Fresh Noodles, and Feast on Us.\n\nLos Mariscos (409 W 15th St) – Casual counter spot serving Mexican seafood with tacos around $5–$6 and ceviches around $6–$8, accessible from Chelsea Market or the street.\n\nVery Fresh Noodles (409 W 15th St) – Busy Chelsea Market stand slinging hand-pulled biangbiang noodle soups and dry bowls (like dan dan and cumin lamb) mostly around $17, plus vegan options.\n\nFeast on Us (645 Hudson St # A) – Weekday lunch spot (Mon–Fri, 11:30 AM–3 PM) with rotating wraps, sandwiches, and entrees around $15.\n\nIf you tell me your preferred mealtime (lunch, dinner, late night) and dietary preferences (like vegetarian, spicy, or seafood), I can narrow down the best options and timing.\n\nTo get more features, update your settings\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://www.google.com/maps/dir//409+W+15th+St,+New+York,+NY+10011/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259bf68f0e5f9:0xfe6d36e788729964?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.losmariscos1.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//409+W+15th+St,+New+York,+NY+10011/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259bf609ef01d:0xf9b2b09c373f9058?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://www.veryfreshnoodles.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//645+Hudson+St+%23+A,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259bfe5804bbf:0xc48e3f95f37a1e1a?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.feastonus.com/",
+        "title": "Website"
+      }
+    ],
+    "places": [
+      {
+        "name": "Los Mariscos",
+        "address": "409 W 15th St"
+      },
+      {
+        "name": "Very Fresh Noodles",
+        "address": "409 W 15th St"
+      },
+      {
+        "name": "Feast on Us",
+        "address": "645 Hudson St # A"
+      }
+    ],
+    "fetched_at": "2026-12-12T05:39:05.307Z"
+  }
+}

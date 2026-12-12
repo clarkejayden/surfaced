@@ -1,0 +1,62 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "cheap eats in the Meatpacking District quiet enough to talk",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+      "latitude": 40.7406,
+      "longitude": -74.008,
+      "radius": 1000
+    },
+    "run": 1
+  },
+  "saved_at": "2026-12-12T05:39:52.073Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "cheap eats in the Meatpacking District quiet enough to talk",
+    "run": 1,
+    "text": " Simó Pizza on Gansevoort Street and Feast on Us on Hudson Street are strong bets for affordable, low-key meals near the Meatpacking District where you can actually hear each other talk.\n\nSimó Pizza (90-92 Gansevoort St) — Fast-casual Neapolitan pies and salads with marble-top tables and patio seating right across from the Whitney. Pizzas and chopped salads run around $17–$20, and reviewers note it stays relaxed and easy to chat on quieter evenings. Open daily 11 AM–10 PM.\n\nFeast on Us (645 Hudson St #A) — A straightforward, budget-friendly lunch counter just on the edge of the Meatpacking District/West Village. Rotating sandwiches, wraps, and entrees generally land around $12–$16. Open Monday–Friday, 11:30 AM–3 PM.\n\nTavern On Jane (31 8th Ave, right next door in the West Village) — A classic, unpretentious neighborhood pub with back rooms that work well for informal conversation. Mains, burgers, and pastas are pricier than counter spots (typically $20–$30 overall, with sides like fries around $9), and music volume can vary by night, so ask for a quieter table away from the bar.\n\nSince the Meatpacking District gets loud and crowded on weekend nights—and late-night options past midnight tend to be bars rather than quiet dining rooms—aiming for an earlier dinner, a weekday lunch, or stepping a block or two into the West Village helps keep the noise down.\n\nTo help narrow this down, let me know:\n\n- Time of day (weekday lunch, early dinner, or weekend)\n- Group size and food preferences (vegetarian, quick bite, sit-down)\n\nSharing those will let me filter for spots that fit your schedule and conversation needs.\n\nTo get more features, update your settings\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://www.google.com/maps/dir//90-92+Gansevoort+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25905b0f252f9:0x194beeb43d09013?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://simopizza.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//645+Hudson+St+%23+A,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259bfe5804bbf:0xc48e3f95f37a1e1a?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.feastonus.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//31+8th+Ave,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259957d5092bd:0x6e0cd41bbb63ea30?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://tavernonjane.com/",
+        "title": "Website"
+      }
+    ],
+    "places": [
+      {
+        "name": "Simó Pizza",
+        "address": "90-92 Gansevoort St"
+      },
+      {
+        "name": "Feast on Us",
+        "address": "645 Hudson St # A"
+      },
+      {
+        "name": "Tavern On Jane",
+        "address": "31 8th Ave"
+      }
+    ],
+    "fetched_at": "2026-12-12T05:39:47.006Z"
+  }
+}

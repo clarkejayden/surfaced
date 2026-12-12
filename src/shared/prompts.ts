@@ -1,11 +1,9 @@
-import { readFile } from "node:fs/promises";
+import grid from "../../prompts/prompts.json" with { type: "json" };
 import type { Prompt } from "./types.js";
 
-const PROMPTS_PATH = new URL("../../prompts/prompts.json", import.meta.url);
-
+/** Imported, not read from disk, so it survives bundling (Netlify Server's code is read-only and bundled). */
 export async function loadPrompts(): Promise<Prompt[]> {
-  const data = JSON.parse(await readFile(PROMPTS_PATH, "utf8")) as { prompts: Prompt[] };
-  return data.prompts;
+  return (grid as unknown as { prompts: Prompt[] }).prompts;
 }
 
 export const byFastMode = (p: Prompt) => p.fast_mode;

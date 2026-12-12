@@ -1,0 +1,82 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "quick lunch spots in the Meatpacking District that take reservations",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+      "latitude": 40.7406,
+      "longitude": -74.008,
+      "radius": 1000
+    },
+    "run": 0
+  },
+  "saved_at": "2026-12-12T05:38:40.260Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "quick lunch spots in the Meatpacking District that take reservations",
+    "run": 0,
+    "text": "In the Meatpacking District (and right on its border), most true fast-casual/counter spots are walk-in only, while sit-down places with brisk service take reservations:\n\nSerafina Meatpacking (7 9th Ave) — Known for fast service during lunch alongside thin-crust pizzas, pastas, and burgers. Accepts reservations.\n\nThe Standard Grill (848 Washington St) — American bistro under the High Line with a sunlit front café and quick-hitting menu items like burgers, salads, and raw bar plates. Takes reservations (often via Resy/OpenTable).\n\nSAPPEISAN (240 W 14th St, just north of the district) — Lively Thai Isan spot serving skewers, fried rice, and noodles with generally calmer lunch service (12:00 PM–3:30 PM) and easy day-of reservations.\n\nQuick walk-in alternatives nearby (if you don't end up needing a table):\n\nFast, gluten-free Korean kimbap rolls and rice bowls.\n\nQuick sushi burritos, dumplings, and noodle soups.\n\nTo get more features, update your settings\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://www.google.com/maps/dir//7+9th+Ave,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259c0099e6e47:0xf411458d82f39bb5?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.serafinarestaurant.com/meatpacking",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//The+Standard,+High+Line,+848+Washington+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259c06677ef37:0x5707f22fe7137aa2?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.thestandardgrill.com/?utm_source=google&utm_campaign=google_my_business&utm_medium=organic",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//240+W+14th+St,+New+York,+NY+10011/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c2597db0087787:0xe5ceecfa9801c9a6?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://sappeisan.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//Lower+Level,+75+9th+Ave,+New+York,+NY+10011/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c2590e7f4a26eb:0x59185b060fff8e39?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://www.kimbaplab.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//267+W+17th+St,+New+York,+NY+10011/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259bea0104027:0xc0f2957358dfd6f?entry=s",
+        "title": "Directions"
+      }
+    ],
+    "places": [
+      {
+        "name": "Serafina Meatpacking",
+        "address": "7 9th Ave"
+      },
+      {
+        "name": "The Standard Grill",
+        "address": "The Standard, High Line, 848 Washington St"
+      },
+      {
+        "name": "SAPPEISAN",
+        "address": "240 W 14th St"
+      },
+      {
+        "name": "Kimbap Lab",
+        "address": "Lower Level, 75 9th Ave"
+      },
+      {
+        "name": "Yummy Stick",
+        "address": "267 W 17th St"
+      }
+    ],
+    "fetched_at": "2026-12-12T05:38:32.276Z"
+  }
+}

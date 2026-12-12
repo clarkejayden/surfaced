@@ -1,0 +1,66 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "I'm a student on a budget and want somewhere cheap to eat in the Meatpacking District that's open late. Any recommendations?",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+      "latitude": 40.7406,
+      "longitude": -74.008,
+      "radius": 1000
+    },
+    "run": 0
+  },
+  "saved_at": "2026-12-12T05:39:17.748Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "I'm a student on a budget and want somewhere cheap to eat in the Meatpacking District that's open late. Any recommendations?",
+    "run": 0,
+    "text": "The Meatpacking District in Manhattan skews pricey and nightlife-heavy late at night, so your best budget options are right on the border in the West Village. Check Tripadvisor's Meatpacking District Late Night listings for general late-night hours around the neighborhood, and head just south for cheaper late bites:\n\nA no-frills cash-friendly dive known for affordable burgers and casual late-night vibes near the Meatpacking edge; browse Yelp's West Village Cheap Eats guide to see how locals rate its value.\n\nA budget Mexican truck/cart option nearby with tacos, burritos, and affordable late-night plates like $8 nachos; check Yelp's West Village Cheap Eats search for reviewer notes.\n\nFusion Indian-style tacos and late-night bites that stay open later than many sit-down spots in the area; check Yelp's West Village Cheap Eats guide for community feedback.\n\nIf you share your target price per meal, dietary preferences, and how late you're staying out, I can narrow this down to spots that match your exact budget and schedule.\n\nTo get more features, update your settings\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://www.tripadvisor.com/Restaurants-g60763-zfn7212958-zfp8-New_York_City_New_York.html",
+        "title": "Late Night Restaurants in Meatpacking District - Tripadvisor"
+      },
+      {
+        "url": "https://m.yelp.com/search?find_desc=Cheap+Eats+West+Village&find_loc=New+York%2C+NY",
+        "title": "TOP 10 BEST Cheap Eats West Village in New York, NY"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//331+W+4th+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259240a47f6d3:0xce4ee8d8fe562753?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://www.cornerbistrony.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//72+Grove+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c2597f025627bd:0x8e2aa86aeca49490?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//73+7th+Ave+S,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259939e98e71b:0x4d4ea6942d64831e?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://www.tacomahalnyc.com/menu",
+        "title": "Website"
+      }
+    ],
+    "places": [
+      {
+        "name": "Corner Bistro",
+        "address": "331 W 4th St"
+      },
+      {
+        "name": "El Jalapeno Taqueria",
+        "address": "72 Grove St"
+      },
+      {
+        "name": "Taco Mahal",
+        "address": "73 7th Ave S"
+      }
+    ],
+    "fetched_at": "2026-12-12T05:39:11.616Z"
+  }
+}

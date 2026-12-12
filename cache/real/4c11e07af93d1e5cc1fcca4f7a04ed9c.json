@@ -1,0 +1,78 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "I need a restaurant for a group dinner of about 8 people in the Meatpacking District. What are my best options?",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+      "latitude": 40.7406,
+      "longitude": -74.008,
+      "radius": 1000
+    },
+    "run": 0
+  },
+  "saved_at": "2026-12-12T05:39:38.438Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "I need a restaurant for a group dinner of about 8 people in the Meatpacking District. What are my best options?",
+    "run": 0,
+    "text": "For a group dinner of about 8 people in or right around New York City's Meatpacking District, Sirrah and Buddakan are strong picks for lively group energy and shareable formats, with L'Artusi and Salinas Restaurant just bordering the neighborhood.\n\nStylish French steakhouse in the Meatpacking District with four-course prix-fixe menus ($75–$78 per person) and unlimited fries. Reviewers praise the attentive service for larger groups without feeling rushed, though music and ambient noise can get lively. Book via Sirrah.\n\nHigh-energy Asian fusion spot known for family-style plates and dramatic dining rooms that work well for bigger tables. Browse group options on OpenTable's Meatpacking District Group Dining Guide.\n\nJust south of the Meatpacking District, offering handmade pastas, small plates, and a large wine list. It has private/semi-private spaces (including a private wine room for up to 14 guests), and parties of 6 to 8 are advised to call ahead. Check details on L'Artusi.\n\nJust north of the district, serving Spanish coastal dishes and tapas in a stylish space with a glass-roofed garden. Groups of 5 or more submit a group inquiry through their website, and dining time limits can apply. Visit Salinas Restaurant.\n\nTo narrow this down to the best fit, share your:\n\n- Budget per person\n- Vibe (lively night out, quieter conversation, or formal)\n- Dietary needs (vegetarian, seafood-heavy, or no restrictions)\n\nTo get more features, update your settings\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://www.opentable.com/features/best-restaurants-for-groups-meatpacking-district-ny",
+        "title": "56 Best Restaurants for Groups in Meatpacking District | OpenTable"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//1+Little+W+12th+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259e78625555d:0xc21dc75b1665c154?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://sirrahny.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//75+9th+Ave,+New+York,+NY+10011/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259bf3e57060b:0x4f1608274f5e6fe6?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.buddakannyc.com/?utm_source=GoogleBusinessProfile&utm_medium=Website&utm_campaign=MapLabs",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//228+W+10th+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25994a2220ac7:0xb5043ebd59fcdcb6?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://lartusi.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//136+9th+Ave,+New+York,+NY+10011/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259b92fa3c71d:0xb8dbc9965cf2d536?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://www.salinasnyc.com/",
+        "title": "Website"
+      }
+    ],
+    "places": [
+      {
+        "name": "Sirrah",
+        "address": "1 Little W 12th St"
+      },
+      {
+        "name": "Buddakan",
+        "address": "75 9th Ave"
+      },
+      {
+        "name": "L'Artusi",
+        "address": "228 W 10th St"
+      },
+      {
+        "name": "Salinas Restaurant",
+        "address": "136 9th Ave"
+      }
+    ],
+    "fetched_at": "2026-12-12T05:39:15.521Z"
+  }
+}

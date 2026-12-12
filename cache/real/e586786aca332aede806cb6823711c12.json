@@ -1,0 +1,54 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "I'm a student on a budget and want somewhere cheap to eat in the Meatpacking District that's open late. Any recommendations?",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+      "latitude": 40.7406,
+      "longitude": -74.008,
+      "radius": 1000
+    },
+    "run": 2
+  },
+  "saved_at": "2026-12-12T05:40:38.837Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "I'm a student on a budget and want somewhere cheap to eat in the Meatpacking District that's open late. Any recommendations?",
+    "run": 2,
+    "text": "The Meatpacking District leans upscale and pricey, especially late at night. Your best bet for true budget food is walking a few blocks north into West Chelsea or grabbing quick street food/pizza slices nearby rather than sitting down at Meatpacking lounges.\n\nLocated just north in Chelsea (156 10th Ave), it stays open until 11:00 PM on Saturdays and runs on the more reasonable end for the area ($20–$30 range), with casual items like a falafel sandwich or spinach pizza. Check Cookshop for current hours and menu details.\n\nFarther uptown on W 34th St (402 W 34th St), it's a solid budget diner fallback ($10–$30 range) with sandwiches around $9–$17 and burgers, though listed hours run to 11:30 PM. Check Skylight Diner before heading over to confirm late-night hours.\n\nPizza & bodega runs\n\nIf it's well past midnight and you just want cheap calories without paying club or hotel prices, look for an open slice shop or bodega along 8th or 9th Avenue between the Meatpacking District and Chelsea.\n\nTo point you to spots that actually fit what you're craving right now, let me know:\n\n- Your target budget per meal\n- How far you're willing to walk outside the Meatpacking District\n- Any dietary preferences or must-haves\n\nTo get more features, update your settings\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://www.tripadvisor.com/Restaurants-g60763-zfn7212958-zfp8-New_York_City_New_York.html",
+        "title": "Late Night Restaurants in Meatpacking District - Tripadvisor"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//156+10th+Ave,+New+York,+NY+10011/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259943dc1ef67:0xa4ce9e8072dd9f06?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.cookshopny.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//402+W+34th+St.,+New+York,+NY+10001/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259b24712fc05:0x4d5c2bb2995e5f66?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://www.skylightdinernyc.com/",
+        "title": "Website"
+      }
+    ],
+    "places": [
+      {
+        "name": "Cookshop",
+        "address": "156 10th Ave"
+      },
+      {
+        "name": "Skylight Diner",
+        "address": "402 W 34th St."
+      }
+    ],
+    "fetched_at": "2026-12-12T05:40:29.305Z"
+  }
+}

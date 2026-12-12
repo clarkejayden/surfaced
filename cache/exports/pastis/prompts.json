@@ -1,0 +1,452 @@
+[
+  {
+    "id": "meatpacking.date_night.none.short",
+    "text": "date night restaurants in the Meatpacking District",
+    "intent": "date_night",
+    "qualifier": "none",
+    "phrasing": "short",
+    "split": "holdout",
+    "fast_mode": true
+  },
+  {
+    "id": "meatpacking.date_night.open_late.short",
+    "text": "date night restaurants in the Meatpacking District open late",
+    "intent": "date_night",
+    "qualifier": "open_late",
+    "phrasing": "short",
+    "split": "holdout",
+    "fast_mode": false
+  },
+  {
+    "id": "meatpacking.date_night.vegetarian.short",
+    "text": "date night restaurants in the Meatpacking District with vegetarian options",
+    "intent": "date_night",
+    "qualifier": "vegetarian",
+    "phrasing": "short",
+    "split": "tuning",
+    "fast_mode": false
+  },
+  {
+    "id": "meatpacking.date_night.reservations.short",
+    "text": "date night restaurants in the Meatpacking District that take reservations",
+    "intent": "date_night",
+    "qualifier": "reservations",
+    "phrasing": "short",
+    "split": "tuning",
+    "fast_mode": false
+  },
+  {
+    "id": "meatpacking.date_night.quiet.short",
+    "text": "date night restaurants in the Meatpacking District quiet enough to talk",
+    "intent": "date_night",
+    "qualifier": "quiet",
+    "phrasing": "short",
+    "split": "tuning",
+    "fast_mode": false
+  },
+  {
+    "id": "meatpacking.date_night.none.conversational",
+    "text": "I'm looking for a good date night restaurant in the Meatpacking District. Where would you suggest?",
+    "intent": "date_night",
+    "qualifier": "none",
+    "phrasing": "conversational",
+    "split": "holdout",
+    "fast_mode": false
+  },
+  {
+    "id": "meatpacking.date_night.open_late.conversational",
+    "text": "I'm looking for a good date night restaurant in the Meatpacking District that's open late. Where would you suggest?",
+    "intent": "date_night",
+    "qualifier": "open_late",
+    "phrasing": "conversational",
+    "split": "holdout",
+    "fast_mode": false
+  },
+  {
+    "id": "meatpacking.date_night.vegetarian.conversational",
+    "text": "I'm looking for a good date night restaurant in the Meatpacking District with good vegetarian options. Where would you suggest?",
+    "intent": "date_night",
+    "qualifier": "vegetarian",
+    "phrasing": "conversational",
+    "split": "tuning",
+    "fast_mode": true
+  },
+  {
+    "id": "meatpacking.date_night.reservations.conversational",
+    "text": "I'm looking for a good date night restaurant in the Meatpacking District that takes reservations. Where would you suggest?",
+    "intent": "date_night",
+    "qualifier": "reservations",
+    "phrasing": "conversational",
+    "split": "tuning",
+    "fast_mode": false
+  },
+  {
+    "id": "meatpacking.date_night.quiet.conversational",
+    "text": "I'm looking for a good date night restaurant in the Meatpacking District that's quiet enough to have a conversation. Where would you suggest?",
+    "intent": "date_night",
+    "qualifier": "quiet",
+    "phrasing": "conversational",
+    "split": "tuning",
+    "fast_mode": false
+  },
+  {
+    "id": "meatpacking.cheap_eats.none.short",
+    "text": "cheap eats in the Meatpacking District",
+    "intent": "cheap_eats",
+    "qualifier": "none",
+    "phrasing": "short",
+    "split": "holdout",
+    "fast_mode": false
+  },
+  {
+    "id": "meatpacking.cheap_eats.open_late.short",
+    "text": "cheap eats in the Meatpacking District open late",
+    "intent": "cheap_eats",
+    "qualifier": "open_late",
+    "phrasing": "short",
+    "split": "tuning",
+    "fast_mode": true
+  },
+  {
+    "id": "meatpacking.cheap_eats.vegetarian.short",
+    "text": "cheap eats in the Meatpacking District with vegetarian options",
+    "intent": "cheap_eats",
+    "qualifier": "vegetarian",
+    "phrasing": "short",
+    "split": "tuning",
+    "fast_mode": false
+  },
+  {
+    "id": "meatpacking.cheap_eats.reservations.short",
+    "text": "cheap eats in the Meatpacking District that take reservations",
+    "intent": "cheap_eats",
+    "qualifier": "reservations",
+    "phrasing": "short",
+    "split": "tuning",
+    "fast_mode": false
+  },
+  {
+    "id": "meatpacking.cheap_eats.quiet.short",
+    "text": "cheap eats in the Meatpacking District quiet enough to talk",
+    "intent": "cheap_eats",
+    "qualifier": "quiet",
+    "phrasing": "short",
+    "split": "holdout",
+    "fast_mode": false
+  },
+  {
+    "id": "meatpacking.cheap_eats.none.conversational",
+    "text": "I'm a student on a budget and want somewhere cheap to eat in the Meatpacking District. Any recommendations?",
+    "intent": "cheap_eats",
+    "qualifier": "none",
+    "phrasing": "conversational",
+    "split": "holdout",
+    "fast_mode": false
+  },
+  {
+    "id": "meatpacking.cheap_eats.open_late.conversational",
+    "text": "I'm a student on a budget and want somewhere cheap to eat in the Meatpacking District that's open late. Any recommendations?",
+    "intent": "cheap_eats",
+    "qualifier": "open_late",
+    "phrasing": "conversational",
+    "split": "tuning",
+    "fast_mode": false
+  },
+  {
+    "id": "meatpacking.cheap_eats.vegetarian.conversational",
+    "text": "I'm a student on a budget and want somewhere cheap to eat in the Meatpacking District with good vegetarian options. Any recommendations?",
+    "intent": "cheap_eats",
+    "qualifier": "vegetarian",
+    "phrasing": "conversational",
+    "split": "tuning",
+    "fast_mode": false
+  },
+  {
+    "id": "meatpacking.cheap_eats.reservations.conversational",
+    "text": "I'm a student on a budget and want somewhere cheap to eat in the Meatpacking District that takes reservations. Any recommendations?",
+    "intent": "cheap_eats",
+    "qualifier": "reservations",
+    "phrasing": "conversational",
+    "split": "tuning",
+    "fast_mode": true
+  },
+  {
+    "id": "meatpacking.cheap_eats.quiet.conversational",
+    "text": "I'm a student on a budget and want somewhere cheap to eat in the Meatpacking District that's quiet enough to have a conversation. Any recommendations?",
+    "intent": "cheap_eats",
+    "qualifier": "quiet",
+    "phrasing": "conversational",
+    "split": "holdout",
+    "fast_mode": false
+  },
+  {
+    "id": "meatpacking.group_dinner.none.short",
+    "text": "restaurants for a group of 8 in the Meatpacking District",
+    "intent": "group_dinner",
+    "qualifier": "none",
+    "phrasing": "short",
+    "split": "tuning",
+    "fast_mode": false
+  },
+  {
+    "id": "meatpacking.group_dinner.open_late.short",
+    "text": "restaurants for a group of 8 in the Meatpacking District open late",
+    "intent": "group_dinner",
+    "qualifier": "open_late",
+    "phrasing": "short",
+    "split": "tuning",
+    "fast_mode": false
+  },
+  {
+    "id": "meatpacking.group_dinner.vegetarian.short",
+    "text": "restaurants for a group of 8 in the Meatpacking District with vegetarian options",
+    "intent": "group_dinner",
+    "qualifier": "vegetarian",
+    "phrasing": "short",
+    "split": "tuning",
+    "fast_mode": true
+  },
+  {
+    "id": "meatpacking.group_dinner.reservations.short",
+    "text": "restaurants for a group of 8 in the Meatpacking District that take reservations",
+    "intent": "group_dinner",
+    "qualifier": "reservations",
+    "phrasing": "short",
+    "split": "holdout",
+    "fast_mode": false
+  },
+  {
+    "id": "meatpacking.group_dinner.quiet.short",
+    "text": "restaurants for a group of 8 in the Meatpacking District quiet enough to talk",
+    "intent": "group_dinner",
+    "qualifier": "quiet",
+    "phrasing": "short",
+    "split": "holdout",
+    "fast_mode": false
+  },
+  {
+    "id": "meatpacking.group_dinner.none.conversational",
+    "text": "I need a restaurant for a group dinner of about 8 people in the Meatpacking District. What are my best options?",
+    "intent": "group_dinner",
+    "qualifier": "none",
+    "phrasing": "conversational",
+    "split": "tuning",
+    "fast_mode": false
+  },
+  {
+    "id": "meatpacking.group_dinner.open_late.conversational",
+    "text": "I need a restaurant for a group dinner of about 8 people in the Meatpacking District that's open late. What are my best options?",
+    "intent": "group_dinner",
+    "qualifier": "open_late",
+    "phrasing": "conversational",
+    "split": "tuning",
+    "fast_mode": false
+  },
+  {
+    "id": "meatpacking.group_dinner.vegetarian.conversational",
+    "text": "I need a restaurant for a group dinner of about 8 people in the Meatpacking District with good vegetarian options. What are my best options?",
+    "intent": "group_dinner",
+    "qualifier": "vegetarian",
+    "phrasing": "conversational",
+    "split": "tuning",
+    "fast_mode": false
+  },
+  {
+    "id": "meatpacking.group_dinner.reservations.conversational",
+    "text": "I need a restaurant for a group dinner of about 8 people in the Meatpacking District that takes reservations. What are my best options?",
+    "intent": "group_dinner",
+    "qualifier": "reservations",
+    "phrasing": "conversational",
+    "split": "holdout",
+    "fast_mode": false
+  },
+  {
+    "id": "meatpacking.group_dinner.quiet.conversational",
+    "text": "I need a restaurant for a group dinner of about 8 people in the Meatpacking District that's quiet enough to have a conversation. What are my best options?",
+    "intent": "group_dinner",
+    "qualifier": "quiet",
+    "phrasing": "conversational",
+    "split": "holdout",
+    "fast_mode": true
+  },
+  {
+    "id": "meatpacking.quick_lunch.none.short",
+    "text": "quick lunch spots in the Meatpacking District",
+    "intent": "quick_lunch",
+    "qualifier": "none",
+    "phrasing": "short",
+    "split": "tuning",
+    "fast_mode": false
+  },
+  {
+    "id": "meatpacking.quick_lunch.open_late.short",
+    "text": "quick lunch spots in the Meatpacking District open late",
+    "intent": "quick_lunch",
+    "qualifier": "open_late",
+    "phrasing": "short",
+    "split": "tuning",
+    "fast_mode": false
+  },
+  {
+    "id": "meatpacking.quick_lunch.vegetarian.short",
+    "text": "quick lunch spots in the Meatpacking District with vegetarian options",
+    "intent": "quick_lunch",
+    "qualifier": "vegetarian",
+    "phrasing": "short",
+    "split": "holdout",
+    "fast_mode": false
+  },
+  {
+    "id": "meatpacking.quick_lunch.reservations.short",
+    "text": "quick lunch spots in the Meatpacking District that take reservations",
+    "intent": "quick_lunch",
+    "qualifier": "reservations",
+    "phrasing": "short",
+    "split": "holdout",
+    "fast_mode": true
+  },
+  {
+    "id": "meatpacking.quick_lunch.quiet.short",
+    "text": "quick lunch spots in the Meatpacking District quiet enough to talk",
+    "intent": "quick_lunch",
+    "qualifier": "quiet",
+    "phrasing": "short",
+    "split": "tuning",
+    "fast_mode": false
+  },
+  {
+    "id": "meatpacking.quick_lunch.none.conversational",
+    "text": "Where can I grab a quick lunch in the Meatpacking District. Give me a few options.",
+    "intent": "quick_lunch",
+    "qualifier": "none",
+    "phrasing": "conversational",
+    "split": "tuning",
+    "fast_mode": true
+  },
+  {
+    "id": "meatpacking.quick_lunch.open_late.conversational",
+    "text": "Where can I grab a quick lunch in the Meatpacking District that's open late. Give me a few options.",
+    "intent": "quick_lunch",
+    "qualifier": "open_late",
+    "phrasing": "conversational",
+    "split": "tuning",
+    "fast_mode": false
+  },
+  {
+    "id": "meatpacking.quick_lunch.vegetarian.conversational",
+    "text": "Where can I grab a quick lunch in the Meatpacking District with good vegetarian options. Give me a few options.",
+    "intent": "quick_lunch",
+    "qualifier": "vegetarian",
+    "phrasing": "conversational",
+    "split": "holdout",
+    "fast_mode": false
+  },
+  {
+    "id": "meatpacking.quick_lunch.reservations.conversational",
+    "text": "Where can I grab a quick lunch in the Meatpacking District that takes reservations. Give me a few options.",
+    "intent": "quick_lunch",
+    "qualifier": "reservations",
+    "phrasing": "conversational",
+    "split": "holdout",
+    "fast_mode": false
+  },
+  {
+    "id": "meatpacking.quick_lunch.quiet.conversational",
+    "text": "Where can I grab a quick lunch in the Meatpacking District that's quiet enough to have a conversation. Give me a few options.",
+    "intent": "quick_lunch",
+    "qualifier": "quiet",
+    "phrasing": "conversational",
+    "split": "tuning",
+    "fast_mode": false
+  },
+  {
+    "id": "meatpacking.drinks.none.short",
+    "text": "bars in the Meatpacking District",
+    "intent": "drinks",
+    "qualifier": "none",
+    "phrasing": "short",
+    "split": "tuning",
+    "fast_mode": false
+  },
+  {
+    "id": "meatpacking.drinks.open_late.short",
+    "text": "bars in the Meatpacking District open late",
+    "intent": "drinks",
+    "qualifier": "open_late",
+    "phrasing": "short",
+    "split": "holdout",
+    "fast_mode": false
+  },
+  {
+    "id": "meatpacking.drinks.vegetarian.short",
+    "text": "bars in the Meatpacking District with vegetarian options",
+    "intent": "drinks",
+    "qualifier": "vegetarian",
+    "phrasing": "short",
+    "split": "holdout",
+    "fast_mode": false
+  },
+  {
+    "id": "meatpacking.drinks.reservations.short",
+    "text": "bars in the Meatpacking District that take reservations",
+    "intent": "drinks",
+    "qualifier": "reservations",
+    "phrasing": "short",
+    "split": "tuning",
+    "fast_mode": false
+  },
+  {
+    "id": "meatpacking.drinks.quiet.short",
+    "text": "bars in the Meatpacking District quiet enough to talk",
+    "intent": "drinks",
+    "qualifier": "quiet",
+    "phrasing": "short",
+    "split": "tuning",
+    "fast_mode": true
+  },
+  {
+    "id": "meatpacking.drinks.none.conversational",
+    "text": "I want to go out for drinks with friends at a bar in the Meatpacking District. Which bars would you recommend?",
+    "intent": "drinks",
+    "qualifier": "none",
+    "phrasing": "conversational",
+    "split": "tuning",
+    "fast_mode": false
+  },
+  {
+    "id": "meatpacking.drinks.open_late.conversational",
+    "text": "I want to go out for drinks with friends at a bar in the Meatpacking District that's open late. Which bars would you recommend?",
+    "intent": "drinks",
+    "qualifier": "open_late",
+    "phrasing": "conversational",
+    "split": "holdout",
+    "fast_mode": true
+  },
+  {
+    "id": "meatpacking.drinks.vegetarian.conversational",
+    "text": "I want to go out for drinks with friends at a bar in the Meatpacking District with good vegetarian options. Which bars would you recommend?",
+    "intent": "drinks",
+    "qualifier": "vegetarian",
+    "phrasing": "conversational",
+    "split": "holdout",
+    "fast_mode": false
+  },
+  {
+    "id": "meatpacking.drinks.reservations.conversational",
+    "text": "I want to go out for drinks with friends at a bar in the Meatpacking District that takes reservations. Which bars would you recommend?",
+    "intent": "drinks",
+    "qualifier": "reservations",
+    "phrasing": "conversational",
+    "split": "tuning",
+    "fast_mode": false
+  },
+  {
+    "id": "meatpacking.drinks.quiet.conversational",
+    "text": "I want to go out for drinks with friends at a bar in the Meatpacking District that's quiet enough to have a conversation. Which bars would you recommend?",
+    "intent": "drinks",
+    "qualifier": "quiet",
+    "phrasing": "conversational",
+    "split": "tuning",
+    "fast_mode": false
+  }
+]

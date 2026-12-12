@@ -1,0 +1,74 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "I'm looking for a good date night restaurant in the Meatpacking District that takes reservations. Where would you suggest?",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+      "latitude": 40.7406,
+      "longitude": -74.008,
+      "radius": 1000
+    },
+    "run": 0
+  },
+  "saved_at": "2026-12-12T05:39:11.890Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "I'm looking for a good date night restaurant in the Meatpacking District that takes reservations. Where would you suggest?",
+    "run": 0,
+    "text": "Several strong date-night spots in and around the Meatpacking District take reservations, each offering a distinct vibe:\n\nA glamorous, glass-enclosed rooftop atrium with chandeliers, greenery, and skyline views serving classic American fare like lobster rolls, ribeye sandwiches, and truffle fries. Book via the RH New York website well ahead of time, as tables fill quickly.\n\nLocated right by the Meatpacking edge in the West Village, this cozy, dimly lit Tuscan wine bar and restaurant features handmade pasta, strong Italian wines, and an intimate atmosphere. You can book a table through the Felice on Hudson website.\n\nSet inside a multi-story exposed-brick townhouse, it offers a lively, trendy space with thin-crust pizzas, homemade pastas like lobster ravioli, and cocktails. Reservations are available on the Serafina Meatpacking website.\n\nJust north near Chelsea, this two-level French bistro pairs classic plates like duck confit and steak frites with craft cocktails and a downstairs speakeasy. Check availability on the LOULOU website.\n\nTo narrow down the best option for your night, let me know:\n\n- Preferred vibe (quiet and intimate, chic rooftop, or lively with drinks)\n- Cuisine or dietary preferences\n- Target date and budget\n\nI can filter these down to the best fit and check timing details.\n\nTo get more features, update your settings\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://www.google.com/maps/dir//9+9th+Ave,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259f337272b95:0x813d03ddbc95800f?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://www.rh.com/newyork/restaurant",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//615+Hudson+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25932896b79cb:0x18de14309e1cd173?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.felicerestaurants.com/felice-hudson/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//7+9th+Ave,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259c0099e6e47:0xf411458d82f39bb5?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.serafinarestaurant.com/meatpacking",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//176+8th+Ave,+New+York,+NY+10011/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259ca86d93f2d:0xe41155e89f119ee6?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.loulounyc.com/",
+        "title": "Website"
+      }
+    ],
+    "places": [
+      {
+        "name": "RH Rooftop Restaurant at RH New York",
+        "address": "9 9th Ave"
+      },
+      {
+        "name": "Felice on Hudson",
+        "address": "615 Hudson St"
+      },
+      {
+        "name": "Serafina Meatpacking",
+        "address": "7 9th Ave"
+      },
+      {
+        "name": "LOULOU",
+        "address": "176 8th Ave"
+      }
+    ],
+    "fetched_at": "2026-12-12T05:39:05.298Z"
+  }
+}

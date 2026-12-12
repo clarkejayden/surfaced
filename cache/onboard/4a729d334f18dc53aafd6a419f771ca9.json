@@ -1,0 +1,253 @@
+{
+  "key": {
+    "v": 1,
+    "q": "restaurants",
+    "where": {
+      "location": "Meatpacking District, New York, NY",
+      "coordinates": {
+        "latitude": 40.7406,
+        "longitude": -74.008,
+        "radius": 1000
+      }
+    }
+  },
+  "saved_at": "2026-12-12T05:38:30.011Z",
+  "value": [
+    {
+      "position": 1,
+      "name": "Tavern On Jane",
+      "category": "American",
+      "rating": 4.4,
+      "reviews": 889,
+      "address": "31 8th Ave, New York, NY 10014",
+      "phone": "(212) 675-2526",
+      "url": "https://tavernonjane.com/",
+      "mapsUrl": "https://www.google.com/maps?cid=7929946259465693744"
+    },
+    {
+      "position": 2,
+      "name": "Verde New York Restaurant & Bar",
+      "category": "French",
+      "rating": 4.2,
+      "reviews": 226,
+      "address": "85 10th Ave, New York, NY 10011",
+      "phone": "(646) 776-3660",
+      "url": "http://www.verde-nyc.com/",
+      "mapsUrl": "https://www.google.com/maps?cid=910721562886259918"
+    },
+    {
+      "position": 3,
+      "name": "Hudson Hound",
+      "category": "Irish",
+      "rating": 4.4,
+      "reviews": 598,
+      "address": "575 Hudson St, New York, NY 10014",
+      "phone": "(929) 658-9396",
+      "url": "http://hudsonhoundnyc.com/",
+      "mapsUrl": "https://www.google.com/maps?cid=11571933353988408965"
+    },
+    {
+      "position": 4,
+      "name": "Sirrah",
+      "category": "French steakhouse restaurant",
+      "rating": 4.7,
+      "reviews": 402,
+      "address": "1 Little W 12th St, New York, NY 10014",
+      "phone": "(212) 767-9278",
+      "hours": "Closes soon · 1 AM",
+      "url": "https://sirrahny.com/",
+      "mapsUrl": "https://www.google.com/maps?cid=13987555211714347348"
+    },
+    {
+      "position": 5,
+      "name": "Estelle's",
+      "category": "American",
+      "rating": 4.6,
+      "reviews": 211,
+      "address": "18 9th Ave, New York, NY 10014",
+      "phone": "Add phone number",
+      "hours": "Closed · Opens 11 AM",
+      "url": "https://estellesnyc.com/",
+      "mapsUrl": "https://www.google.com/maps?cid=5599932602647435555"
+    },
+    {
+      "position": 6,
+      "name": "Mēdüzā Mediterrania New York",
+      "category": "Mediterranean",
+      "rating": 4.1,
+      "reviews": 1500,
+      "address": "657 Hudson St, New York, NY 10014",
+      "phone": "(646) 435-6544",
+      "hours": "Closes soon · 1:30 AM",
+      "url": "https://restaurants.meduza33.com/en/meduza-mediterranean-cuisine/657-hudson-st-new-york/",
+      "mapsUrl": "https://www.google.com/maps?cid=12290558862799188646"
+    },
+    {
+      "position": 7,
+      "name": "Osteria Nonnino",
+      "category": "Italian",
+      "rating": 4.8,
+      "reviews": 6300,
+      "address": "637 Hudson St, New York, NY 10014",
+      "phone": "(212) 625-3333",
+      "hours": "Closed · Opens 12 PM",
+      "url": "http://www.osterianonnino.com/",
+      "mapsUrl": "https://www.google.com/maps?cid=6440032952394287432"
+    },
+    {
+      "position": 8,
+      "name": "RH Rooftop Restaurant at RH New York",
+      "category": "American",
+      "rating": 4.4,
+      "reviews": 2900,
+      "address": "9 9th Ave, New York, NY 10014",
+      "phone": "(212) 217-2210",
+      "hours": "Closed · Opens 10 AM",
+      "url": "http://www.rh.com/newyork/restaurant",
+      "mapsUrl": "https://www.google.com/maps?cid=9312603855358623759"
+    },
+    {
+      "position": 9,
+      "name": "The Standard Plaza",
+      "category": "Small Plates",
+      "rating": 4.5,
+      "reviews": 51,
+      "address": "848 Washington St, New York, NY 10014",
+      "phone": "(212) 645-4646",
+      "hours": "Closes soon · 1 AM",
+      "url": "https://www.standardhotels.com/new-york/features/standard-plaza/?utm_source=google&utm_campaign=google_my_business&utm_medium=organic",
+      "mapsUrl": "https://www.google.com/maps?cid=10331566867561786876"
+    },
+    {
+      "position": 10,
+      "name": "Pastis",
+      "category": "Restaurant",
+      "rating": 4.6,
+      "reviews": 3400,
+      "address": "52 Gansevoort St, New York, NY 10014",
+      "phone": "(212) 929-4844",
+      "hours": "Closed · Opens 10 AM",
+      "url": "https://pastisnyc.com/?utm_source=GoogleBusinessProfile&utm_medium=Website&utm_campaign=MapLabs",
+      "mapsUrl": "https://www.google.com/maps?cid=2897382073355641165"
+    },
+    {
+      "position": 11,
+      "name": "Chelsea Square Diner",
+      "category": "Diner",
+      "rating": 4.2,
+      "reviews": 1800,
+      "address": "368 W 23rd St, New York, NY 10011",
+      "phone": "(212) 691-5400",
+      "url": "https://www.chelseasquarediner.com/",
+      "mapsUrl": "https://www.google.com/maps?cid=10340552474527640867"
+    },
+    {
+      "position": 12,
+      "name": "Catch",
+      "category": "Restaurant",
+      "rating": 4.2,
+      "reviews": 5300,
+      "address": "21 9th Ave, New York, NY 10014",
+      "phone": "(212) 392-5978",
+      "hours": "Closed · Opens 5 PM",
+      "url": "https://www.catchrestaurants.com/location/catch-nyc/",
+      "mapsUrl": "https://www.google.com/maps?cid=13840226467450395573"
+    },
+    {
+      "position": 13,
+      "name": "The Standard Grill",
+      "category": "Grill",
+      "rating": 4.2,
+      "reviews": 1700,
+      "address": "The Standard, High Line, 848 Washington St, New York, NY 10014",
+      "phone": "(212) 645-4100",
+      "hours": "Closed · Opens 7 AM",
+      "url": "https://www.thestandardgrill.com/?utm_source=google&utm_campaign=google_my_business&utm_medium=organic",
+      "mapsUrl": "https://www.google.com/maps?cid=6271247293690903202"
+    },
+    {
+      "position": 14,
+      "name": "Leitao",
+      "category": "Mediterranean",
+      "rating": 4.7,
+      "reviews": 1800,
+      "address": "547 Hudson St, New York, NY 10014",
+      "phone": "Add phone number",
+      "hours": "Closes soon · 1 AM",
+      "url": "http://www.leitaonyc.com/",
+      "mapsUrl": "https://www.google.com/maps?cid=15452815496402860315"
+    },
+    {
+      "position": 15,
+      "name": "Foursome Restaurant and Bar",
+      "category": "Turkish",
+      "rating": 4.7,
+      "reviews": 448,
+      "address": "9 Jones St, New York, NY 10014",
+      "phone": "(929) 697-2305",
+      "hours": "Closes soon · 1 AM",
+      "url": "http://foursomenyc.com/",
+      "mapsUrl": "https://www.google.com/maps?cid=7766416551514518601"
+    },
+    {
+      "position": 16,
+      "name": "Serafina Meatpacking",
+      "category": "Restaurant",
+      "rating": 4.2,
+      "reviews": 1700,
+      "address": "7 9th Ave, New York, NY 10014",
+      "phone": "(646) 964-4494",
+      "hours": "Closed · Opens 11 AM",
+      "url": "https://www.serafinarestaurant.com/meatpacking",
+      "mapsUrl": "https://www.google.com/maps?cid=17586914493948206005"
+    },
+    {
+      "position": 17,
+      "name": "Buddakan",
+      "category": "Restaurant",
+      "rating": 4.4,
+      "reviews": 6000,
+      "address": "75 9th Ave, New York, NY 10011",
+      "phone": "(212) 989-6699",
+      "hours": "Closed · Opens 4 PM",
+      "url": "https://www.buddakannyc.com/?utm_source=GoogleBusinessProfile&utm_medium=Website&utm_campaign=MapLabs",
+      "mapsUrl": "https://www.google.com/maps?cid=5698751343412277222"
+    },
+    {
+      "position": 18,
+      "name": "Bangkok Supper Club",
+      "category": "Thai",
+      "rating": 4.6,
+      "reviews": 1200,
+      "address": "641 Hudson St, New York, NY 10014",
+      "phone": "(646) 718-1411",
+      "hours": "Closed · Opens 4 PM",
+      "url": "https://www.bangkoksupperclubnyc.com/",
+      "mapsUrl": "https://www.google.com/maps?cid=11835826344916881018"
+    },
+    {
+      "position": 19,
+      "name": "The Mary Lane",
+      "category": "American",
+      "rating": 4.6,
+      "reviews": 489,
+      "address": "99 Bank St, New York, NY 10014",
+      "phone": "(212) 597-9099",
+      "hours": "Closed · Opens 10 AM",
+      "url": "https://www.themarylanenyc.com/",
+      "mapsUrl": "https://www.google.com/maps?cid=18211301657070942964"
+    },
+    {
+      "position": 20,
+      "name": "Genesis House",
+      "category": "Korean",
+      "rating": 4.6,
+      "reviews": 727,
+      "address": "40A 10th Ave, New York, NY 10014",
+      "phone": "(855) 444-0836",
+      "hours": "Closed · Opens 11 AM",
+      "url": "https://www.genesishouse.com/us/en/nyc/index.html",
+      "mapsUrl": "https://www.google.com/maps?cid=2448955767007563360"
+    }
+  ]
+}

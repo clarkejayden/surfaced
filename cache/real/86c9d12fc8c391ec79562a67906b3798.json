@@ -1,0 +1,74 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "Where can I grab a quick lunch in the Meatpacking District. Give me a few options.",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+      "latitude": 40.7406,
+      "longitude": -74.008,
+      "radius": 1000
+    },
+    "run": 2
+  },
+  "saved_at": "2026-12-12T05:40:56.818Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "Where can I grab a quick lunch in the Meatpacking District. Give me a few options.",
+    "run": 2,
+    "text": "You can grab a fast, filling lunch around the Meatpacking District at spots like Feast on Us, Bonsignour, or NY Grill and Deli —all easy to get in and out of on a weekday or weekend afternoon.\n\nA casual lunch counter known for rotating daily sandwiches, wraps, and sea bass. Look for options like the Sea Bass Wrap or Mozzarella & Tomato sandwich. Open Monday–Friday, 11:30 AM–3:00 PM.\n\nA snug, deli-style counter nearby with sandwiches, paninis, soups, and prepared salads to go. Crowd favorites include turkey and avocado sandwiches and paninis. Open daily, 8:00 AM–5:00 PM.\n\nA fast-moving New York deli with hot and cold sandwiches, wraps, smoothies, and salads by the pound. Try a chopped cheese, tuna melt, or pastrami sandwich. Open 24/7.\n\nJust north toward the Meatpacking border, this French-style sandwich shop serves baguette sandwiches like Le Jambon Beurre, Le Chevre, and Merguez along with crepes and coffee. Open daily, 10:00 AM–5:00 PM.\n\nIf you let me know your dietary preferences (like vegetarian, halal, or gluten-free) and whether you prefer sitting down or grabbing takeout, I can narrow this down to the best fit.",
+    "citations": [
+      {
+        "url": "https://www.google.com/maps/dir//645+Hudson+St+%23+A,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259bfe5804bbf:0xc48e3f95f37a1e1a?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://request.usestring.ai/v1/search/link/v1.eyJwIjoiL2dvdG8_dXJsPUNBRVNWUUhFSWtYWHlwbmJ1ZlJzcVkyZmtFUEIySmNvakw3Y2FUemdaOXNlcDJpTmNhcGdfR3BRcUl4bldvVzZGOXk4WFVZYk9SOGg5MVcyVm1KQ1VTVE5KZ0w3Q0N3SGh0di1pV0pXcFMtUjFQcjRSX0poUGo4IiwiYyI6InVzIiwidCI6MTc5NzA1NDA1MX0.pYqPrAdu82JaMrWOJ1OeqA",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//35+Jane+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c2599562d4755d:0x3cfcc926a8aebb71?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://request.usestring.ai/v1/search/link/v1.eyJwIjoiL2dvdG8_dXJsPUNBRVNaQUhFSWtYWHZDSFVJRmhramtBQjV0c3k5MTRhT0xCS21yQ3pXRHYxNXZCdTFCdWUtOUhma3NnSVVfVWEzRWJpbHNtYkVwMmVsS2pYMXU4dHpCTlNZOHpiOVRJWUc0b3pkVFg2eGNfTjZmc0ZTd1JNd1gyUWhGbmFmZWwtRVV3RlFYRnF4UjAiLCJjIjoidXMiLCJ0IjoxNzk3MDU0MDUxfQ.I3K4swUfC3z4xCQQXixDyA",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//79+Greenwich+Ave,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259c0b4ad76f3:0xae8251c31a068f13?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://nygrillanddeli79.dine.online/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//239+W+15th+St,+New+York,+NY+10011/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259f2e5a9ae49:0x32ba076e8331b6c6?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.lasandwicherienyc.com/",
+        "title": "Website"
+      }
+    ],
+    "places": [
+      {
+        "name": "Feast on Us",
+        "address": "645 Hudson St # A"
+      },
+      {
+        "name": "Bonsignour",
+        "address": "35 Jane St"
+      },
+      {
+        "name": "NY Grill and Deli",
+        "address": "79 Greenwich Ave"
+      },
+      {
+        "name": "La Sandwicherie Chelsea",
+        "address": "239 W 15th St"
+      }
+    ],
+    "fetched_at": "2026-12-12T05:40:44.892Z"
+  }
+}

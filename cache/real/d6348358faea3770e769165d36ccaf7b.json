@@ -1,0 +1,62 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "I want to go out for drinks with friends at a bar in the Meatpacking District that's open late. Which bars would you recommend?",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+      "latitude": 40.7406,
+      "longitude": -74.008,
+      "radius": 1000
+    },
+    "run": 0
+  },
+  "saved_at": "2026-12-12T05:38:38.426Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "I want to go out for drinks with friends at a bar in the Meatpacking District that's open late. Which bars would you recommend?",
+    "run": 0,
+    "text": "For a late-night drinks hangout with friends in the Meatpacking District, a few standout spots stay open late (especially on weekends) and offer great group vibes:\n\nA casual, multi-level pub with a wide beer selection, pub food, and a rooftop deck. It stays open until 2:00 AM Sun–Tue, 3:00 AM Wed–Thu, and 4:00 AM Fri–Sat.\n\nA lively café-bar with cocktails, draft beers, bar games, and a late-night party energy. It is open until 2:00 AM Thu and 4:00 AM Fri–Sat (earlier closing times on other nights).\n\nLocated under the High Line with beer, pretzels, sausages, and ping-pong tables. It stays open until 2:00 AM on Fri and Sat nights (11:00 PM Wed, Thu, and Sun).\n\nWeekend nights get busy quickly in the Meatpacking District, so arriving a bit earlier can help you snag space together. Are you looking for a specific vibe—like a laid-back pub, a lively dance/party spot, or somewhere with games?\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://www.google.com/maps/dir//55+Little+W+12th+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259c044713729:0x51cecff240c05a5f?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://brassmonkeynyc.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//63+Gansevoort+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259c011c808af:0xad6cc888adc3a816?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://commongroundnyc.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//848+Washington+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259c06677ef37:0x89e03792aff2ef31?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.standardhotels.com/new-york/features/biergarten-nyc/?utm_source=google&utm_campaign=google_my_business&utm_medium=organic",
+        "title": "Website"
+      }
+    ],
+    "places": [
+      {
+        "name": "Brass Monkey",
+        "address": "55 Little W 12th St"
+      },
+      {
+        "name": "Common Ground Bar",
+        "address": "63 Gansevoort St"
+      },
+      {
+        "name": "The Standard Biergarten",
+        "address": "848 Washington St"
+      }
+    ],
+    "fetched_at": "2026-12-12T05:38:32.277Z"
+  }
+}

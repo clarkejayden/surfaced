@@ -1,0 +1,66 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "I need a restaurant for a group dinner of about 8 people in the Meatpacking District that takes reservations. What are my best options?",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+      "latitude": 40.7406,
+      "longitude": -74.008,
+      "radius": 1000
+    },
+    "run": 0
+  },
+  "saved_at": "2026-12-12T05:39:23.823Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "I need a restaurant for a group dinner of about 8 people in the Meatpacking District that takes reservations. What are my best options?",
+    "run": 0,
+    "text": "For a group dinner of about 8 people in or right next to the Meatpacking District, Barbuto, Sirrah, and The Mary Lane are strong options that take reservations and handle group dining well.\n\nBarbuto (113 Horatio St): A lively Italian spot on the edge of the Meatpacking District known for shareable plates, pasta, and pizza, with semi-private and private dining options for larger parties. Dinner typically runs around $40–$100 per person.\n\nSirrah (1 Little W 12th St): A high-energy French steakhouse in the heart of the Meatpacking District offering a four-course dinner prix fixe (around $75–$78 per person) with unlimited beef-tallow fries and semi-private space for groups. Expect dinner to run $100+ per person.\n\nThe Mary Lane (99 Bank St): A cozy seasonal American spot just bordering the district that hosts group dinners—often utilizing a prix fixe menu for larger parties—with dishes like King Trumpet Mushroom Tartare, Braised Chicken Cacciatore Ravioli, and strip steak. Dinner usually runs around $40–$100 per person.\n\n(Note: RH Rooftop Restaurant at RH New York at 9 9th Ave is a popular scenic choice nearby, though parties of 7 to 12 are typically split across two nearby tables rather than seated at a single table.)\n\nTo help narrow this down or check timing, let me know:\n\n- Vibe & budget (lively night out vs. cozy sit-down, and price tier)\n- Dietary needs (such as vegetarian, gluten-free, or steak-heavy)\n- Target date and time (to see if hours or special group policies apply)\n\nTo get more features, update your settings\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://www.google.com/maps/dir//113+Horatio+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259fa2b5e7855:0x43e34a4243e8d20c?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://www.barbutonyc.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//1+Little+W+12th+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259e78625555d:0xc21dc75b1665c154?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://sirrahny.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//99+Bank+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c2596adc65fabd:0xfcbb8a5e97323af4?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.themarylanenyc.com/",
+        "title": "Website"
+      },
+      {
+        "url": "http://www.rh.com/newyork/restaurant",
+        "title": "RH Rooftop Restaurant at RH New York"
+      }
+    ],
+    "places": [
+      {
+        "name": "Barbuto",
+        "address": "113 Horatio St"
+      },
+      {
+        "name": "Sirrah",
+        "address": "1 Little W 12th St"
+      },
+      {
+        "name": "The Mary Lane",
+        "address": "99 Bank St"
+      }
+    ],
+    "fetched_at": "2026-12-12T05:39:18.213Z"
+  }
+}

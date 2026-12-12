@@ -1,0 +1,62 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "restaurants for a group of 8 in the Meatpacking District with vegetarian options",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+      "latitude": 40.7406,
+      "longitude": -74.008,
+      "radius": 1000
+    },
+    "run": 2
+  },
+  "saved_at": "2026-12-12T05:40:40.651Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "restaurants for a group of 8 in the Meatpacking District with vegetarian options",
+    "run": 2,
+    "text": "Several restaurants in and right around the Meatpacking District accommodate a group of 8 while offering strong vegetarian options:\n\nA multi-level Italian spot well-equipped for large groups and private dining, with vegetarian pastas and pizzas like Ravioli Salvia, Ravioli Porcini, Pizza All Vodka, and Spaghetti Aglio & Olio. Note that a 20% gratuity is recommended for parties of 6 or more.\n\nA lively French steakhouse with group-friendly seating and semi-private or private spaces. Its four-course prix-fixe dinner ($75–$78) includes a mushroom entrée option alongside unlimited fries (vegan fries available on request) and extra vegetable sides.\n\nA cozy, 100% gluten-free Italian-leaning spot with private event rooms and plenty of vegetarian and vegan dishes—like Butternut Squash Ravioli, Wild Mushroom Garganelli, and Poached Truffle White Pizza—that work well for mixed-diet groups of 8.\n\nFor a party of 8 in the Meatpacking District, booking reservations well in advance is strongly recommended, especially for evening or weekend slots.\n\nIf you share a bit more detail, I can narrow this down and check options:\n\n- Meal type and day/time (e.g., Saturday brunch, Friday dinner)\n- Vibe and budget (casual pizza/pasta, lively supper club, or mid-range vs. splurge)\n- Any other dietary needs (vegan, gluten-free, nut-free, etc.)\n\nTo get more features, update your settings\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://www.google.com/maps/dir//7+9th+Ave,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259c0099e6e47:0xf411458d82f39bb5?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.serafinarestaurant.com/meatpacking",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//1+Little+W+12th+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259e78625555d:0xc21dc75b1665c154?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://sirrahny.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//535+Hudson+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25994b4f25379:0xfc3ba7dd257e3760?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.wildrestaurantnyc.com/",
+        "title": "Website"
+      }
+    ],
+    "places": [
+      {
+        "name": "Serafina Meatpacking",
+        "address": "7 9th Ave"
+      },
+      {
+        "name": "Sirrah",
+        "address": "1 Little W 12th St"
+      },
+      {
+        "name": "Wild",
+        "address": "535 Hudson St"
+      }
+    ],
+    "fetched_at": "2026-12-12T05:40:35.397Z"
+  }
+}

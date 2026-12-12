@@ -1,0 +1,78 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "bars in the Meatpacking District quiet enough to talk",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+      "latitude": 40.7406,
+      "longitude": -74.008,
+      "radius": 1000
+    },
+    "run": 1
+  },
+  "saved_at": "2026-12-12T05:40:19.017Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "bars in the Meatpacking District quiet enough to talk",
+    "run": 1,
+    "text": "While the Meatpacking District is famous for loud clubs, a few spots in and right along the edge of the neighborhood stay low-key enough for an actual conversation —especially earlier in the evening or on non-clubby floors:\n\nTucked behind a coffee shop with a dark, speakeasy feel that stays manageable for catching up with friends.\n\nSitting just under Chelsea Market with warm lighting and a rustic vibe; it's much quieter during the afternoon and early evening before late-night crowds roll in.\n\nRight on the West Village border a couple of blocks away, offering cozy booths and a classic neighborhood feel away from the Meatpacking mayhem.\n\nAn unpretentious multi-level pub—go early in the evening or stick to quieter corners before late-night weekend crowds pack the floors.\n\nIf you tell me what day and time you're planning to go, along with your drink or vibe preference (speakeasy, wine/beer, or lounge), I can narrow this down to the best fit.\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://m.yelp.com/search?find_desc=Quiet+Bar+Conversation&find_loc=Meatpacking+District%2C+Manhattan%2C+NY",
+        "title": "Best Quiet Bar Conversation near Meatpacking District, Manhattan, NY"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//132+9th+Ave,+New+York,+NY+10011/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259b928d13971:0xc72bdd5b757c64f?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://www.bathtubginnyc.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//425+W+15th+St,+New+York,+NY+10011/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259bf605766c3:0xe59082d159b965?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://www.thetippler.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//52+8th+Ave,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259be2b4a4b71:0x873e90b80c527de2?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.artbar.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//55+Little+W+12th+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259c044713729:0x51cecff240c05a5f?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://brassmonkeynyc.com/",
+        "title": "Website"
+      }
+    ],
+    "places": [
+      {
+        "name": "Bathtub Gin",
+        "address": "132 9th Ave"
+      },
+      {
+        "name": "The Tippler",
+        "address": "425 W 15th St"
+      },
+      {
+        "name": "Art Bar",
+        "address": "52 8th Ave"
+      },
+      {
+        "name": "Brass Monkey",
+        "address": "55 Little W 12th St"
+      }
+    ],
+    "fetched_at": "2026-12-12T05:40:13.208Z"
+  }
+}

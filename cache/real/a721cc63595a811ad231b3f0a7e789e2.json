@@ -1,0 +1,90 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "quick lunch spots in the Meatpacking District",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+      "latitude": 40.7406,
+      "longitude": -74.008,
+      "radius": 1000
+    },
+    "run": 2
+  },
+  "saved_at": "2026-12-12T05:40:47.190Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "quick lunch spots in the Meatpacking District",
+    "run": 2,
+    "text": "For a fast, casual lunch in the Meatpacking District, top options include Feast on Us, LOS TACOS No.1, and Dickson's Farmstand .\n\nServes rotating sandwiches, wraps, and salads (around $15) Monday through Friday from 11:30 AM to 3:00 PM. Reviewers praise the fresh ingredients, generous portions, and friendly service.\n\nOpen daily from 11:00 AM to 10:00 PM with quick, informal street tacos. Expect a line during peak lunch rush, though it moves steadily.\n\nOpen daily from 10:00 AM to 8:30 PM for hearty meat, chicken, and pastrami sandwiches with fast counter service.\n\nOpen daily starting at 10:00 AM for fast burgers, fries, and shakes near the High Line.\n\nOpen 24/7 just north of the district, offering quick deli staples, chopped cheese sandwiches, and over-rice combos.\n\nOne point of agreement among users on Reddit is that nearby food halls and stalls—including Chelsea Market vendors and Pier 57—are reliable go-tos for quick, affordable lunches near the Whitney Museum.\n\nTo narrow this down, let me know your:\n\n- Budget or price range\n- Dietary preferences or cravings (tacos, sandwiches, salads, etc.)\n- Day of the week you plan to go (since some spots are weekday-only)\n\nTo get more features, update your settings\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://www.reddit.com/r/FoodNYC/comments/1sjmimj/good_quick_lunch_spots_near_the_whitney/",
+        "title": "Good quick lunch spots near the Whitney / Meatpacking? - Reddit"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//645+Hudson+St+%23+A,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259bfe5804bbf:0xc48e3f95f37a1e1a?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.feastonus.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//75+9th+Ave,+New+York,+NY+10011/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25b5ac3fc353f:0xfe04b102174ebfc0?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.lostacos1.com/location/los-tacos-chelsea-market/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//75+9th+Ave,+New+York,+NY+10011/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259bf144c69c3:0x4b088e920bc706d?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://www.dicksonsfarmstand.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//820+Washington+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259be2d461dc7:0xb668445cb228a55e?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://shakeshack.com/?utm_source=google&utm_medium=listing",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//58+Greenwich+Ave,+New+York,+NY+10011/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259a209330bb9:0x5066655eb7faee8f?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.greenwhichcafe.com/",
+        "title": "Website"
+      }
+    ],
+    "places": [
+      {
+        "name": "Feast on Us",
+        "address": "645 Hudson St # A"
+      },
+      {
+        "name": "LOS TACOS No.1",
+        "address": "75 9th Ave"
+      },
+      {
+        "name": "Dickson's Farmstand",
+        "address": "75 9th Ave"
+      },
+      {
+        "name": "Shake Shack Meatpacking District",
+        "address": "820 Washington St"
+      },
+      {
+        "name": "Greenwhich Café",
+        "address": "58 Greenwich Ave"
+      }
+    ],
+    "fetched_at": "2026-12-12T05:40:40.779Z"
+  }
+}

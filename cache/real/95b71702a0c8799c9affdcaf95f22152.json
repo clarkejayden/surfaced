@@ -1,0 +1,70 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "Where can I grab a quick lunch in the Meatpacking District. Give me a few options.",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+      "latitude": 40.7406,
+      "longitude": -74.008,
+      "radius": 1000
+    },
+    "run": 1
+  },
+  "saved_at": "2026-12-12T05:40:13.401Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "Where can I grab a quick lunch in the Meatpacking District. Give me a few options.",
+    "run": 1,
+    "text": "For a quick lunch in the Meatpacking District, head to Feast on Us for fresh sandwiches and wraps, or Shake Shack Meatpacking District for fast burgers and fries under the High Line.\n\nOffers a rotating menu of sandwiches, wraps, and salads like the mozzarella & tomato sandwich or sea bass wrap at 645 Hudson St # A. Open Mon–Fri, 11:30 AM – 3 PM ($10–$20).\n\nCounter-serve spot near the High Line and Whitney Museum for ShackBurgers, chicken sandwiches, and crinkle-cut fries at 820 Washington St. Open Mon–Thu & Sun 10 AM – 10 PM, Fri–Sat 10 AM – 12 AM ($10–$20).\n\nCozy cafe on the edge of the district serving sandwiches, salads, and wraps with sidewalk seating at 628 Hudson St. Open Mon–Thu 8 AM – 5 PM, Fri 8 AM – 7 PM, Sat 8 AM – 12 AM, Sun 8 AM – 6:30 PM ($20–$30).\n\nCasual spot serving tacos and quesadillas for a quick lunch at 73 Gansevoort St. Open Mon–Sun, 11 AM – 10 PM.\n\nIf you share your:\n\n- Food preferences or dietary needs (vegetarian, wraps, burgers, tacos, etc.)\n- Day of the week you plan to go (since some spots are weekday-only)\n\nI can narrow down the best fit and fastest option for you.",
+    "citations": [
+      {
+        "url": "https://www.google.com/maps/dir//645+Hudson+St+%23+A,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259bfe5804bbf:0xc48e3f95f37a1e1a?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.feastonus.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//820+Washington+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259be2d461dc7:0xb668445cb228a55e?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://shakeshack.com/?utm_source=google&utm_medium=listing",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//628+Hudson+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c2596fcedfcf91:0xf0952161b4afbde?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://www.cafelunanewyork.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//73+Gansevoort+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259c017693397:0x9e706b733d4ec1d?entry=s",
+        "title": "Directions"
+      }
+    ],
+    "places": [
+      {
+        "name": "Feast on Us",
+        "address": "645 Hudson St # A"
+      },
+      {
+        "name": "Shake Shack Meatpacking District",
+        "address": "820 Washington St"
+      },
+      {
+        "name": "Cafe Luna West Village",
+        "address": "628 Hudson St"
+      },
+      {
+        "name": "Gans Mex",
+        "address": "73 Gansevoort St"
+      }
+    ],
+    "fetched_at": "2026-12-12T05:40:02.174Z"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "I'm looking for a good date night restaurant in the Meatpacking District that's open late. Where would you suggest?",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+      "latitude": 40.7406,
+      "longitude": -74.008,
+      "radius": 1000
+    },
+    "run": 2
+  },
+  "saved_at": "2026-12-12T05:40:28.337Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "I'm looking for a good date night restaurant in the Meatpacking District that's open late. Where would you suggest?",
+    "run": 2,
+    "text": "For a late-night date around the Meatpacking District, The Lavaux (right on the border in the West Village) and Serafina Meatpacking are strong picks depending on the exact vibe and how late you're eating.\n\n#### Top Picks for a Late Date\n\n#### Quick Comparison\n\n| Spot | Neighborhood | Weekend Closing Time | Typical Price Range | Vibe & Standout |\n| --- | --- | --- | --- | --- |\n| The Lavaux | West Village / Meatpacking border | 1:00 AM (Fri–Sat) | $20+ min. spend | Intimate Swiss wine & fondue lounge |\n| Serafina Meatpacking | Meatpacking District | 11:00 PM (Thu–Sat) | $30–$90 | Lively Italian townhouse pasta & pizza |\n| Tavern On Jane | West Village | 4:00 AM bar (kitchen ~10:30 PM) | $20–$30 | Cozy, candlelit pub for late drinks |\n\nIf you share what night of the week you're going, how late you plan to eat, and your preferred cuisine or vibe (cozy and quiet vs. lively and energetic), I can narrow this down to the best fit and check timing.\n\nTo get more features, update your settings\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "http://www.thelavauxwinebar.com/?y_source=1_MTAwMTM3MTUyOC03MTUtbG9jYXRpb24ud2Vic2l0ZQ%3D%3D",
+        "title": "The Lavaux"
+      },
+      {
+        "url": "https://www.serafinarestaurant.com/meatpacking",
+        "title": "Serafina Meatpacking"
+      },
+      {
+        "url": "https://tavernonjane.com/",
+        "title": "Tavern On Jane"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-12T05:40:21.910Z"
+  }
+}

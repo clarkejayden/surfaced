@@ -1,0 +1,70 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "restaurants for a group of 8 in the Meatpacking District",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+      "latitude": 40.7406,
+      "longitude": -74.008,
+      "radius": 1000
+    },
+    "run": 0
+  },
+  "saved_at": "2026-12-12T05:39:23.490Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "restaurants for a group of 8 in the Meatpacking District",
+    "run": 0,
+    "text": "For a group of 8 in Manhattan's Meatpacking District, The Standard Grill, Catch, and STK Steakhouse are strong bets with spacious dining rooms, shareable menus, and group-friendly seating. Because a party of 8 sits right around the threshold where many spots switch to set menus or special group booking rules, booking ahead is essential.\n\n#### Top Picks for a Group of 8\n\nThe Standard Grill (848 Washington St, New York, NY 10014)\n\n- Vibe & Setting: Classic New York steakhouse and bistro tucked under the High Line with a lively main dining room, raw bar, and sidewalk/terrace seating.\n- Why it works for 8: Accommodates larger tables smoothly and features shareable raw bar platters, steaks, pastas, and burgers that make ordering easy for a mixed group. (Parties of 10+ for private dining or 20+ generally go through the events team, so a party of 8 can typically book standard group seating if available.)\n- Estimated Cost: Dinner entrees run roughly $29–$52 (burgers around $28–$29), so expect around $60–$100+ per person depending on drinks and shared starters.\n- Booking: Check availability on The Standard Grill.\n\nCatch (21 9th Ave, New York, NY 10014)\n\n- Vibe & Setting: Sleek, multi-level seafood, sushi, and steak destination with a high-energy dining room and rooftop lounge.\n- Why it works for 8: Built around shareable sushi rolls, crudos, Wagyu dishes, and large-format plates that suit a group celebration or night out. Note that required large-party tasting menus apply to parties of 11–15, giving a group of 8 more flexibility.\n- Estimated Cost: Typically $100+ per person with drinks and shared plates (steaks run around $59–$61+).\n- Booking: Reserve via Catch NYC.\n\nSTK Steakhouse (26 Little West 12th St, New York, NY 10014)\n\n- Vibe & Setting: High-energy modern steakhouse and lounge with music, cocktails, and multiple dining and semi-private spaces.\n- Why it works for 8: Great if your group wants an upbeat, nightlife-leaning dinner with steaks, seafood, and group cocktails, plus options to inquire about semi-private areas if you want a bit more separation.\n- Estimated Cost: Upscale steakhouse pricing—plan on roughly $100–$150+ per person with sides, steaks, and drinks.\n- Booking: View group options on STK Downtown Meatpacking District.\n\n#### Quick Comparison\n\n| Restaurant | Best For | Typical Spend / Person | Group Note |\n| --- | --- | --- | --- |\n| The Standard Grill | Classic bistro/steakhouse, High Line location | ~$60–$100+ | Standard group booking works well for 8; events team handles 10+ private/20+ large groups |\n| Catch | Sushi, seafood, Wagyu, trendy night out | ~$100+ | Set tasting rules start at 11–15 guests, so 8 has more ordering freedom |\n| STK Steakhouse | Loud, lively lounge vibe & steaks | ~$100–$150+ | Good for celebratory nights out; semi-private options available |\n\nTo narrow this down to the best fit for your crew, let me know:\n\n- Occasion & vibe (chill dinner, birthday/celebration, business meal, lively/loud vs. easy to talk)\n- Target budget per person (including drinks)\n- Meal & timing (weekend brunch, early dinner, late night)\n\nTo get more features, update your settings\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://www.catchrestaurants.com/location/catch-nyc/",
+        "title": "Catch NYC"
+      },
+      {
+        "url": "https://stksteakhouse.com/en-us/private-events/nyc-downtown/",
+        "title": "Private Events NYC | STK Downtown Meatpacking District"
+      },
+      {
+        "url": "https://www.tripadvisor.com/Restaurants-g60763-zfn7212958-zfp9-New_York_City_New_York.html",
+        "title": "Large groups Restaurants in Meatpacking District"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//The+Standard,+High+Line,+848+Washington+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259c06677ef37:0x5707f22fe7137aa2?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.thestandardgrill.com/?utm_source=google&utm_campaign=google_my_business&utm_medium=organic",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//21+9th+Ave,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259bf8beb1109:0xc0125ca4bb571bb5?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//412+W+15th+St,+New+York,+NY+10011/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259c012e7ed43:0xfd48015ba4abad66?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://stksteakhouse.com/location/nyc-chelsea/",
+        "title": "Website"
+      }
+    ],
+    "places": [
+      {
+        "name": "The Standard Grill",
+        "address": "The Standard, High Line, 848 Washington St"
+      },
+      {
+        "name": "Catch",
+        "address": "21 9th Ave"
+      },
+      {
+        "name": "STK Steakhouse",
+        "address": "412 W 15th St"
+      }
+    ],
+    "fetched_at": "2026-12-12T05:39:12.391Z"
+  }
+}

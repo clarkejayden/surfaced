@@ -1,0 +1,58 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "date night restaurants in the Meatpacking District open late",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+      "latitude": 40.7406,
+      "longitude": -74.008,
+      "radius": 1000
+    },
+    "run": 2
+  },
+  "saved_at": "2026-12-12T05:40:24.948Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "date night restaurants in the Meatpacking District open late",
+    "run": 2,
+    "text": " The Standard Grill and STK Steakhouse are two lively date-night spots in and around the Meatpacking District that stay open until midnight or 1:00 AM on weekends.\n\nLocated beneath The Standard hotel at 848 Washington St, this New American bistro offers red leather booths, a raw bar, steaks, and cocktails until 1:00 AM on Thursday–Saturday (11:00 PM Sun–Wed). Check reservations and menus on The Standard Grill.\n\nLocated just north on the border of Chelsea and the Meatpacking District at 412 W 15th St, it pairs prime steaks, seafood, and late-night happy hour bites with a high-energy DJ lounge vibe until 12:00 AM on Thursday–Saturday (11:00 PM Sun–Wed). Book tables on STK Steakhouse.\n\nTo help narrow down the right spot for your night, let me know your preferred:\n\n- Vibe and noise level (intimate and quiet vs. high-energy DJ/lounge)\n- Cuisine and budget (steakhouse, seafood, or lighter cocktails and small plates)\n- Target night and time\n\nTo get more features, update your settings\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://www.thestandardgrill.com/the-standard-grill-new-york",
+        "title": "The Standard Grill NYC Traditional Steakhouse & New American ..."
+      },
+      {
+        "url": "https://stksteakhouse.com/en-us/location/nyc-chelsea/",
+        "title": "NYC - Chelsea - STK Steakhouse"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//The+Standard,+High+Line,+848+Washington+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259c06677ef37:0x5707f22fe7137aa2?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.thestandardgrill.com/?utm_source=google&utm_campaign=google_my_business&utm_medium=organic",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//412+W+15th+St,+New+York,+NY+10011/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259c012e7ed43:0xfd48015ba4abad66?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://stksteakhouse.com/location/nyc-chelsea/",
+        "title": "Website"
+      }
+    ],
+    "places": [
+      {
+        "name": "The Standard Grill",
+        "address": "· Opens 7 AM"
+      },
+      {
+        "name": "STK Steakhouse",
+        "address": "· Opens 10 AM"
+      }
+    ],
+    "fetched_at": "2026-12-12T05:40:19.020Z"
+  }
+}

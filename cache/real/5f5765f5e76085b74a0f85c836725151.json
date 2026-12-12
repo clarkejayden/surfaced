@@ -1,0 +1,50 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "I'm looking for a good date night restaurant in the Meatpacking District that's quiet enough to have a conversation. Where would you suggest?",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+      "latitude": 40.7406,
+      "longitude": -74.008,
+      "radius": 1000
+    },
+    "run": 1
+  },
+  "saved_at": "2026-12-12T05:40:18.858Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "I'm looking for a good date night restaurant in the Meatpacking District that's quiet enough to have a conversation. Where would you suggest?",
+    "run": 1,
+    "text": "For a conversation-friendly date night in or right on the edge of the Meatpacking District, Felice on Hudson and Osteria Nonnino offer the best balance of warm ambiance and manageable noise levels.\n\nA cozy, dimly lit Tuscan wine bar and restaurant with exposed brick, green velvet banquettes, and candlelit tables. Guests frequently note that the ambient lighting and relaxed pace make it easy to talk without shouting. Standout dishes include Felice Carbonara, arancini, and tiramisu, priced around $30–$90 per person. Reservations are available on Felice on Hudson.\n\nLocated right where the Meatpacking District meets the West Village, this intimate spot pairs exposed brick and warm lighting with house-made pasta and tableside preparations like cacio e pepe and tiramisu. It can feel lively during peak dinner rushes, though earlier seatings or weekdays tend to keep things more relaxed; typical spend is $40–$100 per person. Check availability and details via Osteria Nonnino.\n\nIf you share a bit more about what you're looking for, I can narrow down the options:\n\n- Cuisine preferences or dietary needs\n- Target budget per person\n- Day of the week and preferred dining time\n\nThis helps me pick spots that match your vibe and avoid peak-hour noise.\n\nTo get more features, update your settings\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://www.google.com/maps/dir//615+Hudson+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25932896b79cb:0x18de14309e1cd173",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.felicerestaurants.com/felice-hudson/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//637+Hudson+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c2593ffb8575bb:0x595f97d975458948",
+        "title": "Directions"
+      },
+      {
+        "url": "http://www.osterianonnino.com/",
+        "title": "Website"
+      }
+    ],
+    "places": [
+      {
+        "name": "Felice on Hudson",
+        "address": "615 Hudson St"
+      },
+      {
+        "name": "Osteria Nonnino",
+        "address": "637 Hudson St"
+      }
+    ],
+    "fetched_at": "2026-12-12T05:39:42.170Z"
+  }
+}

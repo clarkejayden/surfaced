@@ -1,0 +1,41 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "restaurants for a group of 8 in the Meatpacking District open late",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+      "latitude": 40.7406,
+      "longitude": -74.008,
+      "radius": 1000
+    },
+    "run": 2
+  },
+  "saved_at": "2026-12-12T05:40:45.294Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "restaurants for a group of 8 in the Meatpacking District open late",
+    "run": 2,
+    "text": "Here are a few Meatpacking District restaurants that stay open late (until at least 11:00 PM on weekends/select nights) and work well for a group of 8:\n\n| Restaurant | Cuisine & Vibe | Late Hours | Group of 8 Fit | Est. Price / Person |\n| --- | --- | --- | --- | --- |\n| Sirrah (1 Little W 12th St) | French steakhouse & supper club; moody, music-driven | Thu–Sat until 1:00 AM | Good for lively nights out; semi-private options up to 20 | $75–$78 prix fixe (or $100+ à la carte) |\n| The Standard Grill (848 Washington St) | Classic American bistro & steakhouse under the High Line | Daily until 11:00 PM | Group-friendly dining room; private Wine Room up to 20 | $30–$90 (entrees ~$29–$52) |\n| Serafina Meatpacking (7 9th Ave) | Italian thin-crust pizza & homemade pasta in a 4-story townhouse | Thu–Sat until 11:00 PM | Accommodates large groups; private rooms available | $30–$90 |\n| Barbuto (113 Horatio St) | Vibrant Italian plates (pasta, pizza, salads) in a relaxed space | Fri–Sat until 11:00 PM | Offers two Chef's Tables for 7–20 guests & basement private dining | $40–$100 |\n\n#### Highlights for a Group of 8\n\n- Sirrah: Ideal if you want the latest hours (open until 1:00 AM on Thursdays through Saturdays) with a four-course prix fixe menu ($75–$78 per person, or roughly $600–$624 total for 8 before tax, tip, and drinks) featuring dry-aged steaks and unlimited beef-tallow fries.\n- The Standard Grill: Great if your group wants variety—from dry-aged steaks and burgers to raw bar items and cocktails—until 11:00 PM.\n- Serafina Meatpacking & Barbuto: Both are strong Italian crowd-pleasers with shareable pastas and pizzas that make splitting checks or ordering family-style easy for 8 people.\n\nBecause a party of 8 on a late night in the Meatpacking District can be tight for standard walk-ins, booking ahead (or asking about semi-private/Chef's table options) is a smart move.\n\nWould you like to check reservation availability for a specific date and time, or narrow this down by cuisine or budget?\n\nTo get more features, update your settings\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://sirrahny.com/",
+        "title": "Sirrah"
+      },
+      {
+        "url": "https://www.thestandardgrill.com/?utm_source=google&utm_campaign=google_my_business&utm_medium=organic",
+        "title": "The Standard Grill"
+      },
+      {
+        "url": "https://www.serafinarestaurant.com/meatpacking",
+        "title": "Serafina Meatpacking"
+      },
+      {
+        "url": "http://www.barbutonyc.com/",
+        "title": "Barbuto"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-12T05:40:35.333Z"
+  }
+}

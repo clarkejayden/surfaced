@@ -1,0 +1,66 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "I'm looking for a good date night restaurant in the Meatpacking District that's open late. Where would you suggest?",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+      "latitude": 40.7406,
+      "longitude": -74.008,
+      "radius": 1000
+    },
+    "run": 0
+  },
+  "saved_at": "2026-12-12T05:39:12.829Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "I'm looking for a good date night restaurant in the Meatpacking District that's open late. Where would you suggest?",
+    "run": 0,
+    "text": "For a late-night date in Manhattan's Meatpacking District, Sirrah and Pastis are standout options that stay open until at least midnight or 1:00 AM on weekends.\n\nA moody, dimly lit French steakhouse and supper club with a lively late-night vibe (open until 1:00 AM Thu–Sat). Known for dry-aged steaks, unlimited fries, martinis, and caviar add-ons. You can check menus and bookings on the Sirrah website.\n\nA bustling Parisian brasserie with warm lighting and a high-energy crowd (open until midnight Fri–Sat and 11:00 PM Sun–Thu). Great for classic bistro dishes like steak frites, moules frites, and cocktails, with bar seating often a good bet if tables are full. Details and reservations are available on the Pastis website.\n\nA cozy, intimate Italian spot right on the edge of the Meatpacking District (open until 11:00 PM Fri–Sat and 10:00 PM other nights). Ideal if you want handmade pasta and tableside cacio e pepe or tiramisu before heading out later. See more on the Osteria Nonnino website.\n\nYou can also browse additional late-night spots and reviews on Tripadvisor's Meatpacking District Late Night Restaurants.\n\nTo narrow down the best pick for tonight, tell me:\n\n- Preferred vibe (high-energy/scene-y vs. intimate/cozy)\n- Approximate budget per person\n- Day and time you plan to go\n\nTo get more features, update your settings\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://www.tripadvisor.com/Restaurants-g60763-zfn7212958-zfp8-New_York_City_New_York.html",
+        "title": "Late Night Restaurants in Meatpacking District"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//1+Little+W+12th+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259e78625555d:0xc21dc75b1665c154?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://sirrahny.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//52+Gansevoort+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259bff5c54ff1:0x283591a50cf2a14d?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://pastisnyc.com/?utm_source=GoogleBusinessProfile&utm_medium=Website&utm_campaign=MapLabs",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//637+Hudson+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c2593ffb8575bb:0x595f97d975458948?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://www.osterianonnino.com/",
+        "title": "Website"
+      }
+    ],
+    "places": [
+      {
+        "name": "Sirrah",
+        "address": "1 Little W 12th St"
+      },
+      {
+        "name": "Pastis",
+        "address": "52 Gansevoort St"
+      },
+      {
+        "name": "Osteria Nonnino",
+        "address": "637 Hudson St"
+      }
+    ],
+    "fetched_at": "2026-12-12T05:39:05.297Z"
+  }
+}
