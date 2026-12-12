@@ -8,7 +8,7 @@
  *   GET  /api/runs/:id                   -> { status, result?, error? }
  *   GET  /api/runs/:id/events (WS)       -> ProgressEvent stream, replaying past events first
  *   GET  /api/runs/:id/events (no WS)    -> ProgressEvent[] so far (polling fallback)
- *   POST /api/simulate                   -> 501 until the simulator (2a) is connected
+ *   POST /api/simulate { report, text }  -> predicted before/after for an owner's change (2a simulator)
  *
  * Without engine keys, a run replays the sample dashboard with a paced feed,
  * flagged `sample: true`, so the stage demo never depends on a live call.
@@ -20,6 +20,7 @@ import { sampleDashboard } from "../../src/fixtures/sample-dashboard.js";
 import type { DashboardData } from "../../src/pipeline/dashboard.js";
 import { pickEngines, runOnboarding } from "../../src/pipeline/run.js";
 import { loadPrompts } from "../../src/shared/prompts.js";
+import { testChange, TestChangeError } from "../../src/pipeline/test-change.js";
 import type { ProgressEvent } from "../../src/shared/types.js";
 
 export const config: Config = {
@@ -136,7 +137,14 @@ export default async (req: Request) => {
   }
 
   if (url.pathname === "/api/simulate" && req.method === "POST") {
-    return json({ error: "The simulator isn't connected yet (workstream 2a)." }, 501);
+    const body = (await req.json().catch(() => ({}))) as { report?: unknown; text?: unknown };
+    try {
+      return json(await testChange({ report: String(body.report ?? ""), text: String(body.text ?? "") }));
+    } catch (err) {
+      if (err instanceof TestChangeError) return json({ error: err.message }, err.status);
+      console.error("simulate failed", err);
+      return json({ error: "Couldn't test that change right now." }, 500);
+    }
   }
 
   return json({ error: "not found" }, 404);

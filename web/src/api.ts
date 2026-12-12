@@ -87,8 +87,24 @@ export function followRun(runId: string, onEvent: (e: ProgressEvent) => void): P
   });
 }
 
-export async function simulateChange(text: string): Promise<{ ok: boolean; message: string }> {
-  const r = await fetch("/api/simulate", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ text }) });
-  const body = await r.json().catch(() => ({}));
-  return { ok: r.ok, message: body.error ?? body.message ?? "" };
+export interface ChangeResult {
+  before: { count: number; of: number };
+  after: { count: number; of: number };
+  lift_points: number | null;
+  questions: number;
+  orders: number;
+  failed: number;
+  note: string;
+}
+
+/** Ask the simulator what an owner's change would do. Takes about a minute on a fresh change. */
+export async function simulateChange(report: string, text: string): Promise<{ ok: true; result: ChangeResult } | { ok: false; message: string }> {
+  try {
+    const r = await fetch("/api/simulate", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ report, text }) });
+    const body = await r.json().catch(() => ({}));
+    if (!r.ok) return { ok: false, message: body.error ?? `Couldn't test that change (HTTP ${r.status}).` };
+    return { ok: true, result: body as ChangeResult };
+  } catch {
+    return { ok: false, message: "Couldn't reach the server." };
+  }
 }

@@ -642,12 +642,18 @@ function wireFixes(d: DashboardData) {
       ${f.range ? `<p class="fine">Likely range ${signed(f.range[0])} to ${signed(f.range[1])} points${f.real ? "" : ", so it might not help"}.</p>` : ""}` : `<p class="fine">${f.what_if ? "A what-if: something to ask for, not something you can change directly." : ""}</p>`}
       <p class="fd-k">Where</p><p class="fd-v">${esc(f.where)}</p>
       <p class="fd-k">Text to paste</p>
-      <div class="paste"><p>${esc(f.text)}</p><button class="sm-btn" id="copy-fix">${icon("copy", "ic xs")} Copy</button></div>`;
+      <div class="paste"><p>${esc(f.text)}</p><button class="sm-btn" id="copy-fix">${icon("copy", "ic xs")} Copy</button></div>
+      ${after === undefined && !f.what_if ? `<button class="sm-btn dark" id="test-fix" style="margin-top:12px">Test this in the simulator</button>` : ""}`;
     const a = document.getElementById("fd-after");
     if (a && after !== undefined) {
       countTo(a, shownAfter, after);
       shownAfter = after;
     }
+    document.getElementById("test-fix")?.addEventListener("click", () => {
+      const own = document.getElementById("own") as HTMLTextAreaElement;
+      own.value = f.text;
+      (document.getElementById("own-go") as HTMLButtonElement).click();
+    });
     document.getElementById("copy-fix")!.addEventListener("click", async (e) => {
       const b = e.currentTarget as HTMLButtonElement;
       await navigator.clipboard.writeText(f.text).catch(() => undefined);
@@ -667,16 +673,43 @@ function wireFixes(d: DashboardData) {
     }),
   );
   if (d.fixes?.[0]) show(d.fixes[0]);
-  document.getElementById("own-go")!.addEventListener("click", async () => {
-    const text = (document.getElementById("own") as HTMLTextAreaElement).value.trim();
+  const report = new URLSearchParams(location.search).get("report") ?? d.business.id;
+  const go = document.getElementById("own-go") as HTMLButtonElement;
+  const own = document.getElementById("own") as HTMLTextAreaElement;
+  go.addEventListener("click", async () => {
+    const text = own.value.trim();
     const msg = document.getElementById("own-msg")!;
     if (!text) {
       msg.textContent = "Write the change you'd make first.";
       return;
     }
-    msg.textContent = "Testing…";
-    const r = await simulateChange(text);
-    msg.textContent = r.ok ? r.message : r.message || "Couldn't test that change right now.";
+    go.disabled = true;
+    msg.textContent = "Testing in the simulator. A new change takes about a minute…";
+    const r = await simulateChange(report, text);
+    go.disabled = false;
+    if (!r.ok) {
+      msg.textContent = r.message;
+      return;
+    }
+    msg.textContent = "";
+    const x = r.result;
+    document.querySelectorAll(".fix-opt").forEach((o) => {
+      o.classList.remove("on");
+      o.setAttribute("aria-checked", "false");
+    });
+    const diff = x.after.count - x.before.count;
+    box.innerHTML = `
+      <p class="fd-k">Your change</p>
+      <div class="paste"><p>${esc(text)}</p></div>
+      <div class="fd-ba" style="margin-top:16px">
+        <div><span>Homepage today</span><b class="num">${x.before.count}</b><small>of ${x.before.of} simulated answers</small></div>
+        <span class="fd-arrow">${icon("arrow", "ic sm")}</span>
+        <div class="after"><span>With your change</span><b class="num" id="own-after">${x.before.count}</b><small>of ${x.after.of} · predicted</small></div>
+      </div>
+      <p class="fd-why" style="margin-top:14px">${diff > 0 ? `Predicted to get you named in <b>${diff} more</b> answer${diff === 1 ? "" : "s"}.` : diff < 0 ? `Predicted to get you named in <b>${-diff} fewer</b> answer${diff === -1 ? "" : "s"}.` : "Predicted to make no difference."}</p>
+      <p class="fine">${esc(x.note)}${x.failed ? ` ${x.failed} simulated answers failed and aren't counted.` : ""} These are simulated answers, so they won't match the real check above.</p>`;
+    countTo(document.getElementById("own-after")!, x.before.count, x.after.count);
+    box.scrollIntoView({ behavior: "smooth", block: "nearest" });
   });
 }
 
