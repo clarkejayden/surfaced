@@ -96,7 +96,7 @@ export function mountActivity(root: HTMLElement, business: string): ActivityFeed
     const topSites = [...sites].sort((x, y) => y[1] - x[1]).slice(0, 6);
     if (topSites.length) {
       root.querySelector("#f-sites-s")!.removeAttribute("hidden");
-      root.querySelector("#f-sites")!.innerHTML = topSites.map(([d, c]) => `<span class="site">${mono(d)}${esc(d)}<b class="num">${c}</b></span>`).join("");
+      root.querySelector("#f-sites")!.innerHTML = topSites.map(([d, c]) => `<span class="cite-site">${mono(d)}${esc(d)}<b class="num">${c}</b></span>`).join("");
     }
     if (a.quote) {
       root.querySelector("#f-quote-s")!.removeAttribute("hidden");
