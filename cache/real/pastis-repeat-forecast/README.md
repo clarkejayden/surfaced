@@ -19,6 +19,8 @@ Adding exact-prompt memory with discounting gave a Pastis Brier difference of �
 | Positive | 8/13 (14/39) | .1911 / .2393 / .2596 | 24.71 / +4.90 | .0784 / .0917 / .0997 |
 | Negative | 4/13 (4/39) | .0860 / .1026 / .0964 | 11.03 / −1.67 | .0644 / .0707 / .0867 |
 
+Across the eleven individual venues, the repeat forecast had lower observed Brier loss than intent history for all eleven and lower loss than the last exact rate for six. Excluding Pastis, the ten-venue averages were .06469 for the repeat forecast, .07222 for the last exact rate and .08471 for intent history. These descriptive comparisons use the same 26 questions, which were selected around Pastis.
+
 Archived Haiku had 72/78 scorable runs, including 37/39 on prior positives and 35/39 on prior negatives. Its six abstentions left one prior-negative question with no scorable runs, and 23 questions had all three. On 25 shared questions, Pastis Brier was .1440 repeat and .3244 raw, MAE 18.46 and 33.33 pp, and bias +1.55 and −1.33 pp. The panel Briers were .0730 and .1422. Using intent history only on the one missing question yielded all-26 raw-with-fallback Brier of .3122 Pastis and .1382 panel.
 
 ## Detection
@@ -42,6 +44,8 @@ Commit `46112ea` froze the selection, forecasts, thresholds, label extraction an
 The String account spend increased by $0.0936 across five authenticated balance reads, with 78 calls and zero retries. The account-level delta may include concurrent usage. The same blind venue matcher scored visible prose, excluding place cards and citation metadata. Only labels, hashes and timestamps are tracked. Raw answers and envelopes are kept in the ignored local cache. [Collection receipt](receipt.json)
 
 ## Apply and replay
+
+Run the opt-in `forecast-repeat` command on saved real audit exports. The example runs offline and returns counts, the historical prior and the probability of a mention on one future answer. [2A command and input format](../../../docs/2a-simulator.md#forecast-a-repeated-merchant-question) · [Example plan](example-plan.json)
 
 For an unchanged merchant, supply one historical row per distinct question for the venue, keyed by exact question identity. The prior excludes that identity across all historical runs. Then supply the count of mentions and scorable answers in the most recent exact-prompt audit. A probability concerns one future answer. The functions have no provider or production dependencies.
 
