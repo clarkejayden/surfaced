@@ -53,6 +53,8 @@ export interface ConfirmedFacts {
   draft: FactSheetDraft;
   sheet: FactSheet;
   unverified: Set<string>;
+  /** The owner confirmed these in Surfaced (not built in). */
+  by_owner?: boolean;
 }
 
 interface FactFile {
@@ -79,6 +81,18 @@ export function confirmedFactsFor(businessId: string): ConfirmedFacts | undefine
   if (!inputs) return undefined;
   const draft = inputs.data.draft as FactSheetDraft;
   return { draft, sheet: confirmFactSheet(draft, inputs.corrections), unverified: new Set(inputs.unverified) };
+}
+
+/**
+ * Facts to grade AI against: built-in ones (above), else the ones the owner
+ * confirmed on the dashboard (src/accuracy/facts-store.ts).
+ */
+export async function factsFor(businessId: string): Promise<ConfirmedFacts | undefined> {
+  const builtIn = confirmedFactsFor(businessId);
+  if (builtIn) return builtIn;
+  const { getConfirmedFacts } = await import("../accuracy/facts-store.js");
+  const stored = await getConfirmedFacts(businessId).catch(() => null);
+  return stored ? { draft: stored.draft, sheet: stored.sheet, unverified: new Set(), by_owner: true } : undefined;
 }
 
 /** The fact questions we score: every question tied to a fact (not the identity probe). */

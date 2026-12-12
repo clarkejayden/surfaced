@@ -7,8 +7,9 @@
 import { batchKey, type AuditBatch } from "./audit-store.js";
 import { auditFiles, exportAudit } from "./export.js";
 import { summarizeAccuracy } from "../accuracy/score.js";
-import { checkFacts, confirmedFactsFor, factActivity } from "./facts-live.js";
+import { checkFacts, factsFor, factActivity } from "./facts-live.js";
 import { attach2b } from "./twob.js";
+import { draftForBusiness } from "../accuracy/draft-live.js";
 import { engineAvailable, type AreaSpec } from "../engines/index.js";
 import { byFastMode } from "../shared/prompts.js";
 import { PROFILES, profileFor, type GridArea, type ProfileId } from "./profiles.js";
@@ -105,9 +106,11 @@ export async function runOnboarding(opts: RunOptions): Promise<DashboardData> {
         .then((image) => image && act("scrape", "Here's your homepage as a guest sees it", { kind: "screenshot", url: site, image }))
         .catch(() => undefined)
     : undefined;
+  let siteText: { url: string; markdown: string } | undefined;
   if (site) {
     try {
       const snap = await snapshotOwnSite(business, site);
+      if (snap) siteText = { url: site, markdown: snap.markdown };
       const words = snap ? snap.markdown.split(/\s+/).length : 0;
       act("scrape", snap ? `Read your website (${words.toLocaleString("en-US")} words)` : "Your website didn't load for us", {
         kind: "page",
@@ -125,7 +128,7 @@ export async function runOnboarding(opts: RunOptions): Promise<DashboardData> {
   act("audit", `Asking ${engines.map((e) => ENGINE_LABELS[e]).join(" and ")} ${total} questions customers ask…`, { kind: "plan", total, engines });
   // Fact checks run beside the audit: each wrong fact reaches the feed as soon
   // as its answer is scored. Only against facts the owner has confirmed.
-  const facts = confirmedFactsFor(business.id);
+  const facts = await factsFor(business.id);
   const factsDone = facts
     ? checkFacts({
         facts,
@@ -224,6 +227,9 @@ export async function runOnboarding(opts: RunOptions): Promise<DashboardData> {
     place: place && { category: place.category, address: place.address, rating: place.rating, reviews: place.reviews },
   });
   if (facts) data = attach2b(data, { draft: facts.draft, sheet: facts.sheet, unverified: facts.unverified, accuracy: summarizeAccuracy(factResults) });
+  if (facts?.by_owner) data.facts_by_owner = true;
+  // No confirmed facts yet: pre-fill them from the listing and website for the owner to confirm.
+  else data.fact_draft = draftForBusiness({ id: business.id, name: business.name, website: site }, area.label, { place, site: siteText });
   await Promise.race([shot, new Promise((r) => setTimeout(r, 1500))]);
   emit("audit", data.visibility.headline_text);
   emit("done", "Your results are ready", { business_id: business.id });

@@ -14,6 +14,7 @@ import { mountPlan, type PlanVerdict } from "./plan-view.js";
 import { cap, ENGINE, fixIcon, greeting, host, icon, initials, INSIGHT_ICON, signed } from "./shared.js";
 import { type CitationItem, Citations } from "@/components/agents/citations";
 import { ApplyDialog } from "./ApplyDialog";
+import { ConfirmFacts } from "./ConfirmFacts";
 import { Monitor } from "./Monitor";
 import { Recheck } from "./Recheck";
 
@@ -243,7 +244,7 @@ export function Dashboard({ d, onHome, onOpen }: { d: DashboardData; onHome: () 
               </div>
             </section>
           )}
-          {(d.facts || d.accuracy) && <Facts d={d} />}
+          {d.fact_draft && !d.facts ? <ConfirmFacts d={d} onConfirmed={onOpen} /> : (d.facts || d.accuracy) && <Facts d={d} />}
           {fixes.length > 0 && !plan && <Fixes d={d} selected={fixId} onSelect={setFixId} />}
 
           <footer className="foot">
@@ -517,15 +518,20 @@ function Reason({ i }: { i: Insight }) {
 function Facts({ d }: { d: DashboardData }) {
   const a = d.accuracy;
   const wrong = a?.items.filter((i) => i.label !== "correct") ?? [];
-  const [confirmed, setConfirmed] = useState<Set<string>>(new Set());
+  const [confirmed, setConfirmed] = useState<Set<string>>(() => new Set(d.facts_by_owner ? (d.facts ?? []).map((f) => f.key) : []));
   return (
     <section id="facts" className="block">
       <header className="block-h">
         <div>
           <h2>Your facts</h2>
           <p>
-            {a ? `AI gets ${a.correct} of ${a.measured} right. ` : ""}Confirm what's true and we'll check AI against it. Scored separately from being
-            recommended.
+            {a ? `AI gets ${a.correct} of ${a.measured} right. ` : ""}
+            {d.facts_by_owner
+              ? a
+                ? "Checked against the facts you confirmed. "
+                : "You've confirmed these. We couldn't ask AI about them just now; your next check will. "
+              : "Confirm what's true and we'll check AI against it. "}
+            Scored separately from being recommended.
           </p>
         </div>
       </header>
