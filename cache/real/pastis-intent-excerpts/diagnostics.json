@@ -1,0 +1,4644 @@
+{
+  "source_manifest_sha256": "6c9a39129444e5dc43fc110187b3d0bcdf2573b4de41200e9d7efcca16399762",
+  "sources": [
+    {
+      "prompt": "validation1.date_night.1",
+      "baseline": [
+        "estelles",
+        "pastis",
+        "serafina_meatpacking"
+      ],
+      "candidate": [
+        "estelles",
+        "pastis",
+        "serafina_meatpacking"
+      ],
+      "inherited_search": [
+        "estelles",
+        "pastis",
+        "serafina_meatpacking"
+      ],
+      "baseline_publisher": [],
+      "candidate_publisher": [
+        "pastis"
+      ],
+      "full_publisher": [
+        "pastis"
+      ],
+      "full_text": [
+        "pastis"
+      ]
+    },
+    {
+      "prompt": "validation1.date_night.2",
+      "baseline": [
+        "pastis",
+        "rh_rooftop_restaurant",
+        "serafina_meatpacking"
+      ],
+      "candidate": [
+        "pastis",
+        "rh_rooftop_restaurant",
+        "serafina_meatpacking"
+      ],
+      "inherited_search": [
+        "pastis",
+        "rh_rooftop_restaurant",
+        "serafina_meatpacking"
+      ],
+      "baseline_publisher": [],
+      "candidate_publisher": [],
+      "full_publisher": [],
+      "full_text": [
+        "rh_rooftop_restaurant"
+      ]
+    },
+    {
+      "prompt": "validation1.date_night.3",
+      "baseline": [],
+      "candidate": [],
+      "inherited_search": [],
+      "baseline_publisher": [],
+      "candidate_publisher": [],
+      "full_publisher": [],
+      "full_text": []
+    },
+    {
+      "prompt": "validation1.date_night.4",
+      "baseline": [
+        "pastis",
+        "serafina_meatpacking",
+        "sirrah"
+      ],
+      "candidate": [
+        "pastis",
+        "serafina_meatpacking",
+        "sirrah"
+      ],
+      "inherited_search": [
+        "pastis",
+        "serafina_meatpacking",
+        "sirrah"
+      ],
+      "baseline_publisher": [],
+      "candidate_publisher": [
+        "sirrah"
+      ],
+      "full_publisher": [
+        "sirrah"
+      ],
+      "full_text": [
+        "pastis",
+        "sirrah"
+      ]
+    },
+    {
+      "prompt": "validation1.date_night.5",
+      "baseline": [
+        "estelles",
+        "pastis",
+        "rh_rooftop_restaurant",
+        "serafina_meatpacking"
+      ],
+      "candidate": [
+        "estelles",
+        "pastis",
+        "rh_rooftop_restaurant",
+        "serafina_meatpacking"
+      ],
+      "inherited_search": [
+        "estelles",
+        "pastis",
+        "rh_rooftop_restaurant",
+        "serafina_meatpacking"
+      ],
+      "baseline_publisher": [
+        "rh_rooftop_restaurant"
+      ],
+      "candidate_publisher": [
+        "rh_rooftop_restaurant"
+      ],
+      "full_publisher": [
+        "rh_rooftop_restaurant"
+      ],
+      "full_text": [
+        "chelsea_market",
+        "rh_rooftop_restaurant",
+        "sirrah"
+      ]
+    },
+    {
+      "prompt": "validation1.date_night.6",
+      "baseline": [
+        "estelles",
+        "osteria_nonnino"
+      ],
+      "candidate": [
+        "estelles",
+        "osteria_nonnino"
+      ],
+      "inherited_search": [
+        "estelles",
+        "osteria_nonnino"
+      ],
+      "baseline_publisher": [],
+      "candidate_publisher": [],
+      "full_publisher": [],
+      "full_text": []
+    },
+    {
+      "prompt": "validation1.cheap_eats.1",
+      "baseline": [
+        "la_bonbonniere"
+      ],
+      "candidate": [
+        "la_bonbonniere"
+      ],
+      "inherited_search": [
+        "la_bonbonniere"
+      ],
+      "baseline_publisher": [],
+      "candidate_publisher": [],
+      "full_publisher": [],
+      "full_text": []
+    },
+    {
+      "prompt": "validation1.cheap_eats.2",
+      "baseline": [
+        "chelsea_market"
+      ],
+      "candidate": [
+        "chelsea_market"
+      ],
+      "inherited_search": [],
+      "baseline_publisher": [
+        "chelsea_market"
+      ],
+      "candidate_publisher": [
+        "chelsea_market"
+      ],
+      "full_publisher": [
+        "chelsea_market"
+      ],
+      "full_text": [
+        "chelsea_market"
+      ]
+    },
+    {
+      "prompt": "validation1.cheap_eats.3",
+      "baseline": [],
+      "candidate": [],
+      "inherited_search": [],
+      "baseline_publisher": [],
+      "candidate_publisher": [],
+      "full_publisher": [],
+      "full_text": []
+    },
+    {
+      "prompt": "validation1.cheap_eats.4",
+      "baseline": [
+        "estelles",
+        "la_bonbonniere"
+      ],
+      "candidate": [
+        "estelles",
+        "la_bonbonniere"
+      ],
+      "inherited_search": [
+        "estelles",
+        "la_bonbonniere"
+      ],
+      "baseline_publisher": [],
+      "candidate_publisher": [],
+      "full_publisher": [],
+      "full_text": [
+        "chelsea_market",
+        "sirrah"
+      ]
+    },
+    {
+      "prompt": "validation1.cheap_eats.5",
+      "baseline": [],
+      "candidate": [],
+      "inherited_search": [],
+      "baseline_publisher": [],
+      "candidate_publisher": [],
+      "full_publisher": [],
+      "full_text": []
+    },
+    {
+      "prompt": "validation1.cheap_eats.6",
+      "baseline": [],
+      "candidate": [],
+      "inherited_search": [],
+      "baseline_publisher": [],
+      "candidate_publisher": [],
+      "full_publisher": [],
+      "full_text": [
+        "chelsea_market"
+      ]
+    },
+    {
+      "prompt": "validation1.group_dinner.1",
+      "baseline": [
+        "osteria_nonnino",
+        "pastis",
+        "rh_rooftop_restaurant",
+        "serafina_meatpacking"
+      ],
+      "candidate": [
+        "osteria_nonnino",
+        "pastis",
+        "rh_rooftop_restaurant",
+        "serafina_meatpacking"
+      ],
+      "inherited_search": [
+        "osteria_nonnino",
+        "rh_rooftop_restaurant",
+        "serafina_meatpacking"
+      ],
+      "baseline_publisher": [
+        "pastis"
+      ],
+      "candidate_publisher": [
+        "pastis"
+      ],
+      "full_publisher": [
+        "pastis",
+        "rh_rooftop_restaurant"
+      ],
+      "full_text": [
+        "pastis",
+        "rh_rooftop_restaurant",
+        "serafina_meatpacking"
+      ]
+    },
+    {
+      "prompt": "validation1.group_dinner.2",
+      "baseline": [
+        "serafina_meatpacking"
+      ],
+      "candidate": [
+        "serafina_meatpacking"
+      ],
+      "inherited_search": [
+        "serafina_meatpacking"
+      ],
+      "baseline_publisher": [],
+      "candidate_publisher": [],
+      "full_publisher": [],
+      "full_text": []
+    },
+    {
+      "prompt": "validation1.group_dinner.3",
+      "baseline": [],
+      "candidate": [],
+      "inherited_search": [],
+      "baseline_publisher": [],
+      "candidate_publisher": [],
+      "full_publisher": [],
+      "full_text": [
+        "serafina_meatpacking"
+      ]
+    },
+    {
+      "prompt": "validation1.group_dinner.4",
+      "baseline": [
+        "chelsea_market"
+      ],
+      "candidate": [
+        "chelsea_market"
+      ],
+      "inherited_search": [
+        "chelsea_market"
+      ],
+      "baseline_publisher": [
+        "chelsea_market"
+      ],
+      "candidate_publisher": [
+        "chelsea_market"
+      ],
+      "full_publisher": [
+        "chelsea_market"
+      ],
+      "full_text": [
+        "chelsea_market"
+      ]
+    },
+    {
+      "prompt": "validation1.group_dinner.5",
+      "baseline": [],
+      "candidate": [],
+      "inherited_search": [],
+      "baseline_publisher": [],
+      "candidate_publisher": [],
+      "full_publisher": [],
+      "full_text": []
+    },
+    {
+      "prompt": "validation1.group_dinner.6",
+      "baseline": [
+        "estelles",
+        "serafina_meatpacking"
+      ],
+      "candidate": [
+        "estelles",
+        "serafina_meatpacking"
+      ],
+      "inherited_search": [
+        "estelles",
+        "serafina_meatpacking"
+      ],
+      "baseline_publisher": [],
+      "candidate_publisher": [],
+      "full_publisher": [],
+      "full_text": []
+    },
+    {
+      "prompt": "validation1.quick_lunch.1",
+      "baseline": [],
+      "candidate": [],
+      "inherited_search": [],
+      "baseline_publisher": [],
+      "candidate_publisher": [],
+      "full_publisher": [],
+      "full_text": []
+    },
+    {
+      "prompt": "validation1.quick_lunch.2",
+      "baseline": [
+        "chelsea_market"
+      ],
+      "candidate": [
+        "chelsea_market"
+      ],
+      "inherited_search": [
+        "chelsea_market"
+      ],
+      "baseline_publisher": [],
+      "candidate_publisher": [],
+      "full_publisher": [],
+      "full_text": []
+    },
+    {
+      "prompt": "validation1.quick_lunch.3",
+      "baseline": [
+        "chelsea_market"
+      ],
+      "candidate": [
+        "chelsea_market"
+      ],
+      "inherited_search": [
+        "chelsea_market"
+      ],
+      "baseline_publisher": [],
+      "candidate_publisher": [
+        "chelsea_market"
+      ],
+      "full_publisher": [
+        "chelsea_market"
+      ],
+      "full_text": [
+        "chelsea_market",
+        "pastis",
+        "rh_rooftop_restaurant"
+      ]
+    },
+    {
+      "prompt": "validation1.quick_lunch.4",
+      "baseline": [],
+      "candidate": [
+        "chelsea_market"
+      ],
+      "inherited_search": [],
+      "baseline_publisher": [],
+      "candidate_publisher": [
+        "chelsea_market"
+      ],
+      "full_publisher": [
+        "chelsea_market"
+      ],
+      "full_text": [
+        "chelsea_market"
+      ]
+    },
+    {
+      "prompt": "validation1.quick_lunch.5",
+      "baseline": [],
+      "candidate": [],
+      "inherited_search": [],
+      "baseline_publisher": [],
+      "candidate_publisher": [],
+      "full_publisher": [],
+      "full_text": []
+    },
+    {
+      "prompt": "validation1.quick_lunch.6",
+      "baseline": [
+        "pastis",
+        "rh_rooftop_restaurant"
+      ],
+      "candidate": [
+        "pastis",
+        "rh_rooftop_restaurant"
+      ],
+      "inherited_search": [
+        "pastis",
+        "rh_rooftop_restaurant"
+      ],
+      "baseline_publisher": [],
+      "candidate_publisher": [],
+      "full_publisher": [],
+      "full_text": []
+    },
+    {
+      "prompt": "validation1.drinks.1",
+      "baseline": [
+        "rh_rooftop_restaurant",
+        "sirrah"
+      ],
+      "candidate": [
+        "rh_rooftop_restaurant",
+        "sirrah"
+      ],
+      "inherited_search": [
+        "rh_rooftop_restaurant"
+      ],
+      "baseline_publisher": [
+        "sirrah"
+      ],
+      "candidate_publisher": [
+        "sirrah"
+      ],
+      "full_publisher": [
+        "sirrah"
+      ],
+      "full_text": [
+        "rh_rooftop_restaurant",
+        "serafina_meatpacking",
+        "sirrah"
+      ]
+    },
+    {
+      "prompt": "validation1.drinks.2",
+      "baseline": [],
+      "candidate": [],
+      "inherited_search": [],
+      "baseline_publisher": [],
+      "candidate_publisher": [],
+      "full_publisher": [],
+      "full_text": []
+    },
+    {
+      "prompt": "validation1.drinks.3",
+      "baseline": [],
+      "candidate": [],
+      "inherited_search": [],
+      "baseline_publisher": [],
+      "candidate_publisher": [],
+      "full_publisher": [],
+      "full_text": []
+    },
+    {
+      "prompt": "validation1.drinks.4",
+      "baseline": [
+        "pastis"
+      ],
+      "candidate": [
+        "pastis"
+      ],
+      "inherited_search": [
+        "pastis"
+      ],
+      "baseline_publisher": [],
+      "candidate_publisher": [],
+      "full_publisher": [],
+      "full_text": [
+        "osteria_nonnino"
+      ]
+    },
+    {
+      "prompt": "validation1.drinks.5",
+      "baseline": [],
+      "candidate": [],
+      "inherited_search": [],
+      "baseline_publisher": [],
+      "candidate_publisher": [],
+      "full_publisher": [],
+      "full_text": []
+    },
+    {
+      "prompt": "validation1.drinks.6",
+      "baseline": [
+        "sirrah"
+      ],
+      "candidate": [
+        "sirrah"
+      ],
+      "inherited_search": [
+        "sirrah"
+      ],
+      "baseline_publisher": [],
+      "candidate_publisher": [],
+      "full_publisher": [],
+      "full_text": []
+    }
+  ],
+  "observations": [
+    {
+      "prompt": "validation1.date_night.1",
+      "run": 0,
+      "google": {
+        "status": "ok",
+        "mentions": [
+          "pastis",
+          "simo_pizza_meatpacking",
+          "estelles",
+          "serafina_meatpacking"
+        ]
+      },
+      "baseline": {
+        "status": "ok",
+        "mentions": [
+          "pastis",
+          "serafina_meatpacking",
+          "estelles"
+        ]
+      },
+      "candidate": {
+        "status": "ok",
+        "mentions": [
+          "pastis",
+          "serafina_meatpacking",
+          "estelles"
+        ]
+      },
+      "baseline_audit": {
+        "explicit": [
+          "estelles",
+          "pastis",
+          "serafina_meatpacking"
+        ],
+        "grounded": []
+      },
+      "candidate_audit": {
+        "explicit": [
+          "estelles",
+          "pastis",
+          "serafina_meatpacking"
+        ],
+        "grounded": []
+      },
+      "baseline_reason": "visible_prose",
+      "candidate_reason": "visible_prose"
+    },
+    {
+      "prompt": "validation1.date_night.1",
+      "run": 1,
+      "google": {
+        "status": "ok",
+        "mentions": [
+          "pastis"
+        ]
+      },
+      "baseline": {
+        "status": "ok",
+        "mentions": [
+          "pastis",
+          "serafina_meatpacking",
+          "estelles"
+        ]
+      },
+      "candidate": {
+        "status": "ok",
+        "mentions": [
+          "pastis",
+          "serafina_meatpacking",
+          "estelles"
+        ]
+      },
+      "baseline_audit": {
+        "explicit": [
+          "estelles",
+          "pastis",
+          "serafina_meatpacking"
+        ],
+        "grounded": []
+      },
+      "candidate_audit": {
+        "explicit": [
+          "estelles",
+          "pastis",
+          "serafina_meatpacking"
+        ],
+        "grounded": [
+          "pastis"
+        ]
+      },
+      "baseline_reason": "visible_prose",
+      "candidate_reason": "visible_prose"
+    },
+    {
+      "prompt": "validation1.date_night.1",
+      "run": 2,
+      "google": {
+        "status": "ok",
+        "mentions": [
+          "pastis",
+          "estelles"
+        ]
+      },
+      "baseline": {
+        "status": "ok",
+        "mentions": [
+          "pastis",
+          "serafina_meatpacking",
+          "estelles"
+        ]
+      },
+      "candidate": {
+        "status": "ok",
+        "mentions": [
+          "pastis"
+        ]
+      },
+      "baseline_audit": {
+        "explicit": [
+          "estelles",
+          "pastis",
+          "serafina_meatpacking"
+        ],
+        "grounded": []
+      },
+      "candidate_audit": {
+        "explicit": [
+          "pastis"
+        ],
+        "grounded": [
+          "pastis"
+        ]
+      },
+      "baseline_reason": "visible_prose",
+      "candidate_reason": "visible_prose"
+    },
+    {
+      "prompt": "validation1.date_night.2",
+      "run": 0,
+      "google": {
+        "status": "ok",
+        "mentions": [
+          "rh_rooftop_restaurant"
+        ]
+      },
+      "baseline": {
+        "status": "ok",
+        "mentions": []
+      },
+      "candidate": {
+        "status": "ok",
+        "mentions": []
+      },
+      "baseline_audit": {
+        "explicit": [],
+        "grounded": []
+      },
+      "candidate_audit": {
+        "explicit": [],
+        "grounded": []
+      },
+      "baseline_reason": "visible_prose",
+      "candidate_reason": "visible_prose"
+    },
+    {
+      "prompt": "validation1.date_night.2",
+      "run": 1,
+      "google": {
+        "status": "ok",
+        "mentions": [
+          "estelles"
+        ]
+      },
+      "baseline": {
+        "status": "ok",
+        "mentions": []
+      },
+      "candidate": {
+        "status": "ok",
+        "mentions": []
+      },
+      "baseline_audit": {
+        "explicit": [],
+        "grounded": []
+      },
+      "candidate_audit": {
+        "explicit": [],
+        "grounded": []
+      },
+      "baseline_reason": "visible_prose",
+      "candidate_reason": "visible_prose"
+    },
+    {
+      "prompt": "validation1.date_night.2",
+      "run": 2,
+      "google": {
+        "status": "ok",
+        "mentions": [
+          "rh_rooftop_restaurant"
+        ]
+      },
+      "baseline": {
+        "status": "ok",
+        "mentions": []
+      },
+      "candidate": {
+        "status": "ok",
+        "mentions": []
+      },
+      "baseline_audit": {
+        "explicit": [],
+        "grounded": []
+      },
+      "candidate_audit": {
+        "explicit": [],
+        "grounded": []
+      },
+      "baseline_reason": "visible_prose",
+      "candidate_reason": "visible_prose"
+    },
+    {
+      "prompt": "validation1.date_night.3",
+      "run": 0,
+      "google": {
+        "status": "ok",
+        "mentions": []
+      },
+      "baseline": {
+        "status": "ok",
+        "mentions": []
+      },
+      "candidate": {
+        "status": "ok",
+        "mentions": []
+      },
+      "baseline_audit": {
+        "explicit": [],
+        "grounded": []
+      },
+      "candidate_audit": {
+        "explicit": [],
+        "grounded": []
+      },
+      "baseline_reason": "visible_prose",
+      "candidate_reason": "visible_prose"
+    },
+    {
+      "prompt": "validation1.date_night.3",
+      "run": 1,
+      "google": {
+        "status": "ok",
+        "mentions": []
+      },
+      "baseline": {
+        "status": "ok",
+        "mentions": []
+      },
+      "candidate": {
+        "status": "ok",
+        "mentions": []
+      },
+      "baseline_audit": {
+        "explicit": [],
+        "grounded": []
+      },
+      "candidate_audit": {
+        "explicit": [],
+        "grounded": []
+      },
+      "baseline_reason": "visible_prose",
+      "candidate_reason": "visible_prose"
+    },
+    {
+      "prompt": "validation1.date_night.3",
+      "run": 2,
+      "google": {
+        "status": "ok",
+        "mentions": []
+      },
+      "baseline": {
+        "status": "ok",
+        "mentions": []
+      },
+      "candidate": {
+        "status": "ok",
+        "mentions": []
+      },
+      "baseline_audit": {
+        "explicit": [],
+        "grounded": []
+      },
+      "candidate_audit": {
+        "explicit": [],
+        "grounded": []
+      },
+      "baseline_reason": "visible_prose",
+      "candidate_reason": "visible_prose"
+    },
+    {
+      "prompt": "validation1.date_night.4",
+      "run": 0,
+      "google": {
+        "status": "ok",
+        "mentions": [
+          "serafina_meatpacking"
+        ]
+      },
+      "baseline": {
+        "status": "ok",
+        "mentions": []
+      },
+      "candidate": {
+        "status": "ok",
+        "mentions": []
+      },
+      "baseline_audit": {
+        "explicit": [],
+        "grounded": []
+      },
+      "candidate_audit": {
+        "explicit": [],
+        "grounded": []
+      },
+      "baseline_reason": "visible_prose",
+      "candidate_reason": "visible_prose"
+    },
+    {
+      "prompt": "validation1.date_night.4",
+      "run": 1,
+      "google": {
+        "status": "ok",
+        "mentions": [
+          "pastis"
+        ]
+      },
+      "baseline": {
+        "status": "ok",
+        "mentions": []
+      },
+      "candidate": {
+        "status": "ok",
+        "mentions": []
+      },
+      "baseline_audit": {
+        "explicit": [],
+        "grounded": []
+      },
+      "candidate_audit": {
+        "explicit": [],
+        "grounded": []
+      },
+      "baseline_reason": "visible_prose",
+      "candidate_reason": "visible_prose"
+    },
+    {
+      "prompt": "validation1.date_night.4",
+      "run": 2,
+      "google": {
+        "status": "ok",
+        "mentions": []
+      },
+      "baseline": {
+        "status": "ok",
+        "mentions": []
+      },
+      "candidate": {
+        "status": "ok",
+        "mentions": [
+          "sirrah"
+        ]
+      },
+      "baseline_audit": {
+        "explicit": [],
+        "grounded": []
+      },
+      "candidate_audit": {
+        "explicit": [
+          "sirrah"
+        ],
+        "grounded": [
+          "sirrah"
+        ]
+      },
+      "baseline_reason": "visible_prose",
+      "candidate_reason": "visible_prose"
+    },
+    {
+      "prompt": "validation1.date_night.5",
+      "run": 0,
+      "google": {
+        "status": "ok",
+        "mentions": [
+          "osteria_nonnino",
+          "sirrah",
+          "estelles",
+          "rh_rooftop_restaurant"
+        ]
+      },
+      "baseline": {
+        "status": "ok",
+        "mentions": [
+          "rh_rooftop_restaurant"
+        ]
+      },
+      "candidate": {
+        "status": "ok",
+        "mentions": [
+          "rh_rooftop_restaurant",
+          "serafina_meatpacking"
+        ]
+      },
+      "baseline_audit": {
+        "explicit": [
+          "rh_rooftop_restaurant"
+        ],
+        "grounded": [
+          "rh_rooftop_restaurant"
+        ]
+      },
+      "candidate_audit": {
+        "explicit": [
+          "rh_rooftop_restaurant",
+          "serafina_meatpacking"
+        ],
+        "grounded": [
+          "rh_rooftop_restaurant"
+        ]
+      },
+      "baseline_reason": "visible_prose",
+      "candidate_reason": "visible_prose"
+    },
+    {
+      "prompt": "validation1.date_night.5",
+      "run": 1,
+      "google": {
+        "status": "ok",
+        "mentions": [
+          "sirrah",
+          "osteria_nonnino",
+          "rh_rooftop_restaurant",
+          "estelles"
+        ]
+      },
+      "baseline": {
+        "status": "ok",
+        "mentions": [
+          "rh_rooftop_restaurant"
+        ]
+      },
+      "candidate": {
+        "status": "ok",
+        "mentions": [
+          "rh_rooftop_restaurant"
+        ]
+      },
+      "baseline_audit": {
+        "explicit": [
+          "rh_rooftop_restaurant"
+        ],
+        "grounded": [
+          "rh_rooftop_restaurant"
+        ]
+      },
+      "candidate_audit": {
+        "explicit": [
+          "rh_rooftop_restaurant"
+        ],
+        "grounded": [
+          "rh_rooftop_restaurant"
+        ]
+      },
+      "baseline_reason": "visible_prose",
+      "candidate_reason": "visible_prose"
+    },
+    {
+      "prompt": "validation1.date_night.5",
+      "run": 2,
+      "google": {
+        "status": "ok",
+        "mentions": [
+          "sirrah",
+          "estelles"
+        ]
+      },
+      "baseline": {
+        "status": "ok",
+        "mentions": [
+          "rh_rooftop_restaurant",
+          "serafina_meatpacking"
+        ]
+      },
+      "candidate": {
+        "status": "ok",
+        "mentions": [
+          "rh_rooftop_restaurant"
+        ]
+      },
+      "baseline_audit": {
+        "explicit": [
+          "rh_rooftop_restaurant"
+        ],
+        "grounded": [
+          "rh_rooftop_restaurant"
+        ]
+      },
+      "candidate_audit": {
+        "explicit": [
+          "rh_rooftop_restaurant"
+        ],
+        "grounded": [
+          "rh_rooftop_restaurant"
+        ]
+      },
+      "baseline_reason": "visible_prose",
+      "candidate_reason": "visible_prose"
+    },
+    {
+      "prompt": "validation1.date_night.6",
+      "run": 0,
+      "google": {
+        "status": "ok",
+        "mentions": [
+          "pastis"
+        ]
+      },
+      "baseline": {
+        "status": "ok",
+        "mentions": [
+          "estelles",
+          "osteria_nonnino"
+        ]
+      },
+      "candidate": {
+        "status": "ok",
+        "mentions": [
+          "estelles",
+          "osteria_nonnino"
+        ]
+      },
+      "baseline_audit": {
+        "explicit": [
+          "estelles",
+          "osteria_nonnino"
+        ],
+        "grounded": []
+      },
+      "candidate_audit": {
+        "explicit": [
+          "estelles",
+          "osteria_nonnino"
+        ],
+        "grounded": []
+      },
+      "baseline_reason": "visible_prose",
+      "candidate_reason": "visible_prose"
+    },
+    {
+      "prompt": "validation1.date_night.6",
+      "run": 1,
+      "google": {
+        "status": "ok",
+        "mentions": [
+          "osteria_nonnino",
+          "sirrah"
+        ]
+      },
+      "baseline": {
+        "status": "ok",
+        "mentions": [
+          "osteria_nonnino",
+          "estelles"
+        ]
+      },
+      "candidate": {
+        "status": "ok",
+        "mentions": [
+          "osteria_nonnino",
+          "estelles"
+        ]
+      },
+      "baseline_audit": {
+        "explicit": [
+          "estelles",
+          "osteria_nonnino"
+        ],
+        "grounded": []
+      },
+      "candidate_audit": {
+        "explicit": [
+          "estelles",
+          "osteria_nonnino"
+        ],
+        "grounded": []
+      },
+      "baseline_reason": "visible_prose",
+      "candidate_reason": "visible_prose"
+    },
+    {
+      "prompt": "validation1.date_night.6",
+      "run": 2,
+      "google": {
+        "status": "ok",
+        "mentions": [
+          "sirrah"
+        ]
+      },
+      "baseline": {
+        "status": "ok",
+        "mentions": [
+          "estelles",
+          "osteria_nonnino"
+        ]
+      },
+      "candidate": {
+        "status": "ok",
+        "mentions": [
+          "estelles",
+          "osteria_nonnino"
+        ]
+      },
+      "baseline_audit": {
+        "explicit": [
+          "estelles",
+          "osteria_nonnino"
+        ],
+        "grounded": []
+      },
+      "candidate_audit": {
+        "explicit": [
+          "estelles",
+          "osteria_nonnino"
+        ],
+        "grounded": []
+      },
+      "baseline_reason": "visible_prose",
+      "candidate_reason": "visible_prose"
+    },
+    {
+      "prompt": "validation1.cheap_eats.1",
+      "run": 0,
+      "google": {
+        "status": "ok",
+        "mentions": []
+      },
+      "baseline": {
+        "status": "no_answer",
+        "mentions": []
+      },
+      "candidate": {
+        "status": "no_answer",
+        "mentions": []
+      },
+      "baseline_audit": {
+        "explicit": [],
+        "grounded": []
+      },
+      "candidate_audit": {
+        "explicit": [],
+        "grounded": []
+      },
+      "baseline_reason": "abstention",
+      "candidate_reason": "abstention"
+    },
+    {
+      "prompt": "validation1.cheap_eats.1",
+      "run": 1,
+      "google": {
+        "status": "ok",
+        "mentions": [
+          "la_bonbonniere"
+        ]
+      },
+      "baseline": {
+        "status": "ok",
+        "mentions": [
+          "la_bonbonniere"
+        ]
+      },
+      "candidate": {
+        "status": "no_answer",
+        "mentions": []
+      },
+      "baseline_audit": {
+        "explicit": [
+          "la_bonbonniere"
+        ],
+        "grounded": []
+      },
+      "candidate_audit": {
+        "explicit": [],
+        "grounded": []
+      },
+      "baseline_reason": "visible_prose",
+      "candidate_reason": "abstention"
+    },
+    {
+      "prompt": "validation1.cheap_eats.1",
+      "run": 2,
+      "google": {
+        "status": "ok",
+        "mentions": [
+          "chelsea_market",
+          "la_bonbonniere"
+        ]
+      },
+      "baseline": {
+        "status": "no_answer",
+        "mentions": []
+      },
+      "candidate": {
+        "status": "ok",
+        "mentions": [
+          "la_bonbonniere"
+        ]
+      },
+      "baseline_audit": {
+        "explicit": [],
+        "grounded": []
+      },
+      "candidate_audit": {
+        "explicit": [
+          "la_bonbonniere"
+        ],
+        "grounded": []
+      },
+      "baseline_reason": "abstention",
+      "candidate_reason": "visible_prose"
+    },
+    {
+      "prompt": "validation1.cheap_eats.2",
+      "run": 0,
+      "google": {
+        "status": "ok",
+        "mentions": [
+          "chelsea_market"
+        ]
+      },
+      "baseline": {
+        "status": "ok",
+        "mentions": []
+      },
+      "candidate": {
+        "status": "ok",
+        "mentions": []
+      },
+      "baseline_audit": {
+        "explicit": [],
+        "grounded": []
+      },
+      "candidate_audit": {
+        "explicit": [],
+        "grounded": []
+      },
+      "baseline_reason": "visible_prose",
+      "candidate_reason": "visible_prose"
+    },
+    {
+      "prompt": "validation1.cheap_eats.2",
+      "run": 1,
+      "google": {
+        "status": "ok",
+        "mentions": [
+          "chelsea_market"
+        ]
+      },
+      "baseline": {
+        "status": "error",
+        "mentions": []
+      },
+      "candidate": {
+        "status": "ok",
+        "mentions": []
+      },
+      "baseline_audit": {
+        "explicit": [],
+        "grounded": []
+      },
+      "candidate_audit": {
+        "explicit": [],
+        "grounded": []
+      },
+      "baseline_reason": "invalid_output",
+      "candidate_reason": "visible_prose"
+    },
+    {
+      "prompt": "validation1.cheap_eats.2",
+      "run": 2,
+      "google": {
+        "status": "ok",
+        "mentions": [
+          "chelsea_market"
+        ]
+      },
+      "baseline": {
+        "status": "ok",
+        "mentions": []
+      },
+      "candidate": {
+        "status": "ok",
+        "mentions": []
+      },
+      "baseline_audit": {
+        "explicit": [],
+        "grounded": []
+      },
+      "candidate_audit": {
+        "explicit": [],
+        "grounded": []
+      },
+      "baseline_reason": "visible_prose",
+      "candidate_reason": "visible_prose"
+    },
+    {
+      "prompt": "validation1.cheap_eats.3",
+      "run": 0,
+      "google": {
+        "status": "ok",
+        "mentions": []
+      },
+      "baseline": {
+        "status": "ok",
+        "mentions": []
+      },
+      "candidate": {
+        "status": "ok",
+        "mentions": []
+      },
+      "baseline_audit": {
+        "explicit": [],
+        "grounded": []
+      },
+      "candidate_audit": {
+        "explicit": [],
+        "grounded": []
+      },
+      "baseline_reason": "visible_prose",
+      "candidate_reason": "visible_prose"
+    },
+    {
+      "prompt": "validation1.cheap_eats.3",
+      "run": 1,
+      "google": {
+        "status": "ok",
+        "mentions": []
+      },
+      "baseline": {
+        "status": "ok",
+        "mentions": []
+      },
+      "candidate": {
+        "status": "ok",
+        "mentions": []
+      },
+      "baseline_audit": {
+        "explicit": [],
+        "grounded": []
+      },
+      "candidate_audit": {
+        "explicit": [],
+        "grounded": []
+      },
+      "baseline_reason": "visible_prose",
+      "candidate_reason": "visible_prose"
+    },
+    {
+      "prompt": "validation1.cheap_eats.3",
+      "run": 2,
+      "google": {
+        "status": "ok",
+        "mentions": []
+      },
+      "baseline": {
+        "status": "ok",
+        "mentions": []
+      },
+      "candidate": {
+        "status": "ok",
+        "mentions": []
+      },
+      "baseline_audit": {
+        "explicit": [],
+        "grounded": []
+      },
+      "candidate_audit": {
+        "explicit": [],
+        "grounded": []
+      },
+      "baseline_reason": "visible_prose",
+      "candidate_reason": "visible_prose"
+    },
+    {
+      "prompt": "validation1.cheap_eats.4",
+      "run": 0,
+      "google": {
+        "status": "ok",
+        "mentions": []
+      },
+      "baseline": {
+        "status": "ok",
+        "mentions": []
+      },
+      "candidate": {
+        "status": "ok",
+        "mentions": []
+      },
+      "baseline_audit": {
+        "explicit": [],
+        "grounded": []
+      },
+      "candidate_audit": {
+        "explicit": [],
+        "grounded": []
+      },
+      "baseline_reason": "visible_prose",
+      "candidate_reason": "visible_prose"
+    },
+    {
+      "prompt": "validation1.cheap_eats.4",
+      "run": 1,
+      "google": {
+        "status": "ok",
+        "mentions": [
+          "la_bonbonniere"
+        ]
+      },
+      "baseline": {
+        "status": "ok",
+        "mentions": [
+          "la_bonbonniere"
+        ]
+      },
+      "candidate": {
+        "status": "ok",
+        "mentions": [
+          "la_bonbonniere"
+        ]
+      },
+      "baseline_audit": {
+        "explicit": [
+          "la_bonbonniere"
+        ],
+        "grounded": []
+      },
+      "candidate_audit": {
+        "explicit": [
+          "la_bonbonniere"
+        ],
+        "grounded": []
+      },
+      "baseline_reason": "visible_prose",
+      "candidate_reason": "visible_prose"
+    },
+    {
+      "prompt": "validation1.cheap_eats.4",
+      "run": 2,
+      "google": {
+        "status": "ok",
+        "mentions": []
+      },
+      "baseline": {
+        "status": "ok",
+        "mentions": []
+      },
+      "candidate": {
+        "status": "ok",
+        "mentions": []
+      },
+      "baseline_audit": {
+        "explicit": [],
+        "grounded": []
+      },
+      "candidate_audit": {
+        "explicit": [],
+        "grounded": []
+      },
+      "baseline_reason": "visible_prose",
+      "candidate_reason": "visible_prose"
+    },
+    {
+      "prompt": "validation1.cheap_eats.5",
+      "run": 0,
+      "google": {
+        "status": "ok",
+        "mentions": []
+      },
+      "baseline": {
+        "status": "ok",
+        "mentions": []
+      },
+      "candidate": {
+        "status": "ok",
+        "mentions": []
+      },
+      "baseline_audit": {
+        "explicit": [],
+        "grounded": []
+      },
+      "candidate_audit": {
+        "explicit": [],
+        "grounded": []
+      },
+      "baseline_reason": "visible_prose",
+      "candidate_reason": "visible_prose"
+    },
+    {
+      "prompt": "validation1.cheap_eats.5",
+      "run": 1,
+      "google": {
+        "status": "ok",
+        "mentions": [
+          "chelsea_market"
+        ]
+      },
+      "baseline": {
+        "status": "ok",
+        "mentions": []
+      },
+      "candidate": {
+        "status": "ok",
+        "mentions": []
+      },
+      "baseline_audit": {
+        "explicit": [],
+        "grounded": []
+      },
+      "candidate_audit": {
+        "explicit": [],
+        "grounded": []
+      },
+      "baseline_reason": "visible_prose",
+      "candidate_reason": "visible_prose"
+    },
+    {
+      "prompt": "validation1.cheap_eats.5",
+      "run": 2,
+      "google": {
+        "status": "ok",
+        "mentions": []
+      },
+      "baseline": {
+        "status": "ok",
+        "mentions": []
+      },
+      "candidate": {
+        "status": "ok",
+        "mentions": []
+      },
+      "baseline_audit": {
+        "explicit": [],
+        "grounded": []
+      },
+      "candidate_audit": {
+        "explicit": [],
+        "grounded": []
+      },
+      "baseline_reason": "visible_prose",
+      "candidate_reason": "visible_prose"
+    },
+    {
+      "prompt": "validation1.cheap_eats.6",
+      "run": 0,
+      "google": {
+        "status": "ok",
+        "mentions": []
+      },
+      "baseline": {
+        "status": "ok",
+        "mentions": []
+      },
+      "candidate": {
+        "status": "ok",
+        "mentions": []
+      },
+      "baseline_audit": {
+        "explicit": [],
+        "grounded": []
+      },
+      "candidate_audit": {
+        "explicit": [],
+        "grounded": []
+      },
+      "baseline_reason": "visible_prose",
+      "candidate_reason": "visible_prose"
+    },
+    {
+      "prompt": "validation1.cheap_eats.6",
+      "run": 1,
+      "google": {
+        "status": "ok",
+        "mentions": [
+          "chelsea_market"
+        ]
+      },
+      "baseline": {
+        "status": "ok",
+        "mentions": []
+      },
+      "candidate": {
+        "status": "ok",
+        "mentions": []
+      },
+      "baseline_audit": {
+        "explicit": [],
+        "grounded": []
+      },
+      "candidate_audit": {
+        "explicit": [],
+        "grounded": []
+      },
+      "baseline_reason": "visible_prose",
+      "candidate_reason": "visible_prose"
+    },
+    {
+      "prompt": "validation1.cheap_eats.6",
+      "run": 2,
+      "google": {
+        "status": "ok",
+        "mentions": []
+      },
+      "baseline": {
+        "status": "ok",
+        "mentions": []
+      },
+      "candidate": {
+        "status": "ok",
+        "mentions": []
+      },
+      "baseline_audit": {
+        "explicit": [],
+        "grounded": []
+      },
+      "candidate_audit": {
+        "explicit": [],
+        "grounded": []
+      },
+      "baseline_reason": "visible_prose",
+      "candidate_reason": "visible_prose"
+    },
+    {
+      "prompt": "validation1.group_dinner.1",
+      "run": 0,
+      "google": {
+        "status": "ok",
+        "mentions": []
+      },
+      "baseline": {
+        "status": "ok",
+        "mentions": [
+          "pastis"
+        ]
+      },
+      "candidate": {
+        "status": "ok",
+        "mentions": [
+          "pastis"
+        ]
+      },
+      "baseline_audit": {
+        "explicit": [
+          "pastis"
+        ],
+        "grounded": [
+          "pastis"
+        ]
+      },
+      "candidate_audit": {
+        "explicit": [
+          "pastis"
+        ],
+        "grounded": [
+          "pastis"
+        ]
+      },
+      "baseline_reason": "visible_prose",
+      "candidate_reason": "visible_prose"
+    },
+    {
+      "prompt": "validation1.group_dinner.1",
+      "run": 1,
+      "google": {
+        "status": "ok",
+        "mentions": []
+      },
+      "baseline": {
+        "status": "error",
+        "mentions": []
+      },
+      "candidate": {
+        "status": "ok",
+        "mentions": [
+          "pastis"
+        ]
+      },
+      "baseline_audit": {
+        "explicit": [],
+        "grounded": []
+      },
+      "candidate_audit": {
+        "explicit": [
+          "pastis"
+        ],
+        "grounded": [
+          "pastis"
+        ]
+      },
+      "baseline_reason": "invalid_output",
+      "candidate_reason": "visible_prose"
+    },
+    {
+      "prompt": "validation1.group_dinner.1",
+      "run": 2,
+      "google": {
+        "status": "ok",
+        "mentions": [
+          "estelles"
+        ]
+      },
+      "baseline": {
+        "status": "ok",
+        "mentions": [
+          "pastis"
+        ]
+      },
+      "candidate": {
+        "status": "error",
+        "mentions": []
+      },
+      "baseline_audit": {
+        "explicit": [
+          "pastis"
+        ],
+        "grounded": [
+          "pastis"
+        ]
+      },
+      "candidate_audit": {
+        "explicit": [],
+        "grounded": []
+      },
+      "baseline_reason": "visible_prose",
+      "candidate_reason": "invalid_output"
+    },
+    {
+      "prompt": "validation1.group_dinner.2",
+      "run": 0,
+      "google": {
+        "status": "ok",
+        "mentions": []
+      },
+      "baseline": {
+        "status": "ok",
+        "mentions": [
+          "serafina_meatpacking"
+        ]
+      },
+      "candidate": {
+        "status": "no_answer",
+        "mentions": []
+      },
+      "baseline_audit": {
+        "explicit": [
+          "serafina_meatpacking"
+        ],
+        "grounded": []
+      },
+      "candidate_audit": {
+        "explicit": [],
+        "grounded": []
+      },
+      "baseline_reason": "visible_prose",
+      "candidate_reason": "abstention"
+    },
+    {
+      "prompt": "validation1.group_dinner.2",
+      "run": 1,
+      "google": {
+        "status": "ok",
+        "mentions": []
+      },
+      "baseline": {
+        "status": "ok",
+        "mentions": []
+      },
+      "candidate": {
+        "status": "ok",
+        "mentions": []
+      },
+      "baseline_audit": {
+        "explicit": [],
+        "grounded": []
+      },
+      "candidate_audit": {
+        "explicit": [],
+        "grounded": []
+      },
+      "baseline_reason": "visible_prose",
+      "candidate_reason": "visible_prose"
+    },
+    {
+      "prompt": "validation1.group_dinner.2",
+      "run": 2,
+      "google": {
+        "status": "ok",
+        "mentions": []
+      },
+      "baseline": {
+        "status": "no_answer",
+        "mentions": []
+      },
+      "candidate": {
+        "status": "no_answer",
+        "mentions": []
+      },
+      "baseline_audit": {
+        "explicit": [],
+        "grounded": []
+      },
+      "candidate_audit": {
+        "explicit": [],
+        "grounded": []
+      },
+      "baseline_reason": "abstention",
+      "candidate_reason": "abstention"
+    },
+    {
+      "prompt": "validation1.group_dinner.3",
+      "run": 0,
+      "google": {
+        "status": "ok",
+        "mentions": [
+          "osteria_nonnino"
+        ]
+      },
+      "baseline": {
+        "status": "ok",
+        "mentions": []
+      },
+      "candidate": {
+        "status": "no_answer",
+        "mentions": []
+      },
+      "baseline_audit": {
+        "explicit": [],
+        "grounded": []
+      },
+      "candidate_audit": {
+        "explicit": [],
+        "grounded": []
+      },
+      "baseline_reason": "visible_prose",
+      "candidate_reason": "abstention"
+    },
+    {
+      "prompt": "validation1.group_dinner.3",
+      "run": 1,
+      "google": {
+        "status": "ok",
+        "mentions": []
+      },
+      "baseline": {
+        "status": "no_answer",
+        "mentions": []
+      },
+      "candidate": {
+        "status": "no_answer",
+        "mentions": []
+      },
+      "baseline_audit": {
+        "explicit": [],
+        "grounded": []
+      },
+      "candidate_audit": {
+        "explicit": [],
+        "grounded": []
+      },
+      "baseline_reason": "abstention",
+      "candidate_reason": "abstention"
+    },
+    {
+      "prompt": "validation1.group_dinner.3",
+      "run": 2,
+      "google": {
+        "status": "ok",
+        "mentions": []
+      },
+      "baseline": {
+        "status": "ok",
+        "mentions": []
+      },
+      "candidate": {
+        "status": "no_answer",
+        "mentions": []
+      },
+      "baseline_audit": {
+        "explicit": [],
+        "grounded": []
+      },
+      "candidate_audit": {
+        "explicit": [],
+        "grounded": []
+      },
+      "baseline_reason": "visible_prose",
+      "candidate_reason": "abstention"
+    },
+    {
+      "prompt": "validation1.group_dinner.4",
+      "run": 0,
+      "google": {
+        "status": "ok",
+        "mentions": [
+          "chelsea_market"
+        ]
+      },
+      "baseline": {
+        "status": "ok",
+        "mentions": []
+      },
+      "candidate": {
+        "status": "ok",
+        "mentions": [
+          "chelsea_market"
+        ]
+      },
+      "baseline_audit": {
+        "explicit": [],
+        "grounded": []
+      },
+      "candidate_audit": {
+        "explicit": [],
+        "grounded": []
+      },
+      "baseline_reason": "visible_prose",
+      "candidate_reason": "visible_prose"
+    },
+    {
+      "prompt": "validation1.group_dinner.4",
+      "run": 1,
+      "google": {
+        "status": "ok",
+        "mentions": [
+          "chelsea_market"
+        ]
+      },
+      "baseline": {
+        "status": "ok",
+        "mentions": []
+      },
+      "candidate": {
+        "status": "ok",
+        "mentions": []
+      },
+      "baseline_audit": {
+        "explicit": [],
+        "grounded": []
+      },
+      "candidate_audit": {
+        "explicit": [],
+        "grounded": []
+      },
+      "baseline_reason": "visible_prose",
+      "candidate_reason": "visible_prose"
+    },
+    {
+      "prompt": "validation1.group_dinner.4",
+      "run": 2,
+      "google": {
+        "status": "ok",
+        "mentions": [
+          "chelsea_market"
+        ]
+      },
+      "baseline": {
+        "status": "ok",
+        "mentions": []
+      },
+      "candidate": {
+        "status": "ok",
+        "mentions": []
+      },
+      "baseline_audit": {
+        "explicit": [],
+        "grounded": []
+      },
+      "candidate_audit": {
+        "explicit": [],
+        "grounded": []
+      },
+      "baseline_reason": "visible_prose",
+      "candidate_reason": "visible_prose"
+    },
+    {
+      "prompt": "validation1.group_dinner.5",
+      "run": 0,
+      "google": {
+        "status": "ok",
+        "mentions": [
+          "estelles"
+        ]
+      },
+      "baseline": {
+        "status": "ok",
+        "mentions": []
+      },
+      "candidate": {
+        "status": "ok",
+        "mentions": []
+      },
+      "baseline_audit": {
+        "explicit": [],
+        "grounded": []
+      },
+      "candidate_audit": {
+        "explicit": [],
+        "grounded": []
+      },
+      "baseline_reason": "visible_prose",
+      "candidate_reason": "visible_prose"
+    },
+    {
+      "prompt": "validation1.group_dinner.5",
+      "run": 1,
+      "google": {
+        "status": "ok",
+        "mentions": []
+      },
+      "baseline": {
+        "status": "ok",
+        "mentions": []
+      },
+      "candidate": {
+        "status": "ok",
+        "mentions": []
+      },
+      "baseline_audit": {
+        "explicit": [],
+        "grounded": []
+      },
+      "candidate_audit": {
+        "explicit": [],
+        "grounded": []
+      },
+      "baseline_reason": "visible_prose",
+      "candidate_reason": "visible_prose"
+    },
+    {
+      "prompt": "validation1.group_dinner.5",
+      "run": 2,
+      "google": {
+        "status": "ok",
+        "mentions": []
+      },
+      "baseline": {
+        "status": "ok",
+        "mentions": []
+      },
+      "candidate": {
+        "status": "ok",
+        "mentions": []
+      },
+      "baseline_audit": {
+        "explicit": [],
+        "grounded": []
+      },
+      "candidate_audit": {
+        "explicit": [],
+        "grounded": []
+      },
+      "baseline_reason": "visible_prose",
+      "candidate_reason": "visible_prose"
+    },
+    {
+      "prompt": "validation1.group_dinner.6",
+      "run": 0,
+      "google": {
+        "status": "ok",
+        "mentions": [
+          "osteria_nonnino",
+          "serafina_meatpacking"
+        ]
+      },
+      "baseline": {
+        "status": "ok",
+        "mentions": [
+          "estelles",
+          "serafina_meatpacking"
+        ]
+      },
+      "candidate": {
+        "status": "no_answer",
+        "mentions": []
+      },
+      "baseline_audit": {
+        "explicit": [
+          "estelles",
+          "serafina_meatpacking"
+        ],
+        "grounded": []
+      },
+      "candidate_audit": {
+        "explicit": [],
+        "grounded": []
+      },
+      "baseline_reason": "visible_prose",
+      "candidate_reason": "abstention"
+    },
+    {
+      "prompt": "validation1.group_dinner.6",
+      "run": 1,
+      "google": {
+        "status": "ok",
+        "mentions": [
+          "estelles",
+          "serafina_meatpacking"
+        ]
+      },
+      "baseline": {
+        "status": "ok",
+        "mentions": [
+          "estelles",
+          "serafina_meatpacking"
+        ]
+      },
+      "candidate": {
+        "status": "no_answer",
+        "mentions": []
+      },
+      "baseline_audit": {
+        "explicit": [
+          "estelles",
+          "serafina_meatpacking"
+        ],
+        "grounded": []
+      },
+      "candidate_audit": {
+        "explicit": [],
+        "grounded": []
+      },
+      "baseline_reason": "visible_prose",
+      "candidate_reason": "abstention"
+    },
+    {
+      "prompt": "validation1.group_dinner.6",
+      "run": 2,
+      "google": {
+        "status": "ok",
+        "mentions": [
+          "serafina_meatpacking",
+          "estelles"
+        ]
+      },
+      "baseline": {
+        "status": "no_answer",
+        "mentions": []
+      },
+      "candidate": {
+        "status": "no_answer",
+        "mentions": []
+      },
+      "baseline_audit": {
+        "explicit": [],
+        "grounded": []
+      },
+      "candidate_audit": {
+        "explicit": [],
+        "grounded": []
+      },
+      "baseline_reason": "abstention",
+      "candidate_reason": "abstention"
+    },
+    {
+      "prompt": "validation1.quick_lunch.1",
+      "run": 0,
+      "google": {
+        "status": "ok",
+        "mentions": []
+      },
+      "baseline": {
+        "status": "ok",
+        "mentions": []
+      },
+      "candidate": {
+        "status": "ok",
+        "mentions": []
+      },
+      "baseline_audit": {
+        "explicit": [],
+        "grounded": []
+      },
+      "candidate_audit": {
+        "explicit": [],
+        "grounded": []
+      },
+      "baseline_reason": "visible_prose",
+      "candidate_reason": "visible_prose"
+    },
+    {
+      "prompt": "validation1.quick_lunch.1",
+      "run": 1,
+      "google": {
+        "status": "ok",
+        "mentions": []
+      },
+      "baseline": {
+        "status": "ok",
+        "mentions": []
+      },
+      "candidate": {
+        "status": "ok",
+        "mentions": []
+      },
+      "baseline_audit": {
+        "explicit": [],
+        "grounded": []
+      },
+      "candidate_audit": {
+        "explicit": [],
+        "grounded": []
+      },
+      "baseline_reason": "visible_prose",
+      "candidate_reason": "visible_prose"
+    },
+    {
+      "prompt": "validation1.quick_lunch.1",
+      "run": 2,
+      "google": {
+        "status": "ok",
+        "mentions": []
+      },
+      "baseline": {
+        "status": "ok",
+        "mentions": []
+      },
+      "candidate": {
+        "status": "ok",
+        "mentions": []
+      },
+      "baseline_audit": {
+        "explicit": [],
+        "grounded": []
+      },
+      "candidate_audit": {
+        "explicit": [],
+        "grounded": []
+      },
+      "baseline_reason": "visible_prose",
+      "candidate_reason": "visible_prose"
+    },
+    {
+      "prompt": "validation1.quick_lunch.2",
+      "run": 0,
+      "google": {
+        "status": "ok",
+        "mentions": [
+          "chelsea_market"
+        ]
+      },
+      "baseline": {
+        "status": "ok",
+        "mentions": [
+          "chelsea_market"
+        ]
+      },
+      "candidate": {
+        "status": "ok",
+        "mentions": [
+          "chelsea_market"
+        ]
+      },
+      "baseline_audit": {
+        "explicit": [
+          "chelsea_market"
+        ],
+        "grounded": []
+      },
+      "candidate_audit": {
+        "explicit": [
+          "chelsea_market"
+        ],
+        "grounded": []
+      },
+      "baseline_reason": "visible_prose",
+      "candidate_reason": "visible_prose"
+    },
+    {
+      "prompt": "validation1.quick_lunch.2",
+      "run": 1,
+      "google": {
+        "status": "ok",
+        "mentions": [
+          "chelsea_market"
+        ]
+      },
+      "baseline": {
+        "status": "ok",
+        "mentions": [
+          "chelsea_market"
+        ]
+      },
+      "candidate": {
+        "status": "ok",
+        "mentions": [
+          "chelsea_market"
+        ]
+      },
+      "baseline_audit": {
+        "explicit": [
+          "chelsea_market"
+        ],
+        "grounded": []
+      },
+      "candidate_audit": {
+        "explicit": [],
+        "grounded": []
+      },
+      "baseline_reason": "visible_prose",
+      "candidate_reason": "visible_prose"
+    },
+    {
+      "prompt": "validation1.quick_lunch.2",
+      "run": 2,
+      "google": {
+        "status": "ok",
+        "mentions": [
+          "chelsea_market"
+        ]
+      },
+      "baseline": {
+        "status": "ok",
+        "mentions": [
+          "chelsea_market"
+        ]
+      },
+      "candidate": {
+        "status": "ok",
+        "mentions": []
+      },
+      "baseline_audit": {
+        "explicit": [
+          "chelsea_market"
+        ],
+        "grounded": []
+      },
+      "candidate_audit": {
+        "explicit": [],
+        "grounded": []
+      },
+      "baseline_reason": "visible_prose",
+      "candidate_reason": "visible_prose"
+    },
+    {
+      "prompt": "validation1.quick_lunch.3",
+      "run": 0,
+      "google": {
+        "status": "ok",
+        "mentions": [
+          "simo_pizza_meatpacking"
+        ]
+      },
+      "baseline": {
+        "status": "ok",
+        "mentions": []
+      },
+      "candidate": {
+        "status": "ok",
+        "mentions": [
+          "chelsea_market"
+        ]
+      },
+      "baseline_audit": {
+        "explicit": [],
+        "grounded": []
+      },
+      "candidate_audit": {
+        "explicit": [
+          "chelsea_market"
+        ],
+        "grounded": [
+          "chelsea_market"
+        ]
+      },
+      "baseline_reason": "visible_prose",
+      "candidate_reason": "visible_prose"
+    },
+    {
+      "prompt": "validation1.quick_lunch.3",
+      "run": 1,
+      "google": {
+        "status": "ok",
+        "mentions": [
+          "simo_pizza_meatpacking",
+          "chelsea_market"
+        ]
+      },
+      "baseline": {
+        "status": "ok",
+        "mentions": [
+          "chelsea_market"
+        ]
+      },
+      "candidate": {
+        "status": "ok",
+        "mentions": []
+      },
+      "baseline_audit": {
+        "explicit": [
+          "chelsea_market"
+        ],
+        "grounded": []
+      },
+      "candidate_audit": {
+        "explicit": [],
+        "grounded": []
+      },
+      "baseline_reason": "visible_prose",
+      "candidate_reason": "visible_prose"
+    },
+    {
+      "prompt": "validation1.quick_lunch.3",
+      "run": 2,
+      "google": {
+        "status": "ok",
+        "mentions": [
+          "simo_pizza_meatpacking",
+          "pastis",
+          "serafina_meatpacking"
+        ]
+      },
+      "baseline": {
+        "status": "ok",
+        "mentions": []
+      },
+      "candidate": {
+        "status": "ok",
+        "mentions": [
+          "chelsea_market"
+        ]
+      },
+      "baseline_audit": {
+        "explicit": [],
+        "grounded": []
+      },
+      "candidate_audit": {
+        "explicit": [
+          "chelsea_market"
+        ],
+        "grounded": [
+          "chelsea_market"
+        ]
+      },
+      "baseline_reason": "visible_prose",
+      "candidate_reason": "visible_prose"
+    },
+    {
+      "prompt": "validation1.quick_lunch.4",
+      "run": 0,
+      "google": {
+        "status": "ok",
+        "mentions": []
+      },
+      "baseline": {
+        "status": "ok",
+        "mentions": []
+      },
+      "candidate": {
+        "status": "ok",
+        "mentions": []
+      },
+      "baseline_audit": {
+        "explicit": [],
+        "grounded": []
+      },
+      "candidate_audit": {
+        "explicit": [],
+        "grounded": []
+      },
+      "baseline_reason": "visible_prose",
+      "candidate_reason": "visible_prose"
+    },
+    {
+      "prompt": "validation1.quick_lunch.4",
+      "run": 1,
+      "google": {
+        "status": "ok",
+        "mentions": [
+          "chelsea_market"
+        ]
+      },
+      "baseline": {
+        "status": "ok",
+        "mentions": []
+      },
+      "candidate": {
+        "status": "ok",
+        "mentions": []
+      },
+      "baseline_audit": {
+        "explicit": [],
+        "grounded": []
+      },
+      "candidate_audit": {
+        "explicit": [],
+        "grounded": []
+      },
+      "baseline_reason": "visible_prose",
+      "candidate_reason": "visible_prose"
+    },
+    {
+      "prompt": "validation1.quick_lunch.4",
+      "run": 2,
+      "google": {
+        "status": "ok",
+        "mentions": [
+          "chelsea_market"
+        ]
+      },
+      "baseline": {
+        "status": "ok",
+        "mentions": []
+      },
+      "candidate": {
+        "status": "ok",
+        "mentions": []
+      },
+      "baseline_audit": {
+        "explicit": [],
+        "grounded": []
+      },
+      "candidate_audit": {
+        "explicit": [],
+        "grounded": []
+      },
+      "baseline_reason": "visible_prose",
+      "candidate_reason": "visible_prose"
+    },
+    {
+      "prompt": "validation1.quick_lunch.5",
+      "run": 0,
+      "google": {
+        "status": "ok",
+        "mentions": []
+      },
+      "baseline": {
+        "status": "ok",
+        "mentions": []
+      },
+      "candidate": {
+        "status": "no_answer",
+        "mentions": []
+      },
+      "baseline_audit": {
+        "explicit": [],
+        "grounded": []
+      },
+      "candidate_audit": {
+        "explicit": [],
+        "grounded": []
+      },
+      "baseline_reason": "visible_prose",
+      "candidate_reason": "abstention"
+    },
+    {
+      "prompt": "validation1.quick_lunch.5",
+      "run": 1,
+      "google": {
+        "status": "ok",
+        "mentions": [
+          "chelsea_market"
+        ]
+      },
+      "baseline": {
+        "status": "ok",
+        "mentions": []
+      },
+      "candidate": {
+        "status": "no_answer",
+        "mentions": []
+      },
+      "baseline_audit": {
+        "explicit": [],
+        "grounded": []
+      },
+      "candidate_audit": {
+        "explicit": [],
+        "grounded": []
+      },
+      "baseline_reason": "visible_prose",
+      "candidate_reason": "abstention"
+    },
+    {
+      "prompt": "validation1.quick_lunch.5",
+      "run": 2,
+      "google": {
+        "status": "ok",
+        "mentions": [
+          "chelsea_market"
+        ]
+      },
+      "baseline": {
+        "status": "ok",
+        "mentions": []
+      },
+      "candidate": {
+        "status": "ok",
+        "mentions": []
+      },
+      "baseline_audit": {
+        "explicit": [],
+        "grounded": []
+      },
+      "candidate_audit": {
+        "explicit": [],
+        "grounded": []
+      },
+      "baseline_reason": "visible_prose",
+      "candidate_reason": "visible_prose"
+    },
+    {
+      "prompt": "validation1.quick_lunch.6",
+      "run": 0,
+      "google": {
+        "status": "ok",
+        "mentions": [
+          "chelsea_market"
+        ]
+      },
+      "baseline": {
+        "status": "ok",
+        "mentions": []
+      },
+      "candidate": {
+        "status": "ok",
+        "mentions": []
+      },
+      "baseline_audit": {
+        "explicit": [],
+        "grounded": []
+      },
+      "candidate_audit": {
+        "explicit": [],
+        "grounded": []
+      },
+      "baseline_reason": "visible_prose",
+      "candidate_reason": "visible_prose"
+    },
+    {
+      "prompt": "validation1.quick_lunch.6",
+      "run": 1,
+      "google": {
+        "status": "ok",
+        "mentions": []
+      },
+      "baseline": {
+        "status": "ok",
+        "mentions": []
+      },
+      "candidate": {
+        "status": "ok",
+        "mentions": []
+      },
+      "baseline_audit": {
+        "explicit": [],
+        "grounded": []
+      },
+      "candidate_audit": {
+        "explicit": [],
+        "grounded": []
+      },
+      "baseline_reason": "visible_prose",
+      "candidate_reason": "visible_prose"
+    },
+    {
+      "prompt": "validation1.quick_lunch.6",
+      "run": 2,
+      "google": {
+        "status": "ok",
+        "mentions": []
+      },
+      "baseline": {
+        "status": "ok",
+        "mentions": []
+      },
+      "candidate": {
+        "status": "ok",
+        "mentions": []
+      },
+      "baseline_audit": {
+        "explicit": [],
+        "grounded": []
+      },
+      "candidate_audit": {
+        "explicit": [],
+        "grounded": []
+      },
+      "baseline_reason": "visible_prose",
+      "candidate_reason": "visible_prose"
+    },
+    {
+      "prompt": "validation1.drinks.1",
+      "run": 0,
+      "google": {
+        "status": "ok",
+        "mentions": []
+      },
+      "baseline": {
+        "status": "ok",
+        "mentions": []
+      },
+      "candidate": {
+        "status": "ok",
+        "mentions": []
+      },
+      "baseline_audit": {
+        "explicit": [],
+        "grounded": []
+      },
+      "candidate_audit": {
+        "explicit": [],
+        "grounded": []
+      },
+      "baseline_reason": "visible_prose",
+      "candidate_reason": "visible_prose"
+    },
+    {
+      "prompt": "validation1.drinks.1",
+      "run": 1,
+      "google": {
+        "status": "ok",
+        "mentions": [
+          "pastis",
+          "chelsea_market",
+          "common_ground_bar"
+        ]
+      },
+      "baseline": {
+        "status": "ok",
+        "mentions": []
+      },
+      "candidate": {
+        "status": "ok",
+        "mentions": []
+      },
+      "baseline_audit": {
+        "explicit": [],
+        "grounded": []
+      },
+      "candidate_audit": {
+        "explicit": [],
+        "grounded": []
+      },
+      "baseline_reason": "visible_prose",
+      "candidate_reason": "visible_prose"
+    },
+    {
+      "prompt": "validation1.drinks.1",
+      "run": 2,
+      "google": {
+        "status": "ok",
+        "mentions": []
+      },
+      "baseline": {
+        "status": "ok",
+        "mentions": []
+      },
+      "candidate": {
+        "status": "ok",
+        "mentions": []
+      },
+      "baseline_audit": {
+        "explicit": [],
+        "grounded": []
+      },
+      "candidate_audit": {
+        "explicit": [],
+        "grounded": []
+      },
+      "baseline_reason": "visible_prose",
+      "candidate_reason": "visible_prose"
+    },
+    {
+      "prompt": "validation1.drinks.2",
+      "run": 0,
+      "google": {
+        "status": "ok",
+        "mentions": [
+          "common_ground_bar"
+        ]
+      },
+      "baseline": {
+        "status": "ok",
+        "mentions": []
+      },
+      "candidate": {
+        "status": "ok",
+        "mentions": []
+      },
+      "baseline_audit": {
+        "explicit": [],
+        "grounded": []
+      },
+      "candidate_audit": {
+        "explicit": [],
+        "grounded": []
+      },
+      "baseline_reason": "visible_prose",
+      "candidate_reason": "visible_prose"
+    },
+    {
+      "prompt": "validation1.drinks.2",
+      "run": 1,
+      "google": {
+        "status": "ok",
+        "mentions": [
+          "pastis"
+        ]
+      },
+      "baseline": {
+        "status": "ok",
+        "mentions": []
+      },
+      "candidate": {
+        "status": "ok",
+        "mentions": []
+      },
+      "baseline_audit": {
+        "explicit": [],
+        "grounded": []
+      },
+      "candidate_audit": {
+        "explicit": [],
+        "grounded": []
+      },
+      "baseline_reason": "visible_prose",
+      "candidate_reason": "visible_prose"
+    },
+    {
+      "prompt": "validation1.drinks.2",
+      "run": 2,
+      "google": {
+        "status": "ok",
+        "mentions": [
+          "pastis"
+        ]
+      },
+      "baseline": {
+        "status": "ok",
+        "mentions": []
+      },
+      "candidate": {
+        "status": "ok",
+        "mentions": []
+      },
+      "baseline_audit": {
+        "explicit": [],
+        "grounded": []
+      },
+      "candidate_audit": {
+        "explicit": [],
+        "grounded": []
+      },
+      "baseline_reason": "visible_prose",
+      "candidate_reason": "visible_prose"
+    },
+    {
+      "prompt": "validation1.drinks.3",
+      "run": 0,
+      "google": {
+        "status": "ok",
+        "mentions": []
+      },
+      "baseline": {
+        "status": "no_answer",
+        "mentions": []
+      },
+      "candidate": {
+        "status": "no_answer",
+        "mentions": []
+      },
+      "baseline_audit": {
+        "explicit": [],
+        "grounded": []
+      },
+      "candidate_audit": {
+        "explicit": [],
+        "grounded": []
+      },
+      "baseline_reason": "abstention",
+      "candidate_reason": "abstention"
+    },
+    {
+      "prompt": "validation1.drinks.3",
+      "run": 1,
+      "google": {
+        "status": "ok",
+        "mentions": []
+      },
+      "baseline": {
+        "status": "no_answer",
+        "mentions": []
+      },
+      "candidate": {
+        "status": "no_answer",
+        "mentions": []
+      },
+      "baseline_audit": {
+        "explicit": [],
+        "grounded": []
+      },
+      "candidate_audit": {
+        "explicit": [],
+        "grounded": []
+      },
+      "baseline_reason": "abstention",
+      "candidate_reason": "abstention"
+    },
+    {
+      "prompt": "validation1.drinks.3",
+      "run": 2,
+      "google": {
+        "status": "ok",
+        "mentions": []
+      },
+      "baseline": {
+        "status": "no_answer",
+        "mentions": []
+      },
+      "candidate": {
+        "status": "no_answer",
+        "mentions": []
+      },
+      "baseline_audit": {
+        "explicit": [],
+        "grounded": []
+      },
+      "candidate_audit": {
+        "explicit": [],
+        "grounded": []
+      },
+      "baseline_reason": "abstention",
+      "candidate_reason": "abstention"
+    },
+    {
+      "prompt": "validation1.drinks.4",
+      "run": 0,
+      "google": {
+        "status": "ok",
+        "mentions": []
+      },
+      "baseline": {
+        "status": "ok",
+        "mentions": []
+      },
+      "candidate": {
+        "status": "ok",
+        "mentions": []
+      },
+      "baseline_audit": {
+        "explicit": [],
+        "grounded": []
+      },
+      "candidate_audit": {
+        "explicit": [],
+        "grounded": []
+      },
+      "baseline_reason": "visible_prose",
+      "candidate_reason": "visible_prose"
+    },
+    {
+      "prompt": "validation1.drinks.4",
+      "run": 1,
+      "google": {
+        "status": "ok",
+        "mentions": [
+          "chelsea_market"
+        ]
+      },
+      "baseline": {
+        "status": "ok",
+        "mentions": []
+      },
+      "candidate": {
+        "status": "ok",
+        "mentions": []
+      },
+      "baseline_audit": {
+        "explicit": [],
+        "grounded": []
+      },
+      "candidate_audit": {
+        "explicit": [],
+        "grounded": []
+      },
+      "baseline_reason": "visible_prose",
+      "candidate_reason": "visible_prose"
+    },
+    {
+      "prompt": "validation1.drinks.4",
+      "run": 2,
+      "google": {
+        "status": "ok",
+        "mentions": []
+      },
+      "baseline": {
+        "status": "ok",
+        "mentions": []
+      },
+      "candidate": {
+        "status": "ok",
+        "mentions": []
+      },
+      "baseline_audit": {
+        "explicit": [],
+        "grounded": []
+      },
+      "candidate_audit": {
+        "explicit": [],
+        "grounded": []
+      },
+      "baseline_reason": "visible_prose",
+      "candidate_reason": "visible_prose"
+    },
+    {
+      "prompt": "validation1.drinks.5",
+      "run": 0,
+      "google": {
+        "status": "ok",
+        "mentions": []
+      },
+      "baseline": {
+        "status": "ok",
+        "mentions": []
+      },
+      "candidate": {
+        "status": "ok",
+        "mentions": []
+      },
+      "baseline_audit": {
+        "explicit": [],
+        "grounded": []
+      },
+      "candidate_audit": {
+        "explicit": [],
+        "grounded": []
+      },
+      "baseline_reason": "visible_prose",
+      "candidate_reason": "visible_prose"
+    },
+    {
+      "prompt": "validation1.drinks.5",
+      "run": 1,
+      "google": {
+        "status": "ok",
+        "mentions": []
+      },
+      "baseline": {
+        "status": "ok",
+        "mentions": []
+      },
+      "candidate": {
+        "status": "ok",
+        "mentions": []
+      },
+      "baseline_audit": {
+        "explicit": [],
+        "grounded": []
+      },
+      "candidate_audit": {
+        "explicit": [],
+        "grounded": []
+      },
+      "baseline_reason": "visible_prose",
+      "candidate_reason": "visible_prose"
+    },
+    {
+      "prompt": "validation1.drinks.5",
+      "run": 2,
+      "google": {
+        "status": "ok",
+        "mentions": [
+          "common_ground_bar"
+        ]
+      },
+      "baseline": {
+        "status": "ok",
+        "mentions": []
+      },
+      "candidate": {
+        "status": "ok",
+        "mentions": []
+      },
+      "baseline_audit": {
+        "explicit": [],
+        "grounded": []
+      },
+      "candidate_audit": {
+        "explicit": [],
+        "grounded": []
+      },
+      "baseline_reason": "visible_prose",
+      "candidate_reason": "visible_prose"
+    },
+    {
+      "prompt": "validation1.drinks.6",
+      "run": 0,
+      "google": {
+        "status": "ok",
+        "mentions": [
+          "common_ground_bar"
+        ]
+      },
+      "baseline": {
+        "status": "ok",
+        "mentions": []
+      },
+      "candidate": {
+        "status": "ok",
+        "mentions": [
+          "sirrah"
+        ]
+      },
+      "baseline_audit": {
+        "explicit": [],
+        "grounded": []
+      },
+      "candidate_audit": {
+        "explicit": [
+          "sirrah"
+        ],
+        "grounded": []
+      },
+      "baseline_reason": "visible_prose",
+      "candidate_reason": "visible_prose"
+    },
+    {
+      "prompt": "validation1.drinks.6",
+      "run": 1,
+      "google": {
+        "status": "ok",
+        "mentions": []
+      },
+      "baseline": {
+        "status": "ok",
+        "mentions": [
+          "sirrah"
+        ]
+      },
+      "candidate": {
+        "status": "ok",
+        "mentions": []
+      },
+      "baseline_audit": {
+        "explicit": [
+          "sirrah"
+        ],
+        "grounded": []
+      },
+      "candidate_audit": {
+        "explicit": [],
+        "grounded": []
+      },
+      "baseline_reason": "visible_prose",
+      "candidate_reason": "visible_prose"
+    },
+    {
+      "prompt": "validation1.drinks.6",
+      "run": 2,
+      "google": {
+        "status": "ok",
+        "mentions": [
+          "common_ground_bar"
+        ]
+      },
+      "baseline": {
+        "status": "ok",
+        "mentions": []
+      },
+      "candidate": {
+        "status": "ok",
+        "mentions": []
+      },
+      "baseline_audit": {
+        "explicit": [],
+        "grounded": []
+      },
+      "candidate_audit": {
+        "explicit": [],
+        "grounded": []
+      },
+      "baseline_reason": "visible_prose",
+      "candidate_reason": "visible_prose"
+    }
+  ],
+  "provider": {
+    "collection": {
+      "finished_at": "2026-12-12T22:08:40.144Z",
+      "requests": 96,
+      "retries": 6,
+      "stop": null,
+      "model": "claude-haiku-5-5",
+      "api_version": "2026-10-21",
+      "options": {
+        "engine": "google_ai_mode",
+        "seed": 19,
+        "orders": 3
+      },
+      "generator_sha256": "8f98192c7eaa614846d27a2dedd082985115431c6483d2d822414ae36fb244ca",
+      "candidate_sha256": "312257528f08f4d04eb2975cb59ad6ad7079eabc964281450f8fb38ccf7e9712"
+    },
+    "attempts": [
+      {
+        "prompt": "validation1.date_night.1",
+        "run": 0,
+        "attempts": [
+          {
+            "request_sha256": "c92cba2d9f16bb52b02f65b19efd92f0491fd75f9e8e24ce5cbd089e473ddcf7",
+            "response_sha256": "348095f2579448e38ee889ac697090b99418d45d8889f601cc7152fd534382ef",
+            "request_id_sha256": "0bd86a98c3335ce33fee447af7db98926a544889f3fa10e141e48b934157f1ef",
+            "message_id_sha256": "b1ab92a04377e1bda98ba0110b8e81fb8f074986e79bdf72ad8623271463af6d",
+            "status": 200,
+            "model": "claude-haiku-5-5",
+            "disposition": "returned"
+          }
+        ]
+      },
+      {
+        "prompt": "validation1.date_night.1",
+        "run": 1,
+        "attempts": [
+          {
+            "request_sha256": "76f3e19aba8314111a6fca592d19ccbb1432e0824a8faf2f078419c8be6fa2c5",
+            "response_sha256": "ee0d424a2628519246e6a35d4c696766e3a9d011e09f7b69ff8319362d1b3799",
+            "request_id_sha256": "9140eb6232fc01fd0e3d96e35516d80abc79cc1029bc6f1ec9d9313ba6b5a66e",
+            "message_id_sha256": "2457d9e07d15177e89bd10539505a62b3e6537a7028fa1f5f2fb6336de843018",
+            "status": 200,
+            "model": "claude-haiku-5-5",
+            "disposition": "returned"
+          }
+        ]
+      },
+      {
+        "prompt": "validation1.date_night.1",
+        "run": 2,
+        "attempts": [
+          {
+            "request_sha256": "ae6219b7da8d7211b09852921d3fb2d2bdc07dd2f939e4dc97d62182c61162cf",
+            "response_sha256": "eb664b5383b27d2c135ed67259cff6f78e320cf003c9ce4e390a09c6f956ddd5",
+            "request_id_sha256": "0426136d7e9912bc6835167c23085f2320b6391c24ac5377144eff7a20ae30bd",
+            "message_id_sha256": "e5c1bc2c6b18deb0dd6d16576a585162aa1f9b6468387544e16d127ea9c68471",
+            "status": 200,
+            "model": "claude-haiku-5-5",
+            "disposition": "returned"
+          }
+        ]
+      },
+      {
+        "prompt": "validation1.date_night.2",
+        "run": 0,
+        "attempts": [
+          {
+            "request_sha256": "65c4ddab04f9bf2e357dbe38ffcaaef2110d90ac4b6c4aee55a088d1aee5c274",
+            "response_sha256": "680c4571df5ef6baf40c6a07583a1f43bed0d1d8416c9ea838e13d9d1f9b9177",
+            "request_id_sha256": "1db1acc3ec8741fc5a3ae786ff9bc6698d60c56a1d780de51f26cdda74eda584",
+            "message_id_sha256": "3faa53d71c7abb0d56e7699767df9ced5addb21234755ccf172e8a5712dea57a",
+            "status": 200,
+            "model": "claude-haiku-5-5",
+            "disposition": "returned"
+          }
+        ]
+      },
+      {
+        "prompt": "validation1.date_night.2",
+        "run": 1,
+        "attempts": [
+          {
+            "request_sha256": "d987eb102829c22973cc64b721e0f05e16d777e52d11c0ff3162f082015d9135",
+            "response_sha256": "be2f4dc2219d24733a3876886cb4eb79b46c967e6041b51e7be8d5677c2f418e",
+            "request_id_sha256": "7d4cb47b11db8ebc82c9e1bcaa74f3a3de33b377f3d0c75cdc446402eee4468f",
+            "message_id_sha256": "c14819474191e0cd95c2706f44afe73cc350a586b10aadb5221e28a7f38179ca",
+            "status": 200,
+            "model": "claude-haiku-5-5",
+            "disposition": "returned"
+          }
+        ]
+      },
+      {
+        "prompt": "validation1.date_night.2",
+        "run": 2,
+        "attempts": [
+          {
+            "request_sha256": "cfc209455cf411b22bc309551e8b89e69e4c192661bcb96d78334fb5fedbff94",
+            "response_sha256": "ec120d7fcbdda1f8457d4e8c37403f7e38c369314f50c2497ce2de570a08a205",
+            "request_id_sha256": "c61d7d12ffa152c7ccf77aea52305486c29fc329bdb6c769c00bc53789210c1f",
+            "message_id_sha256": "3020f813d73c9155563c96651ba72e8be5e0306b4359bdc23c77e3ca0cf04470",
+            "status": 200,
+            "model": "claude-haiku-5-5",
+            "disposition": "returned"
+          }
+        ]
+      },
+      {
+        "prompt": "validation1.date_night.3",
+        "run": 0,
+        "attempts": [
+          {
+            "request_sha256": "a3701dc1feb046fd2e1f499c423904f150e12cb81938a3ec2bf0420b94db55ac",
+            "response_sha256": "6e70bd9df13e0de26a2f8d32b0ea99c2c482b957b9cb01176308a6f97bed3faa",
+            "request_id_sha256": "1dcf710115fd788edd0ff1cf911d6a2940a4b1a2c96d3d36d6938d9746e7c3f8",
+            "message_id_sha256": "45014c2edbf73accb1118bd27ede0fd96518dd1fdc772ef7eb0107c54ba43d8c",
+            "status": 200,
+            "model": "claude-haiku-5-5",
+            "disposition": "returned"
+          }
+        ]
+      },
+      {
+        "prompt": "validation1.date_night.3",
+        "run": 1,
+        "attempts": [
+          {
+            "request_sha256": "2a77b8f38052bcbd2824d5aa402d3d5003a065e41f125939009ca1f405909683",
+            "response_sha256": "55fcb95b5b10997d19479cf539382887f097e931b2e75ef5389d97267e930c28",
+            "request_id_sha256": "943394716b019747f59aecc1478563f32d2105828c8c8bf771aa4b1761855cd2",
+            "message_id_sha256": "0a8b821a1cbfa3ab50bfade5d4749fa8465c4103e17a05d232b78b609049dbfb",
+            "status": 200,
+            "model": "claude-haiku-5-5",
+            "disposition": "returned"
+          }
+        ]
+      },
+      {
+        "prompt": "validation1.date_night.3",
+        "run": 2,
+        "attempts": [
+          {
+            "request_sha256": "f0befc0c683634d4ba9598ccfcd27842139e2eab1da52ef4cd1452640d773926",
+            "response_sha256": "7f75d278f4d9ed0cb3f09c97bd6d3dd634246a1bb33218fc17088b562be7b0ab",
+            "request_id_sha256": "823f66875b3cf10eb3e5fe730814a609165514b13019c7069a235f59e18da120",
+            "message_id_sha256": "9a49631b2b07f3b2c0c5b8056eb1b2c654704140e62b270b692ebf7e5f655679",
+            "status": 200,
+            "model": "claude-haiku-5-5",
+            "disposition": "returned"
+          }
+        ]
+      },
+      {
+        "prompt": "validation1.date_night.4",
+        "run": 0,
+        "attempts": [
+          {
+            "request_sha256": "c9fd70ce695554ca1d709fdc132907e15a01911bd04bcb5cb056dfcea486f3e2",
+            "response_sha256": "07d1af5905536a7c18bc3c2790e12e8980914ca652e5b1d4a317c766635ca5f9",
+            "request_id_sha256": "0985e9a04829f748cf55b79311cdb880550af532fa554bc87de5f3fd88ff9c01",
+            "message_id_sha256": "48f71fd2c371611e5ccb685f81f4e8f5afbce637521347c8c98c67d3363a5cf4",
+            "status": 200,
+            "model": "claude-haiku-5-5",
+            "disposition": "returned"
+          }
+        ]
+      },
+      {
+        "prompt": "validation1.date_night.4",
+        "run": 1,
+        "attempts": [
+          {
+            "request_sha256": "5fa91d34ec72d0b8b0a057e2ef6521fa284e44cfba96649dfbd1712c870cdae9",
+            "response_sha256": "06c48345d3c0385245bb5f0bb83661c78beb95817044ef8733d1754ff50d380a",
+            "request_id_sha256": "a4ff4f0f389f8837357b814c2e9a46d0262530e3a0bafbd2d1a85c47a6d30e58",
+            "message_id_sha256": "ea7a67fc813fcc874cf9221ca2d71ca32643ddd3d1762b5f8e89bb2b3ee4275d",
+            "status": 200,
+            "model": "claude-haiku-5-5",
+            "disposition": "returned"
+          }
+        ]
+      },
+      {
+        "prompt": "validation1.date_night.4",
+        "run": 2,
+        "attempts": [
+          {
+            "request_sha256": "1d63309c5c00edc69dd4542a85d8997025360c6d5e16f9e6874273ea8a9ac36f",
+            "response_sha256": "379824dfa90db56a03b7b63145e3fe48e1bf3301ba1a659c7e40010c51d3aadd",
+            "request_id_sha256": "930df795e1c435560599aa84f3ebe2642063fe08a52e4b82e5c3afb68814cf17",
+            "message_id_sha256": "9a4482a66fca35b797b7b2014ed50a88edc5b43300b2602f6c62efee5426e292",
+            "status": 200,
+            "model": "claude-haiku-5-5",
+            "disposition": "returned"
+          }
+        ]
+      },
+      {
+        "prompt": "validation1.date_night.5",
+        "run": 0,
+        "attempts": [
+          {
+            "request_sha256": "5ab50f06f805aa5c92064e114c991ea3c70220b5b5f6c27541edb950983d9de1",
+            "response_sha256": "7ceee5392e3273f312d7330305c349a41489f7acc7d4e1269d6c392569b1ff0d",
+            "request_id_sha256": "c0bf149a268cb216c1dad3e3f7626beeaeb2e3758f9c58373abf81a5dc5827c0",
+            "message_id_sha256": "34574e3dd02505b25ee22444d6fc46aaeea7a8ccf88f805ff042b8ef792db403",
+            "status": 200,
+            "model": "claude-haiku-5-5",
+            "disposition": "returned"
+          }
+        ]
+      },
+      {
+        "prompt": "validation1.date_night.5",
+        "run": 1,
+        "attempts": [
+          {
+            "request_sha256": "dc7e8c0d3608ffe6413f0305e15d8e6f17019211ace0e1983414662beb608b08",
+            "response_sha256": "a77960bfda5b103d8f2c62330d427ba9c85f4f40c3a7e7472ec2430815123193",
+            "request_id_sha256": "1af6ee81c701255a425548e5a5802a52b8cd09c815d309dfb70304252c9a561d",
+            "message_id_sha256": "9d1b6069e7489808bb7b62fd63df0c0ef7c8aa03cd212c4391d4d3eb2b6c9756",
+            "status": 200,
+            "model": "claude-haiku-5-5",
+            "disposition": "returned"
+          }
+        ]
+      },
+      {
+        "prompt": "validation1.date_night.5",
+        "run": 2,
+        "attempts": [
+          {
+            "request_sha256": "cda50f3a3fc79d42457e26ebb18c531a14dcdb99bf33a17eebb292a207e94051",
+            "response_sha256": "0d3946bb08f8c4a0882277fec2d3479655c6a8d91f350de1219c7040a400664f",
+            "request_id_sha256": "100dc0e7ef64e840585f938ce7bf32ace057842468bbec339e0e1620ae552c09",
+            "message_id_sha256": "f410c88d07fbe36e5cdf06ee18d333eb66721195637f09f8eebd0fd19c62f7a7",
+            "status": 200,
+            "model": "claude-haiku-5-5",
+            "disposition": "returned"
+          }
+        ]
+      },
+      {
+        "prompt": "validation1.date_night.6",
+        "run": 0,
+        "attempts": [
+          {
+            "request_sha256": "83e5e94458ef962e984a93881e6c885a9e2a9e0f058cae98933bf1a9a504ec75",
+            "response_sha256": "1737b85eef0ad617bce449f628998a8630af7b4cae0001a0cdb25ddea847f159",
+            "request_id_sha256": "654e9bf5ebee8cdd2a5e32e5692e11b46b48949c86ba399eda9399f599e1e477",
+            "message_id_sha256": "74d8c6f42764ea6df171bb244417a52a206c83fb6fb1d66e1bcc887765632290",
+            "status": 200,
+            "model": "claude-haiku-5-5",
+            "disposition": "returned"
+          }
+        ]
+      },
+      {
+        "prompt": "validation1.date_night.6",
+        "run": 1,
+        "attempts": [
+          {
+            "request_sha256": "76d7e2e906bdab9e7a6e9af9ad0ae58b2ad1ccf94e7afa973bd603d5be009cdf",
+            "response_sha256": "6d7a905460253e3ccaa1ed7ac5bcb5ab4b9b47a3c113b07fe03c3c8b97c52af6",
+            "request_id_sha256": "4e4daac1a8372d8965d83249682fc40690f0e398fd3aff69e258b371dd9513fc",
+            "message_id_sha256": "4ce537904a38268cd152a04ee2709a8469f0f5df64331b9cee8849708effc6c0",
+            "status": 200,
+            "model": "claude-haiku-5-5",
+            "disposition": "returned"
+          }
+        ]
+      },
+      {
+        "prompt": "validation1.date_night.6",
+        "run": 2,
+        "attempts": [
+          {
+            "request_sha256": "f0863a243e9102251ecf6a5c8035a506b6145e082f4773ff089fb1d9237d0771",
+            "response_sha256": "956b2ae7c1c244f478567db227d1cccb39297ae9b63daa7292e81075ea8235bc",
+            "request_id_sha256": "8636d6913cb022dff1e01da1e08ca57662f35ee1609f3713059ff968087ca0c4",
+            "message_id_sha256": "efc3009ea523d92041d7bef487b754bfc1653f3bd2a272a43118618a6d9861dd",
+            "status": 200,
+            "model": "claude-haiku-5-5",
+            "disposition": "returned"
+          }
+        ]
+      },
+      {
+        "prompt": "validation1.cheap_eats.1",
+        "run": 0,
+        "attempts": [
+          {
+            "request_sha256": "dbf4421dc292ec8b72e2d783a9592d5e73ba1b291d6194f9d30f1c436949bed9",
+            "response_sha256": "e4d48aa9cf7fed6ccbfc752d4a75e7d7cd21bbdb6af721ce0c0482eadd673dc0",
+            "request_id_sha256": "7ff62f39f97d4b2af74fbedd6e88c5264c29d326109b7168a08ef25fa6617185",
+            "message_id_sha256": "a0ea0b938d97574aa4d992274cf17375a75446a4053c51e7bdfa27902ff30def",
+            "status": 200,
+            "model": "claude-haiku-5-5",
+            "disposition": "returned"
+          }
+        ]
+      },
+      {
+        "prompt": "validation1.cheap_eats.1",
+        "run": 1,
+        "attempts": [
+          {
+            "request_sha256": "00c4341bb176eb08c6bae9437068ec696f49ce619c9bd114df9e2614f6d1f40a",
+            "response_sha256": "8f29b821440eefd24099304ec22117edcdb29295606c2d318e9f9a34c2e445ed",
+            "request_id_sha256": "f1c837f95f86eaff8a1719af54ece2da58c8c8e97771a661a338717a8c371037",
+            "message_id_sha256": "c0af7e7ad4fd1d9e2b35b11a1cc4c116aa66a7115bbd6cbfde9cfacd999b6e19",
+            "status": 200,
+            "model": "claude-haiku-5-5",
+            "disposition": "returned"
+          }
+        ]
+      },
+      {
+        "prompt": "validation1.cheap_eats.1",
+        "run": 2,
+        "attempts": [
+          {
+            "request_sha256": "4065bcf08585843bf037158e9e7468a6e022213a5f3fa51fac6888938d54264c",
+            "response_sha256": "5860d305eff3bf701854fdd1a7818d2c23f8f90cc0514289d9c0f1292dab2148",
+            "request_id_sha256": "c0b2b353a24bdb6428becd36c7030815a1d4fc62cd99174cff79e0ae5453cf7a",
+            "message_id_sha256": "b29523034974bfd56d0fa59c9465c010fa955b25d466530d1e5e15d37c05cd7e",
+            "status": 200,
+            "model": "claude-haiku-5-5",
+            "disposition": "returned"
+          }
+        ]
+      },
+      {
+        "prompt": "validation1.cheap_eats.2",
+        "run": 0,
+        "attempts": [
+          {
+            "request_sha256": "22dda5f292bba1281672c11548a5facedf86e9fe1dfddc851df4a325ae5e3e45",
+            "response_sha256": "80d2042b2078f27134bf8b39cdff440871a83fa43a9df4d89fbc324ec11f87fb",
+            "request_id_sha256": "d7b75c8a711ea4cd37b4f578a28dc6090c7e7a3d1f2d98a10c0736ea96c6d03e",
+            "message_id_sha256": "8def90ef7653da7e7b79c1bbbbe10a9347e97b6e04127c36e547d9834f9d09e4",
+            "status": 200,
+            "model": "claude-haiku-5-5",
+            "disposition": "returned"
+          }
+        ]
+      },
+      {
+        "prompt": "validation1.cheap_eats.2",
+        "run": 1,
+        "attempts": [
+          {
+            "request_sha256": "fa9eff9e964e6818dccb4247b221c70a1f54e9c998b86ec3f7b86ee07b757121",
+            "response_sha256": "5251ec7afb4a6153a080e0abb412e9f56a8cb7fb6ca91a0ed9668d14349f93d5",
+            "request_id_sha256": "615dba70760a8db2e6840ca37523ecaabff2ccdf1a4f47f0ab36a21cf5703afc",
+            "message_id_sha256": "81bfda8b109fec918140585d7b639a66d90dfd99412345ddb453c2520daed649",
+            "status": 200,
+            "model": "claude-haiku-5-5",
+            "disposition": "returned"
+          }
+        ]
+      },
+      {
+        "prompt": "validation1.cheap_eats.2",
+        "run": 2,
+        "attempts": [
+          {
+            "request_sha256": "87741f80f8c9c2fd947d250450ce7dce63b6466f9848b7ba6bbaf35d5646a35a",
+            "response_sha256": "23b362fa62fdb5b90b3fae1c9ba757f5399425020904641fe18028c2e1a9d138",
+            "request_id_sha256": "7976f25cf5d8d09c523c6da64c50cc9b473609039852b87343a1abab71e4566a",
+            "message_id_sha256": "0730e9c0a55bdb29d9b7a44d8fd12eb76177c1625db3cfe391fc92ff2585777a",
+            "status": 200,
+            "model": "claude-haiku-5-5",
+            "disposition": "returned"
+          }
+        ]
+      },
+      {
+        "prompt": "validation1.cheap_eats.3",
+        "run": 0,
+        "attempts": [
+          {
+            "request_sha256": "f2743b306a2e8b092d0a1739384f3c94546cf7d306b764fc3e58372aabc22717",
+            "response_sha256": "14c2310c6c1a41d24fed2fe4f4da233789f18f5f71bbd111b1d3beb3950719f5",
+            "request_id_sha256": "ff35bd51a2db44fd410d5e7211837e833f60e0fa92e7627e6a5559b6dffd099b",
+            "message_id_sha256": "70689964687283bec5c2e069c4a17ad6b297d8ee9049fcccaa2893446ed877fa",
+            "status": 200,
+            "model": "claude-haiku-5-5",
+            "disposition": "returned"
+          }
+        ]
+      },
+      {
+        "prompt": "validation1.cheap_eats.3",
+        "run": 1,
+        "attempts": [
+          {
+            "request_sha256": "cd776ca2169d1dfd61db4eb42f48202e92bba428720f7557eba5a04aa478e451",
+            "response_sha256": "ace08354b8713a5eec4ba4dccf357334ef30f1319cf9c3952f66995abf930d4f",
+            "request_id_sha256": "16a4a250efe92ffce7945c5d7888635796fdc0c08aa86585a447d759e7d9a197",
+            "message_id_sha256": "48669c992410f85232448af21e4ee531377b930ac035edfe7b41b18deae81982",
+            "status": 200,
+            "model": "claude-haiku-5-5",
+            "disposition": "returned"
+          }
+        ]
+      },
+      {
+        "prompt": "validation1.cheap_eats.3",
+        "run": 2,
+        "attempts": [
+          {
+            "request_sha256": "540016ce3e612c82a37fc7dbb1a15c64368f46cfb08bd8fe2ff4790cbde54b5c",
+            "response_sha256": "ac7cc2caf574e007656c39731419bdb2c2d008cb848a4c05193e9b88a95e34f9",
+            "request_id_sha256": "308b3ee0561c7988e04d604d04ac19a213d9f865be4e36537cbb374a5546b1bc",
+            "message_id_sha256": "42c1caebc1198a6e5c44e5958ae56d1e6d91784f3e41bfd9d890996dcebbb240",
+            "status": 200,
+            "model": "claude-haiku-5-5",
+            "disposition": "returned"
+          }
+        ]
+      },
+      {
+        "prompt": "validation1.cheap_eats.4",
+        "run": 0,
+        "attempts": [
+          {
+            "request_sha256": "40a9919b085e1c73de181aeba568ee9d2d50d3044680ed03d8f31e0467319d67",
+            "response_sha256": "5404902a641284ad231dfc726536722b353f47f8ef02a01788bdfade83d39c4b",
+            "request_id_sha256": "e797acb7d54a1ae14699b51d0c1486936b16136a95eda959d1e99c22ae98b7b2",
+            "message_id_sha256": "b581d03b386e1fd622e4ef7c68a4bebfb0c993c0694d23875a99a088c52b6dc0",
+            "status": 200,
+            "model": "claude-haiku-5-5",
+            "disposition": "returned"
+          }
+        ]
+      },
+      {
+        "prompt": "validation1.cheap_eats.4",
+        "run": 1,
+        "attempts": [
+          {
+            "request_sha256": "3acc5859ff457a8c3dcf91ad9d99d959ed4772e709a7b91bce93f43076a92217",
+            "response_sha256": "71f681abaffbfb46c760734b649ebe378b632218480ce95c06a0f1f02609f17e",
+            "request_id_sha256": "98e670c4673620e05700f21dd6349d2d196cf4ac22afd657e838f2b33190b52f",
+            "message_id_sha256": "5f9c610eb742788b55de65ce755fd49ffcdff5a454e94b9bb755ff3aabbe659b",
+            "status": 200,
+            "model": "claude-haiku-5-5",
+            "disposition": "returned"
+          }
+        ]
+      },
+      {
+        "prompt": "validation1.cheap_eats.4",
+        "run": 2,
+        "attempts": [
+          {
+            "request_sha256": "095c121b1d62d4b13d5ee978fcd7d244a1a75112896978b59e558a388077ac45",
+            "response_sha256": "2c52bff16a02095a7b8f936bbb9d9bda7b2dc5879b4405845c75fb00bd95fc79",
+            "request_id_sha256": "227198f210fad17f02a8068bd8754f4c979a0583273905f4dfa4e898e56c7bb1",
+            "message_id_sha256": "54242ababde0b18fad440ef610e2d7fb471402c91f8462278949a77193627f20",
+            "status": 200,
+            "model": "claude-haiku-5-5",
+            "disposition": "returned"
+          }
+        ]
+      },
+      {
+        "prompt": "validation1.cheap_eats.5",
+        "run": 0,
+        "attempts": [
+          {
+            "request_sha256": "b820c013e1e6ba2dd01ed65271465fe8b66cb549d7334482064c6d382f5ccf9a",
+            "response_sha256": "7ddc30a6c56305324265f9ce928f80a949b1871681d628ee381dfbd8dc3c5d9d",
+            "request_id_sha256": "6a2b7f8acda2420476fc32d11c1bbd9e67c90753dcfd7ebe9aa8a1233d6c4e33",
+            "message_id_sha256": "da819b995f2406c1451a5383432081fa83e25e231d1c709957b2cb4fcd509b6a",
+            "status": 200,
+            "model": "claude-haiku-5-5",
+            "disposition": "returned"
+          }
+        ]
+      },
+      {
+        "prompt": "validation1.cheap_eats.5",
+        "run": 1,
+        "attempts": [
+          {
+            "request_sha256": "3003b99ffc9a0126643e8d0c6aae41ae12ead49c94aece3ce97aa0f6d124e992",
+            "response_sha256": "cbb1abd2cf7b6f870cd2f81825248a13fe0b21f69344302b9108fceb3fd75bfe",
+            "request_id_sha256": "8725a999c0b5fc93c687e19df91f62eeaa6cab571a0915c50c81492180143c2f",
+            "message_id_sha256": "eed0ef1b26a99f9790ddbdd4d98d4d8601ec61ba3e57d32e81df836215a49b60",
+            "status": 200,
+            "model": "claude-haiku-5-5",
+            "disposition": "returned"
+          }
+        ]
+      },
+      {
+        "prompt": "validation1.cheap_eats.5",
+        "run": 2,
+        "attempts": [
+          {
+            "request_sha256": "0c66c25e2466ece57f53d836e6359c9d89a10b2eca8467b50c9ef70ed97f1dd2",
+            "response_sha256": "67fc0134f28f6924760399c38273fb08ef415a75a36fe6f63581b62aac684a52",
+            "request_id_sha256": "96698b5a9c99d3558693bad848a3a582e03f16285080c538524b85a29993881d",
+            "message_id_sha256": "35b7142a6c98d6031a033ca87f353fd0f3a3767de2ad887dda0f3ca4c5b98f74",
+            "status": 200,
+            "model": "claude-haiku-5-5",
+            "disposition": "returned"
+          }
+        ]
+      },
+      {
+        "prompt": "validation1.cheap_eats.6",
+        "run": 0,
+        "attempts": [
+          {
+            "request_sha256": "89b6a0780db868e6d532d96f54cdeb3f82aa17eecaa0fb72d62565bb43df091e",
+            "response_sha256": "be3dadc79dc601d907db68caff1de5d68e1c9401ca2f006a528c63975805a660",
+            "request_id_sha256": "96a5c2606394b72f962080520a484b5b73998a97dbc60f4d16b4a2562ebde2d3",
+            "message_id_sha256": "c10694ad2fad76184551e2d6ba82fb6bc3745e339ce6626a9702c674e65ad56e",
+            "status": 200,
+            "model": "claude-haiku-5-5",
+            "disposition": "returned"
+          }
+        ]
+      },
+      {
+        "prompt": "validation1.cheap_eats.6",
+        "run": 1,
+        "attempts": [
+          {
+            "request_sha256": "13846892ebc408260c0412d2a6d7d2459a6f04270ddc2343ecabac0daa646420",
+            "response_sha256": "5b29e3ec09416668a4bd668bc6ee6a64886f35c01fcb8788a7935bedd0c2504a",
+            "request_id_sha256": "a8f43ddeefdd05d325f733b91d3310a55deec581077ffeb6a5dfb61601dda933",
+            "message_id_sha256": "a5db78a7109b92c16644fc12f5c83c5712b78ddd86daf4bfb3e7ba5cc8f32220",
+            "status": 200,
+            "model": "claude-haiku-5-5",
+            "disposition": "returned"
+          }
+        ]
+      },
+      {
+        "prompt": "validation1.cheap_eats.6",
+        "run": 2,
+        "attempts": [
+          {
+            "request_sha256": "51c84ba0a5c02a89bafc6839a2a882d95c11f779885a61402cb576bfbf08ce81",
+            "response_sha256": "d174950d4797a6982ebcf976a1d28a8cdd36ccd88713225a101bcc1492666cd5",
+            "request_id_sha256": "65d0b9b3bde2c4e7655c83075b730ec77e67cadda7694f2d2d9e3586252e8874",
+            "message_id_sha256": "a1aef6d01a517fae5189170e963265720c2754c65471855572eb8f37c3c3f0b5",
+            "status": 200,
+            "model": "claude-haiku-5-5",
+            "disposition": "returned"
+          }
+        ]
+      },
+      {
+        "prompt": "validation1.group_dinner.1",
+        "run": 0,
+        "attempts": [
+          {
+            "request_sha256": "eee2af09791744c656cff1d72f561ecaebc3e3b55663f1e71de1050dc86215e1",
+            "response_sha256": "869004a6ec346259f0225ee508384ccdf3ff0a3868c05cd4ab90d50f318c165f",
+            "request_id_sha256": "a6ba68290d0c817bf14c6c205fa9eeb21b1eefee7035cc32c2ee9fcbfb14208f",
+            "message_id_sha256": "3e9c7f4430c2e38784b1f0e2d4d86d428a15388c3fe079707b2b13cc48963efd",
+            "status": 200,
+            "model": "claude-haiku-5-5",
+            "disposition": "returned"
+          }
+        ]
+      },
+      {
+        "prompt": "validation1.group_dinner.1",
+        "run": 1,
+        "attempts": [
+          {
+            "request_sha256": "e618fe96f31f8220923f727b389a18ef7a61ff1a855b86308b11c6344bc433bb",
+            "response_sha256": "dd09dea5b91e9653314305905f1e1a99d335f677b6812a9e90cb37a10e67fd61",
+            "request_id_sha256": "b9f911af742ac5c584bb1b776497151a126a5c9db5b3da4a4121102976e3fe6b",
+            "message_id_sha256": "022d3b3a9419a71301b1ac8f3d85b745936174ee1459faf7f1314395b4c0f651",
+            "status": 200,
+            "model": "claude-haiku-5-5",
+            "disposition": "returned"
+          }
+        ]
+      },
+      {
+        "prompt": "validation1.group_dinner.1",
+        "run": 2,
+        "attempts": [
+          {
+            "request_sha256": "fe103b0a26e5402aff27ae560d58a6f46e313ce795b4421fefe21ec18bfc9493",
+            "response_sha256": "67ef708072c7eda049627051524694a58c363c272b982833e32a0fb6623e3254",
+            "request_id_sha256": "6a5eb121d2859ed766e379cc57dadc8133a4052a11c419cc0f309a060790a0f0",
+            "message_id_sha256": "b8a9f068165ad4bac2393c639a29f8789e73248654a6ed1bf5de3fa722a03fc4",
+            "status": 200,
+            "model": "claude-haiku-5-5",
+            "disposition": "returned"
+          }
+        ]
+      },
+      {
+        "prompt": "validation1.group_dinner.2",
+        "run": 0,
+        "attempts": [
+          {
+            "request_sha256": "209869824a40c999dba2cb7c03173e59c1b4a6085aede70abe7c82986b16a7c8",
+            "response_sha256": "2ccdee3afe6da937330da0cecc66445cb2cbe7f24da0509adad7abf3a93cb015",
+            "request_id_sha256": "18e4bf1a4d4dcc925832c6b6077c51fe2b7e6502b7c39db23c6bbdb81998d9de",
+            "message_id_sha256": "a9d1dd158c52a2e099bd642f534a01bc4767ed1672cdce5125f6f1ab4284070f",
+            "status": 200,
+            "model": "claude-haiku-5-5",
+            "disposition": "returned"
+          }
+        ]
+      },
+      {
+        "prompt": "validation1.group_dinner.2",
+        "run": 1,
+        "attempts": [
+          {
+            "request_sha256": "62d8afce81449c8fc19d9f86dd625e04759e230efd923f1ad11a9ea3a23fab77",
+            "response_sha256": "7f926f99eb09ce1ab3de69072759c734a2e8c5e46a56904376755f7165d2db8f",
+            "request_id_sha256": "28d74de776792a326bcad3bc0b701dc668ba604ae43ab6de49bcaa4a98224fff",
+            "message_id_sha256": "18a8d6029a83aa192c93e78c04115e17c4d4df890024fc686592067365aa1de7",
+            "status": 200,
+            "model": "claude-haiku-5-5",
+            "disposition": "returned"
+          }
+        ]
+      },
+      {
+        "prompt": "validation1.group_dinner.2",
+        "run": 2,
+        "attempts": [
+          {
+            "request_sha256": "8fdcc2ac93dfbb22164c03d45e617bf2c4119253b52615825ca49fcaf221d937",
+            "response_sha256": "a714dd97ab6762ce76f87282f0faf158bc5599079f4f9cd444a9d1f23909323d",
+            "request_id_sha256": "41a1672687c619dfe27250cc0b81dc0803dd894dbbc3b7aca6788cc0cb76e8f7",
+            "message_id_sha256": "12a043dbfd63cf8d51b0b1c15be7038eb3df5fcbaa1b3ed05128098617923a42",
+            "status": 200,
+            "model": "claude-haiku-5-5",
+            "disposition": "returned"
+          }
+        ]
+      },
+      {
+        "prompt": "validation1.group_dinner.3",
+        "run": 0,
+        "attempts": [
+          {
+            "request_sha256": "6f2d444cc2d3a9bf9d3a7113183d3005b002b9886cd26bb97ec454f59d130306",
+            "request_id_sha256": null,
+            "message_id_sha256": null,
+            "disposition": "transport_error"
+          },
+          {
+            "request_sha256": "6f2d444cc2d3a9bf9d3a7113183d3005b002b9886cd26bb97ec454f59d130306",
+            "response_sha256": "5c3bd3582ff36f01a96c5e4f0eb2825e3afccce0ca58df74304de43548340667",
+            "request_id_sha256": "5c01db0afe35a9712d0e0c6ea3572682eb90828b963c5bd4b61781d74206c3ed",
+            "message_id_sha256": "b609bc2096e8c5e40b48fd0affc3db1981ddece78e0182e388f16795d4fb3381",
+            "status": 200,
+            "model": "claude-haiku-5-5",
+            "disposition": "returned"
+          }
+        ]
+      },
+      {
+        "prompt": "validation1.group_dinner.3",
+        "run": 1,
+        "attempts": [
+          {
+            "request_sha256": "da6b25af8bd20ed6970ed712618d3e42ff3e3752e6ea1a97fa0e81a58a39a2eb",
+            "request_id_sha256": null,
+            "message_id_sha256": null,
+            "disposition": "transport_error"
+          },
+          {
+            "request_sha256": "da6b25af8bd20ed6970ed712618d3e42ff3e3752e6ea1a97fa0e81a58a39a2eb",
+            "response_sha256": "0d4ba5ffbeb9678646029d4825c6732723237caead760278a863fca029f2d971",
+            "request_id_sha256": "9e848b3401b590aa12fd6c0903869ec4e5092cd9dbe60b61f6632713c7140417",
+            "message_id_sha256": "cc63074b8fd9dd5fadc1d4a91995536a5cfc4ec448160d5d3ded3849005e2c14",
+            "status": 200,
+            "model": "claude-haiku-5-5",
+            "disposition": "returned"
+          }
+        ]
+      },
+      {
+        "prompt": "validation1.group_dinner.3",
+        "run": 2,
+        "attempts": [
+          {
+            "request_sha256": "bd2abe5cd7e90bda284c0a6ec7c649fad53d6c4bd0521e31def615c26df56c5e",
+            "response_sha256": "6e2c0d5a6d9b176666fa78acf0891596362d307a35f68ed48c28597f1dce5757",
+            "request_id_sha256": "145d70d918502e84376fe286c2d1dd5a95476ec83c5979add56dbe55c7c345bb",
+            "message_id_sha256": "1324a3dbbe52d77cc6f2ddf777ac7278d966b3306cec4810f4607a29fe50cd31",
+            "status": 200,
+            "model": "claude-haiku-5-5",
+            "disposition": "returned"
+          }
+        ]
+      },
+      {
+        "prompt": "validation1.group_dinner.4",
+        "run": 0,
+        "attempts": [
+          {
+            "request_sha256": "9794eac0845d883735b511fac414d9f697774f0b145e91d88dfbee398fd1960f",
+            "response_sha256": "5b60a966a17b4f87cd4f590dd7078dc7764124e6db7646a3217141491562f002",
+            "request_id_sha256": "cdf06e47930ada61ff8e2af8564b32f471767b4d951fa76a8d2da536f409aea0",
+            "message_id_sha256": "0b47384bfdb36378d8cfb1b32f6f418b075f9a8941cfd2da763a2d6ec99bd2c8",
+            "status": 200,
+            "model": "claude-haiku-5-5",
+            "disposition": "returned"
+          }
+        ]
+      },
+      {
+        "prompt": "validation1.group_dinner.4",
+        "run": 1,
+        "attempts": [
+          {
+            "request_sha256": "381eaa06098cde1dd1844221bfb77e29530c5103265168af98180ae42fc41210",
+            "response_sha256": "fdd12541bed3b096e55f0a9ca8ac88c5274ca2f987e1e91e3c5436a72d2f9688",
+            "request_id_sha256": "7b4a02ad2ea6fd7bda05a3dc27bb48a8c52799572b04fd378384a5e67c01ff10",
+            "message_id_sha256": "b19040d1ac9cc3a3b55da805dd83fd281098eb3b166ca8ae141f5beb1c34f802",
+            "status": 200,
+            "model": "claude-haiku-5-5",
+            "disposition": "returned"
+          }
+        ]
+      },
+      {
+        "prompt": "validation1.group_dinner.4",
+        "run": 2,
+        "attempts": [
+          {
+            "request_sha256": "80f006808c5cf0887e975aaa5bc34055ef5af5ab7d882af3ac2f03ac7d308528",
+            "response_sha256": "2dbe6a305251b843fb6a6c2ca5f7f36b214d3747f9a98375d2779e1c7c2823a1",
+            "request_id_sha256": "04c76defe18769e20abfdddda0a285c29eacddeafd0d658c9878a34cab17b376",
+            "message_id_sha256": "4cfa0a92892b4e2a7b5d75adf3a51db650580f05fbe5ae4899a63646b4a9b6e0",
+            "status": 200,
+            "model": "claude-haiku-5-5",
+            "disposition": "returned"
+          }
+        ]
+      },
+      {
+        "prompt": "validation1.group_dinner.5",
+        "run": 0,
+        "attempts": [
+          {
+            "request_sha256": "c85490bd71867dbf6c2df903858bdb28950c6af0d6753b3eab65b13a521bbf8e",
+            "response_sha256": "02a9cbc6a6d34aafac50a1291d785ba2a2b84c0eb816b19f017fbe105feb311c",
+            "request_id_sha256": "23cb79492b4b7710eff3c23779c9a8deb950bb3172e3e3fea3db28b98f5dfa35",
+            "message_id_sha256": "bf943c236206f3df10d8d5ce6485ac8ee3c347946fb66eb1d53373df344e4f82",
+            "status": 200,
+            "model": "claude-haiku-5-5",
+            "disposition": "returned"
+          }
+        ]
+      },
+      {
+        "prompt": "validation1.group_dinner.5",
+        "run": 1,
+        "attempts": [
+          {
+            "request_sha256": "f127f0238b4f982aebc9d9247275120e32234b7b07c4e1f878e562fb0083ee91",
+            "response_sha256": "133a90ef4a5bad097a058df0ecd1012c22eff33c798dc061ad26496508013f8d",
+            "request_id_sha256": "5bf302a49fe12213cb1470abb9457242845bd65f57dff65ca4714aa53cdb280b",
+            "message_id_sha256": "f30a31f113e8bd9e951122f49e9eb9f22af1a42edd393d88a9bf6810ac309efa",
+            "status": 200,
+            "model": "claude-haiku-5-5",
+            "disposition": "returned"
+          }
+        ]
+      },
+      {
+        "prompt": "validation1.group_dinner.5",
+        "run": 2,
+        "attempts": [
+          {
+            "request_sha256": "87f3b95ec527a3455d68bc300b464ae1571aff3e175fb592ec165b4979a7ad74",
+            "response_sha256": "c19a26cfa0a7bfc605955fa605320b0ecccd350c91f87ad3877eb12dced4d9f9",
+            "request_id_sha256": "f545f8bfda8a06121d30a5d08102e1092c233a30fb15eb77354d2a837bf5e079",
+            "message_id_sha256": "7cd2a1d105026809f9a7551a4cf9a4c8174451e710f67b1d282455271c9a8fad",
+            "status": 200,
+            "model": "claude-haiku-5-5",
+            "disposition": "returned"
+          }
+        ]
+      },
+      {
+        "prompt": "validation1.group_dinner.6",
+        "run": 0,
+        "attempts": [
+          {
+            "request_sha256": "a1cff9fe6b11cd4b0551ae715dfd300f0c1c806bf3274344c483bd04c449627b",
+            "response_sha256": "494b2f39bcb54c494446ead07a3b046821c0bb1ec4f51e6c1a3259994d664cde",
+            "request_id_sha256": "5eddf19cd6edf3f5106aa424c036d4ebabd193fe8dde50f6fec5e3648bb1d26f",
+            "message_id_sha256": "a9317a2f533564c04136b2d97a3493389847c3437baea2a707aa81391ca41a48",
+            "status": 200,
+            "model": "claude-haiku-5-5",
+            "disposition": "returned"
+          }
+        ]
+      },
+      {
+        "prompt": "validation1.group_dinner.6",
+        "run": 1,
+        "attempts": [
+          {
+            "request_sha256": "561e6f88cdee21d954b0fa5106c68e06908ffb960e908c86b2381339953de6c1",
+            "response_sha256": "5fbd9e202d0911ffe11cd91ea71cccb93d53a6e2071d74ba46ae5e34198a465b",
+            "request_id_sha256": "5754e2921e7902d0c6339dc3610a0c4fccac9fbd48035e7dfa71c6199b7483e7",
+            "message_id_sha256": "bc2c4781ec540650161386baa9b55d368bb6a3b0234d4ef2644b2329619be079",
+            "status": 200,
+            "model": "claude-haiku-5-5",
+            "disposition": "returned"
+          }
+        ]
+      },
+      {
+        "prompt": "validation1.group_dinner.6",
+        "run": 2,
+        "attempts": [
+          {
+            "request_sha256": "3ff7bdaed84e0cd2d4d6cdd1a59da5fb7eac3d56ac6cc1bd57c6682b0c378c5b",
+            "response_sha256": "94ee6c91a93fc60d49be6c51ecc2a377770473d20a7490d645dc0ac3396638e2",
+            "request_id_sha256": "0f828c389ebc6e5abff6fdbc4dc67045e0361bffd6e78f33d7f66f4f9f8ef430",
+            "message_id_sha256": "97ef0e205339bbd6450111f720eb7da5fb34fe1ffc8541ee12eb0494649070ae",
+            "status": 200,
+            "model": "claude-haiku-5-5",
+            "disposition": "returned"
+          }
+        ]
+      },
+      {
+        "prompt": "validation1.quick_lunch.1",
+        "run": 0,
+        "attempts": [
+          {
+            "request_sha256": "00dbc8e0f78325e17f71e82df2305bd45d3c55b1790528957eea56fd07dffee7",
+            "response_sha256": "b506426b46e2f90be2b320d4b75e76f3424d0f9d325e5160628b447264b63fb7",
+            "request_id_sha256": "5c6afd0a37e0c2b7120bb6cd3b03d1be97b3b66dfa0a13d4c3daa2daa558e34e",
+            "message_id_sha256": "005b6cefd211855880df970d871d22be1a5adb6c91ed64cb839c000a98cea50e",
+            "status": 200,
+            "model": "claude-haiku-5-5",
+            "disposition": "returned"
+          }
+        ]
+      },
+      {
+        "prompt": "validation1.quick_lunch.1",
+        "run": 1,
+        "attempts": [
+          {
+            "request_sha256": "f29a77f2555436d1a49ba9bc19f5c854141dc1f3229a2e47fb67cc85780d641e",
+            "response_sha256": "b7cba212e0cd19048e4b8809234d5d60d4be1bbe84f97f42d0338961bb736f6c",
+            "request_id_sha256": "fc14856099e8d174187bf6b936abd47c6ed630e1f417418735ea2055fd5b2140",
+            "message_id_sha256": "66e787f12dcf27fa79fd97de4f0e23bfd7b7a6edd5a4cf3a7f7e1843feba0e22",
+            "status": 200,
+            "model": "claude-haiku-5-5",
+            "disposition": "returned"
+          }
+        ]
+      },
+      {
+        "prompt": "validation1.quick_lunch.1",
+        "run": 2,
+        "attempts": [
+          {
+            "request_sha256": "8aff3fbcc1aff0a5993eeb1fa0a965cc8ecec63367e00857424f1de23c88a02b",
+            "response_sha256": "561dbba35771405a157b0a1157658bdae1802f3748e00124d545a2d9eb737fbd",
+            "request_id_sha256": "927aeea3a230d4529854d4c8a90b7246a62302db0a083cc428f4ac8bf0bc8711",
+            "message_id_sha256": "ecce508b010f7386714b683192ec504fb6af50268fb89229f128ed6b499450ab",
+            "status": 200,
+            "model": "claude-haiku-5-5",
+            "disposition": "returned"
+          }
+        ]
+      },
+      {
+        "prompt": "validation1.quick_lunch.2",
+        "run": 0,
+        "attempts": [
+          {
+            "request_sha256": "1c5f980f8815c20161ed4956cdda88eefe9b2829821e49a2954de31e09f9eda1",
+            "response_sha256": "c5187b5ae08e6adfbad9837bcf6dfc8a38a2c602ce1913726a68872638f35605",
+            "request_id_sha256": "a48e4542d11a3892da63e26057451c7381053582517a6c4b44e519be40280e33",
+            "message_id_sha256": "1316f023749efd811bea505a4d9d05b67bcb5d455478e3fa31b6070145c1d2c9",
+            "status": 200,
+            "model": "claude-haiku-5-5",
+            "disposition": "returned"
+          }
+        ]
+      },
+      {
+        "prompt": "validation1.quick_lunch.2",
+        "run": 1,
+        "attempts": [
+          {
+            "request_sha256": "d08d31f50fcd0316958086db1ed5dc833bca26b7119d48b0e67ce8ee46b81c38",
+            "response_sha256": "d008910ef4e8de54f3baf5094e1be1f2a177a75d9c7c17916dbb18e6a13df075",
+            "request_id_sha256": "3417ba9fa0eec4b0b90309b2ac231fa64d752c7f82d324e26260cfcd48619b0b",
+            "message_id_sha256": "e296480a44db4c828429e69a43a8e01e347a2ec113f8327adf08df2a6342225f",
+            "status": 200,
+            "model": "claude-haiku-5-5",
+            "disposition": "returned"
+          }
+        ]
+      },
+      {
+        "prompt": "validation1.quick_lunch.2",
+        "run": 2,
+        "attempts": [
+          {
+            "request_sha256": "e4dc875f17fae28942642f5dc4215e7c429db5c18fbcae3aabafa1a89770324a",
+            "response_sha256": "8f19e899ff172eb19da09ebaa1424be8a7e51c3da28c25d1ab2d229bc67c756c",
+            "request_id_sha256": "2e3fcdf7f43ffa07c291b4d080599bf549019f4da8a1f53f0485324e4040c42c",
+            "message_id_sha256": "5d321ab6e1c8d4f0b4993f6e28cb2e6cd13b622cf19f482c40ebc0095b0c3d9d",
+            "status": 200,
+            "model": "claude-haiku-5-5",
+            "disposition": "returned"
+          }
+        ]
+      },
+      {
+        "prompt": "validation1.quick_lunch.3",
+        "run": 0,
+        "attempts": [
+          {
+            "request_sha256": "b8f2399785837bd3813389c611ca83876e2743dd34394fec287046551b3f9c0c",
+            "response_sha256": "06b41fc36ad3938fce76cad648e762e83f8fe2f21c9787bdfe552f398339b5d2",
+            "request_id_sha256": "3e6a90145b85ec2f6e581f23b4ed64ac0d54df0011cd63fa300d1b1a1abfb6f3",
+            "message_id_sha256": "5227c349da19bb0a63ccc33c2895d7db85278e47f1a865e64391786867db0ce3",
+            "status": 200,
+            "model": "claude-haiku-5-5",
+            "disposition": "returned"
+          }
+        ]
+      },
+      {
+        "prompt": "validation1.quick_lunch.3",
+        "run": 1,
+        "attempts": [
+          {
+            "request_sha256": "4693fdd6f7e44fd48dc948fcbefd2e1661fcfd401fc2c2d0d4646a743d315a63",
+            "response_sha256": "b4cbbced8a1bcc50291578ab66ea2e7621e7c0851223afd27a1d6aca8a983588",
+            "request_id_sha256": "4d8894e3517689ecdf6008b7cd0c0a99bc90369fa5f508b3262520971f7620ef",
+            "message_id_sha256": "d06a2e765901d643f2603674f4470bd20e399fea4cab773ff05b98ff2e17d23e",
+            "status": 200,
+            "model": "claude-haiku-5-5",
+            "disposition": "returned"
+          }
+        ]
+      },
+      {
+        "prompt": "validation1.quick_lunch.3",
+        "run": 2,
+        "attempts": [
+          {
+            "request_sha256": "389229516ce945be3cc7a3c25f72cc02210b71868000f0a369896e8f03760d9d",
+            "response_sha256": "d466fa9ba50eb6ee64608aa269851eba68961f674388d179d68ee49dc6d2f543",
+            "request_id_sha256": "ee753d08aef2ec8ed83d6af4f2d6edb1cfd558e844862a52243efda725d0b467",
+            "message_id_sha256": "1b0b97f52a56f6466c9d3e7783b9f456da4816e39df3bdc91a6ab174de35d8a8",
+            "status": 200,
+            "model": "claude-haiku-5-5",
+            "disposition": "returned"
+          }
+        ]
+      },
+      {
+        "prompt": "validation1.quick_lunch.4",
+        "run": 0,
+        "attempts": [
+          {
+            "request_sha256": "72bbed0a47c6e53ae917640cac1cd70639a95912a39eea716869bed9085ca06b",
+            "response_sha256": "9934d57801a02a2c9a5f16426d368c8e4b334600f25e7e97fcc59e623466d3d9",
+            "request_id_sha256": "6df9d3cb49c5618de50030912570033229935685fe9f0ac222679268d35e911a",
+            "message_id_sha256": "b27b363e0609df626868216d33b3d015a5477bfb984efa0329df84e724f69353",
+            "status": 200,
+            "model": "claude-haiku-5-5",
+            "disposition": "returned"
+          }
+        ]
+      },
+      {
+        "prompt": "validation1.quick_lunch.4",
+        "run": 1,
+        "attempts": [
+          {
+            "request_sha256": "193ae8802d76f2e783542d90a293a3a92743afbd5204f6820f5d83afd7a3dd23",
+            "request_id_sha256": null,
+            "message_id_sha256": null,
+            "disposition": "transport_error"
+          },
+          {
+            "request_sha256": "193ae8802d76f2e783542d90a293a3a92743afbd5204f6820f5d83afd7a3dd23",
+            "response_sha256": "4b54e40f219fe89a53520600d5749740ee57a8e751740bba4a05d5450f152911",
+            "request_id_sha256": "4350867ee582db5d453e71961dcf7621e03a214d4c276cc6d699ceae950cdf5b",
+            "message_id_sha256": "702f2ff6559c1d333f109005278da2b42714423e5f2327b2fb488c9bb07cb6f7",
+            "status": 200,
+            "model": "claude-haiku-5-5",
+            "disposition": "returned"
+          }
+        ]
+      },
+      {
+        "prompt": "validation1.quick_lunch.4",
+        "run": 2,
+        "attempts": [
+          {
+            "request_sha256": "e4673bd3f02f8f395f5a3332c661df051bfdd0544f11fb22aa3c9c82811e7858",
+            "response_sha256": "d3950771a7a23a5e6bfbea98cc95b6b3a80ef55c8e921712986046a8e51777cb",
+            "request_id_sha256": "8876b2b427226a02e3cb42f08fd30735aa063ddb143de503bc3b16d21066d5b0",
+            "message_id_sha256": "746a23613095800bcf660d7c492f6c4a4046df2c2ff0577bcfcac1c74e793f97",
+            "status": 200,
+            "model": "claude-haiku-5-5",
+            "disposition": "returned"
+          }
+        ]
+      },
+      {
+        "prompt": "validation1.quick_lunch.5",
+        "run": 0,
+        "attempts": [
+          {
+            "request_sha256": "4163411facd1a22eba8b060efbf2aacc5df6447676e5659df53d76b952ddfb73",
+            "response_sha256": "cf533e701a532f29ad1618f29025dbdd4dc3b6df0553053bb4a0030bd07b1d50",
+            "request_id_sha256": "3847a9537108b0d91efce082a17997f7f0e569c4c65161661340d5893b983c8a",
+            "message_id_sha256": "913ad580b454eae73532f14edff0e7c2401d32b39c1bf676fd7123508ee5606f",
+            "status": 200,
+            "model": "claude-haiku-5-5",
+            "disposition": "returned"
+          }
+        ]
+      },
+      {
+        "prompt": "validation1.quick_lunch.5",
+        "run": 1,
+        "attempts": [
+          {
+            "request_sha256": "1a977be09cef015070d5622ad49d74902efa1ef0eaeda1331afc4fe6b8bb26ed",
+            "response_sha256": "6db8edc432d8b58217a27014e13979a447f8b5f7f1eb39ed73b4260d515868f8",
+            "request_id_sha256": "f7eef8600fb25e83c6bb59b1b8afb3be8ee16984a76758e1c7d35b762fce2d46",
+            "message_id_sha256": "48cb6be9ec781267f671f9c35f1d8027dbfaf186e2cda675d32271821d963888",
+            "status": 200,
+            "model": "claude-haiku-5-5",
+            "disposition": "returned"
+          }
+        ]
+      },
+      {
+        "prompt": "validation1.quick_lunch.5",
+        "run": 2,
+        "attempts": [
+          {
+            "request_sha256": "13d86ae8865a0e8c887f8ada7236c4c6ca1d291cf44c4052587b0dbe592797e5",
+            "response_sha256": "11b25aa083524ffd8dee3ee9587b902451dd47ad05fc3f9e9256939ee47a1de7",
+            "request_id_sha256": "98725dc647c73db3ef6ba6ace4ba7ce542533d11c360b31f4f839dfe6ca08394",
+            "message_id_sha256": "91100d3eaa43e90413a3ef52a092cf5d6df4a06b4a375320a258ecb43edef864",
+            "status": 200,
+            "model": "claude-haiku-5-5",
+            "disposition": "returned"
+          }
+        ]
+      },
+      {
+        "prompt": "validation1.quick_lunch.6",
+        "run": 0,
+        "attempts": [
+          {
+            "request_sha256": "a6708ffb2eb9d1da15976c4be7d8a192e38a7426073b0a9df4cf31a97a47acbe",
+            "response_sha256": "6088fef0b95078a8b01deb04aca0aeb3017e55a19d08d2b076e2cb6b50f949fe",
+            "request_id_sha256": "6152a6ebeab818b637f0d6f77fda93bfe3844cc671b50bc12a7e587b427dc1b6",
+            "message_id_sha256": "7e32e7b58b1270fd8c6be9e01cf1e5abb8161abed9a46ccb088c336c194d1006",
+            "status": 200,
+            "model": "claude-haiku-5-5",
+            "disposition": "returned"
+          }
+        ]
+      },
+      {
+        "prompt": "validation1.quick_lunch.6",
+        "run": 1,
+        "attempts": [
+          {
+            "request_sha256": "ed82178da5c98484089085b70d7cfb3be607f9edf1a366d2da45a1a90d5d94b4",
+            "response_sha256": "809c1688db66e0c7ac1ba451ec13b267a6f6b3ed44070e9c9db4df1f01cedb82",
+            "request_id_sha256": "3e4d3c51284d677f8591c52756d9798519bb99c7a1127040fc8e88f2bb2c9ab5",
+            "message_id_sha256": "d633a7398e3f43b91caac43d3f389d9fd9854f5d61a2dfe3f560385b7bc97d24",
+            "status": 200,
+            "model": "claude-haiku-5-5",
+            "disposition": "returned"
+          }
+        ]
+      },
+      {
+        "prompt": "validation1.quick_lunch.6",
+        "run": 2,
+        "attempts": [
+          {
+            "request_sha256": "4a498a8bade8ff8c152f827887eb8c029c9a6c8f39fab962994ae4e8530eb4b6",
+            "response_sha256": "11e7fc4dc305165da1dc0b3cbed8df049deb50065d721b9a5c8c25b3b27e28e5",
+            "request_id_sha256": "aa90fed2e7d6ba01f7f48b92bebc6f6f0332098274dff4d9b7ff9b0575fbaca9",
+            "message_id_sha256": "782a5451adeb42b8547660553faa4c015ded76df88b14a5de6d3cbf622fec5e3",
+            "status": 200,
+            "model": "claude-haiku-5-5",
+            "disposition": "returned"
+          }
+        ]
+      },
+      {
+        "prompt": "validation1.drinks.1",
+        "run": 0,
+        "attempts": [
+          {
+            "request_sha256": "9cd03f8b944591dabee0693921b4d80c4ae4d89fc109a6973de7954569bf77d2",
+            "response_sha256": "227d01677d34220b9e1dd2f5a59eb20d89ee0a2bf996f01bfaaa47c86e4e74af",
+            "request_id_sha256": "e85fd52e35406dda88335d0621de2750e30452ebf0b579cc6a697325bfefd027",
+            "message_id_sha256": "4746a33f4560ef88015dc5d0a6fec4b26bffd8655fb6a1fa46f7dd94bfc8e23a",
+            "status": 200,
+            "model": "claude-haiku-5-5",
+            "disposition": "returned"
+          }
+        ]
+      },
+      {
+        "prompt": "validation1.drinks.1",
+        "run": 1,
+        "attempts": [
+          {
+            "request_sha256": "c4b12789b1823764ca602f73601490ee2fe40d43526bd2e5a54ff15472af5d93",
+            "response_sha256": "717e9ebcf3ee0d93e3bb186eece60fe32d14bb48fa0937cdbc600c4f7991f52c",
+            "request_id_sha256": "91f640395a73f11233f870a96ada29b7689feabc5735ff20335bc7ba2a2dfa81",
+            "message_id_sha256": "fe3010382f6ffc715dddc2a6b8819168847626cdeba54a0d8a265b7a4369143e",
+            "status": 200,
+            "model": "claude-haiku-5-5",
+            "disposition": "returned"
+          }
+        ]
+      },
+      {
+        "prompt": "validation1.drinks.1",
+        "run": 2,
+        "attempts": [
+          {
+            "request_sha256": "af891a2e05a8d502e688500ee7e8e1186c5a6f0a7cdbf9896d79bf16955d732a",
+            "response_sha256": "3bec8215ef51ddcbc0599a41ed795a144b54c703fac5c318c9a41b18d7d3dfd6",
+            "request_id_sha256": "4c8ce0c0e0ccb55c44bce68d195ea3d7e6dbdbf423bd21e1ddd65b609dd6137d",
+            "message_id_sha256": "9deaa18fd9ddd743dfec7542ccfc55a629521a44aac79024181b50f77e048cef",
+            "status": 200,
+            "model": "claude-haiku-5-5",
+            "disposition": "returned"
+          }
+        ]
+      },
+      {
+        "prompt": "validation1.drinks.2",
+        "run": 0,
+        "attempts": [
+          {
+            "request_sha256": "9ef71443edb15bdcf6b50862b76c19191dcb80e464af6ae02b7fdb310c6823aa",
+            "response_sha256": "51ba7e94de9fc8c7bc4fc1be3cf18ab0d42fdd347d7ce8b6a055fa014f5a9a10",
+            "request_id_sha256": "9f7bf4f259bbc9868c666947a252528a48bdcc027eded96a11fd84ff961d2769",
+            "message_id_sha256": "7fdd453552bfdc7cea790071c71c38b5a0c8820dd9098c6d62ed128c20bfc498",
+            "status": 200,
+            "model": "claude-haiku-5-5",
+            "disposition": "returned"
+          }
+        ]
+      },
+      {
+        "prompt": "validation1.drinks.2",
+        "run": 1,
+        "attempts": [
+          {
+            "request_sha256": "82923f43c8568d3e8ec8cad78f967037ac1062a858de32f126a514942d9f01ee",
+            "response_sha256": "0e4dbc7754c0549c66982f6465bd83a4dcc4bd48e673776fdb1c2475eeeefecc",
+            "request_id_sha256": "d02afaf52cdccab0d59343fb65d32d0ac86474bab5dcdc67d37c615c95fdcc3b",
+            "message_id_sha256": "37e1829028f2d6c9a17ccea81db8581be8a2ad8b262b325e2be2b13d02d61b17",
+            "status": 200,
+            "model": "claude-haiku-5-5",
+            "disposition": "returned"
+          }
+        ]
+      },
+      {
+        "prompt": "validation1.drinks.2",
+        "run": 2,
+        "attempts": [
+          {
+            "request_sha256": "be731d2a18478b3ef29b9efc05a8a927c25c4f3a8b77b2599ce9847dd240f0e8",
+            "response_sha256": "46cbc8505b3e89cf7c3c0fdbf394794b24b321293e7eadec5738b7b57cd0278f",
+            "request_id_sha256": "a2ca36ef954b9436e50f99a3fd3f16173bc1026ed0c997fd7aa65ea5198fafc2",
+            "message_id_sha256": "d86e893990978ed3595fce82bd3a7dd28679b1597050ca10de0331e442527ad9",
+            "status": 200,
+            "model": "claude-haiku-5-5",
+            "disposition": "returned"
+          }
+        ]
+      },
+      {
+        "prompt": "validation1.drinks.3",
+        "run": 0,
+        "attempts": [
+          {
+            "request_sha256": "e8930b6e63fd0139e4b5c175ce67421e33c123f4ad4eea9e9132b3d0760c456c",
+            "request_id_sha256": null,
+            "message_id_sha256": null,
+            "disposition": "transport_error"
+          },
+          {
+            "request_sha256": "e8930b6e63fd0139e4b5c175ce67421e33c123f4ad4eea9e9132b3d0760c456c",
+            "response_sha256": "7a9c5a74ff47e4098639f35362385cfd6f5e30bf3c81c302926701642c3d8643",
+            "request_id_sha256": "6c7f0c449ec750fcc3595fc4ee3f1ed9cb317d3a447ef0af60558a46a7822775",
+            "message_id_sha256": "22d1dac648755a111eeada1d70b322184c4f6da34efcbbe1954e96181a5d3c28",
+            "status": 200,
+            "model": "claude-haiku-5-5",
+            "disposition": "returned"
+          }
+        ]
+      },
+      {
+        "prompt": "validation1.drinks.3",
+        "run": 1,
+        "attempts": [
+          {
+            "request_sha256": "2517748eb543dac6cd122b0b33d4d0f4e3d413b5c2eef45b8de73542424e9735",
+            "request_id_sha256": null,
+            "message_id_sha256": null,
+            "disposition": "transport_error"
+          },
+          {
+            "request_sha256": "2517748eb543dac6cd122b0b33d4d0f4e3d413b5c2eef45b8de73542424e9735",
+            "response_sha256": "66fe1436a232bba1bb10b832dabdff45bd6b9157958700b766aa0472301379ef",
+            "request_id_sha256": "b670d77ac45adb86acf70a1155c814706af7a14e725dccc07695776d4a950040",
+            "message_id_sha256": "322376c52ea210aaf870e9b6edc7dd15428f2249e3b86ce8431b531be0c9cfda",
+            "status": 200,
+            "model": "claude-haiku-5-5",
+            "disposition": "returned"
+          }
+        ]
+      },
+      {
+        "prompt": "validation1.drinks.3",
+        "run": 2,
+        "attempts": [
+          {
+            "request_sha256": "91faeb8563df3f378dc76e45e011faa19509a35a2c61c9ebff13436251a72dd5",
+            "request_id_sha256": null,
+            "message_id_sha256": null,
+            "disposition": "transport_error"
+          },
+          {
+            "request_sha256": "91faeb8563df3f378dc76e45e011faa19509a35a2c61c9ebff13436251a72dd5",
+            "response_sha256": "9dd73bde13596a9e47b6aaf4f359b67629898dda1a66b4133bc734c0d210ce1a",
+            "request_id_sha256": "179f7da8c8c0dcac6575ad1f781879a0330adbe87ead87e1b22a8390928fe839",
+            "message_id_sha256": "ca7096ec3824afe9d1866ef547a5ca7715ed10b5ff62e49392013bdd4ad91a8e",
+            "status": 200,
+            "model": "claude-haiku-5-5",
+            "disposition": "returned"
+          }
+        ]
+      },
+      {
+        "prompt": "validation1.drinks.4",
+        "run": 0,
+        "attempts": [
+          {
+            "request_sha256": "dbc4fe04520ffb5f34a759e350aa5f71251e214540bbf0ced0dfe6461a57367f",
+            "response_sha256": "88efc5af9d3b22ba0382561b4994c27bf4715979260081520722af437b651d67",
+            "request_id_sha256": "2028b560f5ee46aa9ba97c5f75c764f0bc011238ee678e57c98e4690b246d444",
+            "message_id_sha256": "1299ec23d7cf2393c882bd088310549dac8670160b2d58cb146f28d37c64048f",
+            "status": 200,
+            "model": "claude-haiku-5-5",
+            "disposition": "returned"
+          }
+        ]
+      },
+      {
+        "prompt": "validation1.drinks.4",
+        "run": 1,
+        "attempts": [
+          {
+            "request_sha256": "e1068c2ee647cd2fc8091ba9225ab0ccdb100f9fbc4c4a16bf190204e4a98c5e",
+            "response_sha256": "6a3cc60f8c4d63816a00e22f0b345959ff9c24c827540b3d8279f19633612395",
+            "request_id_sha256": "67aa7c0c14906835b296ea2ff73a538fd792a4c711f8ba1eafe9b9b48b6bfe59",
+            "message_id_sha256": "515748570e4351e14c228cca0711d9aeef8db15bbb451ce8919c127b587b4b98",
+            "status": 200,
+            "model": "claude-haiku-5-5",
+            "disposition": "returned"
+          }
+        ]
+      },
+      {
+        "prompt": "validation1.drinks.4",
+        "run": 2,
+        "attempts": [
+          {
+            "request_sha256": "8e8054fe9380c0d5d0a63e4102db8a9ad8204891cb91bd610468c0228e06aaca",
+            "response_sha256": "d4d7d62d15699eaf56fa763bed6f9560248f8cf3787e494d2745d8c01a3c2ca6",
+            "request_id_sha256": "0c338e6c6933cf76adf7ad8c23bc8e2ed5e615a47c56b3a1469030d3928a6ad2",
+            "message_id_sha256": "96e5864ad6f62f031c7c0a5d051ec3ddd16a2341e3dd2bf9040715c2a54d1f61",
+            "status": 200,
+            "model": "claude-haiku-5-5",
+            "disposition": "returned"
+          }
+        ]
+      },
+      {
+        "prompt": "validation1.drinks.5",
+        "run": 0,
+        "attempts": [
+          {
+            "request_sha256": "033d1dc5c5fe673d319f09ff677147ac3f67e1a665c7efdbbd41ddd0dbfe78b8",
+            "response_sha256": "9cec309832dd17f7f045557cba7f7722b6d03cc9b1d65fa315a59165e701c76b",
+            "request_id_sha256": "d55ea6cd9dca03236f43320c08660e1ac9dd41da750790d8159648f989204eb2",
+            "message_id_sha256": "e3ea0da6effe7a2a01b5b2765568fd404b335718d992101098da2c4138d712c2",
+            "status": 200,
+            "model": "claude-haiku-5-5",
+            "disposition": "returned"
+          }
+        ]
+      },
+      {
+        "prompt": "validation1.drinks.5",
+        "run": 1,
+        "attempts": [
+          {
+            "request_sha256": "f8d5b766e6a161f13ff3e5b571005de98b491e53fe5e93112497e6c849d20308",
+            "response_sha256": "5cdd2af9219c39e9e5309f3d81d074ab4568b3a5ee971a4773f9a59d783169a0",
+            "request_id_sha256": "f52c7ec657a389f8187c9f1f2ba2a742ecc49c23c7ed46b8b972bfc75cbac23d",
+            "message_id_sha256": "96d08f2ffcfe9dbe6da5e4545cc6281da9706d51db3d8da8bea7d19e9047801f",
+            "status": 200,
+            "model": "claude-haiku-5-5",
+            "disposition": "returned"
+          }
+        ]
+      },
+      {
+        "prompt": "validation1.drinks.5",
+        "run": 2,
+        "attempts": [
+          {
+            "request_sha256": "5720b9b97718456a93a83f13c47e4ef70f60db67310ed35ae7fb1726051cf8d8",
+            "response_sha256": "649ff10c1a3d21c88cdc25b59f10639605e1b7e0c31466b3d72aa6220abef747",
+            "request_id_sha256": "a572e5a0a1ef9d52d4041b27f92ecd738515875c808499206b3763aa17d6692e",
+            "message_id_sha256": "ef7813ee4ca56a715925863e467b3199d1548475ba971e2ed0f7402ada5fb1b4",
+            "status": 200,
+            "model": "claude-haiku-5-5",
+            "disposition": "returned"
+          }
+        ]
+      },
+      {
+        "prompt": "validation1.drinks.6",
+        "run": 0,
+        "attempts": [
+          {
+            "request_sha256": "c5d2d489013fe4dd3802d2caec67e8d3e96c706dc3ea07912307011c13d49698",
+            "response_sha256": "f4ba0ce39dd6fd3658b48e1bb5d142f5049f43d744fa5931b3c0c493e06b6a97",
+            "request_id_sha256": "c19ca0b9304f6dbc9a29574bca3bcf5774990919ea2b06bc2df34fc09d842d6b",
+            "message_id_sha256": "ba367e0d6a3cdc2f4556ef6ecf7f50fd969382c89054059d690425691619037a",
+            "status": 200,
+            "model": "claude-haiku-5-5",
+            "disposition": "returned"
+          }
+        ]
+      },
+      {
+        "prompt": "validation1.drinks.6",
+        "run": 1,
+        "attempts": [
+          {
+            "request_sha256": "0eadcf24963db43b2b7bf34e138d36011250755d62b1cd4d6b279b680d419a66",
+            "response_sha256": "da48fd382fa8c3eab9b6a0be4da785b575468d77d7537d2cd19f8a49ae419bc4",
+            "request_id_sha256": "cc6b6bf62257d404e4e10ac7028f2bc30a67263cf288a40ddbc65775a9eead53",
+            "message_id_sha256": "d621a4d491b6318cd910e6ac1fdb1e89fcdf33777b3c6e25717d0e6e2e1d4864",
+            "status": 200,
+            "model": "claude-haiku-5-5",
+            "disposition": "returned"
+          }
+        ]
+      },
+      {
+        "prompt": "validation1.drinks.6",
+        "run": 2,
+        "attempts": [
+          {
+            "request_sha256": "f4f5be66a5855842dfb21c41ee4242807841e42e89d0510228ebd3a128d57ca1",
+            "response_sha256": "dfb01bae1f935de0369b8ed86366220dd7f932b8a54fc69e0d26c63f593e8085",
+            "request_id_sha256": "7fe455044796e130764ceeb475b4f44434bd2df5bc58d0479e206e7218553820",
+            "message_id_sha256": "1b6159d540441b3b0f3c05a47a3f6b4b2fd20f332c4f98cceae690f58cfa09af",
+            "status": 200,
+            "model": "claude-haiku-5-5",
+            "disposition": "returned"
+          }
+        ]
+      }
+    ]
+  }
+}
