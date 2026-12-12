@@ -52,6 +52,30 @@ export interface Business {
   name: string;
   aliases: string[]; // other names an answer might use, e.g. "Da Capo Ristorante"
   domains: string[]; // own sites, e.g. ["dacapony.com"]
+  /** Names that are also ordinary words ("Quad"): they count only in context. See src/scoring/match.ts. */
+  ambiguous?: AmbiguousNameRule;
+}
+
+/**
+ * A stricter rule for names that are also common words. Each occurrence of one
+ * of `names` counts as a mention only when nothing excludes it and either a
+ * `strong_after` word follows it directly or a `context` term is nearby.
+ * Every comparison is on normalized (lowercase) text.
+ */
+export interface AmbiguousNameRule {
+  names: string[];
+  /** Terms that show the business is meant, within `window` characters either side. */
+  context: string[];
+  /** A word straight after the name that settles it ("Quad app"), even after "the". */
+  strong_after: string[];
+  /** A word straight before the name that means something else ("the quad", "Barnard's Quad"). */
+  exclude_before: string[];
+  /** A word straight after the name that means something else ("quad dorms"). */
+  exclude_after: string[];
+  /** Terms nearby that mean a different product with the same name. Overrides everything. */
+  exclude_near: string[];
+  /** Characters either side to search for context. Default 100. */
+  window?: number;
 }
 
 export type SnapshotKind =
