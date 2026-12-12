@@ -332,8 +332,9 @@ export default async (req: Request) => {
         // No audit store (local dev): no history yet.
       }
       const batches = (await Promise.all(summaries.map((b) => store.getBatch(b.key)))).filter((b): b is NonNullable<typeof b> => !!b);
-      const last = batches.at(-1);
-      const prev = batches.at(-2);
+      // Alerts compare the two latest checks that asked AI fresh (replays of the cache aren't news).
+      const pair = m.latestPair(batches);
+      const [prev, last] = pair ?? [undefined, undefined];
       const w = await watch.getWatch(id);
       return json({
         points: batches.map(m.historyPoint),

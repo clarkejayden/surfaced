@@ -175,7 +175,8 @@ export function Checking({ run, onDone, onFail }: { run: CheckRun; onDone: (d: D
     };
     (async () => {
       try {
-        const { run_id } = await startRun(run.business, { website: run.website, sample: run.sample, mode: run.mode });
+        // A full audit collects new data, so it always asks AI fresh (a quick check may reuse cached answers).
+        const { run_id } = await startRun(run.business, { website: run.website, sample: run.sample, mode: run.mode, fresh: run.mode === "full" });
         const data = await followRun(run_id, onEvent);
         if (cancelled) return;
         window.clearInterval(tick);

@@ -112,7 +112,9 @@ function Trend({ points }: { points: MonitorInfo["points"] }) {
         <path d={path} className="mo-line" />
         {shown.map((p, i) => (
           <g key={p.key}>
-            <circle cx={x(i)} cy={y(p.rate!)} r="4" className="mo-dot" />
+            <circle cx={x(i)} cy={y(p.rate!)} r="4" className={`mo-dot ${p.replayed ? "replayed" : ""}`}>
+              {p.replayed && <title>Replayed earlier answers, not a new measurement</title>}
+            </circle>
             <text x={x(i)} y={y(p.rate!) - 9} textAnchor="middle" className="mo-val">
               {p.named}/{p.questions}
             </text>
@@ -121,6 +123,7 @@ function Trend({ points }: { points: MonitorInfo["points"] }) {
       </svg>
       <figcaption>
         Questions where AI names you, over your last {shown.length} check{shown.length === 1 ? "" : "s"} ({day(shown[0]!.created_at)} to {day(shown.at(-1)!.created_at)})
+        {shown.some((p) => p.replayed) ? ". Grey dots replayed earlier answers and aren't compared." : ""}
       </figcaption>
     </figure>
   );

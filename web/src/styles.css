@@ -548,3 +548,4 @@ mark.them { background: none; color: inherit; font-weight: 600; }
 .mo-alerts { margin-top: 6px; }
 .mo-sched { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; font-size: 14px; color: var(--ink-2); margin: 0 0 12px; }
 .mo-sched select { font: inherit; color: var(--ink); border: 1px solid var(--line); border-radius: 8px; padding: 4px 8px; background: #fff; }
+.mo-dot.replayed { stroke: var(--ink-3); fill: var(--bg-2); }

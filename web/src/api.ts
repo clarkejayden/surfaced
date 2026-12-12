@@ -200,7 +200,7 @@ export async function previewPage(url: string, fixes: Array<{ id: string; title:
 
 /** History and alerts from a business's saved checks (src/pipeline/monitor.ts). */
 export interface MonitorInfo {
-  points: Array<{ key: string; created_at: string; mode: "fast" | "full"; questions: number; named: number; rate: number | null }>;
+  points: Array<{ key: string; created_at: string; mode: "fast" | "full"; questions: number; named: number; rate: number | null; replayed?: boolean }>;
   alerts: Array<{ kind: string; good: boolean; text: string; at: string }>;
   compared: { from: string; to: string } | null;
   watching: boolean;

@@ -28,6 +28,24 @@ export interface HistoryPoint {
   questions: number;
   named: number;
   rate: number | null;
+  /** The check replayed cached answers (most fetched over an hour before it ran): not a new measurement. */
+  replayed: boolean;
+}
+
+/** A check whose answers were mostly fetched over an hour before it ran replayed the cache. */
+export function isReplay(b: BatchLike): boolean {
+  const raw = (b.files["raw.json"] as Array<{ fetched_at?: string }> | undefined) ?? [];
+  const times = raw.map((r) => r.fetched_at).filter((t): t is string => !!t);
+  if (!times.length) return false;
+  const ran = new Date(b.created_at).getTime();
+  const old = times.filter((t) => ran - new Date(t).getTime() > 3600_000).length;
+  return old * 2 > times.length;
+}
+
+/** The two latest checks that measured something new, to compare for alerts. */
+export function latestPair<B extends BatchLike>(batches: B[]): [B, B] | null {
+  const fresh = batches.filter((b) => !isReplay(b));
+  return fresh.length >= 2 ? [fresh.at(-2)!, fresh.at(-1)!] : null;
 }
 
 export interface Alert {
@@ -75,7 +93,7 @@ export function historyPoint(b: BatchLike): HistoryPoint {
     by.set(a.prompt_id, q);
   }
   const named = [...by.values()].filter((q) => q.yes * 2 > q.all).length;
-  return { key: b.key, created_at: b.created_at, mode: b.mode, questions: by.size, named, rate: by.size ? named / by.size : null };
+  return { key: b.key, created_at: b.created_at, mode: b.mode, questions: by.size, named, rate: by.size ? named / by.size : null, replayed: isReplay(b) };
 }
 
 /** Share of answered questions-answers that name each business. */
@@ -94,16 +112,19 @@ export function alertsBetween(prev: BatchLike, curr: BatchLike, me: string): Ale
   const alerts: Alert[] = [];
   const { names } = parts(curr);
 
-  // A rival named more often than you now, when it wasn't before.
+  // A rival clearly ahead of you now, when it wasn't before: at least 10 points
+  // ahead and named in 3+ answers (one answer either way is noise), top two only.
   const p = mentionRates(prev);
   const c = mentionRates(curr);
+  const answers = parts(curr).records.length;
   const mePrev = p.get(curr.business_id) ?? 0;
   const meNow = c.get(curr.business_id) ?? 0;
-  for (const [id, rate] of c) {
-    if (id === curr.business_id || rate < 0.1) continue;
-    if ((p.get(id) ?? 0) <= mePrev && rate > meNow) {
-      alerts.push({ kind: "overtaken", good: false, at, text: `${names.get(id) ?? id} overtook you: AI now names it in ${Math.round(rate * 100)}% of answers, you in ${Math.round(meNow * 100)}%.` });
-    }
+  const passed = [...c]
+    .filter(([id, rate]) => id !== curr.business_id && rate * answers >= 3 && rate - meNow >= 0.1 && (p.get(id) ?? 0) <= mePrev)
+    .sort((x, y) => y[1] - x[1])
+    .slice(0, 2);
+  for (const [id, rate] of passed) {
+    alerts.push({ kind: "overtaken", good: false, at, text: `${names.get(id) ?? id} overtook you: AI now names it in ${Math.round(rate * 100)}% of answers, you in ${Math.round(meNow * 100)}%.` });
   }
 
   // Questions you dropped out of or newly appear in.
