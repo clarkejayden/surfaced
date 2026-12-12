@@ -8,7 +8,7 @@
  * Blobs is loaded lazily: the server starts without it, and outside Netlify
  * (local dev, tests) saving is skipped.
  */
-import type { EngineId } from "../shared/types.js";
+import type { AccuracyLabel, EngineId } from "../shared/types.js";
 import type { AuditFiles } from "./export.js";
 
 export interface AuditBatch {
@@ -23,6 +23,8 @@ export interface AuditBatch {
   runs: number;
   counts: { answers: number; ok: number; errors: number; named_target: number };
   files: AuditFiles;
+  /** Fact checks from the same run (only for businesses with confirmed facts). */
+  facts?: Array<{ question_id: string; label: AccuracyLabel; said: string | null; truth: string }>;
 }
 
 export type BatchSummary = Omit<AuditBatch, "files">;
