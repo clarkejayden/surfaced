@@ -134,3 +134,28 @@ export async function startPlan(businessId: string): Promise<{ run_id: string }>
   if (!r.ok) throw new Error(body.error ?? `HTTP ${r.status}`);
   return body;
 }
+
+export interface AppliedFix {
+  fix_id: string;
+  title: string;
+  text: string;
+  applied_at: string;
+}
+
+/** Whether we host this business's site (so Apply can publish), and what's live on it. */
+export async function getApplied(businessId: string): Promise<{ can_publish: boolean; applied: AppliedFix[]; page: string }> {
+  const r = await fetch(`/api/apply/${encodeURIComponent(businessId)}`);
+  if (!r.ok) return { can_publish: false, applied: [], page: "" };
+  return r.json();
+}
+
+/** Publish one fix to a site we host. The owner must have confirmed its facts. */
+export async function publishFix(businessId: string, fix: { fix_id: string; title: string; text: string; confirmed: boolean }): Promise<{ ok: true; page: string } | { ok: false; error: string }> {
+  const r = await fetch(`/api/apply/${encodeURIComponent(businessId)}`, { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify(fix) });
+  const body = await r.json().catch(() => ({}));
+  return r.ok ? { ok: true, page: body.page } : { ok: false, error: body.error ?? `HTTP ${r.status}` };
+}
+
+export async function undoFix(businessId: string, fixId: string): Promise<void> {
+  await fetch(`/api/apply/${encodeURIComponent(businessId)}/${encodeURIComponent(fixId)}`, { method: "DELETE" });
+}
