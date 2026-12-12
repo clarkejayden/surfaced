@@ -269,8 +269,10 @@ function restaurantChecker(q: AccuracyQuestion, sheet: RestaurantFactSheet): Che
           const r = v as ReturnType<typeof extractReservations>;
           if (r.accepts !== f.reservations.accepts) return false;
           if (!r.accepts) return true;
-          // If a channel is named it must be one the sheet lists; naming none is still a correct yes.
-          return r.channels.every((c) => f.reservations.channels.includes(c));
+          // Naming no channel is still a correct yes. If channels are named, at least one
+          // must be on the sheet: "Resy, or call them" is right when the sheet says Resy,
+          // but "book on OpenTable" alone is wrong.
+          return !r.channels.length || r.channels.some((c) => f.reservations.channels.includes(c));
         },
         same: (a, b) => (a as { accepts: unknown }).accepts === (b as { accepts: unknown }).accepts,
         expected: f.reservations.accepts ? `yes (${f.reservations.channels.join(", ")})` : "no",
