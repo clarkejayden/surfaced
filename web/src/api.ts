@@ -7,6 +7,14 @@ export async function getSample(): Promise<DashboardData> {
   return r.json();
 }
 
+/** A saved real report, published as a static file in web/public/reports/<id>.json. */
+export async function getReport(id: string): Promise<DashboardData> {
+  if (!/^[a-z0-9_-]+$/.test(id)) throw new Error("Unknown report");
+  const r = await fetch(`/reports/${id}.json`);
+  if (!r.ok) throw new Error(`Couldn't open that report (HTTP ${r.status}).`);
+  return r.json();
+}
+
 export async function startRun(business: string, opts: { website?: string; sample?: boolean } = {}) {
   const r = await fetch("/api/runs", {
     method: "POST",
