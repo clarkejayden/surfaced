@@ -3,8 +3,8 @@
 Written 2026-12-12 at the end of a planning and setup session. For a new Claude Code
 session whose job is to set up workstream 2b (fixes and accuracy) for Jayden.
 
-- **Live planning doc (source of truth):** https://claude.ai/artifact/89rod9TW5W4oEm9XMfGfBL
-  (`docs/planning.md` in this repo is a dated snapshot of it)
+- [Live planning artifact](https://claude.ai/artifact/89rod9TW5W4oEm9XMfGfBL) and its [GitHub planning document](planning.md)
+- [2a provider plan and handoff](2a-provider-plan.md)
 - **Repo:** https://github.com/clarkejayden/surfaced (private, branch `main`)
 - Treat anything marked **OPEN** as undecided: ask the user, don't choose.
 
@@ -24,16 +24,13 @@ District)**.
 | Workstream | Owner | Owns |
 | --- | --- | --- |
 | 1. Pipeline and audit | Kian (team captain, sick, working **async**) | Engine calls (AI Mode through String; ChatGPT through String or OpenAI web search), String scraping and paragraph tracing, parser and name matching, fast mode |
-| 2a. Simulator engine | Kuljot | Snapshots (String search and fetch, stealth browser for Yelp and Google Business Profile), answer generation with seeded shuffled source order and the median over runs, calibration against the real audit |
+| 2a. Simulator engine | Kuljot | Frozen snapshots, paired generation, offline replay and held-out calibration against the real audit |
 | **2b. Fixes and accuracy** | **Jayden** | See section 5 |
 | 3. Owner sandbox | Kian: UI/UX | Dashboard, "test your own change" input, fact-sheet confirm screen, live feed |
 | Pitch and backup video | Everyone | |
 
-- Kuljot holds the String API key. **No new keys until his credit runs out.** He also
-  owns sourcing (or cutting) the market stats in the pitch.
-- Kian is the domain expert on simulating changed pages. 12 questions for him are in the
-  planning doc ("Simulating a changed page: questions for Kian"); his answers may change
-  2a and 2b. Check the doc for answers before designing anything they touch.
+- Kuljot holds the String credential and owns sourcing (or cutting) the market stats in the pitch.
+- Kian owns the real audit export that 2a needs for held-out calibration.
 
 ## 3. Tracks and what they judge
 
@@ -58,9 +55,9 @@ District)**.
   never mixed into the headline. Capped scope: 8 questions, fact-sheet confirm, error
   labels, paragraph tracing only for wrong answers.
 - **Onboarding scope:** restaurants and bars near the venue only.
-- **Simulator retrieval:** natural top results per prompt (String search with location),
-  always including the business's own page and listings; say so openly in the pitch.
-- **Engines:** String for Google AI Mode (with coordinates); SerpApi dropped. ChatGPT
+- **Simulator context.** Freeze cited pages, the business's site and listings, and any
+  located String search fill before simulation. The generator has no live retrieval.
+- **Real audit engines.** String for Google AI Mode (with coordinates). ChatGPT
   through String's `/v1/integrations/chatgpt/answer` if it takes a location (untested,
   not in String's public spec), else the OpenAI API's web search with location.
 - **Language:** TypeScript by default; some Python allowed for isolated pieces, exchanging
@@ -95,30 +92,25 @@ the partner business.
 
 **Done when:** a before/after lift on held-out prompts for the partner business.
 
-**Interface with 2a (Kuljot), to agree by hour 1:**
-`simulate(prompts, snapshots, { engine, orders, seed }) -> AnswerRecord[]` (type
-`SimulateFn` in `src/shared/types.ts`). Records have the same shape as the real audit,
-so the shared scoring script and the dashboard work on both. 2b calls it twice (original
-and edited `SnapshotSet`, same seed) and compares with `scoreVisibility()` on held-out
-prompts. 2b can start on saved snapshots and connect to 2a around hour 6.
+**Interface with 2a (Kuljot).** Use
+`simulate(prompts, set, { engine, orders, seed })` (type `SimulateFn` in
+`src/shared/types.ts`). Use `withEditedSnapshot()` for the edited set, reuse the
+same seed and orders, and compare with `scoreVisibility()` on held-out prompts.
 
 **Usability (FDE/Peri):** every approved fix should be ready to apply today: exact text
 for Google Business Profile, Yelp and the website, plus structured data (JSON-LD) to paste.
 
-**Recommended simulator approach** (planning doc, "Ways to do it"): A (replay the real
-sources the engines cited, plus the business's own pages) + C (Gemini model for AI Mode,
-GPT model for ChatGPT) + D (paired runs: same sources, orders and seeds before and after;
-lift = after minus before on held-out prompts, interval by resampling prompts). B (a local
-retrieval step) is a stretch. Checks: negative control (footer edit shows no lift),
-positive control (being added to a cited best-of list shows a clear lift), calibration
-figure, fact-check.
+**Recommended simulator providers.** Start with Claude Haiku as the candidate for
+`google_ai_mode` and use GPT for `chatgpt` once a comparable real audit exists.
+The [2a plan](2a-provider-plan.md) supersedes the provider choice in 2b's A8 only.
+The interface, pairing and shared mention-rate scoring still apply. The Claude
+simulation adapter and held-out calibration are pending.
 
 **Blocked on / waiting for:**
 - **The partner business is not picked yet** (top to-do in the planning doc): a restaurant
   or bar in the Meatpacking District, plus the person's name and role. The fact sheet
   depends on it.
-- Kian's answers to the simulator questions.
-- The hand-run baseline (10 prompts typed into ChatGPT and AI Mode) has not been run.
+- Kian's comparable real audit export for held-out baseline calibration.
 
 ## 6. Repo state (commit 9284370 on `main`)
 
@@ -136,7 +128,7 @@ figure, fact-check.
 | `src/cache/cache.ts` | File cache; `CACHE_ONLY=1` makes misses errors | |
 | `netlify/server/index.ts` | Netlify Server: `POST /api/runs`, WebSocket `/api/runs/:id/events` (uses `@netlify/server` `upgradeWebSocket`), placeholder run | WebSocket path untested locally |
 | `web/` | Placeholder | Kian's |
-| `docs/planning.md` | Planning doc snapshot | |
+| `docs/planning.md` | Team planning, originally exported from the live artifact | |
 
 Commands: `npm install`, `npm run typecheck`, `npm test` (node:test via tsx; 6 tests
 passing). Node 22. Nothing exists yet for 2b beyond the shared types, helpers and
@@ -176,6 +168,6 @@ passing). Node 22. Nothing exists yet for 2b beyond the shared types, helpers an
 ## 10. Still OPEN
 
 - Partner business and contact role (blocks the fact sheet and the demo story).
-- Kian's answers on how to simulate changed pages.
+- Held-out agreement with Kian's real audit and offline replay of the selected provider.
 - Whether String's ChatGPT endpoint takes a location.
 - The exact venue coordinates before freezing the grid at v1.
