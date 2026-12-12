@@ -7,6 +7,7 @@ import os
 from pathlib import Path
 import subprocess
 import sys
+import time
 
 PACKET = Path(__file__).resolve().parent
 RAW = Path("cache/raw/pastis-discovery-validation")
@@ -149,6 +150,10 @@ async def main(stage):
     stopped = None
 
     async def balance():
+        previous = list(budget.glob("20*.json"))
+        if previous:
+            # The authenticated balance endpoint permits one read per minute per IP.
+            await asyncio.sleep(max(0., 61 - (time.time() - max(p.stat().st_mtime for p in previous))))
         reply = await bridge.call("web_access_balance", {})
         data = result_data(reply)
         # Keep full response envelopes private.
@@ -207,7 +212,10 @@ async def main(stage):
             if current["spent"] - opening_spend >= 1.50 or current["remaining"] < .50 or stopped:
                 stopped = stopped or "budget_guard"
                 break
-            await asyncio.gather(*(work_slot(*job) for job in jobs[offset:offset + 10]))
+            batch = jobs[offset:offset + 10]
+            if all((work / (key + ".json")).exists() for key, _ in batch):
+                continue
+            await asyncio.gather(*(work_slot(*job) for job in batch))
             current = await balance()
             if not current:
                 stopped = "balance_unavailable"
