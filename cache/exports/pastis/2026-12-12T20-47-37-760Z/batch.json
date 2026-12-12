@@ -1,0 +1,19 @@
+{
+  "key": "pastis/2026-12-12T20-47-37-760Z",
+  "business_id": "pastis",
+  "business_name": "Pastis",
+  "created_at": "2026-12-12T20:47:37.760Z",
+  "area": "the Meatpacking District",
+  "mode": "full",
+  "engines": [
+    "google_ai_mode",
+    "chatgpt"
+  ],
+  "runs": 3,
+  "counts": {
+    "answers": 300,
+    "ok": 168,
+    "errors": 132,
+    "named_target": 31
+  }
+}

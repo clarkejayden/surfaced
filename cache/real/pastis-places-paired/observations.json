@@ -1,0 +1,565 @@
+{
+  "claude_requests": 60,
+  "rows": [
+    {
+      "prompt": "replication.date_night.1",
+      "run": 0,
+      "google": {
+        "status": "ok",
+        "mentions": [
+          "osteria_nonnino"
+        ]
+      },
+      "baseline": {
+        "status": "ok",
+        "mentions": [
+          "pastis"
+        ]
+      },
+      "candidate": {
+        "status": "ok",
+        "mentions": [
+          "pastis",
+          "serafina_meatpacking"
+        ]
+      }
+    },
+    {
+      "prompt": "replication.date_night.1",
+      "run": 1,
+      "google": {
+        "status": "ok",
+        "mentions": [
+          "rh_rooftop_restaurant"
+        ]
+      },
+      "baseline": {
+        "status": "ok",
+        "mentions": [
+          "pastis"
+        ]
+      },
+      "candidate": {
+        "status": "ok",
+        "mentions": [
+          "pastis",
+          "rh_rooftop_restaurant",
+          "serafina_meatpacking"
+        ]
+      }
+    },
+    {
+      "prompt": "replication.date_night.1",
+      "run": 2,
+      "google": {
+        "status": "ok",
+        "mentions": [
+          "osteria_nonnino",
+          "rh_rooftop_restaurant"
+        ]
+      },
+      "baseline": {
+        "status": "ok",
+        "mentions": [
+          "pastis"
+        ]
+      },
+      "candidate": {
+        "status": "ok",
+        "mentions": [
+          "pastis",
+          "rh_rooftop_restaurant",
+          "serafina_meatpacking"
+        ]
+      }
+    },
+    {
+      "prompt": "replication.date_night.2",
+      "run": 0,
+      "google": {
+        "status": "ok",
+        "mentions": []
+      },
+      "baseline": {
+        "status": "ok",
+        "mentions": []
+      },
+      "candidate": {
+        "status": "ok",
+        "mentions": [
+          "rh_rooftop_restaurant"
+        ]
+      }
+    },
+    {
+      "prompt": "replication.date_night.2",
+      "run": 1,
+      "google": {
+        "status": "ok",
+        "mentions": [
+          "rh_rooftop_restaurant"
+        ]
+      },
+      "baseline": {
+        "status": "ok",
+        "mentions": []
+      },
+      "candidate": {
+        "status": "ok",
+        "mentions": [
+          "rh_rooftop_restaurant"
+        ]
+      }
+    },
+    {
+      "prompt": "replication.date_night.2",
+      "run": 2,
+      "google": {
+        "status": "ok",
+        "mentions": []
+      },
+      "baseline": {
+        "status": "ok",
+        "mentions": []
+      },
+      "candidate": {
+        "status": "ok",
+        "mentions": [
+          "rh_rooftop_restaurant"
+        ]
+      }
+    },
+    {
+      "prompt": "replication.cheap_eats.1",
+      "run": 0,
+      "google": {
+        "status": "ok",
+        "mentions": [
+          "chelsea_market"
+        ]
+      },
+      "baseline": {
+        "status": "ok",
+        "mentions": []
+      },
+      "candidate": {
+        "status": "ok",
+        "mentions": []
+      }
+    },
+    {
+      "prompt": "replication.cheap_eats.1",
+      "run": 1,
+      "google": {
+        "status": "ok",
+        "mentions": []
+      },
+      "baseline": {
+        "status": "ok",
+        "mentions": []
+      },
+      "candidate": {
+        "status": "ok",
+        "mentions": []
+      }
+    },
+    {
+      "prompt": "replication.cheap_eats.1",
+      "run": 2,
+      "google": {
+        "status": "ok",
+        "mentions": [
+          "chelsea_market"
+        ]
+      },
+      "baseline": {
+        "status": "ok",
+        "mentions": []
+      },
+      "candidate": {
+        "status": "ok",
+        "mentions": []
+      }
+    },
+    {
+      "prompt": "replication.cheap_eats.2",
+      "run": 0,
+      "google": {
+        "status": "ok",
+        "mentions": []
+      },
+      "baseline": {
+        "status": "ok",
+        "mentions": []
+      },
+      "candidate": {
+        "status": "ok",
+        "mentions": []
+      }
+    },
+    {
+      "prompt": "replication.cheap_eats.2",
+      "run": 1,
+      "google": {
+        "status": "ok",
+        "mentions": [
+          "chelsea_market"
+        ]
+      },
+      "baseline": {
+        "status": "ok",
+        "mentions": []
+      },
+      "candidate": {
+        "status": "ok",
+        "mentions": []
+      }
+    },
+    {
+      "prompt": "replication.cheap_eats.2",
+      "run": 2,
+      "google": {
+        "status": "ok",
+        "mentions": [
+          "chelsea_market"
+        ]
+      },
+      "baseline": {
+        "status": "ok",
+        "mentions": []
+      },
+      "candidate": {
+        "status": "ok",
+        "mentions": []
+      }
+    },
+    {
+      "prompt": "replication.group_dinner.1",
+      "run": 0,
+      "google": {
+        "status": "ok",
+        "mentions": [
+          "osteria_nonnino",
+          "serafina_meatpacking"
+        ]
+      },
+      "baseline": {
+        "status": "ok",
+        "mentions": []
+      },
+      "candidate": {
+        "status": "ok",
+        "mentions": [
+          "pastis",
+          "serafina_meatpacking",
+          "sirrah"
+        ]
+      }
+    },
+    {
+      "prompt": "replication.group_dinner.1",
+      "run": 1,
+      "google": {
+        "status": "ok",
+        "mentions": [
+          "osteria_nonnino",
+          "pastis"
+        ]
+      },
+      "baseline": {
+        "status": "ok",
+        "mentions": []
+      },
+      "candidate": {
+        "status": "no_answer",
+        "mentions": []
+      }
+    },
+    {
+      "prompt": "replication.group_dinner.1",
+      "run": 2,
+      "google": {
+        "status": "ok",
+        "mentions": [
+          "osteria_nonnino"
+        ]
+      },
+      "baseline": {
+        "status": "ok",
+        "mentions": []
+      },
+      "candidate": {
+        "status": "ok",
+        "mentions": [
+          "pastis",
+          "serafina_meatpacking",
+          "sirrah"
+        ]
+      }
+    },
+    {
+      "prompt": "replication.group_dinner.2",
+      "run": 0,
+      "google": {
+        "status": "ok",
+        "mentions": []
+      },
+      "baseline": {
+        "status": "ok",
+        "mentions": []
+      },
+      "candidate": {
+        "status": "ok",
+        "mentions": []
+      }
+    },
+    {
+      "prompt": "replication.group_dinner.2",
+      "run": 1,
+      "google": {
+        "status": "ok",
+        "mentions": [
+          "serafina_meatpacking"
+        ]
+      },
+      "baseline": {
+        "status": "ok",
+        "mentions": []
+      },
+      "candidate": {
+        "status": "ok",
+        "mentions": []
+      }
+    },
+    {
+      "prompt": "replication.group_dinner.2",
+      "run": 2,
+      "google": {
+        "status": "ok",
+        "mentions": [
+          "serafina_meatpacking"
+        ]
+      },
+      "baseline": {
+        "status": "ok",
+        "mentions": [
+          "rh_rooftop_restaurant",
+          "serafina_meatpacking"
+        ]
+      },
+      "candidate": {
+        "status": "ok",
+        "mentions": [
+          "rh_rooftop_restaurant",
+          "serafina_meatpacking"
+        ]
+      }
+    },
+    {
+      "prompt": "replication.quick_lunch.1",
+      "run": 0,
+      "google": {
+        "status": "ok",
+        "mentions": []
+      },
+      "baseline": {
+        "status": "ok",
+        "mentions": []
+      },
+      "candidate": {
+        "status": "ok",
+        "mentions": []
+      }
+    },
+    {
+      "prompt": "replication.quick_lunch.1",
+      "run": 1,
+      "google": {
+        "status": "ok",
+        "mentions": []
+      },
+      "baseline": {
+        "status": "ok",
+        "mentions": []
+      },
+      "candidate": {
+        "status": "ok",
+        "mentions": []
+      }
+    },
+    {
+      "prompt": "replication.quick_lunch.1",
+      "run": 2,
+      "google": {
+        "status": "ok",
+        "mentions": [
+          "chelsea_market"
+        ]
+      },
+      "baseline": {
+        "status": "ok",
+        "mentions": []
+      },
+      "candidate": {
+        "status": "ok",
+        "mentions": []
+      }
+    },
+    {
+      "prompt": "replication.quick_lunch.2",
+      "run": 0,
+      "google": {
+        "status": "ok",
+        "mentions": [
+          "chelsea_market"
+        ]
+      },
+      "baseline": {
+        "status": "ok",
+        "mentions": []
+      },
+      "candidate": {
+        "status": "ok",
+        "mentions": []
+      }
+    },
+    {
+      "prompt": "replication.quick_lunch.2",
+      "run": 1,
+      "google": {
+        "status": "ok",
+        "mentions": [
+          "chelsea_market"
+        ]
+      },
+      "baseline": {
+        "status": "ok",
+        "mentions": []
+      },
+      "candidate": {
+        "status": "ok",
+        "mentions": []
+      }
+    },
+    {
+      "prompt": "replication.quick_lunch.2",
+      "run": 2,
+      "google": {
+        "status": "ok",
+        "mentions": [
+          "chelsea_market"
+        ]
+      },
+      "baseline": {
+        "status": "ok",
+        "mentions": []
+      },
+      "candidate": {
+        "status": "ok",
+        "mentions": []
+      }
+    },
+    {
+      "prompt": "replication.drinks.1",
+      "run": 0,
+      "google": {
+        "status": "ok",
+        "mentions": [
+          "estelles"
+        ]
+      },
+      "baseline": {
+        "status": "ok",
+        "mentions": []
+      },
+      "candidate": {
+        "status": "ok",
+        "mentions": []
+      }
+    },
+    {
+      "prompt": "replication.drinks.1",
+      "run": 1,
+      "google": {
+        "status": "ok",
+        "mentions": []
+      },
+      "baseline": {
+        "status": "ok",
+        "mentions": []
+      },
+      "candidate": {
+        "status": "ok",
+        "mentions": []
+      }
+    },
+    {
+      "prompt": "replication.drinks.1",
+      "run": 2,
+      "google": {
+        "status": "ok",
+        "mentions": [
+          "estelles"
+        ]
+      },
+      "baseline": {
+        "status": "ok",
+        "mentions": []
+      },
+      "candidate": {
+        "status": "ok",
+        "mentions": []
+      }
+    },
+    {
+      "prompt": "replication.drinks.2",
+      "run": 0,
+      "google": {
+        "status": "ok",
+        "mentions": [
+          "common_ground_bar"
+        ]
+      },
+      "baseline": {
+        "status": "ok",
+        "mentions": []
+      },
+      "candidate": {
+        "status": "ok",
+        "mentions": []
+      }
+    },
+    {
+      "prompt": "replication.drinks.2",
+      "run": 1,
+      "google": {
+        "status": "ok",
+        "mentions": []
+      },
+      "baseline": {
+        "status": "ok",
+        "mentions": []
+      },
+      "candidate": {
+        "status": "ok",
+        "mentions": []
+      }
+    },
+    {
+      "prompt": "replication.drinks.2",
+      "run": 2,
+      "google": {
+        "status": "ok",
+        "mentions": []
+      },
+      "baseline": {
+        "status": "ok",
+        "mentions": []
+      },
+      "candidate": {
+        "status": "ok",
+        "mentions": []
+      }
+    }
+  ]
+}

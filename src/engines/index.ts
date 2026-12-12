@@ -38,7 +38,7 @@ export function engineAvailable(engine: EngineId): boolean {
 }
 
 /** Ask one engine once. `run` is part of the cache key, so repeats are separate answers. */
-export async function askEngine(engine: EngineId, query: string, area: AreaSpec, run: number): Promise<EngineAnswer> {
+export async function askEngine(engine: EngineId, query: string, area: AreaSpec, run: number, chatGptAttempts?: number): Promise<EngineAnswer> {
   const key = { v: 1, engine, query, location: area.location, coordinates: area.coordinates, run };
   // Older ChatGPT answers may predate the required search or use a different model.
   const cacheKey = engine === "chatgpt"
@@ -60,7 +60,7 @@ export async function askEngine(engine: EngineId, query: string, area: AreaSpec,
         fetched_at,
       };
     }
-    const a = await askChatGpt(query, NYC);
+    const a = await askChatGpt(query, NYC, chatGptAttempts);
     return {
       engine,
       query,

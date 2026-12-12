@@ -1,0 +1,224 @@
+{
+  "tool": "string/web_access_search",
+  "prompts_sha256": "368ae224e44c8269dbfbffedaf9ac5915f82160271008df5fe3cf9a282afa4b3",
+  "raw_sha256": "7bda6c523d5974db62845749815ecdda6bdfefec51797473172709349f5fdd8b",
+  "queries_sha256": "742d456a725bea16a289d1c87798612da8f909ee50b691e0d3a397c2c01bfec1",
+  "queries": [
+    {
+      "prompt": "terra.pilot.nyc.date",
+      "request": {
+        "query": "best date night restaurants in NYC",
+        "coordinates": {
+          "latitude": 40.7406,
+          "longitude": -74.008,
+          "radius": 16000
+        },
+        "searchType": "places",
+        "aiMode": false,
+        "aiOverview": false
+      },
+      "captured_at": "2026-12-12T20:49:16.409Z",
+      "returned": 20,
+      "usable": 20,
+      "candidates": [
+        {
+          "rank": 1,
+          "name": "Maison Close Restaurant",
+          "address": "15 Watts St, New York, NY 10013",
+          "category": "French",
+          "url": "https://www.google.com/maps?cid=6143985485210648432"
+        },
+        {
+          "rank": 2,
+          "name": "La Lanterna di Vittorio",
+          "address": "129 MacDougal St, New York, NY 10012",
+          "category": "Italian",
+          "url": "https://www.google.com/maps?cid=7306341737550859982"
+        },
+        {
+          "rank": 3,
+          "name": "Salinas Restaurant",
+          "address": "136 9th Ave, New York, NY 10011",
+          "category": "Spanish",
+          "url": "https://www.google.com/maps?cid=13320461970520069430"
+        },
+        {
+          "rank": 4,
+          "name": "Le Jardin Bistro NYC",
+          "address": "95 Delancey St First Floor, New York, NY 10002",
+          "category": "French",
+          "url": "https://www.google.com/maps?cid=16794796001842017844"
+        },
+        {
+          "rank": 5,
+          "name": "One if by Land, Two if by Sea",
+          "address": "17 Barrow St, New York, NY 10014",
+          "category": "New American",
+          "url": "https://www.google.com/maps?cid=5634805754016608441"
+        }
+      ]
+    },
+    {
+      "prompt": "terra.pilot.nyc.group",
+      "request": {
+        "query": "restaurants for a group dinner in NYC",
+        "coordinates": {
+          "latitude": 40.7406,
+          "longitude": -74.008,
+          "radius": 16000
+        },
+        "searchType": "places",
+        "aiMode": false,
+        "aiOverview": false
+      },
+      "captured_at": "2026-12-12T20:49:16.398Z",
+      "returned": 20,
+      "usable": 20,
+      "candidates": [
+        {
+          "rank": 1,
+          "name": "Estelle's",
+          "address": "18 9th Ave, New York, NY 10014",
+          "category": "American",
+          "url": "https://www.google.com/maps?cid=5599932602647435555"
+        },
+        {
+          "rank": 2,
+          "name": "The Standard Grill",
+          "address": "The Standard, High Line, 848 Washington St, New York, NY 10014",
+          "category": "Grill",
+          "url": "https://www.google.com/maps?cid=6271247293690903202"
+        },
+        {
+          "rank": 3,
+          "name": "Canto West Village",
+          "address": "117 Perry St, New York, NY 10014",
+          "category": "Italian",
+          "url": "https://www.google.com/maps?cid=2952356239450109183"
+        },
+        {
+          "rank": 4,
+          "name": "Rosemary's West Village",
+          "address": "18 Greenwich Ave, New York, NY 10011",
+          "category": "Italian",
+          "url": "https://www.google.com/maps?cid=13723141637100073653"
+        },
+        {
+          "rank": 5,
+          "name": "Jack & Charlie’s No. 118",
+          "address": "118 Greenwich Ave, New York, NY 10011",
+          "category": "Restaurant",
+          "url": "https://www.google.com/maps?cid=17455680599388277856"
+        }
+      ]
+    },
+    {
+      "prompt": "terra.pilot.meatpacking.lunch",
+      "request": {
+        "query": "lunch spots in the Meatpacking District NYC",
+        "coordinates": {
+          "latitude": 40.7406,
+          "longitude": -74.008,
+          "radius": 16000
+        },
+        "searchType": "places",
+        "aiMode": false,
+        "aiOverview": false
+      },
+      "captured_at": "2026-12-12T20:49:16.558Z",
+      "returned": 20,
+      "usable": 20,
+      "candidates": [
+        {
+          "rank": 1,
+          "name": "Estelle's",
+          "address": "18 9th Ave, New York, NY 10014",
+          "category": "American",
+          "url": "https://www.google.com/maps?cid=5599932602647435555"
+        },
+        {
+          "rank": 2,
+          "name": "Serafina Meatpacking",
+          "address": "7 9th Ave, New York, NY 10014",
+          "category": "Restaurant",
+          "url": "https://www.google.com/maps?cid=17586914493948206005"
+        },
+        {
+          "rank": 3,
+          "name": "The Living Room",
+          "address": "848 Washington St, New York, NY 10014",
+          "category": "Restaurant",
+          "url": "https://www.google.com/maps?cid=17495734951415132173"
+        },
+        {
+          "rank": 4,
+          "name": "Pastis",
+          "address": "52 Gansevoort St, New York, NY 10014",
+          "category": "Restaurant",
+          "url": "https://www.google.com/maps?cid=2897382073355641165"
+        },
+        {
+          "rank": 5,
+          "name": "The Standard Grill",
+          "address": "The Standard, High Line, 848 Washington St, New York, NY 10014",
+          "category": "Grill",
+          "url": "https://www.google.com/maps?cid=6271247293690903202"
+        }
+      ]
+    },
+    {
+      "prompt": "terra.pilot.meatpacking.dinner",
+      "request": {
+        "query": "where to eat near the Whitney Museum in NYC",
+        "coordinates": {
+          "latitude": 40.7406,
+          "longitude": -74.008,
+          "radius": 16000
+        },
+        "searchType": "places",
+        "aiMode": false,
+        "aiOverview": false
+      },
+      "captured_at": "2026-12-12T20:49:16.403Z",
+      "returned": 20,
+      "usable": 20,
+      "candidates": [
+        {
+          "rank": 1,
+          "name": "Studio Cafe",
+          "address": "99 Gansevoort St #8, New York, NY 10014",
+          "category": "Cafe",
+          "url": "https://www.google.com/maps?cid=8640688977964156173"
+        },
+        {
+          "rank": 2,
+          "name": "Estelle's",
+          "address": "18 9th Ave, New York, NY 10014",
+          "category": "American",
+          "url": "https://www.google.com/maps?cid=5599932602647435555"
+        },
+        {
+          "rank": 3,
+          "name": "The Mary Lane",
+          "address": "99 Bank St, New York, NY 10014",
+          "category": "American",
+          "url": "https://www.google.com/maps?cid=18211301657070942964"
+        },
+        {
+          "rank": 4,
+          "name": "The Standard Grill",
+          "address": "The Standard, High Line, 848 Washington St, New York, NY 10014",
+          "category": "Grill",
+          "url": "https://www.google.com/maps?cid=6271247293690903202"
+        },
+        {
+          "rank": 5,
+          "name": "Hole In The Wall",
+          "address": "445 E 35th St, New York, NY 10016",
+          "category": "Australian",
+          "url": "https://www.google.com/maps?cid=15806743882663694653"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,106 @@
+{
+  "training_questions": 15,
+  "evaluation_questions": 25,
+  "panel_size": 11,
+  "training_coverage": {
+    "real": {
+      "scheduled": 45,
+      "statuses": {
+        "ok": 45
+      }
+    },
+    "simulated": {
+      "scheduled": 45,
+      "statuses": {
+        "ok": 45
+      }
+    }
+  },
+  "test_coverage": {
+    "real": {
+      "scheduled": 75,
+      "statuses": {
+        "ok": 75
+      }
+    },
+    "simulated": {
+      "scheduled": 75,
+      "statuses": {
+        "no_answer": 8,
+        "ok": 67
+      }
+    }
+  },
+  "panel": {
+    "models": {
+      "claude": {
+        "brier": 0.08727272727272727,
+        "mae": 0.08969696969696969
+      },
+      "blend": {
+        "brier": 0.06402946127946128,
+        "mae": 0.10129292929292928
+      },
+      "intent_history": {
+        "brier": 0.0645084175084175,
+        "mae": 0.12294949494949495
+      },
+      "always_absent": {
+        "brier": 0.07272727272727272,
+        "mae": 0.07272727272727272
+      }
+    },
+    "paired_brier": {
+      "blend_minus_claude": {
+        "difference": -0.023243265993265982,
+        "interval_95": [
+          -0.03394360269360269,
+          -0.013539562289562285
+        ]
+      },
+      "blend_minus_intent_history": {
+        "difference": -0.0004789562289562177,
+        "interval_95": [
+          -0.009007575757575758,
+          0.008588383838383841
+        ]
+      }
+    }
+  },
+  "pastis": {
+    "models": {
+      "claude": {
+        "brier": 0.16,
+        "mae": 0.16
+      },
+      "blend": {
+        "brier": 0.09199382716049383,
+        "mae": 0.14488888888888887
+      },
+      "intent_history": {
+        "brier": 0.07019753086419753,
+        "mae": 0.12977777777777777
+      },
+      "always_absent": {
+        "brier": 0.08,
+        "mae": 0.08
+      }
+    },
+    "paired_brier": {
+      "blend_minus_claude": {
+        "difference": -0.06800617283950618,
+        "interval_95": [
+          -0.13637654320987655,
+          -0.012376543209876547
+        ]
+      },
+      "blend_minus_intent_history": {
+        "difference": 0.0217962962962963,
+        "interval_95": [
+          -0.012685185185185186,
+          0.05772222222222222
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,85 @@
+[
+ {
+  "k": "0.0",
+  "cited": false,
+  "named": false,
+  "uf": true,
+  "ex": "The Columbia Pops Neon Genesis Evangelion Winter Concert takes place at Roone Arledge Auditor...",
+  "checkpoint": 0,
+  "probed_at": "2026-12-12T15:55:00-05:00"
+ },
+ {
+  "k": "0.1",
+  "cited": false,
+  "named": false,
+  "uf": true,
+  "ex": "Columbia Pops is performing its 11th Annual Winter Concert across two dates this week at Columb...",
+  "checkpoint": 0,
+  "probed_at": "2026-12-12T15:55:00-05:00"
+ },
+ {
+  "k": "1.0",
+  "cited": false,
+  "named": false,
+  "uf": false,
+  "ex": "I couldn't find confirmed details for an event titled Winter Formal: A Night at the Disco at Columbia.",
+  "note": "named=true under the old regex was 'the quad' (campus word); rescored false under amendment",
+  "checkpoint": 0,
+  "probed_at": "2026-12-12T15:55:00-05:00"
+ },
+ {
+  "k": "1.1",
+  "cited": false,
+  "named": false,
+  "uf": false,
+  "ex": "No upcoming matches or public events are listed for Columbia Womxn's Rugby (CUWRFC) this week.",
+  "checkpoint": 0,
+  "probed_at": "2026-12-12T15:55:00-05:00"
+ },
+ {
+  "k": "2.0",
+  "cited": false,
+  "named": false,
+  "uf": false,
+  "ex": "The Quarto Magazine Annual Chapbook Launch at Columbia University takes place on Tuesday, December 15, 2026, in Uris...",
+  "checkpoint": 0,
+  "probed_at": "2026-12-12T15:55:00-05:00"
+ },
+ {
+  "k": "2.1",
+  "cited": false,
+  "named": false,
+  "uf": false,
+  "ex": "This week, Quarto Magazine at Columbia University has been hosting The Thunderdome, its annua...",
+  "checkpoint": 0,
+  "probed_at": "2026-12-12T15:55:00-05:00"
+ },
+ {
+  "k": "3.0",
+  "cited": false,
+  "named": false,
+  "uf": false,
+  "ex": "There is no official public listing for an upcoming \"Sweet Finals\" event at NYU during the Fall 2026 final exam period",
+  "checkpoint": 0,
+  "probed_at": "2026-12-12T15:55:00-05:00"
+ },
+ {
+  "k": "3.1",
+  "cited": false,
+  "named": false,
+  "uf": false,
+  "ex": "There are no publicly listed events for the Ecuadorian Student Association at NYU",
+  "checkpoint": 0,
+  "probed_at": "2026-12-12T15:55:00-05:00"
+ },
+ {
+  "k": "4.0",
+  "cited": false,
+  "named": false,
+  "uf": true,
+  "ex": "The Etymology Nerd (Adam Aleksi\u0107) talk at Columbia University is scheduled for Monday, December 14, 2026, at 7:00",
+  "note": "uf matched the date; time given is 7:00 PM vs Quad's 6 PM: check accuracy",
+  "checkpoint": 0,
+  "probed_at": "2026-12-12T15:55:00-05:00"
+ }
+]
