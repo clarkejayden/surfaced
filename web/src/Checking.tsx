@@ -8,7 +8,7 @@
  * who gets picked instead, the sites AI cites, a sentence it actually wrote,
  * and a screenshot of your homepage taken through String.
  */
-import { Building2, Globe, MapPin, Search, Users } from "lucide-react";
+import { AlertTriangle, Building2, CircleCheck, Globe, MapPin, Search, Users } from "lucide-react";
 import { type CSSProperties, type ReactNode, useEffect, useMemo, useRef, useState } from "react";
 import type { Activity } from "../../src/pipeline/activity.js";
 import type { DashboardData } from "../../src/pipeline/dashboard.js";
@@ -25,6 +25,7 @@ export interface CheckRun {
 }
 
 type Answer = Extract<Activity, { kind: "answer" }>;
+type Fact = Extract<Activity, { kind: "fact" }>;
 
 const ENGINE: Record<string, string> = { google_ai_mode: "Google AI Mode", chatgpt: "ChatGPT" };
 const hostOf = (url: string) => {
@@ -44,9 +45,21 @@ interface Findings {
   sites: Map<string, number>;
   latest?: Answer;
   screenshot?: { url: string; image: string };
+  /** Facts checked so far, in the order they came back. */
+  facts: Fact[];
 }
 
-const emptyFindings = (): Findings => ({ answers: 0, expected: 0, namedYou: 0, rivals: new Map(), sites: new Map() });
+const emptyFindings = (): Findings => ({ answers: 0, expected: 0, namedYou: 0, rivals: new Map(), sites: new Map(), facts: [] });
+
+/** A wrong fact as one sentence an owner reads at a glance. */
+export function factSentence(f: Fact): string {
+  // "Friday closing time" -> "friday closing time" would lose the capital on Friday.
+  const what = /^(Monday|Tuesday|Wednesday|Thursday|Friday|Saturday|Sunday)\b/.test(f.fact) ? f.fact : f.fact.charAt(0).toLowerCase() + f.fact.slice(1);
+  const yesNo = /^(yes|no)\b/i.test(f.truth);
+  const truth = yesNo ? f.truth.toLowerCase() : f.truth;
+  if (!f.said) return `AI isn't sure about your ${what}. ${yesNo ? `The answer is ${truth}` : `It's ${truth}`}.`;
+  return yesNo ? `AI says “${f.said}” about your ${what}. The answer is ${truth}.` : `AI says your ${what} is ${f.said}. It's ${truth}.`;
+}
 
 /** One event in, the feed rows and the findings out. Pure, so it's easy to follow. */
 function apply(items: AgentActivityItem[], f: Findings, e: ProgressEvent, me: string): [AgentActivityItem[], Findings] {
@@ -87,6 +100,18 @@ function apply(items: AgentActivityItem[], f: Findings, e: ProgressEvent, me: st
       return [items, { ...f, screenshot: { url: a.url, image: a.image } }];
     case "plan":
       return [[...settled, step(<>Asking AI <b className="font-medium text-foreground">{a.total}</b> questions guests ask</>, a.engines.map((x) => ENGINE[x] ?? x).join(" · "))], { ...f, expected: a.total }];
+    case "fact": {
+      const wrong = a.label !== "correct";
+      const row: AgentActivityItem = {
+        id,
+        type: "trace",
+        kind: "read",
+        icon: wrong ? <AlertTriangle className="size-3.5 text-destructive" /> : <CircleCheck className="size-3.5 text-success" />,
+        label: <span className={wrong ? "text-destructive" : undefined}>{a.fact}</span>,
+        detail: wrong ? (a.said ? `AI says ${a.said} · actually ${a.truth}` : `AI isn't sure · actually ${a.truth}`) : `Right: ${a.truth}`,
+      };
+      return [[...settled, row], { ...f, facts: [...f.facts, a] }];
+    }
     case "missed":
       return [[...settled, { id, type: "trace", kind: "message", label: `${ENGINE[a.engine] ?? a.engine} didn't answer`, detail: `“${a.query}”` }], f];
     case "answer": {
@@ -225,6 +250,8 @@ function FindingsPanel({ f, me }: { f: Findings; me: string }) {
         <div className="h-full rounded-full bg-you transition-[width] duration-500 ease-out" style={{ width: `${pct}%` }} />
       </div>
 
+      {f.facts.length > 0 && <FactsFound facts={f.facts} />}
+
       {rivals.length > 0 && (
         <div className="fd-sec">
           <h3 className="flex items-center gap-1.5"><Users className="size-3" /> Picked instead</h3>
@@ -280,6 +307,36 @@ function FindingsPanel({ f, me }: { f: Findings; me: string }) {
         </div>
       )}
     </aside>
+  );
+}
+
+/** What AI gets wrong about the business, the first wrong fact leading as a sentence. */
+function FactsFound({ facts }: { facts: Fact[] }) {
+  const wrong = facts.filter((x) => x.label !== "correct");
+  const right = facts.length - wrong.length;
+  return (
+    <div className="fd-sec">
+      <h3 className="flex items-center gap-1.5">
+        <AlertTriangle className="size-3" /> What AI gets wrong
+      </h3>
+      {wrong.length ? (
+        <>
+          <p className="m-0 text-[15px] leading-snug font-medium text-destructive">{factSentence(wrong[0]!)}</p>
+          {wrong.length > 1 && (
+            <ul className="mt-2 mb-0 grid gap-1 pl-0 text-sm text-[var(--ink-2)]" style={{ listStyle: "none" }}>
+              {wrong.slice(1).map((x) => (
+                <li key={x.question_id}>{factSentence(x)}</li>
+              ))}
+            </ul>
+          )}
+        </>
+      ) : (
+        <p className="m-0 text-sm text-[var(--ink-2)]">Nothing wrong so far.</p>
+      )}
+      <p className="fine">
+        {right} of {facts.length} facts checked are right
+      </p>
+    </div>
   );
 }
 

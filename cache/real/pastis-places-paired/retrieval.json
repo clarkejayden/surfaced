@@ -1,0 +1,494 @@
+{
+  "baseline_sha256": "0a768f3fbf9146bb335527ba4230b5e4593d0c2c5b97fb6ecd1744b5ff459426",
+  "candidate_sha256": "077aac838a4bc745cdbd35229e5be768c83642f0c5f22e5e40a528888bca0346",
+  "generator_sha256": "8f98192c7eaa614846d27a2dedd082985115431c6483d2d822414ae36fb244ca",
+  "protocol_sha256": "442bd8d95d2756f5efca5db580d31d269853fd70faeb948158c5b51df826d75b",
+  "queries": [
+    {
+      "prompt": "replication.date_night.1",
+      "status": "ok",
+      "captured_at": "2026-12-12T21:01:50.614Z",
+      "capture_sha256": "87202812b74b568ed1bf6ee87009fdaa481beea9b0ea33b60fe7cf72bbd9c6d8",
+      "returned": 20,
+      "original_sources": 4,
+      "added": [
+        {
+          "rank": 1,
+          "url": "https://www.felicerestaurants.com/felice-hudson/",
+          "sha256": "773baf4c32adbb705e4ae91b95cc31175069341dd5ba2188e6a1a7df6bc19566"
+        },
+        {
+          "rank": 2,
+          "url": "https://pastisnyc.com/?utm_source=GoogleBusinessProfile&utm_medium=Website&utm_campaign=MapLabs",
+          "sha256": "722379ee7043445114682d50281b6bebf67f294a2ca61de793ad0da6a424670e"
+        },
+        {
+          "rank": 3,
+          "url": "https://rhguesthouse.com/diningroom",
+          "sha256": "727057f8dd9e5de9500c0ebbfe726c3dc81427af6ef72222a50d7d43cb3c8d73"
+        },
+        {
+          "rank": 4,
+          "url": "https://www.serafinarestaurant.com/meatpacking",
+          "sha256": "57a8a601137346fc31cf8cf110081838ecd5c0a17e2c4a08e61ac83abbd3bb1c"
+        },
+        {
+          "rank": 5,
+          "url": "http://www.rh.com/newyork/restaurant",
+          "sha256": "d63b21dda96ce8072c44757e1ee60bd812091ea7ebebaf6cb75d5da9292b0172"
+        }
+      ],
+      "baseline_mentions": [
+        "felice_on_hudson",
+        "pastis",
+        "the_dining_room_at_rh_guesthouse_new_york"
+      ],
+      "candidate_mentions": [
+        "felice_on_hudson",
+        "pastis",
+        "rh_rooftop_restaurant",
+        "rh_rooftop_restaurant_at_rh_new_york",
+        "serafina_meatpacking",
+        "the_dining_room_at_rh_guesthouse_new_york"
+      ]
+    },
+    {
+      "prompt": "replication.date_night.2",
+      "status": "ok",
+      "captured_at": "2026-12-12T21:01:50.322Z",
+      "capture_sha256": "367582ae8822c05c22bfd026b037c93ad7c4b9603d4f98242b70c76131d4d28f",
+      "returned": 20,
+      "original_sources": 10,
+      "added": [
+        {
+          "rank": 1,
+          "url": "https://www.thestandardgrill.com/?utm_source=google&utm_campaign=google_my_business&utm_medium=organic",
+          "sha256": "2a4da85a43ad6166cc8293d2d55aaa2632735b386cb8c6fbc626ff6cf3dc1ae0"
+        },
+        {
+          "rank": 2,
+          "url": "https://lanacional.org/",
+          "sha256": "f1d4cb61580078a6b071144162f954771d03b1e4bb00ec3d9763b186c689e1f9"
+        },
+        {
+          "rank": 3,
+          "url": "https://www.marsannenyc.com/?utm_source=google&utm_medium=organic&utm_campaign=gbp&utm_content=main_button",
+          "sha256": "2891ef223dab33a3a2a418f5663f2dda7aa1ee3311bfabe34cd81a94dc00f9d7"
+        },
+        {
+          "rank": 4,
+          "url": "http://www.rh.com/newyork/restaurant",
+          "sha256": "d63b21dda96ce8072c44757e1ee60bd812091ea7ebebaf6cb75d5da9292b0172"
+        },
+        {
+          "rank": 5,
+          "url": "https://www.porchlightbar.com/",
+          "sha256": "2ad79e1f73d636ff137ce07eb46dddc46d599ac89bf11a198e5e178572e477fe"
+        }
+      ],
+      "baseline_mentions": [
+        "pastis",
+        "salinas_restaurant"
+      ],
+      "candidate_mentions": [
+        "marsanne",
+        "pastis",
+        "rh_rooftop_restaurant",
+        "rh_rooftop_restaurant_at_rh_new_york",
+        "salinas_restaurant",
+        "the_standard_grill"
+      ]
+    },
+    {
+      "prompt": "replication.cheap_eats.1",
+      "status": "ok",
+      "captured_at": "2026-12-12T21:01:51.184Z",
+      "capture_sha256": "7df0b889b7cdbdc51310d74e15add77a73ade4703a5ac8a1a8caf2933a458b92",
+      "returned": 18,
+      "original_sources": 11,
+      "added": [
+        {
+          "rank": 1,
+          "url": "http://readytoeatnyc.com/",
+          "sha256": "885fdde35de558a0d318eaa60378821b906800d6e1de87745401f491f59d1dd1"
+        },
+        {
+          "rank": 2,
+          "url": "https://www.locanut.com/",
+          "sha256": "58da5e966bcd0a0948045d037257f1157f12ec763f88973bfd8b2d37163fe1f1"
+        },
+        {
+          "rank": 3,
+          "url": "https://www.feastonus.com/",
+          "sha256": "7feec829e97db83f3246b5194efdfbc22054ec4a880be2f3b4cf461c8388f3eb"
+        },
+        {
+          "rank": 4,
+          "url": "https://www.friedmansrestaurant.com/",
+          "sha256": "18dcfa735ad203edd94ffe0d4bcb08d2e3548bef136f0cc935f0606b0c1da28f"
+        },
+        {
+          "rank": 5,
+          "url": "https://www.google.com/maps?cid=2781914557757022806",
+          "sha256": "f10bd425bb2960752209ad2487b04727ccd9a13eed4a4e407cf276fff8aa570e"
+        }
+      ],
+      "baseline_mentions": [
+        "corner_bistro",
+        "feast_on_us",
+        "genesis_house",
+        "los_mariscos",
+        "los_tacos_no_1",
+        "miznon",
+        "very_fresh_noodles"
+      ],
+      "candidate_mentions": [
+        "corner_bistro",
+        "feast_on_us",
+        "genesis_house",
+        "locanut",
+        "los_mariscos",
+        "los_tacos_no_1",
+        "miznon",
+        "very_fresh_noodles"
+      ]
+    },
+    {
+      "prompt": "replication.cheap_eats.2",
+      "status": "ok",
+      "captured_at": "2026-12-12T21:01:53.200Z",
+      "capture_sha256": "7a188aa7d8dbb32010540cb0c04b381949f6df483766fffa6861dd0792c2c33b",
+      "returned": 20,
+      "original_sources": 11,
+      "added": [
+        {
+          "rank": 1,
+          "url": "https://www.google.com/maps?cid=868958707643186543",
+          "sha256": "4d9cda90602d7e8347265fed953c30e2e5304c8fee0345c97cedd592a0620654"
+        },
+        {
+          "rank": 2,
+          "url": "https://www.lostacos1.com/location/los-tacos-chelsea-market/",
+          "sha256": "1b18cf14eef600e981382cd20c34384b3c3a267dffba319d08fcc511ba2e86dc"
+        },
+        {
+          "rank": 3,
+          "url": "https://www.lasandwicherienyc.com/",
+          "sha256": "5628b2abadceb1e191738d30fd0e8d128a97abc3cecf11d73f0323a6ea319970"
+        },
+        {
+          "rank": 4,
+          "url": "http://www.kimbaplab.com/",
+          "sha256": "5aad29c0bf95f14c43c8a25de53d01b3b348857bb26de7481e6bf422ccddb5ed"
+        },
+        {
+          "rank": 5,
+          "url": "https://www.highlinepizzerianewyork.com/",
+          "sha256": "ef2db125afd942b61649f17f521d20ef97294b6e10f074f2a419dda5125a0239"
+        }
+      ],
+      "baseline_mentions": [
+        "coppelia",
+        "la_sandwicherie_chelsea",
+        "los_tacos_no_1",
+        "yummy_stick"
+      ],
+      "candidate_mentions": [
+        "coppelia",
+        "kimbap_lab",
+        "la_sandwicherie_chelsea",
+        "los_tacos_no_1",
+        "yummy_stick"
+      ]
+    },
+    {
+      "prompt": "replication.group_dinner.1",
+      "status": "ok",
+      "captured_at": "2026-12-12T21:01:53.016Z",
+      "capture_sha256": "c347f50a7b9163c86a747b2d3b5402090250ae580339484affe7eb381ccdc2db",
+      "returned": 20,
+      "original_sources": 6,
+      "added": [
+        {
+          "rank": 1,
+          "url": "https://www.serafinarestaurant.com/meatpacking",
+          "sha256": "57a8a601137346fc31cf8cf110081838ecd5c0a17e2c4a08e61ac83abbd3bb1c"
+        },
+        {
+          "rank": 2,
+          "url": "https://www.standardhotels.com/new-york/features/the-living-room",
+          "sha256": "517104ab9169b154cafec6d98168b10dca089c9df6caedebfa29887f3db9bcd1"
+        },
+        {
+          "rank": 3,
+          "url": "https://pastisnyc.com/?utm_source=GoogleBusinessProfile&utm_medium=Website&utm_campaign=MapLabs",
+          "sha256": "722379ee7043445114682d50281b6bebf67f294a2ca61de793ad0da6a424670e"
+        },
+        {
+          "rank": 4,
+          "url": "https://west10west.com/",
+          "sha256": "b0009f85243b686d6b8cbeab7282c9ed94d5ef1aa14cf9f5fa97885220de235c"
+        },
+        {
+          "rank": 5,
+          "url": "https://sirrahny.com/",
+          "sha256": "233865f26f54ffe038de707cfbd2023dccf9bd0ac80032bf9e7e5a6f58dac042"
+        }
+      ],
+      "baseline_mentions": [
+        "catch"
+      ],
+      "candidate_mentions": [
+        "catch",
+        "pastis",
+        "serafina_meatpacking",
+        "sirrah",
+        "the_living_room"
+      ]
+    },
+    {
+      "prompt": "replication.group_dinner.2",
+      "status": "ok",
+      "captured_at": "2026-12-12T21:01:55.860Z",
+      "capture_sha256": "41155540e569ed3fa961d42f2df5c5bed14ff1291dfa3ad5165572023280ec69",
+      "returned": 20,
+      "original_sources": 9,
+      "added": [
+        {
+          "rank": 1,
+          "url": "https://www.themarylanenyc.com/",
+          "sha256": "25265c039f5a8203420ccf8a63258e4e66053e26024432ff873c9b88c9c4814b"
+        },
+        {
+          "rank": 2,
+          "url": "http://www.rh.com/newyork/restaurant",
+          "sha256": "d63b21dda96ce8072c44757e1ee60bd812091ea7ebebaf6cb75d5da9292b0172"
+        },
+        {
+          "rank": 3,
+          "url": "https://www.thestandardgrill.com/?utm_source=google&utm_campaign=google_my_business&utm_medium=organic",
+          "sha256": "2a4da85a43ad6166cc8293d2d55aaa2632735b386cb8c6fbc626ff6cf3dc1ae0"
+        },
+        {
+          "rank": 4,
+          "url": "https://rhguesthouse.com/diningroom",
+          "sha256": "727057f8dd9e5de9500c0ebbfe726c3dc81427af6ef72222a50d7d43cb3c8d73"
+        },
+        {
+          "rank": 5,
+          "url": "http://www.jackandcharlies118.com/",
+          "sha256": "146d1bfa5962e2bbcbf22814ca7fe55e637c4eafb3fc271d9768c825919fae61"
+        }
+      ],
+      "baseline_mentions": [
+        "rh_rooftop_restaurant",
+        "rh_rooftop_restaurant_at_rh_new_york",
+        "serafina_meatpacking",
+        "the_mary_lane"
+      ],
+      "candidate_mentions": [
+        "rh_rooftop_restaurant",
+        "rh_rooftop_restaurant_at_rh_new_york",
+        "serafina_meatpacking",
+        "the_dining_room_at_rh_guesthouse_new_york",
+        "the_mary_lane",
+        "the_standard_grill"
+      ]
+    },
+    {
+      "prompt": "replication.quick_lunch.1",
+      "status": "ok",
+      "captured_at": "2026-12-12T21:01:59.292Z",
+      "capture_sha256": "578347a772a781d3a98b202513b37533830a1714c9b65f51cf5696d5233058a5",
+      "returned": 20,
+      "original_sources": 5,
+      "added": [
+        {
+          "rank": 1,
+          "url": "https://www.wildflowernyc.com/",
+          "sha256": "55de3fcd2eb54d48abc232dfdb9bdd3eeda97ca0922d43ced9dfeca21f91cf49"
+        },
+        {
+          "rank": 2,
+          "url": "https://www.cookshopny.com/",
+          "sha256": "92d7a1c3a378fc0badce3130add2ac436cd6f57470f5acece6fb49771f335946"
+        },
+        {
+          "rank": 3,
+          "url": "http://ilovecoppelia.com/",
+          "sha256": "db3aea8f93b28287c917bcb330919461aa4f9b8be3dca2a428cc96079bb2defe"
+        },
+        {
+          "rank": 4,
+          "url": "https://www.thestandardgrill.com/?utm_source=google&utm_campaign=google_my_business&utm_medium=organic",
+          "sha256": "2a4da85a43ad6166cc8293d2d55aaa2632735b386cb8c6fbc626ff6cf3dc1ae0"
+        },
+        {
+          "rank": 5,
+          "url": "https://eatatthewilson.com/nyc/",
+          "sha256": "9e724a5cb3f281503721b0298916848d9b91ab3a7f7dedd00a9e2168f14f105d"
+        }
+      ],
+      "baseline_mentions": [
+        "cookshop",
+        "coppelia"
+      ],
+      "candidate_mentions": [
+        "cookshop",
+        "coppelia",
+        "the_standard_grill"
+      ]
+    },
+    {
+      "prompt": "replication.quick_lunch.2",
+      "status": "ok",
+      "captured_at": "2026-12-12T21:01:56.603Z",
+      "capture_sha256": "dc490ee4fcae059a3135431cb61e5420f048c5bce21ee6df92f5005392f0bfb3",
+      "returned": 1,
+      "original_sources": 9,
+      "added": [
+        {
+          "rank": 1,
+          "url": "http://shakeshack.com/?utm_source=google&utm_medium=listing",
+          "sha256": "4a9f118655130d220399bc27c7cf38fb9c0b7341ad5afd388804d55d7b5857a4"
+        }
+      ],
+      "baseline_mentions": [
+        "boom",
+        "catch",
+        "ny_grill_and_deli",
+        "rh_rooftop_restaurant",
+        "rh_rooftop_restaurant_at_rh_new_york",
+        "serafina_meatpacking",
+        "shake_shack_meatpacking_district",
+        "the_standard_grill"
+      ],
+      "candidate_mentions": [
+        "boom",
+        "catch",
+        "ny_grill_and_deli",
+        "rh_rooftop_restaurant",
+        "rh_rooftop_restaurant_at_rh_new_york",
+        "serafina_meatpacking",
+        "shake_shack_meatpacking_district",
+        "the_standard_grill"
+      ]
+    },
+    {
+      "prompt": "replication.drinks.1",
+      "status": "ok",
+      "captured_at": "2026-12-12T21:01:58.442Z",
+      "capture_sha256": "a0f392d150266da5240166e82c5631af0243d60b135eaae3ccdcd5df0dd69771",
+      "returned": 20,
+      "original_sources": 6,
+      "added": [
+        {
+          "rank": 1,
+          "url": "https://estellesnyc.com/",
+          "sha256": "3a232e81fbeacf64d514bae42725cac52bc288da7baaffb3cec8eaa5704e9990"
+        },
+        {
+          "rank": 2,
+          "url": "http://rorysrooftop.com/",
+          "sha256": "cb394fb60863960f955d6007a58c50d492207fda59bd72c3a8dfecae3757f248"
+        },
+        {
+          "rank": 3,
+          "url": "http://www.thelavauxwinebar.com/?y_source=1_MTAwMTM3MTUyOC03MTUtbG9jYXRpb24ud2Vic2l0ZQ%3D%3D",
+          "sha256": "5791e9e88f0566c53be9c3345c97aba53a51e9ec7d3918a943f24ba3d5106183"
+        },
+        {
+          "rank": 4,
+          "url": "https://www.standardhotels.com/new-york/features/the-living-room",
+          "sha256": "517104ab9169b154cafec6d98168b10dca089c9df6caedebfa29887f3db9bcd1"
+        },
+        {
+          "rank": 5,
+          "url": "https://pastisnyc.com/?utm_source=GoogleBusinessProfile&utm_medium=Website&utm_campaign=MapLabs",
+          "sha256": "722379ee7043445114682d50281b6bebf67f294a2ca61de793ad0da6a424670e"
+        }
+      ],
+      "baseline_mentions": [
+        "chelsea_living_room",
+        "estelles",
+        "le_bain",
+        "rh_rooftop_restaurant",
+        "rh_rooftop_restaurant_at_rh_new_york",
+        "tavern_on_jane",
+        "the_living_room",
+        "the_standard_grill",
+        "wild"
+      ],
+      "candidate_mentions": [
+        "chelsea_living_room",
+        "estelles",
+        "le_bain",
+        "pastis",
+        "rh_rooftop_restaurant",
+        "rh_rooftop_restaurant_at_rh_new_york",
+        "rorys_rooftop_bar",
+        "tavern_on_jane",
+        "the_living_room",
+        "the_standard_grill",
+        "wild"
+      ]
+    },
+    {
+      "prompt": "replication.drinks.2",
+      "status": "ok",
+      "captured_at": "2026-12-12T21:02:12.858Z",
+      "capture_sha256": "28740aaf9fa8a976a32347cddeadbc26c78252e5756b42705067a9b2a6f024bd",
+      "returned": 20,
+      "original_sources": 9,
+      "added": [
+        {
+          "rank": 1,
+          "url": "http://rorysrooftop.com/",
+          "sha256": "cb394fb60863960f955d6007a58c50d492207fda59bd72c3a8dfecae3757f248"
+        },
+        {
+          "rank": 2,
+          "url": "https://www.serpentinenyc.com/",
+          "sha256": "bc4997578c5ea7f374b65483b9e0d08cc80e58de9ff922661f2b4bd375f568a9"
+        },
+        {
+          "rank": 3,
+          "url": "https://junglebirdnyc.com/?utm_source=google&utm_medium=organic&utm_campaign=gbp",
+          "sha256": "73a76fe211f106c9e82ad435ff196ff10d33b53db6b3a92afb53ebfa2b9891e1"
+        },
+        {
+          "rank": 4,
+          "url": "http://www.entwinenyc.com/",
+          "sha256": "b8fb95d58bc06ad8a7fc2433b556fdd8ccd8214a535528d171147eb04c928735"
+        },
+        {
+          "rank": 5,
+          "url": "https://www.dante-nyc.com/wv/",
+          "sha256": "160f11aadc1198a42b18fadc2525ca19eb3a1ef4ad5addecc9e5b21c4acc4242"
+        }
+      ],
+      "baseline_mentions": [
+        "bathtub_gin",
+        "brass_monkey",
+        "entwine_cocktail_bar",
+        "jungle_bird",
+        "nbetween",
+        "rorys_rooftop_bar",
+        "the_standard_biergarten",
+        "the_standard_grill",
+        "the_tippler"
+      ],
+      "candidate_mentions": [
+        "bathtub_gin",
+        "brass_monkey",
+        "entwine_cocktail_bar",
+        "jungle_bird",
+        "nbetween",
+        "rorys_rooftop_bar",
+        "the_standard_biergarten",
+        "the_standard_grill",
+        "the_tippler"
+      ]
+    }
+  ]
+}

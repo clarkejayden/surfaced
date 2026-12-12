@@ -1,0 +1,14 @@
+{
+  "prompt": "cheap eats near the Meatpacking District NYC",
+  "engine": "google_ai_mode",
+  "captured": "2026-12-11",
+  "how": "Built-in browser, logged out, udm=50, one run. Searcher location not pinned.",
+  "businesses_in_order": ["LOS TACOS No.1", "Los Mariscos", "Smacking Burger", "La Bonbonniere", "Bonsignour", "Takumi Taco", "Desi flavors Deli", "Yummy Stick", "The Little Taco House", "BURGERHEAD West Village", "7th Street Burger Chelsea", "Chelsea Papaya"],
+  "top_pick": "LOS TACOS No.1",
+  "sources_visible": [
+    {"type": "third_party_list", "name": "Yelp: Best Cheap Eats near Meatpacking District"},
+    {"type": "google_business_profile", "name": "LOS TACOS No.1"},
+    {"type": "google_business_profile", "name": "Los Mariscos"}
+  ],
+  "sources_total": 12
+}

@@ -58,6 +58,18 @@ function emit(runId: string, step: ProgressEvent["step"], message: string, data?
 
 const sleep = (ms: number) => new Promise((r) => setTimeout(r, ms));
 
+/** The sample report's fact question ids, in the owner's words. */
+const SAMPLE_FACTS: Record<string, string> = {
+  friday_close: "Friday closing time",
+  vegetarian: "Vegetarian options",
+  address: "Address",
+  phone: "Phone number",
+  monday: "Monday hours",
+  price: "Typical main course price",
+  reservations: "Reservations",
+  wheelchair: "Wheelchair access",
+};
+
 /** The sample run: the same steps a live run streams, paced for the screen. */
 async function replaySample(runId: string): Promise<DashboardData> {
   const data = sampleDashboard(await loadPrompts());
@@ -82,13 +94,26 @@ async function replaySample(runId: string): Promise<DashboardData> {
     total: shown.length,
     engines: ["google_ai_mode", "chatgpt"],
   } satisfies Activity);
+  // The sample's fact checks, interleaved with the answers as a live run would: one after every two answers.
+  const facts = (data.accuracy?.items ?? []).map((f): Activity => ({
+    kind: "fact",
+    question_id: f.question_id,
+    fact: SAMPLE_FACTS[f.question_id] ?? f.question_id,
+    question: `${SAMPLE_FACTS[f.question_id] ?? f.question_id} at ${me}?`,
+    engine: "google_ai_mode",
+    label: f.label,
+    label_text: f.label_text,
+    said: f.said ?? null,
+    truth: f.truth,
+  }));
   for (const [i, a] of shown.entries()) {
     const others = a.named.filter((n) => n !== me).length;
     const activity = answerActivity({ engine: a.engine, query: a.prompt, text: a.text, citations: a.citations, named: a.named, target: me, done: i + 1, of: shown.length });
     await say("audit", `${a.engine === "chatgpt" ? "ChatGPT" : "Google AI Mode"}: “${a.prompt}” → ${a.named_target ? "named you" : `named ${others} other places, not you`}`, 900, activity);
+    for (const f of i % 2 === 1 ? facts.splice(0, 2) : []) await say("accuracy", `Checked your ${f.kind === "fact" ? f.fact.toLowerCase() : "facts"}`, 500, f);
   }
+  for (const f of facts) await say("accuracy", `Checked your ${f.kind === "fact" ? f.fact.toLowerCase() : "facts"}`, 400, f);
   await say("audit", data.visibility.headline_text);
-  await say("accuracy", `Checking ${data.accuracy?.measured ?? 8} facts AI tells customers about you…`);
   await say("simulate", `Testing ${data.fixes?.length ?? 3} fixes in the simulator…`, 900);
   emit(runId, "done", "Your results are ready");
   return data;
