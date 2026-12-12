@@ -333,8 +333,9 @@ function renderDashboard(d: DashboardData) {
         ${tile("answers", "Recommended", `<span class="num">${v.mention.count}</span>`, `of ${v.mention.of} AI answers`, "me")}
         ${tile("rank", "Most recommended nearby", top ? esc(top.name) : "–", top ? `in ${top.count} of ${top.of} answers` : "")}
         ${tile("rank", "Your place nearby", myPos ? `<span class="num">#${myPos}</span>` : "–", `of ${d.ladder.length} places named`)}
-        ${tile("answers", "By AI engine", v.engines.map((e) => `<span class="num">${v.by_engine[e]?.count ?? 0}</span>`).join('<span class="t-sep">/</span>'), v.engines.map((e) => `${ENGINE[e]} ${v.by_engine[e]?.count ?? 0} of ${v.by_engine[e]?.of ?? 0}`).join(" · "))}
+        ${v.engines.length === 1 ? tile("answers", "Questions asked", `<span class="num">${v.prompts}</span>`, `${v.runs_per_prompt > 1 ? `each ${v.runs_per_prompt} times, ` : ""}on ${ENGINE[v.engines[0]!]}`) : tile("answers", "By AI engine", v.engines.map((e) => `<span class="num">${v.by_engine[e]?.count ?? 0}</span>`).join('<span class="t-sep">/</span>'), v.engines.map((e) => `${ENGINE[e]} ${v.by_engine[e]?.count ?? 0} of ${v.by_engine[e]?.of ?? 0}`).join(" · "))}
         ${tile("answers", "Linked your website", `<span class="num">${v.citation.count}</span>`, `of ${v.citation.of} answers`)}
+        ${!d.accuracy ? tile("facts", "Facts AI gets right", "Not checked", "Confirm your details to check them") : ""}
         ${d.accuracy ? tile("facts", "Facts AI gets right", `<span class="num">${d.accuracy.correct}</span>`, `of ${d.accuracy.measured}${wrong.length ? ` · ${wrong.length} to fix` : ""}`, wrong.length ? "warn" : "") : ""}
       </section>
 
@@ -347,7 +348,7 @@ function renderDashboard(d: DashboardData) {
 
       <section class="block" id="answers">
         <header class="block-h">
-          <div><h2>What AI says</h2><p>Every answer we collected, word for word. Click one to read it in full.</p></div>
+          <div><h2>What AI says</h2><p>One answer for each question${v.runs_per_prompt > 1 ? ` (we asked each ${v.runs_per_prompt} times)` : ""}, word for word. Click one to read it in full.</p></div>
           <div class="seg" role="tablist">
             <button class="on" data-f="all">All</button>
             <button data-f="you">Named you</button>
@@ -535,6 +536,7 @@ function openAnswer(a: AnswerView, me: string, others: string[]) {
   document.getElementById("sheet-body")!.innerHTML = `
     <p class="s-k"><span class="eng-dot ${a.engine}"></span>${ENGINE[a.engine]} · ${a.named_target ? `<span class="pill yes">Named you</span>` : `<span class="pill no">Didn't name you</span>`}</p>
     <h3 class="sheet-h">${esc(a.prompt)}</h3>
+    ${a.places?.length ? `<p class="s-k">Places Google showed with this answer</p><div class="places">${a.places.map((n) => `<span class="place ${n === me ? "me" : ""}">${esc(n)}</span>`).join("")}</div>` : ""}
     <div class="md">${renderMarkdown(a.text, { you: [me], others })}</div>
     ${a.citations.length ? `<p class="s-k">Sources it used</p><div class="src-list">${a.citations
       .slice(0, 10)

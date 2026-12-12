@@ -17,13 +17,29 @@ function inline(s: string): string {
 export function renderMarkdown(md: string, highlight: { you: string[]; others: string[] } = { you: [], others: [] }): string {
   const out: string[] = [];
   let list: "ul" | "ol" | null = null;
+  let table: string[][] | null = null;
+  const closeTable = () => {
+    if (!table) return;
+    const [head, ...rows] = table;
+    out.push(`<table><thead><tr>${head!.map((c) => `<th>${inline(c)}</th>`).join("")}</tr></thead><tbody>${rows.map((r) => `<tr>${r.map((c) => `<td>${inline(c)}</td>`).join("")}</tr>`).join("")}</tbody></table>`);
+    table = null;
+  };
   const close = () => {
     if (list) out.push(`</${list}>`);
     list = null;
+    closeTable();
   };
   for (const raw of md.split("\n")) {
     const line = raw.trimEnd();
     let m: RegExpExecArray | null;
+    if (/^\s*\|.*\|\s*$/.test(line)) {
+      if (list) (out.push(`</${list}>`), (list = null));
+      const cells = line.trim().slice(1, -1).split("|").map((c) => c.trim());
+      if (cells.every((c) => /^:?-{2,}:?$/.test(c))) continue; // the |---| row
+      (table ??= []).push(cells);
+      continue;
+    }
+    closeTable();
     if (!line.trim()) {
       close();
     } else if ((m = /^#{1,6}\s+(.*)$/.exec(line))) {

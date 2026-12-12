@@ -111,6 +111,8 @@ export interface AnswerView {
   named_target: boolean;
   named: string[];
   citations: Array<{ url: string; title?: string; snippet?: string }>;
+  /** AI Mode place cards shown with the answer, in order (their names may not be in the text). */
+  places?: string[];
 }
 
 export interface FactView {

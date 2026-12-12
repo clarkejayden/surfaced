@@ -217,7 +217,8 @@ button.tr:hover { background: var(--soft); }
 .bench.me .br-name { font-weight: 600; }
 .bench .num:last-child { text-align: right; }
 .you-tag { font-size: 11px; font-weight: 600; color: var(--you); background: var(--you-soft); padding: 1px 6px; margin-left: 4px; }
-.intent { grid-template-columns: minmax(0, 1fr) auto 52px; }
+.intent { grid-template-columns: 120px minmax(0, 1fr) 52px; }
+.intent .dots { flex-wrap: wrap; }
 .intent.zero > span:first-child { color: var(--ink-3); }
 .intent .num { text-align: right; color: var(--ink-3); font-size: 13px; }
 .dots { display: flex; gap: 3px; }
@@ -345,3 +346,10 @@ mark.them { background: none; color: inherit; font-weight: 600; }
 .round-btn { white-space: nowrap; }
 @media (max-width: 600px) { .bar-biz, .bar-sep { display: none; } }
 .t-sep { color: #d0d0d0; margin: 0 8px; font-weight: 400; }
+
+.places { display: flex; flex-wrap: wrap; gap: 6px; margin: 6px 0 24px; }
+.place { font-size: 13px; border: 1px solid var(--line); border-radius: 999px; padding: 4px 10px; }
+.place.me { color: var(--you); background: var(--you-soft); border-color: #d7d0fb; font-weight: 600; }
+.md table { border-collapse: collapse; width: 100%; margin: 8px 0 20px; font-size: 13px; }
+.md th, .md td { text-align: left; border-bottom: 1px solid var(--line); padding: 8px 8px 8px 0; vertical-align: top; }
+.md th { color: var(--ink-3); font-weight: 500; }

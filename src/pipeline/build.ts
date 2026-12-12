@@ -100,6 +100,7 @@ export function buildDashboard(input: BuildInput): DashboardData {
         named_target: rec.businesses_mentioned_in_order.includes(target.id),
         named: rec.businesses_mentioned_in_order.map((id) => roster.nameOf(id)),
         citations: a.citations,
+        places: a.places.map((pl) => pl.name),
       };
     })
     // Target-naming answers first, then one per prompt, so the screen shows variety.
@@ -143,7 +144,7 @@ export function buildDashboard(input: BuildInput): DashboardData {
     })),
     prompts: promptRows,
     insights: buildInsights({ ...input, ladder, promptById, answerViews }),
-    answers: answersShown.slice(0, 12),
+    answers: answersShown,
   };
 }
 
@@ -204,7 +205,7 @@ function buildInsights(
     }
     out.push({
       kind: "top_rival",
-      title: ratio ? `${rival.name} is named ${ratio >= 2 ? `${Math.round(ratio)}x` : "more"} as often as you` : `${rival.name} gets the recommendations you don't`,
+      title: ratio ? ratio >= 2 ? `${rival.name} is named ${Math.round(ratio)}x as often as you` : `${rival.name} is named more often than you` : `${rival.name} gets the recommendations you don't`,
       why: `${rival.name} appeared in ${rival.count} of ${rival.of} answers; you appeared in ${targetRow.count}.` + (evidence.length ? " Here is what the pages AI read say about them." : ""),
       evidence,
     });
