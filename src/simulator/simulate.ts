@@ -5,6 +5,7 @@ import { fileURLToPath } from "node:url";
 import { findMentions, normalize } from "../scoring/match.js";
 import type { AnswerRecord, Business, EngineId, SimulateFn, Snapshot, SnapshotSet } from "../shared/types.js";
 import { modelGenerator, type Generator, type GeneratorRequest } from "./generate.js";
+import { editOrganicSnapshots } from "./organic.js";
 import { resultFor } from "./results-cache.js";
 
 const defaultCache = fileURLToPath(new URL("../../cache/raw/simulated/", import.meta.url));
@@ -155,6 +156,9 @@ export function seededShuffle<T>(items: T[], seed: number): T[] {
 
 /** Copy a snapshot set with one page replaced: the counterfactual "after" set. */
 export function withEditedSnapshot(set: SnapshotSet, original: Snapshot, markdown: string, newSetId: string): SnapshotSet {
+  if (original.retrieval || (Object.hasOwn(set.snapshots, original.id) && set.snapshots[original.id]?.retrieval)) {
+    return editOrganicSnapshots(set, original, markdown, newSetId);
+  }
   const edited: Snapshot = {
     ...original,
     id: `${original.id}~edit`,
