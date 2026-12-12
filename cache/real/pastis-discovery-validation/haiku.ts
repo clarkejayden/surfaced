@@ -60,6 +60,8 @@ const provider = globalThis.fetch;
 const posts = new Map<string,string>();
 const captured = new Map<string,ResponseCapture>();
 const receipts = new Map<string,Receipt>();
+const replayChecked = new Set<string>();
+const replayFaults: string[] = [];
 let requests = 0;
 let retries = 0;
 let stopped: string | undefined;
@@ -79,9 +81,13 @@ async function replay(job:Job, post:string) {
     ? await read<Receipt>(raw+"/anthropic/"+recorded.reused_from+".json") : recorded;
   assert.equal(original.post_sha256,recorded.post_sha256);
   const last = original.attempts.at(-1);
-  if (!last) throw Error("Recorded Anthropic stop");
+  if (!last) {
+    replayChecked.add(id);
+    throw Error("Recorded Anthropic stop");
+  }
   const capture = await read<ResponseCapture>(raw+"/anthropic/"+last.filename);
   assert.equal(capture.body === null ? null : sha(capture.body),last.response_body_sha256);
+  replayChecked.add(id);
   return toResponse(capture);
 }
 
@@ -95,7 +101,14 @@ globalThis.fetch = async (input, init) => {
   assert(!value.tools && !value.tool_choice);
   const id = idFor(job);
   posts.set(id,post);
-  if (!live) return replay(job,post);
+  if (!live) {
+    try {
+      return await replay(job,post);
+    } catch (error) {
+      if (!replayChecked.has(id)) replayFaults.push(id);
+      throw error;
+    }
+  }
 
   const otherId = idFor({...job,arm:job.arm === "baseline" ? "candidate" : "baseline"});
   const memo = post === posts.get(otherId) ? captured.get(otherId) : undefined;
@@ -158,8 +171,11 @@ const rows = {} as Record<Arm,AnswerRecord[]>;
 for (const arm of arms) rows[arm] = [];
 let verified = 0;
 for (const [i,prompt] of prompts.entries()) {
+  const requestPrompt: Prompt = {
+    ...prompt, qualifier:"", phrasing:"conversational", split:"holdout", fast_mode:false,
+  };
   for (const arm of (i % 2 ? ["candidate","baseline"] as const : arms)) {
-    rows[arm].push(...await simulators[arm]([prompt as Prompt],sets[arm],options));
+    rows[arm].push(...await simulators[arm]([requestPrompt],sets[arm],options));
   }
   for (const run of [0,1,2]) {
     const base = sourceRequests.get(idFor({arm:"baseline",prompt:prompt.id,run})) ?? [];
@@ -187,14 +203,14 @@ if (live) {
   }
   await seal(raw+"/predictions-seal.json",{sealed_at:stamp(),artifacts});
 } else {
+  assert.deepEqual(replayFaults,[]);
+  assert.deepEqual([...replayChecked].sort(),Object.keys(await read(raw+"/anthropic-index.json")).sort());
   for (const arm of arms) {
     const old = await read<AnswerRecord[]>(raw+"/"+arm+"-rows.json");
     assert.equal(old.length,rows[arm].length);
     for (const [i,row] of rows[arm].entries()) {
       const expected = old[i]!;
-      assert.deepEqual({...row,created_at:expected.created_at,error:expected.error},expected.status === "error"
-        ? expected : {...expected,error:undefined});
-      assert.equal(row.status,expected.status);
+      assert.deepEqual({...row,created_at:expected.created_at},expected);
     }
   }
 }

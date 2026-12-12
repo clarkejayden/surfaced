@@ -254,7 +254,7 @@ async function supplement(baseline: SnapshotSet) {
     const runs = batches.get(p.intent)!;
     const places = runs.flatMap(batch=>batch.places)
       .sort((a,b)=>a.rank-b.rank || a.ordinal-b.ordinal);
-    const inventory = [...new Map(places.toReversed().map(place=>[place.key,place])).values()];
+    const inventory = [...new Map([...places].reverse().map(place=>[place.key,place])).values()];
     const docs = runs.flatMap(batch=>batch.results).filter(doc=>!baseUrls.has(doc.url));
     const eligible = inventory.flatMap(place => {
       if (sources.some(source=>includes(source.markdown,place.name))) return [];
