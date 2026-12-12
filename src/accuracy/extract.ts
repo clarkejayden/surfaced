@@ -82,6 +82,49 @@ export function extractCloseTime(text: string): number | null {
 
 export type OpenOrClosed = { closed: true } | { closed: false; open: number | null; close: number | null };
 
+const MERIDIEM = /([ap])\.?m?\.?\s*$/i;
+
+/**
+ * Both ends of a time range in minutes. "3:00–5:00 PM" names AM/PM once: the first
+ * end takes the second's, unless that would put it after the second end
+ * ("11:00–2:00 PM" stays 11 AM).
+ */
+export function rangeMinutes(first: string, second: string): [number | null, number | null] {
+  const b = parseTimeToken(second);
+  let a = parseTimeToken(first);
+  const mer = MERIDIEM.exec(second.trim());
+  if (a !== null && b !== null && mer && !MERIDIEM.test(first.trim()) && /\d/.test(first)) {
+    const inherited = parseTimeToken(`${first.trim()} ${mer[1]}m`);
+    if (inherited !== null && inherited <= b) a = inherited;
+  }
+  return [a, b];
+}
+
+const DAY_WORDS = ["monday", "tuesday", "wednesday", "thursday", "friday", "saturday", "sunday"];
+
+/**
+ * The day's opening span from every time range that applies to it: earliest open,
+ * latest close. Answers often list meal periods ("Breakfast 8-11 AM ... Dinner
+ * 5-11 PM"), so the first range alone is only breakfast. When the answer names
+ * other days too, only lines or clauses that mention this day are used.
+ */
+function daySpan(text: string, dayWord: string): { open: number | null; close: number | null } | null {
+  const others = DAY_WORDS.filter((d) => d !== dayWord);
+  const mentionsOthers = others.some((d) => new RegExp(String.raw`\b${d}`, "i").test(text));
+  const parts = text.split(/\n|;/);
+  const own = new RegExp(String.raw`\b${dayWord.slice(0, 3)}`, "i");
+  const scope = mentionsOthers ? parts.filter((p) => own.test(p)) : parts;
+  const ranges: Array<[number, number]> = [];
+  for (const p of scope) {
+    for (const m of p.matchAll(new RegExp(RANGE.source, "gi"))) {
+      const [a, b] = rangeMinutes(m[1]!, m[2]!);
+      if (a !== null && b !== null) ranges.push([a, b <= a ? b + 1440 : b]);
+    }
+  }
+  if (!ranges.length) return null;
+  return { open: Math.min(...ranges.map((r) => r[0])), close: Math.max(...ranges.map((r) => r[1])) % 1440 };
+}
+
 /** For "Is X open on Mondays, and if so what are the hours?" */
 export function extractOpenOrClosed(text: string, dayWord = "monday"): OpenOrClosed | null {
   const t = text.toLowerCase();
@@ -89,8 +132,8 @@ export function extractOpenOrClosed(text: string, dayWord = "monday"): OpenOrClo
     String.raw`\b(?:closed (?:on )?${dayWord}s?|${dayWord}s?:?\s*(?:closed|they're closed|it is closed|it's closed)|(?:is|are|it's|they're) not open (?:on )?${dayWord}s?|not open on ${dayWord}s?|doesn't open on ${dayWord}s?|does not open on ${dayWord}s?)`,
   );
   if (closedRe.test(t) || /^\s*no\b[,.]/.test(t)) return { closed: true };
-  const range = RANGE.exec(text);
-  if (range) return { closed: false, open: parseTimeToken(range[1]!), close: parseTimeToken(range[2]!) };
+  const span = daySpan(text, dayWord);
+  if (span) return { closed: false, ...span };
   if (/^\s*yes\b/.test(t) || new RegExp(String.raw`\bopen (?:on )?${dayWord}s?\b`).test(t)) {
     return { closed: false, open: null, close: extractCloseTime(text) };
   }
@@ -104,7 +147,8 @@ export function extractPriceRange(
   text: string,
   bands: Record<string, [number, number]> = {},
 ): [number, number] | null {
-  const range = /\$\s?(\d{1,4}(?:\.\d{2})?)\s*(?:-|–|—|to)\s*\$?\s?(\d{1,4}(?:\.\d{2})?)/.exec(text);
+  // First range wins, so "mains are $26-$46, steaks $68-$74" reads as the mains.
+  const range = /\$\s?(\d{1,4}(?:\.\d{2})?)\s*(?:-|–|—|to|and)\s*\$?\s?(\d{1,4}(?:\.\d{2})?)/.exec(text);
   if (range) return [Number(range[1]), Number(range[2])];
   const amounts = [...text.matchAll(/\$\s?(\d{1,4}(?:\.\d{2})?)(?!\d)/g)].map((m) => Number(m[1]));
   if (amounts.length) return [Math.min(...amounts), Math.max(...amounts)];
@@ -147,7 +191,11 @@ const CHANNELS: Array<[ReservationChannel, RegExp]> = [
 export function extractReservations(text: string): { accepts: boolean | null; channels: ReservationChannel[] } {
   const t = text.toLowerCase();
   let accepts = extractBoolean(text, /reserv|book/i);
-  if (/\b(?:walk-ins? only|no reservations|doesn't take reservations|does not take reservations|first[- ]come)\b/.test(t)) {
+  // Strong negatives always win. Weak ones ("bar seats are first-come", "no
+  // reservations needed for the bar") only count when the answer did not already say yes.
+  if (/\b(?:walk-ins? only|doesn't take reservations|does not take reservations|don't take reservations|do not take reservations)\b/.test(t)) {
+    accepts = false;
+  } else if (accepts !== true && /\b(?:no reservations|first[- ]come)\b/.test(t)) {
     accepts = false;
   }
   const channels = CHANNELS.filter(([, re]) => re.test(text)).map(([c]) => c);

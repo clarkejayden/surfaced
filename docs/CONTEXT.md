@@ -59,7 +59,8 @@ District)**.
   located String search fill before simulation. The generator has no live retrieval.
 - **Real audit engines.** String for Google AI Mode (with coordinates). ChatGPT
   through String's `/v1/integrations/chatgpt/answer` if it takes a location (untested,
-  not in String's public spec), else the OpenAI API's web search with location.
+  not in String's public spec), else the OpenAI API's required web search with
+  NYC location and the `gpt-6.1-terra` default in Kian’s audit worktree.
 - **Language:** TypeScript by default; some Python allowed for isolated pieces, exchanging
   data through the shared JSON records.
 - **Prompt grid:** 50 prompts, 60/40 tuning/held-out split, 10-prompt fast mode.
@@ -101,7 +102,8 @@ same seed and orders, and compare with `scoreVisibility()` on held-out prompts.
 for Google Business Profile, Yelp and the website, plus structured data (JSON-LD) to paste.
 
 **Simulator providers.** The 2a branch defaults to Claude Haiku 5.5 for
-`google_ai_mode` and GPT-4.1 mini for `chatgpt`. Use
+`google_ai_mode` and tool-free `gpt-6.1-terra` for `chatgpt`. Use
+`SIMULATOR_GPT_MODEL=gpt-4.1-mini` to replay that model’s existing cache. Use
 `SIMULATOR_GOOGLE_PROVIDER=gemini` to select the earlier Gemini generator.
 The [2a plan](2a-provider-plan.md) supersedes the provider choice in 2b's A8 only.
 The simulator uses paired source orders and shared mention-rate scoring. Broad
