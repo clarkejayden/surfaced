@@ -1,16 +1,13 @@
 # 2a simulator provider plan
 
-The team has Claude and OpenAI API access and can use its existing server-side
-credentials. Start with one pinned, low-cost Claude Haiku model as a **candidate
-simulator for `google_ai_mode`**. Use one pinned GPT model for `chatgpt` when Kian
-has a comparable real ChatGPT audit. No Gemini signup is required. Each run uses
-one configured generator per target. A failed call never triggers a silent model
-switch or a second provider call for the same answer.
+The 2a implementation defaults to `claude-haiku-5-5` as the candidate for
+`google_ai_mode` and `gpt-4.1-mini` for `chatgpt`. Use a comparable real ChatGPT
+audit when calibrating the GPT simulation. Each run uses one configured generator
+per target. A failed call returns an error for that answer. Select Gemini
+explicitly with `SIMULATOR_GOOGLE_PROVIDER=gemini` for fresh Gemini generations
+or replay of existing Gemini results. See the [simulator runbook](2a-simulator.md).
 
-**Status.** The upstream main branch still has a simulator stub. Kuljot's local
-2a implementation elsewhere still routes Google to Gemini. The Claude simulation
-adapter has yet to ship, and held-out agreement against Kian's real audit is
-pending. The steps below are implementation and acceptance checks.
+**Status.** A live Haiku run on five frozen Brooklyn pages returned a scored answer citing three sources. Replaying it with credentials removed and network disabled reproduced the same report. Both Google and the simulation mentioned Beat the Bomb for that one prompt. Broader held-out calibration is pending.
 
 ## Fresh answers and offline replay
 
@@ -29,14 +26,11 @@ pending. The steps below are implementation and acceptance checks.
   to an arbitrary new edit, and an uncalibrated local model could generate text
   but provides no measured basis for treating its answers as a proxy for either
   real engine.
-- Key the cache by target engine, provider, exact model ID and a digest of the
-  actual ordered input (rendered instructions, prompt, source URLs and retained
-  page text), plus generation config such as seed/order, output cap, sampling,
-  and template and context-policy versions. Record those identifiers, digest and
-  config with the result, along with the prompt ID, run and snapshot set ID.
-  An edit that reaches the model, a provider change or a config change must
-  produce a different key. Keep provenance in cache metadata or a run manifest
-  so the shared answer record stays compatible.
+- The Haiku cache key includes the target engine, a versioned provider and model
+  identity, the API version, generation settings and rendered instructions,
+  plus the prompt, seed/order and ordered source URLs and text. Gemini and GPT
+  keep their earlier cache identities. Keep the configuration and source
+  provenance in the calibration run manifest alongside the saved answer records.
 
 ## Keep pairs comparable and preflight spend
 
@@ -102,6 +96,6 @@ the order seeds. The headline is pooled binary mention rate with raw counts
 over scored answers, excluding errors and no-answers with coverage reported.
 Lift is after minus before in percentage points.
 
-**Handoff to Jayden.** Keep `simulate()` and `withEditedSnapshot()` as-is for paired lift. Plan on Haiku as the candidate behind `google_ai_mode` and GPT behind `chatgpt` when a comparable audit is ready.
+**Handoff to Jayden.** Use `simulate()` and `withEditedSnapshot()` for paired lift. Haiku is the default behind `google_ai_mode`, and GPT serves the `chatgpt` target.
 
 See the [team planning doc](planning.md) and [2b setup context](CONTEXT.md).

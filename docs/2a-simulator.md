@@ -35,15 +35,23 @@ scoring, and simulation. Include the partner and relevant competitors. To use th
 exported `simulate` directly, set `SIMULATOR_BUSINESSES_FILE` to a JSON file containing
 that array. A missing or invalid registry raises a configuration error. The scoring registry is applied after generation. The model sees only the customer query, page URLs and frozen page content, so it can surface an untracked competitor.
 
-For fresh generations, `google_ai_mode` defaults to `gemini-2.5-flash-lite` with
-`GEMINI_API_KEY`, and `chatgpt` defaults to `gpt-4.1-mini` with `OPENAI_API_KEY`.
-The engine labels identify the audit surface being simulated. The
-[2a provider plan](https://github.com/clarkejayden/surfaced/blob/8e887aafbc4e885a4b91f8107045e31c70c5cd27/docs/2a-provider-plan.md)
-proposes a Claude Haiku adapter for the Google AI Mode target. That adapter is
-pending. Set
-`SIMULATOR_GEMINI_MODEL` or `SIMULATOR_GPT_MODEL` to select a compatible text
-model. Overrides need to support temperature 0 and JSON mode on the selected API
-(Gemini generateContent or OpenAI Chat Completions).
+Engine labels identify the audit surface being simulated. Configure fresh
+generations on the server with the following settings.
+
+| Engine | Generator and credentials |
+| --- | --- |
+| `google_ai_mode` | `claude-haiku-5-5` by default (`SIMULATOR_GOOGLE_PROVIDER=anthropic`). Set `ANTHROPIC_API_KEY` and optionally `ANTHROPIC_WORKSPACE_ID` to select a workspace. |
+| `google_ai_mode` with `SIMULATOR_GOOGLE_PROVIDER=gemini` | `gemini-2.5-flash-lite` with `GEMINI_API_KEY`. Use `SIMULATOR_GEMINI_MODEL` to select a compatible model. |
+| `chatgpt` | `gpt-4.1-mini` with `OPENAI_API_KEY`. Use `SIMULATOR_GPT_MODEL` to select a compatible model. |
+
+Haiku selects a business name and an ID from the numbered passages on the frozen pages. The adapter copies a literal excerpt from that passage, and the shared renderer verifies the name, source and quote. Fenced structured data stays together as one passage. The generator has no network tools.
+
+Haiku uses Anthropic Messages API version `2026-10-21`, a JSON schema, a
+4,096-token output limit and a three-minute request timeout. Haiku requests
+omit sampling parameters and retrieval tools. Gemini and GPT model overrides
+must support temperature 0 and JSON mode on their existing APIs. A provider
+failure is reported for that generation. See the [2a provider plan](2a-provider-plan.md).
+
 For a different backend, pass a `generators` mapping to `createSimulator`. Each
 generator supplies a versioned `id` and returns an object with a `recommendations`
 array. Each recommendation gives the page's spelling of the business `name`, a 1-based `source` index into the
@@ -65,10 +73,14 @@ counts those rows as coverage and excludes them from the mention denominator.
 Up to three requests share one process-wide queue across calls and simulator
 instances. Successful generations and valid empty responses are retained in
 `cache/raw/simulated` (override with `SIMULATOR_CACHE_DIR`). Identical in-flight
-requests share a result. The cache key includes the engine, generator version,
-prompt, run seed, and ordered page content and URLs.
+requests share a result. The cache key includes the engine, generator identity,
+prompt, run seed, and ordered page content and URLs. Haiku uses a new identity
+that incorporates its model, API version, instructions and generation settings.
+To replay existing Gemini entries, use `SIMULATOR_GOOGLE_PROVIDER=gemini` and
+the same Gemini model as the saved run. GPT replay uses the same GPT model as
+the saved run. Credentials and workspace selection are excluded from the cache.
 The latest 8,192 entries are retained. `CACHE_ONLY=1` replays saved generations
-and surfaces misses as errors without opening a model connection. Live model
+without provider credentials and surfaces misses without opening a model connection. Live model
 results can vary even with low-variance settings. Reuse the cache to reproduce
 the same generated records.
 

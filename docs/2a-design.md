@@ -13,13 +13,13 @@
 | A5 (missing or empty context) | A missing or empty prompt context yields a `no_answer` row for each requested order. |
 | A6 (shared business IDs and answer format) | `findMentions()` maps answer text to canonical IDs in first-mention order using the shared registry. Rows include `source: "simulated"`, `snapshot_set_id`, raw text and cited URLs. |
 | A7 (failed calls and scoring) | A failed call or invalid citation yields `error` with a reason. The scorer excludes it and reports coverage. |
-| A8 (model choice for each engine) | Fast mode targets `google_ai_mode`, which currently uses Gemini. The `chatgpt` target uses OpenAI. The target engine stays in Jayden’s existing request. See the [provider plan](https://github.com/clarkejayden/surfaced/blob/8e887aafbc4e885a4b91f8107045e31c70c5cd27/docs/2a-provider-plan.md) for the proposed Claude Haiku adapter. |
+| A8 (model choice for each engine) | Fast mode targets `google_ai_mode`, which defaults to Claude Haiku 5.5. The `chatgpt` target uses GPT. The target engine stays in Jayden’s existing request. See the [provider plan](2a-provider-plan.md). |
 | A9 (parallel calls and rate limits) | Jayden can submit the baseline and candidates concurrently. Within one process the simulator runs at most three generator calls at once and shares identical in-flight requests. |
 | A10 (repeatable runs and exact replay) | Pin the generator version and its supported sampling settings for each comparison. The seed fixes source order. An exact replay uses saved generations because live model outputs can still vary. |
 | A11 (source type and business ownership) | Classify owner sources as `own_site`, `google_business_profile` or `yelp` with a canonical `business_id`. Mark a reviewed best-of list `listicle` so 2b can run its what-if. |
 | A12 (baseline agreement with the real audit) | Kuljot owns the unchanged simulated-versus-real comparison, including competitors and an independent real-repeat reference where available. Jayden owns candidate lift. |
 
-[Shared answer and simulator types](https://github.com/clarkejayden/surfaced/blob/424952198838261427fc330d9fb019ab4c287173/src/shared/types.ts) · [Jayden’s 2b decisions](https://github.com/clarkejayden/surfaced/blob/cf9a8d4e9f983a3fbf245a4c583c35b68af0b38f/docs/2b-design.md)
+[Shared answer and simulator types](../src/shared/types.ts) · [Jayden’s 2b decisions](https://github.com/clarkejayden/surfaced/blob/cf9a8d4e9f983a3fbf245a4c583c35b68af0b38f/docs/2b-design.md)
 
 ## 2. What goes into a frozen set
 
@@ -30,7 +30,7 @@
 
 ## 3. How an answer is generated
 
-Fresh simulations default to `gemini-2.5-flash-lite` for `google_ai_mode` and `gpt-4.1-mini` for `chatgpt`. The proposed Claude Haiku adapter for Google AI Mode is pending. The input contains the customer’s query, the shuffled pages and their URLs. Keep the real answer, business registry and target identity out of the generator. Each recommendation must name a business found in the cited page and supply a verifiable excerpt. The shared name matcher scans the rendered answer, including excerpts. An excerpt can therefore contribute a mention for a business the generator did not select. A competitor outside the registry can still surface in the answer for review.
+Fresh simulations default to `claude-haiku-5-5` for `google_ai_mode` and `gpt-4.1-mini` for `chatgpt`. `SIMULATOR_GOOGLE_PROVIDER=gemini` explicitly selects the previous Google-target generator and its cache. The input contains the customer’s query, the shuffled pages and their URLs. Keep the real answer, business registry and target identity out of the generator. Each recommendation must name a business found in the cited page and supply a verifiable excerpt. The shared name matcher scans the rendered answer, including excerpts. An excerpt can therefore contribute a mention for a business the generator did not select. A competitor outside the registry can still surface in the answer for review.
 
 Use three orders in fast mode and ten for a fuller run. Retain every answer and status. **Jayden’s headline pools binary mentions across scored answers.** Taking the median of three yes/no results would discard the difference between one mention and zero. Cached generations preserve exactly what was shown in the demo.
 
@@ -71,4 +71,4 @@ Jayden also flags three accuracy rules for 2b review. Its current policy accepts
 
 ## 7. What remains to demonstrate
 
-The offline fixture exercises the simulator and a paired edit. For a partner result, capture an unchanged real audit, run the matching model on the frozen pages and publish counts, gaps, coverage and the real-repeat comparison where available. Jayden flagged the three-call concurrency limit as a risk to the two-to-three-minute target. Time a cold run with the chosen provider before choosing a higher limit. Jayden budgets 108 generator calls for ten prompts, three orders, one engine and three candidates including the held-out winner and footer control. The positive control is a separate experiment. Until those measurements exist, the fixture supplies neither a partner agreement figure nor measured partner lift.
+The offline fixture exercises the simulator and a paired edit. Broad held-out calibration is pending. For a partner result, capture an unchanged real audit, run the configured generator on the matching frozen pages and publish counts, gaps, coverage and the real-repeat comparison where available. Jayden flagged the three-call concurrency limit as a risk to the two-to-three-minute target. Time a cold run with the chosen provider before choosing a higher limit. Jayden budgets 108 generator calls for ten prompts, three orders, one engine and three candidates including the held-out winner and footer control. The positive control is a separate experiment.

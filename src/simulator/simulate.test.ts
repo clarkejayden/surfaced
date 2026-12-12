@@ -1,9 +1,10 @@
-import { after, before, test } from "node:test";
+import { after, before, test, type TestContext } from "node:test";
 import assert from "node:assert/strict";
 import { randomUUID } from "node:crypto";
-import { mkdtemp, rm, writeFile } from "node:fs/promises";
+import { mkdtemp, readdir, readFile, rm, writeFile } from "node:fs/promises";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
+import { modelGenerator } from "./generate.js";
 import { createSimulator, seededShuffle, simulate, withEditedSnapshot } from "./simulate.js";
 import type { Prompt, SnapshotSet } from "../shared/types.js";
 
@@ -58,6 +59,19 @@ const frozen: SnapshotSet = {
 const options = { engine: "google_ai_mode", orders: 3, seed: 7 } as const;
 const blank = { recommendations: [] };
 const version = () => `test:${randomUUID()}`;
+
+function setEnv(values: Record<string, string | undefined>) {
+  for (const [key, value] of Object.entries(values)) {
+    if (value === undefined) delete process.env[key];
+    else process.env[key] = value;
+  }
+}
+
+function configureEnv(t: TestContext, values: Record<string, string | undefined>) {
+  const previous = Object.fromEntries(Object.keys(values).map((name) => [name, process.env[name]]));
+  t.after(() => setEnv(previous));
+  setEnv(values);
+}
 
 test("registered SimulateFn pairs page positions, preserves Markdown, and emits canonical records", async () => {
   const orders: Record<string, string[]> = {};
@@ -181,24 +195,14 @@ test("environment-configured entry uses the selected text model and handles prov
   const directory = await mkdtemp(join(tmpdir(), "surfaced-model-test-"));
   const registryFile = join(directory, "businesses.json");
   await writeFile(registryFile, JSON.stringify([business]));
-  const env = {
+  configureEnv(t, {
     SIMULATOR_BUSINESSES_FILE: registryFile, SIMULATOR_CACHE_DIR: directory,
+    SIMULATOR_GOOGLE_PROVIDER: "gemini",
     GEMINI_API_KEY: "test-value", OPENAI_API_KEY: "test-value",
     SIMULATOR_GEMINI_MODEL: "test-gemini", SIMULATOR_GPT_MODEL: "test-gpt",
     CACHE_ONLY: undefined,
-  };
-  const previous = Object.fromEntries(Object.keys(env).map((name) => [name, process.env[name]]));
-  const setEnv = (values: Record<string, string | undefined>) => {
-    for (const [key, value] of Object.entries(values)) {
-      if (value === undefined) delete process.env[key];
-      else process.env[key] = value;
-    }
-  };
-  setEnv(env);
-  t.after(async () => {
-    setEnv(previous);
-    await rm(directory, { recursive: true, force: true });
   });
+  t.after(() => rm(directory, { recursive: true, force: true }));
 
   const requests: Array<{ url: string; body: Record<string, unknown> }> = [];
   let fail = false;
@@ -216,13 +220,20 @@ test("environment-configured entry uses the selected text model and handles prov
   });
 
   const oneRun = { ...options, orders: 1 };
-  assert.equal((await simulate([prompt], frozen, oneRun))[0]?.status, "no_answer");
-  assert.equal((await simulate([prompt], frozen, { ...oneRun, engine: "chatgpt" }))[0]?.status, "no_answer");
+  const gptRun = { ...oneRun, engine: "chatgpt" } as const;
+  const gemini = await simulate([prompt], frozen, oneRun);
+  const gpt = await simulate([prompt], frozen, gptRun);
+  assert.equal(gemini[0]?.status, "no_answer");
+  assert.equal(gpt[0]?.status, "no_answer");
   assert.match(requests[0]!.url, /models\/test-gemini:generateContent$/);
   assert.deepEqual(requests[0]!.body.generationConfig, { temperature: 0, responseMimeType: "application/json", maxOutputTokens: 4096 });
   assert.match(requests[1]!.url, /api\.openai\.com\/v1\/chat\/completions$/);
   assert.equal(requests[1]!.body.model, "test-gpt");
   assert.equal(requests[1]!.body.temperature, 0);
+  const geminiSystem = requests[0]!.body.systemInstruction as { parts: Array<{ text: string }> };
+  const gptMessages = requests[1]!.body.messages as Array<{ content: string }>;
+  assert.equal(modelGenerator("google_ai_mode").id, JSON.stringify(["extractive-v1", "test-gemini", geminiSystem.parts[0]!.text]));
+  assert.equal(modelGenerator("chatgpt").id, JSON.stringify(["extractive-v1", "test-gpt", gptMessages[0]!.content]));
 
   fail = true;
   const [rejected] = await simulate([{ ...prompt, text: "Different query" }], frozen, oneRun);
@@ -231,7 +242,170 @@ test("environment-configured entry uses the selected text model and handles prov
   delete process.env.GEMINI_API_KEY;
   const [missing] = await simulate([{ ...prompt, text: "Different query" }], frozen, oneRun);
   assert.match(missing?.error ?? "", /Missing GEMINI_API_KEY/);
+  delete process.env.OPENAI_API_KEY;
+  process.env.CACHE_ONLY = "1";
+  assert.deepEqual(await simulate([prompt], frozen, oneRun), gemini);
+  delete process.env.SIMULATOR_GOOGLE_PROVIDER;
+  const [isolated] = await simulate([prompt], frozen, oneRun);
+  assert.match(isolated?.error ?? "", /CACHE_ONLY/);
+  assert.deepEqual(await simulate([prompt], frozen, gptRun), gpt);
   assert.equal(requests.length, 3);
+});
+
+function anthropicResponse(content: unknown, stopReason = "end_turn") {
+  return Response.json({ type: "message", role: "assistant", stop_reason: stopReason, content });
+}
+
+test("Google defaults to Haiku on frozen pages and replays without credentials", async (t) => {
+  const directory = await mkdtemp(join(cacheDir, "haiku-"));
+  const key = "fixture-anthropic-key";
+  const workspace = "fixture-workspace-id";
+  configureEnv(t, {
+    SIMULATOR_GOOGLE_PROVIDER: undefined, ANTHROPIC_API_KEY: key, ANTHROPIC_WORKSPACE_ID: undefined,
+    GEMINI_API_KEY: undefined, CACHE_ONLY: undefined,
+  });
+  const run = createSimulator({ cacheDir: directory, businesses: [business] });
+  const oneRun = { ...options, orders: 1 };
+  const requests: Array<{ url: string; init: RequestInit }> = [];
+  t.mock.method(globalThis, "fetch", async (url: string, init: RequestInit) => {
+    requests.push({ url, init });
+    const body = JSON.parse(init.body as string);
+    const input = JSON.parse(body.messages[0].content);
+    const source = input.sources.findIndex(({ url }: { url: string }) => url === page.url) + 1;
+    return anthropicResponse([
+      { type: "thinking", thinking: "Internal analysis" },
+      { type: "text", text: JSON.stringify({ recommendations: [{ name: business.name, citation: `s${source}p1` }] }) },
+    ]);
+  });
+  const cold = await run([prompt], frozen, oneRun);
+  assert.equal(cold[0]?.status, "ok");
+  assert.deepEqual(cold[0]?.businesses_mentioned_in_order, [business.id]);
+  assert.deepEqual(cold[0]?.cited_urls, [page.url]);
+  const { url, init } = requests[0]!;
+  const headers = new Headers(init.headers);
+  assert.equal(url, "https://api.anthropic.com/v1/messages");
+  assert.equal(init.method, "POST");
+  assert.equal(init.redirect, "error");
+  assert.ok(init.signal instanceof AbortSignal);
+  assert.equal(headers.get("x-api-key"), key);
+  assert.equal(headers.get("anthropic-version"), "2026-10-21");
+  assert.equal(headers.get("anthropic-workspace-id"), null);
+  const body = JSON.parse(init.body as string);
+  assert.deepEqual(Object.keys(body).sort(), ["max_tokens", "messages", "model", "output_config", "system"]);
+  assert.equal(body.model, "claude-haiku-5-5");
+  assert.equal(body.max_tokens, 4096);
+  assert.equal(body.output_config.format.type, "json_schema");
+  assert.match(body.system, /only the supplied frozen pages/);
+  assert.equal(body.messages.length, 1);
+  assert.equal(body.messages[0].role, "user");
+  const input = JSON.parse(body.messages[0].content);
+  assert.deepEqual(input, {
+    query: prompt.text,
+    sources: frozen.context.fixture!.map((id) => frozen.snapshots[id]!).map(({ url, markdown }, i) => ({ url, passages: [{ id: `s${i + 1}p1`, text: markdown }] })),
+  });
+
+  process.env.ANTHROPIC_API_KEY = "fixture-rotated-key";
+  process.env.ANTHROPIC_WORKSPACE_ID = ` ${workspace} `;
+  assert.deepEqual(await run([prompt], frozen, oneRun), cold);
+  assert.equal(requests.length, 1);
+  const other = { ...prompt, text: "Where are the pottery lessons?" };
+  const withWorkspace = await run([other], frozen, oneRun);
+  assert.equal(withWorkspace[0]?.status, "ok");
+  assert.equal(new Headers(requests[1]!.init.headers).get("anthropic-workspace-id"), workspace);
+  const files = await readdir(directory);
+  assert.equal(files.length, 2);
+  for (const file of files) {
+    assert.match(file, /^[a-f0-9]{64}\.json$/);
+    const cached = await readFile(join(directory, file), "utf8");
+    for (const value of [key, workspace, "fixture-rotated-key"]) assert.ok(!cached.includes(value));
+  }
+
+  delete process.env.ANTHROPIC_API_KEY;
+  delete process.env.ANTHROPIC_WORKSPACE_ID;
+  process.env.CACHE_ONLY = "1";
+  const replay = createSimulator({ cacheDir: directory, businesses: [business] });
+  assert.deepEqual(await replay([prompt], frozen, oneRun), cold);
+  assert.deepEqual(await replay([other], frozen, oneRun), withWorkspace);
+  const edited = withEditedSnapshot(frozen, page, "Edited but not yet cached", "after");
+  const [miss] = await replay([prompt], edited, oneRun);
+  assert.match(miss?.error ?? "", /CACHE_ONLY/);
+  delete process.env.CACHE_ONLY;
+  const [missing] = await replay([prompt], edited, oneRun);
+  assert.match(missing?.error ?? "", /Missing ANTHROPIC_API_KEY/);
+  assert.equal(requests.length, 2);
+});
+
+test("Haiku citations resolve to the selected frozen passage and keep fenced edits intact", async (t) => {
+  configureEnv(t, { SIMULATOR_GOOGLE_PROVIDER: "anthropic", ANTHROPIC_API_KEY: "fixture-key" });
+  const fence = ["```json", "{", '  "name": "Fixture Studio"', "}", "```"].join("\n");
+  const edited = withEditedSnapshot(frozen, page, [page.markdown, "", fence, "A pottery class for groups."].join("\n"), "edited");
+  t.mock.method(globalThis, "fetch", async (_url: string, init: RequestInit) => {
+    const message = JSON.parse(init.body as string).messages[0];
+    const sources = JSON.parse(message.content).sources as Array<{ url: string; passages: Array<{ id: string; text: string }> }>;
+    const owner = sources.find(s => s.url === page.url)!;
+    assert.deepEqual(owner.passages.map(p => p.text), [page.markdown, fence, "A pottery class for groups."]);
+    return anthropicResponse([{ type: "text", text: JSON.stringify({
+      recommendations: [{ name: business.name, citation: owner.passages[2]!.id }],
+    }) }]);
+  });
+  const run = createSimulator({ cacheDir: await mkdtemp(join(cacheDir, "passages-")), businesses: [business] });
+  const [answer] = await run([prompt], edited, { ...options, orders: 1 });
+  assert.equal(answer?.status, "ok");
+  assert.match(answer!.raw_text!, /“A pottery class for groups\.”/);
+  assert.deepEqual(answer?.cited_urls, [page.url]);
+});
+
+test("Haiku errors are sanitized and are never cached or sent to a fallback", async (t) => {
+  configureEnv(t, {
+    SIMULATOR_GOOGLE_PROVIDER: "anthropic", ANTHROPIC_API_KEY: "fixture-key", ANTHROPIC_WORKSPACE_ID: undefined,
+    GEMINI_API_KEY: "fixture-gemini", CACHE_ONLY: undefined,
+  });
+  const run = createSimulator({ cacheDir: await mkdtemp(join(cacheDir, "haiku-errors-")), businesses: [business] });
+  const oneRun = { ...options, orders: 1 };
+  const text = (text: string) => [{ type: "text", text }];
+  const successText = text(JSON.stringify(blank));
+  const cases = [
+    [() => anthropicResponse(successText, "refusal"), /refused/],
+    [() => anthropicResponse(successText, "max_tokens"), /truncated/],
+    [() => anthropicResponse(successText, "model_context_window_exceeded"), /truncated/],
+    [() => anthropicResponse([], "tool_use"), /Malformed Anthropic/],
+    [() => anthropicResponse(null), /Malformed Anthropic/],
+    [() => anthropicResponse([null]), /Malformed Anthropic/],
+    [() => Response.json({ content: successText }), /Malformed Anthropic/],
+    [() => new Response("private details"), /Malformed Anthropic/],
+    [() => anthropicResponse([]), /Empty Claude Haiku/],
+    [() => anthropicResponse(text(" \n")), /Empty Claude Haiku/],
+    [() => anthropicResponse(text("private details")), /Invalid JSON/],
+    [() => anthropicResponse(text("{}")), /Invalid simulator generator response/],
+    [() => anthropicResponse(text('{"recommendations":[{"name":"Fake","source":1,"excerpt":"Fabricated"}]}')), /Invalid simulator recommendation/],
+    [() => anthropicResponse(text('{"recommendations":[{"name":"Fixture Studio","citation":"s999p1"}]}')), /unknown passage/],
+    [() => new Response("private details", { status: 429 }), /HTTP 429$/],
+    [() => { throw new Error("private details"); }, /request failed$/],
+  ] as const;
+  let respond: () => Response = () => anthropicResponse(successText);
+  let calls = 0;
+  t.mock.method(globalThis, "fetch", async (url: string, init: RequestInit) => {
+    calls++;
+    assert.equal(url, "https://api.anthropic.com/v1/messages");
+    init.signal?.throwIfAborted();
+    return respond();
+  });
+  for (const [response, error] of cases) {
+    respond = response;
+    const [row] = await run([prompt], frozen, oneRun);
+    assert.equal(row?.status, "error");
+    assert.match(row?.error ?? "", error);
+    assert.doesNotMatch(row?.error ?? "", /private details/);
+  }
+
+  const timeout = t.mock.method(AbortSignal, "timeout", () => AbortSignal.abort());
+  const [timedOut] = await run([prompt], frozen, oneRun);
+  assert.match(timedOut?.error ?? "", /timed out/);
+  assert.deepEqual(timeout.mock.calls[0]?.arguments, [180_000]);
+  timeout.mock.restore();
+  respond = () => anthropicResponse(successText);
+  assert.equal((await run([prompt], frozen, oneRun))[0]?.status, "no_answer");
+  assert.equal(calls, cases.length + 2);
 });
 
 test("an untracked competitor can win without revealing the target to the model", async () => {
