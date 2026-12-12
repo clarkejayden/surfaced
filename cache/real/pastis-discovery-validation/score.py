@@ -161,6 +161,13 @@ def analyze_packet(prompts, rows, sources, manifest):
             "reference_positive_without_scorable_model": all_hits["reference_positive"]-result["reference_positive"],
             "reference_negative_without_scorable_model": all_hits["reference_negative"]-result["reference_negative"],
         }
+    positive_with_source = {
+        arm: dict(Counter(
+            ("named_in_sources" if "pastis" in source_index[key][arm]["mentions"] else "absent_from_sources")
+            + ("_and_detected" if "pastis" in raw_membership(key,arm) else "_and_missed")
+            for key in matched if "pastis" in raw_membership(key,"google")
+        )) for arm in ARMS[1:]
+    }
     scored_source = source_results["all_reference"]["pastis"]
     tost = (shared["tost"] or {}).get("candidate_calibrated")
     costs = shared["metrics"]
@@ -185,6 +192,10 @@ def analyze_packet(prompts, rows, sources, manifest):
                     for p in prompts}
     return {
         "planned_questions": len(prompts), "planned_runs_per_arm": len(rows), "status_counts": statuses,
+        "status_reasons": {arm: dict(Counter(slot[arm]["reason"] for slot in manifest["slots"])) for arm in ARMS},
+        "coverage_by_intent": {intent: {arm: sum(r[arm]["status"] == "ok"
+            for p in prompts if p["intent"] == intent for r in grouped[p["id"]]) for arm in ARMS}
+            for intent in sorted(prior)},
         "scorable_questions_per_arm": {arm: sum(any(r[arm]["status"]=="ok" for r in slots)
                                                for slots in grouped.values()) for arm in ARMS},
         "mention_slots": {arm: sum("pastis" in r[arm]["mentions"] for r in rows) for arm in ARMS},
@@ -193,13 +204,15 @@ def analyze_packet(prompts, rows, sources, manifest):
             "source_named": sum(len(set(r[arm]["mentions"]) & set(source_index[r["prompt"]][arm]["mentions"])) for r in rows),
         } for arm in ARMS[1:]},
         "paired_common_questions": shared,
-        "paired_common_slots": analyze(slot_common,("baseline","candidate")),
-        "complete_cases": analyze(questions(("baseline","candidate"), ids=complete_ids),("baseline","candidate")),
+        "paired_common_slots": analyze(slot_common,("baseline","candidate"), bootstrap=True),
+        "complete_cases": analyze(questions(("baseline","candidate"), ids=complete_ids),
+                                  ("baseline","candidate"), bootstrap=True),
         "standalone": standalone,
         "pastis_raw_detection_common": hits, "pastis_raw_detection_standalone": standalone_detection,
         "pastis_raw_detection_all_reference_lower_bound": all_hits,
         "pastis_positive_prompts_excluded_from_common": all_hits["reference_positive"]-hits["reference_positive"],
         "deterministic_source_detection": source_results,
+        "pastis_positive_prompt_source_reader_breakdown_common": positive_with_source,
         "google_distinct_visible_texts_per_prompt": google_texts,
         "applied_supplement_questions": sum(item["candidate"]["count"]>item["baseline"]["count"] for item in sources),
         "applied_supplement_sources": sum(item["candidate"]["count"]-item["baseline"]["count"] for item in sources),
