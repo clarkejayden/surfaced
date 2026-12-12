@@ -187,7 +187,7 @@ async def main(stage):
             if status == "blocked":
                 stopped = "transport_blocked"
             if status != "transient" or attempt == 2 or retry_count >= 10 or stopped:
-                if stage == "reference" and data:
+                if stage == "reference" and data is not None:
                     data = data.get("aiMode")
                 write(path, {
                     "id": identity, "args": args, "status": "ok" if status == "ok" else "error",

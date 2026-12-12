@@ -3,7 +3,7 @@ import { readdir, rename, readFile, writeFile } from "node:fs/promises";
 import { stripHighlights } from "../../../src/engines/string.js";
 import { findMentions } from "../../../src/scoring/match.js";
 import type { AnswerRecord, Business } from "../../../src/shared/types.js";
-import { type Capture, json, optional, packet, prompts, raw, read, sha, stamp, where } from "./evidence.js";
+import { type Capture, json, optional, packet, prompts, raw, read, sha, where } from "./evidence.js";
 
 type Status = "ok" | "no_answer" | "error" | "missing";
 type Block = {type:string; text?:string; items?:string[]|null; header?:string[]|null; rows?:Array<string[]|null>|null};
@@ -259,7 +259,6 @@ const result = {
   evidence:await read(raw+"/evidence-seal.json"), discovery:await read(raw+"/discovery-seal.json"),
   observations_sha256:sha(json(observations)), sources_sha256:sha(json(sources)), slots,
   verified_string_envelopes_with_ids:transportIds.size,
-  exported_at:stamp(),
 };
 for (const [name,value] of [["observations",observations],["source-check",sources],["collection-manifest",result]] as const) {
   const stage = raw+"/"+name+".tmp";

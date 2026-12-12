@@ -215,7 +215,8 @@ async function freeze() {
     assert.equal(sha(json(set)),sha(await readFile(raw+"/frozen.json")));
     assert.equal(sha(json(candidate)),sha(await readFile(raw+"/candidate.json")));
     assert.equal(sha(json(metadata)),sha(await readFile(raw+"/evidence-seal.json")));
-    const original = await read<{additions:unknown; broad_receipts:unknown}>(raw+"/discovery-seal.json");
+    const original = await read<{additions:unknown; broad_receipts:unknown; redirect_resolution_sha256:string}>(raw+"/discovery-seal.json");
+    assert.equal(sha(json(links)),original.redirect_resolution_sha256);
     assert.deepEqual(additions,original.additions);
     assert.deepEqual(broadReceipts,original.broad_receipts);
     console.log("Replayed the exact frozen baseline and candidate evidence");
