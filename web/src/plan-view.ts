@@ -9,6 +9,7 @@ import type { Plan, PlanProgress } from "../../src/plan/plan.js";
 import type { ProgressEvent } from "../../src/shared/types.js";
 import { followRun, getPlan, startPlan } from "./api.js";
 import { esc } from "./md.js";
+import { calibration, type Calibration, displayName, helpingFixes, proofStory, questionTally, winningExamples } from "../../src/plan/honesty.js";
 import { progressTo, reveal, tactile } from "./motion.js";
 
 type Icon = (name: string, cls?: string) => string;
@@ -22,51 +23,41 @@ export interface PlanVerdict {
 }
 
 /**
- * How confidently the dashboard states the winning fix's result.
- *
- * Inputs: plan.verdict (2b's rule: ≥10-point held-out lift AND the footer
- * control moved < 10 points with a range spanning zero), plan.heldout
- * (before/after counts, lift_points, range95) and plan.control.
+ * The plan's opening sentence, owner first: what real AI says today, then what
+ * the best change is expected to do. Simulated numbers are quoted only when the
+ * simulator's baseline is close to the real audit (honesty.ts); otherwise the
+ * fix is an early signal, checked on real AI before we promise a number.
  */
-export function planVerdict(plan: Plan): PlanVerdict {
-  const top = plan.fixes[0];
-  const h = plan.heldout;
-  const lift = h?.lift_points ?? null;
-  if (!top || !h || lift === null || h.before.rate === null || h.after.rate === null) {
-    return {
-      tone: "unclear",
-      headline: top
-        ? `We couldn't measure a clear effect yet. Start with <b>${esc(top.title)}</b>, our best guess.`
-        : "We couldn't find a change we're confident in yet.",
-    };
-  }
+export function planVerdict(plan: Plan, d: DashboardData): PlanVerdict {
+  const today = questionTally(d.answers);
+  const now = `Today AI recommends you for <b class="num">${today.named} of ${today.of}</b> questions guests ask.`;
+  const top = helpingFixes(plan.fixes)[0];
+  if (!top) return { tone: "unclear", headline: `${now} We haven't found a change that helps yet.` };
   const name = `<b>${esc(top.title)}</b>`;
-  const from = Math.round(h.before.rate * 100);
-  const to = Math.round(h.after.rate * 100);
-  if (plan.verdict?.real) {
-    return { tone: "proven", headline: `Make the change ${name} and AI is predicted to name you in ${to}% of answers, up from ${from}%.` };
-  }
-  if (lift > 0) {
+  const cal = calibration(plan.heldout?.before.rate, d.visibility.mention.rate);
+  if (cal?.calibrated && top.lift_points !== undefined) {
+    const expect = Math.min(today.of, Math.round(today.named + (top.lift_points / 100) * today.of));
     return {
-      tone: "promising",
-      headline: `Your best change is ${name}: predicted ${pts(lift)} pts (${from}% → ${to}%), not yet enough to call it proven.`,
+      tone: plan.verdict?.real ? "proven" : "promising",
+      headline: `${now} Make one change, ${name}, and we expect <b class="num">${expect} of ${today.of}</b>.`,
     };
   }
-  return { tone: "unclear", headline: `None of the changes we tested clearly helped yet. ${name} came closest.` };
+  return { tone: "promising", headline: `${now} Our simulator says ${name} helps; we'll check it on real AI before promising a number.` };
 }
-
 
 const pts = (n: number) => `${n >= 0 ? "+" : "−"}${Math.abs(Math.round(n))}`;
 const doneKey = (plan: Plan, f: Fix) => `surfaced:done:${plan.business_id}:${f.id}`;
 
-function fixCard(plan: Plan, f: Fix, i: number, icon: Icon): string {
-  const h = plan.heldout;
+function fixCard(plan: Plan, f: Fix, i: number, icon: Icon, cal: Calibration | null): string {
+  const h = cal?.calibrated ? plan.heldout : null;
   const winner = f.measured_on === "held_out";
   const done = localStorage.getItem(doneKey(plan, f)) === "1";
   const effect =
     f.lift_points === undefined
       ? `<span class="pc-eff muted">Not measured</span>`
-      : `<span class="pc-eff ${f.lift_points > 0 ? "up" : ""}"><b class="num">${pts(f.lift_points)}</b> pts predicted</span>`;
+      : cal?.calibrated
+        ? `<span class="pc-eff ${f.lift_points > 0 ? "up" : ""}"><b class="num">${pts(f.lift_points)}</b> pts predicted</span>`
+        : `<span class="pc-eff up">Helped in our simulator</span>`;
   return `<article class="plan-card ${winner ? "lead" : ""} ${done ? "done" : ""}" data-fix="${esc(f.id)}">
     <header class="pc-h">
       <span class="pc-n num">${i + 1}</span>
@@ -89,18 +80,22 @@ function fixCard(plan: Plan, f: Fix, i: number, icon: Icon): string {
 }
 
 function proof(plan: Plan, me: string): string {
-  const c = plan.control;
-  if (!plan.examples.length && !c) return "";
+  const wins = winningExamples(plan.examples);
+  const top = helpingFixes(plan.fixes)[0];
+  if (!wins.length || !top) return "";
   const names = (list: string[]) =>
-    list.length ? list.map((n) => `<span class="place ${n === plan.business_id ? "me" : ""}">${esc(n === plan.business_id ? me : n.replace(/_/g, " "))}</span>`).join("") : `<span class="muted">No one</span>`;
-  const side = (label: string, s: Plan["examples"][number]["before"]) =>
-    `<div class="pf-side ${s.named_target ? "yes" : ""}"><span class="pf-k">${label} · ${s.named_target ? `<span class="pill yes">Names you</span>` : `<span class="pill no">Doesn't</span>`}</span><div class="places">${names(s.named)}</div></div>`;
+    list.map((n) => `<span class="place ${n === plan.business_id ? "me" : ""}">${esc(n === plan.business_id ? me : displayName(n))}</span>`).join("");
+  const c = plan.control;
+  // A meaningless edit that moves the result as much as the fix means the fix could be chance.
+  const noisy = c?.lift_points != null && top.lift_points !== undefined && Math.abs(c.lift_points) >= top.lift_points;
   return `<section class="block" id="proof">
-    <header class="block-h"><div><h2>Why we expect this to work</h2><p>The same customer question, answered from the same pages in the same order. Only your website text changed.</p></div></header>
-    <div class="list">${plan.examples
-      .map((e) => `<div class="li pf"><p class="pf-q">“${esc(e.prompt)}”</p><div class="pf-row">${side("Today", e.before)}${side("With the fix", e.after)}</div></div>`)
+    <header class="block-h"><div><h2>Why we expect this to work</h2><p>The same guest question, answered from the same pages. Only your website text changed.</p></div></header>
+    <div class="list">${wins
+      .map((e) => `<div class="li pf"><p class="pf-story">${esc(proofStory(e, top.title, plan.business_id))}</p><div class="pf-after"><span class="pf-k">AI's picks with the change</span><div class="places">${names(e.after.named)}</div></div></div>`)
       .join("")}</div>
-    ${c && c.lift_points !== null ? `<p class="fine pf-ctl">Noise check: a meaningless edit (one footer line) moved the result ${pts(c.lift_points)} pts, so the change above is the fix, not chance.</p>` : ""}
+    ${c && c.lift_points !== null
+      ? `<p class="fine pf-ctl">Noise check: a meaningless edit (one footer line) moved the result ${pts(c.lift_points)} pts${noisy ? ", as much as the change itself, so this could be chance. We'll confirm on real AI." : ", less than the change itself."}</p>`
+      : ""}
   </section>`;
 }
 
@@ -108,15 +103,33 @@ function proof(plan: Plan, me: string): string {
 export type OnPlan = (v: PlanVerdict) => void;
 
 function render(slot: HTMLElement, d: DashboardData, plan: Plan, icon: Icon, onPlan: OnPlan) {
-  const v = planVerdict(plan);
+  const v = planVerdict(plan, d);
   onPlan(v);
-  slot.innerHTML = `<section class="block plan" id="plan">
-      <header class="block-h"><div><h2>Your plan</h2><p>Changes to make this week, best first. Each was tested in our simulator before we suggested it.</p></div>
-      <span class="pill ${v.tone === "proven" ? "yes" : ""}">${v.tone === "proven" ? "Tested" : v.tone === "promising" ? "Promising" : "Needs more data"}</span></header>
+  const helping = helpingFixes(plan.fixes);
+  const cal = calibration(plan.heldout?.before.rate, d.visibility.mention.rate);
+  const pct = (r: number) => `${Math.round(r * 100)}%`;
+  const pill = v.tone === "proven" ? "Tested" : v.tone === "promising" ? (cal?.calibrated ? "Promising" : "Early signal") : "Testing";
+  const calNote =
+    cal && !cal.calibrated
+      ? `<p class="plan-warn">${icon("alert", "ic xs")} Our simulator isn't tuned to ${esc(d.business.name)} yet: it names you in ${pct(cal.simulated)} of answers, real Google AI Mode in ${pct(cal.real)}. Treat these as early signals; we measure the real effect after you make a change.</p>`
+      : "";
+  slot.innerHTML = helping.length
+    ? `<section class="block plan" id="plan">
+      <header class="block-h"><div><h2>Your plan</h2><p>Changes that helped in our simulator, best first. Make one, then re-check on real AI to see what it did.</p></div>
+      <span class="pill ${v.tone === "proven" ? "yes" : ""}">${pill}</span></header>
+      ${calNote}
       ${plan.unverified.length ? `<p class="plan-warn">${icon("alert", "ic xs")} Before you publish, confirm: ${plan.unverified.map(esc).join(", ")}.</p>` : ""}
-      <div class="plan-list">${plan.fixes.map((f, i) => fixCard(plan, f, i, icon)).join("")}</div>
+      <div class="plan-list">${helping.map((f, i) => fixCard(plan, f, i, icon, cal)).join("")}</div>
     </section>
-    ${proof(plan, d.business.name)}`;
+    ${proof(plan, d.business.name)}`
+    : `<section class="block plan" id="plan">
+      <header class="block-h"><div><h2>Your plan</h2><p>We haven't found a change that helps yet. Here's what we're testing next.</p></div>
+      <span class="pill">${pill}</span></header>
+      ${calNote}
+      <div class="list">${plan.fixes
+        .map((f) => `<div class="li reason"><span class="r-ic">${icon("spark", "ic sm")}</span><div><p class="r-t">${esc(f.title)}</p><p class="r-w">${esc(f.why)}</p></div></div>`)
+        .join("")}</div>
+    </section>`;
 
   slot.querySelectorAll<HTMLButtonElement>("[data-copy]").forEach((b) =>
     b.addEventListener("click", async () => {
