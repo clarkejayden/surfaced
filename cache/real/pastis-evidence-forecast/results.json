@@ -1,0 +1,1442 @@
+{
+  "prediction_sha256": "7964b6838c2356a598946e3088eff16efa436891a71f5b640a4690bd2a1d4881",
+  "observations_sha256": "1801733c5f8ecabb7db178f50d6d52ccf68e1f15d7de9cccef3b841b4352b78f",
+  "collection_manifest_sha256": "1ad882bba6d7dc8344fd6d587118f2b74301a9c1ad7cedba8021bfe95c2bfecd",
+  "planned_questions": 30,
+  "scheduled_runs_per_arm": 90,
+  "coverage": {
+    "google": {
+      "ok": 90
+    },
+    "baseline": {
+      "ok": 56,
+      "no_answer": 32,
+      "error": 2
+    }
+  },
+  "questions_without_scorable_baseline": 7,
+  "meets_coverage_guardrail": false,
+  "candidate_passes_equivalence_and_coverage": false,
+  "candidate_beats_fixed_and_coverage": false,
+  "candidate_evidence_benefit": false,
+  "google_positive_questions_total": {
+    "pastis": 2,
+    "chelsea_market": 7,
+    "estelles": 1,
+    "serafina_meatpacking": 4,
+    "sirrah": 4,
+    "bonsignour": 1,
+    "common_ground_bar": 0,
+    "rh_rooftop_restaurant": 1,
+    "simo_pizza_meatpacking": 1,
+    "la_bonbonniere": 0,
+    "osteria_nonnino": 0
+  },
+  "google_positive_questions_dropped_from_pairing": {
+    "pastis": 1,
+    "chelsea_market": 2,
+    "estelles": 0,
+    "serafina_meatpacking": 0,
+    "sirrah": 2,
+    "bonsignour": 1,
+    "common_ground_bar": 0,
+    "rh_rooftop_restaurant": 1,
+    "simo_pizza_meatpacking": 0,
+    "la_bonbonniere": 0,
+    "osteria_nonnino": 0
+  },
+  "paired": {
+    "questions": 23,
+    "pastis": {
+      "models": {
+        "candidate": {
+          "mean_bias_pp": 4.7382403758724605,
+          "mae_pp": 6.236827027386524,
+          "brier": 0.018046567130408146
+        },
+        "no_evidence": {
+          "mean_bias_pp": 4.805287933419928,
+          "mae_pp": 6.28920261989805,
+          "brier": 0.018173176270502446
+        },
+        "fixed": {
+          "mean_bias_pp": 4.225040257648954,
+          "mae_pp": 5.783011272141707,
+          "brier": 0.017514751819049323
+        },
+        "raw": {
+          "mean_bias_pp": -1.4492753623188404,
+          "mae_pp": 1.4492753623188404,
+          "brier": 0.014492753623188404
+        },
+        "history": {
+          "mean_bias_pp": 9.899355877616747,
+          "mae_pp": 10.116747181964573,
+          "brier": 0.03551794447426493
+        }
+      },
+      "paired_differences": {
+        "brier": {
+          "no_evidence": {
+            "candidate_minus_comparator": -0.00012660914009429938,
+            "ci90": [
+              -0.00021815510565844127,
+              -3.5063174530157504e-05
+            ]
+          },
+          "fixed": {
+            "candidate_minus_comparator": 0.000531815311358823,
+            "ci90": [
+              0.00017124798666495254,
+              0.0008875547803638919
+            ]
+          },
+          "raw": {
+            "candidate_minus_comparator": 0.0035538135072197418,
+            "ci90": [
+              -0.0044049367176105065,
+              0.00980144525019233
+            ]
+          },
+          "history": {
+            "candidate_minus_comparator": -0.01747137734385678,
+            "ci90": [
+              -0.02775208118805087,
+              -0.007704174515833943
+            ]
+          }
+        },
+        "mae_pp": {
+          "no_evidence": {
+            "candidate_minus_comparator": -0.052375592511525584,
+            "ci90": [
+              -0.08031706236050301,
+              -0.02426316254803496
+            ]
+          },
+          "fixed": {
+            "candidate_minus_comparator": 0.4538157552448169,
+            "ci90": [
+              0.3531171877913005,
+              0.5247433299474412
+            ]
+          },
+          "raw": {
+            "candidate_minus_comparator": 4.787551665067683,
+            "ci90": [
+              2.146709169343598,
+              7.39739503462348
+            ]
+          },
+          "history": {
+            "candidate_minus_comparator": -3.8799201545780497,
+            "ci90": [
+              -6.366695142510176,
+              -1.3668040326507032
+            ]
+          }
+        }
+      },
+      "equivalence_tests": {
+        "candidate": {
+          "independent_prompt_n": 23,
+          "df": 22,
+          "alpha": 0.05,
+          "proposed_smallest_useful_projected_lift_pp": 10,
+          "proposed_equivalence_bounds_pp": [
+            -5.0,
+            5.0
+          ],
+          "mean_bias_pp": 4.7382403758724605,
+          "sample_sd_pp": 8.011687527952375,
+          "standard_error_pp": 1.6705523304993635,
+          "ci90_pp": [
+            1.86966083944768,
+            7.606819912297241
+          ],
+          "p_one_sided_lower_bound": 3.6330349649227323e-06,
+          "p_one_sided_upper_bound": 0.43845892741543363,
+          "p_tost": 0.43845892741543363,
+          "establishes_equivalence": false
+        },
+        "no_evidence": {
+          "independent_prompt_n": 23,
+          "df": 22,
+          "alpha": 0.05,
+          "proposed_smallest_useful_projected_lift_pp": 10,
+          "proposed_equivalence_bounds_pp": [
+            -5.0,
+            5.0
+          ],
+          "mean_bias_pp": 4.805287933419928,
+          "sample_sd_pp": 8.05244203829639,
+          "standard_error_pp": 1.6790502333439286,
+          "ci90_pp": [
+            1.9221162709315727,
+            7.688459595908283
+          ],
+          "p_one_sided_lower_bound": 3.545101315061139e-06,
+          "p_one_sided_upper_bound": 0.454365923395158,
+          "p_tost": 0.454365923395158,
+          "establishes_equivalence": false
+        },
+        "fixed": {
+          "independent_prompt_n": 23,
+          "df": 22,
+          "alpha": 0.05,
+          "proposed_smallest_useful_projected_lift_pp": 10,
+          "proposed_equivalence_bounds_pp": [
+            -5.0,
+            5.0
+          ],
+          "mean_bias_pp": 4.225040257648954,
+          "sample_sd_pp": 7.964690535127733,
+          "standard_error_pp": 1.6607527800780888,
+          "ci90_pp": [
+            1.3732879641015203,
+            7.076792551196387
+          ],
+          "p_one_sided_lower_bound": 6.953709260681951e-06,
+          "p_one_sided_upper_bound": 0.32267568486719855,
+          "p_tost": 0.32267568486719855,
+          "establishes_equivalence": false
+        },
+        "raw": {
+          "independent_prompt_n": 23,
+          "df": 22,
+          "alpha": 0.05,
+          "proposed_smallest_useful_projected_lift_pp": 10,
+          "proposed_equivalence_bounds_pp": [
+            -5.0,
+            5.0
+          ],
+          "mean_bias_pp": -1.4492753623188404,
+          "sample_sd_pp": 6.9504804685691575,
+          "standard_error_pp": 1.4492753623188404,
+          "ci90_pp": [
+            -3.9378903976525206,
+            1.0393396730148399
+          ],
+          "p_one_sided_lower_bound": 0.011353872179749647,
+          "p_one_sided_upper_bound": 0.00010048797677253418,
+          "p_tost": 0.011353872179749647,
+          "establishes_equivalence": true
+        },
+        "history": {
+          "independent_prompt_n": 23,
+          "df": 22,
+          "alpha": 0.05,
+          "proposed_smallest_useful_projected_lift_pp": 10,
+          "proposed_equivalence_bounds_pp": [
+            -5.0,
+            5.0
+          ],
+          "mean_bias_pp": 9.899355877616747,
+          "sample_sd_pp": 12.956164434264645,
+          "standard_error_pp": 2.7015470354378044,
+          "ci90_pp": [
+            5.260409583591108,
+            14.538302171642385
+          ],
+          "p_one_sided_lower_bound": 7.641029943383781e-06,
+          "p_one_sided_upper_bound": 0.9582925810292116,
+          "p_tost": 0.9582925810292116,
+          "establishes_equivalence": false
+        }
+      }
+    },
+    "panel": {
+      "models": {
+        "candidate": {
+          "mean_bias_pp": 2.8124398673428272,
+          "mae_pp": 7.485038907983197,
+          "brier": 0.03238256899216443
+        },
+        "no_evidence": {
+          "mean_bias_pp": 2.8122363608223813,
+          "mae_pp": 7.568537894363092,
+          "brier": 0.032904791965992074
+        },
+        "fixed": {
+          "mean_bias_pp": 2.230456741326307,
+          "mae_pp": 7.060276679841897,
+          "brier": 0.032414770185754484
+        },
+        "raw": {
+          "mean_bias_pp": -1.7127799736495386,
+          "mae_pp": 4.084321475625823,
+          "brier": 0.04084321475625823
+        },
+        "history": {
+          "mean_bias_pp": 6.173693456302152,
+          "mae_pp": 10.563241106719367,
+          "brier": 0.04362238528603263
+        }
+      },
+      "paired_differences": {
+        "brier": {
+          "no_evidence": {
+            "candidate_minus_comparator": -0.0005222229738276505,
+            "ci90": [
+              -0.001616200412728905,
+              0.0001213724592436163
+            ]
+          },
+          "fixed": {
+            "candidate_minus_comparator": -3.220119359006094e-05,
+            "ci90": [
+              -0.0012744591774520927,
+              0.0007606422628735713
+            ]
+          },
+          "raw": {
+            "candidate_minus_comparator": -0.008460645764093808,
+            "ci90": [
+              -0.020172251199279304,
+              0.001245981375881215
+            ]
+          },
+          "history": {
+            "candidate_minus_comparator": -0.011239816293868206,
+            "ci90": [
+              -0.01656462492955798,
+              -0.005082533109552296
+            ]
+          }
+        },
+        "mae_pp": {
+          "no_evidence": {
+            "candidate_minus_comparator": -0.08349898637989427,
+            "ci90": [
+              -0.16748642542504177,
+              -0.03304321054066063
+            ]
+          },
+          "fixed": {
+            "candidate_minus_comparator": 0.42476222814130055,
+            "ci90": [
+              0.33049583432402685,
+              0.49208298785187476
+            ]
+          },
+          "raw": {
+            "candidate_minus_comparator": 3.4007174323573746,
+            "ci90": [
+              2.056548917102392,
+              4.5472304625483995
+            ]
+          },
+          "history": {
+            "candidate_minus_comparator": -3.07820219873617,
+            "ci90": [
+              -3.8629139396148497,
+              -2.1944256105134095
+            ]
+          }
+        }
+      }
+    },
+    "discrimination_by_venue": {
+      "pastis": {
+        "candidate": {
+          "positive_questions": 1,
+          "negative_questions": 22,
+          "mean_probability_positive": 0.16099586840921604,
+          "mean_probability_negative": 0.0573696705170356,
+          "roc_auc": 0.8863636363636364
+        },
+        "no_evidence": {
+          "positive_questions": 1,
+          "negative_questions": 22,
+          "mean_probability_positive": 0.1626831443883493,
+          "mean_probability_negative": 0.05799392789234397,
+          "roc_auc": 0.8863636363636364
+        },
+        "fixed": {
+          "positive_questions": 1,
+          "negative_questions": 22,
+          "mean_probability_positive": 0.15416666666666667,
+          "mean_probability_negative": 0.052314814814814814,
+          "roc_auc": 0.8863636363636364
+        },
+        "raw": {
+          "positive_questions": 1,
+          "negative_questions": 22,
+          "mean_probability_positive": 0.0,
+          "mean_probability_negative": 0.0,
+          "roc_auc": 0.5
+        },
+        "history": {
+          "positive_questions": 1,
+          "negative_questions": 22,
+          "mean_probability_positive": 0.30833333333333335,
+          "mean_probability_negative": 0.10462962962962963,
+          "roc_auc": 0.8863636363636364
+        }
+      },
+      "chelsea_market": {
+        "candidate": {
+          "positive_questions": 5,
+          "negative_questions": 18,
+          "mean_probability_positive": 0.1790922594316635,
+          "mean_probability_negative": 0.10953331270170741,
+          "roc_auc": 0.6222222222222222
+        },
+        "no_evidence": {
+          "positive_questions": 5,
+          "negative_questions": 18,
+          "mean_probability_positive": 0.15872607456990842,
+          "mean_probability_negative": 0.11057514677299553,
+          "roc_auc": 0.6
+        },
+        "fixed": {
+          "positive_questions": 5,
+          "negative_questions": 18,
+          "mean_probability_positive": 0.15138888888888888,
+          "mean_probability_negative": 0.10529835390946501,
+          "roc_auc": 0.6
+        },
+        "raw": {
+          "positive_questions": 5,
+          "negative_questions": 18,
+          "mean_probability_positive": 0.0,
+          "mean_probability_negative": 0.0,
+          "roc_auc": 0.5
+        },
+        "history": {
+          "positive_questions": 5,
+          "negative_questions": 18,
+          "mean_probability_positive": 0.30277777777777776,
+          "mean_probability_negative": 0.21059670781893003,
+          "roc_auc": 0.6
+        }
+      },
+      "estelles": {
+        "candidate": {
+          "positive_questions": 1,
+          "negative_questions": 22,
+          "mean_probability_positive": 0.06509922558082153,
+          "mean_probability_negative": 0.051891667274770494,
+          "roc_auc": 0.75
+        },
+        "no_evidence": {
+          "positive_questions": 1,
+          "negative_questions": 22,
+          "mean_probability_positive": 0.0658603736962118,
+          "mean_probability_negative": 0.05247802055556753,
+          "roc_auc": 0.75
+        },
+        "fixed": {
+          "positive_questions": 1,
+          "negative_questions": 22,
+          "mean_probability_positive": 0.062037037037037036,
+          "mean_probability_negative": 0.04856902356902357,
+          "roc_auc": 0.75
+        },
+        "raw": {
+          "positive_questions": 1,
+          "negative_questions": 22,
+          "mean_probability_positive": 0.0,
+          "mean_probability_negative": 0.0,
+          "roc_auc": 0.5
+        },
+        "history": {
+          "positive_questions": 1,
+          "negative_questions": 22,
+          "mean_probability_positive": 0.12407407407407407,
+          "mean_probability_negative": 0.09713804713804713,
+          "roc_auc": 0.75
+        }
+      },
+      "serafina_meatpacking": {
+        "candidate": {
+          "positive_questions": 4,
+          "negative_questions": 19,
+          "mean_probability_positive": 0.3195540362375895,
+          "mean_probability_negative": 0.03656968437221017,
+          "roc_auc": 0.7960526315789473
+        },
+        "no_evidence": {
+          "positive_questions": 4,
+          "negative_questions": 19,
+          "mean_probability_positive": 0.3182363360942959,
+          "mean_probability_negative": 0.0369707287066119,
+          "roc_auc": 0.7960526315789473
+        },
+        "fixed": {
+          "positive_questions": 4,
+          "negative_questions": 19,
+          "mean_probability_positive": 0.30648148148148147,
+          "mean_probability_negative": 0.03284600389863548,
+          "roc_auc": 0.7960526315789473
+        },
+        "raw": {
+          "positive_questions": 4,
+          "negative_questions": 19,
+          "mean_probability_positive": 0.5,
+          "mean_probability_negative": 0.0,
+          "roc_auc": 0.75
+        },
+        "history": {
+          "positive_questions": 4,
+          "negative_questions": 19,
+          "mean_probability_positive": 0.11296296296296296,
+          "mean_probability_negative": 0.06569200779727095,
+          "roc_auc": 0.5263157894736842
+        }
+      },
+      "sirrah": {
+        "candidate": {
+          "positive_questions": 2,
+          "negative_questions": 21,
+          "mean_probability_positive": 0.10135016519425485,
+          "mean_probability_negative": 0.03803871313708609,
+          "roc_auc": 0.9047619047619048
+        },
+        "no_evidence": {
+          "positive_questions": 2,
+          "negative_questions": 21,
+          "mean_probability_positive": 0.1024886990395424,
+          "mean_probability_negative": 0.038476953088396194,
+          "roc_auc": 0.9047619047619048
+        },
+        "fixed": {
+          "positive_questions": 2,
+          "negative_questions": 21,
+          "mean_probability_positive": 0.09675925925925925,
+          "mean_probability_negative": 0.032385361552028216,
+          "roc_auc": 0.9047619047619048
+        },
+        "raw": {
+          "positive_questions": 2,
+          "negative_questions": 21,
+          "mean_probability_positive": 0.0,
+          "mean_probability_negative": 0.0,
+          "roc_auc": 0.5
+        },
+        "history": {
+          "positive_questions": 2,
+          "negative_questions": 21,
+          "mean_probability_positive": 0.1935185185185185,
+          "mean_probability_negative": 0.06477072310405643,
+          "roc_auc": 0.9047619047619048
+        }
+      },
+      "bonsignour": {
+        "candidate": {
+          "positive_questions": 0,
+          "negative_questions": 23,
+          "mean_probability_positive": null,
+          "mean_probability_negative": 0.034771307763729054,
+          "roc_auc": null
+        },
+        "no_evidence": {
+          "positive_questions": 0,
+          "negative_questions": 23,
+          "mean_probability_positive": null,
+          "mean_probability_negative": 0.03518308727228962,
+          "roc_auc": null
+        },
+        "fixed": {
+          "positive_questions": 0,
+          "negative_questions": 23,
+          "mean_probability_positive": null,
+          "mean_probability_negative": 0.029347826086956522,
+          "roc_auc": null
+        },
+        "raw": {
+          "positive_questions": 0,
+          "negative_questions": 23,
+          "mean_probability_positive": null,
+          "mean_probability_negative": 0.0,
+          "roc_auc": null
+        },
+        "history": {
+          "positive_questions": 0,
+          "negative_questions": 23,
+          "mean_probability_positive": null,
+          "mean_probability_negative": 0.058695652173913045,
+          "roc_auc": null
+        }
+      },
+      "common_ground_bar": {
+        "candidate": {
+          "positive_questions": 0,
+          "negative_questions": 23,
+          "mean_probability_positive": null,
+          "mean_probability_negative": 0.02983659374996416,
+          "roc_auc": null
+        },
+        "no_evidence": {
+          "positive_questions": 0,
+          "negative_questions": 23,
+          "mean_probability_positive": null,
+          "mean_probability_negative": 0.030167325977790427,
+          "roc_auc": null
+        },
+        "fixed": {
+          "positive_questions": 0,
+          "negative_questions": 23,
+          "mean_probability_positive": null,
+          "mean_probability_negative": 0.023027375201288246,
+          "roc_auc": null
+        },
+        "raw": {
+          "positive_questions": 0,
+          "negative_questions": 23,
+          "mean_probability_positive": null,
+          "mean_probability_negative": 0.0,
+          "roc_auc": null
+        },
+        "history": {
+          "positive_questions": 0,
+          "negative_questions": 23,
+          "mean_probability_positive": null,
+          "mean_probability_negative": 0.04605475040257649,
+          "roc_auc": null
+        }
+      },
+      "rh_rooftop_restaurant": {
+        "candidate": {
+          "positive_questions": 0,
+          "negative_questions": 23,
+          "mean_probability_positive": null,
+          "mean_probability_negative": 0.0887398782195482,
+          "roc_auc": null
+        },
+        "no_evidence": {
+          "positive_questions": 0,
+          "negative_questions": 23,
+          "mean_probability_positive": null,
+          "mean_probability_negative": 0.08805504015862037,
+          "roc_auc": null
+        },
+        "fixed": {
+          "positive_questions": 0,
+          "negative_questions": 23,
+          "mean_probability_positive": null,
+          "mean_probability_negative": 0.08099838969404187,
+          "roc_auc": null
+        },
+        "raw": {
+          "positive_questions": 0,
+          "negative_questions": 23,
+          "mean_probability_positive": null,
+          "mean_probability_negative": 0.08695652173913043,
+          "roc_auc": null
+        },
+        "history": {
+          "positive_questions": 0,
+          "negative_questions": 23,
+          "mean_probability_positive": null,
+          "mean_probability_negative": 0.0750402576489533,
+          "roc_auc": null
+        }
+      },
+      "simo_pizza_meatpacking": {
+        "candidate": {
+          "positive_questions": 1,
+          "negative_questions": 22,
+          "mean_probability_positive": 0.02288181150986362,
+          "mean_probability_negative": 0.042536254117772496,
+          "roc_auc": 0.6363636363636364
+        },
+        "no_evidence": {
+          "positive_questions": 1,
+          "negative_questions": 22,
+          "mean_probability_positive": 0.02316157735706432,
+          "mean_probability_negative": 0.04301726529311267,
+          "roc_auc": 0.6363636363636364
+        },
+        "fixed": {
+          "positive_questions": 1,
+          "negative_questions": 22,
+          "mean_probability_positive": 0.02175925925925926,
+          "mean_probability_negative": 0.036910774410774415,
+          "roc_auc": 0.6363636363636364
+        },
+        "raw": {
+          "positive_questions": 1,
+          "negative_questions": 22,
+          "mean_probability_positive": 0.0,
+          "mean_probability_negative": 0.0,
+          "roc_auc": 0.5
+        },
+        "history": {
+          "positive_questions": 1,
+          "negative_questions": 22,
+          "mean_probability_positive": 0.04351851851851852,
+          "mean_probability_negative": 0.07382154882154883,
+          "roc_auc": 0.6363636363636364
+        }
+      },
+      "la_bonbonniere": {
+        "candidate": {
+          "positive_questions": 0,
+          "negative_questions": 23,
+          "mean_probability_positive": null,
+          "mean_probability_negative": 0.04087617584856668,
+          "roc_auc": null
+        },
+        "no_evidence": {
+          "positive_questions": 0,
+          "negative_questions": 23,
+          "mean_probability_positive": null,
+          "mean_probability_negative": 0.041348864944636195,
+          "roc_auc": null
+        },
+        "fixed": {
+          "positive_questions": 0,
+          "negative_questions": 23,
+          "mean_probability_positive": null,
+          "mean_probability_negative": 0.035446859903381644,
+          "roc_auc": null
+        },
+        "raw": {
+          "positive_questions": 0,
+          "negative_questions": 23,
+          "mean_probability_positive": null,
+          "mean_probability_negative": 0.0,
+          "roc_auc": null
+        },
+        "history": {
+          "positive_questions": 0,
+          "negative_questions": 23,
+          "mean_probability_positive": null,
+          "mean_probability_negative": 0.07089371980676329,
+          "roc_auc": null
+        }
+      },
+      "osteria_nonnino": {
+        "candidate": {
+          "positive_questions": 0,
+          "negative_questions": 23,
+          "mean_probability_positive": null,
+          "mean_probability_negative": 0.06745725703216307,
+          "roc_auc": null
+        },
+        "no_evidence": {
+          "positive_questions": 0,
+          "negative_questions": 23,
+          "mean_probability_positive": null,
+          "mean_probability_negative": 0.06817863429745141,
+          "roc_auc": null
+        },
+        "fixed": {
+          "positive_questions": 0,
+          "negative_questions": 23,
+          "mean_probability_positive": null,
+          "mean_probability_negative": 0.06296296296296297,
+          "roc_auc": null
+        },
+        "raw": {
+          "positive_questions": 0,
+          "negative_questions": 23,
+          "mean_probability_positive": null,
+          "mean_probability_negative": 0.0,
+          "roc_auc": null
+        },
+        "history": {
+          "positive_questions": 0,
+          "negative_questions": 23,
+          "mean_probability_positive": null,
+          "mean_probability_negative": 0.12592592592592594,
+          "roc_auc": null
+        }
+      }
+    },
+    "pastis_raw_detection": {
+      "positives": 1,
+      "negatives": 22,
+      "hits": 0,
+      "false_positives": 0
+    }
+  },
+  "complete_case": {
+    "questions": 14,
+    "pastis": {
+      "models": {
+        "candidate": {
+          "mean_bias_pp": 5.601779077400091,
+          "mae_pp": 5.601779077400091,
+          "brier": 0.007149210688460309
+        },
+        "no_evidence": {
+          "mean_bias_pp": 5.6628499060907025,
+          "mae_pp": 5.6628499060907025,
+          "brier": 0.007302366763426513
+        },
+        "fixed": {
+          "mean_bias_pp": 5.09920634920635,
+          "mae_pp": 5.09920634920635,
+          "brier": 0.006505456349206349
+        },
+        "raw": {
+          "mean_bias_pp": 0.0,
+          "mae_pp": 0.0,
+          "brier": 0.0
+        },
+        "history": {
+          "mean_bias_pp": 10.1984126984127,
+          "mae_pp": 10.1984126984127,
+          "brier": 0.026021825396825397
+        }
+      },
+      "paired_differences": {
+        "brier": {
+          "no_evidence": {
+            "candidate_minus_comparator": -0.00015315607496620408,
+            "ci90": [
+              -0.00025261439701464145,
+              -5.855129283481964e-05
+            ]
+          },
+          "fixed": {
+            "candidate_minus_comparator": 0.0006437543392539595,
+            "ci90": [
+              0.00028491907702569253,
+              0.0010269939833353814
+            ]
+          },
+          "raw": {
+            "candidate_minus_comparator": 0.007149210688460309,
+            "ci90": [
+              0.0027082178718522655,
+              0.011925699401716727
+            ]
+          },
+          "history": {
+            "candidate_minus_comparator": -0.018872614708365088,
+            "ci90": [
+              -0.03166912227180866,
+              -0.006984977307454026
+            ]
+          }
+        },
+        "mae_pp": {
+          "no_evidence": {
+            "candidate_minus_comparator": -0.06107082869061083,
+            "ci90": [
+              -0.09065184558397259,
+              -0.03148981179724908
+            ]
+          },
+          "fixed": {
+            "candidate_minus_comparator": 0.5025727281937422,
+            "ci90": [
+              0.46817689254098205,
+              0.5501048426595471
+            ]
+          },
+          "raw": {
+            "candidate_minus_comparator": 5.601779077400091,
+            "ci90": [
+              2.789605463969554,
+              8.41395269083063
+            ]
+          },
+          "history": {
+            "candidate_minus_comparator": -4.596633621012607,
+            "ci90": [
+              -7.340015563137625,
+              -1.8532516788875895
+            ]
+          }
+        }
+      },
+      "equivalence_tests": {
+        "candidate": {
+          "independent_prompt_n": 14,
+          "df": 13,
+          "alpha": 0.05,
+          "proposed_smallest_useful_projected_lift_pp": 10,
+          "proposed_equivalence_bounds_pp": [
+            -5.0,
+            5.0
+          ],
+          "mean_bias_pp": 5.601779077400091,
+          "sample_sd_pp": 6.572498019056256,
+          "standard_error_pp": 1.756573983039924,
+          "ci90_pp": [
+            2.4910035483130133,
+            8.712554606487169
+          ],
+          "p_one_sided_lower_bound": 2.0983405179753056e-05,
+          "p_one_sided_upper_bound": 0.6313074106045857,
+          "p_tost": 0.6313074106045857,
+          "establishes_equivalence": false
+        },
+        "no_evidence": {
+          "independent_prompt_n": 14,
+          "df": 13,
+          "alpha": 0.05,
+          "proposed_smallest_useful_projected_lift_pp": 10,
+          "proposed_equivalence_bounds_pp": [
+            -5.0,
+            5.0
+          ],
+          "mean_bias_pp": 5.6628499060907025,
+          "sample_sd_pp": 6.641253241641342,
+          "standard_error_pp": 1.7749495892159795,
+          "ci90_pp": [
+            2.5195324023549452,
+            8.80616740982646
+          ],
+          "p_one_sided_lower_bound": 2.19634220680609e-05,
+          "p_one_sided_upper_bound": 0.6425826207394609,
+          "p_tost": 0.6425826207394609,
+          "establishes_equivalence": false
+        },
+        "fixed": {
+          "independent_prompt_n": 14,
+          "df": 13,
+          "alpha": 0.05,
+          "proposed_smallest_useful_projected_lift_pp": 10,
+          "proposed_equivalence_bounds_pp": [
+            -5.0,
+            5.0
+          ],
+          "mean_bias_pp": 5.09920634920635,
+          "sample_sd_pp": 6.485114395550428,
+          "standard_error_pp": 1.733219727298949,
+          "ci90_pp": [
+            2.0297896515493825,
+            8.168623046863317
+          ],
+          "p_one_sided_lower_bound": 2.9534502234307425e-05,
+          "p_one_sided_upper_bound": 0.5223870552030736,
+          "p_tost": 0.5223870552030736,
+          "establishes_equivalence": false
+        },
+        "raw": null,
+        "history": {
+          "independent_prompt_n": 14,
+          "df": 13,
+          "alpha": 0.05,
+          "proposed_smallest_useful_projected_lift_pp": 10,
+          "proposed_equivalence_bounds_pp": [
+            -5.0,
+            5.0
+          ],
+          "mean_bias_pp": 10.1984126984127,
+          "sample_sd_pp": 12.970228791100856,
+          "standard_error_pp": 3.466439454597898,
+          "ci90_pp": [
+            4.059579303098765,
+            16.337246093726634
+          ],
+          "p_one_sided_lower_bound": 0.00036926396173275755,
+          "p_one_sided_upper_bound": 0.9212018086891016,
+          "p_tost": 0.9212018086891016,
+          "establishes_equivalence": false
+        }
+      }
+    },
+    "panel": {
+      "models": {
+        "candidate": {
+          "mean_bias_pp": 3.8467661420004218,
+          "mae_pp": 6.261400380604988,
+          "brier": 0.01877247696758479
+        },
+        "no_evidence": {
+          "mean_bias_pp": 3.8160701676635727,
+          "mae_pp": 6.380679687595157,
+          "brier": 0.019716830019592565
+        },
+        "fixed": {
+          "mean_bias_pp": 3.247354497354497,
+          "mae_pp": 5.863997113997113,
+          "brier": 0.019190524624552403
+        },
+        "raw": {
+          "mean_bias_pp": -0.6493506493506492,
+          "mae_pp": 2.380952380952381,
+          "brier": 0.023809523809523808
+        },
+        "history": {
+          "mean_bias_pp": 7.144059644059644,
+          "mae_pp": 9.77994227994228,
+          "brier": 0.033027129763240876
+        }
+      },
+      "paired_differences": {
+        "brier": {
+          "no_evidence": {
+            "candidate_minus_comparator": -0.0009443530520077736,
+            "ci90": [
+              -0.0027208430105331635,
+              1.787796063462669e-05
+            ]
+          },
+          "fixed": {
+            "candidate_minus_comparator": -0.00041804765696761226,
+            "ci90": [
+              -0.0024542225457399873,
+              0.0007774328194433876
+            ]
+          },
+          "raw": {
+            "candidate_minus_comparator": -0.00503704684193902,
+            "ci90": [
+              -0.016856689268581897,
+              0.0053049588744340384
+            ]
+          },
+          "history": {
+            "candidate_minus_comparator": -0.014254652795656086,
+            "ci90": [
+              -0.01962979643876082,
+              -0.008675023393349843
+            ]
+          }
+        },
+        "mae_pp": {
+          "no_evidence": {
+            "candidate_minus_comparator": -0.11927930699016905,
+            "ci90": [
+              -0.25399045587924285,
+              -0.045085292340830335
+            ]
+          },
+          "fixed": {
+            "candidate_minus_comparator": 0.3974032666078737,
+            "ci90": [
+              0.24504109513459604,
+              0.5021741689128842
+            ]
+          },
+          "raw": {
+            "candidate_minus_comparator": 3.8804479996526067,
+            "ci90": [
+              2.4947775265707697,
+              5.158999136316312
+            ]
+          },
+          "history": {
+            "candidate_minus_comparator": -3.5185418993372926,
+            "ci90": [
+              -4.379425963592852,
+              -2.652796177018583
+            ]
+          }
+        }
+      }
+    },
+    "discrimination_by_venue": {
+      "pastis": {
+        "candidate": {
+          "positive_questions": 0,
+          "negative_questions": 14,
+          "mean_probability_positive": null,
+          "mean_probability_negative": 0.05601779077400092,
+          "roc_auc": null
+        },
+        "no_evidence": {
+          "positive_questions": 0,
+          "negative_questions": 14,
+          "mean_probability_positive": null,
+          "mean_probability_negative": 0.05662849906090702,
+          "roc_auc": null
+        },
+        "fixed": {
+          "positive_questions": 0,
+          "negative_questions": 14,
+          "mean_probability_positive": null,
+          "mean_probability_negative": 0.05099206349206349,
+          "roc_auc": null
+        },
+        "raw": {
+          "positive_questions": 0,
+          "negative_questions": 14,
+          "mean_probability_positive": null,
+          "mean_probability_negative": 0.0,
+          "roc_auc": null
+        },
+        "history": {
+          "positive_questions": 0,
+          "negative_questions": 14,
+          "mean_probability_positive": null,
+          "mean_probability_negative": 0.10198412698412698,
+          "roc_auc": null
+        }
+      },
+      "chelsea_market": {
+        "candidate": {
+          "positive_questions": 3,
+          "negative_questions": 11,
+          "mean_probability_positive": 0.19505261424365228,
+          "mean_probability_negative": 0.10570856757478594,
+          "roc_auc": 0.6515151515151515
+        },
+        "no_evidence": {
+          "positive_questions": 3,
+          "negative_questions": 11,
+          "mean_probability_positive": 0.1601913742449844,
+          "mean_probability_negative": 0.10673062594603107,
+          "roc_auc": 0.6212121212121212
+        },
+        "fixed": {
+          "positive_questions": 3,
+          "negative_questions": 11,
+          "mean_probability_positive": 0.15262345679012346,
+          "mean_probability_negative": 0.10155723905723905,
+          "roc_auc": 0.6212121212121212
+        },
+        "raw": {
+          "positive_questions": 3,
+          "negative_questions": 11,
+          "mean_probability_positive": 0.0,
+          "mean_probability_negative": 0.0,
+          "roc_auc": 0.5
+        },
+        "history": {
+          "positive_questions": 3,
+          "negative_questions": 11,
+          "mean_probability_positive": 0.3052469135802469,
+          "mean_probability_negative": 0.2031144781144781,
+          "roc_auc": 0.6212121212121212
+        }
+      },
+      "estelles": {
+        "candidate": {
+          "positive_questions": 0,
+          "negative_questions": 14,
+          "mean_probability_positive": null,
+          "mean_probability_negative": 0.05331279443070836,
+          "roc_auc": null
+        },
+        "no_evidence": {
+          "positive_questions": 0,
+          "negative_questions": 14,
+          "mean_probability_positive": null,
+          "mean_probability_negative": 0.053914889312888924,
+          "roc_auc": null
+        },
+        "fixed": {
+          "positive_questions": 0,
+          "negative_questions": 14,
+          "mean_probability_positive": null,
+          "mean_probability_negative": 0.05013227513227513,
+          "roc_auc": null
+        },
+        "raw": {
+          "positive_questions": 0,
+          "negative_questions": 14,
+          "mean_probability_positive": null,
+          "mean_probability_negative": 0.0,
+          "roc_auc": null
+        },
+        "history": {
+          "positive_questions": 0,
+          "negative_questions": 14,
+          "mean_probability_positive": null,
+          "mean_probability_negative": 0.10026455026455026,
+          "roc_auc": null
+        }
+      },
+      "serafina_meatpacking": {
+        "candidate": {
+          "positive_questions": 1,
+          "negative_questions": 13,
+          "mean_probability_positive": 0.5326919820336641,
+          "mean_probability_negative": 0.0451782975088487,
+          "roc_auc": 1.0
+        },
+        "no_evidence": {
+          "positive_questions": 1,
+          "negative_questions": 13,
+          "mean_probability_positive": 0.5215149695606628,
+          "mean_probability_negative": 0.04566312889440935,
+          "roc_auc": 1.0
+        },
+        "fixed": {
+          "positive_questions": 1,
+          "negative_questions": 13,
+          "mean_probability_positive": 0.5055555555555555,
+          "mean_probability_negative": 0.04116809116809117,
+          "roc_auc": 1.0
+        },
+        "raw": {
+          "positive_questions": 1,
+          "negative_questions": 13,
+          "mean_probability_positive": 1.0,
+          "mean_probability_negative": 0.0,
+          "roc_auc": 1.0
+        },
+        "history": {
+          "positive_questions": 1,
+          "negative_questions": 13,
+          "mean_probability_positive": 0.011111111111111112,
+          "mean_probability_negative": 0.08233618233618234,
+          "roc_auc": 0.23076923076923078
+        }
+      },
+      "sirrah": {
+        "candidate": {
+          "positive_questions": 0,
+          "negative_questions": 14,
+          "mean_probability_positive": null,
+          "mean_probability_negative": 0.040201278455227585,
+          "roc_auc": null
+        },
+        "no_evidence": {
+          "positive_questions": 0,
+          "negative_questions": 14,
+          "mean_probability_positive": null,
+          "mean_probability_negative": 0.04066352396274982,
+          "roc_auc": null
+        },
+        "fixed": {
+          "positive_questions": 0,
+          "negative_questions": 14,
+          "mean_probability_positive": null,
+          "mean_probability_negative": 0.03458994708994709,
+          "roc_auc": null
+        },
+        "raw": {
+          "positive_questions": 0,
+          "negative_questions": 14,
+          "mean_probability_positive": null,
+          "mean_probability_negative": 0.0,
+          "roc_auc": null
+        },
+        "history": {
+          "positive_questions": 0,
+          "negative_questions": 14,
+          "mean_probability_positive": null,
+          "mean_probability_negative": 0.06917989417989417,
+          "roc_auc": null
+        }
+      },
+      "bonsignour": {
+        "candidate": {
+          "positive_questions": 0,
+          "negative_questions": 14,
+          "mean_probability_positive": null,
+          "mean_probability_negative": 0.035873529851520744,
+          "roc_auc": null
+        },
+        "no_evidence": {
+          "positive_questions": 0,
+          "negative_questions": 14,
+          "mean_probability_positive": null,
+          "mean_probability_negative": 0.0362981038611805,
+          "roc_auc": null
+        },
+        "fixed": {
+          "positive_questions": 0,
+          "negative_questions": 14,
+          "mean_probability_positive": null,
+          "mean_probability_negative": 0.030555555555555555,
+          "roc_auc": null
+        },
+        "raw": {
+          "positive_questions": 0,
+          "negative_questions": 14,
+          "mean_probability_positive": null,
+          "mean_probability_negative": 0.0,
+          "roc_auc": null
+        },
+        "history": {
+          "positive_questions": 0,
+          "negative_questions": 14,
+          "mean_probability_positive": null,
+          "mean_probability_negative": 0.06111111111111111,
+          "roc_auc": null
+        }
+      },
+      "common_ground_bar": {
+        "candidate": {
+          "positive_questions": 0,
+          "negative_questions": 14,
+          "mean_probability_positive": null,
+          "mean_probability_negative": 0.03167603869450247,
+          "roc_auc": null
+        },
+        "no_evidence": {
+          "positive_questions": 0,
+          "negative_questions": 14,
+          "mean_probability_positive": null,
+          "mean_probability_negative": 0.032025859659799955,
+          "roc_auc": null
+        },
+        "fixed": {
+          "positive_questions": 0,
+          "negative_questions": 14,
+          "mean_probability_positive": null,
+          "mean_probability_negative": 0.02486772486772487,
+          "roc_auc": null
+        },
+        "raw": {
+          "positive_questions": 0,
+          "negative_questions": 14,
+          "mean_probability_positive": null,
+          "mean_probability_negative": 0.0,
+          "roc_auc": null
+        },
+        "history": {
+          "positive_questions": 0,
+          "negative_questions": 14,
+          "mean_probability_positive": null,
+          "mean_probability_negative": 0.04973544973544974,
+          "roc_auc": null
+        }
+      },
+      "rh_rooftop_restaurant": {
+        "candidate": {
+          "positive_questions": 0,
+          "negative_questions": 14,
+          "mean_probability_positive": null,
+          "mean_probability_negative": 0.07579013119890486,
+          "roc_auc": null
+        },
+        "no_evidence": {
+          "positive_questions": 0,
+          "negative_questions": 14,
+          "mean_probability_positive": null,
+          "mean_probability_negative": 0.07542293473468475,
+          "roc_auc": null
+        },
+        "fixed": {
+          "positive_questions": 0,
+          "negative_questions": 14,
+          "mean_probability_positive": null,
+          "mean_probability_negative": 0.06851851851851852,
+          "roc_auc": null
+        },
+        "raw": {
+          "positive_questions": 0,
+          "negative_questions": 14,
+          "mean_probability_positive": null,
+          "mean_probability_negative": 0.07142857142857142,
+          "roc_auc": null
+        },
+        "history": {
+          "positive_questions": 0,
+          "negative_questions": 14,
+          "mean_probability_positive": null,
+          "mean_probability_negative": 0.06560846560846562,
+          "roc_auc": null
+        }
+      },
+      "simo_pizza_meatpacking": {
+        "candidate": {
+          "positive_questions": 1,
+          "negative_questions": 13,
+          "mean_probability_positive": 0.02288181150986362,
+          "mean_probability_negative": 0.03856177143366715,
+          "roc_auc": 0.6538461538461539
+        },
+        "no_evidence": {
+          "positive_questions": 1,
+          "negative_questions": 13,
+          "mean_probability_positive": 0.02316157735706432,
+          "mean_probability_negative": 0.03900032445369185,
+          "roc_auc": 0.6538461538461539
+        },
+        "fixed": {
+          "positive_questions": 1,
+          "negative_questions": 13,
+          "mean_probability_positive": 0.02175925925925926,
+          "mean_probability_negative": 0.03315527065527066,
+          "roc_auc": 0.6538461538461539
+        },
+        "raw": {
+          "positive_questions": 1,
+          "negative_questions": 13,
+          "mean_probability_positive": 0.0,
+          "mean_probability_negative": 0.0,
+          "roc_auc": 0.5
+        },
+        "history": {
+          "positive_questions": 1,
+          "negative_questions": 13,
+          "mean_probability_positive": 0.04351851851851852,
+          "mean_probability_negative": 0.06631054131054132,
+          "roc_auc": 0.6538461538461539
+        }
+      },
+      "la_bonbonniere": {
+        "candidate": {
+          "positive_questions": 0,
+          "negative_questions": 14,
+          "mean_probability_positive": null,
+          "mean_probability_negative": 0.03886214266794514,
+          "roc_auc": null
+        },
+        "no_evidence": {
+          "positive_questions": 0,
+          "negative_questions": 14,
+          "mean_probability_positive": null,
+          "mean_probability_negative": 0.03931404591024229,
+          "roc_auc": null
+        },
+        "fixed": {
+          "positive_questions": 0,
+          "negative_questions": 14,
+          "mean_probability_positive": null,
+          "mean_probability_negative": 0.03366402116402117,
+          "roc_auc": null
+        },
+        "raw": {
+          "positive_questions": 0,
+          "negative_questions": 14,
+          "mean_probability_positive": null,
+          "mean_probability_negative": 0.0,
+          "roc_auc": null
+        },
+        "history": {
+          "positive_questions": 0,
+          "negative_questions": 14,
+          "mean_probability_positive": null,
+          "mean_probability_negative": 0.06732804232804233,
+          "roc_auc": null
+        }
+      },
+      "osteria_nonnino": {
+        "candidate": {
+          "positive_questions": 0,
+          "negative_questions": 14,
+          "mean_probability_positive": null,
+          "mean_probability_negative": 0.06340008555796235,
+          "roc_auc": null
+        },
+        "no_evidence": {
+          "positive_questions": 0,
+          "negative_questions": 14,
+          "mean_probability_positive": null,
+          "mean_probability_negative": 0.06407754418451564,
+          "roc_auc": null
+        },
+        "fixed": {
+          "positive_questions": 0,
+          "negative_questions": 14,
+          "mean_probability_positive": null,
+          "mean_probability_negative": 0.058994708994708996,
+          "roc_auc": null
+        },
+        "raw": {
+          "positive_questions": 0,
+          "negative_questions": 14,
+          "mean_probability_positive": null,
+          "mean_probability_negative": 0.0,
+          "roc_auc": null
+        },
+        "history": {
+          "positive_questions": 0,
+          "negative_questions": 14,
+          "mean_probability_positive": null,
+          "mean_probability_negative": 0.11798941798941799,
+          "roc_auc": null
+        }
+      }
+    },
+    "pastis_raw_detection": {
+      "positives": 0,
+      "negatives": 14,
+      "hits": 0,
+      "false_positives": 0
+    }
+  }
+}
