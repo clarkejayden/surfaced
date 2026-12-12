@@ -203,7 +203,8 @@ export interface TournamentResult {
  * plus 3 calls per prompt that reads the best-of list when a positive control is given.
  *
  * The positive control (a what-if from whatIfListed()) is a sanity check, not a
- * gate: if it fails to lift by the 10-point bar, the verdict carries a warning to
+ * gate: it only needs to move in the right direction (2a's design), so if its lift
+ * is zero, negative or unscored, the verdict carries a warning to
  * inspect the paired answers before presenting the winner. It runs on every prompt
  * whose frozen context holds the list, both splits, since it judges the
  * simulator rather than choosing a fix.
@@ -274,9 +275,9 @@ export async function runFixTournament(args: {
   const verdict = judgeLift(heldout, negative_control);
   if (positiveControl && !positive_control) {
     verdict.warnings.push("Positive control not run: no prompt's frozen context holds the best-of list");
-  } else if (positive_control && (positive_control.lift_points ?? -Infinity) < MIN_REAL_LIFT_POINTS) {
+  } else if (positive_control && (positive_control.lift_points ?? 0) <= 0) {
     verdict.warnings.push(
-      `Positive control lifted ${positive_control.lift_points?.toFixed(1) ?? "nothing"} points, under the ${MIN_REAL_LIFT_POINTS}-point bar: inspect the paired answers before presenting the winner`,
+      `Positive control showed no upward lift (${positive_control.lift_points?.toFixed(1) ?? "not scored"} points): inspect the paired answers before presenting the winner`,
     );
   }
   return {

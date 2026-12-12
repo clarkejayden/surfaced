@@ -1,12 +1,13 @@
 # Workstream 2b (fixes and accuracy): design decisions
 
 Written 2026-12-12 by Jayden's 2b session. Updated the same day after Kuljot's 2a
-design doc, which accepts A1-A12 (section 1a lists what that changed). This file lists every design decision in
+design doc, which accepts A1-A12 (section 1a lists what that changed), and again after
+Kuljot's updated plan (section 1b). This file lists every design decision in
 2b so it can be compared with 2a (Kuljot's simulator) when 2a starts. Section 1 is the
 part 2a has to match. The rest explains why 2b works the way it does.
 
 Code: `src/accuracy/` (fact sheet, extraction, accuracy scoring), `src/fixes/` (lift,
-fact-check, strategies, JSON-LD, diagnosis, Claude rewriter), `src/fixtures/demo.ts`
+fact-check, strategies, JSON-LD, diagnosis, GPT and Claude rewriters), `src/fixtures/demo.ts`
 (made-up businesses used until the partner is picked). Tests: `npm test`.
 
 2b supports two business types (section 9): `restaurant_bar` (the agreed scope) and
@@ -30,33 +31,45 @@ the two needs to change.
 | A5 | Prompts missing from `set.context` or with an empty context return `status: "no_answer"` records, not an exception | Partial sets in tests and fast mode | A run crashes |
 | A6 | `businesses_mentioned_in_order` uses canonical business ids from the same `Business[]` list (via `findMentions()`), and `source: "simulated"`, `snapshot_set_id: set.id` | `scoreVisibility()`; the dashboard labels "predicted" | Mention counts don't line up |
 | A7 | `status: "error"` for a failed generator call; never a fake empty answer | Errors are skipped, not scored as losses | Errors look like the business losing |
-| A8 | One generator per engine: a Gemini model for `google_ai_mode`, a GPT model for `chatgpt`. Fast mode calls `google_ai_mode` only | `PairedOptions.engines` | — |
+| A8 | One generator per engine: Claude Haiku stands in for `google_ai_mode`; a GPT model for `chatgpt` only once a comparable real ChatGPT audit exists. Fast mode calls `google_ai_mode` only | `PairedOptions.engines` | — |
 | A9 | `simulate()` can be called concurrently (2b sends the baseline and every candidate in parallel) and handles its own rate limiting | `runFixTournament` uses `Promise.all` | Rate-limit errors |
 | A10 | The generator is as deterministic as it can be for a given (prompt, order, seed): temperature 0, or a seed passed to the model where supported | Negative control | The footer edit shows "lift" |
 | A11 | Snapshot `kind` and `business_id` are set: `own_site`, `google_business_profile`, `yelp` with `business_id` for the business's pages; `listicle` for best-of lists | Fixes only edit `own_site`, `google_business_profile`, `yelp`; diagnosis checks owner and kind | Fixes get refused or edit the wrong page |
 | A12 | 2a owns calibration (correlating simulated and real mention rates across every business named, competitors included, compared with real-run-to-real-run agreement). 2b does not compute it | — | — |
 
-**Snapshot text:** 2b's structured-data fix appends the JSON-LD as a fenced
-```` ```html ```` block to the page's Markdown. 2a should pass it to the generator as-is
+**Snapshot text:** 2b's structured-data fix inserts the JSON-LD as a fenced
+```` ```html ```` block right after the page's title (near the top, so 2a's per-page
+budget cannot clip it). 2a should pass it to the generator as-is
 (engines read JSON-LD). If 2a strips code blocks, structured data will always show no lift.
 
 **Call budget, fast mode** (10 prompts, 3 orders, AI Mode only, 3 candidates): 30
 baseline + 54 candidates on tuning prompts + 12 winner on held-out + 12 negative
 control on held-out = **108 generator calls**, under Kian's 120 estimate, plus 3 per
-prompt reading the best-of list for the positive control. See 1a for the concurrency
-conflict.
+prompt reading the best-of list for the positive control. Concurrency: see 1b.
 
 ### 1a. After comparing with 2a's design (2026-12-12)
 
 | Point | 2a says | 2b's position |
 |---|---|---|
-| Concurrency | At most 3 generator calls at once per process; identical in-flight requests are shared | **Conflict with fast mode.** 2b's run is two phases (84 then 24 calls), about 36 rounds at 3 at a time, so 2 to 3 minutes needs each call under about 3 to 5 seconds. Kian's estimate assumed 20 at once. Ask: make the cap configurable (10 to 20 for the demo, within rate limits), then time a cold fast-mode run |
+| Concurrency | At most 3 generator calls at once per process; identical in-flight requests are shared | **Superseded by 1b.** Was a conflict with fast mode: 2b's run is two phases (84 then 24 calls), about 36 rounds at 3 at a time, so 2 to 3 minutes needs each call under about 3 to 5 seconds. Kian's estimate assumed 20 at once. Ask: make the cap configurable (10 to 20 for the demo, within rate limits), then time a cold fast-mode run |
 | Determinism (A10) | Temperature 0, but live outputs can still vary; exact replay uses saved generations | Compatible. The negative-control rule (under 10 points, range includes zero) tolerates that noise, and the footer edit becomes the measure of it. The demo replays saved generations |
-| Positive control | Jayden runs the "added to a cited best-of list" what-if; if it consistently fails, inspect the paired answers before presenting a winner | **Added.** `runFixTournament` takes an optional `positiveControl` (from `whatIfListed()`), runs it on every prompt whose frozen set holds the list (both splits, reusing the baseline), and adds a warning, not a gate, when it lifts under 10 points. Fast-mode cost: 3 more calls per prompt that reads the list |
+| Positive control | Jayden runs the "added to a cited best-of list" what-if; if it consistently fails, inspect the paired answers before presenting a winner | **Added.** `runFixTournament` takes an optional `positiveControl` (from `whatIfListed()`), runs it on every prompt whose frozen set holds the list (both splits, reusing the baseline), and adds a warning, not a gate, when it shows no upward lift (changed in 1b; was "under 10 points"). Fast-mode cost: 3 more calls per prompt that reads the list |
 | Errors and coverage (A7) | Invalid citations become `error` rows; the scorer reports coverage | **Added.** Every `LiftEstimate` carries `coverage` (total, scored, error, no_answer) on both sides, and `formatLift()` prints the not-scored counts |
 | Headline pooling | 2b pools binary mentions over scored answers, no median of 3 | Matches |
 | Tracing evidence | A simulator excerpt is evidence about a prediction only | Agreed: `outdated` and `conflated` evidence must come from workstream 1's tracing of **real** answers |
 | Partner | Beat the Bomb is a candidate (contact: marketing) | **Flag:** an escape-room game venue, not a restaurant or bar near the venue. The prompt grid, onboarding scope, accuracy questions (main-course price, vegetarian options) and `Restaurant` JSON-LD all assume food and drink in the Meatpacking District. Team decision |
+
+### 1b. After Kuljot's updated plan (2026-12-12)
+
+| Point | 2a's updated plan | What 2b changed |
+|---|---|---|
+| Generators (A8) | Claude Haiku simulates AI Mode. No Gemini. GPT simulates ChatGPT only once Kian has a comparable real ChatGPT audit | Nothing in 2b's code depends on the model; A8 updated |
+| Keys | The "no new keys" rule is dropped; the team uses its existing Claude and OpenAI accounts | Rewriter can now be switched on (section 3) |
+| Concurrency | The 3-at-a-time cap is gone: cap concurrency, preflight tokens, and time a cold fast-mode run | 2b still sends its calls in parallel and leaves the cap to `simulate()`; the 2-to-3-minute target is measured, not assumed |
+| Page budgets | Each page's text budget is fixed from the baseline; an edit that gets clipped is flagged | Structured data moved from the end of the page to right after the title. Every `Rewrite` carries `warnings`, with one when it is more than 1.25x the original length. LLM prompt rule: key facts in the first paragraph, about the original length |
+| Positive control | Should show directional lift | Warning only when its lift is zero, negative or unscored (not "under 10 points") |
+| Rewriter family | Haiku simulates | **GPT is the default rewriter**, so the model writing the fix is not the same family as the model judging it. Claude only when chosen explicitly (section 3) |
+| Accuracy | Simulated answers are extractive (business name plus quoted text) | Accuracy scoring (section 8) runs on **real** engine answers only; simulated answers are not scored for accuracy |
 
 Not covered by either doc yet: re-asking the 8 accuracy questions in the simulator
 after a fix (the planning doc's "correct the snapshots, ask again"). `simulate()` takes
@@ -76,7 +89,7 @@ second entry point.
 | Reporting | The winner's lift on **held-out** prompts only. Losing candidates are never run on held-out prompts, so nothing about held-out can leak into the choice and calls are saved | Same |
 | "Real" lift | Lift ≥ 10 points **and** the negative control shows no lift | Kian's answer 4 |
 | "No lift" for the control | Control lift under 10 points in absolute value **and** its 95% range includes zero | My reading of "shows no lift"; the range check catches a small but consistent bias. **Open for team review** |
-| Positive control | "What if a cited best-of list included the business", on every prompt reading that list. Must lift at least 10 points; if not, the verdict carries a warning to inspect the paired answers. Not a gate | 2a design, section 5 |
+| Positive control | "What if a cited best-of list included the business", on every prompt reading that list. Should move the right way; if its lift is zero, negative or unscored, the verdict carries a warning to inspect the paired answers. Not a gate | 2a design, section 5; updated plan (directional) |
 | Coverage | Errors and no-answer rows are excluded from rates and shown next to every lift | 2a design, A7 |
 | Negative control edit | A footer line ("Site updated. All rights reserved.") added to the business's own page, run on the same held-out prompts | Planning doc's negative control |
 | Wording | Always "predicted", never "real" visibility (`formatLift()`) | Rules in CONTEXT.md |
@@ -91,15 +104,16 @@ illustration.
 | Strategy | Pages | Needs LLM | What it does |
 |---|---|---|---|
 | Answer-first FAQ | Own site | No (template) | Lead sentence (what and where) after the title, then FAQ answers to the 8 accuracy topics, all from the fact sheet |
-| Structured data | Own site | No (template) | schema.org `Restaurant` JSON-LD built only from the fact sheet |
+| Structured data | Own site | No (template) | schema.org JSON-LD built only from the fact sheet, inserted right after the title |
 | Content improvement | Own site, Google Business Profile, Yelp (online service: own site) | Yes | Fills gaps (what, where, when, price, reservations, diet, access) in plain sentences |
 | Authoritative tone | Own site, Google Business Profile, Yelp (online service: own site) | Yes | Clear, factual voice; no new claims |
 
 - **Fast mode** runs answer-first FAQ, structured data and content improvement (3 rewrites, Kian's budget). Full runs use all 4.
 - **Only pages the owner controls** can be fixed: own site, Google Business Profile, Yelp (Kian's answer 1). Best-of lists and press are refused by `generateRewrite()` and only appear as labelled what-ifs.
-- **LLM is pluggable** (`LlmRewriter`). The default implementation is Claude (`src/fixes/llm.ts`, model `claude-opus-5-5`, effort `medium`, server-side refusal fallback on). It only switches on when credentials exist (`ANTHROPIC_API_KEY`, `ANTHROPIC_AUTH_TOKEN`, or `REWRITE_LLM=claude` with an `ant auth login` profile); otherwise only the two template strategies run. No key is in the repo. Every rewrite is cached by model and prompt so a demo replays the approved text (`CACHE_ONLY=1` makes a miss an error). Using the team's Claude credits is the **open** decision; `REWRITE_MODEL` changes the model.
+- **LLM is pluggable** (`LlmRewriter`, `src/fixes/llm.ts`). **Default: GPT** (`gpt-4.1`, OpenAI Chat Completions, temperature 0), used when `OPENAI_API_KEY` is set. Why GPT: Haiku simulates AI Mode, and a Claude rewriter judged by a Claude simulator risks same-family bias (the fix "sounds right" to its own family). **Claude** (`claude-opus-5-5`, effort `medium`, server-side refusal fallback on) runs only with `REWRITE_LLM=claude`; it is never picked silently. `REWRITE_LLM=off` forces templates only; `REWRITE_MODEL` changes the model. Without credentials only the two template strategies run. No key is in the repo. Every rewrite is cached by provider, model and prompt so a demo replays the approved text (`CACHE_ONLY=1` makes a miss an error). Refusals, cut-off output (`length`) and empty output are errors, not rewrites.
+- **Length:** a rewrite more than 1.25x the original carries a warning, because 2a fixes each page's text budget from the baseline and may clip the end (section 1b).
 - **Google Business Profile** descriptions are clipped at the last full sentence within 750 characters.
-- **Prompt rules for LLM rewrites:** only facts from the fact sheet or the original page; no quotes, reviews, awards, rankings, statistics or percentages unless already in the original word for word; no keyword stuffing; keep the owner's voice. This is also the guard against gaming our own generator (Kian's question 9).
+- **Prompt rules for LLM rewrites:** only facts from the fact sheet or the original page; no quotes, reviews, awards, rankings, statistics or percentages unless already in the original word for word; no keyword stuffing; keep the owner's voice; key facts in the first paragraph and about the original length. This is also the guard against gaming our own generator (Kian's question 9).
 
 ## 4. Fact-check before testing
 
@@ -147,6 +161,7 @@ Each experiment runs paired, on the prompts whose frozen context holds the edite
 
 ## 8. Accuracy scoring
 
+- **Real answers only:** 2a's simulated answers are extractive (name plus quote), so accuracy is scored on real engine answers, not simulated ones.
 - **Questions:** the 8 in `prompts/accuracy_questions.json`, rendered as "{name} in {area_name}". The identity question is not scored.
 - **No LLM judge.** Rule-based extractors pull one typed value per answer: address (number + street, normalised), phone (last 10 digits), closing time (minutes after midnight; "midnight" = 00:00), Monday open/closed with times, USD price range (or a "$$" band via the fact sheet), reservations (yes/no + channel), yes/no from the opening sentence.
 - **Labels:** no value or a hedge → `missing_or_hedged`; match → `correct`; otherwise `wrong`, unless tracing evidence is passed. `outdated` and `conflated` need the traced paragraph (from workstream 1), and the same wrong value must be extractable from it; otherwise the label stays `wrong`.
@@ -176,9 +191,9 @@ District (Kian and the team own it). The shared name matcher would also count
 
 ## 10. Still open
 
-- Generator concurrency for fast mode (section 1a).
+- Fast-mode timing: a cold run under 2a's concurrency cap has not been measured yet (section 1b).
 - Partner business and the contact's role (Beat the Bomb is outside the restaurant-and-bar scope; section 1a). Until then 2b uses the made-up "Harbor Test Kitchen" in `src/fixtures/demo.ts`.
-- Whether to spend the team's Claude credits on the two LLM rewrite strategies (code is ready; off until credentials are set).
+- Which GPT model to use for rewrites (`gpt-4.1` by default) and whether to switch it on for the demo (needs `OPENAI_API_KEY` in `.env`).
 - Whether Quad (an `online_service`) or a restaurant or bar is the partner; Quad would need its own prompt grid and a stricter name-matching rule.
 - Whether the negative-control rule in section 2 is what Kian meant.
 - How workstream 1 hands over paragraph-tracing evidence (2b expects the traced paragraph text and source URL per wrong answer, from real answers only).

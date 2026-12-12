@@ -172,6 +172,7 @@ const RULES = [
   "No quotes, reviews, awards, rankings, statistics or percentages unless the original page already has them, word for word.",
   "No keyword stuffing and no lists of neighbourhoods or search phrases.",
   "Keep the owner's voice. Return only the rewritten page as Markdown.",
+  "Put the key facts (what, where, hours or how to join) in the first paragraph, and keep the page about as long as the original.",
 ].join("\n- ");
 
 function factSheetForPrompt(sheet: FactSheet): string {
@@ -241,7 +242,9 @@ export const STRATEGIES: Record<StrategyId, RewriteStrategy> = {
       const tags = [businessJsonLd(sheet), ...(sheet.type === "online_service" ? (events ?? []).map(eventJsonLd) : [])]
         .map(jsonLdScriptTag)
         .join("\n");
-      return `${snapshot.markdown.trimEnd()}\n\n\`\`\`html\n${tags}\n\`\`\`\n`;
+      // Near the top, not appended: 2a fixes each page's text budget from the baseline,
+      // so anything added at the end of a long page can be clipped away.
+      return insertAfterTitle(snapshot.markdown, `\`\`\`html\n${tags}\n\`\`\``);
     },
   },
   content_improvement: {
@@ -273,7 +276,12 @@ export interface Rewrite {
   markdown: string;
   /** Sentences the fact-check removed, shown to the owner. */
   removed: RemovedClaim[];
+  /** Non-blocking notes, e.g. the rewrite grew enough that 2a's page budget may clip it. */
+  warnings: string[];
 }
+
+/** A rewrite longer than this multiple of the original gets a clipping warning. */
+export const MAX_GROWTH = 1.25;
 
 /** Strategies to run: fast mode's 3, or all 4; LLM strategies only when a rewriter is given. */
 export function pickStrategies(opts: { fast: boolean; hasLlm: boolean }): RewriteStrategy[] {
@@ -301,7 +309,14 @@ export async function generateRewrite(
   const checked = factCheckRewrite(draft, input.sheet, input.snapshot.markdown);
   let markdown = checked.text;
   if (kind === "google_business_profile") markdown = clip(markdown, 750);
-  return { strategy: strategy.id, snapshot_id: input.snapshot.id, target: kind, markdown, removed: checked.removed };
+  const warnings: string[] = [];
+  const before = input.snapshot.markdown.length;
+  if (before > 0 && markdown.length > before * MAX_GROWTH) {
+    warnings.push(
+      `Rewrite is ${(markdown.length / before).toFixed(2)}x the original length: 2a's per-page budget (fixed from the baseline) may clip the end, so check the edit is not flagged as clipped`,
+    );
+  }
+  return { strategy: strategy.id, snapshot_id: input.snapshot.id, target: kind, markdown, removed: checked.removed, warnings };
 }
 
 /** Cut at the last full sentence within `max` characters. */
@@ -338,7 +353,7 @@ export function buildFixPackage(rewrite: Rewrite, sheet: FactSheet): FixPackage 
     strategy: rewrite.strategy,
     target: rewrite.target,
     where: WHERE[rewrite.target],
-    paste_text: rewrite.markdown.replace(fence, "").trim(),
+    paste_text: rewrite.markdown.replace(fence, "").replace(/\n{3,}/g, "\n\n").trim(),
     ...(rewrite.target === "own_site" ? { json_ld_tag: m?.[1] ?? jsonLdScriptTag(businessJsonLd(sheet)) } : {}),
   };
 }

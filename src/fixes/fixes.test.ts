@@ -4,7 +4,7 @@ import { factCheckRewrite } from "./factcheck.js";
 import { estimateLift, formatLift, judgeLift, runFixTournament, type LiftEstimate } from "./lift.js";
 import { STRATEGIES, buildFixPackage, generateRewrite, pickStrategies } from "./strategies.js";
 import { restaurantJsonLd } from "./jsonld.js";
-import { claudeRewriter, rewriterFromEnv } from "./llm.js";
+import { claudeRewriter, gptRewriter, rewriterFromEnv } from "./llm.js";
 import { addMissingHours, footerControl, removeCompetitorFaq, removeSection, runExperiment, whatIfListed } from "./diagnosis.js";
 import { withEditedSnapshot } from "../simulator/simulate.js";
 import { demoBusiness as target, demoFactSheet as sheet, demoOnlineService as online, demoRival as rival } from "../fixtures/demo.js";
@@ -251,10 +251,30 @@ test("online service: calling it official is removed, and listings it does not h
 
 // ---------- Claude rewriter ----------
 
-test("rewriterFromEnv stays off without credentials or opt-in", () => {
+test("rewriterFromEnv: GPT by default, Claude only when chosen, off without credentials", () => {
   assert.equal(rewriterFromEnv({}), undefined);
-  assert.equal(rewriterFromEnv({ ANTHROPIC_API_KEY: "x", REWRITE_LLM: "off" }), undefined);
+  assert.equal(rewriterFromEnv({ ANTHROPIC_API_KEY: "x" }), undefined); // never picks Claude silently
+  assert.equal(typeof rewriterFromEnv({ OPENAI_API_KEY: "x" }), "function");
+  assert.equal(rewriterFromEnv({ OPENAI_API_KEY: "x", REWRITE_LLM: "off" }), undefined);
   assert.equal(typeof rewriterFromEnv({ REWRITE_LLM: "claude" }), "function");
+  assert.throws(() => rewriterFromEnv({ REWRITE_LLM: "gemini" }), /gpt, claude or off/);
+});
+
+test("gptRewriter calls Chat Completions and surfaces refusals and cut-offs", async () => {
+  const bodies: any[] = [];
+  const fakeFetch = (reply: unknown) =>
+    (async (_url: unknown, init: any) => {
+      bodies.push(JSON.parse(init.body));
+      return new Response(JSON.stringify(reply), { status: 200 });
+    }) as typeof fetch;
+  const ok = gptRewriter({ apiKey: "k", cache: false, fetchFn: fakeFetch({ choices: [{ finish_reason: "stop", message: { content: "# New" } }] }) });
+  assert.equal(await ok({ system: "S", user: "U" }), "# New");
+  assert.equal(bodies[0].model, "gpt-4.1");
+  assert.deepEqual(bodies[0].messages, [{ role: "system", content: "S" }, { role: "user", content: "U" }]);
+  const refused = gptRewriter({ apiKey: "k", cache: false, fetchFn: fakeFetch({ choices: [{ finish_reason: "stop", message: { content: null, refusal: "no" } }] }) });
+  await assert.rejects(refused({ system: "S", user: "U" }), /declined/);
+  const cut = gptRewriter({ apiKey: "k", cache: false, fetchFn: fakeFetch({ choices: [{ finish_reason: "length", message: { content: "x" } }] }) });
+  await assert.rejects(cut({ system: "S", user: "U" }), /cut off/);
 });
 
 test("claudeRewriter sends the strategy prompt, reads text, and surfaces refusals", async () => {
@@ -271,4 +291,20 @@ test("claudeRewriter sends the strategy prompt, reads text, and surfaces refusal
 
   const refused = claudeRewriter({ cache: false, client: fake({ stop_reason: "refusal", stop_details: { category: null }, content: [] }) });
   await assert.rejects(refused({ system: "S", user: "U" }), /declined/);
+});
+
+test("structured data goes near the top so 2a's page budget cannot clip it", async () => {
+  const long = snap("own", "own_site", `# Harbor Test Kitchen\n\n${"Seafood by the river. ".repeat(200)}`, target.id);
+  const r = await generateRewrite(STRATEGIES.structured_data, { snapshot: long, sheet });
+  assert.ok(r.markdown.indexOf("application/ld+json") < 200);
+  const pkg = buildFixPackage(r, sheet);
+  assert.ok(pkg.paste_text.startsWith("# Harbor Test Kitchen\n\nSeafood"));
+});
+
+test("a rewrite much longer than the original carries a clipping warning", async () => {
+  const short = await generateRewrite(STRATEGIES.answer_first_faq, { snapshot: own, sheet });
+  assert.match(short.warnings[0]!, /page budget/);
+  const llm = async () => own.markdown;
+  const same = await generateRewrite(STRATEGIES.content_improvement, { snapshot: own, sheet }, llm);
+  assert.deepEqual(same.warnings, []);
 });
