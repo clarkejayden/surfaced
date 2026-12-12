@@ -14,11 +14,16 @@
     "dev:server": "NODE_USE_ENV_PROXY=1 tsx scripts/dev-server.ts",
     "dev": "npm run build:web && npm run dev:server",
     "sample": "tsx scripts/print-sample.ts",
-    "onboard": "NODE_USE_ENV_PROXY=1 tsx scripts/onboard.ts"
+    "onboard": "NODE_USE_ENV_PROXY=1 tsx scripts/onboard.ts",
+    "eval:questions": "tsx src/eval/accuracy-eval.ts questions",
+    "eval:accuracy": "tsx src/eval/accuracy-eval.ts score",
+    "eval:rewrites": "tsx src/eval/rewrite-eval.ts"
   },
   "dependencies": {
+    "@anthropic-ai/sdk": "^1.20.0",
     "@netlify/server": "^0.2.1",
-    "motion": "^15.0.2"
+    "motion": "^15.0.2",
+    "playwright-core": "^1.58.0"
   },
   "devDependencies": {
     "@types/node": "^26.6.12",
