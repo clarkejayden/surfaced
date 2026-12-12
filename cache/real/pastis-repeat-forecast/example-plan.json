@@ -1,0 +1,14 @@
+{
+  "scope": {
+    "area": "Meatpacking District, New York, NY (40.7406, -74.008, 1 km, English)",
+    "training_pool": "Pastis restaurant discovery, frozen research matcher",
+    "mention_definition": "text_only",
+    "venue_ids": ["pastis"]
+  },
+  "exact": { "prompts": "../pastis-replication/prompts.json", "records": "../pastis-replication/real.json" },
+  "history": [
+    { "prompts": "../pastis-organic/fresh-prompts.json", "records": "../pastis-organic/real.json" },
+    { "prompts": "../pastis-replication/prompts.json", "records": "../pastis-replication/real.json" }
+  ],
+  "question_ids": ["replication.date_night.1"]
+}
