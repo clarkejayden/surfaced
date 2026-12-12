@@ -4,7 +4,8 @@
  * Visual references (from the "Seora UI references" board), followed closely:
  *  - Start: the Standout hero. Warm off-white, a two-tone serif headline, one
  *    dark-green pill button, three small product cards on a green band.
- *  - Checking: one plain sentence and one progress bar. No feeds or counters.
+ *  - Checking: a live agent feed after beUI's Agent Activity, with findings
+ *    adding up beside it (activity-view.ts).
  *  - Results: the Airbnb host app. White, plain sans, hairline dividers, a big
  *    centred score with a row of category columns, review-style answer
  *    quotes, "Your next steps" cards, and the weekend-price screen for testing
@@ -19,6 +20,7 @@ import type { AnswerView, Count, DashboardData, FixView, Insight } from "../../s
 import type { ProgressEvent } from "../../src/shared/types.js";
 import { followRun, getReport, getSample, simulateChange, startRun } from "./api.js";
 import { esc, renderMarkdown } from "./md.js";
+import { mountActivity } from "./activity-view.js";
 import { mountPlan } from "./plan-view.js";
 import { countTo, floatChips, growBars, lift, magnetic, progressTo, reveal, sheetIn, tactile, wordsIn } from "./motion.js";
 
@@ -218,50 +220,31 @@ function renderStart(error?: string) {
 }
 
 // ---------------------------------------------------------------------------
-// Checking: one sentence, one bar, one short status line.
+// Checking: a live agent feed (activity-view.ts). The owner watches each AI
+// answer arrive with who it named and which sites it cited, and the findings
+// add up beside it, so the two minutes show results instead of a spinner.
 
 async function runLive(business: string, website?: string, sample = false) {
   document.body.className = "warm";
   app.innerHTML = `
   ${navPill({})}
-  <main class="checking">
-    <h1 class="display sm">Checking ${esc(business)}</h1>
-    <p class="hero-sub">We're asking Google AI Mode and ChatGPT what guests near you ask. This takes about two minutes.</p>
-    <div class="pbar" role="progressbar" aria-valuemin="0" aria-valuemax="100"><i id="pbar"></i></div>
-    <p class="pstatus" id="pstatus">Starting…</p>
+  <main class="checking live">
+    <header class="ck-h">
+      <h1 class="display sm">Checking ${esc(business)}</h1>
+      <p class="hero-sub">We're asking Google AI Mode and ChatGPT what guests near you ask. Findings show up as they come in.</p>
+    </header>
+    <div class="ck-grid" id="ck"></div>
   </main>`;
-  const bar = document.getElementById("pbar")!;
-  const status = document.getElementById("pstatus")!;
-  let answers = 0;
-  let expected = 20;
-  const setPct = (p: number) => {
-    progressTo(bar, p);
-    bar.parentElement!.setAttribute("aria-valuenow", String(Math.round(p)));
-  };
-  setPct(4);
   wordsIn(document.querySelector(".checking .display"));
-  const onEvent = (e: ProgressEvent) => {
-    const d = (e.data ?? {}) as { named_target?: boolean; total?: number };
-    if (typeof d.total === "number" && d.total > 0) expected = d.total;
-    if (e.step === "audit" && d.named_target !== undefined) {
-      answers++;
-      setPct(10 + (answers / expected) * 85);
-      status.textContent = `Read ${answers} of about ${expected} AI answers`;
-    } else if (e.step === "done") {
-      setPct(100);
-      status.textContent = "Done";
-    } else if (e.step === "error") {
-      status.textContent = e.message;
-    } else if (answers === 0) {
-      status.textContent = e.step === "scrape" ? "Looking up your business" : "Asking AI";
-    }
-  };
+  const feed = mountActivity(document.getElementById("ck")!, business);
   try {
     const { run_id } = await startRun(business, { website, sample });
-    const data = await followRun(run_id, onEvent);
-    await new Promise((r) => setTimeout(r, 400));
+    const data = await followRun(run_id, feed.onEvent);
+    feed.finish(true);
+    await new Promise((r) => setTimeout(r, 1600));
     renderDashboard(data);
   } catch (err) {
+    feed.finish(false);
     renderStart(err instanceof Error ? err.message : String(err));
   }
 }

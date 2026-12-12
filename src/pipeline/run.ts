@@ -12,6 +12,8 @@ import type { EngineId, ProgressEvent } from "../shared/types.js";
 import { collectAnswers, discoverBusinesses, mentionsWithPlaces, parseAnswers } from "./audit.js";
 import { buildDashboard, ENGINE_LABELS } from "./build.js";
 import type { DashboardData } from "./dashboard.js";
+import { answerActivity, type Activity } from "./activity.js";
+import { screenshotPage } from "../engines/string.js";
 import { onboardBusiness, snapshotOwnSite } from "./onboard.js";
 import { Roster } from "./roster.js";
 
@@ -52,6 +54,7 @@ export function pickEngines(mode: "fast" | "full"): EngineId[] {
 
 export async function runOnboarding(opts: RunOptions): Promise<DashboardData> {
   const emit: Emit = opts.emit ?? (() => {});
+  const act = (step: ProgressEvent["step"], message: string, activity: Activity) => emit(step, message, activity);
   const mode = opts.mode ?? "fast";
   const engines = pickEngines(mode);
   if (!engines.length) throw new NoEnginesError();
@@ -69,24 +72,40 @@ export async function runOnboarding(opts: RunOptions): Promise<DashboardData> {
     place
       ? `Found ${business.name}${place.address ? ` at ${place.address}` : ""}${place.rating ? `, rated ${place.rating}` : ""}`
       : `Couldn't find ${opts.business} on Google Maps; carrying on with the name you gave`,
-    { business },
+    { kind: "found", name: business.name, address: place?.address, rating: place?.rating, business } as Activity,
   );
-  emit("scrape", `${competitors.length} places nearby compete for the same customers`);
+  act("scrape", `${competitors.length} places nearby compete for the same customers`, {
+    kind: "rivals",
+    names: competitors.slice(0, 6).map((c) => c.name),
+    total: competitors.length,
+  });
 
   const site = business.domains[0] ? `https://${business.domains[0]}` : undefined;
+  // The screenshot is evidence for the feed only: it runs beside the audit and
+  // never holds the run up (it is dropped if it isn't back by the end).
+  const shot = site
+    ? screenshotPage(site)
+        .then((image) => image && act("scrape", "Here's your homepage as a guest sees it", { kind: "screenshot", url: site, image }))
+        .catch(() => undefined)
+    : undefined;
   if (site) {
     try {
       const snap = await snapshotOwnSite(business, site);
       const words = snap ? snap.markdown.split(/\s+/).length : 0;
-      emit("scrape", snap ? `Read your website (${words.toLocaleString("en-US")} words)` : "Your website didn't load for us");
+      act("scrape", snap ? `Read your website (${words.toLocaleString("en-US")} words)` : "Your website didn't load for us", {
+        kind: "page",
+        url: site,
+        ok: !!snap,
+        words: snap ? words : undefined,
+      });
     } catch {
-      emit("scrape", "Your website didn't load for us");
+      act("scrape", "Your website didn't load for us", { kind: "page", url: site, ok: false });
     }
   }
 
   const roster = new Roster(business, competitors);
   const total = prompts.length * engines.length * runs;
-  emit("audit", `Asking ${engines.map((e) => ENGINE_LABELS[e]).join(" and ")} ${total} questions customers ask…`, { total });
+  act("audit", `Asking ${engines.map((e) => ENGINE_LABELS[e]).join(" and ")} ${total} questions customers ask…`, { kind: "plan", total, engines });
   const answers = await collectAnswers({
     prompts,
     engines,
@@ -95,7 +114,7 @@ export async function runOnboarding(opts: RunOptions): Promise<DashboardData> {
     concurrency: Number(process.env.AUDIT_CONCURRENCY ?? 10),
     onAnswer: (a, done, of) => {
       if (!a.ok) {
-        emit("audit", `${ENGINE_LABELS[a.engine]} didn't answer “${a.query}” (${done}/${of})`);
+        act("audit", `${ENGINE_LABELS[a.engine]} didn't answer “${a.query}” (${done}/${of})`, { kind: "missed", engine: a.engine, query: a.query, done, of });
         return;
       }
       discoverBusinesses([a], roster);
@@ -105,7 +124,19 @@ export async function runOnboarding(opts: RunOptions): Promise<DashboardData> {
       emit(
         "audit",
         `${ENGINE_LABELS[a.engine]}: “${a.query}” → ${you ? "named you" : `named ${others} other place${others === 1 ? "" : "s"}, not you`} (${done}/${of})`,
-        { prompt_id: a.prompt_id, engine: a.engine, named_target: you },
+        {
+          prompt_id: a.prompt_id,
+          ...answerActivity({
+            engine: a.engine,
+            query: a.query,
+            text: a.text,
+            citations: a.citations,
+            named: named.map((id) => roster.get(id)?.name ?? id),
+            target: business.name,
+            done,
+            of,
+          }),
+        },
       );
     },
   });
@@ -124,6 +155,7 @@ export async function runOnboarding(opts: RunOptions): Promise<DashboardData> {
     source: process.env.CACHE_ONLY === "1" ? "cached" : "live",
     place: place && { category: place.category, address: place.address, rating: place.rating, reviews: place.reviews },
   });
+  await Promise.race([shot, new Promise((r) => setTimeout(r, 1500))]);
   emit("audit", data.visibility.headline_text);
   emit("done", "Your results are ready", { business_id: business.id });
   return data;
