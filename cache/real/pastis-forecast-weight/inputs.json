@@ -1,0 +1,21 @@
+{
+  "original_pr35_commit": "3aac11c422e80e3cc7ac7bf5a24c2c88ffa814ae",
+  "sha256": {
+    "pastis-organic/fresh-prompts.json": "ed750ba7fcba2950f78d6959b7b3eab0b78d163fa91579770fe65d3e49fb642d",
+    "pastis-organic/real.json": "7b7d3d82ea22ef890c4ae70e92e6d332e7b6eab478617f696d745dfb274a41d6",
+    "pastis-organic/simulated.json": "918ed9dc7a54cc624a43e03a43f1ac96d22ca7f56ae497c8eed7a26e1c83f051",
+    "pastis-replication/prompts.json": "1bb6744680c715ee5d2373db55b5cbeb9b658af97d3dd3612ec37cc88c68a316",
+    "pastis-replication/real.json": "994c31a451347d089af41ea2b462a633f8f78965587cf32493132792df9ffe4e",
+    "pastis-replication/simulated.json": "71b7781a23cb28b76d23e3c32304ae445edafca70adf46a0d18e356bf80d6b53",
+    "pastis-replication/panel-ids.json": "000a5f5bfca6c5a5ec867bbab2a62020ea0fe00a42b8353fdcd8507e2e99ff7f",
+    "pastis-replication/baseline-gate/analyze.py": "e048b8a8de652ab2e1cddef862cd65e827dd9fc1e09c8b56f14b91a0e3ce5d00",
+    "pastis-fresh-validation/prompts.json": "41e68bb9d931ed95591ccf273e8b60ab2c3fb820c9ddc49fbe23fd6023e06a41",
+    "pastis-fresh-validation/observations.json": "33eeded269773e551c8bb10759779a83122903524f109bdd1ab709337fd8a21d"
+  },
+  "discovery_preregistration": {
+    "commit": "968be5b11e71b67588e7861d0d50ffc2d9da0409",
+    "committed_at": "2026-12-12T17:15:36-05:00",
+    "prompts_sha256": "0afc5f8ac7b2e6803b00f0ae62cf6f27a988b99e9e2cf422cb3a36ca3bd6ad41",
+    "protocol_sha256": "2be5abf9c7f3d48614cbaf24e13e56a289160efab3357ed4b3ae098eb4fa53ba"
+  }
+}
