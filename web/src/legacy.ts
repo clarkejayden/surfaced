@@ -1,5 +1,8 @@
 /**
- * Surfaced owner dashboard: start page, checking screen and results.
+ * Surfaced owner dashboard: the start page and the results, still rendered as
+ * HTML strings. React (App.tsx) owns the screens and mounts these into its
+ * own element; the checking screen is React (Checking.tsx, beUI Agent
+ * Activity). These move to React components one at a time.
  *
  * One design language throughout: white, General Sans, 1px hairlines, 10px
  * tiles and pill buttons. Lavender marks the next step; violet marks "you".
@@ -7,17 +10,21 @@
  * greeting, tiles, tables). The start page uses the same parts, a live
  * preview of the real Pastis report, and unDraw illustrations (MIT).
  */
-import "./fonts.css";
-import "./styles.css";
 import type { AnswerView, Count, DashboardData, FixView, Insight } from "../../src/pipeline/dashboard.js";
 import type { ProgressEvent } from "../../src/shared/types.js";
-import { followRun, getReport, getSample, simulateChange, startRun } from "./api.js";
+import { getReport, simulateChange } from "./api.js";
 import { esc, renderMarkdown } from "./md.js";
-import { mountActivity } from "./activity-view.js";
 import { mountPlan } from "./plan-view.js";
 import { countTo, growBars, lift, progressTo, reveal, sheetIn, tactile, wordsIn } from "./motion.js";
 
-const app = document.getElementById("app")!;
+/** Where to go next; App.tsx supplies it. */
+export interface Nav {
+  check(run: { business: string; website?: string; sample?: boolean; mode?: "fast" | "full" }): void;
+  home(error?: string): void;
+}
+
+let app: HTMLElement;
+let nav: Nav;
 const ENGINE: Record<string, string> = { google_ai_mode: "Google AI Mode", chatgpt: "ChatGPT" };
 
 const pct = (c: Count) => (c.rate === null ? "–" : `${Math.round(c.rate * 100)}%`);
@@ -124,7 +131,9 @@ const ASKS = [
   "cheap eats in the Meatpacking District with vegetarian options",
 ];
 
-function renderStart(error?: string) {
+export function renderStart(el: HTMLElement, to: Nav, error?: string) {
+  app = el;
+  nav = to;
   document.body.className = "site";
   app.innerHTML = `
   ${siteBar({ links: true, cta: true })}
@@ -225,12 +234,12 @@ function renderStart(error?: string) {
     let website = (document.getElementById("site") as HTMLInputElement).value.trim();
     if (website && !/^https?:\/\//.test(website)) website = `https://${website}`;
     const full = (document.getElementById("full") as HTMLInputElement).checked;
-    if (business) void runLive(business, website || undefined, false, full ? "full" : "fast");
+    if (business) nav.check({ business, website: website || undefined, mode: full ? "full" : "fast" });
   });
   for (const a of document.querySelectorAll<HTMLAnchorElement>('a[href="?sample"]'))
     a.addEventListener("click", (e) => {
       e.preventDefault();
-      void runLive("Harbor Test Kitchen", undefined, true);
+      nav.check({ business: "Harbor Test Kitchen", sample: true });
     });
 
   // Fill the preview with the real Pastis report; keep the skeleton if it can't load.
@@ -273,39 +282,6 @@ function previewBody(d: DashboardData | null): string {
 }
 
 // ---------------------------------------------------------------------------
-// Checking: a live agent feed (activity-view.ts). The owner watches each AI
-// answer arrive with who it named and which sites it cited, and the findings
-// add up beside it, so the two minutes show results instead of a spinner.
-
-async function runLive(business: string, website?: string, sample = false, mode: "fast" | "full" = "fast") {
-  document.body.className = "site";
-  app.innerHTML = `
-  ${siteBar()}
-  <main class="checking live">
-    <header class="ck-h">
-      <h1>Checking ${esc(business)}</h1>
-      <p class="hero-sub">${
-        mode === "full"
-          ? "Full audit: all 50 guest questions on Google AI Mode and ChatGPT, three times each. About 8 minutes; findings show up as they come in."
-          : "We're asking Google AI Mode what guests near you ask. Findings show up as they come in."
-      }</p>
-    </header>
-    <div class="ck-grid" id="ck"></div>
-  </main>`;
-  wordsIn(document.querySelector(".checking h1"));
-  const feed = mountActivity(document.getElementById("ck")!, business);
-  try {
-    const { run_id } = await startRun(business, { website, sample, mode });
-    const data = await followRun(run_id, feed.onEvent);
-    feed.finish(true);
-    await new Promise((r) => setTimeout(r, 1600));
-    renderDashboard(data);
-  } catch (err) {
-    feed.finish(false);
-    renderStart(err instanceof Error ? err.message : String(err));
-  }
-}
-
 // ---------------------------------------------------------------------------
 // Results. Midday-like clarity, Surfaced identity (lavender next step, violet "you"): a white canvas with a thin icon rail, one search
 // bar, a greeting with the one sentence that matters, a few quick actions, a
@@ -325,7 +301,9 @@ function greeting(): string {
   return h < 12 ? "Good morning" : h < 18 ? "Good afternoon" : "Good evening";
 }
 
-function renderDashboard(d: DashboardData) {
+export function renderDashboard(el: HTMLElement, to: Nav, d: DashboardData) {
+  app = el;
+  nav = to;
   document.body.className = "app";
   const v = d.visibility;
   const me = d.business.name;
@@ -453,7 +431,7 @@ function renderDashboard(d: DashboardData) {
   });
   document.getElementById("again")!.addEventListener("click", () => {
     history.replaceState(null, "", location.pathname);
-    renderStart();
+    nav.home();
   });
   document.querySelectorAll<HTMLElement>("[data-goto-fix]").forEach((b) =>
     b.addEventListener("click", () => {
@@ -771,22 +749,12 @@ function wireFacts() {
 }
 // ---------------------------------------------------------------------------
 
-const params = new URLSearchParams(location.search);
-if (params.get("report")) {
-  getReport(params.get("report")!).then(renderDashboard, (e) => renderStart(e instanceof Error ? e.message : String(e)));
-} else if (params.has("sample")) {
-  getSample().then(renderDashboard, (e) => renderStart(String(e)));
-} else {
-  renderStart();
-  intro();
-}
-
 /**
  * The Surfaced logo reveal (web/public/media/surfaced.mp4), once per session,
  * over the start page. Any click or key skips it. With reduced motion on, the
  * finished wordmark (the video's last frame) shows for a moment and fades.
  */
-function intro() {
+export function intro() {
   if (sessionStorage.getItem("surfaced:intro")) return;
   sessionStorage.setItem("surfaced:intro", "1");
   const still = window.matchMedia("(prefers-reduced-motion: reduce)").matches;

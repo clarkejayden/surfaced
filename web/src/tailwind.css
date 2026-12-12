@@ -1,0 +1,55 @@
+/*
+ * Tailwind v4 for the React parts (beUI and shadcn components), without
+ * Preflight: the existing stylesheet (styles.css) already sets the base, and a
+ * reset would change the start page and dashboard. beUI and shadcn colour
+ * names map onto our palette (styles.css :root), so their components share
+ * one look with the rest of the app.
+ */
+@layer theme, base, components, utilities;
+@import "tailwindcss/theme.css" layer(theme);
+@import "tailwindcss/utilities.css" layer(utilities);
+@source "./";
+
+/* beUI reads these raw variables directly (e.g. its text shimmer). */
+:root {
+  --foreground: var(--ink);
+  --muted-foreground: var(--ink-3);
+}
+
+@theme inline {
+  --font-sans: var(--sans);
+  --font-mono: var(--mono);
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-in-out: cubic-bezier(0.77, 0, 0.175, 1);
+
+  --color-background: #ffffff;
+  --color-foreground: var(--ink);
+  --color-card: #ffffff;
+  --color-card-foreground: var(--ink);
+  --color-popover: #ffffff;
+  --color-popover-foreground: var(--ink);
+  --color-primary: var(--ink);
+  --color-primary-foreground: #ffffff;
+  --color-secondary: var(--bg-2);
+  --color-secondary-foreground: var(--ink);
+  --color-muted: var(--bg-2);
+  --color-muted-foreground: var(--ink-3);
+  --color-accent: var(--lav-soft);
+  --color-accent-foreground: var(--you);
+  --color-you: var(--you);
+  --color-you-soft: var(--you-soft);
+  --color-lav: var(--lav);
+  --color-destructive: var(--red);
+  --color-success: var(--up);
+  --color-border: var(--line);
+  --color-input: var(--line);
+  --color-ring: var(--line);
+}
+
+@theme {
+  --animate-shimmer: shimmer 2.5s linear infinite;
+  @keyframes shimmer {
+    from { background-position: 200% 0; }
+    to { background-position: -200% 0; }
+  }
+}
