@@ -1,6 +1,7 @@
 """Extract and fit the frozen offline forecast. No fresh outcome input."""
 import argparse
 from collections import Counter
+from fractions import Fraction
 import html
 from hashlib import sha256
 import json
@@ -93,7 +94,8 @@ def body_lines(raw_markdown, frozen_markdown, title):
     first_line = True
     fence = None
     html_block = None
-    for raw_line in raw_markdown.splitlines():
+    raw_lines = raw_markdown.splitlines()
+    for index, raw_line in enumerate(raw_lines):
         line = raw_line.strip()
         if not line:
             continue
@@ -109,15 +111,19 @@ def body_lines(raw_markdown, frozen_markdown, title):
         if fence:
             continue
         if html_block:
-            if re.search(rf"</{html_block}\s*>", line, re.I):
+            if re.search(html_block, line, re.I):
                 html_block = None
             continue
+        if line.startswith("<!--") and "-->" not in line:
+            html_block = "-->"
         tag = re.match(r"<(nav|header|footer|script|style|aside|div|table|ul|ol|section)\b", line, re.I)
         if tag and not re.search(rf"</{tag[1]}\s*>", line, re.I) and not line.endswith("/>"):
-            html_block = tag[1]
+            html_block = rf"</{tag[1]}\s*>"
         starts = line.lstrip("*_~").lstrip(' "\'“‘')
         if (was_first or not starts or not starts[0].isalnum() or "|" in line or
-                raw_line.startswith(("    ", "\t")) or re.match(r"\d+[.)]\s", line)):
+                raw_line.startswith(("    ", "\t")) or re.match(r"(?:[*+-]|\d+[.)])\s", line)):
+            continue
+        if index + 1 < len(raw_lines) and re.fullmatch(r"(?:=+|-+)", raw_lines[index + 1].strip()):
             continue
         excerpt_line = re.sub(r"!\[[^\]]*\]\([^)]+\)", "", line)
         excerpt_line = re.sub(r"\[([^\]]+)\]\([^)]+\)", r"\1", excerpt_line).strip()
@@ -133,6 +139,20 @@ def body_lines(raw_markdown, frozen_markdown, title):
 def independent(url, domains):
     host = urlsplit(url).hostname.rstrip(".")
     return all(host != domain and not host.endswith("." + domain) for domain in domains)
+
+
+def publisher_excerpt(markdown):
+    """Replay the collector's newline, formatting and UTF-16 excerpt bounds."""
+    lines = (line.strip() for line in re.split(r"\r?\n", markdown))
+    cleaned = []
+    for line in lines:
+        if not line or re.match(r'!\[|\{\s*"@context"|skip to|accept all|manage cookies|javascript is disabled', line, re.I):
+            continue
+        line = re.sub(r"!\[[^\]]*\]\([^)]+\)", "", line)
+        line = re.sub(r"\[([^\]]+)\]\([^)]+\)", r"\1", line).strip()
+        if 3 <= len(line.encode("utf-16-le")) // 2 < 1700:
+            cleaned.append(line)
+    return "\n".join(dict.fromkeys(cleaned)).encode("utf-16-le")[:5000].decode("utf-16-le", "surrogatepass")
 
 
 def evidence(raw, prompts, inputs, panel):
@@ -154,7 +174,6 @@ def evidence(raw, prompts, inputs, panel):
     assert set(frozen["snapshots"]) == {s for ids in frozen["context"].values() for s in ids}
 
     pages = {}
-    page_receipts = {row["key"]: row for row in seal["pages"]}
     assert [p["key"] for p in seal["pages"]] == [p["key"] for p in ranked["pages"]]
     for meta, request in zip(seal["pages"], ranked["pages"]):
         key = meta["key"]
@@ -165,7 +184,11 @@ def evidence(raw, prompts, inputs, panel):
         if meta["status"] == "ok":
             assert capture["status"] == "ok" and capture["data"]["statusCode"] == 200
             assert isinstance(capture["data"]["body"], str)
-            pages[key] = capture["data"]["body"]
+            markdown = capture["data"]["body"]
+            excerpt = publisher_excerpt(markdown)
+            # Node hashes a dangling high surrogate as the replacement character.
+            assert digest(excerpt.encode("utf-16-le", "surrogatepass").decode("utf-16-le", "replace").encode()) == meta["excerpt_sha256"]
+            pages[key] = (markdown, re.sub(r"[\ud800-\udbff]$", "", excerpt.strip()).rstrip())
         else:
             pages[key] = None
 
@@ -217,9 +240,10 @@ def evidence(raw, prompts, inputs, panel):
             if "page" in retrieval:
                 assert publisher and pages[publisher["key"]] is not None
                 page = retrieval["page"]["markdown"]
-                assert digest(page.encode()) == page_receipts[publisher["key"]]["excerpt_sha256"]
+                markdown, expected_page = pages[publisher["key"]]
+                assert page == expected_page
                 counts["publisher"] += 1
-                body = tuple(body_lines(pages[publisher["key"]], page, result.get("title") or ""))
+                body = tuple(body_lines(markdown, page, result.get("title") or ""))
                 counts["publisher_with_usable_prose"] += int(bool(body))
             if query["status"] == "ok":
                 for venue, (names, domains) in identities.items():
@@ -343,7 +367,7 @@ def train_predict(training_root, holdout_root):
         matrix, _ = train_evidence[p["id"]]
         for venue in panel:
             history = prior[p["intent"]][venue]
-            raw_rate = mean(venue in r for r in raw)
+            raw_rate = Fraction(sum(venue in r for r in raw), len(raw))
             observed = mean(venue in r for r in real)
             train_positives[venue] += int(observed > 0)
             examples.append((offset(float((history + raw_rate) / 2)), [1, *matrix[venue]], observed))
@@ -357,13 +381,14 @@ def train_predict(training_root, holdout_root):
         matrix, coverage = fresh_evidence[pid]
         probabilities = {m: [] for m in METHODS}
         for v in panel:
-            history = float(prior[p["intent"]][v])
-            raw_rate = mean(v in r for r in raw) if raw else None
-            fixed = (history + raw_rate) / 2 if raw else None
+            history = prior[p["intent"]][v]
+            raw_fraction = Fraction(sum(v in r for r in raw), len(raw)) if raw else None
+            raw_rate = float(raw_fraction) if raw else None
+            fixed = float((history + raw_fraction) / 2) if raw else None
             base = offset(fixed if fixed is not None else history)
             candidate = sigmoid(base + sum(b * x for b, x in zip(full["coefficients"], [1, *matrix[v]])))
             no_evidence = sigmoid(base + restricted["coefficients"][0])
-            for method, value in zip(METHODS, (candidate, no_evidence, fixed, raw_rate, history)):
+            for method, value in zip(METHODS, (candidate, no_evidence, fixed, raw_rate, float(history))):
                 assert value is None or (isfinite(value) and 0 <= value <= 1)
                 probabilities[method].append(value)
         predictions.append({
