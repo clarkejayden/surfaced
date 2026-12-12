@@ -100,11 +100,12 @@ same seed and orders, and compare with `scoreVisibility()` on held-out prompts.
 **Usability (FDE/Peri):** every approved fix should be ready to apply today: exact text
 for Google Business Profile, Yelp and the website, plus structured data (JSON-LD) to paste.
 
-**Recommended simulator providers.** Start with Claude Haiku as the candidate for
-`google_ai_mode` and use GPT for `chatgpt` once a comparable real audit exists.
+**Simulator providers.** The 2a branch defaults to Claude Haiku 5.5 for
+`google_ai_mode` and GPT-4.1 mini for `chatgpt`. Use
+`SIMULATOR_GOOGLE_PROVIDER=gemini` to select the earlier Gemini generator.
 The [2a plan](2a-provider-plan.md) supersedes the provider choice in 2b's A8 only.
-The interface, pairing and shared mention-rate scoring still apply. The Claude
-simulation adapter and held-out calibration are pending.
+The simulator uses paired source orders and shared mention-rate scoring. Broad
+held-out calibration is pending.
 
 **Blocked on / waiting for:**
 - **The partner business is not picked yet** (top to-do in the planning doc): a restaurant
@@ -112,7 +113,7 @@ simulation adapter and held-out calibration are pending.
   depends on it.
 - Kian's comparable real audit export for held-out baseline calibration.
 
-## 6. Repo state (commit 9284370 on `main`)
+## 6. Repo state (main baseline and 2a branch update)
 
 | Path | What | Status |
 | --- | --- | --- |
@@ -122,7 +123,7 @@ simulation adapter and held-out calibration are pending.
 | `prompts/build_prompts.py` | Regenerates prompts.json (no deps) | |
 | `src/shared/types.ts` | `AnswerRecord`, `Business`, `Snapshot`, `SnapshotSet`, `SimulateFn`, `ProgressEvent`, `AccuracyLabel` | Change only by team agreement |
 | `src/scoring/score.ts`, `match.ts` | The one scoring script + alias name matching | Tested; change by agreement |
-| `src/simulator/simulate.ts` | `simulate()` stub (2a), `seededShuffle()`, `withEditedSnapshot()` | Helpers tested |
+| `src/simulator/simulate.ts`, `generate.ts` | Paired `simulate()`, editable frozen sets, shared mention scoring and cached model generation | Implemented on the 2a branch |
 | `src/engines/string.ts` | String fetch, search, AI Mode with location. AI Mode response fields (`aiMode.text`, `aiMode.sources[].url`) come from String's skill, unverified | Kian's |
 | `src/engines/chatgpt.ts` | Stub | Kian's |
 | `src/cache/cache.ts` | File cache; `CACHE_ONLY=1` makes misses errors | |

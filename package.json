@@ -11,7 +11,8 @@
     "prompts": "python3 prompts/build_prompts.py"
   },
   "dependencies": {
-    "@netlify/server": "^0.2.1"
+    "@netlify/server": "^0.2.1",
+    "playwright-core": "^1.58.0"
   },
   "devDependencies": {
     "@types/node": "^26.6.12",

@@ -6,7 +6,7 @@ The Ninety Labs
 
 The product is a sandbox for AI visibility and accuracy aimed at local business owners: audit, diagnose, simulate fixes, present them, then monitor. The simulator is the technical core, and live onboarding of a business we've never seen is the target wow moment.
 
-**Code:** [clarkejayden/surfaced](https://github.com/clarkejayden/surfaced) (private GitHub repo). The original plan was exported from the live artifact. The GitHub [2a provider plan](2a-provider-plan.md) carries the current simulator recommendation and acceptance checks.
+**Code:** [clarkejayden/surfaced](https://github.com/clarkejayden/surfaced) (private GitHub repo). The original plan was exported from the live artifact. The [2a provider plan](2a-provider-plan.md) records the simulator defaults and acceptance checks.
 
 ## Decisions so far
 
@@ -29,7 +29,7 @@ The design and scope decisions below date to 2026-12-12. Simulator calibration a
 | FDE and Peri | Partner with a real local business. The submission names the business and the role of the person there. Judged on real-world need, usability (could they adopt it immediately) and end-to-end execution |
 | Simulator context | Freeze cited pages plus the business's site and listings, with located String search for fill. Before and after use identical source selection and order. The generator has no live retrieval |
 | Real audit engines | String for Google AI Mode with location. ChatGPT through String if its endpoint takes a location, otherwise OpenAI web search |
-| Simulator providers | [2a recommendation](2a-provider-plan.md): try one pinned Claude Haiku model for Google AI Mode and one GPT model for ChatGPT when a comparable real audit exists. Use existing server-side credentials for fresh answers and a cache-only demo. No Gemini signup required |
+| Simulator providers | The [2a simulator](2a-provider-plan.md) defaults to Claude Haiku 5.5 for Google AI Mode and GPT-4.1 mini for ChatGPT. Fresh answers use server-side credentials. Cache-only replay works without them. |
 | Language | TypeScript by default; some Python allowed for isolated pieces, exchanging data through the shared JSON answer record |
 | Prompt grid | 50 prompts (5 intents, 5 qualifiers, 2 phrasings), 60/40 tuning and held-out split, 10-prompt fast mode |
 
@@ -116,7 +116,8 @@ The simulator needs Kian's comparable real audit export for held-out calibration
 - [x] Hold back prompts so the winning rewrite is scored on prompts it wasn't picked on.
 - [x] Whether the simulator also tests fixes to outside sources (edited Yelp or Google Business Profile snapshots).
 - [x] The headline score's formula, fixed before any results come in.
-- [ ] Implement the [2a provider plan](2a-provider-plan.md), preflight spend and check held-out agreement against Kian's export. Verify both controls and offline replay.
+- [x] Implement the [2a provider defaults](2a-provider-plan.md) and verify replay on synthetic inputs.
+- [ ] Preflight spend, check broad held-out agreement against Kian's export, and verify both controls and offline replay on partner inputs.
 
 **Practical checks**
 
@@ -144,7 +145,7 @@ Three people across four workstreams, built around live onboarding; Kian works a
 
 ## Simulating a changed page: original questions for Kian
 
-These questions guided the original design discussion. The current recommendation and pending implementation checks are in the [2a provider plan](2a-provider-plan.md).
+These questions guided the original design discussion. The simulator defaults and pending calibration checks are in the [2a provider plan](2a-provider-plan.md).
 
 **What gets changed and where**
 
