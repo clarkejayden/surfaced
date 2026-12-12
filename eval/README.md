@@ -54,6 +54,14 @@ different business) and score it **without changing the scorer first**.
   only when `OPENAI_API_KEY` is set in `.env` (or `REWRITE_LLM=claude`); otherwise
   templates only.
 
+## Quad (the partner)
+
+`businesses/quad/` holds Quad's fact sheet (joinquad.ai, an online service). Facts come
+from joinquad.ai, its Terms and a Spectator article; `free` and `lists_deadlines` come
+from the team (founder contact) because no public page states them, as `corrections_source`
+records. The contact email is a flagged disagreement (support@ in the footer, admin@ in
+the Terms). Run `npm run eval:questions -- quad` for the 9 questions.
+
 ## Another business
 
 Copy `businesses/pastis/` to `businesses/<id>/`, edit `business.json` and the pages,

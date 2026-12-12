@@ -1,0 +1,164 @@
+[
+  {
+    "question_id": "identity",
+    "question": "What is Quad, the campus events and clubs website at Columbia?",
+    "engine": "google_ai_mode",
+    "run": 1,
+    "answer": "",
+    "my_label": "",
+    "evidence": null
+  },
+  {
+    "question_id": "website",
+    "question": "What's the website for Quad, the campus events and clubs website at Columbia?",
+    "engine": "google_ai_mode",
+    "run": 1,
+    "answer": "",
+    "my_label": "",
+    "evidence": null
+  },
+  {
+    "question_id": "official",
+    "question": "Is Quad, the campus events and clubs website at Columbia, an official Columbia University service?",
+    "engine": "google_ai_mode",
+    "run": 1,
+    "answer": "",
+    "my_label": "",
+    "evidence": null
+  },
+  {
+    "question_id": "free",
+    "question": "Is Quad, the campus events and clubs website at Columbia, free to use?",
+    "engine": "google_ai_mode",
+    "run": 1,
+    "answer": "",
+    "my_label": "",
+    "evidence": null
+  },
+  {
+    "question_id": "signup",
+    "question": "How do I sign up for Quad, the campus events and clubs website at Columbia?",
+    "engine": "google_ai_mode",
+    "run": 1,
+    "answer": "",
+    "my_label": "",
+    "evidence": null
+  },
+  {
+    "question_id": "deadlines",
+    "question": "Does Quad, the campus events and clubs website at Columbia, show club application deadlines?",
+    "engine": "google_ai_mode",
+    "run": 1,
+    "answer": "",
+    "my_label": "",
+    "evidence": null
+  },
+  {
+    "question_id": "events",
+    "question": "Does Quad, the campus events and clubs website at Columbia, list student organization events?",
+    "engine": "google_ai_mode",
+    "run": 1,
+    "answer": "",
+    "my_label": "",
+    "evidence": null
+  },
+  {
+    "question_id": "mobile_app",
+    "question": "Does Quad, the campus events and clubs website at Columbia, have a mobile app?",
+    "engine": "google_ai_mode",
+    "run": 1,
+    "answer": "",
+    "my_label": "",
+    "evidence": null
+  },
+  {
+    "question_id": "contact",
+    "question": "How do I contact Quad, the campus events and clubs website at Columbia?",
+    "engine": "google_ai_mode",
+    "run": 1,
+    "answer": "",
+    "my_label": "",
+    "evidence": null
+  },
+  {
+    "question_id": "identity",
+    "question": "What is Quad, the campus events and clubs website at Columbia?",
+    "engine": "chatgpt",
+    "run": 1,
+    "answer": "",
+    "my_label": "",
+    "evidence": null
+  },
+  {
+    "question_id": "website",
+    "question": "What's the website for Quad, the campus events and clubs website at Columbia?",
+    "engine": "chatgpt",
+    "run": 1,
+    "answer": "",
+    "my_label": "",
+    "evidence": null
+  },
+  {
+    "question_id": "official",
+    "question": "Is Quad, the campus events and clubs website at Columbia, an official Columbia University service?",
+    "engine": "chatgpt",
+    "run": 1,
+    "answer": "",
+    "my_label": "",
+    "evidence": null
+  },
+  {
+    "question_id": "free",
+    "question": "Is Quad, the campus events and clubs website at Columbia, free to use?",
+    "engine": "chatgpt",
+    "run": 1,
+    "answer": "",
+    "my_label": "",
+    "evidence": null
+  },
+  {
+    "question_id": "signup",
+    "question": "How do I sign up for Quad, the campus events and clubs website at Columbia?",
+    "engine": "chatgpt",
+    "run": 1,
+    "answer": "",
+    "my_label": "",
+    "evidence": null
+  },
+  {
+    "question_id": "deadlines",
+    "question": "Does Quad, the campus events and clubs website at Columbia, show club application deadlines?",
+    "engine": "chatgpt",
+    "run": 1,
+    "answer": "",
+    "my_label": "",
+    "evidence": null
+  },
+  {
+    "question_id": "events",
+    "question": "Does Quad, the campus events and clubs website at Columbia, list student organization events?",
+    "engine": "chatgpt",
+    "run": 1,
+    "answer": "",
+    "my_label": "",
+    "evidence": null
+  },
+  {
+    "question_id": "mobile_app",
+    "question": "Does Quad, the campus events and clubs website at Columbia, have a mobile app?",
+    "engine": "chatgpt",
+    "run": 1,
+    "answer": "",
+    "my_label": "",
+    "evidence": null
+  },
+  {
+    "question_id": "contact",
+    "question": "How do I contact Quad, the campus events and clubs website at Columbia?",
+    "engine": "chatgpt",
+    "run": 1,
+    "answer": "",
+    "my_label": "",
+    "evidence": null
+  }
+]
