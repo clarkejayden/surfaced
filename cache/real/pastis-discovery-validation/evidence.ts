@@ -162,9 +162,8 @@ async function plan() {
 }
 
 async function freeze() {
-  if (replay) {
-    replayLinks = new Map(Object.entries(await read<Record<string,string|null>>(raw+"/discovery-links.json")));
-  }
+  const links = await read<Record<string,string|null>>(raw+"/discovery-links.json");
+  replayLinks = new Map(Object.entries(links));
   const planPath = raw+"/ranked-evidence.json";
   const {queries, pages} = await read<{queries: Query[]; pages: Array<{key: string; args: {url: string}}>}>(planPath);
   const pageIndex = new Map(await Promise.all(pages.map(async ({key, args}) => {
@@ -222,9 +221,6 @@ async function freeze() {
     console.log("Replayed the exact frozen baseline and candidate evidence");
     return;
   }
-  const links = Object.fromEntries(await Promise.all([...resolution].map(async ([value,destination])=>
-    [sha(value),await destination ?? null] as const)));
-  await seal(raw+"/discovery-links.json",links);
   await seal(raw+"/frozen.json",set);
   await seal(raw+"/candidate.json",candidate);
   await seal(raw+"/discovery-seal.json", {
@@ -317,5 +313,18 @@ async function supplement(baseline: SnapshotSet) {
   return {candidate,additions,broadReceipts};
 }
 
+async function resolveDiscovery() {
+  // Resolve only the signed String link metadata while the captures are fresh.
+  // Publisher web bodies are acquired exclusively by the authenticated fetch tool.
+  for (const [intent,queries] of Object.entries(intents)) {
+    await Promise.all(queries.map((query,i)=>broad(intent,query,i+1)));
+  }
+  const links = Object.fromEntries(await Promise.all([...resolution].map(async ([value,destination])=>
+    [sha(value),await destination ?? null] as const)));
+  await seal(raw+"/discovery-links.json",links);
+  console.log("Resolved",Object.values(links).filter(Boolean).length,"of",Object.keys(links).length,"discovery link destinations");
+}
+
 if (process.argv[2] === "plan") await plan();
+if (process.argv[2] === "resolve-discovery") await resolveDiscovery();
 if (process.argv[2] === "freeze" || replay) await freeze();
