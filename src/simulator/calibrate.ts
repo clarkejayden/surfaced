@@ -24,7 +24,7 @@ function summarize(records: AnswerRecord[]) {
  * Compare a saved real baseline against saved simulations or an independent real
  * repeat. Pool the scored answers on each side across shared prompt/engine cells.
  */
-export function compareBaselines(real: AnswerRecord[], comparison: AnswerRecord[]) {
+export function compareBaselines(real: AnswerRecord[], comparison: AnswerRecord[], targetId?: string) {
   if (real.some((row) => row.source !== "real")) throw new Error("Calibration expects a real baseline");
   const source = comparison[0]?.source ?? null;
   if (comparison.some((row) => row.source !== source)) throw new Error("Calibration comparison mixes real and simulated records");
@@ -35,12 +35,31 @@ export function compareBaselines(real: AnswerRecord[], comparison: AnswerRecord[
   const matchedReal: AnswerRecord[] = [];
   const matchedComparison: AnswerRecord[] = [];
   let matchedCells = 0;
+  const positives = { caught: 0, missed: 0, unscorable_comparison: 0 };
+  const negatives = { false_positive: 0, correct_negative: 0, unscorable_comparison: 0 };
+  let noScorableReal = 0;
+  let comparisonOnly = 0;
   const cells = keys.map((key) => {
     const first = a.get(key) ?? [];
     const second = b.get(key) ?? [];
     const scoredA = first.filter(({ status }) => status === "ok");
     const scoredB = second.filter(({ status }) => status === "ok");
     const matched = scoredA.length > 0 && scoredB.length > 0;
+    if (targetId !== undefined) {
+      if (!first.length) {
+        comparisonOnly++;
+      } else if (!scoredA.length) {
+        noScorableReal++;
+      } else {
+        const realMentioned = scoredA.some((row) => row.businesses_mentioned_in_order.includes(targetId));
+        const comparisonMentioned = scoredB.some((row) => row.businesses_mentioned_in_order.includes(targetId));
+        if (realMentioned) {
+          positives[!scoredB.length ? "unscorable_comparison" : comparisonMentioned ? "caught" : "missed"]++;
+        } else {
+          negatives[!scoredB.length ? "unscorable_comparison" : comparisonMentioned ? "false_positive" : "correct_negative"]++;
+        }
+      }
+    }
     if (matched) {
       matchedCells++;
       matchedReal.push(...scoredA);
@@ -75,7 +94,24 @@ export function compareBaselines(real: AnswerRecord[], comparison: AnswerRecord[
     };
   });
   const { correlation, reason } = pearson(businesses, matchedCells);
-  return { comparison_source: source, coverage, cells, businesses, pearson_r: correlation, reason };
+  const pairedPositives = positives.caught + positives.missed;
+  const allPositives = pairedPositives + positives.unscorable_comparison;
+  const rate = (of: number) => ({ count: positives.caught, of, rate: of ? positives.caught / of : null });
+  return {
+    comparison_source: source, coverage, cells, businesses, pearson_r: correlation, reason,
+    ...(targetId === undefined ? {} : {
+      target_detection: {
+        business_id: targetId,
+        unit: "prompt_engine" as const,
+        real_positive: { total: allPositives, ...positives },
+        real_negative: { total: negatives.false_positive + negatives.correct_negative + negatives.unscorable_comparison, ...negatives },
+        no_scorable_real: noScorableReal,
+        comparison_only: comparisonOnly,
+        recall: rate(pairedPositives),
+        recovery: rate(allPositives),
+      },
+    }),
+  };
 }
 
 function pearson(
@@ -145,7 +181,7 @@ export async function calibrateSimulator(simulate: SimulateFn, inputs: Calibrati
     const audited = new Set(observed.filter((row) => row.status === "ok").map((row) => row.prompt));
     const comparable = prompts.filter((prompt) => audited.has(prompt.id));
     const simulated = comparable.length ? await simulate(comparable, baseline, { engine, orders, seed }) : [];
-    const comparison = compareBaselines(observed, simulated);
+    const comparison = compareBaselines(observed, simulated, targetId);
     const target = comparison.businesses.find((row) => row.business_id === targetId);
     const a = comparison.coverage.real.matched_scored;
     const b = comparison.coverage.comparison.matched_scored;
@@ -160,7 +196,7 @@ export async function calibrateSimulator(simulate: SimulateFn, inputs: Calibrati
         gap_percentage_points: a && b ? 100 * (simulatedCount / b - realCount / a) : null,
       },
       simulated_vs_real: comparison,
-      real_repeat_vs_real: repeat ? compareBaselines(observed, repeat.filter(inScope)) : null,
+      real_repeat_vs_real: repeat ? compareBaselines(observed, repeat.filter(inScope), targetId) : null,
       simulated,
     };
   }));

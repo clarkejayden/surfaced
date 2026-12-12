@@ -365,11 +365,37 @@ sides has a measured zero rate only when matched answers exist. Check
 Use `CACHE_ONLY=1` to replay saved generations.
 
 If both baseline arrays already exist, compare them directly without model calls.
-Pass one engine and the same evaluation split per file for an engine-specific result.
+Pass the same evaluation split in both files. A third file, `[real-repeat.json]`,
+is optional and contains an independent reference repeat. Append
+`--target <business-id>` to include target detection for each comparison.
 
 ```sh
-node --import tsx src/simulator/cli.ts compare cache/raw/audit/real.json cache/raw/audit/simulated-before.json
+node --import tsx src/simulator/cli.ts compare real.json simulated-before.json --target pastis
+node --import tsx src/simulator/cli.ts compare real.json simulated-before.json real-repeat.json --target pastis
 ```
+
+`target_detection` appears under `simulated_vs_real` and under
+`real_repeat_vs_real` when a repeat is supplied. `calibrate` includes it
+automatically per engine using the plan’s `target_business_id`. Saved
+comparisons count each distinct question and engine once, even across repeats.
+A side is positive if any `ok` answer names the target. A scorable reference
+gives a positive or negative label. `no_scorable_real` counts cells with
+reference rows and no `ok` answer. `comparison_only` counts cells without
+reference rows. For planned questions with no rows on either side of
+`calibrate`, see `no_scored_real_prompt_ids`.
+
+On a real-positive question, a scorable comparison that omits the target is a
+miss. An absent, abstaining, errored or unknown-status comparison with no
+`ok` answer is `unscorable_comparison`. For real negatives, a scorable
+comparison yields a false positive or a correct negative, with a separate count
+for unscorable comparisons. Recall divides catches by paired scorable positives.
+Recovery divides catches by all observed reference positives. Both show their
+numerator (`count`) and denominator (`of`), with a null rate when `of` is zero.
+
+In the 30-question Pastis discovery validation, Google named Pastis on two
+questions. Haiku missed one and had only abstentions on the other. The report
+shows recall of 0/1 and recovery of 0/2. Of the 28 reference negatives, 22 were
+correct negatives and six had no scorable comparison. [Public run labels](https://github.com/clarkejayden/surfaced/blob/8101d83/cache/real/pastis-discovery-validation/observations.json)
 
 ## Replays and live reference collection
 

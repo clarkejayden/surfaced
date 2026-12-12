@@ -34,6 +34,41 @@ test("calibration pools scored answers from shared prompt and engine cells", () 
       gap_percentage_points: 100 * (0.5 - 2 / 3) },
   ]);
   assert.equal(report.pearson_r, -1);
+  assert.equal(Object.hasOwn(report, "target_detection"), false);
+  assert.deepEqual(compareBaselines(real, predicted, "target").target_detection?.recall, { count: 1, of: 2, rate: 0.5 });
+});
+
+test("target detection counts sparse mentions once per prompt and engine and keeps unscorable cells visible", () => {
+  const google = "google_ai_mode";
+  const predicted = [
+    sim("miss", []),
+    sim("miss", [], google),
+    row("abstain", ["target"], { source: "simulated", status: "no_answer" }),
+    sim("false-positive", ["target"]),
+    sim("no-scorable-real", ["target"]),
+    sim("comparison-only", ["target"]),
+  ];
+  const real = [
+    row("miss", ["target"]), row("miss", ["target"], { run: 1 }), row("miss", [], { engine: google }),
+    row("abstain", ["target"]),
+    row("false-positive", []),
+    row("missing-comparison", []),
+    row("no-scorable-real", [], { status: "error" }),
+    row("no-scorable-real", ["target"], { run: 1, status: "legacy" as AnswerRecord["status"] }),
+  ];
+  assert.deepEqual(compareBaselines(real, predicted, "target").target_detection, {
+    business_id: "target",
+    unit: "prompt_engine",
+    real_positive: { total: 2, caught: 0, missed: 1, unscorable_comparison: 1 },
+    real_negative: { total: 3, false_positive: 1, correct_negative: 1, unscorable_comparison: 1 },
+    no_scorable_real: 1,
+    comparison_only: 1,
+    recall: { count: 0, of: 1, rate: 0 },
+    recovery: { count: 0, of: 2, rate: 0 },
+  });
+  const unpaired = compareBaselines(real, [], "target").target_detection!;
+  assert.deepEqual(unpaired.recall, { count: 0, of: 0, rate: null });
+  assert.deepEqual(unpaired.recovery, { count: 0, of: 2, rate: 0 });
 });
 
 test("calibration exposes unscored statuses and one-sided mentions in matched cells", () => {
@@ -90,7 +125,10 @@ test("baseline-only calibration scores held-out prompts per engine and skips cal
   assert.equal(chatgpt!.target.real_denominator, 1);
   assert.equal(chatgpt!.target.real_count, 0);
   assert.deepEqual(chatgpt!.no_scored_real_prompt_ids, ["missing"]);
+  assert.equal(chatgpt!.simulated_vs_real.target_detection?.no_scorable_real, 1);
+  assert.deepEqual(chatgpt!.simulated_vs_real.target_detection?.recovery, { count: 0, of: 0, rate: null });
   assert.equal(chatgpt!.real_repeat_vs_real!.businesses.length, 2);
+  assert.equal(chatgpt!.real_repeat_vs_real!.target_detection?.real_negative.false_positive, 1);
   const changed = { id: "edited", context: { p: ["editedPage"] }, snapshots: {
     editedPage: { id: "editedPage", kind: "other" as const, url: "https://example.test/", fetched_at: "", markdown: "", edited_from: "originalPage" },
   } };
