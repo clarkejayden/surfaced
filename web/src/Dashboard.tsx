@@ -14,6 +14,7 @@ import { mountPlan, type PlanVerdict } from "./plan-view.js";
 import { cap, ENGINE, fixIcon, greeting, host, icon, initials, INSIGHT_ICON, signed } from "./shared.js";
 import { type CitationItem, Citations } from "@/components/agents/citations";
 import { ApplyDialog } from "./ApplyDialog";
+import { Monitor } from "./Monitor";
 import { Recheck } from "./Recheck";
 
 /** The app's line icons (shared.ts), as React. */
@@ -36,6 +37,7 @@ export function Dashboard({ d, onHome, onOpen }: { d: DashboardData; onHome: () 
   const [open, setOpen] = useState<AnswerView | null>(null);
   const [plan, setPlan] = useState<PlanVerdict | null>(null);
   const [howOpen, setHowOpen] = useState(false);
+  const [checks, setChecks] = useState(0);
   const [fixId, setFixId] = useState<string | undefined>(d.fixes?.[0]?.id);
 
   const v = d.visibility;
@@ -142,7 +144,9 @@ export function Dashboard({ d, onHome, onOpen }: { d: DashboardData; onHome: () 
 
           <PlanSlot d={d} onPlan={setPlan} />
 
-          <Recheck d={d} onOpen={onOpen} />
+          <Recheck d={d} onOpen={onOpen} onChecked={() => setChecks((n) => n + 1)} />
+
+          <Monitor d={d} refresh={checks} />
 
           {d.source !== "sample" && (
             <header className="block-h stand-h">

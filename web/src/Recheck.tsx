@@ -27,7 +27,7 @@ function doneFixes(businessId: string): string[] {
   return out;
 }
 
-export function Recheck({ d, onOpen }: { d: DashboardData; onOpen: (data: DashboardData) => void }) {
+export function Recheck({ d, onOpen, onChecked }: { d: DashboardData; onOpen: (data: DashboardData) => void; onChecked?: () => void }) {
   const [state, setState] = useState<State>({ kind: "idle" });
   const me = d.business.name;
   const done = doneFixes(d.business.id);
@@ -42,6 +42,7 @@ export function Recheck({ d, onOpen }: { d: DashboardData; onOpen: (data: Dashbo
         if ((a?.kind === "answer" || a?.kind === "missed") && a.of) setState({ kind: "running", done: a.done ?? 0, of: a.of });
       });
       setState({ kind: "done", result: compareChecks(d.answers, data.answers, me), data, at: new Date() });
+      onChecked?.();
     } catch (err) {
       setState({ kind: "error", message: err instanceof Error ? err.message : String(err) });
     }

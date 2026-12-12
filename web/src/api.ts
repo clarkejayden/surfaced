@@ -197,3 +197,21 @@ export async function previewPage(url: string, fixes: Array<{ id: string; title:
   if (!r.ok) return { ok: false, error: ((await r.json().catch(() => ({}))) as { error?: string }).error ?? `HTTP ${r.status}` };
   return { ok: true, html: await r.text() };
 }
+
+/** History and alerts from a business's saved checks (src/pipeline/monitor.ts). */
+export interface MonitorInfo {
+  points: Array<{ key: string; created_at: string; mode: "fast" | "full"; questions: number; named: number; rate: number | null }>;
+  alerts: Array<{ kind: string; good: boolean; text: string; at: string }>;
+  compared: { from: string; to: string } | null;
+  watching: boolean;
+  next_check: string;
+}
+
+export async function getMonitor(businessId: string): Promise<MonitorInfo | null> {
+  const r = await fetch(`/api/monitor/${encodeURIComponent(businessId)}`);
+  return r.ok ? r.json() : null;
+}
+
+export async function setWatching(businessId: string, weekly: boolean): Promise<void> {
+  await fetch(`/api/monitor/${encodeURIComponent(businessId)}/watch`, { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ weekly }) });
+}

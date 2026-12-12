@@ -184,6 +184,7 @@ export async function runOnboarding(opts: RunOptions): Promise<DashboardData> {
   const input = { roster, prompts, records, answers, area };
   const files = auditFiles(input);
   await exportAudit(input, files).catch(() => undefined);
+  const factResults = await factsDone;
   if (opts.onBatch) {
     const created_at = new Date().toISOString();
     await opts
@@ -203,10 +204,13 @@ export async function runOnboarding(opts: RunOptions): Promise<DashboardData> {
           named_target: records.filter((r) => r.businesses_mentioned_in_order.includes(business.id)).length,
         },
         files,
+        // What AI said about the business's own facts, for monitoring's wrong-fact alerts.
+        facts: factResults
+          .filter((r) => !r.skipped)
+          .map((r) => ({ question_id: r.question_id, label: r.label, said: r.extracted, truth: r.expected })),
       })
       .catch((err) => console.error("[audits] couldn't save the batch:", err instanceof Error ? err.message : err));
   }
-  const factResults = await factsDone;
   let data = buildDashboard({
     roster,
     prompts,
