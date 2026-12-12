@@ -1,4 +1,4 @@
-/* Seora. One design language for the site and the app: white, General Sans,
+/* Surfaced. One design language for the site and the app: white, General Sans,
    1px hairlines, 10px tiles, pill buttons. Lavender marks the next step and
    violet marks "you". Illustrations are unDraw (MIT), recoloured. */
 :root {
@@ -39,8 +39,9 @@ button { font: inherit; color: inherit; cursor: pointer; }
 
 /* Brand */
 .brand { display: inline-flex; align-items: center; gap: 9px; font-weight: 600; font-size: 19px; letter-spacing: -0.03em; }
-.mark { width: 22px; height: 22px; border-radius: 50%; background: var(--lav); display: grid; place-items: center; }
-.mark i { width: 8px; height: 8px; border-radius: 50%; background: var(--ink); }
+/* The logo's S tile (from the Surfaced reveal video): violet S on lavender, then "urfaced". */
+.brand { gap: 1px; }
+.mark { width: 22px; height: 22px; border-radius: 4px; background: #d0c2e6; color: #5e2b97; display: inline-grid; place-items: center; font: 700 16px/1 var(--display); letter-spacing: 0; }
 
 /* Buttons used on the results page */
 .dark-btn { border: 0; border-radius: 999px; background: var(--ink); color: #fff; padding: 12px 22px; font-weight: 500; }
@@ -53,8 +54,6 @@ button { font: inherit; color: inherit; cursor: pointer; }
 /* ---------- Site (start + checking): the app's language, opened up ----------
    White, hairlines, 10px tiles, pill buttons. Lavender = next step, violet = you. */
 body.site { --line: #e6e6e6; --line-2: #f0f0f0; --ink-2: #606060; --ink-3: #878787; --soft: #fafafa; background: #fff; color: #121212; }
-body.site .mark { background: #121212; }
-body.site .mark i { background: var(--lav); }
 .pill-btn { border: 0; border-radius: 999px; padding: 10px 18px; font-size: 14px; font-weight: 500; white-space: nowrap; transition: background .15s, transform .15s; }
 .pill-btn.dark { background: #121212; color: #fff; }
 .pill-btn.dark:hover { background: #000; }
@@ -109,7 +108,7 @@ body.site .mark i { background: var(--lav); }
 .w-bar span { margin: 0 auto; font-size: 12px; color: var(--ink-3); transform: translateX(-20px); }
 .w-body { display: grid; grid-template-columns: 52px 1fr; min-height: 340px; }
 .w-rail { border-right: 1px solid var(--line); display: flex; flex-direction: column; align-items: center; gap: 10px; padding: 14px 0; color: var(--ink-3); }
-.w-rail .mark { width: 20px; height: 20px; margin-bottom: 10px; }
+.w-rail .mark { width: 20px; height: 20px; margin-bottom: 10px; font-size: 14px; }
 .w-rail span:not(.mark) { width: 30px; height: 30px; display: grid; place-items: center; border-radius: 8px; }
 .w-rail span.on { background: var(--lav-soft); color: #121212; }
 .w-main { padding: 34px 40px 36px; }
@@ -163,7 +162,7 @@ body.site .mark i { background: var(--lav); }
 .s-cta .pill-btn { padding: 13px 24px; font-size: 15px; }
 .s-foot { max-width: 1160px; margin: 0 auto; padding: 24px 28px 40px; border-top: 1px solid var(--line); display: flex; gap: 24px; align-items: center; font-size: 13px; color: var(--ink-3); }
 .s-foot .brand { font-size: 15px; color: #121212; margin-right: auto; }
-.s-foot .mark { width: 18px; height: 18px; }
+.s-foot .mark { width: 18px; height: 18px; font-size: 13px; }
 .s-foot a { color: var(--ink-2); }
 
 /* ---------- Checking: one picture, one sentence, one bar ---------- */
@@ -203,7 +202,6 @@ body.app {
   --line: #e6e6e6; --line-2: #f0f0f0; --ink-2: #606060; --ink-3: #878787; --soft: #fafafa;
   background: #fff; color: #121212; font-size: 14px;
 }
-body.app .mark { background: #121212; }
 
 .rail { position: fixed; inset: 0 auto 0 0; width: 64px; border-right: 1px solid var(--line); background: #fff; display: flex; flex-direction: column; align-items: center; padding: 16px 0; z-index: 20; }
 .rail-logo { display: grid; place-items: center; width: 36px; height: 36px; margin-bottom: 28px; }
@@ -532,3 +530,9 @@ mark.them { background: none; color: inherit; font-weight: 600; }
 .fd-quote { margin: 0; font-size: 15px; line-height: 1.55; color: var(--ink); border-left: 2px solid var(--lav); padding-left: 12px; }
 .fd-quote b.me { color: var(--you); }
 @media (prefers-reduced-motion: reduce) { .shimmer, .act-dot, .act-item.active .act-mark { animation: none; } .shimmer { color: var(--ink-2); background: none; } }
+
+/* Intro: the Surfaced logo reveal, once per session (main.ts intro()). */
+.intro { position: fixed; inset: 0; z-index: 100; background: #f6f5f1; display: grid; place-items: center; cursor: pointer; transition: opacity .6s ease, visibility .6s; }
+.intro video, .intro img { width: min(100vw, 177.78vh); height: auto; max-height: 100vh; }
+.intro.out { opacity: 0; visibility: hidden; }
+.intro-skip { position: absolute; right: 24px; bottom: 24px; border: 1px solid var(--line); background: #fff; border-radius: 999px; padding: 6px 14px; font: 12px var(--mono); color: var(--ink-2); }

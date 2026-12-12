@@ -1,4 +1,4 @@
-# Seora
+# Surfaced
 
 AI visibility and accuracy sandbox for local businesses. Shows what Google AI Mode
 and ChatGPT say about a business, why competitors get recommended instead, which

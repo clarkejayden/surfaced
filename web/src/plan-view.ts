@@ -34,7 +34,7 @@ export function planVerdict(plan: Plan): PlanVerdict {
 }
 
 const pts = (n: number) => `${n >= 0 ? "+" : "−"}${Math.abs(Math.round(n))}`;
-const doneKey = (plan: Plan, f: Fix) => `seora:done:${plan.business_id}:${f.id}`;
+const doneKey = (plan: Plan, f: Fix) => `surfaced:done:${plan.business_id}:${f.id}`;
 
 function fixCard(plan: Plan, f: Fix, i: number, icon: Icon): string {
   const h = plan.heldout;
