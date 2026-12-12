@@ -13,6 +13,7 @@ import { countTo, growBars, reveal, sheetIn, tactile } from "./motion.js";
 import { mountPlan, type PlanVerdict } from "./plan-view.js";
 import { cap, ENGINE, fixIcon, greeting, host, icon, initials, INSIGHT_ICON, signed } from "./shared.js";
 import { type CitationItem, Citations } from "@/components/agents/citations";
+import { ApplyDialog } from "./ApplyDialog";
 
 /** The app's line icons (shared.ts), as React. */
 function Icon({ name, cls = "ic" }: { name: string; cls?: string }) {
@@ -605,6 +606,7 @@ function Fixes({ d, selected, onSelect }: { d: DashboardData; selected?: string;
   const [busy, setBusy] = useState(false);
   const [result, setResult] = useState<{ text: string; r: OwnResult } | null>(null);
   const [copied, setCopied] = useState(false);
+  const [applying, setApplying] = useState<FixView | null>(null);
   const f = result ? undefined : list.find((x) => x.id === selected);
   const report = new URLSearchParams(location.search).get("report") ?? d.business.id;
 
@@ -689,10 +691,12 @@ function Fixes({ d, selected, onSelect }: { d: DashboardData; selected?: string;
                 setOwn(f.text);
                 void test(f.text);
               }}
+              onApply={() => setApplying(f)}
             />
           ) : null}
         </div>
       </div>
+      {applying && <ApplyDialog d={d} f={applying} onClose={() => setApplying(null)} />}
     </section>
   );
 }
@@ -704,6 +708,7 @@ function FixDetail({
   copied,
   onCopy,
   onTest,
+  onApply,
 }: {
   d: DashboardData;
   f: FixView;
@@ -711,6 +716,7 @@ function FixDetail({
   copied: boolean;
   onCopy: () => void;
   onTest: () => void;
+  onApply: () => void;
 }) {
   const s = d.simulation?.fix_id === f.id ? d.simulation : undefined;
   const after = s ? s.after.count : f.lift_points !== undefined ? Math.max(0, Math.min(base.of, Math.round(base.count + (f.lift_points / 100) * base.of))) : undefined;
@@ -760,11 +766,18 @@ function FixDetail({
           )}
         </button>
       </div>
-      {after === undefined && !f.what_if && (
-        <button className="sm-btn dark" style={{ marginTop: 12 }} onClick={onTest}>
-          Test this in the simulator
-        </button>
-      )}
+      <div className="fd-act">
+        {!f.what_if && (
+          <button className="sm-btn dark" onClick={onApply}>
+            <Icon name="spark" cls="ic xs" /> Apply
+          </button>
+        )}
+        {after === undefined && !f.what_if && (
+          <button className="sm-btn" onClick={onTest}>
+            Test this in the simulator
+          </button>
+        )}
+      </div>
     </>
   );
 }

@@ -10,6 +10,10 @@
  *   GET  /api/runs/:id/events (no WS)    -> ProgressEvent[] so far (polling fallback)
  *   GET  /api/audits                     -> saved live audit batches (summaries), for `npm run sync-audits`
  *   GET  /api/audits/:business/:stamp    -> one batch with its four export files
+ *   POST /api/apply/:business { fix_id, title, text, confirmed } -> publish a fix to a site we host (403 otherwise)
+ *   GET  /api/apply/:business            -> { can_publish, applied[], page }
+ *   DELETE /api/apply/:business[/:fix]   -> undo
+ *   GET  /demo/:business                 -> the demo restaurant homepage, with applied fixes
  *   POST /api/simulate { report, text }  -> predicted before/after for an owner's change (2a simulator)
  *
  * Without engine keys, a run replays the sample dashboard with a paced feed,
@@ -173,6 +177,30 @@ export default async (req: Request) => {
     const { getBatch } = await import("../../src/pipeline/audit-store.js");
     const batch = await getBatch(auditKey[1]!).catch(() => undefined);
     return batch ? json(batch) : json({ error: "not found" }, 404);
+  }
+
+  const apply = url.pathname.match(/^\/api\/apply\/([a-z0-9_-]+)(?:\/([a-z0-9_-]+))?$/);
+  if (apply) {
+    const m = await import("../../src/apply/apply.js");
+    const [, business, fix] = apply as unknown as [string, string, string | undefined];
+    if (req.method === "GET") return json({ can_publish: m.canPublish(business), applied: await m.listApplied(business), page: `/demo/${business}` });
+    if (req.method === "DELETE") return json({ applied: await m.undoApply(business, fix) });
+    if (req.method === "POST") {
+      try {
+        const fixReq = m.checkApply(business, (await req.json().catch(() => ({}))) as Record<string, never>);
+        return json({ applied: await m.applyFix(business, fixReq), page: `/demo/${business}` }, 201);
+      } catch (err) {
+        if (err instanceof m.ApplyError) return json({ error: err.message }, err.status);
+        throw err;
+      }
+    }
+  }
+
+  const demo = url.pathname.match(/^\/demo\/([a-z0-9_-]+)\/?$/);
+  if (demo && req.method === "GET") {
+    const m = await import("../../src/apply/apply.js");
+    const html = m.renderDemoSite(demo[1]!, await m.listApplied(demo[1]!));
+    return html ? new Response(html, { headers: { "content-type": "text/html; charset=utf-8", "cache-control": "no-store" } }) : json({ error: "not found" }, 404);
   }
 
   if (url.pathname === "/api/simulate" && req.method === "POST") {

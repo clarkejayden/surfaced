@@ -27,7 +27,7 @@ createServer(async (req, res) => {
     res.writeHead(426).end(); // no WebSockets locally; the dashboard falls back to polling
     return;
   }
-  if (url.pathname.startsWith("/api/")) {
+  if (url.pathname.startsWith("/api/") || url.pathname.startsWith("/demo/")) {
     const chunks: Buffer[] = [];
     for await (const c of req) chunks.push(c as Buffer);
     const r = await handler(

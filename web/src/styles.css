@@ -502,3 +502,13 @@ mark.them { background: none; color: inherit; font-weight: 600; }
 .s-full { display: flex; align-items: center; gap: 8px; margin-top: 10px; font-size: 13px; color: var(--ink-2); cursor: pointer; }
 .s-full input { accent-color: var(--you); width: 15px; height: 15px; margin: 0; }
 .s-full b { color: var(--ink); font-weight: 600; }
+
+/* Apply a fix (ApplyDialog.tsx). */
+.fd-act { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 14px; }
+.ap-confirm { display: flex; gap: 10px; align-items: flex-start; margin: 16px 0 4px; font-size: 14px; cursor: pointer; }
+.ap-confirm input { accent-color: var(--you); width: 16px; height: 16px; margin-top: 2px; }
+.ap-places { list-style: none; padding: 0; margin: 8px 0 14px; display: grid; border-top: 1px solid var(--line); }
+.ap-places li { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 12px 2px; border-bottom: 1px solid var(--line); }
+.ap-places small { display: block; color: var(--ink-3); font-size: 12px; margin-top: 2px; }
+.ap-live { display: inline-flex; align-items: center; gap: 10px; font-size: 13px; white-space: nowrap; }
+.sm-btn:disabled { opacity: .45; cursor: not-allowed; }
