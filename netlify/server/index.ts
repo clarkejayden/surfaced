@@ -60,7 +60,7 @@ async function replaySample(runId: string): Promise<DashboardData> {
   await say("scrape", `Found ${data.business.name} at ${data.business.address}, rated ${data.business.rating}`);
   await say("scrape", `${data.ladder.length - 1} places nearby compete for the same customers`);
   await say("scrape", "Read your website (1,240 words)");
-  await say("audit", `Asking Google AI Mode and ChatGPT ${data.visibility.rows.total} questions customers ask…`, 500);
+  await say("audit", `Asking Google AI Mode and ChatGPT ${data.visibility.rows.total} questions customers ask…`, 500, { total: Math.min(8, data.answers.length) });
   for (const a of data.answers.slice(0, 8)) {
     const others = a.named.filter((n) => n !== data.business.name).length;
     await say("audit", `${a.engine === "chatgpt" ? "ChatGPT" : "Google AI Mode"}: “${a.prompt}” → ${a.named_target ? "named you" : `named ${others} other places, not you`}`, 450, {

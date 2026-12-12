@@ -4,6 +4,7 @@
  * progress for the live check screen. Fast mode: 10 prompts, AI Mode only,
  * one run each, so it finishes in about a minute of engine time.
  */
+import { exportAudit } from "./export.js";
 import grid from "../../prompts/prompts.json" with { type: "json" };
 import { engineAvailable, type AreaSpec } from "../engines/index.js";
 import { byFastMode, loadPrompts } from "../shared/prompts.js";
@@ -85,7 +86,7 @@ export async function runOnboarding(opts: RunOptions): Promise<DashboardData> {
 
   const roster = new Roster(business, competitors);
   const total = prompts.length * engines.length * runs;
-  emit("audit", `Asking ${engines.map((e) => ENGINE_LABELS[e]).join(" and ")} ${total} questions customers ask…`);
+  emit("audit", `Asking ${engines.map((e) => ENGINE_LABELS[e]).join(" and ")} ${total} questions customers ask…`, { total });
   const answers = await collectAnswers({
     prompts,
     engines,
@@ -110,6 +111,7 @@ export async function runOnboarding(opts: RunOptions): Promise<DashboardData> {
   });
 
   const records = parseAnswers(answers, roster);
+  await exportAudit({ roster, prompts, records, answers, area }).catch(() => undefined);
   const data = buildDashboard({
     roster,
     prompts,
