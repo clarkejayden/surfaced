@@ -1,9 +1,11 @@
 """Offline paired scorer for the preregistered discovery experiment."""
 from collections import Counter
+from datetime import datetime, timezone
 from fractions import Fraction
 from hashlib import sha256
 import importlib.util
 import json
+import sys
 from pathlib import Path
 from random import Random
 from statistics import mean
@@ -230,5 +232,40 @@ def score():
     return analyze_packet(prompts, observations, sources, manifest)
 
 
+def freeze_forecast():
+    raw = Path("cache/raw/pastis-discovery-validation")
+    prompts = load(HERE / "prompts.json", "0afc5f8ac7b2e6803b00f0ae62cf6f27a988b99e9e2cf422cb3a36ca3bd6ad41")
+    for path, digest in HISTORY_MANIFESTS.items():
+        load(HERE.parent / path, digest)
+    prior = prior_study.history_rates(REGIONS["panel"], prompts)
+    prediction_seal = raw / "predictions-seal.json"
+    assert prediction_seal.is_file()
+    labels = load(raw/"model-labels.json")
+    assert [(r["prompt"],r["run"]) for r in labels] == [(p["id"], i) for p in prompts for i in range(3)]
+    forecasts = []
+    for i,prompt in enumerate(prompts):
+        model = {}
+        for arm in ARMS[1:]:
+            rows = [r[arm]["mentions"] for r in labels[3*i:3*i+3] if r[arm]["status"] == "ok"]
+            model[arm] = {venue: {
+                "raw": str(rate := run_rate(rows,venue)),
+                "calibrated": str((rate+prior[prompt["intent"]][venue])/2),
+            } for venue in REGIONS["panel"]} if rows else None
+        forecasts.append({"prompt":prompt["id"],"model":model})
+    with (raw/"calibrated-predictions.json").open("x") as out:
+        json.dump(forecasts,out,indent=2)
+        out.write("\n")
+    sealed = {"sealed_at":datetime.now(timezone.utc).isoformat(), "artifacts":{
+        name:sha256((raw/name).read_bytes()).hexdigest()
+        for name in ("predictions-seal.json","model-labels.json","calibrated-predictions.json")}}
+    with (raw/"forecast-seal.json").open("x") as out:
+        json.dump(sealed,out,indent=2)
+        out.write("\n")
+    print("Sealed both arms' raw and calibrated forecasts for 30 planned questions")
+
+
 if __name__ == "__main__":
-    print(json.dumps(score(), default=float, indent=2, allow_nan=False))
+    if sys.argv[1:] == ["freeze-forecast"]:
+        freeze_forecast()
+    else:
+        print(json.dumps(score(), default=float, indent=2, allow_nan=False))

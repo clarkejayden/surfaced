@@ -126,9 +126,10 @@ async def main(stage):
     prompts = load(PACKET / "prompts.json")
     intents = load(PACKET / "intent-queries.json")
     if stage == "reference":
-        sealed = load(RAW / "predictions-seal.json")
-        for name, digest in sealed["artifacts"].items():
-            assert sha256((RAW / name).read_bytes()).hexdigest() == digest
+        for seal_name in ("predictions-seal.json", "forecast-seal.json"):
+            sealed = load(RAW / seal_name)
+            for name, digest in sealed["artifacts"].items():
+                assert sha256((RAW / name).read_bytes()).hexdigest() == digest
     specs = {
         "ordinary": [(p["id"], {**WHERE, "query": p["text"]}) for p in prompts]
             + [(f"{intent}.{i}", {**WHERE, "query": query})

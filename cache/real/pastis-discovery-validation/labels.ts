@@ -3,7 +3,7 @@ import { readdir, rename, readFile, writeFile } from "node:fs/promises";
 import { stripHighlights } from "../../../src/engines/string.js";
 import { findMentions } from "../../../src/scoring/match.js";
 import type { AnswerRecord, Business } from "../../../src/shared/types.js";
-import { type Capture, json, optional, packet, prompts, raw, read, sha, where } from "./evidence.js";
+import { type Capture, json, optional, packet, prompts, raw, read, seal, sha, where } from "./evidence.js";
 
 type Status = "ok" | "no_answer" | "error" | "missing";
 type Block = {type:string; text?:string; items?:string[]|null; header?:string[]|null; rows?:Array<string[]|null>|null};
@@ -105,7 +105,8 @@ async function verifyString<T>(kind:string,key:string,expectedArgs?:Record<strin
       transportIds.add(identity);
     }
     assert.deepEqual(receipt.args,capture.args);
-    if (kind === "reference") assert(Date.parse(receipt.started_at)>=Date.parse(prediction.sealed_at));
+    if (kind === "reference") assert(Date.parse(receipt.started_at)>=Date.parse(prediction.sealed_at)
+      && Date.parse(receipt.started_at)>=Date.parse(forecastReceipt.sealed_at));
     if (attempt === capture.attempt) {
       assert.equal(receiptHash,capture.receipt_sha256);
       assert.equal(receipt.captured_at,capture.captured_at);
@@ -173,6 +174,41 @@ async function verifyClaude(arm:string,prompt:string,run:number) {
     reused_from:receipt.reused_from??null,attempts};
 }
 
+async function modelSlot(arm:typeof arms[number],p:typeof prompts[number],i:number,run:number) {
+  const row = rowsByArm[arm][3*i+run]!;
+  assert.equal(row.prompt,p.id);
+  assert.equal(row.run,run);
+  const transport = await verifyClaude(arm,p.id,run);
+  const answer = transport?.disposition==="provider_stopped" ?
+    {...haikuResult(undefined,true),reason:"provider_stopped"} :
+    haikuResult(row,sets[arm].context[p.id]!.length>0);
+  return { label:labels(answer.status,answer.text), details:{status:answer.status,reason:answer.reason,
+    text_sha256:answer.text?sha(answer.text):null,created_at:row.created_at,transport} };
+}
+
+if (process.argv[2] === "freeze-model-labels") {
+  const output = [];
+  for (const [i,p] of prompts.entries()) {
+    for (const run of [0,1,2]) {
+      const baseline = (await modelSlot("baseline",p,i,run)).label;
+      const candidate = (await modelSlot("candidate",p,i,run)).label;
+      output.push({prompt:p.id,run,baseline,candidate});
+    }
+  }
+  assert.equal(generation.requests,requestCount);
+  assert.equal(generation.retries,retries);
+  await seal(raw+"/model-labels.json",output);
+  console.log("Sealed 90 pairs of blind prediction labels before reference collection");
+  process.exit(0);
+}
+const frozenModelLabels = await read<Array<{
+  prompt:string;run:number;baseline:ReturnType<typeof labels>;candidate:ReturnType<typeof labels>;
+}>>(raw+"/model-labels.json");
+const forecastReceipt = await read<{sealed_at:string; artifacts:Record<string,string>}>(raw+"/forecast-seal.json");
+for (const [name,digest] of Object.entries(forecastReceipt.artifacts)) {
+  assert.equal(await hashes(raw+"/"+name),digest);
+}
+
 const observations = [];
 const slots = [];
 const sources = [];
@@ -209,15 +245,13 @@ for (const [i,p] of prompts.entries()) {
     const modelLabels = {} as Record<typeof arms[number],ReturnType<typeof labels>>;
     const modelSlots = [];
     for (const arm of arms) {
-      const row = rowsByArm[arm][3*i+run]!;
-      assert.equal(row.prompt,p.id);
-      assert.equal(row.run,run);
-      const transport = await verifyClaude(arm,p.id,run);
-      const answer = transport?.disposition==="provider_stopped" ?
-        {...haikuResult(undefined,true),reason:"provider_stopped"} : haikuResult(row,source[arm].count>0);
-      modelLabels[arm] = labels(answer.status,answer.text);
-      modelSlots.push([arm,{status:answer.status,reason:answer.reason,
-        text_sha256:answer.text?sha(answer.text):null,created_at:row.created_at, transport}] as const);
+      const expected = frozenModelLabels[3*i+run]!;
+      assert.equal(expected.prompt,p.id);
+      assert.equal(expected.run,run);
+      const model = await modelSlot(arm,p,i,run);
+      assert.deepEqual(expected[arm], model.label);
+      modelLabels[arm] = model.label;
+      modelSlots.push([arm,model.details] as const);
     }
     observations.push({prompt:p.id,run,google:googleLabel,...modelLabels});
     slots.push({prompt:p.id,run,google:{status:google.status,reason:google.reason,
@@ -255,6 +289,7 @@ const result = {
   precollection_commit:"968be5b11e71b67588e7861d0d50ffc2d9da0409",
   registry_sha256:await hashes(raw+"/businesses.json"),registry_count:businesses.length,
   generation, predictions_seal:prediction, predictions_seal_sha256:await hashes(raw+"/predictions-seal.json"),
+  forecast_seal:forecastReceipt, forecast_seal_sha256:await hashes(raw+"/forecast-seal.json"),
   settings:where, ordinary, pages:pageReceipts,
   evidence:await read(raw+"/evidence-seal.json"), discovery:await read(raw+"/discovery-seal.json"),
   observations_sha256:sha(json(observations)), sources_sha256:sha(json(sources)), slots,
