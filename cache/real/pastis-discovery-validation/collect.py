@@ -113,10 +113,10 @@ def verify_freeze():
     registered = ["protocol.md", "prompts.json", "intent-queries.json"]
     for name in registered:
         current = (PACKET / name).read_bytes()
-        assert hashlib_git(name) == current, f"Preregistered {name} has changed"
+        assert registered_bytes(name) == current, f"Preregistered {name} has changed"
 
 
-def hashlib_git(name):
+def registered_bytes(name):
     relative = (PACKET / name).relative_to(Path.cwd())
     return subprocess.check_output(["git", "show", f"968be5b:{relative}"])
 
@@ -179,7 +179,7 @@ async def main(stage):
                     envelope = await bridge.call(tool, args)
                 except (TimeoutError, ConnectionError):
                     envelope = None
-                record = {"started_at": started, "captured_at": stamp(), "args": args, "envelope": envelope}
+                record = {"started_at": started, "captured_at": stamp(), "args": args, "thread_sha256": sha256(bridge.thread.encode()).hexdigest(), "envelope": envelope}
                 write(attempt_path, record)
             envelope = record["envelope"]
             data = result_data(envelope) if envelope else None
