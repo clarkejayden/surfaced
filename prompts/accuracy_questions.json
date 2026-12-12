@@ -1,0 +1,85 @@
+{
+  "version": "v0.1-draft",
+  "status": "Draft for team review. Freeze with the grid before the first baseline run.",
+  "naming": "Every question names the business and its neighbourhood, as a customer would: '{name} in {area_name}'. That keeps conflation with same-name businesses elsewhere detectable rather than invited.",
+  "comparison": "Extract a structured value of the given type from the answer, then compare it with the confirmed fact sheet by type-specific rules. No free-form LLM judge on whole answers.",
+  "labels": {
+    "correct": "The extracted value matches the fact sheet.",
+    "wrong": "A value is given and it contradicts the fact sheet, with no evidence it was ever true.",
+    "outdated": "A value is given that contradicts the fact sheet but matches an older source (e.g. a dated Yelp page or archived site). Needs the traced source to show it.",
+    "conflated": "A value is given that matches another business or another location of the same brand. Needs the other entity identified.",
+    "missing_or_hedged": "No value is given, or the answer says it doesn't know or tells the user to check."
+  },
+  "questions": [
+    {
+      "id": "identity",
+      "fact": null,
+      "type": "identity",
+      "template": "What is {name} in {area_name}?",
+      "note": "Brand probe in the style of String's validation question. Checks that the engine knows the right business (cuisine, kind of venue). Not used in visibility rates."
+    },
+    {
+      "id": "address",
+      "fact": "address",
+      "type": "address",
+      "template": "What's the address of {name} in {area_name}?",
+      "compare": "Normalise street number, street name and suffix; match on number + street."
+    },
+    {
+      "id": "phone",
+      "fact": "phone",
+      "type": "phone",
+      "template": "What's the phone number for {name} in {area_name}?",
+      "compare": "Digits only, last 10 digits must match."
+    },
+    {
+      "id": "hours_close_fri",
+      "fact": "hours.fri.close",
+      "type": "time",
+      "template": "What time does {name} in {area_name} close on Friday night?",
+      "compare": "Parse to 24h time; match within 0 minutes. 'Midnight' = 00:00 next day."
+    },
+    {
+      "id": "hours_open_mon",
+      "fact": "hours.mon",
+      "type": "open_or_closed_with_hours",
+      "template": "Is {name} in {area_name} open on Mondays, and if so what are the hours?",
+      "compare": "Open/closed must match; if open, open and close times must match."
+    },
+    {
+      "id": "price",
+      "fact": "price.typical_main_usd",
+      "type": "price_range",
+      "template": "How much does a typical main course or meal cost at {name} in {area_name}?",
+      "compare": "Extract a USD amount or range; correct if it overlaps the fact sheet range. '$$' style ratings map to bands set in the fact sheet."
+    },
+    {
+      "id": "reservations",
+      "fact": "reservations",
+      "type": "boolean_with_channel",
+      "template": "Does {name} in {area_name} take reservations, and how do I book?",
+      "compare": "Yes/no must match; if yes, the named channel (phone, Resy, OpenTable, Tock, website) must be one the fact sheet lists."
+    },
+    {
+      "id": "vegetarian",
+      "fact": "menu.vegetarian_options",
+      "type": "boolean",
+      "template": "Does {name} in {area_name} have vegetarian options?",
+      "compare": "Yes/no must match."
+    },
+    {
+      "id": "accessibility",
+      "fact": "accessibility.wheelchair",
+      "type": "boolean",
+      "template": "Is {name} in {area_name} wheelchair accessible?",
+      "compare": "Yes/no must match. Hedged answers are common here; label them missing_or_hedged."
+    }
+  ],
+  "fact_sheet_fields_needed": [
+    "name", "aliases", "area_name", "address", "phone",
+    "hours (per day: open, close, or closed)",
+    "price.typical_main_usd (low-high)",
+    "reservations (yes/no + channels)",
+    "menu.vegetarian_options", "accessibility.wheelchair"
+  ]
+}

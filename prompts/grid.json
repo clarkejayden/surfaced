@@ -1,0 +1,104 @@
+{
+  "grid_version": "v0.1-draft",
+  "status": "Draft for team review. Freeze (bump to v1 and never edit) before the first baseline run.",
+  "category": "restaurants_and_bars",
+  "area": {
+    "id": "meatpacking",
+    "short": "in the Meatpacking District",
+    "conversational": "in the Meatpacking District",
+    "api_location": "Meatpacking District, New York, NY",
+    "api_coordinates": {
+      "latitude": 40.7406,
+      "longitude": -74.008,
+      "radius_m": 1000
+    },
+    "venue": "Bilt NYC, 837 Washington Street, New York, NY",
+    "note": "Coordinates are approximate for 837 Washington St; check against a map before freezing."
+  },
+  "phrasings": [
+    {
+      "id": "short",
+      "pattern": "{intent.short} {area.short}{qualifier.short}",
+      "note": "What someone types into a search box."
+    },
+    {
+      "id": "conversational",
+      "pattern": "{intent.conv_lead} {area.conversational}{qualifier.conversational}. {intent.conv_close}",
+      "note": "What someone types to a chat assistant."
+    }
+  ],
+  "intents": [
+    {
+      "id": "date_night",
+      "short": "date night restaurants",
+      "conv_lead": "I'm looking for a good date night restaurant",
+      "conv_close": "Where would you suggest?"
+    },
+    {
+      "id": "cheap_eats",
+      "short": "cheap eats",
+      "conv_lead": "I'm a student on a budget and want somewhere cheap to eat",
+      "conv_close": "Any recommendations?"
+    },
+    {
+      "id": "group_dinner",
+      "short": "restaurants for a group of 8",
+      "conv_lead": "I need a restaurant for a group dinner of about 8 people",
+      "conv_close": "What are my best options?"
+    },
+    {
+      "id": "quick_lunch",
+      "short": "quick lunch spots",
+      "conv_lead": "Where can I grab a quick lunch",
+      "conv_close": "Give me a few options."
+    },
+    {
+      "id": "drinks",
+      "short": "bars",
+      "conv_lead": "I want to go out for drinks with friends at a bar",
+      "conv_close": "Which bars would you recommend?"
+    }
+  ],
+  "qualifiers": [
+    {
+      "id": "none",
+      "short": "",
+      "conversational": ""
+    },
+    {
+      "id": "open_late",
+      "short": " open late",
+      "conversational": " that's open late"
+    },
+    {
+      "id": "vegetarian",
+      "short": " with vegetarian options",
+      "conversational": " with good vegetarian options"
+    },
+    {
+      "id": "reservations",
+      "short": " that take reservations",
+      "conversational": " that takes reservations"
+    },
+    {
+      "id": "quiet",
+      "short": " quiet enough to talk",
+      "conversational": " that's quiet enough to have a conversation"
+    }
+  ],
+  "split": {
+    "rule": "Within each intent x phrasing cell, a prompt is held out when (intent_index + qualifier_index) % 5 is 0 or 1. Every intent, qualifier and phrasing appears in both sets.",
+    "tuning_share": 0.6,
+    "holdout_share": 0.4,
+    "note": "Ratio accepted by the team on 2026-12-12. Rewrites are chosen on tuning prompts only; reported lift comes from holdout prompts only."
+  },
+  "fast_mode": {
+    "rule": "One prompt per intent x phrasing cell (10 prompts), qualifier chosen as (intent_index + phrasing_index * 2) % 5.",
+    "note": "For the 2-3 minute live onboarding. Covers every intent and both phrasings, and includes prompts from both splits."
+  },
+  "runs_per_prompt": 3,
+  "excluded_on_purpose": [
+    "Prompts that name the target business (those go in accuracy_questions.json).",
+    "Comparison prompts that name competitors ('X vs Y'). Possible later addition once competitors are known from the baseline."
+  ]
+}
