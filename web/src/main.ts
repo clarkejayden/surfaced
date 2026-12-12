@@ -1,5 +1,5 @@
 /**
- * Seora owner dashboard: start page, checking screen and results.
+ * Surfaced owner dashboard: start page, checking screen and results.
  *
  * One design language throughout: white, General Sans, 1px hairlines, 10px
  * tiles and pill buttons. Lavender marks the next step; violet marks "you".
@@ -93,7 +93,8 @@ const INSIGHT_ICON: Record<Insight["kind"], string> = {
   engine_gap: "swap",
 };
 
-const brand = () => `<div class="brand"><span class="mark"><i></i></span>Seora</div>`;
+/** The Surfaced wordmark: the S sits in its lavender tile (logo: web/public/media/surfaced.jpg). */
+const brand = () => `<div class="brand"><span class="mark">S</span>urfaced</div>`;
 
 // ---------------------------------------------------------------------------
 // Start. Same language as the app: white, General Sans, hairlines, 10px tiles,
@@ -132,7 +133,7 @@ function renderStart(error?: string) {
       <div class="s-hero-t">
         <a class="s-tag" href="?report=pastis"><span>New</span>Real report: Pastis, 150 Google AI answers ${icon("arrow", "ic xs")}</a>
         <h1>Be the place<br/>AI recommends.</h1>
-        <p class="s-lead">Guests now ask Google and ChatGPT where to eat. Seora shows what they hear about you, who gets picked instead, and what to change.</p>
+        <p class="s-lead">Guests now ask Google and ChatGPT where to eat. Surfaced shows what they hear about you, who gets picked instead, and what to change.</p>
         <form id="start-form" class="s-form" autocomplete="off">
           <label><span>Restaurant or bar</span><input id="biz" name="business" placeholder="e.g. Pastis" required /></label>
           <label><span>Website, optional</span><input id="site" name="website" placeholder="yourplace.com" /></label>
@@ -154,7 +155,7 @@ function renderStart(error?: string) {
         <h2>One page. What AI says, who it picks, what to fix.</h2>
       </div>
       <a class="window" href="?report=pastis" aria-label="Open the real Pastis report">
-        <div class="w-bar"><i></i><i></i><i></i><span>seora · Pastis</span></div>
+        <div class="w-bar"><i></i><i></i><i></i><span>surfaced · Pastis</span></div>
         <div class="w-body" id="w-body">${previewBody(null)}</div>
       </a>
       <p class="s-cap">Real data: 50 guest questions asked 3 times on Google AI Mode. <a href="?report=pastis">Open the full report</a></p>
@@ -255,7 +256,7 @@ function previewBody(d: DashboardData | null): string {
   const top = d.ladder.find((l) => !l.is_target);
   const pos = d.ladder.findIndex((l) => l.is_target) + 1;
   return `
-    <div class="w-rail"><span class="mark"><i></i></span>${["pie", "chat", "rank", "check", "spark"].map((i, n) => `<span class="${n ? "" : "on"}">${icon(i, "ic xs")}</span>`).join("")}</div>
+    <div class="w-rail"><span class="mark">S</span>${["pie", "chat", "rank", "check", "spark"].map((i, n) => `<span class="${n ? "" : "on"}">${icon(i, "ic xs")}</span>`).join("")}</div>
     <div class="w-main">
       <p class="w-hello">AI recommended <b>${esc(me)}</b> in ${v.count} of ${v.of} searches.${top ? ` ${esc(top.name)} was recommended in ${top.count}.` : ""}</p>
       <div class="w-tiles">
@@ -300,7 +301,7 @@ async function runLive(business: string, website?: string, sample = false) {
 }
 
 // ---------------------------------------------------------------------------
-// Results. Midday-like clarity, Seora identity (lavender next step, violet "you"): a white canvas with a thin icon rail, one search
+// Results. Midday-like clarity, Surfaced identity (lavender next step, violet "you"): a white canvas with a thin icon rail, one search
 // bar, a greeting with the one sentence that matters, a few quick actions, a
 // grid of calm square tiles, then plain tables with hairline rows. Detail
 // opens in a sheet from the right. One accent colour, used only for "you".
@@ -335,7 +336,7 @@ function renderDashboard(d: DashboardData) {
 
   app.innerHTML = `
   <aside class="rail">
-    <a class="rail-logo" href="#top" title="Seora"><span class="mark"><i></i></span></a>
+    <a class="rail-logo" href="#top" title="Surfaced"><span class="mark">S</span></a>
     <nav>${RAIL.map(([id, ic, label]) => `<a href="#${id}" data-rail="${id}" title="${label}" aria-label="${label}">${icon(ic, "ic sm")}</a>`).join("")}</nav>
     <button class="rail-new" id="again" title="New check" aria-label="New check">${icon("arrow", "ic sm")}</button>
   </aside>
@@ -769,4 +770,40 @@ if (params.get("report")) {
   getSample().then(renderDashboard, (e) => renderStart(String(e)));
 } else {
   renderStart();
+  intro();
+}
+
+/**
+ * The Surfaced logo reveal (web/public/media/surfaced.mp4), once per session,
+ * over the start page. Any click or key skips it. With reduced motion on, the
+ * finished wordmark (the video's last frame) shows for a moment and fades.
+ */
+function intro() {
+  if (sessionStorage.getItem("surfaced:intro")) return;
+  sessionStorage.setItem("surfaced:intro", "1");
+  const still = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const el = document.createElement("div");
+  el.className = "intro";
+  el.innerHTML = still
+    ? `<img src="/media/surfaced.jpg" alt="Surfaced">`
+    : `<video src="/media/surfaced.mp4" poster="/media/surfaced.jpg" autoplay muted playsinline aria-label="Surfaced"></video><button type="button" class="intro-skip">Skip</button>`;
+  document.body.append(el);
+  const done = () => {
+    if (el.classList.contains("out")) return;
+    el.classList.add("out");
+    el.addEventListener("transitionend", () => el.remove(), { once: true });
+    window.setTimeout(() => el.remove(), 900);
+    removeEventListener("keydown", done);
+  };
+  el.addEventListener("click", done);
+  addEventListener("keydown", done);
+  if (still) {
+    window.setTimeout(done, 1200);
+    return;
+  }
+  const video = el.querySelector("video")!;
+  video.addEventListener("ended", () => window.setTimeout(done, 350), { once: true });
+  video.addEventListener("error", done, { once: true });
+  // Autoplay can be refused (power saving): don't leave the page covered.
+  video.play().catch(() => window.setTimeout(done, 1200));
 }

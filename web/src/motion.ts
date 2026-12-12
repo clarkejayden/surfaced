@@ -1,5 +1,5 @@
 /**
- * Motion for Seora, in the style of beUI (which is built on Motion): springs,
+ * Motion for Surfaced, in the style of beUI (which is built on Motion): springs,
  * blur-fade reveals, number tickers, bars that grow into place, a sliding tab
  * indicator and pressable buttons. Uses Motion's vanilla API. Everything is
  * skipped when the visitor asks for reduced motion.
