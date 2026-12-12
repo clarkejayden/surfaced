@@ -1,8 +1,21 @@
 # Learned Pastis baseline forecast
 
-**Keep this research-only.** The fitted simulator weight was **0.223323** across the 11 venues. On the previously examined PR #35 cohort, shrinking more toward history brought Pastis mean bias closer to zero, while both Brier and MAE point estimates worsened against the fixed blend. The learned forecast improved panel Brier over raw Haiku, history and always absent, while panel MAE worsened against raw Haiku. Coverage and mean-bias equivalence fell short. The genuinely new standard-baseline cohort is pending collection.
+**Keep this research-only.** The fitted simulator weight was **0.223323** across the 11 venues. On the previously examined PR #35 cohort, shrinking more toward history brought Pastis mean bias closer to zero, while both Brier and MAE point estimates worsened against the fixed blend. The learned forecast improved panel Brier over raw Haiku, history and always absent, while panel MAE worsened against raw Haiku. Coverage and mean-bias equivalence fell short. On 30 new questions, the fixed blend also outperformed the learned weight. Both arms fell below the coverage threshold.
 
 The [protocol](protocol.md) and [original input hashes](inputs.json) were committed at `9c559d2` on 2026-12-12 at 22:17:26 UTC, before fitting. The [exact coefficient and full-history priors](coefficient.json) were fitted at 22:18:22 UTC from the 40 original questions (112/120 scorable Haiku runs, 120/120 Google) with whole-question exclusions for training priors. The nonzero fit denominator required no fallback. Code, inference, coefficient and scoring rules were in Git at `9a7bdec` at 22:18:40 UTC, before opening discovery outcomes. The [retrospective replay](retrospective.json) was scored on December 12 at 22:18 UTC. [SHA-256 checksums](artifacts.sha256) cover the frozen artifacts and replay.
+
+## Fresh validation on the standard retrieval arm
+
+We froze the model coefficient and scoring code before evaluating the discovery cohort. The [exact forecasts](discovery-forecast-seal.json) for all 30 questions and 11 venues were committed before the analyst opened the Google outcomes. The final [prospective score](prospective.json) uses the standard retrieval arm in the [discovery packet](../pastis-discovery-validation/README.md). All 330 probabilities or abstentions reproduced from the final public labels.
+
+| Forecast on 23 paired questions | Pastis mean bias | 90% interval | Equivalence p | Pastis Brier | Eleven-venue Brier |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Raw Haiku | −1.45 pp | −3.94 to +1.04 pp | .0114 | .01449 | .04084 |
+| Fixed 50:50 | +4.23 pp | +1.37 to +7.08 pp | .3227 | .01751 | .03241 |
+| Learned weight | +7.76 pp | +3.93 to +11.60 pp | .8853 | .02667 | .03711 |
+| Intent history alone | +9.90 pp | +5.26 to +14.54 pp | .9583 | .03552 | .04362 |
+
+Google answered 90/90 runs. Haiku produced scorable answers on 56/90, covering 23/30 questions. Pastis appeared on two Google-positive questions across the collection. Raw Haiku mentioned it on zero. A constant prediction of absence gives exactly the same Pastis score as raw Haiku. The learned weight increased panel Brier by .00470 versus the fixed blend (90% question-bootstrap interval +.00042 to +.00843) and increased Pastis MAE from 5.78 to 8.38 percentage points. Among the 14 complete questions its mean bias was +7.92 pp (p = .8512). Keep the fixed blend as the research comparator. These results concern unchanged pages in one neighborhood.
 
 ## Retrospective PR #35 cohort
 
@@ -39,7 +52,7 @@ forecast=cache/real/pastis-forecast-weight
 python3 -B -m unittest discover -s "$forecast"
 python3 -B "$forecast/score.py" retrospective | diff - "$forecast/retrospective.json"
 
-discovery_checkout=/Users/kuljotsingh/.codex/worktrees/discovery-validation/surfaced
+discovery_checkout=$(git rev-parse --show-toplevel)
 discovery_rel=cache/real/pastis-discovery-validation
 discovery="$discovery_checkout/$discovery_rel"
 receipt_sha=$(jq -er '.observations_sha256' "$discovery/collection-manifest.json")
@@ -48,4 +61,4 @@ python3 -B "$forecast/score.py" prospective "$discovery" "$discovery/observation
   --sha256 "$receipt_sha" --source-commit "$source_commit" > "$forecast/prospective.json"
 ```
 
-Record the discovery manifest's prediction seal and export dates alongside the UTC scoring date and hash of `prospective.json`. The source commit and receipt hash identify the public labels without copying raw captures or snapshots. The prospective output includes the original 95% coverage and equivalence checks, standalone history, complete-case sensitivity, question-cluster intervals, detection counts and the deployment gates. The workflow issues zero provider calls.
+The [discovery manifest](../pastis-discovery-validation/collection-manifest.json) records the prediction seal and capture times. The scored export comes from commit `8101d83`. The source commit and receipt hash identify the public labels without copying raw captures or snapshots. The prospective output includes the original 95% coverage and equivalence checks, standalone history, complete-case sensitivity, question-cluster intervals, detection counts and the deployment gates. The workflow issues zero provider calls.
