@@ -82,6 +82,8 @@ assert.equal(new Set(prompts.map(p => p.id)).size, 30);
 assert.equal(new Set(prompts.map(p => compact(p.text).toLowerCase())).size, 30);
 
 const resolution = new Map<string, Promise<string | undefined>>();
+let replayLinks: Map<string,string|null> | undefined;
+const replay = process.argv[2] === "replay";
 function sanitize(input: string | undefined) {
   const canonical = canonicalOrganicUrl(input);
   if (!canonical) return;
@@ -95,6 +97,11 @@ function sanitize(input: string | undefined) {
 
 async function rankedUrl(value?: string) {
   if (!value?.startsWith("https://request.usestring.ai/v1/search/link/")) return sanitize(value);
+  if (replayLinks) {
+    const key = sha(value);
+    assert(replayLinks.has(key),"Missing replay resolution");
+    return replayLinks.get(key) ?? undefined;
+  }
   if (!resolution.has(value)) {
     resolution.set(value, resolveStringSearchLink(value).then(sanitize).catch(() => undefined));
   }
@@ -155,6 +162,9 @@ async function plan() {
 }
 
 async function freeze() {
+  if (replay) {
+    replayLinks = new Map(Object.entries(await read<Record<string,string|null>>(raw+"/discovery-links.json")));
+  }
   const planPath = raw+"/ranked-evidence.json";
   const {queries, pages} = await read<{queries: Query[]; pages: Array<{key: string; args: {url: string}}>}>(planPath);
   const pageIndex = new Map(await Promise.all(pages.map(async ({key, args}) => {
@@ -170,7 +180,7 @@ async function freeze() {
     };
     return [key, { text, meta }] as const;
   })));
-  const frozenAt = stamp();
+  const frozenAt = replay ? (await read<{frozen_at:string}>(raw+"/evidence-seal.json")).frozen_at : stamp();
   const searches = Object.fromEntries(queries.map(q => [q.prompt, {
     ...where, query: prompts.find(p => p.id === q.prompt)!.text, fetched_at: q.fetched_at ?? frozenAt,
     // Holes keep the upstream organic rank intact through the importer.
@@ -202,10 +212,24 @@ async function freeze() {
     }),
   };
   const { candidate, additions, broadReceipts } = await supplement(set);
+  if (replay) {
+    assert.equal(sha(json(set)),sha(await readFile(raw+"/frozen.json")));
+    assert.equal(sha(json(candidate)),sha(await readFile(raw+"/candidate.json")));
+    assert.equal(sha(json(metadata)),sha(await readFile(raw+"/evidence-seal.json")));
+    const original = await read<{additions:unknown; broad_receipts:unknown}>(raw+"/discovery-seal.json");
+    assert.deepEqual(additions,original.additions);
+    assert.deepEqual(broadReceipts,original.broad_receipts);
+    console.log("Replayed the exact frozen baseline and candidate evidence");
+    return;
+  }
+  const links = Object.fromEntries(await Promise.all([...resolution].map(async ([value,destination])=>
+    [sha(value),await destination ?? null] as const)));
+  await seal(raw+"/discovery-links.json",links);
   await seal(raw+"/frozen.json",set);
   await seal(raw+"/candidate.json",candidate);
   await seal(raw+"/discovery-seal.json", {
     frozen_at:frozenAt, sha256:sha(json(candidate)), additions, broad_receipts:broadReceipts,
+    redirect_resolution_sha256:sha(json(links)),
   });
   await seal(raw+"/evidence-seal.json",metadata);
   console.log("Frozen "+Object.keys(set.snapshots).length+" sources across "+queries.length+" prompts at "+frozenAt);
@@ -256,12 +280,10 @@ async function supplement(baseline: SnapshotSet) {
       .sort((a,b)=>a.rank-b.rank || a.ordinal-b.ordinal);
     const inventory = [...new Map([...places].reverse().map(place=>[place.key,place])).values()];
     const docs = runs.flatMap(batch=>batch.results).filter(doc=>!baseUrls.has(doc.url));
-    const eligible = inventory.flatMap(place => {
-      if (sources.some(source=>includes(source.markdown,place.name))) return [];
-      const supports = docs.filter(doc=>{
-        const description = doc.title+" "+doc.snippet;
-        return includes(description,place.name) && p.terms.some(term=>includes(description,term));
-      }).sort((a,b)=>a.rank-b.rank || a.ordinal-b.ordinal || compare(a.url,b.url));
+    const novel = inventory.filter(place=>!sources.some(source=>includes(source.markdown,place.name)));
+    const related = docs.filter(doc=>p.terms.some(term=>includes(doc.title+" "+doc.snippet,term)));
+    const eligible = novel.flatMap(place => {
+      const supports = related.filter(doc=>includes(doc.title+" "+doc.snippet,place.name)).sort((a,b)=>a.rank-b.rank || a.ordinal-b.ordinal || compare(a.url,b.url));
       return supports.length ? [{place, supports, hosts:new Set(supports.map(doc=>doc.host)).size}] : [];
     }).sort((a,b)=>b.hosts-a.hosts || a.supports[0]!.rank-b.supports[0]!.rank ||
         a.place.rank-b.place.rank || a.place.ordinal-b.place.ordinal || compare(a.place.key,b.place.key));
@@ -286,7 +308,8 @@ async function supplement(baseline: SnapshotSet) {
         publisher:{identity:doc.identity, rank:doc.rank, host:doc.host}, distinct_hosts:hosts,
         place:{identity:place.identity, rank:place.rank}};
     }) : [];
-    additions.push({prompt:p.id, eligible:eligible.length, sources:supplemental});
+    additions.push({prompt:p.id, place_inventory:inventory.length, novel_places:novel.length,
+      descriptor_documents:related.length, eligible:eligible.length, sources:supplemental});
     assert.deepEqual(candidate.context[p.id]!.slice(0,baseIds.length),baseIds);
     for (const id of baseIds) assert.deepEqual(candidate.snapshots[id],baseline.snapshots[id]);
   }
@@ -295,4 +318,4 @@ async function supplement(baseline: SnapshotSet) {
 }
 
 if (process.argv[2] === "plan") await plan();
-if (process.argv[2] === "freeze") await freeze();
+if (process.argv[2] === "freeze" || replay) await freeze();

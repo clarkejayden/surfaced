@@ -198,7 +198,7 @@ if (live) {
     await seal(raw+"/"+name+".json",item);
     artifacts[name+".json"] = sha(json(item));
   }
-  for (const name of ["frozen","candidate","evidence-seal","discovery-seal","generation-started"]) {
+  for (const name of ["frozen","candidate","evidence-seal","discovery-seal","discovery-links","generation-started"]) {
     artifacts[name+".json"] = sha(await readFile(raw+"/"+name+".json"));
   }
   await seal(raw+"/predictions-seal.json",{sealed_at:stamp(),artifacts});
