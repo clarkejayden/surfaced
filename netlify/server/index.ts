@@ -18,7 +18,8 @@
  *   POST /api/preview { url, fixes }     -> the real page, rendered via String, with the fixes applied
  *   GET  /demo/:business                 -> the demo restaurant's homepage, running the snippet
  *   GET  /api/monitor/:business          -> { points (history), alerts (latest vs previous check), watching, next_check }
- *   POST /api/monitor/:business/watch    -> { weekly } turn weekly watching on or off
+ *   POST /api/monitor/:business/watch    -> { weekly?, day?, hour?, business_name?, website? } weekly schedule
+ *   POST /api/monitor/run-due            -> start the weekly checks that are due (hourly scheduled function)
  *   POST /api/simulate { report, text }  -> predicted before/after for an owner's change (2a simulator)
  *
  * Without engine keys, a run replays the sample dashboard with a paced feed,
@@ -140,6 +141,12 @@ async function startRun(runId: string, body: { business: string; website?: strin
           onBatch: async (batch) => (await import("../../src/pipeline/audit-store.js")).saveBatch(batch),
         });
     run.status = "done";
+    // Every business with a live check is watched weekly by default (the owner can change or stop it).
+    const d = run.result as DashboardData;
+    if (!run.sample && d?.business?.id) {
+      const { ensureWatch } = await import("../../src/pipeline/watch.js");
+      await ensureWatch(d.business.id, d.business.name, d.business.website).catch(() => undefined);
+    }
   } catch (err) {
     run.status = "error";
     run.error = err instanceof Error ? err.message : String(err);
@@ -287,14 +294,34 @@ export default async (req: Request) => {
     return html ? new Response(html, { headers: { "content-type": "text/html; charset=utf-8", "cache-control": "no-store" } }) : json({ error: "not found" }, 404);
   }
 
-  // Monitoring: history and alerts from a business's saved checks, and weekly watching.
+  // Weekly checks: the hourly scheduled function (netlify/functions/weekly-checks.mts) calls this.
+  // Only watches that are due start, at most a few per call, so calling it again does nothing extra.
+  if (url.pathname === "/api/monitor/run-due" && req.method === "POST") {
+    const [{ claimDue }, store] = await Promise.all([import("../../src/pipeline/watch.js"), import("../../src/pipeline/audit-store.js")]);
+    const due = await claimDue();
+    for (const w of due) {
+      void runOnboarding({ business: w.business_name, website: w.website, mode: "fast", fresh: true, onBatch: (b) => store.saveBatch(b) }).catch((err) =>
+        console.error(`[weekly] ${w.business_id} failed:`, err instanceof Error ? err.message : err),
+      );
+    }
+    return json({ started: due.map((w) => w.business_id) });
+  }
+
+  // Monitoring: history and alerts from a business's saved checks, and the weekly schedule.
   const monitor = url.pathname.match(/^\/api\/monitor\/([a-z0-9_-]+)(\/watch)?$/);
   if (monitor) {
     const id = monitor[1]!;
     const watch = await import("../../src/pipeline/watch.js");
     if (monitor[2] && req.method === "POST") {
-      const body = (await req.json().catch(() => ({}))) as { weekly?: boolean };
-      return json(await watch.setWatch(id, body.weekly === true));
+      const body = (await req.json().catch(() => ({}))) as { weekly?: boolean; day?: number; hour?: number; business_name?: string; website?: string };
+      const w = await watch.setWatch(id, {
+        weekly: typeof body.weekly === "boolean" ? body.weekly : undefined,
+        day: body.day,
+        hour: body.hour,
+        business_name: body.business_name?.slice(0, 120),
+        website: typeof body.website === "string" && /^https?:\/\//.test(body.website) ? body.website : undefined,
+      });
+      return w ? json(w) : json({ error: "Run a check for this business first." }, 400);
     }
     if (!monitor[2] && req.method === "GET") {
       const [store, m] = await Promise.all([import("../../src/pipeline/audit-store.js"), import("../../src/pipeline/monitor.js")]);
@@ -307,12 +334,14 @@ export default async (req: Request) => {
       const batches = (await Promise.all(summaries.map((b) => store.getBatch(b.key)))).filter((b): b is NonNullable<typeof b> => !!b);
       const last = batches.at(-1);
       const prev = batches.at(-2);
+      const w = await watch.getWatch(id);
       return json({
         points: batches.map(m.historyPoint),
         alerts: last && prev ? m.alertsBetween(prev, last, last.business_name) : [],
         compared: last && prev ? { from: prev.created_at, to: last.created_at } : null,
-        watching: (await watch.getWatch(id))?.weekly ?? false,
-        next_check: m.nextWeeklyCheck().toISOString(),
+        watching: w?.weekly ?? false,
+        schedule: { day: w?.day ?? watch.DEFAULT_DAY, hour: w?.hour ?? watch.DEFAULT_HOUR, last_run: w?.last_run ?? null },
+        next_check: w?.weekly ? w.next_run : watch.nextRunAt(w?.day ?? watch.DEFAULT_DAY, w?.hour ?? watch.DEFAULT_HOUR).toISOString(),
       });
     }
   }
