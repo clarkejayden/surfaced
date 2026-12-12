@@ -1,0 +1,1283 @@
+[
+  {
+    "prompt": "replication.date_night.1",
+    "run": 0,
+    "engine": "google_ai_mode",
+    "source": "simulated",
+    "snapshot_set_id": "pastis-local-organic-replication-434b780e0fe9",
+    "status": "no_answer",
+    "businesses_mentioned_in_order": [],
+    "cited_urls": [],
+    "raw_text": "",
+    "created_at": "2026-12-12T06:34:17.373Z"
+  },
+  {
+    "prompt": "replication.date_night.1",
+    "run": 1,
+    "engine": "google_ai_mode",
+    "source": "simulated",
+    "snapshot_set_id": "pastis-local-organic-replication-434b780e0fe9",
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+      "pastis",
+      "felice_on_hudson",
+      "the_dining_room_at_rh_guesthouse_new_york"
+    ],
+    "cited_urls": [
+      "https://www.google.com/maps"
+    ],
+    "raw_text": "Pastis — “52 Gansevoort St, New York, NY 10014” [1]\nFelice on Hudson — “615 Hudson St, New York, NY 10014” [2]\nThe Dining Room at RH Guesthouse New York — “55 Gansevoort St, New York, NY 10014” [3]",
+    "created_at": "2026-12-12T06:36:07.423Z"
+  },
+  {
+    "prompt": "replication.date_night.1",
+    "run": 2,
+    "engine": "google_ai_mode",
+    "source": "simulated",
+    "snapshot_set_id": "pastis-local-organic-replication-434b780e0fe9",
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+      "felice_on_hudson",
+      "the_dining_room_at_rh_guesthouse_new_york",
+      "pastis"
+    ],
+    "cited_urls": [
+      "https://www.google.com/maps"
+    ],
+    "raw_text": "Felice on Hudson — “Italian” [1]\nThe Dining Room at RH Guesthouse New York — “Restaurant” [2]\nPastis — “Restaurant” [3]",
+    "created_at": "2026-12-12T06:34:16.852Z"
+  },
+  {
+    "prompt": "replication.date_night.2",
+    "run": 0,
+    "engine": "google_ai_mode",
+    "source": "simulated",
+    "snapshot_set_id": "pastis-local-organic-replication-434b780e0fe9",
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+      "salinas_restaurant"
+    ],
+    "cited_urls": [
+      "https://www.google.com/maps"
+    ],
+    "raw_text": "Salinas Restaurant — “Spanish” [1]\nCarlotto — “Restaurant” [2]",
+    "created_at": "2026-12-12T06:34:24.582Z"
+  },
+  {
+    "prompt": "replication.date_night.2",
+    "run": 1,
+    "engine": "google_ai_mode",
+    "source": "simulated",
+    "snapshot_set_id": "pastis-local-organic-replication-434b780e0fe9",
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+      "salinas_restaurant"
+    ],
+    "cited_urls": [
+      "https://www.google.com/maps"
+    ],
+    "raw_text": "Salinas Restaurant — “Spanish” [1]\nShukette — “Middle Eastern” [2]",
+    "created_at": "2026-12-12T06:34:22.258Z"
+  },
+  {
+    "prompt": "replication.date_night.2",
+    "run": 2,
+    "engine": "google_ai_mode",
+    "source": "simulated",
+    "snapshot_set_id": "pastis-local-organic-replication-434b780e0fe9",
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+      "salinas_restaurant"
+    ],
+    "cited_urls": [
+      "https://www.google.com/maps"
+    ],
+    "raw_text": "Shukette — “Middle Eastern” [1]\nSalinas Restaurant — “Spanish” [2]",
+    "created_at": "2026-12-12T06:34:22.566Z"
+  },
+  {
+    "prompt": "replication.date_night.3",
+    "run": 0,
+    "engine": "google_ai_mode",
+    "source": "simulated",
+    "snapshot_set_id": "pastis-local-organic-replication-434b780e0fe9",
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+      "catch",
+      "sirrah",
+      "gansevoort_rooftop"
+    ],
+    "cited_urls": [
+      "https://www.catchrestaurants.com/location/catch-nyc/",
+      "https://sirrahny.com/",
+      "https://meatpacking-district.com/nye-in-mtpk"
+    ],
+    "raw_text": "Catch NYC — “21 9TH AVE., NEW YORK, NY 10014. DINNER MON - THU: 5:30 PM - 10:15 PM FRI - SUN: 5 - 9:00 PM. NEW YEAR'S DAY 5:00 PM - 10:15. Manhattan's Meatpacking District ...” [1]\nSirrah — “A modern French steakhouse in NYC's Meatpacking District. Dry-aged steak, wines by the glass, ice-cold martinis, and Endless Fries. Book at [contact redacted].” [2]\nGansevoort Rooftop — “Rooftop dinner + party – Gansevoort Rooftop will offer a prix-fixe dinner for $250 per person with reservations starting at 6:30pm. Stay for the rooftop party starting at 10pm with a midnight toast, open bar, and passed hors d’oeuvres. Purc” [3]",
+    "created_at": "2026-12-12T06:34:27.126Z"
+  },
+  {
+    "prompt": "replication.date_night.3",
+    "run": 1,
+    "engine": "google_ai_mode",
+    "source": "simulated",
+    "snapshot_set_id": "pastis-local-organic-replication-434b780e0fe9",
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+      "sirrah",
+      "catch"
+    ],
+    "cited_urls": [
+      "https://sirrahny.com/",
+      "https://www.catchrestaurants.com/location/catch-nyc/"
+    ],
+    "raw_text": "Sirrah — “A modern French steakhouse in NYC's Meatpacking District. Dry-aged steak, wines by the glass, ice-cold martinis, and Endless Fries. Book at [contact redacted].” [1]\nCatch NYC — “21 9TH AVE., NEW YORK, NY 10014. DINNER MON - THU: 5:30 PM - 10:15 PM FRI - SUN: 5 - 9:00 PM. NEW YEAR'S DAY 5:00 PM - 10:15. Manhattan's Meatpacking District ...” [2]",
+    "created_at": "2026-12-12T06:34:26.047Z"
+  },
+  {
+    "prompt": "replication.date_night.3",
+    "run": 2,
+    "engine": "google_ai_mode",
+    "source": "simulated",
+    "snapshot_set_id": "pastis-local-organic-replication-434b780e0fe9",
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+      "sirrah",
+      "catch"
+    ],
+    "cited_urls": [
+      "https://sirrahny.com/",
+      "https://www.catchrestaurants.com/location/catch-nyc/",
+      "https://www.gansevoorthotelgroup.com/gansevoort-meatpacking-nyc/dining"
+    ],
+    "raw_text": "Sirrah — “A modern French steakhouse in NYC's Meatpacking District. Dry-aged steak, wines by the glass, ice-cold martinis, and Endless Fries. Book at [contact redacted].” [1]\nCatch NYC — “21 9TH AVE., NEW YORK, NY 10014. DINNER MON - THU: 5:30 PM - 10:15 PM FRI - SUN: 5 - 9:00 PM. NEW YEAR'S DAY 5:00 PM - 10:15. Manhattan's Meatpacking District ...” [2]\nGansevoort — “Are you looking for a special place for fine dining or an exclusive space in NYC? Check out our rooftop bar and restaurants in Meatpacking, New York.” [3]",
+    "created_at": "2026-12-12T06:34:28.095Z"
+  },
+  {
+    "prompt": "replication.date_night.4",
+    "run": 0,
+    "engine": "google_ai_mode",
+    "source": "simulated",
+    "snapshot_set_id": "pastis-local-organic-replication-434b780e0fe9",
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+      "the_standard_grill",
+      "boom"
+    ],
+    "cited_urls": [
+      "https://www.google.com/maps",
+      "https://www.tripadvisor.com/Restaurants-g60763-zfn7212958-zfp3-New_York_City_New_York.html"
+    ],
+    "raw_text": "WEST10WEST — “Wine bar” [1]\nValbella — “2. The Standard Grill. 4.2. 4.2 of 5 bubbles ; 3. Valbella. 4.4.” [2]\nBOOM — “Romantic Restaurants in Meatpacking District ; 1. BOOM. 4.3. 4.3 of 5 bubbles ; 2. The Standard Grill. 4.2. 4.2 of 5 bubbles ; 3. Valbella. 4.4.” [2]\nThe Standard Grill — “ng District ; 1. BOOM. 4.3. 4.3 of 5 bubbles ; 2. The Standard Grill. 4.2. 4.2 of 5 bubbles ; 3. Valbella. 4.4.” [2]",
+    "created_at": "2026-12-12T06:34:29.938Z"
+  },
+  {
+    "prompt": "replication.date_night.4",
+    "run": 1,
+    "engine": "google_ai_mode",
+    "source": "simulated",
+    "snapshot_set_id": "pastis-local-organic-replication-434b780e0fe9",
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+      "boom",
+      "the_standard_grill"
+    ],
+    "cited_urls": [
+      "https://www.google.com/maps",
+      "https://www.tripadvisor.com/Restaurants-g60763-zfn7212958-zfp3-New_York_City_New_York.html"
+    ],
+    "raw_text": "WEST10WEST — “Wine bar” [1]\nBOOM — “Romantic Restaurants in Meatpacking District ; 1. BOOM. 4.3. 4.3 of 5 bubbles ; 2. The Standard Grill. 4.2. 4.2 of 5 bubbles ; 3. Valbella. 4.4.” [2]\nThe Standard Grill — “ng District ; 1. BOOM. 4.3. 4.3 of 5 bubbles ; 2. The Standard Grill. 4.2. 4.2 of 5 bubbles ; 3. Valbella. 4.4.” [2]\nValbella — “2. The Standard Grill. 4.2. 4.2 of 5 bubbles ; 3. Valbella. 4.4.” [2]",
+    "created_at": "2026-12-12T06:34:31.372Z"
+  },
+  {
+    "prompt": "replication.date_night.4",
+    "run": 2,
+    "engine": "google_ai_mode",
+    "source": "simulated",
+    "snapshot_set_id": "pastis-local-organic-replication-434b780e0fe9",
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+      "the_standard_grill",
+      "boom"
+    ],
+    "cited_urls": [
+      "https://www.google.com/maps",
+      "https://www.tripadvisor.com/Restaurants-g60763-zfn7212958-zfp3-New_York_City_New_York.html"
+    ],
+    "raw_text": "WEST10WEST — “Wine bar” [1]\nValbella — “2. The Standard Grill. 4.2. 4.2 of 5 bubbles ; 3. Valbella. 4.4.” [2]\nThe Standard Grill — “ng District ; 1. BOOM. 4.3. 4.3 of 5 bubbles ; 2. The Standard Grill. 4.2. 4.2 of 5 bubbles ; 3. Valbella. 4.4.” [2]\nBOOM — “Romantic Restaurants in Meatpacking District ; 1. BOOM. 4.3. 4.3 of 5 bubbles ; 2. The Standard Grill. 4.2. 4.2 of 5 bubbles ; 3. Valbella. 4.4.” [2]",
+    "created_at": "2026-12-12T06:34:32.599Z"
+  },
+  {
+    "prompt": "replication.date_night.5",
+    "run": 0,
+    "engine": "google_ai_mode",
+    "source": "simulated",
+    "snapshot_set_id": "pastis-local-organic-replication-434b780e0fe9",
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+      "olio_e_piu",
+      "the_mary_lane",
+      "osteria_nonnino",
+      "the_standard_grill",
+      "salinas_restaurant"
+    ],
+    "cited_urls": [
+      "https://www.yelp.com/search",
+      "https://www.tripadvisor.co.uk/RestaurantsNear-g60763-d106189-Whitney_Museum_of_American_Art-New_York_City_New_York.html"
+    ],
+    "raw_text": "The Library — “The place inside is very cute and calm. The Library is a quiet restaurant-- no crazy distracting, loud music. Pleasant place to have a good meal and ...” [1]\nLittle Owl — “Lane, Da Andrea - Greenwich Village, Olio e Più, Little Owl, ...” [2]\nDa Andrea — “ast Updated November 2026 - Yelp - The Mary Lane, Da Andrea - Greenwich Village, Olio e Più, Little Owl, ...” [2]\nOsteria Nonnino — “1. Osteria Nonnino · (218 reviews). Italian, Pizza ; 2. The Standard Grill · (2,086 reviews). American, Bar ; 3. Salinas · (468 reviews).” [3]\nSalinas — “ndard Grill · (2,086 reviews). American, Bar ; 3. Salinas · (468 reviews).” [3]",
+    "created_at": "2026-12-12T06:34:34.957Z"
+  },
+  {
+    "prompt": "replication.date_night.5",
+    "run": 1,
+    "engine": "google_ai_mode",
+    "source": "simulated",
+    "snapshot_set_id": "pastis-local-organic-replication-434b780e0fe9",
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+      "the_mary_lane",
+      "olio_e_piu"
+    ],
+    "cited_urls": [
+      "https://www.tripadvisor.com/FAQ_Answers-g60763-d106189-t1281564-Would_you_recommend_some_good_restaurants_within.html",
+      "https://www.yelp.com/search"
+    ],
+    "raw_text": "Fig and Olive — “he Gansevoort Market for lunch and really enjoyed Fig and Olive for dinner. I would suggest you take a look at Zagat's \" ...” [1]\nThe Library — “The place inside is very cute and calm. The Library is a quiet restaurant-- no crazy distracting, loud music. Pleasant place to have a good meal and ...” [2]\nDa Andrea — “ast Updated November 2026 - Yelp - The Mary Lane, Da Andrea - Greenwich Village, Olio e Più, Little Owl, ...” [3]",
+    "created_at": "2026-12-12T06:34:36.287Z"
+  },
+  {
+    "prompt": "replication.date_night.5",
+    "run": 2,
+    "engine": "google_ai_mode",
+    "source": "simulated",
+    "snapshot_set_id": "pastis-local-organic-replication-434b780e0fe9",
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+      "olio_e_piu",
+      "the_mary_lane"
+    ],
+    "cited_urls": [
+      "https://www.tripadvisor.com/FAQ_Answers-g60763-d106189-t1281564-Would_you_recommend_some_good_restaurants_within.html",
+      "https://www.yelp.com/search"
+    ],
+    "raw_text": "Fig and Olive — “he Gansevoort Market for lunch and really enjoyed Fig and Olive for dinner. I would suggest you take a look at Zagat's \" ...” [1]\nThe Library — “The place inside is very cute and calm. The Library is a quiet restaurant-- no crazy distracting, loud music. Pleasant place to have a good meal and ...” [2]\nLittle Owl — “Lane, Da Andrea - Greenwich Village, Olio e Più, Little Owl, ...” [3]\nDa Andrea — “ast Updated November 2026 - Yelp - The Mary Lane, Da Andrea - Greenwich Village, Olio e Più, Little Owl, ...” [3]",
+    "created_at": "2026-12-12T06:34:38.427Z"
+  },
+  {
+    "prompt": "replication.cheap_eats.1",
+    "run": 0,
+    "engine": "google_ai_mode",
+    "source": "simulated",
+    "snapshot_set_id": "pastis-local-organic-replication-434b780e0fe9",
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+      "very_fresh_noodles",
+      "los_mariscos",
+      "los_tacos_no_1",
+      "miznon",
+      "genesis_house"
+    ],
+    "cited_urls": [
+      "https://www.yelp.com/search"
+    ],
+    "raw_text": "Very Fresh Noodles — “nts near Meatpacking District, Manhattan, NY · 1. Very Fresh Noodles · 2. Los Mariscos · 3. Los Tacos No.1 · 4. Miznon · 5. Genesis House · 6.” [1]\nLos Mariscos — “trict, Manhattan, NY · 1. Very Fresh Noodles · 2. Los Mariscos · 3. Los Tacos No.1 · 4. Miznon · 5. Genesis House · 6.” [1]\nLos Tacos No.1 — “NY · 1. Very Fresh Noodles · 2. Los Mariscos · 3. Los Tacos No.1 · 4. Miznon · 5. Genesis House · 6.” [1]\nMiznon — “oodles · 2. Los Mariscos · 3. Los Tacos No.1 · 4. Miznon · 5. Genesis House · 6.” [1]\nGenesis House — “Los Mariscos · 3. Los Tacos No.1 · 4. Miznon · 5. Genesis House · 6.” [1]",
+    "created_at": "2026-12-12T06:34:38.744Z"
+  },
+  {
+    "prompt": "replication.cheap_eats.1",
+    "run": 1,
+    "engine": "google_ai_mode",
+    "source": "simulated",
+    "snapshot_set_id": "pastis-local-organic-replication-434b780e0fe9",
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+      "los_tacos_no_1",
+      "very_fresh_noodles",
+      "los_mariscos",
+      "miznon",
+      "genesis_house"
+    ],
+    "cited_urls": [
+      "https://www.grubstreet.com/article/best-cheap-eats-nyc-2026.html",
+      "https://www.theinfatuation.com/new-york/guides/best-cheap-eats-nyc",
+      "https://www.yelp.com/search"
+    ],
+    "raw_text": "Hanamizuki Cafe — “cafe $16 | Combo Set at Hanamizuki Cafe An ideal weekday lunch: two onigiri (with fillings like pollack roe, beef with burdock, 143 W. 29th St. ...” [1]\nCospa Ramen — “At Cospa Ramen, a bowl of ramen will run you $9.99. Sure, with tax and a 9.99% suggested tip that might net out to around $12, and sure, they have a seat-yourself policy, QR code menus, self-serve water, and exactly one person working the f” [2]\nSam Ping's BBQ — “St, New York, a bowl of ramen will run you $9.99. Sam Ping's BBQ 88 Fulton St, reliably delicious, filling, and ...” [2]\nLos Tacos No.1 — “NY · 1. Very Fresh Noodles · 2. Los Mariscos · 3. Los Tacos No.1 · 4. Miznon · 5. Genesis House · 6.” [3]",
+    "created_at": "2026-12-12T06:34:43.010Z"
+  },
+  {
+    "prompt": "replication.cheap_eats.1",
+    "run": 2,
+    "engine": "google_ai_mode",
+    "source": "simulated",
+    "snapshot_set_id": "pastis-local-organic-replication-434b780e0fe9",
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+      "very_fresh_noodles",
+      "los_mariscos",
+      "los_tacos_no_1",
+      "miznon",
+      "genesis_house"
+    ],
+    "cited_urls": [
+      "https://www.yelp.com/search"
+    ],
+    "raw_text": "Very Fresh Noodles — “nts near Meatpacking District, Manhattan, NY · 1. Very Fresh Noodles · 2. Los Mariscos · 3. Los Tacos No.1 · 4. Miznon · 5. Genesis House · 6.” [1]\nLos Mariscos — “trict, Manhattan, NY · 1. Very Fresh Noodles · 2. Los Mariscos · 3. Los Tacos No.1 · 4. Miznon · 5. Genesis House · 6.” [1]\nLos Tacos No.1 — “NY · 1. Very Fresh Noodles · 2. Los Mariscos · 3. Los Tacos No.1 · 4. Miznon · 5. Genesis House · 6.” [1]\nMiznon — “oodles · 2. Los Mariscos · 3. Los Tacos No.1 · 4. Miznon · 5. Genesis House · 6.” [1]\nGenesis House — “Los Mariscos · 3. Los Tacos No.1 · 4. Miznon · 5. Genesis House · 6.” [1]",
+    "created_at": "2026-12-12T06:34:43.965Z"
+  },
+  {
+    "prompt": "replication.cheap_eats.2",
+    "run": 0,
+    "engine": "google_ai_mode",
+    "source": "simulated",
+    "snapshot_set_id": "pastis-local-organic-replication-434b780e0fe9",
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+      "coppelia"
+    ],
+    "cited_urls": [
+      "https://www.facebook.com/groups/3135585626680301/posts/3914495842122605/",
+      "https://www.facebook.com/fb-answers/best-restaurants-near-the-high-line-nyc/"
+    ],
+    "raw_text": "Coppelia — “A short walk to Coppelia on 14th, a few doors west of 7th ave. It's Cuban with good food and moderate prices, and it's open 24/7.” [1]\nWhole Foods food court — “o Little Spain is a standout for tapas, while the Whole Foods food court provides a more budget-friendly, quick-service alternative with a variety of ...” [2]",
+    "created_at": "2026-12-12T06:34:42.839Z"
+  },
+  {
+    "prompt": "replication.cheap_eats.2",
+    "run": 1,
+    "engine": "google_ai_mode",
+    "source": "simulated",
+    "snapshot_set_id": "pastis-local-organic-replication-434b780e0fe9",
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+      "coppelia",
+      "los_tacos_no_1",
+      "yummy_stick",
+      "la_sandwicherie_chelsea"
+    ],
+    "cited_urls": [
+      "https://www.facebook.com/groups/3135585626680301/posts/3914495842122605/",
+      "https://www.google.com/maps"
+    ],
+    "raw_text": "Coppelia — “A short walk to Coppelia on 14th, a few doors west of 7th ave. It's Cuban with good food and moderate prices, and it's open 24/7.” [1]\nLOS TACOS No.1 — “Tacos” [2]\nYummy Stick — “Takeout Restaurant” [3]\nLa sandwicherie chelsea — “Sandwich” [4]",
+    "created_at": "2026-12-12T06:34:46.916Z"
+  },
+  {
+    "prompt": "replication.cheap_eats.2",
+    "run": 2,
+    "engine": "google_ai_mode",
+    "source": "simulated",
+    "snapshot_set_id": "pastis-local-organic-replication-434b780e0fe9",
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+      "yummy_stick",
+      "la_sandwicherie_chelsea",
+      "los_tacos_no_1",
+      "coppelia"
+    ],
+    "cited_urls": [
+      "https://www.google.com/maps",
+      "https://www.facebook.com/groups/3135585626680301/posts/3914495842122605/",
+      "https://www.facebook.com/fb-answers/best-restaurants-near-the-high-line-nyc/"
+    ],
+    "raw_text": "Yummy Stick — “Takeout Restaurant” [1]\nLa sandwicherie chelsea — “Sandwich” [2]\nLOS TACOS No.1 — “Tacos” [3]\nCoppelia — “A short walk to Coppelia on 14th, a few doors west of 7th ave. It's Cuban with good food and moderate prices, and it's open 24/7.” [4]\nWhole Foods food court — “o Little Spain is a standout for tapas, while the Whole Foods food court provides a more budget-friendly, quick-service alternative with a variety of ...” [5]",
+    "created_at": "2026-12-12T06:34:46.833Z"
+  },
+  {
+    "prompt": "replication.cheap_eats.3",
+    "run": 0,
+    "engine": "google_ai_mode",
+    "source": "simulated",
+    "snapshot_set_id": "pastis-local-organic-replication-434b780e0fe9",
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+      "los_tacos_no_1",
+      "los_mariscos",
+      "simo_pizza_meatpacking"
+    ],
+    "cited_urls": [
+      "https://www.yelp.com/search",
+      "https://www.mapquest.com/us/new-york/simo-pizza-meatpacking-387539094"
+    ],
+    "raw_text": "Los Tacos No.1 — “cos near Meatpacking District, Manhattan, NY ; 1. Los Tacos No.1 · (4.1k reviews) · 75 9th Ave, New York, NY 10011 ; 2. Los Mariscos · (925 reviews) · 409 W ...” [1]\nLos Mariscos — “1k reviews) · 75 9th Ave, New York, NY 10011 ; 2. Los Mariscos · (925 reviews) · 409 W ...” [1]\nSimò Pizza — “Simò Pizza in the Meatpacking District of New York City offers Neapolitan-style pizza in a fast-casual setting. Menu highlights include the classic Pizza Margherita, made with fresh mozzarella and basil, along with gluten-free options for t” [2]",
+    "created_at": "2026-12-12T06:34:47.652Z"
+  },
+  {
+    "prompt": "replication.cheap_eats.3",
+    "run": 1,
+    "engine": "google_ai_mode",
+    "source": "simulated",
+    "snapshot_set_id": "pastis-local-organic-replication-434b780e0fe9",
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+      "simo_pizza_meatpacking",
+      "los_tacos_no_1",
+      "los_mariscos"
+    ],
+    "cited_urls": [
+      "https://www.mapquest.com/us/new-york/simo-pizza-meatpacking-387539094",
+      "https://www.yelp.com/search"
+    ],
+    "raw_text": "Simò Pizza - Meatpacking — ““SIMÒ has some of the best pizza! We tried 2 pies and both were delicious, fresh, flavorful, and perfectly cooked. Quick, friendly service made it even better.” [1]\nLos Tacos No.1 — “cos near Meatpacking District, Manhattan, NY ; 1. Los Tacos No.1 · (4.1k reviews) · 75 9th Ave, New York, NY 10011 ; 2. Los Mariscos · (925 reviews) · 409 W ...” [2]\nLos Mariscos — “1k reviews) · 75 9th Ave, New York, NY 10011 ; 2. Los Mariscos · (925 reviews) · 409 W ...” [2]\nTaquería el Chato — “hattan, NY - Last Updated September 2026 - Yelp - Taquería el Chato, Los Tacos No.1, Santo Taco - Union Square, DORADO Tacos ...” [3]",
+    "created_at": "2026-12-12T06:34:50.925Z"
+  },
+  {
+    "prompt": "replication.cheap_eats.3",
+    "run": 2,
+    "engine": "google_ai_mode",
+    "source": "simulated",
+    "snapshot_set_id": "pastis-local-organic-replication-434b780e0fe9",
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+      "los_tacos_no_1",
+      "los_mariscos",
+      "simo_pizza_meatpacking"
+    ],
+    "cited_urls": [
+      "https://www.yelp.com/search",
+      "https://www.mapquest.com/us/new-york/simo-pizza-meatpacking-387539094"
+    ],
+    "raw_text": "Los Tacos No.1 — “cos near Meatpacking District, Manhattan, NY ; 1. Los Tacos No.1 · (4.1k reviews) · 75 9th Ave, New York, NY 10011 ; 2. Los Mariscos · (925 reviews) · 409 W ...” [1]\nSimò Pizza — “Simò Pizza in the Meatpacking District of New York City offers Neapolitan-style pizza in a fast-casual setting. Menu highlights include the classic Pizza Margherita, made with fresh mozzarella and basil, along with gluten-free options for t” [2]\nLos Mariscos — “1k reviews) · 75 9th Ave, New York, NY 10011 ; 2. Los Mariscos · (925 reviews) · 409 W ...” [1]\nTaquería el Chato — “hattan, NY - Last Updated September 2026 - Yelp - Taquería el Chato, Los Tacos No.1, Santo Taco - Union Square, DORADO Tacos ...” [3]",
+    "created_at": "2026-12-12T06:34:49.804Z"
+  },
+  {
+    "prompt": "replication.cheap_eats.4",
+    "run": 0,
+    "engine": "google_ai_mode",
+    "source": "simulated",
+    "snapshot_set_id": "pastis-local-organic-replication-434b780e0fe9",
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+      "shake_shack_meatpacking_district"
+    ],
+    "cited_urls": [
+      "https://www.tripadvisor.com/ShowTopic-g60763-i5-k4684905-Cheap_eats_for_a_family_but_recommended_by_NYC_ers-New_York_City_New_York.html",
+      "https://www.reddit.com/r/FoodNYC/comments/1n64ksi/cheap_eats_within_the_circle/",
+      "https://exploringtheupperwestside.com/cheap-eats/"
+    ],
+    "raw_text": "Shake Shack — “Shake Shack, Cranberry Deli, Levain Bakery etc etc. Shake Shack has just gotten enormous hype. The Burger Joint is another place … 9th Ave is a ...” [1]\nCranberry Deli — “Shake Shack, Cranberry Deli, Levain Bakery etc etc. Shake Shack has just gotten enormous hype. The Burger Joint is another place … 9th Ave is a ...” [1]\nLevain Bakery — “Shake Shack, Cranberry Deli, Levain Bakery etc etc. Shake Shack has just gotten enormous hype. The Burger Joint is another place … 9th Ave is a ...” [1]\nWah Fung No. 1 Fast Food — “Wah Fung No. 1 Fast Food for char sui. Just off the screen in the upper right corner. Cash only but you only need like $20 for a feast.” [2]\nGray's Papaya — “An iconic NYC institution, Gray’s Papaya offers some of Manhattan’s best breakfast bargains. Choose from a $3.00 special of coffee and a breakfast sandwich with egg, cheese, and ham, bacon, or sausage, or try the $3.95 combo with egg, chees” [3]",
+    "created_at": "2026-12-12T06:34:53.389Z"
+  },
+  {
+    "prompt": "replication.cheap_eats.4",
+    "run": 1,
+    "engine": "google_ai_mode",
+    "source": "simulated",
+    "snapshot_set_id": "pastis-local-organic-replication-434b780e0fe9",
+    "status": "no_answer",
+    "businesses_mentioned_in_order": [],
+    "cited_urls": [],
+    "raw_text": "",
+    "created_at": "2026-12-12T06:34:53.797Z"
+  },
+  {
+    "prompt": "replication.cheap_eats.4",
+    "run": 2,
+    "engine": "google_ai_mode",
+    "source": "simulated",
+    "snapshot_set_id": "pastis-local-organic-replication-434b780e0fe9",
+    "status": "ok",
+    "businesses_mentioned_in_order": [],
+    "cited_urls": [
+      "https://www.reddit.com/r/FoodNYC/comments/1n64ksi/cheap_eats_within_the_circle/",
+      "https://exploringtheupperwestside.com/cheap-eats/"
+    ],
+    "raw_text": "Wah Fung No. 1 — “Wah Fung No. 1 Fast Food for char sui. Just off the screen in the upper right corner. Cash only but you only need like $20 for a feast.” [1]\nGray’s Papaya — “An iconic NYC institution, Gray’s Papaya offers some of Manhattan’s best breakfast bargains. Choose from a $3.00 special of coffee and a breakfast sandwich with egg, cheese, and ham, bacon, or sausage, or try the $3.95 combo with egg, chees” [2]",
+    "created_at": "2026-12-12T06:34:54.331Z"
+  },
+  {
+    "prompt": "replication.cheap_eats.5",
+    "run": 0,
+    "engine": "google_ai_mode",
+    "source": "simulated",
+    "snapshot_set_id": "pastis-local-organic-replication-434b780e0fe9",
+    "status": "no_answer",
+    "businesses_mentioned_in_order": [],
+    "cited_urls": [],
+    "raw_text": "",
+    "created_at": "2026-12-12T06:34:56.358Z"
+  },
+  {
+    "prompt": "replication.cheap_eats.5",
+    "run": 1,
+    "engine": "google_ai_mode",
+    "source": "simulated",
+    "snapshot_set_id": "pastis-local-organic-replication-434b780e0fe9",
+    "status": "no_answer",
+    "businesses_mentioned_in_order": [],
+    "cited_urls": [],
+    "raw_text": "",
+    "created_at": "2026-12-12T06:34:59.263Z"
+  },
+  {
+    "prompt": "replication.cheap_eats.5",
+    "run": 2,
+    "engine": "google_ai_mode",
+    "source": "simulated",
+    "snapshot_set_id": "pastis-local-organic-replication-434b780e0fe9",
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+      "la_bonbonniere"
+    ],
+    "cited_urls": [
+      "https://www.google.com/maps",
+      "https://www.thrillist.com/eat/new-york/best-cheap-lunch-spots-nyc-neighborhoods"
+    ],
+    "raw_text": "La Bonbonniere — “Diner” [1]\nMamoun's — “h a frayed brown awning and nondescript entrance, Mamoun's is easy to miss among its famed West Village neighbors, which include Caffe Dante ...” [2]",
+    "created_at": "2026-12-12T06:35:00.051Z"
+  },
+  {
+    "prompt": "replication.group_dinner.1",
+    "run": 0,
+    "engine": "google_ai_mode",
+    "source": "simulated",
+    "snapshot_set_id": "pastis-local-organic-replication-434b780e0fe9",
+    "status": "no_answer",
+    "businesses_mentioned_in_order": [],
+    "cited_urls": [],
+    "raw_text": "",
+    "created_at": "2026-12-12T06:35:00.443Z"
+  },
+  {
+    "prompt": "replication.group_dinner.1",
+    "run": 1,
+    "engine": "google_ai_mode",
+    "source": "simulated",
+    "snapshot_set_id": "pastis-local-organic-replication-434b780e0fe9",
+    "status": "no_answer",
+    "businesses_mentioned_in_order": [],
+    "cited_urls": [],
+    "raw_text": "",
+    "created_at": "2026-12-12T06:35:02.931Z"
+  },
+  {
+    "prompt": "replication.group_dinner.1",
+    "run": 2,
+    "engine": "google_ai_mode",
+    "source": "simulated",
+    "snapshot_set_id": "pastis-local-organic-replication-434b780e0fe9",
+    "status": "ok",
+    "businesses_mentioned_in_order": [],
+    "cited_urls": [
+      "https://www.lemon8-app.com/experience/casual-dinner-with-friends-nyc",
+      "https://www.lemon8-app.com/discover/dinner%20spots%20for%20large%20groups%20nyc"
+    ],
+    "raw_text": "Roey's — “Roey's. Roey's is an ideal spot for a casual dinner with friends, a fun gathering with friends. the perfect place to go with friends and share ...” [1]\nSan Marzano — “nycfoodreview #lemon8partner #birthday #biggroups San Marzano” [2]\n12 Chairs Cafe — “Restaurants like 12 Chairs Cafe provide not only an extensive menu but also a lively atmosphere that caters to dining with friends or family. For those ...” [2]",
+    "created_at": "2026-12-12T06:35:04.345Z"
+  },
+  {
+    "prompt": "replication.group_dinner.2",
+    "run": 0,
+    "engine": "google_ai_mode",
+    "source": "simulated",
+    "snapshot_set_id": "pastis-local-organic-replication-434b780e0fe9",
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+      "serafina_meatpacking",
+      "the_mary_lane",
+      "rh_rooftop_restaurant_at_rh_new_york",
+      "rh_rooftop_restaurant"
+    ],
+    "cited_urls": [
+      "https://www.tripadvisor.co.nz/ShowTopic-g60763-i5-k14328014-Best_Group_Casual_Restaurant-New_York_City_New_York.html",
+      "https://www.google.com/maps"
+    ],
+    "raw_text": "the Frying Pan — “the Frying Pan in Chelsea/ Meat packing district. has larger group seating. virtually every restaurant in NYC can accommodate 6 people dining ...” [1]\nSerafina Meatpacking — “7 9th Ave, New York, NY 10014” [2]\nThe Mary Lane — “99 Bank St, New York, NY 10014” [3]\nRH Rooftop Restaurant at RH New York — “9 9th Ave, New York, NY 10014” [4]",
+    "created_at": "2026-12-12T06:35:06.188Z"
+  },
+  {
+    "prompt": "replication.group_dinner.2",
+    "run": 1,
+    "engine": "google_ai_mode",
+    "source": "simulated",
+    "snapshot_set_id": "pastis-local-organic-replication-434b780e0fe9",
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+      "serafina_meatpacking"
+    ],
+    "cited_urls": [
+      "https://www.tripadvisor.co.nz/ShowTopic-g60763-i5-k14328014-Best_Group_Casual_Restaurant-New_York_City_New_York.html",
+      "https://www.lemon8-app.com/experience/company-dinners-for-if-group",
+      "https://www.google.com/maps"
+    ],
+    "raw_text": "the Frying Pan — “the Frying Pan in Chelsea/ Meat packing district. has larger group seating. virtually every restaurant in NYC can accommodate 6 people dining ...” [1]\n12 Chairs Cafe — “With its lively ambiance and extensive menu, 12 Chairs Cafe is a fantastic option for team dinners where everyone can find something they love.” [2]\nSerafina Meatpacking — “7 9th Ave, New York, NY 10014” [3]",
+    "created_at": "2026-12-12T06:35:08.338Z"
+  },
+  {
+    "prompt": "replication.group_dinner.2",
+    "run": 2,
+    "engine": "google_ai_mode",
+    "source": "simulated",
+    "snapshot_set_id": "pastis-local-organic-replication-434b780e0fe9",
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+      "rh_rooftop_restaurant_at_rh_new_york",
+      "rh_rooftop_restaurant",
+      "serafina_meatpacking",
+      "the_mary_lane"
+    ],
+    "cited_urls": [
+      "https://www.tripadvisor.co.nz/ShowTopic-g60763-i5-k14328014-Best_Group_Casual_Restaurant-New_York_City_New_York.html",
+      "https://www.google.com/maps"
+    ],
+    "raw_text": "the Frying Pan — “the Frying Pan in Chelsea/ Meat packing district. has larger group seating. virtually every restaurant in NYC can accommodate 6 people dining ...” [1]\nRH Rooftop Restaurant at RH New York — “9 9th Ave, New York, NY 10014” [2]\nSerafina Meatpacking — “7 9th Ave, New York, NY 10014” [3]\nThe Mary Lane — “99 Bank St, New York, NY 10014” [4]",
+    "created_at": "2026-12-12T06:35:08.902Z"
+  },
+  {
+    "prompt": "replication.group_dinner.3",
+    "run": 0,
+    "engine": "google_ai_mode",
+    "source": "simulated",
+    "snapshot_set_id": "pastis-local-organic-replication-434b780e0fe9",
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+      "rorys_rooftop_bar",
+      "cookshop"
+    ],
+    "cited_urls": [
+      "https://www.google.com/maps",
+      "https://avitalexperiences.com/resources/restaurants-for-large-groups-nyc/"
+    ],
+    "raw_text": "Rory's Rooftop Bar — “446 W 14th St, New York, NY 10014” [1]\nCookshop — “156 10th Ave, New York, NY 10011” [2]\nJajaja Mexicana — “Large Groups NYC · La Goulue · 7. Cafe China · 8. Jajaja Mexicana · Black Barn · Patroon · 14. Quality Bistro · 15. 53 · 16. Butter.” [3]",
+    "created_at": "2026-12-12T06:35:10.489Z"
+  },
+  {
+    "prompt": "replication.group_dinner.3",
+    "run": 1,
+    "engine": "google_ai_mode",
+    "source": "simulated",
+    "snapshot_set_id": "pastis-local-organic-replication-434b780e0fe9",
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+      "cookshop",
+      "rorys_rooftop_bar"
+    ],
+    "cited_urls": [
+      "https://www.google.com/maps",
+      "https://avitalexperiences.com/resources/restaurants-for-large-groups-nyc/"
+    ],
+    "raw_text": "Cookshop — “American” [1]\nRory's Rooftop Bar — “Restaurant” [2]\nJajaja Mexicana — “Large Groups NYC · La Goulue · 7. Cafe China · 8. Jajaja Mexicana · Black Barn · Patroon · 14. Quality Bistro · 15. 53 · 16. Butter.” [3]",
+    "created_at": "2026-12-12T06:36:08.040Z"
+  },
+  {
+    "prompt": "replication.group_dinner.3",
+    "run": 2,
+    "engine": "google_ai_mode",
+    "source": "simulated",
+    "snapshot_set_id": "pastis-local-organic-replication-434b780e0fe9",
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+      "rorys_rooftop_bar",
+      "cookshop"
+    ],
+    "cited_urls": [
+      "https://www.google.com/maps"
+    ],
+    "raw_text": "Rory's Rooftop Bar — “Restaurant” [1]\nCookshop — “American” [2]",
+    "created_at": "2026-12-12T06:35:12.639Z"
+  },
+  {
+    "prompt": "replication.group_dinner.4",
+    "run": 0,
+    "engine": "google_ai_mode",
+    "source": "simulated",
+    "snapshot_set_id": "pastis-local-organic-replication-434b780e0fe9",
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+      "serafina_meatpacking",
+      "estelles",
+      "barbuto"
+    ],
+    "cited_urls": [
+      "https://www.google.com/maps"
+    ],
+    "raw_text": "Serafina Meatpacking — “7 9th Ave, New York, NY 10014” [1]\nEstelle's — “18 9th Ave, New York, NY 10014” [2]\nBarbuto — “113 Horatio St, New York, NY 10014” [3]",
+    "created_at": "2026-12-12T06:35:15.652Z"
+  },
+  {
+    "prompt": "replication.group_dinner.4",
+    "run": 1,
+    "engine": "google_ai_mode",
+    "source": "simulated",
+    "snapshot_set_id": "pastis-local-organic-replication-434b780e0fe9",
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+      "serafina_meatpacking",
+      "estelles",
+      "barbuto"
+    ],
+    "cited_urls": [
+      "https://www.google.com/maps"
+    ],
+    "raw_text": "Serafina Meatpacking — “7 9th Ave, New York, NY 10014” [1]\nEstelle's — “18 9th Ave, New York, NY 10014” [2]\nBarbuto — “113 Horatio St, New York, NY 10014” [3]",
+    "created_at": "2026-12-12T06:35:15.492Z"
+  },
+  {
+    "prompt": "replication.group_dinner.4",
+    "run": 2,
+    "engine": "google_ai_mode",
+    "source": "simulated",
+    "snapshot_set_id": "pastis-local-organic-replication-434b780e0fe9",
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+      "serafina_meatpacking",
+      "estelles"
+    ],
+    "cited_urls": [
+      "https://www.google.com/maps"
+    ],
+    "raw_text": "Serafina Meatpacking — “7 9th Ave, New York, NY 10014” [1]\nEstelle's — “18 9th Ave, New York, NY 10014” [2]",
+    "created_at": "2026-12-12T06:35:17.964Z"
+  },
+  {
+    "prompt": "replication.group_dinner.5",
+    "run": 0,
+    "engine": "google_ai_mode",
+    "source": "simulated",
+    "snapshot_set_id": "pastis-local-organic-replication-434b780e0fe9",
+    "status": "ok",
+    "businesses_mentioned_in_order": [],
+    "cited_urls": [
+      "https://www.google.com/maps"
+    ],
+    "raw_text": "Oscar Wilde — “New American” [1]\nThe Wilson — “American” [2]\nLillie's Victorian Establishment — “Restaurant” [3]",
+    "created_at": "2026-12-12T06:35:20.217Z"
+  },
+  {
+    "prompt": "replication.group_dinner.5",
+    "run": 1,
+    "engine": "google_ai_mode",
+    "source": "simulated",
+    "snapshot_set_id": "pastis-local-organic-replication-434b780e0fe9",
+    "status": "ok",
+    "businesses_mentioned_in_order": [],
+    "cited_urls": [
+      "https://www.google.com/maps"
+    ],
+    "raw_text": "Lillie's Victorian Establishment — “Restaurant” [1]\nThe Wilson — “American” [2]\nOscar Wilde — “New American” [3]",
+    "created_at": "2026-12-12T06:35:19.192Z"
+  },
+  {
+    "prompt": "replication.group_dinner.5",
+    "run": 2,
+    "engine": "google_ai_mode",
+    "source": "simulated",
+    "snapshot_set_id": "pastis-local-organic-replication-434b780e0fe9",
+    "status": "ok",
+    "businesses_mentioned_in_order": [],
+    "cited_urls": [
+      "https://www.google.com/maps"
+    ],
+    "raw_text": "Lillie's Victorian Establishment — “249 W 49th St, New York, NY 10019” [1]\nThe Wilson — “American” [2]\nOscar Wilde — “New American” [3]",
+    "created_at": "2026-12-12T06:35:21.445Z"
+  },
+  {
+    "prompt": "replication.quick_lunch.1",
+    "run": 0,
+    "engine": "google_ai_mode",
+    "source": "simulated",
+    "snapshot_set_id": "pastis-local-organic-replication-434b780e0fe9",
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+      "coppelia",
+      "cookshop"
+    ],
+    "cited_urls": [
+      "https://www.google.com/maps"
+    ],
+    "raw_text": "Coppelia — “Cuban” [1]\nCookshop — “American” [2]",
+    "created_at": "2026-12-12T06:35:21.446Z"
+  },
+  {
+    "prompt": "replication.quick_lunch.1",
+    "run": 1,
+    "engine": "google_ai_mode",
+    "source": "simulated",
+    "snapshot_set_id": "pastis-local-organic-replication-434b780e0fe9",
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+      "coppelia",
+      "cookshop"
+    ],
+    "cited_urls": [
+      "https://www.google.com/maps"
+    ],
+    "raw_text": "Coppelia — “Cuban” [1]\nCookshop — “American” [2]",
+    "created_at": "2026-12-12T06:35:23.289Z"
+  },
+  {
+    "prompt": "replication.quick_lunch.1",
+    "run": 2,
+    "engine": "google_ai_mode",
+    "source": "simulated",
+    "snapshot_set_id": "pastis-local-organic-replication-434b780e0fe9",
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+      "coppelia"
+    ],
+    "cited_urls": [
+      "https://www.google.com/maps"
+    ],
+    "raw_text": "Coppelia — “207 W 14th St, New York, NY 10011” [1]",
+    "created_at": "2026-12-12T06:35:25.007Z"
+  },
+  {
+    "prompt": "replication.quick_lunch.2",
+    "run": 0,
+    "engine": "google_ai_mode",
+    "source": "simulated",
+    "snapshot_set_id": "pastis-local-organic-replication-434b780e0fe9",
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+      "shake_shack_meatpacking_district",
+      "ny_grill_and_deli"
+    ],
+    "cited_urls": [
+      "https://www.google.com/maps",
+      "https://www.facebook.com/fb-answers/best-24-hour-restaurants-in-meatpacking-district-new-york-city/"
+    ],
+    "raw_text": "Shake Shack Meatpacking District — “Hamburger restaurant” [1]\nNY GRILL AND DELI — “Deli” [2]\nMidnight Express Diner — “option, though it's not 24 hours and it's pricey. Midnight Express Diner – The 24/7 ...” [3]",
+    "created_at": "2026-12-12T06:35:26.718Z"
+  },
+  {
+    "prompt": "replication.quick_lunch.2",
+    "run": 1,
+    "engine": "google_ai_mode",
+    "source": "simulated",
+    "snapshot_set_id": "pastis-local-organic-replication-434b780e0fe9",
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+      "shake_shack_meatpacking_district",
+      "ny_grill_and_deli",
+      "the_standard_grill"
+    ],
+    "cited_urls": [
+      "https://www.google.com/maps",
+      "https://blog.giftya.com/article/here-are-the-best-restaurants-in-the-meatpacking-district-nyc",
+      "https://www.facebook.com/fb-answers/best-24-hour-restaurants-in-meatpacking-district-new-york-city/"
+    ],
+    "raw_text": "Shake Shack Meatpacking District — “Hamburger restaurant” [1]\nNY GRILL AND DELI — “Deli” [2]\nThe Standard Grill — “The Standard Grill is also serving breakfast, lunch, and brunch, as well as happy hour. No matter the time of day you come, don't forget to check out their ...” [3]\nMidnight Express Diner — “option, though it's not 24 hours and it's pricey. Midnight Express Diner – The 24/7 ...” [4]",
+    "created_at": "2026-12-12T06:35:26.965Z"
+  },
+  {
+    "prompt": "replication.quick_lunch.2",
+    "run": 2,
+    "engine": "google_ai_mode",
+    "source": "simulated",
+    "snapshot_set_id": "pastis-local-organic-replication-434b780e0fe9",
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+      "shake_shack_meatpacking_district",
+      "the_standard_grill",
+      "ny_grill_and_deli"
+    ],
+    "cited_urls": [
+      "https://www.google.com/maps",
+      "https://blog.giftya.com/article/here-are-the-best-restaurants-in-the-meatpacking-district-nyc",
+      "https://www.facebook.com/fb-answers/best-24-hour-restaurants-in-meatpacking-district-new-york-city/"
+    ],
+    "raw_text": "Shake Shack Meatpacking District — “Shake Shack Meatpacking District” [1]\nThe Standard Grill — “The Standard Grill is also serving breakfast, lunch, and brunch, as well as happy hour. No matter the time of day you come, don't forget to check out their ...” [2]\nNY GRILL AND DELI — “Deli” [3]\nMidnight Express Diner — “option, though it's not 24 hours and it's pricey. Midnight Express Diner – The 24/7 ...” [4]",
+    "created_at": "2026-12-12T06:35:29.841Z"
+  },
+  {
+    "prompt": "replication.quick_lunch.3",
+    "run": 0,
+    "engine": "google_ai_mode",
+    "source": "simulated",
+    "snapshot_set_id": "pastis-local-organic-replication-434b780e0fe9",
+    "status": "ok",
+    "businesses_mentioned_in_order": [],
+    "cited_urls": [
+      "https://www.yelp.com/search",
+      "https://m.yelp.com/search"
+    ],
+    "raw_text": "Saladworks Midtown West — “They offer a customizable, health-focused menu featuring signature salads, wraps, warm grain bowls, panini melts, and soups.\" See more reviews for this ...” [1]\nThis Bowl — “Grain Bowls Healthy. This Bowl 4.1 (165 reviews) 0.4 mi 65 Bleecker St, New York, NY 10012. Service was super quick and efficient. [contact redacted]” [2]\nChloe's — “laces near Washington Square N, New York, NY ; 1. Chloe's · (133 reviews) · 185 Bleecker St, New York, NY 10012. [contact redacted].” [3]\nSoma Salads — “1. This Bowl · 2. Terra Mediterrania · 3. Soma Salads · 4. Little Ruby's West Village · 5. Bonberi Mart · 6. Mrs Green · 7. Hungry Llama · 8. Taboonette.” [4]",
+    "created_at": "2026-12-12T06:35:31.773Z"
+  },
+  {
+    "prompt": "replication.quick_lunch.3",
+    "run": 1,
+    "engine": "google_ai_mode",
+    "source": "simulated",
+    "snapshot_set_id": "pastis-local-organic-replication-434b780e0fe9",
+    "status": "ok",
+    "businesses_mentioned_in_order": [],
+    "cited_urls": [
+      "https://www.yelp.com/search"
+    ],
+    "raw_text": "This Bowl — “Grain Bowls Healthy. This Bowl 4.1 (165 reviews) 0.4 mi 65 Bleecker St, New York, NY 10012. Service was super quick and efficient. [contact redacted]” [1]\nChloe's — “laces near Washington Square N, New York, NY ; 1. Chloe's · (133 reviews) · 185 Bleecker St, New York, NY 10012. [contact redacted].” [2]\nSaladworks — “They offer a customizable, health-focused menu featuring signature salads, wraps, warm grain bowls, panini melts, and soups.\" See more reviews for this ...” [3]",
+    "created_at": "2026-12-12T06:35:30.573Z"
+  },
+  {
+    "prompt": "replication.quick_lunch.3",
+    "run": 2,
+    "engine": "google_ai_mode",
+    "source": "simulated",
+    "snapshot_set_id": "pastis-local-organic-replication-434b780e0fe9",
+    "status": "ok",
+    "businesses_mentioned_in_order": [],
+    "cited_urls": [
+      "https://www.yelp.com/search",
+      "https://m.yelp.com/search"
+    ],
+    "raw_text": "This Bowl — “Grain Bowls Healthy. This Bowl 4.1 (165 reviews) 0.4 mi 65 Bleecker St, New York, NY 10012. Service was super quick and efficient. [contact redacted]” [1]\nChloe's — “laces near Washington Square N, New York, NY ; 1. Chloe's · (133 reviews) · 185 Bleecker St, New York, NY 10012. [contact redacted].” [2]\nSoma Salads — “1. This Bowl · 2. Terra Mediterrania · 3. Soma Salads · 4. Little Ruby's West Village · 5. Bonberi Mart · 6. Mrs Green · 7. Hungry Llama · 8. Taboonette.” [3]\nMrs Green — “Little Ruby's West Village · 5. Bonberi Mart · 6. Mrs Green · 7. Hungry Llama · 8. Taboonette.” [3]\nLittle Ruby's West Village — “owl · 2. Terra Mediterrania · 3. Soma Salads · 4. Little Ruby's West Village · 5. Bonberi Mart · 6. Mrs Green · 7. Hungry Llama · 8. Taboonette.” [3]",
+    "created_at": "2026-12-12T06:35:35.656Z"
+  },
+  {
+    "prompt": "replication.quick_lunch.4",
+    "run": 0,
+    "engine": "google_ai_mode",
+    "source": "simulated",
+    "snapshot_set_id": "pastis-local-organic-replication-434b780e0fe9",
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+      "frenchette_bakery_at_the_whitney",
+      "greenwhich_cafe"
+    ],
+    "cited_urls": [
+      "https://whitney.org/press/dining",
+      "https://www.google.com/maps"
+    ],
+    "raw_text": "Frenchette Bakery at the Whitney — “The new Frenchette Bakery at the Whitney offers a grab-and-go bakery [contact redacted]” [1]\nGreenwhich Café — “Deli” [2]\nStudio Cafe — “Cafe” [3]",
+    "created_at": "2026-12-12T06:35:34.143Z"
+  },
+  {
+    "prompt": "replication.quick_lunch.4",
+    "run": 1,
+    "engine": "google_ai_mode",
+    "source": "simulated",
+    "snapshot_set_id": "pastis-local-organic-replication-434b780e0fe9",
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+      "frenchette_bakery_at_the_whitney",
+      "greenwhich_cafe"
+    ],
+    "cited_urls": [
+      "https://whitney.org/press/dining",
+      "https://www.google.com/maps"
+    ],
+    "raw_text": "Frenchette Bakery at the Whitney — “The new Frenchette Bakery at the Whitney offers a grab-and-go bakery [contact redacted]” [1]\nGreenwhich Café — “Deli” [2]\nStudio Cafe — “Cafe” [3]",
+    "created_at": "2026-12-12T06:36:08.041Z"
+  },
+  {
+    "prompt": "replication.quick_lunch.4",
+    "run": 2,
+    "engine": "google_ai_mode",
+    "source": "simulated",
+    "snapshot_set_id": "pastis-local-organic-replication-434b780e0fe9",
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+      "frenchette_bakery_at_the_whitney",
+      "greenwhich_cafe"
+    ],
+    "cited_urls": [
+      "https://whitney.org/press/dining",
+      "https://www.google.com/maps"
+    ],
+    "raw_text": "Frenchette Bakery at the Whitney — “The new Frenchette Bakery at the Whitney offers a grab-and-go bakery [contact redacted]” [1]\nGreenwhich Café — “Deli” [2]",
+    "created_at": "2026-12-12T06:35:38.239Z"
+  },
+  {
+    "prompt": "replication.quick_lunch.5",
+    "run": 0,
+    "engine": "google_ai_mode",
+    "source": "simulated",
+    "snapshot_set_id": "pastis-local-organic-replication-434b780e0fe9",
+    "status": "no_answer",
+    "businesses_mentioned_in_order": [],
+    "cited_urls": [],
+    "raw_text": "",
+    "created_at": "2026-12-12T06:35:39.776Z"
+  },
+  {
+    "prompt": "replication.quick_lunch.5",
+    "run": 1,
+    "engine": "google_ai_mode",
+    "source": "simulated",
+    "snapshot_set_id": "pastis-local-organic-replication-434b780e0fe9",
+    "status": "no_answer",
+    "businesses_mentioned_in_order": [],
+    "cited_urls": [],
+    "raw_text": "",
+    "created_at": "2026-12-12T06:35:40.696Z"
+  },
+  {
+    "prompt": "replication.quick_lunch.5",
+    "run": 2,
+    "engine": "google_ai_mode",
+    "source": "simulated",
+    "snapshot_set_id": "pastis-local-organic-replication-434b780e0fe9",
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+      "pastis",
+      "bangkok_supper_club"
+    ],
+    "cited_urls": [
+      "https://www.lemon8-app.com/experience/best-lunch-places-in-the-meatpacking-district"
+    ],
+    "raw_text": "Pastis — “A classic French bistro, Pastis is famous for its French onion soup and has become a staple in the Meatpacking District. The bustling atmosphere makes it perfect for brunch, and the wait is well worth it. The **French onion soup** is a crow” [1]\nBangkok Supper Club — “oking for an unforgettable dining experience, the Bangkok Supper Club is a must-visit. This restaurant offers a vibrant ambiance and a cocktail menu that is simply out of this world. Be sure to try the **truffled pandan cocktail**, which is” [1]\nMollusca — “Mollusca is a luxurious seafood restaurant that specializes in fresh fish and pasta. With a menu curated by a” [1]",
+    "created_at": "2026-12-12T06:35:41.618Z"
+  },
+  {
+    "prompt": "replication.drinks.1",
+    "run": 0,
+    "engine": "google_ai_mode",
+    "source": "simulated",
+    "snapshot_set_id": "pastis-local-organic-replication-434b780e0fe9",
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+      "tavern_on_jane",
+      "chelsea_living_room",
+      "the_living_room",
+      "le_bain"
+    ],
+    "cited_urls": [
+      "https://www.google.com/maps",
+      "https://www.facebook.com/fb-answers/best-bars-in-meatpacking-district-nyc/"
+    ],
+    "raw_text": "Tavern On Jane — “Bar” [1]\nChelsea Living Room — “Bar” [2]\nLe Bain — “r rooftop drinks with Hudson River views, head to Le Bain & The Standard or the Gansevoort Hotel rooftop lounge in the Meatpacking District.” [3]",
+    "created_at": "2026-12-12T06:35:44.075Z"
+  },
+  {
+    "prompt": "replication.drinks.1",
+    "run": 1,
+    "engine": "google_ai_mode",
+    "source": "simulated",
+    "snapshot_set_id": "pastis-local-organic-replication-434b780e0fe9",
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+      "le_bain",
+      "tavern_on_jane"
+    ],
+    "cited_urls": [
+      "https://www.facebook.com/fb-answers/best-bars-in-meatpacking-district-nyc/",
+      "https://www.google.com/maps"
+    ],
+    "raw_text": "Le Bain & The Standard — “r rooftop drinks with Hudson River views, head to Le Bain & The Standard or the Gansevoort Hotel rooftop lounge in the Meatpacking District.” [1]\nGansevoort Hotel rooftop lounge — “iver views, head to Le Bain & The Standard or the Gansevoort Hotel rooftop lounge in the Meatpacking District.” [1]\nTavern On Jane — “Bar” [2]",
+    "created_at": "2026-12-12T06:35:46.429Z"
+  },
+  {
+    "prompt": "replication.drinks.1",
+    "run": 2,
+    "engine": "google_ai_mode",
+    "source": "simulated",
+    "snapshot_set_id": "pastis-local-organic-replication-434b780e0fe9",
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+      "tavern_on_jane",
+      "le_bain",
+      "the_standard_grill",
+      "wild",
+      "rh_rooftop_restaurant"
+    ],
+    "cited_urls": [
+      "https://www.google.com/maps",
+      "https://www.facebook.com/fb-answers/best-bars-in-meatpacking-district-nyc/",
+      "https://www.tripadvisor.com/Restaurants-g60763-zfd10647-zfn7212958-New_York_City_New_York-Sandwiches.html"
+    ],
+    "raw_text": "Tavern On Jane — “Bar” [1]\nLe Bain & The Standard — “r rooftop drinks with Hudson River views, head to Le Bain & The Standard or the Gansevoort Hotel rooftop lounge in the Meatpacking District.” [2]\nThe Standard Grill — “1. The Standard Grill. 4.2. 4.2 of 5 bubbles. (2,086 reviews) · 2. The Wild Son. 4.7. 4.7 of 5 bubbles. (60 reviews) · 3. Rh Rooftop Restaurant ...” [3]",
+    "created_at": "2026-12-12T06:35:46.329Z"
+  },
+  {
+    "prompt": "replication.drinks.2",
+    "run": 0,
+    "engine": "google_ai_mode",
+    "source": "simulated",
+    "snapshot_set_id": "pastis-local-organic-replication-434b780e0fe9",
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+      "rorys_rooftop_bar",
+      "the_standard_biergarten",
+      "the_standard_grill"
+    ],
+    "cited_urls": [
+      "https://rorysrooftop.com/",
+      "https://www.tripadvisor.com/Restaurants-g60763-zfn7212958-zfp6-New_York_City_New_York.html"
+    ],
+    "raw_text": "Rory's Rooftop Bar NYC — “craft cocktails, elevated cuisine, and skyline views. Cozy up in plush seating, enjoy a full menu of vibrant food and beach-y cocktails.” [1]\nThe Standard Biergarten — “1. The Standard Grill. 4.2. 4.2 of 5 bubbles · 2. The Standard Biergarten. 4.2. 4.2 of 5 ...” [2]",
+    "created_at": "2026-12-12T06:35:51.552Z"
+  },
+  {
+    "prompt": "replication.drinks.2",
+    "run": 1,
+    "engine": "google_ai_mode",
+    "source": "simulated",
+    "snapshot_set_id": "pastis-local-organic-replication-434b780e0fe9",
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+      "rorys_rooftop_bar",
+      "entwine_cocktail_bar"
+    ],
+    "cited_urls": [
+      "https://rorysrooftop.com/",
+      "https://ny.eater.com/maps/best-outdoor-bars-drinking-nyc",
+      "https://www.google.com/maps"
+    ],
+    "raw_text": "Rory's Rooftop Bar NYC — “craft cocktails, elevated cuisine, and skyline views. Cozy up in plush seating, enjoy a full menu of vibrant food and beach-y cocktails.” [1]\nThe Biergarten at the Standard — “rinking Spots in NYC · The Hudson · City Winery · The Biergarten at the Standard · The Springs · Temperance · Gilligan's · Sweet and Vicious · Tuffet.” [2]\nEntwine Cocktail Bar — “Cocktail bar” [3]",
+    "created_at": "2026-12-12T06:35:52.571Z"
+  },
+  {
+    "prompt": "replication.drinks.2",
+    "run": 2,
+    "engine": "google_ai_mode",
+    "source": "simulated",
+    "snapshot_set_id": "pastis-local-organic-replication-434b780e0fe9",
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+      "rorys_rooftop_bar",
+      "entwine_cocktail_bar"
+    ],
+    "cited_urls": [
+      "https://rorysrooftop.com/",
+      "https://ny.eater.com/maps/best-outdoor-bars-drinking-nyc",
+      "https://www.google.com/maps"
+    ],
+    "raw_text": "Rory's Rooftop Bar NYC — “craft cocktails, elevated cuisine, and skyline views. Cozy up in plush seating, enjoy a full menu of vibrant food and beach-y cocktails.” [1]\nThe Biergarten at the Standard — “rinking Spots in NYC · The Hudson · City Winery · The Biergarten at the Standard · The Springs · Temperance · Gilligan's · Sweet and Vicious · Tuffet.” [2]\nEntwine Cocktail Bar — “Cocktail bar” [3]",
+    "created_at": "2026-12-12T06:35:53.702Z"
+  },
+  {
+    "prompt": "replication.drinks.3",
+    "run": 0,
+    "engine": "google_ai_mode",
+    "source": "simulated",
+    "snapshot_set_id": "pastis-local-organic-replication-434b780e0fe9",
+    "status": "ok",
+    "businesses_mentioned_in_order": [],
+    "cited_urls": [
+      "https://www.atly.com/location/Local"
+    ],
+    "raw_text": "Local — “Tiny bar with **dark mood lighting** and **minimal seating** creates a **cozy, welcoming atmosphere** that feels like a friend's backyard. Regulars enjoy **free spicy popcorn** and a selection of **unique beers on draft** in a calm, relaxed” [1]",
+    "created_at": "2026-12-12T06:35:54.624Z"
+  },
+  {
+    "prompt": "replication.drinks.3",
+    "run": 1,
+    "engine": "google_ai_mode",
+    "source": "simulated",
+    "snapshot_set_id": "pastis-local-organic-replication-434b780e0fe9",
+    "status": "ok",
+    "businesses_mentioned_in_order": [],
+    "cited_urls": [
+      "https://www.atly.com/location/Local"
+    ],
+    "raw_text": "Local — “Tiny bar with **dark mood lighting** and **minimal seating** creates a **cozy, welcoming atmosphere** that feels like a friend's backyard. Regulars enjoy **free spicy popcorn** and a selection of **unique beers on draft** in a calm, relaxed” [1]",
+    "created_at": "2026-12-12T06:36:09.408Z"
+  },
+  {
+    "prompt": "replication.drinks.3",
+    "run": 2,
+    "engine": "google_ai_mode",
+    "source": "simulated",
+    "snapshot_set_id": "pastis-local-organic-replication-434b780e0fe9",
+    "status": "ok",
+    "businesses_mentioned_in_order": [],
+    "cited_urls": [
+      "https://www.atly.com/location/Local"
+    ],
+    "raw_text": "Local — “Tiny bar with **dark mood lighting** and **minimal seating** creates a **cozy, welcoming atmosphere** that feels like a friend's backyard. Regulars enjoy **free spicy popcorn** and a selection of **unique beers on draft** in a calm, relaxed” [1]",
+    "created_at": "2026-12-12T06:35:55.442Z"
+  },
+  {
+    "prompt": "replication.drinks.4",
+    "run": 0,
+    "engine": "google_ai_mode",
+    "source": "simulated",
+    "snapshot_set_id": "pastis-local-organic-replication-434b780e0fe9",
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+      "brass_monkey",
+      "greenwich_treehouse",
+      "jungle_bird"
+    ],
+    "cited_urls": [
+      "https://www.google.com/maps"
+    ],
+    "raw_text": "Brass Monkey — “55 Little W 12th St, New York, NY 10014” [1]\nGreenwich Treehouse — “46 Greenwich Ave, New York, NY 10011” [2]\nJungle Bird — “174 8th Ave, New York, NY 10011” [3]",
+    "created_at": "2026-12-12T06:35:58.582Z"
+  },
+  {
+    "prompt": "replication.drinks.4",
+    "run": 1,
+    "engine": "google_ai_mode",
+    "source": "simulated",
+    "snapshot_set_id": "pastis-local-organic-replication-434b780e0fe9",
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+      "brass_monkey",
+      "greenwich_treehouse",
+      "jungle_bird"
+    ],
+    "cited_urls": [
+      "https://www.google.com/maps"
+    ],
+    "raw_text": "Brass Monkey — “55 Little W 12th St, New York, NY 10014” [1]\nGreenwich Treehouse — “46 Greenwich Ave, New York, NY 10011” [2]\nJungle Bird — “174 8th Ave, New York, NY 10011” [3]",
+    "created_at": "2026-12-12T06:35:58.514Z"
+  },
+  {
+    "prompt": "replication.drinks.4",
+    "run": 2,
+    "engine": "google_ai_mode",
+    "source": "simulated",
+    "snapshot_set_id": "pastis-local-organic-replication-434b780e0fe9",
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+      "brass_monkey",
+      "greenwich_treehouse",
+      "jungle_bird"
+    ],
+    "cited_urls": [
+      "https://www.google.com/maps"
+    ],
+    "raw_text": "Brass Monkey — “55 Little W 12th St, New York, NY 10014” [1]\nGreenwich Treehouse — “46 Greenwich Ave, New York, NY 10011” [2]\nJungle Bird — “174 8th Ave, New York, NY 10011” [3]",
+    "created_at": "2026-12-12T06:35:58.536Z"
+  },
+  {
+    "prompt": "replication.drinks.5",
+    "run": 0,
+    "engine": "google_ai_mode",
+    "source": "simulated",
+    "snapshot_set_id": "pastis-local-organic-replication-434b780e0fe9",
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+      "gansevoort_rooftop"
+    ],
+    "cited_urls": [
+      "https://www.google.com/maps"
+    ],
+    "raw_text": "Gansevoort Rooftop — “Cocktail bar” [1]",
+    "created_at": "2026-12-12T06:36:03.977Z"
+  },
+  {
+    "prompt": "replication.drinks.5",
+    "run": 1,
+    "engine": "google_ai_mode",
+    "source": "simulated",
+    "snapshot_set_id": "pastis-local-organic-replication-434b780e0fe9",
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+      "gansevoort_rooftop",
+      "rorys_rooftop_bar"
+    ],
+    "cited_urls": [
+      "https://www.google.com/maps"
+    ],
+    "raw_text": "Gansevoort Rooftop — “Cocktail bar” [1]\nRory's Rooftop Bar — “Rory's Rooftop Bar” [2]",
+    "created_at": "2026-12-12T06:36:03.840Z"
+  },
+  {
+    "prompt": "replication.drinks.5",
+    "run": 2,
+    "engine": "google_ai_mode",
+    "source": "simulated",
+    "snapshot_set_id": "pastis-local-organic-replication-434b780e0fe9",
+    "status": "ok",
+    "businesses_mentioned_in_order": [
+      "gansevoort_rooftop"
+    ],
+    "cited_urls": [
+      "https://www.google.com/maps"
+    ],
+    "raw_text": "Gansevoort Rooftop — “Cocktail bar” [1]",
+    "created_at": "2026-12-12T06:36:04.001Z"
+  }
+]

@@ -1,0 +1,877 @@
+[
+ {
+  "prompt": "fresh.date_night.1",
+  "run": 0,
+  "engine": "google_ai_mode",
+  "source": "simulated",
+  "snapshot_set_id": "pastis-local-organic-fresh-a198751bb3d0",
+  "status": "ok",
+  "businesses_mentioned_in_order": [
+   "osteria_nonnino",
+   "pastis"
+  ],
+  "cited_urls": [
+   "https://www.google.com/maps?cid=6440032952394287432",
+   "https://www.google.com/maps?cid=2897382073355641165",
+   "https://www.google.com/maps?cid=8640688977964156173"
+  ],
+  "raw_text": "Osteria Nonnino — “637 Hudson St, New York, NY 10014” [1]\nPastis — “52 Gansevoort St, New York, NY 10014” [2]\nStudio Cafe — “99 Gansevoort St #8, New York, NY 10014” [3]",
+  "created_at": "2026-12-12T06:03:32.839Z"
+ },
+ {
+  "prompt": "fresh.date_night.1",
+  "run": 1,
+  "engine": "google_ai_mode",
+  "source": "simulated",
+  "snapshot_set_id": "pastis-local-organic-fresh-a198751bb3d0",
+  "status": "ok",
+  "businesses_mentioned_in_order": [
+   "pastis",
+   "osteria_nonnino"
+  ],
+  "cited_urls": [
+   "https://www.google.com/maps?cid=2897382073355641165",
+   "https://www.google.com/maps?cid=8640688977964156173",
+   "https://www.google.com/maps?cid=6440032952394287432"
+  ],
+  "raw_text": "Pastis — “Restaurant” [1]\nStudio Cafe — “Cafe” [2]\nOsteria Nonnino — “Italian” [3]",
+  "created_at": "2026-12-12T06:03:31.849Z"
+ },
+ {
+  "prompt": "fresh.date_night.1",
+  "run": 2,
+  "engine": "google_ai_mode",
+  "source": "simulated",
+  "snapshot_set_id": "pastis-local-organic-fresh-a198751bb3d0",
+  "status": "ok",
+  "businesses_mentioned_in_order": [
+   "pastis",
+   "osteria_nonnino"
+  ],
+  "cited_urls": [
+   "https://www.google.com/maps?cid=2897382073355641165",
+   "https://www.google.com/maps?cid=8640688977964156173",
+   "https://www.google.com/maps?cid=6440032952394287432"
+  ],
+  "raw_text": "Pastis — “52 Gansevoort St, New York, NY 10014” [1]\nStudio Cafe — “99 Gansevoort St #8, New York, NY 10014” [2]\nOsteria Nonnino — “637 Hudson St, New York, NY 10014” [3]",
+  "created_at": "2026-12-12T06:03:32.437Z"
+ },
+ {
+  "prompt": "fresh.date_night.2",
+  "run": 0,
+  "engine": "google_ai_mode",
+  "source": "simulated",
+  "snapshot_set_id": "pastis-local-organic-fresh-a198751bb3d0",
+  "status": "ok",
+  "businesses_mentioned_in_order": [
+   "pastis"
+  ],
+  "cited_urls": [
+   "https://dejavunyc.com/top-romantic-dinner-places-nyc-special-nights/",
+   "https://www.tripadvisor.com/Restaurants-g60763-zfn7212662-zfp3-New_York_City_New_York.html",
+   "https://www.google.com/maps?cid=2897382073355641165"
+  ],
+  "raw_text": "Dejavu — “Dejavu, at 394 West Street, is a Mediterranean restaurant and supper club open Thursday to Saturday from 6 PM to 2 AM. The kitchen cooks fresh seafood, premium meats and handmade pastas; for two, the Hamachi Royale, the Truffle Linguine and” [1]\nEmporio — “Romantic Restaurants in Nolita ; 1. Emporio. 4.5. 4.5 of 5 bubbles ; 2. Peasant. 4.2. 4.2 of 5 bubbles ; 3. Musket Room. 4.4. 4.4 of 5 bubbles.” [2]\nPastis — “52 Gansevoort St, New York, NY 10014” [3]",
+  "created_at": "2026-12-12T06:03:36.259Z"
+ },
+ {
+  "prompt": "fresh.date_night.2",
+  "run": 1,
+  "engine": "google_ai_mode",
+  "source": "simulated",
+  "snapshot_set_id": "pastis-local-organic-fresh-a198751bb3d0",
+  "status": "ok",
+  "businesses_mentioned_in_order": [
+   "pastis",
+   "felice_on_hudson",
+   "nerea"
+  ],
+  "cited_urls": [
+   "https://dejavunyc.com/top-romantic-dinner-places-nyc-special-nights/",
+   "https://www.google.com/maps?cid=2897382073355641165",
+   "https://www.google.com/maps?cid=1791891900783710579",
+   "https://www.google.com/maps?cid=16354948927997331170"
+  ],
+  "raw_text": "Dejavu — “Dejavu, at 394 West Street, is a Mediterranean restaurant and supper club open Thursday to Saturday from 6 PM to 2 AM. The kitchen cooks fresh seafood, premium meats and handmade pastas; for two, the Hamachi Royale, the Truffle Linguine and” [1]\nPastis — “52 Gansevoort St, New York, NY 10014” [2]\nFelice on Hudson — “615 Hudson St, New York, NY 10014” [3]\nNerea — “89 Greenwich Ave, New York, NY 10014” [4]",
+  "created_at": "2026-12-12T06:03:36.915Z"
+ },
+ {
+  "prompt": "fresh.date_night.2",
+  "run": 2,
+  "engine": "google_ai_mode",
+  "source": "simulated",
+  "snapshot_set_id": "pastis-local-organic-fresh-a198751bb3d0",
+  "status": "ok",
+  "businesses_mentioned_in_order": [],
+  "cited_urls": [
+   "https://dejavunyc.com/top-romantic-dinner-places-nyc-special-nights/"
+  ],
+  "raw_text": "Dejavu — “A view helps, but the room does most of the work. Dejavu, a romantic restaurant in the West Village, pairs Mediterranean dinner and handcrafted cocktails with live entertainment every Thursday, Friday and Saturday, from 6 PM to 2 AM.” [1]",
+  "created_at": "2026-12-12T06:03:35.851Z"
+ },
+ {
+  "prompt": "fresh.date_night.3",
+  "run": 0,
+  "engine": "google_ai_mode",
+  "source": "simulated",
+  "snapshot_set_id": "pastis-local-organic-fresh-a198751bb3d0",
+  "status": "ok",
+  "businesses_mentioned_in_order": [
+   "osteria_nonnino",
+   "the_standard_grill",
+   "salinas_restaurant"
+  ],
+  "cited_urls": [
+   "https://www.theinfatuation.com/new-york/guides/where-to-eat-best-restaurants-near-the-high-line",
+   "https://www.tripadvisor.com/RestaurantsNear-g60763-d519474-The_High_Line-New_York_City_New_York.html",
+   "https://www.google.com/maps?cid=728256180193949511"
+  ],
+  "raw_text": "Shukette — “For a fun, casual group meal near the High Line, Shukette is our top pick. It's also apparently the top pick for everyone else in the ...” [1]\nOsteria Nonnino — “1. Osteria Nonnino · (218 reviews). Italian, Pizza ; 2. The Standard Grill · (2,086 reviews). American, Bar ; 3. Salinas · (468 reviews).” [2]\nPepe Giallo — “Italian” [3]",
+  "created_at": "2026-12-12T06:03:40.939Z"
+ },
+ {
+  "prompt": "fresh.date_night.3",
+  "run": 1,
+  "engine": "google_ai_mode",
+  "source": "simulated",
+  "snapshot_set_id": "pastis-local-organic-fresh-a198751bb3d0",
+  "status": "ok",
+  "businesses_mentioned_in_order": [
+   "osteria_nonnino",
+   "the_standard_grill",
+   "salinas_restaurant",
+   "cookshop"
+  ],
+  "cited_urls": [
+   "https://www.theinfatuation.com/new-york/guides/where-to-eat-best-restaurants-near-the-high-line",
+   "https://www.tripadvisor.com/RestaurantsNear-g60763-d519474-The_High_Line-New_York_City_New_York.html",
+   "https://www.google.com/maps?cid=728256180193949511",
+   "https://www.google.com/maps?cid=11875603541942705926"
+  ],
+  "raw_text": "Shukette — “For a fun, casual group meal near the High Line, Shukette is our top pick. It's also apparently the top pick for everyone else in the ...” [1]\nOsteria Nonnino — “1. Osteria Nonnino · (218 reviews). Italian, Pizza ; 2. The Standard Grill · (2,086 reviews). American, Bar ; 3. Salinas · (468 reviews).” [2]\nThe Standard Grill — “eria Nonnino · (218 reviews). Italian, Pizza ; 2. The Standard Grill · (2,086 reviews). American, Bar ; 3. Salinas · (468 reviews).” [2]\nPepe Giallo — “Italian” [3]\nCookshop — “American” [4]",
+  "created_at": "2026-12-12T06:03:40.599Z"
+ },
+ {
+  "prompt": "fresh.date_night.3",
+  "run": 2,
+  "engine": "google_ai_mode",
+  "source": "simulated",
+  "snapshot_set_id": "pastis-local-organic-fresh-a198751bb3d0",
+  "status": "ok",
+  "businesses_mentioned_in_order": [
+   "cookshop",
+   "osteria_nonnino",
+   "the_standard_grill",
+   "salinas_restaurant"
+  ],
+  "cited_urls": [
+   "https://www.google.com/maps?cid=728256180193949511",
+   "https://www.google.com/maps?cid=11875603541942705926",
+   "https://www.tripadvisor.com/RestaurantsNear-g60763-d519474-The_High_Line-New_York_City_New_York.html",
+   "https://www.google.com/maps?cid=3541935857283105607"
+  ],
+  "raw_text": "Pepe Giallo — “Italian” [1]\nCookshop — “American” [2]\nOsteria Nonnino — “1. Osteria Nonnino · (218 reviews). Italian, Pizza ; 2. The Standard Grill · (2,086 reviews). American, Bar ; 3. Salinas · (468 reviews).” [3]\nWildflower — “Cocktail bar” [4]",
+  "created_at": "2026-12-12T06:03:41.409Z"
+ },
+ {
+  "prompt": "fresh.cheap_eats.1",
+  "run": 0,
+  "engine": "google_ai_mode",
+  "source": "simulated",
+  "snapshot_set_id": "pastis-local-organic-fresh-a198751bb3d0",
+  "status": "ok",
+  "businesses_mentioned_in_order": [
+   "corner_bistro",
+   "studio_bar"
+  ],
+  "cited_urls": [
+   "https://www.tripadvisor.com/FAQ_Answers-g60763-d106189-t7807930-Types_of_eateries_nearby.html",
+   "https://www.instagram.com/popular/restaurants-near-the-whitney-museum-nyc/"
+  ],
+  "raw_text": "The Corner Bistro — “on budget and inclination. For great burgers try The Corner Bistro which is a short ...” [1]\nBuddhakan — “I'd recommend Buddhakan or Gansevoort Market, depending on budget and inclination. For great burgers try The Corner Bistro which is a short ...” [1]\nGansevoort Market — “I'd recommend Buddhakan or Gansevoort Market, depending on budget and inclination. For great burgers try The Corner Bistro which is a short ...” [1]\nFrenchette Café and Bakery — “Frenchette Café and Bakery on floor 1 serves sandwiches, pastries and seasonal plates, and the 8th floor Studio Bar offers snacks with skyline views” [2]",
+  "created_at": "2026-12-12T06:03:45.169Z"
+ },
+ {
+  "prompt": "fresh.cheap_eats.1",
+  "run": 1,
+  "engine": "google_ai_mode",
+  "source": "simulated",
+  "snapshot_set_id": "pastis-local-organic-fresh-a198751bb3d0",
+  "status": "ok",
+  "businesses_mentioned_in_order": [
+   "corner_bistro",
+   "studio_bar",
+   "la_bonbonniere",
+   "the_little_taco_house",
+   "yummy_stick"
+  ],
+  "cited_urls": [
+   "https://www.tripadvisor.com/FAQ_Answers-g60763-d106189-t7807930-Types_of_eateries_nearby.html",
+   "https://www.instagram.com/popular/restaurants-near-the-whitney-museum-nyc/",
+   "https://www.google.com/maps?cid=5356894645403695975",
+   "https://www.google.com/maps?cid=18405851698638288801",
+   "https://www.google.com/maps?cid=868958707643186543"
+  ],
+  "raw_text": "The Corner Bistro — “on budget and inclination. For great burgers try The Corner Bistro which is a short ...” [1]\nFrenchette Café and Bakery — “Frenchette Café and Bakery on floor 1 serves sandwiches, pastries and seasonal plates, and the 8th floor Studio Bar offers snacks with skyline views” [2]\nLa Bonbonniere — “Diner” [3]\nThe Little Taco House — “Tacos” [4]\nYummy Stick — “Takeout Restaurant” [5]",
+  "created_at": "2026-12-12T06:03:44.350Z"
+ },
+ {
+  "prompt": "fresh.cheap_eats.1",
+  "run": 2,
+  "engine": "google_ai_mode",
+  "source": "simulated",
+  "snapshot_set_id": "pastis-local-organic-fresh-a198751bb3d0",
+  "status": "ok",
+  "businesses_mentioned_in_order": [
+   "corner_bistro",
+   "studio_bar"
+  ],
+  "cited_urls": [
+   "https://www.tripadvisor.com/FAQ_Answers-g60763-d106189-t7807930-Types_of_eateries_nearby.html",
+   "https://www.instagram.com/popular/restaurants-near-the-whitney-museum-nyc/"
+  ],
+  "raw_text": "Buddhakan — “I'd recommend Buddhakan or Gansevoort Market, depending on budget and inclination. For great burgers try The Corner Bistro which is a short ...” [1]\nGansevoort Market — “I'd recommend Buddhakan or Gansevoort Market, depending on budget and inclination. For great burgers try The Corner Bistro which is a short ...” [1]\nThe Corner Bistro — “on budget and inclination. For great burgers try The Corner Bistro which is a short ...” [1]\nFrenchette Café and Bakery — “Frenchette Café and Bakery on floor 1 serves sandwiches, pastries and seasonal plates, and the 8th floor Studio Bar offers snacks with skyline views” [2]",
+  "created_at": "2026-12-12T06:03:44.506Z"
+ },
+ {
+  "prompt": "fresh.cheap_eats.2",
+  "run": 0,
+  "engine": "google_ai_mode",
+  "source": "simulated",
+  "snapshot_set_id": "pastis-local-organic-fresh-a198751bb3d0",
+  "status": "ok",
+  "businesses_mentioned_in_order": [
+   "la_bonbonniere",
+   "bonsignour",
+   "the_little_taco_house"
+  ],
+  "cited_urls": [
+   "https://www.google.com/maps?cid=5356894645403695975",
+   "https://www.google.com/maps?cid=4394608504282725233",
+   "https://www.google.com/maps?cid=18405851698638288801",
+   "https://www.streetdirectory.com/etoday/print_article.php?articleId=wpofjf",
+   "https://www.tripadvisor.com.au/Restaurants-g60763-zfn7102352-zfp16-New_York_City_New_York.html"
+  ],
+  "raw_text": "La Bonbonniere — “Diner” [1]\nBonsignour — “Takeout Restaurant” [2]\nThe Little Taco House — “Tacos” [3]\nGray's Papaya — “Rainbow Falafel is the first place I recommend. Gray's Papaya offers the best. Tony Luke's. price is right making this one of the best cheap places to eat in ...” [4]\nLos Tacos No. 1 — “1. Los Tacos No. 1 · (951 reviews). Mexican, Latin ; 2. Liberty Bagels Midtown · (563 reviews). Bakeries, American ; 3. Best Bagel and Coffee.” [5]",
+  "created_at": "2026-12-12T06:03:49.165Z"
+ },
+ {
+  "prompt": "fresh.cheap_eats.2",
+  "run": 1,
+  "engine": "google_ai_mode",
+  "source": "simulated",
+  "snapshot_set_id": "pastis-local-organic-fresh-a198751bb3d0",
+  "status": "ok",
+  "businesses_mentioned_in_order": [
+   "la_bonbonniere",
+   "the_little_taco_house",
+   "bonsignour"
+  ],
+  "cited_urls": [
+   "https://www.google.com/maps?cid=5356894645403695975",
+   "https://www.google.com/maps?cid=18405851698638288801",
+   "https://www.google.com/maps?cid=4394608504282725233"
+  ],
+  "raw_text": "La Bonbonniere — “Diner” [1]\nThe Little Taco House — “Tacos” [2]\nBonsignour — “Takeout Restaurant” [3]",
+  "created_at": "2026-12-12T06:03:49.164Z"
+ },
+ {
+  "prompt": "fresh.cheap_eats.2",
+  "run": 2,
+  "engine": "google_ai_mode",
+  "source": "simulated",
+  "snapshot_set_id": "pastis-local-organic-fresh-a198751bb3d0",
+  "status": "ok",
+  "businesses_mentioned_in_order": [
+   "the_little_taco_house",
+   "la_bonbonniere",
+   "bonsignour"
+  ],
+  "cited_urls": [
+   "https://www.google.com/maps?cid=18405851698638288801",
+   "https://www.google.com/maps?cid=5356894645403695975",
+   "https://www.google.com/maps?cid=4394608504282725233"
+  ],
+  "raw_text": "The Little Taco House — “Tacos” [1]\nLa Bonbonniere — “Diner” [2]\nBonsignour — “Takeout Restaurant” [3]",
+  "created_at": "2026-12-12T06:03:52.540Z"
+ },
+ {
+  "prompt": "fresh.cheap_eats.3",
+  "run": 0,
+  "engine": "google_ai_mode",
+  "source": "simulated",
+  "snapshot_set_id": "pastis-local-organic-fresh-a198751bb3d0",
+  "status": "ok",
+  "businesses_mentioned_in_order": [
+   "coppelia"
+  ],
+  "cited_urls": [
+   "https://www.dirtcheapnyc.com/cheap-eats-in-chelsea-nyc/",
+   "https://www.google.com/maps?cid=2344270427332109724"
+  ],
+  "raw_text": "Pita Grill — “Cheap Eats in Chelsea NYC · Pita Grill · Dil-e Punjab Deli · Banana Leaf · Commons Chelsea · Seasons Indian Restaurant · The Hummus and Pita Co · Legend · Wrapido.” [1]\nBanana Leaf — “in Chelsea NYC · Pita Grill · Dil-e Punjab Deli · Banana Leaf · Commons Chelsea · Seasons Indian Restaurant · The Hummus and Pita Co · Legend · Wrapido.” [1]\nDil-e Punjab Deli — “Cheap Eats in Chelsea NYC · Pita Grill · Dil-e Punjab Deli · Banana Leaf · Commons Chelsea · Seasons Indian Restaurant · The Hummus and Pita Co · Legend · Wrapido.” [1]\nCoppelia — “Cuban” [2]",
+  "created_at": "2026-12-12T06:03:52.920Z"
+ },
+ {
+  "prompt": "fresh.cheap_eats.3",
+  "run": 1,
+  "engine": "google_ai_mode",
+  "source": "simulated",
+  "snapshot_set_id": "pastis-local-organic-fresh-a198751bb3d0",
+  "status": "ok",
+  "businesses_mentioned_in_order": [],
+  "cited_urls": [
+   "https://www.dirtcheapnyc.com/cheap-eats-in-chelsea-nyc/"
+  ],
+  "raw_text": "Pita Grill — “Cheap Eats in Chelsea NYC · Pita Grill · Dil-e Punjab Deli · Banana Leaf · Commons Chelsea · Seasons Indian Restaurant · The Hummus and Pita Co · Legend · Wrapido.” [1]\nDil-e Punjab Deli — “Cheap Eats in Chelsea NYC · Pita Grill · Dil-e Punjab Deli · Banana Leaf · Commons Chelsea · Seasons Indian Restaurant · The Hummus and Pita Co · Legend · Wrapido.” [1]\nBanana Leaf — “in Chelsea NYC · Pita Grill · Dil-e Punjab Deli · Banana Leaf · Commons Chelsea · Seasons Indian Restaurant · The Hummus and Pita Co · Legend · Wrapido.” [1]\nThe Hummus and Pita Co — “f · Commons Chelsea · Seasons Indian Restaurant · The Hummus and Pita Co · Legend · Wrapido.” [1]\nWrapido — “an Restaurant · The Hummus and Pita Co · Legend · Wrapido.” [1]",
+  "created_at": "2026-12-12T06:03:54.175Z"
+ },
+ {
+  "prompt": "fresh.cheap_eats.3",
+  "run": 2,
+  "engine": "google_ai_mode",
+  "source": "simulated",
+  "snapshot_set_id": "pastis-local-organic-fresh-a198751bb3d0",
+  "status": "ok",
+  "businesses_mentioned_in_order": [
+   "coppelia",
+   "chelsea_square_diner"
+  ],
+  "cited_urls": [
+   "https://www.dirtcheapnyc.com/cheap-eats-in-chelsea-nyc/",
+   "https://www.google.com/maps?cid=2344270427332109724",
+   "https://www.google.com/maps?cid=10340552474527640867"
+  ],
+  "raw_text": "Pita Grill — “Cheap Eats in Chelsea NYC · Pita Grill · Dil-e Punjab Deli · Banana Leaf · Commons Chelsea · Seasons Indian Restaurant · The Hummus and Pita Co · Legend · Wrapido.” [1]\nBanana Leaf — “in Chelsea NYC · Pita Grill · Dil-e Punjab Deli · Banana Leaf · Commons Chelsea · Seasons Indian Restaurant · The Hummus and Pita Co · Legend · Wrapido.” [1]\nDil-e Punjab Deli — “Cheap Eats in Chelsea NYC · Pita Grill · Dil-e Punjab Deli · Banana Leaf · Commons Chelsea · Seasons Indian Restaurant · The Hummus and Pita Co · Legend · Wrapido.” [1]\nCoppelia — “Cuban” [2]\nChelsea Square Diner — “Diner” [3]",
+  "created_at": "2026-12-12T06:03:57.586Z"
+ },
+ {
+  "prompt": "fresh.group_dinner.1",
+  "run": 0,
+  "engine": "google_ai_mode",
+  "source": "simulated",
+  "snapshot_set_id": "pastis-local-organic-fresh-a198751bb3d0",
+  "status": "ok",
+  "businesses_mentioned_in_order": [
+   "pastis",
+   "rh_rooftop_restaurant_at_rh_new_york",
+   "rh_rooftop_restaurant"
+  ],
+  "cited_urls": [
+   "https://www.instagram.com/places/c/ESb_d8K7e/Birthday-Dinner-Restaurants-near-West-Village-New-York-City-NY/",
+   "https://www.littlemavenrestaurant.com/",
+   "https://www.google.com/maps?cid=2897382073355641165",
+   "https://www.google.com/maps?cid=14366891226444778354",
+   "https://www.google.com/maps?cid=9312603855358623759"
+  ],
+  "raw_text": "Rosemary's — “er Birthday dinner restaurants near West Village, Rosemary's 18 Greenwich AveSeasonal Italian farm‑to‑table spot in Greenwich Village; La Lanterna di ...” [1]\nLittle Maven — “A modern American neighborhood restaurant with craft cocktails and an extensive wine program. 11:00 PM 10:30 PM 10:00 PM 9:30 PM 9:00 PM 8:30 PM 8:00 PM 7:30 PM” [2]\nPastis — “52 Gansevoort St, New York, NY 10014” [3]\nBoucherie West Village — “99 7th Ave S, New York, NY 10014” [4]\nRH Rooftop Restaurant at RH New York — “9 9th Ave, New York, NY 10014” [5]",
+  "created_at": "2026-12-12T06:03:57.537Z"
+ },
+ {
+  "prompt": "fresh.group_dinner.1",
+  "run": 1,
+  "engine": "google_ai_mode",
+  "source": "simulated",
+  "snapshot_set_id": "pastis-local-organic-fresh-a198751bb3d0",
+  "status": "ok",
+  "businesses_mentioned_in_order": [
+   "pastis",
+   "rh_rooftop_restaurant_at_rh_new_york",
+   "rh_rooftop_restaurant"
+  ],
+  "cited_urls": [
+   "https://www.google.com/maps?cid=2897382073355641165",
+   "https://www.google.com/maps?cid=9312603855358623759",
+   "https://www.google.com/maps?cid=14366891226444778354",
+   "https://www.instagram.com/places/c/ESb_d8K7e/Birthday-Dinner-Restaurants-near-West-Village-New-York-City-NY/"
+  ],
+  "raw_text": "Pastis — “52 Gansevoort St, New York, NY 10014” [1]\nRH Rooftop Restaurant at RH New York — “9 9th Ave, New York, NY 10014” [2]\nBoucherie West Village — “99 7th Ave S, New York, NY 10014” [3]\nRosemary's — “er Birthday dinner restaurants near West Village, Rosemary's 18 Greenwich AveSeasonal Italian farm‑to‑table spot in Greenwich Village; La Lanterna di ...” [4]",
+  "created_at": "2026-12-12T06:03:59.325Z"
+ },
+ {
+  "prompt": "fresh.group_dinner.1",
+  "run": 2,
+  "engine": "google_ai_mode",
+  "source": "simulated",
+  "snapshot_set_id": "pastis-local-organic-fresh-a198751bb3d0",
+  "status": "ok",
+  "businesses_mentioned_in_order": [
+   "pastis",
+   "rh_rooftop_restaurant_at_rh_new_york",
+   "rh_rooftop_restaurant"
+  ],
+  "cited_urls": [
+   "https://www.google.com/maps?cid=2897382073355641165",
+   "https://www.google.com/maps?cid=9312603855358623759",
+   "https://www.instagram.com/places/c/ESb_d8K7e/Birthday-Dinner-Restaurants-near-West-Village-New-York-City-NY/",
+   "https://www.google.com/maps?cid=14366891226444778354"
+  ],
+  "raw_text": "Pastis — “52 Gansevoort St, New York, NY 10014” [1]\nRH Rooftop Restaurant at RH New York — “9 9th Ave, New York, NY 10014” [2]\nRosemary's — “er Birthday dinner restaurants near West Village, Rosemary's 18 Greenwich AveSeasonal Italian farm‑to‑table spot in Greenwich Village; La Lanterna di ...” [3]\nBoucherie West Village — “99 7th Ave S, New York, NY 10014” [4]",
+  "created_at": "2026-12-12T06:04:02.915Z"
+ },
+ {
+  "prompt": "fresh.group_dinner.2",
+  "run": 0,
+  "engine": "google_ai_mode",
+  "source": "simulated",
+  "snapshot_set_id": "pastis-local-organic-fresh-a198751bb3d0",
+  "status": "ok",
+  "businesses_mentioned_in_order": [
+   "rh_rooftop_restaurant_at_rh_new_york",
+   "rh_rooftop_restaurant",
+   "estelles",
+   "pastis"
+  ],
+  "cited_urls": [
+   "https://www.google.com/maps?cid=9312603855358623759",
+   "https://www.google.com/maps?cid=5599932602647435555",
+   "https://www.google.com/maps?cid=2897382073355641165"
+  ],
+  "raw_text": "RH Rooftop Restaurant at RH New York — “RH Rooftop Restaurant at RH New York” [1]\nEstelle's — “American” [2]\nPastis — “Restaurant” [3]",
+  "created_at": "2026-12-12T06:04:00.562Z"
+ },
+ {
+  "prompt": "fresh.group_dinner.2",
+  "run": 1,
+  "engine": "google_ai_mode",
+  "source": "simulated",
+  "snapshot_set_id": "pastis-local-organic-fresh-a198751bb3d0",
+  "status": "ok",
+  "businesses_mentioned_in_order": [
+   "pastis",
+   "rh_rooftop_restaurant_at_rh_new_york",
+   "rh_rooftop_restaurant",
+   "estelles"
+  ],
+  "cited_urls": [
+   "https://www.google.com/maps?cid=2897382073355641165",
+   "https://www.google.com/maps?cid=9312603855358623759",
+   "https://www.google.com/maps?cid=5599932602647435555"
+  ],
+  "raw_text": "Pastis — “52 Gansevoort St, New York, NY 10014” [1]\nRH Rooftop Restaurant at RH New York — “9 9th Ave, New York, NY 10014” [2]\nEstelle's — “18 9th Ave, New York, NY 10014” [3]",
+  "created_at": "2026-12-12T06:04:03.596Z"
+ },
+ {
+  "prompt": "fresh.group_dinner.2",
+  "run": 2,
+  "engine": "google_ai_mode",
+  "source": "simulated",
+  "snapshot_set_id": "pastis-local-organic-fresh-a198751bb3d0",
+  "status": "ok",
+  "businesses_mentioned_in_order": [
+   "pastis",
+   "estelles",
+   "rh_rooftop_restaurant_at_rh_new_york",
+   "rh_rooftop_restaurant"
+  ],
+  "cited_urls": [
+   "https://www.google.com/maps?cid=2897382073355641165",
+   "https://www.google.com/maps?cid=5599932602647435555",
+   "https://www.google.com/maps?cid=9312603855358623759"
+  ],
+  "raw_text": "Pastis — “52 Gansevoort St, New York, NY 10014” [1]\nEstelle's — “18 9th Ave, New York, NY 10014” [2]\nRH Rooftop Restaurant at RH New York — “9 9th Ave, New York, NY 10014” [3]",
+  "created_at": "2026-12-12T06:04:03.497Z"
+ },
+ {
+  "prompt": "fresh.group_dinner.3",
+  "run": 0,
+  "engine": "google_ai_mode",
+  "source": "simulated",
+  "snapshot_set_id": "pastis-local-organic-fresh-a198751bb3d0",
+  "status": "ok",
+  "businesses_mentioned_in_order": [
+   "osteria_nonnino",
+   "serafina_meatpacking"
+  ],
+  "cited_urls": [
+   "https://www.google.com/maps?cid=6440032952394287432",
+   "https://www.google.com/maps?cid=17586914493948206005"
+  ],
+  "raw_text": "Osteria Nonnino — “Italian” [1]\nSerafina Meatpacking — “Restaurant” [2]",
+  "created_at": "2026-12-12T06:04:06.524Z"
+ },
+ {
+  "prompt": "fresh.group_dinner.3",
+  "run": 1,
+  "engine": "google_ai_mode",
+  "source": "simulated",
+  "snapshot_set_id": "pastis-local-organic-fresh-a198751bb3d0",
+  "status": "ok",
+  "businesses_mentioned_in_order": [
+   "osteria_nonnino",
+   "serafina_meatpacking"
+  ],
+  "cited_urls": [
+   "https://www.google.com/maps?cid=6440032952394287432",
+   "https://www.google.com/maps?cid=17586914493948206005"
+  ],
+  "raw_text": "Osteria Nonnino — “637 Hudson St, New York, NY 10014” [1]\nSerafina Meatpacking — “7 9th Ave, New York, NY 10014” [2]",
+  "created_at": "2026-12-12T06:04:07.929Z"
+ },
+ {
+  "prompt": "fresh.group_dinner.3",
+  "run": 2,
+  "engine": "google_ai_mode",
+  "source": "simulated",
+  "snapshot_set_id": "pastis-local-organic-fresh-a198751bb3d0",
+  "status": "ok",
+  "businesses_mentioned_in_order": [
+   "serafina_meatpacking",
+   "osteria_nonnino",
+   "wild"
+  ],
+  "cited_urls": [
+   "https://www.google.com/maps?cid=17586914493948206005",
+   "https://www.google.com/maps?cid=6440032952394287432",
+   "https://www.google.com/maps?cid=18175305289442408288"
+  ],
+  "raw_text": "Serafina Meatpacking — “7 9th Ave, New York, NY 10014” [1]\nOsteria Nonnino — “Italian” [2]\nWild — “535 Hudson St, New York, NY 10014” [3]",
+  "created_at": "2026-12-12T06:04:08.589Z"
+ },
+ {
+  "prompt": "fresh.quick_lunch.1",
+  "run": 0,
+  "engine": "google_ai_mode",
+  "source": "simulated",
+  "snapshot_set_id": "pastis-local-organic-fresh-a198751bb3d0",
+  "status": "ok",
+  "businesses_mentioned_in_order": [
+   "greenwhich_cafe",
+   "tavern_on_jane",
+   "osteria_nonnino",
+   "the_standard_grill"
+  ],
+  "cited_urls": [
+   "https://www.google.com/maps?cid=5793429428146728591",
+   "https://www.google.com/maps?cid=7929946259465693744",
+   "https://www.tripadvisor.de/RestaurantsNear-g60763-d106189-Whitney_Museum_of_American_Art-New_York_City_New_York.html"
+  ],
+  "raw_text": "Greenwhich Café — “Deli” [1]\nTavern On Jane — “American” [2]\nOsteria Nonnino — “1. Osteria Nonnino · (215 Bewertungen). Italienisch, Pizza · Osteria Nonnino · Perfekte Pasta ; 2. The Standard Grill · (2.086 ...” [3]\nThe Standard Grill — “ch, Pizza · Osteria Nonnino · Perfekte Pasta ; 2. The Standard Grill · (2.086 ...” [3]",
+  "created_at": "2026-12-12T06:04:12.193Z"
+ },
+ {
+  "prompt": "fresh.quick_lunch.1",
+  "run": 1,
+  "engine": "google_ai_mode",
+  "source": "simulated",
+  "snapshot_set_id": "pastis-local-organic-fresh-a198751bb3d0",
+  "status": "ok",
+  "businesses_mentioned_in_order": [
+   "greenwhich_cafe",
+   "tavern_on_jane"
+  ],
+  "cited_urls": [
+   "https://www.google.com/maps?cid=5793429428146728591",
+   "https://www.google.com/maps?cid=7929946259465693744",
+   "https://www.google.com/maps?cid=15806743882663694653"
+  ],
+  "raw_text": "Greenwhich Café — “Deli” [1]\nTavern On Jane — “American” [2]\nHole In The Wall — “Australian” [3]",
+  "created_at": "2026-12-12T06:04:12.622Z"
+ },
+ {
+  "prompt": "fresh.quick_lunch.1",
+  "run": 2,
+  "engine": "google_ai_mode",
+  "source": "simulated",
+  "snapshot_set_id": "pastis-local-organic-fresh-a198751bb3d0",
+  "status": "ok",
+  "businesses_mentioned_in_order": [
+   "greenwhich_cafe",
+   "osteria_nonnino",
+   "the_standard_grill",
+   "salinas_restaurant",
+   "tavern_on_jane"
+  ],
+  "cited_urls": [
+   "https://www.google.com/maps?cid=5793429428146728591",
+   "https://www.tripadvisor.it/RestaurantsNear-g60763-d106189-Whitney_Museum_of_American_Art-New_York_City_New_York.html",
+   "https://www.google.com/maps?cid=7929946259465693744"
+  ],
+  "raw_text": "Greenwhich Café — “Deli” [1]\nOsteria Nonnino — “1. Osteria Nonnino · (218 recensioni). Italiana, Pizza ; 2. The Standard Grill · (2086 recensioni). Americana, Bar ; 3. Salinas · (468 recensioni). Spagnola ; 4. Cull ...” [2]\nTavern On Jane — “American” [3]",
+  "created_at": "2026-12-12T06:04:13.232Z"
+ },
+ {
+  "prompt": "fresh.quick_lunch.2",
+  "run": 0,
+  "engine": "google_ai_mode",
+  "source": "simulated",
+  "snapshot_set_id": "pastis-local-organic-fresh-a198751bb3d0",
+  "status": "ok",
+  "businesses_mentioned_in_order": [],
+  "cited_urls": [
+   "https://www.google.com/maps?cid=14238790357837720766",
+   "https://www.google.com/maps?cid=4605874878970830082",
+   "https://www.google.com/maps?cid=12443939493513616055"
+  ],
+  "raw_text": "Salt Hank’s — “Sandwich” [1]\nGansevoort Liberty Market — “Sandwich” [2]\nNYC FINEST DELI — “Deli” [3]",
+  "created_at": "2026-12-12T06:04:15.991Z"
+ },
+ {
+  "prompt": "fresh.quick_lunch.2",
+  "run": 1,
+  "engine": "google_ai_mode",
+  "source": "simulated",
+  "snapshot_set_id": "pastis-local-organic-fresh-a198751bb3d0",
+  "status": "ok",
+  "businesses_mentioned_in_order": [],
+  "cited_urls": [
+   "https://www.google.com/maps?cid=14238790357837720766",
+   "https://www.google.com/maps?cid=12443939493513616055"
+  ],
+  "raw_text": "Salt Hank's — “Sandwich” [1]\nNYC FINEST DELI — “Deli” [2]",
+  "created_at": "2026-12-12T06:04:16.348Z"
+ },
+ {
+  "prompt": "fresh.quick_lunch.2",
+  "run": 2,
+  "engine": "google_ai_mode",
+  "source": "simulated",
+  "snapshot_set_id": "pastis-local-organic-fresh-a198751bb3d0",
+  "status": "ok",
+  "businesses_mentioned_in_order": [],
+  "cited_urls": [
+   "https://www.google.com/maps?cid=14238790357837720766",
+   "https://www.google.com/maps?cid=12443939493513616055",
+   "https://www.google.com/maps?cid=4605874878970830082"
+  ],
+  "raw_text": "Salt Hank’s — “Sandwich” [1]\nNYC FINEST DELI — “Deli” [2]\nGansevoort Liberty Market — “Sandwich” [3]",
+  "created_at": "2026-12-12T06:04:17.772Z"
+ },
+ {
+  "prompt": "fresh.quick_lunch.3",
+  "run": 0,
+  "engine": "google_ai_mode",
+  "source": "simulated",
+  "snapshot_set_id": "pastis-local-organic-fresh-a198751bb3d0",
+  "status": "ok",
+  "businesses_mentioned_in_order": [
+   "lolos_on_the_water"
+  ],
+  "cited_urls": [
+   "https://www.unionsquareevents.com/little-island/",
+   "https://www.google.com/maps?cid=11474939886169690106",
+   "https://www.google.com/maps?cid=7068555513247154791",
+   "https://www.google.com/maps?cid=2684466330937989324"
+  ],
+  "raw_text": "Union Square Events — “Located in The Play Ground at Little Island, Our menu includes hot dogs, French fries, fresh sandwiches, crisp salads, snacks, Pier 55 in Hudson River Park, at ...” [1]\nMarket 57 — “Food court” [2]\nLolo’s on the Water — “Seafood” [3]\nHudson Clearwater — “New American” [4]",
+  "created_at": "2026-12-12T06:04:20.203Z"
+ },
+ {
+  "prompt": "fresh.quick_lunch.3",
+  "run": 1,
+  "engine": "google_ai_mode",
+  "source": "simulated",
+  "snapshot_set_id": "pastis-local-organic-fresh-a198751bb3d0",
+  "status": "ok",
+  "businesses_mentioned_in_order": [
+   "lolos_on_the_water"
+  ],
+  "cited_urls": [
+   "https://www.unionsquareevents.com/little-island/",
+   "https://www.google.com/maps?cid=11474939886169690106",
+   "https://www.google.com/maps?cid=7068555513247154791",
+   "https://www.google.com/maps?cid=2684466330937989324"
+  ],
+  "raw_text": "Union Square Events — “Located in The Play Ground at Little Island, Our menu includes hot dogs, French fries, fresh sandwiches, crisp salads, snacks, Pier 55 in Hudson River Park, at ...” [1]\nMarket 57 — “Food court” [2]\nLolo’s on the Water — “Seafood” [3]\nHudson Clearwater — “New American” [4]",
+  "created_at": "2026-12-12T06:04:20.874Z"
+ },
+ {
+  "prompt": "fresh.quick_lunch.3",
+  "run": 2,
+  "engine": "google_ai_mode",
+  "source": "simulated",
+  "snapshot_set_id": "pastis-local-organic-fresh-a198751bb3d0",
+  "status": "ok",
+  "businesses_mentioned_in_order": [
+   "lolos_on_the_water"
+  ],
+  "cited_urls": [
+   "https://www.unionsquareevents.com/little-island/",
+   "https://www.google.com/maps?cid=7068555513247154791",
+   "https://www.google.com/maps?cid=11474939886169690106",
+   "https://www.google.com/maps?cid=2684466330937989324"
+  ],
+  "raw_text": "Union Square Events — “Located in The Play Ground at Little Island, Our menu includes hot dogs, French fries, fresh sandwiches, crisp salads, snacks, Pier 55 in Hudson River Park, at ...” [1]\nLolo’s on the Water — “Seafood” [2]\nMarket 57 — “Food court” [3]\nHudson Clearwater — “New American” [4]",
+  "created_at": "2026-12-12T06:04:22.241Z"
+ },
+ {
+  "prompt": "fresh.drinks.1",
+  "run": 0,
+  "engine": "google_ai_mode",
+  "source": "simulated",
+  "snapshot_set_id": "pastis-local-organic-fresh-a198751bb3d0",
+  "status": "ok",
+  "businesses_mentioned_in_order": [
+   "entwine_cocktail_bar",
+   "hudson_bar_and_books",
+   "art_bar",
+   "brass_monkey"
+  ],
+  "cited_urls": [
+   "https://www.google.com/maps?cid=13517382820701408758",
+   "https://www.google.com/maps?cid=17961513772784928377",
+   "https://www.google.com/maps?cid=9745385763831447010",
+   "https://www.yelp.com/search?cflt=bars&find_near=whitney-museum-of-american-art-new-york-4"
+  ],
+  "raw_text": "Entwine Cocktail Bar — “Cocktail bar” [1]\nHudson Bar and Books — “Cocktail bar” [2]\nArt Bar — “Bar” [3]\nBrass Monkey — “1. Brass Monkey · (960 reviews) · 55 Little W 12th St, New York, NY 10014. (917) 765-6746 ; 2. El Bar · (20 reviews) · 25 11th Ave, New York, NY 10011. (646) 475- ...” [4]",
+  "created_at": "2026-12-12T06:04:24.138Z"
+ },
+ {
+  "prompt": "fresh.drinks.1",
+  "run": 1,
+  "engine": "google_ai_mode",
+  "source": "simulated",
+  "snapshot_set_id": "pastis-local-organic-fresh-a198751bb3d0",
+  "status": "ok",
+  "businesses_mentioned_in_order": [
+   "hudson_bar_and_books",
+   "entwine_cocktail_bar",
+   "art_bar",
+   "brass_monkey"
+  ],
+  "cited_urls": [
+   "https://www.google.com/maps?cid=17961513772784928377",
+   "https://www.google.com/maps?cid=13517382820701408758",
+   "https://www.google.com/maps?cid=9745385763831447010",
+   "https://www.yelp.com/search?cflt=bars&find_near=whitney-museum-of-american-art-new-york-4"
+  ],
+  "raw_text": "Hudson Bar and Books — “Cocktail bar” [1]\nEntwine Cocktail Bar — “Cocktail bar” [2]\nArt Bar — “Bar” [3]\nBrass Monkey — “1. Brass Monkey · (960 reviews) · 55 Little W 12th St, New York, NY 10014. (917) 765-6746 ; 2. El Bar · (20 reviews) · 25 11th Ave, New York, NY 10011. (646) 475- ...” [4]\nEl Bar — “12th St, New York, NY 10014. (917) 765-6746 ; 2. El Bar · (20 reviews) · 25 11th Ave, New York, NY 10011. (646) 475- ...” [4]",
+  "created_at": "2026-12-12T06:04:24.079Z"
+ },
+ {
+  "prompt": "fresh.drinks.1",
+  "run": 2,
+  "engine": "google_ai_mode",
+  "source": "simulated",
+  "snapshot_set_id": "pastis-local-organic-fresh-a198751bb3d0",
+  "status": "ok",
+  "businesses_mentioned_in_order": [
+   "hudson_bar_and_books",
+   "entwine_cocktail_bar",
+   "art_bar",
+   "brass_monkey"
+  ],
+  "cited_urls": [
+   "https://www.google.com/maps?cid=17961513772784928377",
+   "https://www.google.com/maps?cid=13517382820701408758",
+   "https://www.google.com/maps?cid=9745385763831447010",
+   "https://www.yelp.com/search?cflt=bars&find_near=whitney-museum-of-american-art-new-york-4"
+  ],
+  "raw_text": "Hudson Bar and Books — “Cocktail bar” [1]\nEntwine Cocktail Bar — “Cocktail bar” [2]\nArt Bar — “Bar” [3]\nBrass Monkey — “1. Brass Monkey · (960 reviews) · 55 Little W 12th St, New York, NY 10014. (917) 765-6746 ; 2. El Bar · (20 reviews) · 25 11th Ave, New York, NY 10011. (646) 475- ...” [4]\nEl Bar — “12th St, New York, NY 10014. (917) 765-6746 ; 2. El Bar · (20 reviews) · 25 11th Ave, New York, NY 10011. (646) 475- ...” [4]",
+  "created_at": "2026-12-12T06:04:26.099Z"
+ },
+ {
+  "prompt": "fresh.drinks.2",
+  "run": 0,
+  "engine": "google_ai_mode",
+  "source": "simulated",
+  "snapshot_set_id": "pastis-local-organic-fresh-a198751bb3d0",
+  "status": "ok",
+  "businesses_mentioned_in_order": [
+   "the_happiest_hour",
+   "brass_monkey",
+   "common_ground_bar"
+  ],
+  "cited_urls": [
+   "https://www.google.com/maps?cid=5291030283341865841",
+   "https://www.google.com/maps?cid=5894877601649941087",
+   "https://www.google.com/maps?cid=12496583555402672150"
+  ],
+  "raw_text": "The Happiest Hour — “The Happiest Hour” [1]\nBrass Monkey — “55 Little W 12th St, New York, NY 10014” [2]\nCommon Ground Bar — “63 Gansevoort St, New York, NY 10014” [3]",
+  "created_at": "2026-12-12T06:04:29.046Z"
+ },
+ {
+  "prompt": "fresh.drinks.2",
+  "run": 1,
+  "engine": "google_ai_mode",
+  "source": "simulated",
+  "snapshot_set_id": "pastis-local-organic-fresh-a198751bb3d0",
+  "status": "ok",
+  "businesses_mentioned_in_order": [
+   "common_ground_bar",
+   "brass_monkey",
+   "the_happiest_hour"
+  ],
+  "cited_urls": [
+   "https://www.yelp.com/search?find_desc=Happy+Hour&find_near=vol-de-nuit-new-york",
+   "https://www.google.com/maps?cid=12496583555402672150",
+   "https://www.google.com/maps?cid=5894877601649941087",
+   "https://www.google.com/maps?cid=5291030283341865841"
+  ],
+  "raw_text": "Vol de Nuit — “Yes, they offer happy hour on weekdays from 3:00pm to 6:00pm. Happy hour features $10 mini martinis and some discounted cocktails.” [1]\nCommon Ground Bar — “63 Gansevoort St, New York, NY 10014” [2]\nBrass Monkey — “55 Little W 12th St, New York, NY 10014” [3]\nThe Happiest Hour — “121 W 10th St, New York, NY 10011” [4]",
+  "created_at": "2026-12-12T06:04:29.573Z"
+ },
+ {
+  "prompt": "fresh.drinks.2",
+  "run": 2,
+  "engine": "google_ai_mode",
+  "source": "simulated",
+  "snapshot_set_id": "pastis-local-organic-fresh-a198751bb3d0",
+  "status": "ok",
+  "businesses_mentioned_in_order": [
+   "the_happiest_hour",
+   "common_ground_bar",
+   "brass_monkey"
+  ],
+  "cited_urls": [
+   "https://www.yelp.com/search?find_desc=Happy+Hour&find_near=vol-de-nuit-new-york",
+   "https://www.google.com/maps?cid=5291030283341865841",
+   "https://www.google.com/maps?cid=12496583555402672150",
+   "https://www.google.com/maps?cid=5894877601649941087"
+  ],
+  "raw_text": "Vol de Nuit — “Yes, they offer happy hour on weekdays from 3:00pm to 6:00pm. Happy hour features $10 mini martinis and some discounted cocktails.” [1]\nThe Happiest Hour — “121 W 10th St, New York, NY 10011” [2]\nCommon Ground Bar — “63 Gansevoort St, New York, NY 10014” [3]\nBrass Monkey — “55 Little W 12th St, New York, NY 10014” [4]",
+  "created_at": "2026-12-12T06:04:31.238Z"
+ },
+ {
+  "prompt": "fresh.drinks.3",
+  "run": 0,
+  "engine": "google_ai_mode",
+  "source": "simulated",
+  "snapshot_set_id": "pastis-local-organic-fresh-a198751bb3d0",
+  "status": "ok",
+  "businesses_mentioned_in_order": [
+   "employees_only"
+  ],
+  "cited_urls": [
+   "https://www.google.com/maps?cid=2176793428884481870",
+   "https://www.google.com/maps?cid=5172420886863020591",
+   "https://www.google.com/maps?cid=14475267552738673220"
+  ],
+  "raw_text": "Employees Only — “Bar” [1]\nThe Dickens — “Cocktail bar” [2]\nLittle Rebel — “Bar” [3]",
+  "created_at": "2026-12-12T06:04:34.205Z"
+ },
+ {
+  "prompt": "fresh.drinks.3",
+  "run": 1,
+  "engine": "google_ai_mode",
+  "source": "simulated",
+  "snapshot_set_id": "pastis-local-organic-fresh-a198751bb3d0",
+  "status": "ok",
+  "businesses_mentioned_in_order": [
+   "employees_only"
+  ],
+  "cited_urls": [
+   "https://www.google.com/maps?cid=2176793428884481870",
+   "https://www.google.com/maps?cid=5172420886863020591"
+  ],
+  "raw_text": "Employees Only — “Bar” [1]\nThe Dickens — “Cocktail bar” [2]",
+  "created_at": "2026-12-12T06:04:33.968Z"
+ },
+ {
+  "prompt": "fresh.drinks.3",
+  "run": 2,
+  "engine": "google_ai_mode",
+  "source": "simulated",
+  "snapshot_set_id": "pastis-local-organic-fresh-a198751bb3d0",
+  "status": "ok",
+  "businesses_mentioned_in_order": [
+   "employees_only"
+  ],
+  "cited_urls": [
+   "https://www.google.com/maps?cid=2176793428884481870",
+   "https://www.google.com/maps?cid=5172420886863020591"
+  ],
+  "raw_text": "Employees Only — “Bar” [1]\nThe Dickens — “Cocktail bar” [2]",
+  "created_at": "2026-12-12T06:04:36.870Z"
+ }
+]

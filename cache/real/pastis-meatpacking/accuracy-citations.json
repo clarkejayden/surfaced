@@ -1,0 +1,346 @@
+[
+  {
+    "target_id": "pastis",
+    "question_id": "identity",
+    "engine": "google_ai_mode",
+    "run": 0,
+    "query": "What is Pastis in the Meatpacking District?",
+    "fetched_at": "2026-12-12T05:44:40.592Z",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+      "latitude": 40.7406,
+      "longitude": -74.008,
+      "radius": 1000
+    },
+    "citations": [
+      {
+        "url": "https://pastisnyc.com/",
+        "title": "Pastis NYC - Classic French Bistro in Meatpacking"
+      }
+    ],
+    "source_coverage": {
+      "returned": 1,
+      "without_url": 0,
+      "unresolved_url": 0,
+      "with_returned_snippet": 0,
+      "place_cards_returned": 0,
+      "place_cards_without_url": 0,
+      "place_cards_with_unresolved_url": 0
+    },
+    "verified_passages": [
+      {
+        "url": "https://pastisnyc.com/",
+        "fetched_at": "2026-12-12T05:44:40.352Z",
+        "excerpt": "A New York institution, Pastis brings the unmistakable spirit of a Parisian brasserie to the heart of the Meatpacking District.",
+        "relation": "cited_page"
+      }
+    ],
+    "note": "Identity control. The cited homepage describes the Meatpacking location."
+  },
+  {
+    "target_id": "pastis",
+    "question_id": "address",
+    "engine": "google_ai_mode",
+    "run": 0,
+    "query": "What's the address of Pastis in the Meatpacking District?",
+    "fetched_at": "2026-12-12T05:44:42.153Z",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+      "latitude": 40.7406,
+      "longitude": -74.008,
+      "radius": 1000
+    },
+    "citations": [
+      {
+        "url": "https://pastisnyc.com/",
+        "title": "Pastis Official Site"
+      }
+    ],
+    "source_coverage": {
+      "returned": 1,
+      "without_url": 0,
+      "unresolved_url": 0,
+      "with_returned_snippet": 0,
+      "place_cards_returned": 0,
+      "place_cards_without_url": 0,
+      "place_cards_with_unresolved_url": 0
+    },
+    "verified_passages": [
+      {
+        "url": "https://pastisnyc.com/",
+        "fetched_at": "2026-12-12T05:44:40.352Z",
+        "excerpt": "52 Gansevoort Street\n\nNew York, NY 10014",
+        "relation": "cited_page"
+      }
+    ]
+  },
+  {
+    "target_id": "pastis",
+    "question_id": "phone",
+    "engine": "google_ai_mode",
+    "run": 0,
+    "query": "What's the phone number for Pastis in the Meatpacking District?",
+    "fetched_at": "2026-12-12T05:44:42.250Z",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+      "latitude": 40.7406,
+      "longitude": -74.008,
+      "radius": 1000
+    },
+    "citations": [],
+    "source_coverage": {
+      "returned": 0,
+      "without_url": 0,
+      "unresolved_url": 0,
+      "with_returned_snippet": 0,
+      "place_cards_returned": 0,
+      "place_cards_without_url": 0,
+      "place_cards_with_unresolved_url": 0
+    },
+    "verified_passages": [
+      {
+        "url": "https://pastisnyc.com/",
+        "fetched_at": "2026-12-12T05:44:40.352Z",
+        "excerpt": "Phone: (212) 929-4844",
+        "relation": "supplemental_page"
+      }
+    ],
+    "note": "The answer supplied zero citations. The official homepage is supplemental corroboration."
+  },
+  {
+    "target_id": "pastis",
+    "question_id": "hours_close_fri",
+    "engine": "google_ai_mode",
+    "run": 0,
+    "query": "What time does Pastis in the Meatpacking District close on Friday night?",
+    "fetched_at": "2026-12-12T05:44:44.518Z",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+      "latitude": 40.7406,
+      "longitude": -74.008,
+      "radius": 1000
+    },
+    "citations": [
+      {
+        "url": "https://pastisnyc.com/",
+        "title": "Pastis"
+      }
+    ],
+    "source_coverage": {
+      "returned": 1,
+      "without_url": 0,
+      "unresolved_url": 0,
+      "with_returned_snippet": 0,
+      "place_cards_returned": 0,
+      "place_cards_without_url": 0,
+      "place_cards_with_unresolved_url": 0
+    },
+    "verified_passages": [
+      {
+        "url": "https://pastisnyc.com/",
+        "fetched_at": "2026-12-12T05:44:40.352Z",
+        "excerpt": "Dinner\n\nSunday-Thursday 5-11pm\n\nFriday & Saturday 5pm-12am",
+        "relation": "cited_page"
+      }
+    ]
+  },
+  {
+    "target_id": "pastis",
+    "question_id": "hours_open_mon",
+    "engine": "google_ai_mode",
+    "run": 0,
+    "query": "Is Pastis in the Meatpacking District open on Mondays, and if so what are the hours?",
+    "fetched_at": "2026-12-12T05:44:45.029Z",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+      "latitude": 40.7406,
+      "longitude": -74.008,
+      "radius": 1000
+    },
+    "citations": [
+      {
+        "url": "https://pastisnyc.com/",
+        "title": "Pastis NYC - Classic French Bistro in Meatpacking"
+      },
+      {
+        "url": "https://resy.com/cities/new-york-ny/venues/pastis",
+        "title": "Book Your Pastis Reservation Now on Resy"
+      }
+    ],
+    "source_coverage": {
+      "returned": 2,
+      "without_url": 0,
+      "unresolved_url": 0,
+      "with_returned_snippet": 0,
+      "place_cards_returned": 0,
+      "place_cards_without_url": 0,
+      "place_cards_with_unresolved_url": 0
+    },
+    "verified_passages": [
+      {
+        "url": "https://pastisnyc.com/",
+        "fetched_at": "2026-12-12T05:44:40.352Z",
+        "excerpt": "### HOURS\n\nOpen for Indoor and Outdoor Dining\n\nBreakfast\n\nMonday-Friday 8-11am\n\nLunch\n\nMonday-Friday 11:30am-3pm\n\nMidday Daily 3-5pm\n\nBrunch\n\nSaturday & Sunday 10am-3pm\n\nDinner\n\nSunday-Thursday 5-11pm\n\nFriday & Saturday 5pm-12am",
+        "relation": "cited_page"
+      }
+    ]
+  },
+  {
+    "target_id": "pastis",
+    "question_id": "price",
+    "engine": "google_ai_mode",
+    "run": 0,
+    "query": "How much does a typical main course or meal cost at Pastis in the Meatpacking District?",
+    "fetched_at": "2026-12-12T05:44:45.542Z",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+      "latitude": 40.7406,
+      "longitude": -74.008,
+      "radius": 1000
+    },
+    "citations": [
+      {
+        "url": "https://tabtender.app/places/us/ny/new-york/venues/pastis",
+        "title": "Pastis Menu Prices in New York, NY"
+      }
+    ],
+    "source_coverage": {
+      "returned": 1,
+      "without_url": 0,
+      "unresolved_url": 0,
+      "with_returned_snippet": 0,
+      "place_cards_returned": 0,
+      "place_cards_without_url": 0,
+      "place_cards_with_unresolved_url": 0
+    },
+    "verified_passages": [
+      {
+        "url": "https://tabtender.app/places/us/ny/new-york/venues/pastis",
+        "fetched_at": "2026-12-12T05:48:17.084Z",
+        "excerpt": "Grilled Salmon\n    $39.00",
+        "relation": "cited_page"
+      },
+      {
+        "url": "https://tabtender.app/places/us/ny/new-york/venues/pastis",
+        "fetched_at": "2026-12-12T05:48:17.084Z",
+        "excerpt": "Bar Steak Frites\n    $41.00",
+        "relation": "cited_page"
+      }
+    ],
+    "note": "These are listed examples from the cited aggregator. Typical-main range and price bands remain unresolved."
+  },
+  {
+    "target_id": "pastis",
+    "question_id": "reservations",
+    "engine": "google_ai_mode",
+    "run": 0,
+    "query": "Does Pastis in the Meatpacking District take reservations, and how do I book?",
+    "fetched_at": "2026-12-12T05:44:45.850Z",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+      "latitude": 40.7406,
+      "longitude": -74.008,
+      "radius": 1000
+    },
+    "citations": [
+      {
+        "url": "https://resy.com/cities/new-york-ny/venues/pastis",
+        "title": "Book Your Pastis Reservation Now on Resy"
+      }
+    ],
+    "source_coverage": {
+      "returned": 1,
+      "without_url": 0,
+      "unresolved_url": 0,
+      "with_returned_snippet": 0,
+      "place_cards_returned": 0,
+      "place_cards_without_url": 0,
+      "place_cards_with_unresolved_url": 0
+    },
+    "verified_passages": [
+      {
+        "url": "https://pastisnyc.com/",
+        "fetched_at": "2026-12-12T05:44:40.352Z",
+        "excerpt": "[Book A Table](https://resy.com/cities/new-york-ny/venues/pastis)",
+        "relation": "supplemental_page"
+      }
+    ],
+    "note": "The official homepage links to the exact cited Resy destination. The String read of the Resy page returned an app shell. Phone booking remains unverified."
+  },
+  {
+    "target_id": "pastis",
+    "question_id": "vegetarian",
+    "engine": "google_ai_mode",
+    "run": 0,
+    "query": "Does Pastis in the Meatpacking District have vegetarian options?",
+    "fetched_at": "2026-12-12T05:44:47.896Z",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+      "latitude": 40.7406,
+      "longitude": -74.008,
+      "radius": 1000
+    },
+    "citations": [
+      {
+        "url": "https://pastisnyc.com/gluten-vegan-vegetarian/",
+        "title": "Gluten-Free, Vegan & Vegetarian - Pastis NYC - Pastis NYC"
+      }
+    ],
+    "source_coverage": {
+      "returned": 1,
+      "without_url": 0,
+      "unresolved_url": 0,
+      "with_returned_snippet": 0,
+      "place_cards_returned": 0,
+      "place_cards_without_url": 0,
+      "place_cards_with_unresolved_url": 0
+    },
+    "verified_passages": [
+      {
+        "url": "https://pastisnyc.com/gluten-vegan-vegetarian/",
+        "fetched_at": "2026-12-12T05:47:34.860Z",
+        "excerpt": "### Vegetarian\n\n***Hors D’Oeuvres***\n\nCrispy Artichokes\n\nLeeks Vinaigrette\n\nRicotta Ravioli",
+        "relation": "cited_page"
+      }
+    ]
+  },
+  {
+    "target_id": "pastis",
+    "question_id": "accessibility",
+    "engine": "google_ai_mode",
+    "run": 0,
+    "query": "Is Pastis in the Meatpacking District wheelchair accessible?",
+    "fetched_at": "2026-12-12T05:44:48.994Z",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+      "latitude": 40.7406,
+      "longitude": -74.008,
+      "radius": 1000
+    },
+    "citations": [
+      {
+        "url": "https://pastisnyc.com/accessibility/",
+        "title": "Accessibility - Pastis NYC"
+      },
+      {
+        "url": "https://maps.apple.com/place?place-id=I4C5A8360E3F7ED15",
+        "title": "Pastis in New York, NY United States - Apple Maps"
+      },
+      {
+        "url": "https://www.opentable.com/pastis",
+        "title": "Pastis Restaurant - New York, NY | OpenTable"
+      }
+    ],
+    "source_coverage": {
+      "returned": 3,
+      "without_url": 0,
+      "unresolved_url": 0,
+      "with_returned_snippet": 0,
+      "place_cards_returned": 0,
+      "place_cards_without_url": 0,
+      "place_cards_with_unresolved_url": 0
+    },
+    "verified_passages": [],
+    "note": "The answer gives 9 Ninth Avenue while the captured official homepage lists 52 Gansevoort Street. The cited Pastis accessibility URL returned privacy-policy content and yielded no doorway or restroom evidence. Apple Maps and OpenTable titles alone leave wheelchair access unresolved."
+  }
+]
