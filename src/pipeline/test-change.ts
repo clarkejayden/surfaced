@@ -63,7 +63,7 @@ export function simulatorReady(): boolean {
 /** Netlify Server can only write to /tmp; elsewhere use the simulator's own cache folder. */
 function cacheDir(): string | undefined {
   if (process.env.SIMULATOR_CACHE_DIR) return undefined; // the simulator reads it itself
-  return process.env.NETLIFY || process.env.AWS_LAMBDA_FUNCTION_NAME ? join(tmpdir(), "seora-simulated") : undefined;
+  return process.env.NETLIFY || process.env.AWS_LAMBDA_FUNCTION_NAME ? join(tmpdir(), "surfaced-simulated") : undefined;
 }
 
 export interface TestChangeResult {
