@@ -18,6 +18,7 @@ export interface AuditOptions {
   runs: number;
   area: AreaSpec;
   concurrency?: number;
+  chatGptAttempts?: number;
   onAnswer?: (a: AuditAnswer, done: number, total: number) => void;
 }
 
@@ -30,7 +31,7 @@ export async function collectAnswers(opts: AuditOptions): Promise<AuditAnswer[]>
   return mapPool(jobs, opts.concurrency ?? 8, async ({ prompt, engine, run }) => {
     let answer: AuditAnswer;
     try {
-      answer = { ok: true, prompt_id: prompt.id, ...(await askEngine(engine, prompt.text, opts.area, run)) };
+      answer = { ok: true, prompt_id: prompt.id, ...(await askEngine(engine, prompt.text, opts.area, run, opts.chatGptAttempts)) };
     } catch (err) {
       answer = {
         ok: false,

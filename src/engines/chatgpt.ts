@@ -74,12 +74,13 @@ interface OpenAiResponse {
   }>;
 }
 
-async function viaOpenAi(query: string, loc: ChatGptLocation): Promise<ChatGptAnswer> {
+async function viaOpenAi(query: string, loc: ChatGptLocation, attempts?: number): Promise<ChatGptAnswer> {
   const key = process.env.OPENAI_API_KEY;
   if (!key) throw new Error("ChatGPT: set OPENAI_API_KEY (or STRING_CHATGPT=1 with a String key)");
   const res = await withRetry(() =>
     fetchOk(providerUrl("openai", "/responses"), {
       method: "POST",
+      ...(attempts === 1 && { redirect: "error" }),
       headers: { "Content-Type": "application/json", Authorization: `Bearer ${key}` },
       body: JSON.stringify({
         model: openAIModel(),
@@ -88,7 +89,7 @@ async function viaOpenAi(query: string, loc: ChatGptLocation): Promise<ChatGptAn
         input: query,
       }),
       timeoutMs: 120_000,
-    }),
+    }), attempts,
   );
   const raw = (await res.json()) as OpenAiResponse;
   if (raw.status !== "completed") throw new Error("OpenAI did not complete the ChatGPT audit answer");
@@ -139,7 +140,7 @@ export function stripUtm(url: string): string {
   }
 }
 
-export async function askChatGpt(query: string, loc: ChatGptLocation = NYC): Promise<ChatGptAnswer> {
+export async function askChatGpt(query: string, loc: ChatGptLocation = NYC, attempts?: number): Promise<ChatGptAnswer> {
   if (process.env.STRING_CHATGPT === "1" && process.env.STRING_API_KEY) {
     try {
       return await viaString(query, loc);
@@ -147,5 +148,5 @@ export async function askChatGpt(query: string, loc: ChatGptLocation = NYC): Pro
       if (!process.env.OPENAI_API_KEY) throw err;
     }
   }
-  return viaOpenAi(query, loc);
+  return viaOpenAi(query, loc, attempts);
 }
