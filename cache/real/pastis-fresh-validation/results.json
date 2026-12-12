@@ -1,0 +1,524 @@
+{
+  "fresh_questions": 30,
+  "scheduled_per_arm": 90,
+  "coverage": {
+    "google": {
+      "ok": 90
+    },
+    "haiku": {
+      "ok": 80,
+      "no_answer": 8,
+      "error": 2
+    }
+  },
+  "paired_questions": 29,
+  "complete_questions": 23,
+  "meets_coverage_gates": false,
+  "primary_calibrated_mean_equivalence_and_coverage": false,
+  "equivalence_tests": {
+    "calibrated": {
+      "independent_prompt_n": 29,
+      "df": 28,
+      "alpha": 0.05,
+      "proposed_smallest_useful_projected_lift_pp": 10,
+      "proposed_equivalence_bounds_pp": [
+        -5.0,
+        5.0
+      ],
+      "mean_bias_pp": -1.3138569604086845,
+      "sample_sd_pp": 21.615860698120013,
+      "standard_error_pp": 4.01396456232544,
+      "ci90_pp": [
+        -8.142136246427697,
+        5.514422325610328
+      ],
+      "p_one_sided_lower_bound": 0.1831448428447025,
+      "p_one_sided_upper_bound": 0.06347907633465993,
+      "p_tost": 0.1831448428447025,
+      "establishes_equivalence": false
+    },
+    "raw_haiku": {
+      "independent_prompt_n": 29,
+      "df": 28,
+      "alpha": 0.05,
+      "proposed_smallest_useful_projected_lift_pp": 10,
+      "proposed_equivalence_bounds_pp": [
+        -5.0,
+        5.0
+      ],
+      "mean_bias_pp": -3.4482758620689653,
+      "sample_sd_pp": 25.7349548992652,
+      "standard_error_pp": 4.778861152990229,
+      "ci90_pp": [
+        -11.577744399982397,
+        4.681192675844465
+      ],
+      "p_one_sided_lower_bound": 0.37390864307615995,
+      "p_one_sided_upper_bound": 0.043992138007498904,
+      "p_tost": 0.37390864307615995,
+      "establishes_equivalence": false
+    }
+  },
+  "pastis": {
+    "calibrated": {
+      "mean_bias_pp": -1.3138569604086845,
+      "mae_pp": 12.613346104725416,
+      "brier": 0.08360015047774466
+    },
+    "raw_haiku": {
+      "mean_bias_pp": -3.4482758620689653,
+      "mae_pp": 10.344827586206897,
+      "brier": 0.10344827586206896
+    },
+    "history": {
+      "mean_bias_pp": 0.8205619412515964,
+      "mae_pp": 14.881864623243933,
+      "brier": 0.09470285819024644
+    },
+    "always_absent": {
+      "mean_bias_pp": -10.344827586206897,
+      "mae_pp": 10.344827586206897,
+      "brier": 0.10344827586206896
+    }
+  },
+  "panel": {
+    "calibrated": {
+      "mean_bias_pp": -0.6694821781028678,
+      "mae_pp": 8.17296528503425,
+      "brier": 0.05607852753267025
+    },
+    "raw_haiku": {
+      "mean_bias_pp": -3.3960292580982236,
+      "mae_pp": 7.053291536050157,
+      "brier": 0.06974921630094044
+    },
+    "history": {
+      "mean_bias_pp": 2.0570649018924883,
+      "mae_pp": 10.821142459073494,
+      "brier": 0.06448400834655624
+    },
+    "always_absent": {
+      "mean_bias_pp": -7.41901776384535,
+      "mae_pp": 7.41901776384535,
+      "brier": 0.0741901776384535
+    }
+  },
+  "complete_case": {
+    "tests": {
+      "calibrated": {
+        "independent_prompt_n": 23,
+        "df": 22,
+        "alpha": 0.05,
+        "proposed_smallest_useful_projected_lift_pp": 10,
+        "proposed_equivalence_bounds_pp": [
+          -5.0,
+          5.0
+        ],
+        "mean_bias_pp": -5.5978260869565215,
+        "sample_sd_pp": 19.698189587950147,
+        "standard_error_pp": 4.107356459916596,
+        "ci90_pp": [
+          -12.65075012567664,
+          1.4550979517635962
+        ],
+        "p_one_sided_lower_bound": 0.5571990453565321,
+        "p_one_sided_upper_bound": 0.008538576718481572,
+        "p_tost": 0.5571990453565321,
+        "establishes_equivalence": false
+      },
+      "raw_haiku": {
+        "independent_prompt_n": 23,
+        "df": 22,
+        "alpha": 0.05,
+        "proposed_smallest_useful_projected_lift_pp": 10,
+        "proposed_equivalence_bounds_pp": [
+          -5.0,
+          5.0
+        ],
+        "mean_bias_pp": -8.695652173913043,
+        "sample_sd_pp": 18.0274518621239,
+        "standard_error_pp": 3.7589835619728866,
+        "ci90_pp": [
+          -15.15036965074258,
+          -2.2409346970835067
+        ],
+        "p_one_sided_lower_bound": 0.8318889742485456,
+        "p_one_sided_upper_bound": 0.0007165742669688058,
+        "p_tost": 0.8318889742485456,
+        "establishes_equivalence": false
+      }
+    },
+    "pastis": {
+      "calibrated": {
+        "mean_bias_pp": -5.5978260869565215,
+        "mae_pp": 11.96256038647343,
+        "brier": 0.08855757402934335
+      },
+      "raw_haiku": {
+        "mean_bias_pp": -8.695652173913043,
+        "mae_pp": 8.695652173913043,
+        "brier": 0.08695652173913043
+      },
+      "history": {
+        "mean_bias_pp": -2.5,
+        "mae_pp": 15.229468599033817,
+        "brier": 0.11263072553229558
+      },
+      "always_absent": {
+        "mean_bias_pp": -13.043478260869565,
+        "mae_pp": 13.043478260869565,
+        "brier": 0.13043478260869565
+      }
+    },
+    "panel": {
+      "calibrated": {
+        "mean_bias_pp": -1.5610818328209632,
+        "mae_pp": 8.287037037037036,
+        "brier": 0.05939383349734598
+      },
+      "raw_haiku": {
+        "mean_bias_pp": -4.216073781291173,
+        "mae_pp": 7.1146245059288535,
+        "brier": 0.07114624505928854
+      },
+      "history": {
+        "mean_bias_pp": 1.0939101156492461,
+        "mae_pp": 10.64375640462597,
+        "brier": 0.06695121843773212
+      },
+      "always_absent": {
+        "mean_bias_pp": -7.509881422924901,
+        "mae_pp": 7.509881422924901,
+        "brier": 0.07509881422924901
+      }
+    }
+  },
+  "raw_haiku_positive_detection": {
+    "google_positive_questions": 6,
+    "haiku_hits": 1,
+    "google_negative_questions": 24,
+    "haiku_false_positives": 1,
+    "negative_questions_with_no_scorable_haiku": 1
+  },
+  "per_prompt": [
+    {
+      "prompt": "validation1.date_night.1",
+      "intent": "date_night",
+      "google_runs": 3,
+      "haiku_runs": 3,
+      "pastis_google": 1.0,
+      "calibrated": 0.6541666666666667,
+      "raw_haiku": 1.0,
+      "history": 0.30833333333333335,
+      "always_absent": 0.0
+    },
+    {
+      "prompt": "validation1.date_night.2",
+      "intent": "date_night",
+      "google_runs": 3,
+      "haiku_runs": 3,
+      "pastis_google": 0.0,
+      "calibrated": 0.15416666666666667,
+      "raw_haiku": 0.0,
+      "history": 0.30833333333333335,
+      "always_absent": 0.0
+    },
+    {
+      "prompt": "validation1.date_night.3",
+      "intent": "date_night",
+      "google_runs": 3,
+      "haiku_runs": 3,
+      "pastis_google": 0.0,
+      "calibrated": 0.15416666666666667,
+      "raw_haiku": 0.0,
+      "history": 0.30833333333333335,
+      "always_absent": 0.0
+    },
+    {
+      "prompt": "validation1.date_night.4",
+      "intent": "date_night",
+      "google_runs": 3,
+      "haiku_runs": 3,
+      "pastis_google": 0.3333333333333333,
+      "calibrated": 0.15416666666666667,
+      "raw_haiku": 0.0,
+      "history": 0.30833333333333335,
+      "always_absent": 0.0
+    },
+    {
+      "prompt": "validation1.date_night.5",
+      "intent": "date_night",
+      "google_runs": 3,
+      "haiku_runs": 3,
+      "pastis_google": 0.0,
+      "calibrated": 0.15416666666666667,
+      "raw_haiku": 0.0,
+      "history": 0.30833333333333335,
+      "always_absent": 0.0
+    },
+    {
+      "prompt": "validation1.date_night.6",
+      "intent": "date_night",
+      "google_runs": 3,
+      "haiku_runs": 3,
+      "pastis_google": 0.3333333333333333,
+      "calibrated": 0.15416666666666667,
+      "raw_haiku": 0.0,
+      "history": 0.30833333333333335,
+      "always_absent": 0.0
+    },
+    {
+      "prompt": "validation1.cheap_eats.1",
+      "intent": "cheap_eats",
+      "google_runs": 3,
+      "haiku_runs": 1,
+      "pastis_google": 0.0,
+      "calibrated": 0.0060185185185185185,
+      "raw_haiku": 0.0,
+      "history": 0.012037037037037037,
+      "always_absent": 0.0
+    },
+    {
+      "prompt": "validation1.cheap_eats.2",
+      "intent": "cheap_eats",
+      "google_runs": 3,
+      "haiku_runs": 2,
+      "pastis_google": 0.0,
+      "calibrated": 0.0060185185185185185,
+      "raw_haiku": 0.0,
+      "history": 0.012037037037037037,
+      "always_absent": 0.0
+    },
+    {
+      "prompt": "validation1.cheap_eats.3",
+      "intent": "cheap_eats",
+      "google_runs": 3,
+      "haiku_runs": 3,
+      "pastis_google": 0.0,
+      "calibrated": 0.0060185185185185185,
+      "raw_haiku": 0.0,
+      "history": 0.012037037037037037,
+      "always_absent": 0.0
+    },
+    {
+      "prompt": "validation1.cheap_eats.4",
+      "intent": "cheap_eats",
+      "google_runs": 3,
+      "haiku_runs": 3,
+      "pastis_google": 0.0,
+      "calibrated": 0.0060185185185185185,
+      "raw_haiku": 0.0,
+      "history": 0.012037037037037037,
+      "always_absent": 0.0
+    },
+    {
+      "prompt": "validation1.cheap_eats.5",
+      "intent": "cheap_eats",
+      "google_runs": 3,
+      "haiku_runs": 3,
+      "pastis_google": 0.0,
+      "calibrated": 0.0060185185185185185,
+      "raw_haiku": 0.0,
+      "history": 0.012037037037037037,
+      "always_absent": 0.0
+    },
+    {
+      "prompt": "validation1.cheap_eats.6",
+      "intent": "cheap_eats",
+      "google_runs": 3,
+      "haiku_runs": 3,
+      "pastis_google": 0.0,
+      "calibrated": 0.0060185185185185185,
+      "raw_haiku": 0.0,
+      "history": 0.012037037037037037,
+      "always_absent": 0.0
+    },
+    {
+      "prompt": "validation1.group_dinner.1",
+      "intent": "group_dinner",
+      "google_runs": 3,
+      "haiku_runs": 2,
+      "pastis_google": 0.0,
+      "calibrated": 0.5986111111111111,
+      "raw_haiku": 1.0,
+      "history": 0.19722222222222222,
+      "always_absent": 0.0
+    },
+    {
+      "prompt": "validation1.group_dinner.2",
+      "intent": "group_dinner",
+      "google_runs": 3,
+      "haiku_runs": 2,
+      "pastis_google": 0.0,
+      "calibrated": 0.09861111111111111,
+      "raw_haiku": 0.0,
+      "history": 0.19722222222222222,
+      "always_absent": 0.0
+    },
+    {
+      "prompt": "validation1.group_dinner.3",
+      "intent": "group_dinner",
+      "google_runs": 3,
+      "haiku_runs": 2,
+      "pastis_google": 0.0,
+      "calibrated": 0.09861111111111111,
+      "raw_haiku": 0.0,
+      "history": 0.19722222222222222,
+      "always_absent": 0.0
+    },
+    {
+      "prompt": "validation1.group_dinner.4",
+      "intent": "group_dinner",
+      "google_runs": 3,
+      "haiku_runs": 3,
+      "pastis_google": 0.0,
+      "calibrated": 0.09861111111111111,
+      "raw_haiku": 0.0,
+      "history": 0.19722222222222222,
+      "always_absent": 0.0
+    },
+    {
+      "prompt": "validation1.group_dinner.5",
+      "intent": "group_dinner",
+      "google_runs": 3,
+      "haiku_runs": 3,
+      "pastis_google": 0.0,
+      "calibrated": 0.09861111111111111,
+      "raw_haiku": 0.0,
+      "history": 0.19722222222222222,
+      "always_absent": 0.0
+    },
+    {
+      "prompt": "validation1.group_dinner.6",
+      "intent": "group_dinner",
+      "google_runs": 3,
+      "haiku_runs": 2,
+      "pastis_google": 0.0,
+      "calibrated": 0.09861111111111111,
+      "raw_haiku": 0.0,
+      "history": 0.19722222222222222,
+      "always_absent": 0.0
+    },
+    {
+      "prompt": "validation1.quick_lunch.1",
+      "intent": "quick_lunch",
+      "google_runs": 3,
+      "haiku_runs": 3,
+      "pastis_google": 0.0,
+      "calibrated": 0.0060185185185185185,
+      "raw_haiku": 0.0,
+      "history": 0.012037037037037037,
+      "always_absent": 0.0
+    },
+    {
+      "prompt": "validation1.quick_lunch.2",
+      "intent": "quick_lunch",
+      "google_runs": 3,
+      "haiku_runs": 3,
+      "pastis_google": 0.0,
+      "calibrated": 0.0060185185185185185,
+      "raw_haiku": 0.0,
+      "history": 0.012037037037037037,
+      "always_absent": 0.0
+    },
+    {
+      "prompt": "validation1.quick_lunch.3",
+      "intent": "quick_lunch",
+      "google_runs": 3,
+      "haiku_runs": 3,
+      "pastis_google": 0.3333333333333333,
+      "calibrated": 0.0060185185185185185,
+      "raw_haiku": 0.0,
+      "history": 0.012037037037037037,
+      "always_absent": 0.0
+    },
+    {
+      "prompt": "validation1.quick_lunch.4",
+      "intent": "quick_lunch",
+      "google_runs": 3,
+      "haiku_runs": 3,
+      "pastis_google": 0.0,
+      "calibrated": 0.0060185185185185185,
+      "raw_haiku": 0.0,
+      "history": 0.012037037037037037,
+      "always_absent": 0.0
+    },
+    {
+      "prompt": "validation1.quick_lunch.5",
+      "intent": "quick_lunch",
+      "google_runs": 3,
+      "haiku_runs": 3,
+      "pastis_google": 0.0,
+      "calibrated": 0.0060185185185185185,
+      "raw_haiku": 0.0,
+      "history": 0.012037037037037037,
+      "always_absent": 0.0
+    },
+    {
+      "prompt": "validation1.quick_lunch.6",
+      "intent": "quick_lunch",
+      "google_runs": 3,
+      "haiku_runs": 3,
+      "pastis_google": 0.0,
+      "calibrated": 0.0060185185185185185,
+      "raw_haiku": 0.0,
+      "history": 0.012037037037037037,
+      "always_absent": 0.0
+    },
+    {
+      "prompt": "validation1.drinks.1",
+      "intent": "drinks",
+      "google_runs": 3,
+      "haiku_runs": 3,
+      "pastis_google": 0.3333333333333333,
+      "calibrated": 0.0060185185185185185,
+      "raw_haiku": 0.0,
+      "history": 0.012037037037037037,
+      "always_absent": 0.0
+    },
+    {
+      "prompt": "validation1.drinks.2",
+      "intent": "drinks",
+      "google_runs": 3,
+      "haiku_runs": 3,
+      "pastis_google": 0.6666666666666666,
+      "calibrated": 0.0060185185185185185,
+      "raw_haiku": 0.0,
+      "history": 0.012037037037037037,
+      "always_absent": 0.0
+    },
+    {
+      "prompt": "validation1.drinks.4",
+      "intent": "drinks",
+      "google_runs": 3,
+      "haiku_runs": 3,
+      "pastis_google": 0.0,
+      "calibrated": 0.0060185185185185185,
+      "raw_haiku": 0.0,
+      "history": 0.012037037037037037,
+      "always_absent": 0.0
+    },
+    {
+      "prompt": "validation1.drinks.5",
+      "intent": "drinks",
+      "google_runs": 3,
+      "haiku_runs": 3,
+      "pastis_google": 0.0,
+      "calibrated": 0.0060185185185185185,
+      "raw_haiku": 0.0,
+      "history": 0.012037037037037037,
+      "always_absent": 0.0
+    },
+    {
+      "prompt": "validation1.drinks.6",
+      "intent": "drinks",
+      "google_runs": 3,
+      "haiku_runs": 3,
+      "pastis_google": 0.0,
+      "calibrated": 0.0060185185185185185,
+      "raw_haiku": 0.0,
+      "history": 0.012037037037037037,
+      "always_absent": 0.0
+    }
+  ]
+}

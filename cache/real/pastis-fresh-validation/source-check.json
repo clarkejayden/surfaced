@@ -1,0 +1,45 @@
+{
+  "frozen_sha256": "559f2f2d3fbb1b464b2c436846fec32320b6728d06271d00628bbc211026ba11",
+  "google_positive_questions": [
+    {
+      "prompt": "validation1.date_night.1",
+      "google_mentions": 3,
+      "haiku_mentions": 3,
+      "matching_source_ids": [
+        "bb8e413acfc8e6028cd630b7eab2e0d1aa5177704d1b722b8bb79c1f0215e03e"
+      ]
+    },
+    {
+      "prompt": "validation1.date_night.4",
+      "google_mentions": 1,
+      "haiku_mentions": 0,
+      "matching_source_ids": [
+        "0eebdd4cb23d950a88b015af6082045f85cdaf84735c22f870d19e6b942fe4c2"
+      ]
+    },
+    {
+      "prompt": "validation1.date_night.6",
+      "google_mentions": 1,
+      "haiku_mentions": 0,
+      "matching_source_ids": []
+    },
+    {
+      "prompt": "validation1.quick_lunch.3",
+      "google_mentions": 1,
+      "haiku_mentions": 0,
+      "matching_source_ids": []
+    },
+    {
+      "prompt": "validation1.drinks.1",
+      "google_mentions": 1,
+      "haiku_mentions": 0,
+      "matching_source_ids": []
+    },
+    {
+      "prompt": "validation1.drinks.2",
+      "google_mentions": 2,
+      "haiku_mentions": 0,
+      "matching_source_ids": []
+    }
+  ]
+}
