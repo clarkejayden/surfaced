@@ -16,7 +16,12 @@ load = prior_study.load
 ARMS = ("google", "baseline", "candidate")
 MODELS = ("baseline_raw", "candidate_raw", "baseline_calibrated",
           "candidate_calibrated", "history", "always_absent")
-REGIONS = {"pastis": ["pastis"], "panel": load(HERE.parent / "pastis-replication/panel-ids.json")}
+REGIONS = {"pastis": ["pastis"], "panel": load(HERE.parent / "pastis-replication/panel-ids.json",
+    "000a5f5bfca6c5a5ec867bbab2a62020ea0fe00a42b8353fdcd8507e2e99ff7f")}
+HISTORY_MANIFESTS = {
+    "pastis-organic/fresh-prompts.json": "ed750ba7fcba2950f78d6959b7b3eab0b78d163fa91579770fe65d3e49fb642d",
+    "pastis-replication/prompts.json": "1bb6744680c715ee5d2373db55b5cbeb9b658af97d3dd3612ec37cc88c68a316",
+}
 
 
 def run_rate(rows, venue):
@@ -112,6 +117,8 @@ def analyze_packet(prompts, rows, sources, manifest):
     assert Counter(p["intent"] for p in prompts) == dict.fromkeys(
         ("date_night","cheap_eats","group_dinner","quick_lunch","drinks"),6)
     assert len({prior_study.normalized(p["text"]) for p in prompts}) == 30
+    for path, digest in HISTORY_MANIFESTS.items():
+        load(HERE.parent / path, digest)
     prior = prior_study.history_rates(REGIONS["panel"], prompts)
     expected = [(p["id"], i) for p in prompts for i in range(3)]
     assert [(r["prompt"], r["run"]) for r in rows] == expected
