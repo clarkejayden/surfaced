@@ -32,6 +32,17 @@ Files in `businesses/pastis/`:
 Read the disagreements first: each one is either an extractor bug or a rule to
 change. Add a second run per engine (copy the entries, `run: 2`) for more data.
 
+### Results so far (Pastis, 2026-12-12)
+
+| Round | Answers | Scorer agreed with the labels | Independent? |
+|---|---|---|---|
+| Google AI Mode, from 2a's handoff | 6 scored | 3 of 6, then 6 of 6 after three fixes | Only the first number |
+| ChatGPT, pasted by the team | 6 scored | 4 of 6 with the scorer unchanged, then 12 of 12 overall after two fixes | Only the 4 of 6 |
+
+Both rounds have now been used to fix the scorer, so neither can measure it again.
+For the next honest number, collect a fresh round (`run: 2` for both engines, or a
+different business) and score it **without changing the scorer first**.
+
 ## 2. Rewrites and fact-check (1 minute to run, 15 to review)
 
 `npm run eval:rewrites -- pastis` writes `out/rewrite-review.md`:

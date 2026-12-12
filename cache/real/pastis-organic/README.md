@@ -1,5 +1,7 @@
 # Pastis visibility baseline for Jayden
 
+A [25-question replication with error estimates and regression plots](../pastis-replication/accuracy-report.md) is now available. It measures the same model on new searches.
+
 Use [real.json](real.json) and [simulated.json](simulated.json) as shared `AnswerRecord[]` for the unchanged website. Join on the [prompt IDs](fresh-prompts.json) and compare the three-run groups. Use Kian’s [pinned business registry](https://github.com/clarkejayden/surfaced/blob/8c736dd5c0ed96178b1b418fe5a1cb589330f863/cache/exports/pastis/businesses.json) with the two combined-name entries removed by [prepare.mjs](../pastis-kian/prepare.mjs). For a homepage rewrite, use the [2b editable fixture and commands](../pastis-meatpacking/README.md). Its frozen contexts explicitly include the homepage, making it possible to ask whether an edit helps once the model reads it.
 
 ## What changed

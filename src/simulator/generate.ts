@@ -1,4 +1,5 @@
 import type { EngineId } from "../shared/types.js";
+import { DEFAULT_OPENAI_MODEL, openAIModel } from "../shared/openai-model.js";
 
 export interface GeneratorRequest {
   prompt: string;
@@ -39,6 +40,88 @@ function parseRecommendations(output: string, engine: EngineId): unknown {
   } catch {
     throw new Error(`Invalid JSON from simulator engine ${engine}`);
   }
+}
+
+const openAIResponsesUrl = "https://api.openai.com/v1/responses";
+const openAIResponsesTimeoutMs = 120_000;
+const openAIResponsesSettings = {
+  // The cap covers both reasoning and the visible JSON answer.
+  max_output_tokens: 25_000,
+  text: { format: { type: "json_object" } },
+  store: false,
+};
+
+type OpenAIResponsesResult = {
+  status?: string;
+  incomplete_details?: { reason?: string } | null;
+  output?: Array<{
+    type?: string;
+    role?: string;
+    status?: string;
+    content?: Array<{ type?: string; text?: string } | null>;
+  } | null>;
+};
+
+function openAIResponsesText(result: OpenAIResponsesResult | null): string {
+  if (result?.status === "incomplete" && result.incomplete_details?.reason === "max_output_tokens") {
+    throw new Error("GPT simulator answer was truncated");
+  }
+  if (result?.status !== "completed") throw new Error("GPT did not complete the simulator answer");
+  const malformed = "Malformed OpenAI Responses output";
+  if (!Array.isArray(result.output)) throw new Error(malformed);
+
+  let output = "";
+  for (const item of result.output) {
+    if (item?.type === "reasoning") continue;
+    if (item?.type !== "message" || item.role !== "assistant" ||
+        item.status !== "completed" || !Array.isArray(item.content)) throw new Error(malformed);
+    for (const part of item.content) {
+      if (part?.type === "refusal") throw new Error("GPT refused the simulator answer");
+      if (part?.type !== "output_text" || typeof part.text !== "string") throw new Error(malformed);
+      output += part.text;
+    }
+  }
+  if (!output.trim()) throw new Error("Empty GPT simulator answer");
+  return output;
+}
+
+function openAIResponsesGenerator(model: string, instructionsText: string): Generator {
+  return {
+    id: JSON.stringify(["extractive-openai-responses-v1", model, openAIResponsesUrl, instructionsText, openAIResponsesSettings]),
+    async generate({ prompt, sources }) {
+      const key = process.env.OPENAI_API_KEY?.trim();
+      if (!key) throw new Error("Missing OPENAI_API_KEY for simulator engine chatgpt");
+      const signal = AbortSignal.timeout(openAIResponsesTimeoutMs);
+      const timeout = "GPT simulator request timed out";
+      let response: Response;
+      try {
+        response = await fetch(openAIResponsesUrl, {
+          method: "POST",
+          redirect: "error",
+          headers: { "Content-Type": "application/json", Authorization: `Bearer ${key}` },
+          body: JSON.stringify({
+            model,
+            instructions: instructionsText,
+            input: JSON.stringify({ query: prompt, sources }),
+            // Let the model use the API defaults for reasoning and sampling, as the audit does.
+            ...openAIResponsesSettings,
+          }),
+          signal,
+        });
+      } catch {
+        throw new Error(signal.aborted ? timeout : "GPT simulator request failed");
+      }
+      if (!response.ok) throw new Error(`Simulator chatgpt generator HTTP ${response.status}`);
+
+      let result: OpenAIResponsesResult | null;
+      try {
+        result = await response.json() as OpenAIResponsesResult | null;
+      } catch {
+        throw new Error(signal.aborted ? timeout : "Malformed OpenAI Responses response");
+      }
+      return parseRecommendations(openAIResponsesText(result), "chatgpt");
+    },
+  };
 }
 
 const haikuModel = "claude-haiku-5-5";
@@ -187,10 +270,13 @@ export function modelGenerator(engine: EngineId): Generator {
   }
   const model = gemini
     ? process.env.SIMULATOR_GEMINI_MODEL?.trim() || "gemini-2.5-flash-lite"
-    : process.env.SIMULATOR_GPT_MODEL?.trim() || "gpt-4.1-mini";
+    : process.env.SIMULATOR_GPT_MODEL?.trim() || openAIModel();
+  if (!gemini && (model === DEFAULT_OPENAI_MODEL || model.startsWith(`${DEFAULT_OPENAI_MODEL}-`))) {
+    return openAIResponsesGenerator(model, instructionsText);
+  }
   const keyName = gemini ? "GEMINI_API_KEY" : "OPENAI_API_KEY";
   return {
-    // Preserve the existing Gemini and GPT cache identities for offline replay.
+    // Preserve existing Gemini and legacy GPT cache identities for offline replay.
     id: JSON.stringify(["extractive-v1", model, instructionsText]),
     async generate({ prompt, sources }) {
       const key = process.env[keyName]?.trim();

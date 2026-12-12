@@ -1,7 +1,7 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { confirmFactSheet, draftFactSheet, normalizeStreet } from "./factsheet.js";
-import { extractCloseTime, extractPhone, extractPriceRange, extractBoolean } from "./extract.js";
+import { extractCloseTime, extractPhone, extractPriceRange, extractBoolean, extractOpenOrClosed, extractReservations, rangeMinutes } from "./extract.js";
 import { labelAnswer, loadAccuracyQuestions, renderQuestion, summarizeAccuracy, type AccuracyAnswer } from "./score.js";
 import { demoFactSheet as sheet, demoOnlineService as online, demoReadings } from "../fixtures/demo.js";
 
@@ -135,4 +135,32 @@ test("online-service draft uses its own fact keys and confirms", () => {
   assert.equal(draft.fields.address, undefined);
   const confirmed = confirmFactSheet(draft, facts);
   assert.equal(confirmed.type, "online_service");
+});
+
+test("real-answer regressions from the Pastis eval", () => {
+  // Meal periods: the day runs from the first open to the last close.
+  assert.deepEqual(
+    extractOpenOrClosed("Yes, open on Mondays.\n- Breakfast: 8:00 AM – 11:00 AM\n- Lunch: 11:30 AM – 3:00 PM\n- Dinner: 5:00 PM – 11:00 PM"),
+    { closed: false, open: 480, close: 1380 },
+  );
+  // Several days listed: only Monday's line counts.
+  assert.deepEqual(
+    extractOpenOrClosed("Hours: Monday–Thursday 8:00 AM – 11:00 PM\nFriday 8:00 AM – 12:00 AM"),
+    { closed: false, open: 480, close: 1380 },
+  );
+  // "between $26 and $46" is the main range, not the steaks after it.
+  assert.deepEqual(extractPriceRange("Mains cost between $26 and $46, with steaks running higher ($68 to $74)."), [26, 46]);
+});
+
+test("real-answer regressions from the ChatGPT Pastis answers", () => {
+  // AM/PM named once applies to both ends.
+  assert.deepEqual(
+    extractOpenOrClosed("Yes, open on Mondays.\n* Breakfast: 8:00–11:00 AM\n* Midday: 3:00–5:00 PM\n* Dinner: 5:00–11:00 PM"),
+    { closed: false, open: 480, close: 1380 },
+  );
+  assert.deepEqual(rangeMinutes("11:00", "2:00 PM"), [660, 840]);
+  // A walk-in tip does not cancel a clear yes.
+  assert.equal(extractReservations("Yes! It accepts reservations on Resy.\n* Walk-ins: bar seating is first-come, first-served.").accepts, true);
+  assert.equal(extractReservations("Bar seating is first-come, first-served.").accepts, false);
+  assert.equal(extractReservations("Yes, but it's walk-ins only.").accepts, false);
 });

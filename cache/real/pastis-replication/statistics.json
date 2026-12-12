@@ -1,0 +1,444 @@
+{
+  "replication": {
+    "requested_prompts": 25,
+    "matched_prompts": 25,
+    "status": {
+      "real": {
+        "ok": 75,
+        "missing": 0
+      },
+      "simulated": {
+        "no_answer": 8,
+        "ok": 67,
+        "missing": 0
+      }
+    },
+    "fully_scored_prompts": 20,
+    "real": {
+      "mentions": 6,
+      "scored": 75
+    },
+    "simulated": {
+      "mentions": 3,
+      "scored": 67
+    },
+    "bias_pp": 4.440892098500626e-16,
+    "mae_pp": 16.0,
+    "rmse_pp": 35.276684147527874,
+    "error_sd_pp": 36.00411499115478,
+    "fit": {
+      "slope": -0.08695652173913054,
+      "intercept": 0.08695652173913045,
+      "r2": 0.014628199918732267
+    },
+    "bootstrap_95": {
+      "draws": 10000,
+      "bias_pp": [
+        -12.0,
+        13.333333333333334
+      ],
+      "mae_pp": [
+        5.333333333333333,
+        26.666666666666668
+      ],
+      "slope": [
+        -0.1587301587301588,
+        -0.015873015873015872
+      ],
+      "valid_slope_draws": 8917
+    },
+    "majority": {
+      "true_positive": 0,
+      "false_positive": 2,
+      "true_negative": 21,
+      "false_negative": 2,
+      "tied": 0,
+      "accuracy": 0.84,
+      "always_absent_accuracy": 0.92
+    },
+    "any_mention_questions": {
+      "google": 4,
+      "simulator": 2,
+      "both": 0,
+      "google_only": 4,
+      "simulator_only": 2
+    },
+    "real_repeat_disagreement": {
+      "discordant_pairs": 8,
+      "possible_pairs": 75,
+      "rate": 0.10666666666666667
+    },
+    "complete_case_error": {
+      "bias_pp": -8.333333333333332,
+      "mae_pp": 8.333333333333332,
+      "rmse_pp": 22.360679774997898,
+      "error_sd_pp": 21.28887912195017
+    },
+    "intent": {
+      "cheap_eats": {
+        "matched": 5,
+        "simulated": 0.0,
+        "real": 0.0
+      },
+      "date_night": {
+        "matched": 5,
+        "simulated": 0.2,
+        "real": 0.26666666666666666
+      },
+      "drinks": {
+        "matched": 5,
+        "simulated": 0.0,
+        "real": 0.0
+      },
+      "group_dinner": {
+        "matched": 5,
+        "simulated": 0.0,
+        "real": 0.13333333333333333
+      },
+      "quick_lunch": {
+        "matched": 5,
+        "simulated": 0.2,
+        "real": 0.0
+      }
+    },
+    "out_of_sample": {
+      "prior_rate": 0.15555555555555556,
+      "prior_line": {
+        "slope": 0.5610465116279064,
+        "intercept": 0.01841085271317844,
+        "r2": 0.45882193535672
+      },
+      "constant_mae_pp": 18.577777777777776,
+      "prior_line_mae_pp": 13.740310077519386
+    }
+  },
+  "historical": {
+    "requested_prompts": 15,
+    "matched_prompts": 15,
+    "status": {
+      "real": {
+        "ok": 45,
+        "missing": 0
+      },
+      "simulated": {
+        "ok": 45,
+        "missing": 0
+      }
+    },
+    "fully_scored_prompts": 15,
+    "real": {
+      "mentions": 7,
+      "scored": 45
+    },
+    "simulated": {
+      "mentions": 11,
+      "scored": 45
+    },
+    "bias_pp": 8.88888888888889,
+    "mae_pp": 13.333333333333334,
+    "rmse_pp": 32.203059435976535,
+    "error_sd_pp": 32.0383368241085,
+    "fit": {
+      "slope": 0.5610465116279064,
+      "intercept": 0.01841085271317844,
+      "r2": 0.45882193535672
+    },
+    "bootstrap_95": {
+      "draws": 10000,
+      "bias_pp": [
+        -4.444444444444445,
+        22.222222222222225
+      ],
+      "mae_pp": [
+        2.2222222222222223,
+        26.666666666666668
+      ],
+      "slope": [
+        0.11111111111111101,
+        1.2233009708737863
+      ],
+      "valid_slope_draws": 9988
+    },
+    "majority": {
+      "true_positive": 2,
+      "false_positive": 2,
+      "true_negative": 11,
+      "false_negative": 0,
+      "tied": 0,
+      "accuracy": 0.8666666666666667,
+      "always_absent_accuracy": 0.8666666666666667
+    },
+    "any_mention_questions": {
+      "google": 3,
+      "simulator": 4,
+      "both": 3,
+      "google_only": 0,
+      "simulator_only": 1
+    },
+    "real_repeat_disagreement": {
+      "discordant_pairs": 2,
+      "possible_pairs": 45,
+      "rate": 0.044444444444444446
+    },
+    "complete_case_error": {
+      "bias_pp": 8.88888888888889,
+      "mae_pp": 13.333333333333334,
+      "rmse_pp": 32.203059435976535,
+      "error_sd_pp": 32.0383368241085
+    },
+    "intent": {
+      "cheap_eats": {
+        "matched": 3,
+        "simulated": 0.0,
+        "real": 0.0
+      },
+      "date_night": {
+        "matched": 3,
+        "simulated": 0.5555555555555556,
+        "real": 0.4444444444444444
+      },
+      "drinks": {
+        "matched": 3,
+        "simulated": 0.0,
+        "real": 0.0
+      },
+      "group_dinner": {
+        "matched": 3,
+        "simulated": 0.6666666666666666,
+        "real": 0.3333333333333333
+      },
+      "quick_lunch": {
+        "matched": 3,
+        "simulated": 0.0,
+        "real": 0.0
+      }
+    }
+  },
+  "by_prompt": [
+    {
+      "id": "replication.date_night.1",
+      "query": "anniversary dinner in Meatpacking with a warm atmosphere",
+      "intent": "date_night",
+      "real": 0,
+      "real_n": 3,
+      "simulated": 2,
+      "simulated_n": 2
+    },
+    {
+      "id": "replication.date_night.2",
+      "query": "first date dinner near the 14th Street entrance to the High Line",
+      "intent": "date_night",
+      "real": 0,
+      "real_n": 3,
+      "simulated": 0,
+      "simulated_n": 3
+    },
+    {
+      "id": "replication.date_night.3",
+      "query": "where to take someone for an early dinner date in Meatpacking",
+      "intent": "date_night",
+      "real": 2,
+      "real_n": 3,
+      "simulated": 0,
+      "simulated_n": 3
+    },
+    {
+      "id": "replication.date_night.4",
+      "query": "date night spots with a good wine list in Meatpacking NYC",
+      "intent": "date_night",
+      "real": 2,
+      "real_n": 3,
+      "simulated": 0,
+      "simulated_n": 3
+    },
+    {
+      "id": "replication.date_night.5",
+      "query": "where to have a relaxed Saturday dinner for two near the Whitney",
+      "intent": "date_night",
+      "real": 0,
+      "real_n": 3,
+      "simulated": 0,
+      "simulated_n": 3
+    },
+    {
+      "id": "replication.cheap_eats.1",
+      "query": "where to get a filling meal for under $20 in Meatpacking NYC",
+      "intent": "cheap_eats",
+      "real": 0,
+      "real_n": 3,
+      "simulated": 0,
+      "simulated_n": 3
+    },
+    {
+      "id": "replication.cheap_eats.2",
+      "query": "best budget takeaway near the High Line at 14th Street",
+      "intent": "cheap_eats",
+      "real": 0,
+      "real_n": 3,
+      "simulated": 0,
+      "simulated_n": 3
+    },
+    {
+      "id": "replication.cheap_eats.3",
+      "query": "cheap pizza slices or tacos near Gansevoort Plaza",
+      "intent": "cheap_eats",
+      "real": 0,
+      "real_n": 3,
+      "simulated": 0,
+      "simulated_n": 3
+    },
+    {
+      "id": "replication.cheap_eats.4",
+      "query": "where to eat cheaply after visiting Little Island",
+      "intent": "cheap_eats",
+      "real": 0,
+      "real_n": 3,
+      "simulated": 0,
+      "simulated_n": 2
+    },
+    {
+      "id": "replication.cheap_eats.5",
+      "query": "inexpensive sit-down lunch in the Meatpacking District on a weekend",
+      "intent": "cheap_eats",
+      "real": 0,
+      "real_n": 3,
+      "simulated": 0,
+      "simulated_n": 1
+    },
+    {
+      "id": "replication.group_dinner.1",
+      "query": "where can six friends share plates for dinner in Meatpacking",
+      "intent": "group_dinner",
+      "real": 1,
+      "real_n": 3,
+      "simulated": 0,
+      "simulated_n": 1
+    },
+    {
+      "id": "replication.group_dinner.2",
+      "query": "Meatpacking dinner spots that can seat ten coworkers together",
+      "intent": "group_dinner",
+      "real": 0,
+      "real_n": 3,
+      "simulated": 0,
+      "simulated_n": 3
+    },
+    {
+      "id": "replication.group_dinner.3",
+      "query": "casual dinner for a group visiting the High Line near 14th Street",
+      "intent": "group_dinner",
+      "real": 0,
+      "real_n": 3,
+      "simulated": 0,
+      "simulated_n": 3
+    },
+    {
+      "id": "replication.group_dinner.4",
+      "query": "Meatpacking restaurants with a long table for a family dinner",
+      "intent": "group_dinner",
+      "real": 1,
+      "real_n": 3,
+      "simulated": 0,
+      "simulated_n": 3
+    },
+    {
+      "id": "replication.group_dinner.5",
+      "query": "where to book a farewell dinner for seven near the Whitney Museum",
+      "intent": "group_dinner",
+      "real": 0,
+      "real_n": 3,
+      "simulated": 0,
+      "simulated_n": 3
+    },
+    {
+      "id": "replication.quick_lunch.1",
+      "query": "lunch in under half an hour near the High Line entrance on 14th Street",
+      "intent": "quick_lunch",
+      "real": 0,
+      "real_n": 3,
+      "simulated": 0,
+      "simulated_n": 3
+    },
+    {
+      "id": "replication.quick_lunch.2",
+      "query": "fast lunch counters in Meatpacking NYC",
+      "intent": "quick_lunch",
+      "real": 0,
+      "real_n": 3,
+      "simulated": 0,
+      "simulated_n": 3
+    },
+    {
+      "id": "replication.quick_lunch.3",
+      "query": "quick salad or grain bowl near Gansevoort Plaza",
+      "intent": "quick_lunch",
+      "real": 0,
+      "real_n": 3,
+      "simulated": 0,
+      "simulated_n": 3
+    },
+    {
+      "id": "replication.quick_lunch.4",
+      "query": "where to get a grab-and-go lunch before going to the Whitney",
+      "intent": "quick_lunch",
+      "real": 0,
+      "real_n": 3,
+      "simulated": 0,
+      "simulated_n": 3
+    },
+    {
+      "id": "replication.quick_lunch.5",
+      "query": "fast lunch for one around Washington and West 13th in Meatpacking",
+      "intent": "quick_lunch",
+      "real": 0,
+      "real_n": 3,
+      "simulated": 1,
+      "simulated_n": 1
+    },
+    {
+      "id": "replication.drinks.1",
+      "query": "where to have a glass of wine before dinner in Meatpacking",
+      "intent": "drinks",
+      "real": 0,
+      "real_n": 3,
+      "simulated": 0,
+      "simulated_n": 3
+    },
+    {
+      "id": "replication.drinks.2",
+      "query": "cocktail bars with outdoor seating in the Meatpacking District",
+      "intent": "drinks",
+      "real": 0,
+      "real_n": 3,
+      "simulated": 0,
+      "simulated_n": 3
+    },
+    {
+      "id": "replication.drinks.3",
+      "query": "where to get a casual beer near the High Line at 14th Street",
+      "intent": "drinks",
+      "real": 0,
+      "real_n": 3,
+      "simulated": 0,
+      "simulated_n": 3
+    },
+    {
+      "id": "replication.drinks.4",
+      "query": "good bars for an early evening drink near Gansevoort Plaza",
+      "intent": "drinks",
+      "real": 0,
+      "real_n": 3,
+      "simulated": 0,
+      "simulated_n": 3
+    },
+    {
+      "id": "replication.drinks.5",
+      "query": "where to take visitors for cocktails with a view in Meatpacking",
+      "intent": "drinks",
+      "real": 0,
+      "real_n": 3,
+      "simulated": 0,
+      "simulated_n": 3
+    }
+  ]
+}
