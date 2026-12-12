@@ -38,8 +38,15 @@ change. Add a second run per engine (copy the entries, `run: 2`) for more data.
 |---|---|---|---|
 | Google AI Mode, from 2a's handoff | 6 scored | 3 of 6, then 6 of 6 after three fixes | Only the first number |
 | ChatGPT, pasted by the team | 6 scored | 4 of 6 with the scorer unchanged, then 12 of 12 overall after two fixes | Only the 4 of 6 |
+| ChatGPT round 2 (`run: 2`), from the team's PDF | 6 scored | 6 of 6 with the scorer unchanged (labels pending team review) | Yes |
 
-Both rounds have now been used to fix the scorer, so neither can measure it again.
+The first two rounds were used to fix the scorer, so neither can measure it again.
+Round 2 of ChatGPT was labelled and scored before any change, so its 6 of 6 is the
+first held-out number. It is small (6 answers, one engine, all correct, so it never
+tests `wrong`/`outdated`), and one of the six is right for the wrong reason: the
+price answer writes "35–45" without a `$`, so the extractor skipped it and read the
+whole menu table ($29-$74), which still overlaps the sheet's $28-$46. Treat it as
+6 of 6 on labels, 5 of 6 on extraction.
 For the next honest number, collect a fresh round (`run: 2` for both engines, or a
 different business) and score it **without changing the scorer first**.
 
