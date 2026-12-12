@@ -21,7 +21,7 @@ import { getWebSockets, onShutdown, upgradeWebSocket, type Config, type WebSocke
 import { sampleDashboard } from "../../src/fixtures/sample-dashboard.js";
 import type { DashboardData } from "../../src/pipeline/dashboard.js";
 import { pickEngines, runOnboarding } from "../../src/pipeline/run.js";
-import { buildPlan, cachedPlan, canPlan, type Plan } from "../../src/plan/plan.js";
+import type { Plan } from "../../src/plan/plan.js";
 import { loadPrompts } from "../../src/shared/prompts.js";
 import type { ProgressEvent } from "../../src/shared/types.js";
 
@@ -95,6 +95,7 @@ async function startRun(runId: string, body: { business: string; website?: strin
 async function startPlan(runId: string, businessId: string) {
   const run = runs.get(runId)!;
   try {
+    const { buildPlan } = await import("../../src/plan/plan.js");
     run.result = await buildPlan(businessId, (message, progress) => emit(runId, "simulate", message, progress));
     run.status = "done";
     emit(runId, "done", "Your plan is ready");
@@ -155,12 +156,14 @@ export default async (req: Request) => {
   const planFor = url.pathname.match(/^\/api\/plan\/([\w-]+)$/);
   if (planFor && req.method === "GET") {
     const id = planFor[1]!;
+    const { cachedPlan, canPlan } = await import("../../src/plan/plan.js");
     return json({ available: canPlan(id), plan: await cachedPlan(id) });
   }
 
   if (url.pathname === "/api/plan" && req.method === "POST") {
     const body = (await req.json().catch(() => ({}))) as { business_id?: string };
     const id = body.business_id?.trim() ?? "";
+    const { canPlan } = await import("../../src/plan/plan.js");
     if (!canPlan(id)) return json({ error: "No frozen sources for this business yet" }, 404);
     const runId = crypto.randomUUID();
     runs.set(runId, { status: "running", sample: false, events: [], sockets: new Set() });

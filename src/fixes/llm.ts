@@ -14,7 +14,7 @@
  * Every rewrite is cached by (provider, model, prompt), so a demo replays the
  * exact text the owner approved; CACHE_ONLY=1 turns a cache miss into an error.
  */
-import Anthropic from "@anthropic-ai/sdk";
+import type Anthropic from "@anthropic-ai/sdk";
 import { cached } from "../cache/cache.js";
 import type { LlmRewriter } from "./strategies.js";
 import { providerUrl } from "../util/providers.js";
@@ -80,7 +80,9 @@ export function claudeRewriter(
   let client = opts.client;
 
   const call = async (prompt: { system: string; user: string }): Promise<string> => {
-    client ??= new Anthropic();
+    // Loaded on first use: the SDK is large and only REWRITE_LLM=claude needs it,
+    // so the Netlify server doesn't bundle or start it for the default GPT path.
+    client ??= new (await import("@anthropic-ai/sdk")).default();
     const res = await client.beta.messages.create({
       model,
       max_tokens: 16000,
