@@ -1,0 +1,56 @@
+{
+  "exportedAt": "2026-12-12T22:36:29.042Z",
+  "predictionSealedAt": "2026-12-12T22:36:01.733Z",
+  "predictionSealSha": "80a6c4f10f23dc14743754ae0c2e2c961d99975a65728ea00a9a39ca62efba43",
+  "ownerSealSha": "79415f4d3453b226fad1dfd401b9ac223c264920d8c2cc032cdd3918c1bd7993",
+  "treatmentSealSha": "71a0c3504fbd32dc13dfa04b5616479d975c6aa5a6a1d3bb417b927ba6c48379",
+  "labelsSha": "51e8adc56bb559f551c7039c61a6a8174b5e3c5dfece342c51415a8bf918caf7",
+  "treatment": {
+    "sealedAt": "2026-12-12T22:35:33.224Z",
+    "baselineSha": "2e7e71e3d31bf95aba3460bdb87f8b4b7559ea5dff8d849011271be40268dee9",
+    "generatorSha": "8f98192c7eaa614846d27a2dedd082985115431c6483d2d822414ae36fb244ca",
+    "changedQuestions": 5,
+    "changedSlots": 15,
+    "extendedSources": 0,
+    "appendedSources": 5,
+    "passageCount": 5,
+    "archivedPages": 173,
+    "eligiblePages": 72,
+    "distinctVenues": 127,
+    "qualifyingPassages": 10
+  },
+  "implementation": {
+    "cache/real/pastis-passage-discovery/protocol.md": "cba693437a0dee903934cec662fc5548db3d08fd68264be9eb2ab39a845164d7",
+    "cache/real/pastis-passage-discovery/common.ts": "80a52ac6d11d911d025d30e6e8cb5f4e1dac7edb25835c43b5fe7a7456aba86d",
+    "cache/real/pastis-passage-discovery/archive.ts": "654d252c8bc463bddd7fcd686a9493df2f8a76ad7a4aa79bad7a4f5a75321e8a",
+    "cache/real/pastis-passage-discovery/extract.ts": "b277f215d3d74cf99b8056068668ad4e72acb71fafb5368ff2771a9f02929ed6",
+    "cache/real/pastis-passage-discovery/requests.ts": "18e0483ce9905da370436e27a85754d3f25ce8f049110d54af7f9a1de1970ce2",
+    "cache/real/pastis-passage-discovery/freeze.ts": "2b2f7ea3307b31fe1d9876bb543bd5e249012fd2bb4daa9194652183620c6df1",
+    "cache/real/pastis-passage-discovery/predict.ts": "c1a4346230bd15fe0d1744e3cf834766aa886db8a388375a416ef4ced75d6f18",
+    "src/simulator/generate.ts": "6833812bc9c6642eeadf51b1530d01c48ca271807877dca6d89684e9da397d23",
+    "src/simulator/simulate.ts": "d865d4cc71daab46e3ae18991a51878b3303c3e85ab1affeb46bfca732340406",
+    "src/simulator/results-cache.ts": "aa4e74ad51160e528d9d020d5bdd29337e2b4642376f633b50e1ce5004b7b75d",
+    "src/util/providers.ts": "0f491e8a91c2c7af850583c538153280ed181ba22c230686059dc066b81a31d4"
+  },
+  "generation": {
+    "startedAt": "2026-12-12T22:35:36.918Z",
+    "finishedAt": "2026-12-12T22:36:01.732Z",
+    "ownerSealedAt": "2026-12-12T22:33:26.951Z",
+    "scheduled": 15,
+    "requests": 15,
+    "retries": 0,
+    "stopped": null,
+    "usage": {
+      "input_tokens": 110955,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "output_tokens": 11183
+    },
+    "new": 15,
+    "reused": 75,
+    "reusedSuccessful": 75,
+    "noRequest": 0,
+    "skipped": 0
+  },
+  "disposition": "generated"
+}
