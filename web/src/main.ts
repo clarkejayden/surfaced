@@ -141,6 +141,7 @@ function renderStart(error?: string) {
         </form>
         ${error ? `<p class="s-error">${icon("alert", "ic sm")} ${esc(error)}</p>` : ""}
         <p class="s-meta">Free · About two minutes · Nothing is published</p>
+        <label class="s-full"><input type="checkbox" id="full" form="start-form" /><span><b>Full audit</b> · all 50 questions on Google AI Mode and ChatGPT, 3 runs each · about 8 minutes</span></label>
       </div>
       <div class="s-hero-art">${ill("location-search", "Someone searching a map for a place to eat")}</div>
     </section>
@@ -223,7 +224,8 @@ function renderStart(error?: string) {
     const business = (document.getElementById("biz") as HTMLInputElement).value.trim();
     let website = (document.getElementById("site") as HTMLInputElement).value.trim();
     if (website && !/^https?:\/\//.test(website)) website = `https://${website}`;
-    if (business) void runLive(business, website || undefined);
+    const full = (document.getElementById("full") as HTMLInputElement).checked;
+    if (business) void runLive(business, website || undefined, false, full ? "full" : "fast");
   });
   for (const a of document.querySelectorAll<HTMLAnchorElement>('a[href="?sample"]'))
     a.addEventListener("click", (e) => {
@@ -275,21 +277,25 @@ function previewBody(d: DashboardData | null): string {
 // answer arrive with who it named and which sites it cited, and the findings
 // add up beside it, so the two minutes show results instead of a spinner.
 
-async function runLive(business: string, website?: string, sample = false) {
+async function runLive(business: string, website?: string, sample = false, mode: "fast" | "full" = "fast") {
   document.body.className = "site";
   app.innerHTML = `
   ${siteBar()}
   <main class="checking live">
     <header class="ck-h">
       <h1>Checking ${esc(business)}</h1>
-      <p class="hero-sub">We're asking Google AI Mode and ChatGPT what guests near you ask. Findings show up as they come in.</p>
+      <p class="hero-sub">${
+        mode === "full"
+          ? "Full audit: all 50 guest questions on Google AI Mode and ChatGPT, three times each. About 8 minutes; findings show up as they come in."
+          : "We're asking Google AI Mode what guests near you ask. Findings show up as they come in."
+      }</p>
     </header>
     <div class="ck-grid" id="ck"></div>
   </main>`;
   wordsIn(document.querySelector(".checking h1"));
   const feed = mountActivity(document.getElementById("ck")!, business);
   try {
-    const { run_id } = await startRun(business, { website, sample });
+    const { run_id } = await startRun(business, { website, sample, mode });
     const data = await followRun(run_id, feed.onEvent);
     feed.finish(true);
     await new Promise((r) => setTimeout(r, 1600));

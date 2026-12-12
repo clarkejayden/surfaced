@@ -536,3 +536,8 @@ mark.them { background: none; color: inherit; font-weight: 600; }
 .intro video, .intro img { width: min(100vw, 177.78vh); height: auto; max-height: 100vh; }
 .intro.out { opacity: 0; visibility: hidden; }
 .intro-skip { position: absolute; right: 24px; bottom: 24px; border: 1px solid var(--line); background: #fff; border-radius: 999px; padding: 6px 14px; font: 12px var(--mono); color: var(--ink-2); }
+
+/* Full audit toggle under the start form. */
+.s-full { display: flex; align-items: center; gap: 8px; margin-top: 10px; font-size: 13px; color: var(--ink-2); cursor: pointer; }
+.s-full input { accent-color: var(--you); width: 15px; height: 15px; margin: 0; }
+.s-full b { color: var(--ink); font-weight: 600; }
