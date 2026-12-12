@@ -1,0 +1,16 @@
+{
+  "prompts": "prompts.json",
+  "businesses": "businesses.json",
+  "baseline": "frozen.json",
+  "target_business_id": "pastis",
+  "engines": [
+    "google_ai_mode"
+  ],
+  "orders": 3,
+  "seed": 19,
+  "edit": {
+    "snapshot_id": "pastis-home",
+    "markdown_file": "pastis-footer-control.md",
+    "set_id": "pastis-meatpacking-2026-12-12-rehearsal-footer-control"
+  }
+}

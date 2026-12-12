@@ -1,0 +1,115 @@
+{
+  "readings": [
+    {
+      "source": "own_site",
+      "url": "https://pastisnyc.com/",
+      "fetched_at": "2026-12-12T05:44:40.352Z",
+      "facts": {
+        "address": {
+          "number": "52",
+          "street": "Gansevoort Street",
+          "city": "New York",
+          "region": "NY",
+          "postal_code": "10014"
+        },
+        "phone": "(212) 929-4844",
+        "hours": {
+          "mon": {
+            "closed": false,
+            "open": "08:00",
+            "close": "23:00"
+          },
+          "tue": {
+            "closed": false,
+            "open": "08:00",
+            "close": "23:00"
+          },
+          "wed": {
+            "closed": false,
+            "open": "08:00",
+            "close": "23:00"
+          },
+          "thu": {
+            "closed": false,
+            "open": "08:00",
+            "close": "23:00"
+          },
+          "fri": {
+            "closed": false,
+            "open": "08:00",
+            "close": "00:00"
+          },
+          "sat": {
+            "closed": false,
+            "open": "10:00",
+            "close": "00:00"
+          },
+          "sun": {
+            "closed": false,
+            "open": "10:00",
+            "close": "23:00"
+          }
+        },
+        "reservations": {
+          "accepts": true,
+          "channels": [
+            "resy"
+          ]
+        }
+      }
+    },
+    {
+      "source": "own_site",
+      "url": "https://pastisnyc.com/gluten-vegan-vegetarian/",
+      "fetched_at": "2026-12-12T05:47:34.860Z",
+      "facts": {
+        "menu": {
+          "vegetarian_options": true
+        }
+      }
+    }
+  ],
+  "passages": {
+    "address": [
+      {
+        "url": "https://pastisnyc.com/",
+        "fetched_at": "2026-12-12T05:44:40.352Z",
+        "excerpt": "52 Gansevoort Street\n\nNew York, NY 10014"
+      }
+    ],
+    "phone": [
+      {
+        "url": "https://pastisnyc.com/",
+        "fetched_at": "2026-12-12T05:44:40.352Z",
+        "excerpt": "Phone: (212) 929-4844"
+      }
+    ],
+    "hours": [
+      {
+        "url": "https://pastisnyc.com/",
+        "fetched_at": "2026-12-12T05:44:40.352Z",
+        "excerpt": "### HOURS\n\nOpen for Indoor and Outdoor Dining\n\nBreakfast\n\nMonday-Friday 8-11am\n\nLunch\n\nMonday-Friday 11:30am-3pm\n\nMidday Daily 3-5pm\n\nBrunch\n\nSaturday & Sunday 10am-3pm\n\nDinner\n\nSunday-Thursday 5-11pm\n\nFriday & Saturday 5pm-12am"
+      }
+    ],
+    "reservations": [
+      {
+        "url": "https://pastisnyc.com/",
+        "fetched_at": "2026-12-12T05:44:40.352Z",
+        "excerpt": "[Book A Table](https://resy.com/cities/new-york-ny/venues/pastis)"
+      }
+    ],
+    "menu": [
+      {
+        "url": "https://pastisnyc.com/gluten-vegan-vegetarian/",
+        "fetched_at": "2026-12-12T05:47:34.860Z",
+        "excerpt": "### Vegetarian\n\n***Hors D’Oeuvres***\n\nCrispy Artichokes\n\nLeeks Vinaigrette\n\nRicotta Ravioli"
+      }
+    ]
+  },
+  "unresolved": {
+    "price": "Confirm the typical main-course range and any dollar-sign bands. The aggregator supplied individual menu prices.",
+    "accessibility": "Confirm wheelchair entrance, interior routes, seating and restroom access for the current 52 Gansevoort Street location.",
+    "reservations": "Confirm whether guests can also book by phone. The official website directs guests to Resy.",
+    "owner_confirmation": "Owner confirmation is pending for every field, including service hours, possible gaps and exceptions."
+  }
+}

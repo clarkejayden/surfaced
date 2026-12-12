@@ -1,0 +1,30 @@
+{
+  "id": "pastis-meatpacking-full-freeze",
+  "prompts": "prompts.json",
+  "baseline": "real.json",
+  "engine": "google_ai_mode",
+  "pages": [
+    {
+      "url": "https://pastisnyc.com/",
+      "kind": "own_site",
+      "business_id": "pastis"
+    },
+    {
+      "url": "https://pastisnyc.com/gluten-vegan-vegetarian/",
+      "kind": "own_site",
+      "business_id": "pastis"
+    }
+  ],
+  "where": {
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+      "latitude": 40.7406,
+      "longitude": -74.008,
+      "radius": 1000
+    }
+  },
+  "maxPages": 8,
+  "cache": {
+    "batch": "pastis-meatpacking-full-freeze"
+  }
+}
