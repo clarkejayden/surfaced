@@ -1,0 +1,193 @@
+import { test } from "node:test";
+import assert from "node:assert/strict";
+import { factCheckRewrite } from "./factcheck.js";
+import { estimateLift, judgeLift, runFixTournament, type LiftEstimate } from "./lift.js";
+import { STRATEGIES, buildFixPackage, generateRewrite, pickStrategies } from "./strategies.js";
+import { restaurantJsonLd } from "./jsonld.js";
+import { addMissingHours, footerControl, removeCompetitorFaq, removeSection, runExperiment, whatIfListed } from "./diagnosis.js";
+import { withEditedSnapshot } from "../simulator/simulate.js";
+import { demoBusiness as target, demoFactSheet as sheet, demoRival as rival } from "../fixtures/demo.js";
+import type { AnswerRecord, Prompt, SimulateFn, Snapshot, SnapshotSet } from "../shared/types.js";
+
+// ---------- fixtures ----------
+
+const prompts: Prompt[] = Array.from({ length: 10 }, (_, i) => ({
+  id: `p${i}`,
+  text: `prompt ${i}`,
+  intent: "dinner",
+  qualifier: "late",
+  phrasing: "short",
+  split: i < 6 ? "tuning" : "holdout",
+  fast_mode: true,
+}));
+
+const snap = (id: string, kind: Snapshot["kind"], markdown: string, business_id?: string): Snapshot => ({
+  id,
+  url: `https://${id}.example`,
+  kind,
+  business_id,
+  fetched_at: "2026-12-12T00:00:00Z",
+  markdown,
+});
+
+const own = snap("own", "own_site", "# Harbor Test Kitchen\n\nSeafood by the river.", target.id);
+const rivalPage = snap("rival", "own_site", "# Rival Tavern\n\nBurgers.\n\n## FAQ\n\nOpen late.\n\n## Contact\n\nCall us.", rival.id);
+const list = snap("list", "listicle", "# Best late-night spots\n\n## Rival Tavern\n\nGreat burgers.");
+
+const baseline: SnapshotSet = {
+  id: "base",
+  context: Object.fromEntries(prompts.map((p) => [p.id, ["own", "rival", "list"]])),
+  snapshots: { own, rival: rivalPage, list },
+};
+
+/**
+ * Fake 2a simulator: deterministic per (prompt, order, seed). The target is named
+ * when a page about it has an FAQ or a best-of list names it, plus on 1 in 5
+ * (prompt, order) pairs by chance. Rival Tavern is named when its FAQ is present.
+ */
+const fakeSimulate: SimulateFn = async (ps, set, { engine, orders, seed }) => {
+  const out: AnswerRecord[] = [];
+  for (const p of ps) {
+    const pages = (set.context[p.id] ?? []).map((id) => set.snapshots[id]!);
+    const helped = pages.some(
+      (s) => (s.business_id === target.id && /Frequently asked questions/.test(s.markdown)) || (s.kind === "listicle" && s.markdown.includes(target.name)),
+    );
+    const rivalFaq = pages.some((s) => s.business_id === rival.id && /## FAQ/.test(s.markdown));
+    for (let run = 0; run < orders; run++) {
+      const lucky = (Number(p.id.slice(1)) * 7 + run * 3 + seed) % 5 === 0;
+      const named: string[] = [];
+      if (rivalFaq) named.push(rival.id);
+      if (helped || lucky || !rivalFaq) named.push(target.id);
+      out.push({
+        prompt: p.id, engine, run, businesses_mentioned_in_order: named, cited_urls: [], raw_text: "",
+        status: "ok", source: "simulated", created_at: "2026-12-12T00:00:00Z", snapshot_set_id: set.id,
+      });
+    }
+  }
+  return out;
+};
+
+const options = { engines: ["google_ai_mode" as const], orders: 3, seed: 42, resamples: 500 };
+
+// ---------- fact-check ----------
+
+test("factCheckRewrite keeps supported claims and removes invented ones", () => {
+  const rewrite = [
+    "# Harbor Test Kitchen",
+    "Open until midnight on Fridays. Mains are $28 to $42.",
+    "- Voted best seafood in NYC by locals. Call (212) 555-0142 to book.",
+    "“The finest oysters I have ever eaten,” says one guest. 95% of diners return.",
+    "We have served the neighbourhood since 1998.",
+    "Open until 2am on Saturdays.",
+  ].join("\n");
+  const { text, removed } = factCheckRewrite(rewrite, sheet, own.markdown);
+  assert.match(text, /Open until midnight on Fridays\. Mains are \$28 to \$42\./);
+  assert.match(text, /- Call \(212\) 555-0142 to book\./);
+  assert.doesNotMatch(text, /Voted|finest|95%|1998|2am/);
+  assert.equal(removed.length, 5);
+});
+
+test("claims already on the original page may stay", () => {
+  const original = "# X\n\nAward-winning since 1998.";
+  const { removed } = factCheckRewrite("Award-winning since 1998.", sheet, original);
+  assert.deepEqual(removed, []);
+});
+
+// ---------- strategies ----------
+
+test("template strategies pass their own fact-check and produce paste-ready packages", async () => {
+  for (const id of ["answer_first_faq", "structured_data"] as const) {
+    const r = await generateRewrite(STRATEGIES[id], { snapshot: own, sheet });
+    assert.deepEqual(r.removed, [], `${id} removed: ${JSON.stringify(r.removed)}`);
+    const pkg = buildFixPackage(r, sheet);
+    assert.equal(pkg.target, "own_site");
+    assert.match(pkg.json_ld_tag!, /application\/ld\+json/);
+    assert.doesNotMatch(pkg.paste_text, /```/);
+  }
+});
+
+test("fixes refuse pages the owner does not control, and LLM strategies need a rewriter", async () => {
+  await assert.rejects(generateRewrite(STRATEGIES.content_improvement, { snapshot: list, sheet }, async () => ""), /own_site/);
+  await assert.rejects(generateRewrite(STRATEGIES.content_improvement, { snapshot: own, sheet }), /needs an LLM/);
+  assert.deepEqual(pickStrategies({ fast: true, hasLlm: false }).map((s) => s.id), ["answer_first_faq", "structured_data"]);
+  assert.equal(pickStrategies({ fast: false, hasLlm: true }).length, 4);
+});
+
+test("LLM output is fact-checked; Google Business Profile text is clipped to 750 characters", async () => {
+  const gbp = snap("gbp", "google_business_profile", "Seafood.", target.id);
+  const llm = async () => `${"Fresh seafood in the Meatpacking District. ".repeat(30)}Rated 4.9 stars by guests.`;
+  const r = await generateRewrite(STRATEGIES.content_improvement, { snapshot: gbp, sheet }, llm);
+  assert.ok(r.markdown.length <= 750);
+  assert.ok(r.removed.some((x) => /4\.9/.test(x.sentence)));
+});
+
+test("JSON-LD holds only fact-sheet values", () => {
+  const ld = restaurantJsonLd(sheet) as Record<string, any>;
+  assert.equal(ld.telephone, "+1-212-555-0142");
+  assert.equal(ld.openingHoursSpecification.length, 6); // closed Mondays
+  assert.equal(ld.priceRange, "$28-$42");
+});
+
+// ---------- lift ----------
+
+test("estimateLift: identical runs give zero lift with a zero-width range", async () => {
+  const recs = await fakeSimulate(prompts, baseline, { engine: "google_ai_mode", orders: 3, seed: 1 });
+  const l = estimateLift(recs, recs, prompts.map((p) => p.id), target, 200, 1);
+  assert.equal(l.lift_points, 0);
+  assert.deepEqual(l.range95, [0, 0]);
+});
+
+test("judgeLift applies the 10-point bar and the negative-control gate", () => {
+  const est = (lift: number, range: [number, number]): LiftEstimate => ({
+    prompt_ids: [], before: { count: 0, of: 1, rate: 0 }, after: { count: 0, of: 1, rate: 0 }, lift_points: lift, range95: range,
+  });
+  assert.equal(judgeLift(est(25, [10, 40]), est(1, [-3, 4])).real, true);
+  assert.equal(judgeLift(est(8, [2, 14]), est(1, [-3, 4])).real, false);
+  assert.equal(judgeLift(est(25, [10, 40]), est(12, [5, 20])).real, false);
+  assert.equal(judgeLift(est(25, [10, 40]), est(4, [1, 7])).real, false);
+});
+
+test("runFixTournament picks on tuning, reports held-out, and never runs losers on held-out", async () => {
+  const calls: Array<{ set: string; prompts: string[] }> = [];
+  const spy: SimulateFn = async (ps, set, o) => {
+    calls.push({ set: set.id, prompts: ps.map((p) => p.id) });
+    return fakeSimulate(ps, set, o);
+  };
+  const candidates = await Promise.all(
+    (["answer_first_faq", "structured_data"] as const).map(async (id) => {
+      const r = await generateRewrite(STRATEGIES[id], { snapshot: own, sheet });
+      return { id, label: STRATEGIES[id].label, set: withEditedSnapshot(baseline, own, r.markdown, `base+${id}`) };
+    }),
+  );
+  const result = await runFixTournament({
+    simulate: spy, prompts, target, baseline, candidates,
+    negativeControl: footerControl(baseline, "own").set, options,
+  });
+  assert.equal(result.winner?.id, "answer_first_faq");
+  assert.deepEqual(result.heldout!.prompt_ids, ["p6", "p7", "p8", "p9"]);
+  assert.ok(result.heldout!.lift_points! >= 10);
+  assert.equal(result.negative_control!.lift_points, 0);
+  assert.equal(result.verdict!.real, true);
+  const heldoutIds = new Set(["p6", "p7", "p8", "p9"]);
+  const loserHeldout = calls.filter((c) => c.set === "base+structured_data" && c.prompts.some((p) => heldoutIds.has(p)));
+  assert.equal(loserHeldout.length, 0);
+});
+
+// ---------- diagnosis ----------
+
+test("removeSection removes one section and keeps the rest", () => {
+  const { markdown } = removeSection(rivalPage.markdown, /faq/i);
+  assert.doesNotMatch(markdown, /Open late/);
+  assert.match(markdown, /## Contact/);
+});
+
+test("diagnosis experiments edit only pages in the frozen set, with the right roles", async () => {
+  assert.throws(() => removeCompetitorFaq(baseline, "own", target), /competitor/);
+  assert.throws(() => removeCompetitorFaq(baseline, "missing", target), /not in set/);
+  assert.equal(whatIfListed(baseline, "list", sheet).kind, "what_if");
+  assert.ok(addMissingHours(baseline, "own", sheet).set.snapshots["own~edit"]!.markdown.includes("## Hours"));
+
+  const exp = removeCompetitorFaq(baseline, "rival", target);
+  const { lift } = await runExperiment({ simulate: fakeSimulate, prompts, target, baseline, experiment: exp, options });
+  assert.ok(lift.lift_points! > 0); // without the rival's FAQ, the target is named more often
+});
