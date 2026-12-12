@@ -83,6 +83,17 @@ export function formatHeadline(m: RateWithCounts): string {
   return `Named in ${m.count} of ${m.of} answers (${(m.rate * 100).toFixed(1)}%)`;
 }
 
+/** Count each canonical business at most once in each scored answer. */
+export function countBusinessMentions(scored: readonly AnswerRecord[]): Map<string, number> {
+  const counts = new Map<string, number>();
+  for (const r of scored) {
+    for (const id of new Set(r.businesses_mentioned_in_order)) {
+      counts.set(id, (counts.get(id) ?? 0) + 1);
+    }
+  }
+  return counts;
+}
+
 export function scoreVisibility(records: AnswerRecord[], target: Business): VisibilityReport {
   const overall = metrics(records, target);
 
@@ -92,13 +103,7 @@ export function scoreVisibility(records: AnswerRecord[], target: Business): Visi
   }
 
   const scored = records.filter((r) => r.status === "ok");
-  const counts = new Map<string, number>();
-  for (const r of scored) {
-    for (const id of new Set(r.businesses_mentioned_in_order)) {
-      counts.set(id, (counts.get(id) ?? 0) + 1);
-    }
-  }
-  const ladder = [...counts.entries()]
+  const ladder = [...countBusinessMentions(scored)]
     .map(([business_id, n]) => ({ business_id, ...rate(n, scored.length) }))
     .sort((a, b) => b.count - a.count || a.business_id.localeCompare(b.business_id));
 
