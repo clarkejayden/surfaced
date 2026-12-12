@@ -10,7 +10,10 @@ import { readFile } from "node:fs/promises";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { fileURLToPath } from "node:url";
-import { confirmFactSheet, type FactSheet, type FactSheetDraft, type Facts } from "../accuracy/factsheet.js";
+import { confirmFactSheet, type FactSheet, type FactSheetDraft } from "../accuracy/factsheet.js";
+import { PLAN_INPUTS } from "./inputs.js";
+
+export { PLAN_INPUTS } from "./inputs.js";
 import { footerControl } from "../fixes/diagnosis.js";
 import { runFixTournament, type LiftEstimate, type LiftVerdict, type TournamentResult } from "../fixes/lift.js";
 import { rewriterFromEnv } from "../fixes/llm.js";
@@ -19,40 +22,7 @@ import type { FixView } from "../pipeline/dashboard.js";
 import { createSimulator, withEditedSnapshot } from "../simulator/simulate.js";
 import type { AnswerRecord, Business, Prompt, SimulateFn, SnapshotSet } from "../shared/types.js";
 
-import { winningExamples } from "./honesty.js";
-import pastisBusinesses from "./data/pastis/businesses.json" with { type: "json" };
-import pastisDraft from "./data/pastis/facts-draft.json" with { type: "json" };
-import pastisFrozen from "./data/pastis/frozen.json" with { type: "json" };
-import pastisPrompts from "./data/pastis/prompts.json" with { type: "json" };
-
 const CACHE = fileURLToPath(new URL("../../cache/", import.meta.url));
-
-interface PlanInputs {
-  /**
-   * The frozen-set inputs, bundled with the code rather than read from cache/
-   * at runtime: shipping cache/real's sub-folders via includedFiles kept Netlify
-   * Server from starting.
-   */
-  data: { prompts: unknown; businesses: unknown; frozen: unknown; draft: unknown };
-  /** Facts the draft is missing, with where they came from. */
-  corrections: Partial<Facts>;
-  /** Facts nobody has verified yet: the owner must confirm them before publishing. */
-  unverified: string[];
-}
-
-/** Businesses with a frozen source set. Add one here once 2a has frozen its sources. */
-export const PLAN_INPUTS: Record<string, PlanInputs> = {
-  pastis: {
-    data: { prompts: pastisPrompts, businesses: pastisBusinesses, frozen: pastisFrozen, draft: pastisDraft },
-    corrections: {
-      // eval/businesses/pastis/business.json: mains from pastisnyc.com's menu.
-      price: { typical_main_usd: [28, 46], bands: { $$$: [31, 50] } },
-      // Only the stale OpenTable page (old location) states wheelchair access.
-      accessibility: { wheelchair: true },
-    },
-    unverified: ["Wheelchair access", "Typical main course price"],
-  },
-};
 
 export const ORDERS = 3;
 export const SEED = 19;

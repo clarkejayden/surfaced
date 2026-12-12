@@ -6,6 +6,9 @@
  */
 import { batchKey, type AuditBatch } from "./audit-store.js";
 import { auditFiles, exportAudit } from "./export.js";
+import { summarizeAccuracy } from "../accuracy/score.js";
+import { checkFacts, confirmedFactsFor, factActivity } from "./facts-live.js";
+import { attach2b } from "./twob.js";
 import grid from "../../prompts/prompts.json" with { type: "json" };
 import { engineAvailable, type AreaSpec } from "../engines/index.js";
 import { byFastMode, loadPrompts } from "../shared/prompts.js";
@@ -109,6 +112,27 @@ export async function runOnboarding(opts: RunOptions): Promise<DashboardData> {
   const roster = new Roster(business, competitors);
   const total = prompts.length * engines.length * runs;
   act("audit", `Asking ${engines.map((e) => ENGINE_LABELS[e]).join(" and ")} ${total} questions customers ask…`, { kind: "plan", total, engines });
+  // Fact checks run beside the audit: each wrong fact reaches the feed as soon
+  // as its answer is scored. Only against facts the owner has confirmed.
+  const facts = confirmedFactsFor(business.id);
+  const factsDone = facts
+    ? checkFacts({
+        facts,
+        engine: engines[0]!,
+        area,
+        onResult: (q, question, r) => {
+          if (r.skipped) return;
+          const a = factActivity(q, question, r);
+          if (a.kind !== "fact") return;
+          act(
+            "accuracy",
+            r.label === "correct" ? `AI has your ${a.fact.toLowerCase()} right` : `AI gets your ${a.fact.toLowerCase()} wrong: ${r.extracted ?? "unsure"}, actually ${r.expected}`,
+            a,
+          );
+        },
+      }).catch(() => [])
+    : Promise.resolve([]);
+  if (!facts) emit("accuracy", "We'll check what AI says about your hours, prices and details once you confirm them");
   const answers = await collectAnswers({
     prompts,
     engines,
@@ -170,7 +194,8 @@ export async function runOnboarding(opts: RunOptions): Promise<DashboardData> {
       })
       .catch((err) => console.error("[audits] couldn't save the batch:", err instanceof Error ? err.message : err));
   }
-  const data = buildDashboard({
+  const factResults = await factsDone;
+  let data = buildDashboard({
     roster,
     prompts,
     records,
@@ -182,6 +207,7 @@ export async function runOnboarding(opts: RunOptions): Promise<DashboardData> {
     source: process.env.CACHE_ONLY === "1" ? "cached" : "live",
     place: place && { category: place.category, address: place.address, rating: place.rating, reviews: place.reviews },
   });
+  if (facts) data = attach2b(data, { draft: facts.draft, sheet: facts.sheet, unverified: facts.unverified, accuracy: summarizeAccuracy(factResults) });
   await Promise.race([shot, new Promise((r) => setTimeout(r, 1500))]);
   emit("audit", data.visibility.headline_text);
   emit("done", "Your results are ready", { business_id: business.id });
