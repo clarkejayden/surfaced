@@ -27,3 +27,11 @@ test("no shared questions means nothing to compare", () => {
   assert.equal(r.questions, 0);
   assert.equal(r.min_answers, 0);
 });
+
+test("a re-check asks the engine again: its answers get their own cache key", async () => {
+  const { answerCacheKey } = await import("../engines/index.js");
+  const area = { location: "New York", coordinates: { latitude: 40.74, longitude: -74.0 } };
+  const first = JSON.stringify(answerCacheKey("google_ai_mode", "brunch", area, 0));
+  assert.equal(JSON.stringify(answerCacheKey("google_ai_mode", "brunch", area, 0)), first);
+  assert.notEqual(JSON.stringify(answerCacheKey("google_ai_mode", "brunch", area, 0, "2026-12-12T21:56:41.647Z")), first);
+});
