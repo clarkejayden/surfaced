@@ -32,9 +32,19 @@ location. The model ID is the same as on AI Studio.
 ### `grounding-vs-ai-mode/`: can grounded Gemini emulate Google AI Mode?
 - `compare_grounding.py` runs Gemini with Search/Maps grounding (location pinned to 837 Washington St) on prompts where
   we captured the real AI Mode answer (`real_ai_mode_*.json`: date night, cheap eats, late group).
-- `results.json`: 6 runs. Same kind of sources as AI Mode (Business Profile listings). Top-3 overlap was about 40%, and
-  the first pick matched in 1 of 6. Accepted tool setup: maps+location (search+maps+location returns 400).
-- `overlap()` is still a stub.
+- The six saved Gemini runs used Maps grounding and a pinned location. Each pair shares one signed-out Google AI Mode reference with unpinned location.
+- A review of the recommendations in the full answer text found **11 of 18 top-three slots in common (61%)** and **2 of 6 first picks matching**. Each row below compares the first three distinct places actually recommended with the first three places in its Google reference. A shared place counts once regardless of order. Short display names for RH Rooftop and Mēdüzā refer to the same local venues as their full Google names. [Six answers](grounding-vs-ai-mode/results.json)
+
+| Intent | Run | First three places recommended by Gemini, in order | In Google's top three | Same first pick |
+| --- | --- | --- | ---: | --- |
+| Cheap eats | 1 | LOS TACOS No. 1, SIMÒ PIZZA, Smacking Burger | 2/3 | Yes |
+| Cheap eats | 2 | LOS TACOS No. 1, Smacking Burger, Gotham Pizza | 2/3 | Yes |
+| Date night | 1 | Pastis, RH Rooftop, Sirrah | 3/3 | No |
+| Date night | 2 | Pastis, RH Rooftop, Sirrah | 3/3 | No |
+| Late group | 1 | Buddakan, STK Steakhouse Downtown, Pastis | 0/3 | No |
+| Late group | 2 | Mēdüzā Mediterrania, Sirrah, Buddakan | 1/3 | No |
+
+The exported `named` field searches only names supplied by the Google reference or Maps metadata. It omits Pastis in both late-group runs even though Gemini explicitly recommends it. Across all six answers Gemini named Pastis four times. Google named it in one of the three distinct references. Use the full answers to score this pilot while `overlap()` remains unimplemented. The three questions and shared references support a descriptive ranking comparison. The separate Claude study measures mean mention-rate bias on a different set of prompts. [Google cheap-eats reference](grounding-vs-ai-mode/real_ai_mode_cheap_eats.json) · [Date-night reference](grounding-vs-ai-mode/real_ai_mode_date_night.json) · [Late-group reference](grounding-vs-ai-mode/real_ai_mode_late_group.json)
 
 ### `quad-events-page/`: pre-registered before/after on a real site (joinquad.ai)
 - `predict_quad.py`: the source pool comes from Search-grounded Gemini, fetched and cached in `pools.json`. The answer is
