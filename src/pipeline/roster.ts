@@ -1,0 +1,164 @@
+/**
+ * The list of businesses the parser looks for: the target, the local pack
+ * around the venue, and any business an engine names that we hadn't seen.
+ * Name matching itself is the shared `findMentions()` (src/scoring/match.ts).
+ */
+import { findMentions, normalize } from "../scoring/match.js";
+import type { Business } from "../shared/types.js";
+
+/** "Da Capo Ristorante" -> "da_capo_ristorante". */
+export function slugId(name: string): string {
+  return (
+    normalize(name)
+      .replace(/'/g, "")
+      .replace(/[^a-z0-9]+/g, "_")
+      .replace(/^_|_$/g, "") || "business"
+  );
+}
+
+const SUFFIXES = [
+  "restaurant",
+  "ristorante",
+  "trattoria",
+  "nyc",
+  "new york",
+  "ny",
+  "meatpacking",
+  "meatpacking district",
+  "west village",
+  "chelsea",
+  "bar and restaurant",
+  "bar and grill",
+];
+
+/**
+ * Other names an answer might use for a business: without "The", without a
+ * trailing "Restaurant"/"NYC"/neighbourhood, without a " - tagline" or
+ * "(location)". Aliases shorter than 4 letters, or a single common word, are
+ * dropped so "The Standard" never matches every "standard".
+ */
+export function autoAliases(name: string): string[] {
+  const out = new Set<string>();
+  const base = name.split(/\s[-|–—:]\s|\s\(/)[0]!.trim();
+  const candidates = [base];
+  for (const c of [...candidates]) {
+    for (const s of SUFFIXES) {
+      const re = new RegExp(`\\s+${s.split(" ").map((w) => (w === "and" ? "(?:&|and)" : w)).join("\\s*")}$`, "i");
+      if (re.test(c)) candidates.push(c.replace(re, "").trim());
+    }
+  }
+  for (const c of [...candidates]) {
+    if (/^the\s/i.test(c) && c.split(/\s+/).length >= 3) candidates.push(c.replace(/^the\s+/i, ""));
+  }
+  for (const c of candidates) {
+    const n = normalize(c);
+    if (n === normalize(name) || n.length < 4) continue;
+    if (!n.includes(" ") && COMMON_WORDS.has(n)) continue;
+    out.add(c);
+  }
+  return [...out];
+}
+
+const COMMON_WORDS = new Set([
+  "standard", "market", "kitchen", "tavern", "grill", "cafe", "bistro", "bar", "lounge",
+  "diner", "pizza", "tacos", "sushi", "steakhouse", "brasserie", "the", "club", "house", "room",
+]);
+
+export function domainOf(url: string | undefined): string | undefined {
+  if (!url) return undefined;
+  try {
+    const host = new URL(url).hostname.toLowerCase().replace(/^www\./, "");
+    return LISTING_HOSTS.some((h) => host === h || host.endsWith(`.${h}`)) ? undefined : host;
+  } catch {
+    return undefined;
+  }
+}
+
+/** Hosts that are listings or platforms, never a business's own domain. */
+const LISTING_HOSTS = [
+  "google.com", "maps.google.com", "goo.gl", "yelp.com", "tripadvisor.com", "opentable.com", "resy.com",
+  "instagram.com", "facebook.com", "toasttab.com", "squareup.com", "doordash.com", "ubereats.com",
+  "grubhub.com", "seamless.com", "exploretock.com", "sevenrooms.com", "linktr.ee",
+];
+
+export function makeBusiness(name: string, opts: { website?: string; aliases?: string[] } = {}): Business {
+  const domain = domainOf(opts.website);
+  return {
+    id: slugId(name),
+    name: name.trim(),
+    aliases: [...new Set([...(opts.aliases ?? []), ...autoAliases(name)])],
+    domains: domain ? [domain] : [],
+  };
+}
+
+export class Roster {
+  private byId = new Map<string, Business>();
+  readonly targetId: string;
+
+  constructor(target: Business, others: Business[] = []) {
+    this.targetId = target.id;
+    this.add(target);
+    for (const b of others) this.add(b);
+  }
+
+  /** Add a business unless one of its names already belongs to someone on the roster. Returns the roster's id for it. */
+  add(b: Business): string {
+    const names = [b.name, ...b.aliases].map(normalize);
+    for (const existing of this.byId.values()) {
+      const theirs = [existing.name, ...existing.aliases].map(normalize);
+      if (names.some((n) => theirs.includes(n))) {
+        for (const d of b.domains) if (!existing.domains.includes(d)) existing.domains.push(d);
+        return existing.id;
+      }
+    }
+    let id = b.id;
+    for (let i = 2; this.byId.has(id); i++) id = `${b.id}_${i}`;
+    this.byId.set(id, { ...b, id, aliases: [...b.aliases], domains: [...b.domains] });
+    return id;
+  }
+
+  get(id: string): Business | undefined {
+    return this.byId.get(id);
+  }
+
+  get target(): Business {
+    return this.byId.get(this.targetId)!;
+  }
+
+  all(): Business[] {
+    return [...this.byId.values()];
+  }
+
+  mentions(text: string): string[] {
+    return findMentions(text, this.all());
+  }
+
+  nameOf(id: string): string {
+    return this.byId.get(id)?.name ?? id;
+  }
+}
+
+const NOT_NAMES =
+  /^(why|vibe|price|prices|best for|tip|tips|note|notes|budget|location|hours|what to order|must[- ]try|atmosphere|highlights?|pros|cons|top picks?|summary|overview|reservations?|address|good for|cuisine|ambiance|ambience|recommended|bottom line)\b/i;
+
+/**
+ * Business names an answer lists without us knowing them yet: bold text that
+ * opens a list item or forms a heading, e.g. "- **Pastis** – French bistro".
+ * Heuristic, so callers only add these to the roster, never score them alone.
+ */
+export function extractCandidateNames(markdown: string): string[] {
+  const out: string[] = [];
+  for (const line of markdown.split("\n")) {
+    const t = line.trim();
+    const m =
+      /^(?:[-*+]|\d+[.)])\s+\*\*([^*]{2,60})\*\*/.exec(t) ??
+      /^#{2,4}\s+(?:\d+[.)]\s*)?\**([^*#]{2,60}?)\**\s*$/.exec(t);
+    if (!m) continue;
+    let name = m[1]!.trim().replace(/[:–—-]+$/, "").trim();
+    name = name.replace(/^\d+[.)]\s*/, "");
+    if (!name || NOT_NAMES.test(name) || name.endsWith("?")) continue;
+    if (name.split(/\s+/).length > 6 || !/^[A-Z0-9'"“‘(]/.test(name)) continue;
+    out.push(name);
+  }
+  return out;
+}

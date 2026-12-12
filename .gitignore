@@ -6,3 +6,5 @@ __pycache__/
 *.pdf
 cache/raw/
 .DS_Store
+web/dist/
+.netlify/

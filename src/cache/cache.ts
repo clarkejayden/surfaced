@@ -5,26 +5,39 @@
  */
 import { createHash } from "node:crypto";
 import { mkdir, readFile, writeFile } from "node:fs/promises";
+import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { fileURLToPath } from "node:url";
 
-const ROOT = fileURLToPath(new URL("../../cache/", import.meta.url));
+/** CACHE_DIR overrides; otherwise the repo's cache/ folder. */
+const ROOT = process.env.CACHE_DIR ?? fileURLToPath(new URL("../../cache/", import.meta.url));
+/** Where writes go when ROOT is read-only (Netlify Server can only write to /tmp). */
+const FALLBACK = join(tmpdir(), "surfaced-cache");
 
-const pathFor = (namespace: string, key: unknown) =>
-  join(ROOT, namespace, `${createHash("sha256").update(JSON.stringify(key)).digest("hex").slice(0, 32)}.json`);
+const fileName = (key: unknown) => `${createHash("sha256").update(JSON.stringify(key)).digest("hex").slice(0, 32)}.json`;
 
 export async function cacheGet<T>(namespace: string, key: unknown): Promise<T | undefined> {
-  try {
-    return JSON.parse(await readFile(pathFor(namespace, key), "utf8")).value as T;
-  } catch {
-    return undefined;
+  for (const root of [ROOT, FALLBACK]) {
+    try {
+      return JSON.parse(await readFile(join(root, namespace, fileName(key)), "utf8")).value as T;
+    } catch {
+      // try the next root
+    }
   }
+  return undefined;
 }
 
 export async function cachePut<T>(namespace: string, key: unknown, value: T): Promise<void> {
-  const file = pathFor(namespace, key);
-  await mkdir(join(file, ".."), { recursive: true });
-  await writeFile(file, JSON.stringify({ key, saved_at: new Date().toISOString(), value }, null, 2));
+  const body = JSON.stringify({ key, saved_at: new Date().toISOString(), value }, null, 2);
+  for (const root of [ROOT, FALLBACK]) {
+    try {
+      await mkdir(join(root, namespace), { recursive: true });
+      await writeFile(join(root, namespace, fileName(key)), body);
+      return;
+    } catch {
+      // read-only: try the next root
+    }
+  }
 }
 
 /** Return the cached value, or compute it, cache it and return it. Set CACHE_ONLY=1 for the demo. */

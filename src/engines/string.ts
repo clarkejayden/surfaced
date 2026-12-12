@@ -1,10 +1,30 @@
 /**
- * Minimal String Web Access client. Kian (workstream 1) owns this file; extend
- * or replace freely. Request fields come from String's OpenAPI spec
- * (https://usestring.ai/openapi.json); response fields for AI Mode come from
- * String's AI visibility skill and should be checked against a real response.
+ * String Web Access client (workstream 1, Kian). Request and response fields
+ * follow String's OpenAPI spec (https://usestring.ai/openapi.json, read
+ * 2026-12-12): `/search` with `engine: "google_ai_mode"` returns `aiMode`
+ * (text, markdown, cited `sources` with the quoted `snippet`, and the `places`
+ * the answer names); `engine: "google"` returns `results` plus the local pack
+ * (`places`); `searchType: "places"` returns 20 businesses a page.
+ *
+ * Location (`coordinates`, `location`) needs an API key; keyless calls only
+ * take the basic fields. Not yet run against a live key.
  */
-const BASE = "https://request.usestring.ai/v1";
+import { fetchOk, HttpError, withRetry } from "../util/async.js";
+
+const BASE = process.env.STRING_BASE_URL ?? "https://request.usestring.ai/v1";
+
+export interface Coordinates {
+  latitude: number;
+  longitude: number;
+  radius?: number; // meters
+}
+
+export interface Where {
+  location?: string;
+  coordinates?: Coordinates;
+}
+
+export const hasStringKey = () => !!process.env.STRING_API_KEY;
 
 function headers(): Record<string, string> {
   const h: Record<string, string> = { "Content-Type": "application/json" };
@@ -13,46 +33,157 @@ function headers(): Record<string, string> {
   return h;
 }
 
-async function post(path: string, body: unknown): Promise<Response> {
-  const res = await fetch(`${BASE}${path}`, { method: "POST", headers: headers(), body: JSON.stringify(body) });
-  if (!res.ok) throw new Error(`String ${path} failed: HTTP ${res.status} ${await res.text()}`);
-  return res;
+/** Location fields need a key; keyless calls take only the basic fields. */
+function located(where: Where): Record<string, unknown> {
+  return hasStringKey() ? { country: "us", ...where } : {};
 }
 
-/** Fetch a page as Markdown. Check `status` (the destination site's status): >= 400 is a failed read. */
-export async function fetchMarkdown(url: string, opts: { executeJS?: boolean } = {}) {
-  const res = await post("/fetch", { url, format: "markdown", ...opts });
+async function post(path: string, body: unknown, timeoutMs = 90_000): Promise<Response> {
+  return withRetry(() => fetchOk(`${BASE}${path}`, { method: "POST", headers: headers(), body: JSON.stringify(body), timeoutMs }));
+}
+
+// ---------------------------------------------------------------------------
+// Fetch
+
+export interface FetchedPage {
+  url: string;
+  /** The destination site's status; >= 400 is a failed read. */
+  status: number;
+  markdown: string;
+}
+
+/** Fetch a page as Markdown. `readable` drops navigation and footers. */
+export async function fetchMarkdown(
+  url: string,
+  opts: { executeJS?: boolean; readable?: boolean } = {},
+): Promise<FetchedPage> {
+  const body: Record<string, unknown> = { url, format: "markdown" };
+  if (opts.executeJS) body.executeJS = true;
+  if (opts.readable && hasStringKey()) body.markdownMode = "readable";
+  const res = await post("/fetch", body);
   const status = Number(res.headers.get("x-status-code") ?? res.status);
   return { url, status, markdown: await res.text() };
 }
 
-export interface Coordinates {
-  latitude: number;
-  longitude: number;
-  radius?: number; // meters
+// ---------------------------------------------------------------------------
+// String redirect links
+
+const resolved = new Map<string, string>();
+
+/**
+ * Some result and citation URLs come back as String redirect links
+ * (`request.usestring.ai/v1/search/link/...`), which answer 302 to the real
+ * page. Resolve them so domain matching and citation rates see real hosts.
+ * Unresolvable links are returned unchanged.
+ */
+export async function resolveLink(url: string | undefined): Promise<string | undefined> {
+  if (!url || !/^https:\/\/request\.usestring\.ai\/v1\/search\/link\//.test(url)) return url;
+  const hit = resolved.get(url);
+  if (hit) return hit;
+  try {
+    const res = await fetch(url, { redirect: "manual", signal: AbortSignal.timeout(15_000) });
+    const loc = res.headers.get("location");
+    if (loc) {
+      resolved.set(url, loc);
+      return loc;
+    }
+  } catch {
+    // fall through
+  }
+  return url;
+}
+
+async function resolveAll<T extends { url?: string }>(items: T[]): Promise<T[]> {
+  return Promise.all(items.map(async (it) => ({ ...it, url: await resolveLink(it.url) })));
+}
+
+// ---------------------------------------------------------------------------
+// Google AI Mode
+
+export interface AiModeSource {
+  title?: string;
+  url?: string;
+  /** The passage of the page the citation quotes: our paragraph trace for AI Mode. */
+  snippet?: string;
+  source?: string;
+  urlUnresolved?: true;
+}
+
+export interface AiModePlace {
+  name: string;
+  category?: string;
+  rating?: number;
+  reviews?: number;
+  priceLevel?: string;
+  status?: string;
+  address?: string;
+  url?: string;
 }
 
 export interface AiModeAnswer {
   text: string;
-  cited_urls: string[];
-  raw: unknown;
+  markdown: string;
+  sources: AiModeSource[];
+  places: AiModePlace[];
+}
+
+interface SearchAiModeResponse {
+  aiMode?: { text?: string; markdown?: string; sources?: AiModeSource[]; places?: AiModePlace[] };
 }
 
 /** Ask Google AI Mode, placed at the venue. Needs an API key (location is not a keyless field). */
-export async function askAiMode(query: string, where: { location?: string; coordinates?: Coordinates }) {
-  const res = await post("/search", { query, engine: "google_ai_mode", ...where });
-  const raw = (await res.json()) as { aiMode?: { text?: string; sources?: Array<{ url?: string }> } };
-  const answer: AiModeAnswer = {
-    text: raw.aiMode?.text ?? "",
-    // Some source URLs are String redirect wrappers; resolve them before scoring (see the skill).
-    cited_urls: (raw.aiMode?.sources ?? []).map((s) => s.url).filter((u): u is string => !!u),
-    raw,
+export async function askAiMode(query: string, where: Where): Promise<AiModeAnswer> {
+  const res = await post("/search", { query, engine: "google_ai_mode", language: "en", ...located(where) });
+  const raw = (await res.json()) as SearchAiModeResponse;
+  if (!raw.aiMode) throw new HttpError("String AI Mode returned no aiMode block", 502);
+  return {
+    text: raw.aiMode.text ?? "",
+    markdown: raw.aiMode.markdown ?? raw.aiMode.text ?? "",
+    sources: await resolveAll(raw.aiMode.sources ?? []),
+    places: await resolveAll(raw.aiMode.places ?? []),
   };
-  return answer;
+}
+
+// ---------------------------------------------------------------------------
+// Google web and places
+
+export interface SearchResult {
+  position: number;
+  title: string;
+  url?: string;
+  snippet: string;
+  source?: string;
+}
+
+export interface SearchPlace {
+  position: number;
+  name: string;
+  category?: string;
+  rating?: number;
+  reviews?: number;
+  address?: string;
+  phone?: string;
+  hours?: string;
+  /** The business's own website, when Google shows one. */
+  url?: string;
+  mapsUrl?: string;
+}
+
+export interface GoogleResults {
+  results: SearchResult[];
+  places: SearchPlace[];
 }
 
 /** Ordinary Google results plus the local pack (`places`), placed at the venue. */
-export async function searchGoogle(query: string, where: { location?: string; coordinates?: Coordinates }) {
-  const res = await post("/search", { query, engine: "google", ...where });
-  return res.json() as Promise<unknown>;
+export async function searchGoogle(query: string, where: Where, opts: { searchCount?: number } = {}): Promise<GoogleResults> {
+  const res = await post("/search", { query, language: "en", ...located(where), ...(hasStringKey() ? opts : {}) });
+  const raw = (await res.json()) as Partial<GoogleResults>;
+  return { results: await resolveAll(raw.results ?? []), places: await resolveAll(raw.places ?? []) };
+}
+
+/** Google's Places tab: 20 businesses a page, placed at the venue. */
+export async function searchPlaces(query: string, where: Where): Promise<SearchPlace[]> {
+  const res = await post("/search", { query, language: "en", ...(hasStringKey() ? { searchType: "places", ...located(where) } : {}) });
+  const raw = (await res.json()) as { places?: SearchPlace[] };
+  return resolveAll(raw.places ?? []);
 }
