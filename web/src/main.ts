@@ -17,7 +17,7 @@ import "./fonts.css";
 import "./styles.css";
 import type { AnswerView, Count, DashboardData, FixView, Insight } from "../../src/pipeline/dashboard.js";
 import type { ProgressEvent } from "../../src/shared/types.js";
-import { followRun, getSample, simulateChange, startRun } from "./api.js";
+import { followRun, getReport, getSample, simulateChange, startRun } from "./api.js";
 import { esc, renderMarkdown } from "./md.js";
 import { countTo, floatChips, growBars, lift, magnetic, progressTo, reveal, sheetIn, tactile, wordsIn } from "./motion.js";
 
@@ -124,7 +124,7 @@ const HERO_CHIPS: Array<[string, string, string]> = [
 function renderStart(error?: string) {
   document.body.className = "warm";
   app.innerHTML = `
-  ${navPill({ links: [["#how", "How it works"], ["?sample", "Sample report"]], cta: { id: "nav-check", label: "Check my business" } })}
+  ${navPill({ links: [["#how", "How it works"], ["?report=pastis", "Real report: Pastis"]], cta: { id: "nav-check", label: "Check my business" } })}
   <main>
     <section class="hero">
       <h1 class="display">Be the place<br/>AI recommends.</h1>
@@ -135,7 +135,7 @@ function renderStart(error?: string) {
         <button class="cta" type="submit">Check my business</button>
       </form>
       ${error ? `<p class="hero-error">${icon("alert", "ic sm")} ${esc(error)}</p>` : ""}
-      <p class="hero-meta mono">Free · About two minutes · Nothing is published · <a href="?sample" id="sample-link">See a sample report</a></p>
+      <p class="hero-meta mono">Free · About two minutes · Nothing is published · <a href="?report=pastis">See a real report (Pastis)</a></p>
     </section>
 
     <section class="stage" aria-hidden="true">
@@ -594,7 +594,7 @@ function fixSection(d: DashboardData): string {
   const list = d.fixes ?? [];
   const base = d.visibility.mention;
   return `<section id="fixes" class="block">
-    <header class="block-h"><div><h2>Fixes</h2><p>Pick one to see what it would change. Each was tested in our simulator on questions it wasn't tuned on, so the numbers are predictions.</p></div></header>
+    <header class="block-h"><div><h2>Fixes</h2><p>${list.some((f) => f.lift_points !== undefined) ? "Pick one to see what it would change. Each was tested in our simulator on questions it wasn't tuned on, so the numbers are predictions." : "Ready to paste, written only from your confirmed facts. Not tested in the simulator yet, so there are no predictions."}</p></div></header>
     <div class="fix-wrap">
       <div class="fix-list" role="radiogroup">
         ${list
@@ -692,7 +692,9 @@ function wireFacts() {
 // ---------------------------------------------------------------------------
 
 const params = new URLSearchParams(location.search);
-if (params.has("sample")) {
+if (params.get("report")) {
+  getReport(params.get("report")!).then(renderDashboard, (e) => renderStart(e instanceof Error ? e.message : String(e)));
+} else if (params.has("sample")) {
   getSample().then(renderDashboard, (e) => renderStart(String(e)));
 } else {
   renderStart();

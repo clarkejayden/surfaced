@@ -71,6 +71,16 @@ export interface Snapshot {
   business_id?: string; // set when the page is about one business
   fetched_at: string;
   markdown: string;
+  /** Ordinary search evidence. Here fetched_at is the search capture time. */
+  retrieval?:
+    | {
+        channel: "organic";
+        rank: number;
+        snippet: string;
+        /** Present when the source page itself was fetched. */
+        page?: { markdown: string; fetched_at?: string };
+      }
+    | { channel: "local_pack"; rank: number };
   /** Set on edited copies: the snapshot id this one was edited from. */
   edited_from?: string;
 }

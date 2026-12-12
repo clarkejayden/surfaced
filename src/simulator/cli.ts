@@ -4,6 +4,7 @@ import { scoreVisibility } from "../scoring/score.js";
 import type { AnswerRecord, Business, EngineId, Prompt, SimulateFn, SnapshotSet } from "../shared/types.js";
 import { calibrateSimulator, compareBaselines } from "./calibrate.js";
 import { demoBaseline, demoBusinesses, demoEdit, demoGenerator, demoPage, demoPrompts, demoTarget } from "./demo.js";
+import { prepareOrganic } from "./organic.js";
 import { prepareSnapshots, resolveStringSearchLink, type PrepareOptions } from "./prepare.js";
 import { createSimulator, withEditedSnapshot } from "./simulate.js";
 
@@ -42,6 +43,20 @@ type PrepareManifest = Omit<PrepareOptions, "prompts" | "baseline" | "scopeToAud
   prompts: Prompt[] | string;
   baseline: AnswerRecord[] | string;
 };
+
+async function loadOrganicManifest(file: string) {
+  const manifest = await json<{ id: string; prompts: string; searches: string; pages?: unknown }>(file);
+  if (typeof manifest?.id !== "string" || !manifest.id.trim() ||
+      typeof manifest.prompts !== "string" || !manifest.prompts.trim() ||
+      typeof manifest.searches !== "string" || !manifest.searches.trim()) {
+    throw new Error("Organic manifest needs an id and JSON paths for prompts and searches");
+  }
+  const path = (input: string) => resolve(dirname(file), input);
+  const [prompts, searches] = await Promise.all([
+    json<unknown>(path(manifest.prompts)), json<unknown>(path(manifest.searches)),
+  ]);
+  return prepareOrganic(manifest.id, prompts, searches, manifest.pages);
+}
 
 async function loadPrepareManifest(file: string): Promise<PrepareOptions> {
   const manifest = await json<PrepareManifest>(file);
@@ -121,6 +136,21 @@ async function main() {
       edited: withEditedSnapshot(demoBaseline, demoPage, demoEdit, "synthetic-edit"),
       engines: ENGINES, orders: 3, seed: 19, fixture: true,
     }));
+  } else if (command === "capture-organic" && first && !second) {
+    const manifest = await json<{ prompts: string; where: PrepareOptions["where"]; cache?: PrepareOptions["cache"] }>(first);
+    const prompts = await json<Prompt[]>(resolve(dirname(first), manifest.prompts));
+    const { captureOrganic } = await import("./capture-organic.js");
+    const connection = process.env.SURFACED_STRING_MCP === "1"
+      ? (await import("./string-connection.js")).openStringConnection() : undefined;
+    try {
+      print(await captureOrganic(prompts, manifest, connection?.clients));
+    } finally {
+      connection?.close();
+    }
+  } else if (command === "prepare-organic" && first && !second) {
+    const { set, coverage } = await loadOrganicManifest(first);
+    console.error(JSON.stringify({ coverage }, null, 2));
+    print(set);
   } else if (command === "prepare" && first && !second) {
     const options = await loadPrepareManifest(first);
     const connection = process.env.SURFACED_STRING_MCP === "1"
@@ -161,6 +191,9 @@ async function main() {
     if (!page || !Object.values(baseline.context).some((ids) => ids.includes(page.id))) {
       throw new Error("The edited snapshot must be in the frozen prompt context");
     }
+    if (page.retrieval && page.business_id !== target.id) {
+      throw new Error("The organic edit must be on a fetched page belonging to the target business");
+    }
     const report = await compareEdit({
       run, prompts, target, baseline, edited: withEditedSnapshot(baseline, page, markdown, plan.edit.set_id),
       engines: plan.engines, orders: plan.orders, seed: plan.seed, fixture: false,
@@ -179,7 +212,7 @@ async function main() {
       real_repeat_vs_real: repeat === undefined ? null : compareBaselines(real, repeat),
     });
   } else {
-    console.error("Usage: node --import tsx src/simulator/cli.ts demo | prepare <manifest.json> | calibrate <plan.json> | run <plan.json> | compare <real.json> <simulated.json> [real-repeat.json]");
+    console.error("Usage: node --import tsx src/simulator/cli.ts demo | capture-organic <manifest.json> | prepare-organic <manifest.json> | prepare <manifest.json> | calibrate <plan.json> | run <plan.json> | compare <real.json> <simulated.json> [real-repeat.json]");
     process.exitCode = 1;
   }
 }

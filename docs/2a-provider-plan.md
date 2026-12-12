@@ -1,13 +1,26 @@
 # 2a simulator provider plan
 
 The 2a implementation defaults to `claude-haiku-5-5` as the candidate for
-`google_ai_mode` and `gpt-4.1-mini` for `chatgpt`. Use a comparable real ChatGPT
+`google_ai_mode` and `gpt-6.1-terra` for `chatgpt`. Use a comparable real ChatGPT
 audit when calibrating the GPT simulation. Each run uses one configured generator
 per target. A failed call returns an error for that answer. Select Gemini
 explicitly with `SIMULATOR_GOOGLE_PROVIDER=gemini` for fresh Gemini generations
 or replay of existing Gemini results. See the [simulator runbook](2a-simulator.md).
 
-**Status.** A live Haiku run on five frozen Brooklyn pages returned a scored answer citing three sources. Replaying it with credentials removed and network disabled reproduced the same report. Both Google and the simulation mentioned Beat the Bomb for that one prompt. Broader held-out calibration is pending.
+**Status.** A live Haiku run on five frozen Brooklyn pages returned a scored answer citing three sources. Replaying it with credentials removed and network disabled reproduced the same report. Both Google and the simulation mentioned Beat the Bomb for that one prompt. The [Pastis evaluation and 2b handoff](../cache/real/pastis-organic/README.md) covers 15 fresh questions and 45 scored answers on each side. The revised retrieval produced 11 Pastis mentions against 7 from Google. This measures baseline agreement with an unchanged website.
+
+## ChatGPT Search model status on December 12, 2026
+
+| Surface | Configuration in Git | What it measures |
+| --- | --- | --- |
+| OpenAI web-search audit ([companion PR for Kian](https://github.com/clarkejayden/surfaced/pull/10)) | `OPENAI_MODEL` defaults to `gpt-6.1-terra`. Responses requires a completed live web search with the approximate NYC location. | A successful run supplies the OpenAI API reference and answer citations. |
+| Frozen-page simulation | `SIMULATOR_GPT_MODEL` overrides `OPENAI_MODEL`, then the `gpt-6.1-terra` default. Terra uses tool-free JSON mode on Responses. | Predicts mentions from a dated set of supplied pages. The Pastis tests published so far measured the Google AI Mode target with Haiku. |
+
+The December 12 pre-migration audit on [Kian’s PR #4](https://github.com/clarkejayden/surfaced/blob/e22464224e48f22bc39252665e9baa4182b3b407/src/engines/chatgpt.ts) defaulted to `gpt-5-mini`, which OpenAI shut down on December 11, 2026. The simulator previously defaulted to `gpt-4.1-mini`. OpenAI lists Terra as the replacement for GPT-5 mini and January 14, 2027 as the shutdown date for GPT-4.1 mini. The simulator and companion audit changes both select Terra by default. Clear any existing model override pinned to a retired version when applying the changes. Request contracts and offline replay were checked locally. Live API behavior and ChatGPT agreement remain unmeasured. [OpenAI API deprecations](https://developers.openai.com/api/docs/deprecations) · [GPT-6.1 Terra model capabilities](https://developers.openai.com/api/docs/models/gpt-6.1-terra)
+
+For the first comparison, run the same unbranded prompts in the same locale. Save the `web_search_call` status, cited URLs and `web_search_call.action.sources` from each live reference. Count how often independent frozen sources contain venues the reference recommended, then measure whether the simulator picks them. Use held-out prompts and report mention counts, abstentions and missed positive queries. To claim agreement with the consumer ChatGPT Search product, collect a separate sample from that product with a consistent location and memory setting. [OpenAI web-search guide](https://developers.openai.com/api/docs/guides/tools-web-search) · [ChatGPT Search](https://help.openai.com/en/articles/9237897-chatgpt-search)
+
+For a website comparison, record the exact label shown in the ChatGPT model picker, such as **ChatGPT 6.2 with Search**. Keep that selection fixed across the batch and report agreement with it separately from the Terra API reference.
 
 ## Fresh answers and offline replay
 

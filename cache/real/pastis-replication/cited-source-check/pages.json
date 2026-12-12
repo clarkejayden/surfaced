@@ -1,0 +1,495 @@
+[
+  {
+    "id": "9bbc45ac12e8610f",
+    "url": "http://www.oneifbyland.com/",
+    "readStatus": "readable",
+    "pastisInPage": false,
+    "fetchedAt": "2026-12-12T06:40:26.848Z",
+    "httpStatus": 200,
+    "excerptChars": 5574
+  },
+  {
+    "id": "edf15d70d4e6e80a",
+    "url": "http://www.osterianonnino.com/",
+    "readStatus": "readable",
+    "pastisInPage": false,
+    "fetchedAt": "2026-12-12T06:40:26.850Z",
+    "httpStatus": 200,
+    "excerptChars": 4455
+  },
+  {
+    "id": "cc26c464723454ac",
+    "url": "http://www.salinasnyc.com/",
+    "readStatus": "readable",
+    "pastisInPage": false,
+    "fetchedAt": "2026-12-12T06:40:26.850Z",
+    "httpStatus": 200,
+    "excerptChars": 3492
+  },
+  {
+    "id": "1a115e9ee41bd906",
+    "url": "https://www.chelsealivingroomnyc.com/",
+    "readStatus": "readable",
+    "pastisInPage": false,
+    "fetchedAt": "2026-12-12T06:40:26.850Z",
+    "httpStatus": 200,
+    "excerptChars": 1291
+  },
+  {
+    "id": "330bc14b653c12c1",
+    "url": "https://www.marsannenyc.com/",
+    "readStatus": "readable",
+    "pastisInPage": false,
+    "fetchedAt": "2026-12-12T06:40:27.865Z",
+    "httpStatus": 200,
+    "excerptChars": 12000
+  },
+  {
+    "id": "cea9f016ad03afae",
+    "url": "http://www.shukettenyc.com/",
+    "readStatus": "readable",
+    "pastisInPage": false,
+    "fetchedAt": "2026-12-12T06:40:28.041Z",
+    "httpStatus": 200,
+    "excerptChars": 147
+  },
+  {
+    "id": "064793894fa9bc40",
+    "url": "https://estellesnyc.com/",
+    "readStatus": "readable",
+    "pastisInPage": false,
+    "fetchedAt": "2026-12-12T06:40:28.043Z",
+    "httpStatus": 200,
+    "excerptChars": 1290
+  },
+  {
+    "id": "038418938154b35f",
+    "url": "https://www.themarylanenyc.com/",
+    "readStatus": "readable",
+    "pastisInPage": false,
+    "fetchedAt": "2026-12-12T06:40:28.239Z",
+    "httpStatus": 200,
+    "excerptChars": 2841
+  },
+  {
+    "id": "ea9618f09289ea57",
+    "url": "https://www.loulounyc.com/",
+    "readStatus": "readable",
+    "pastisInPage": false,
+    "fetchedAt": "2026-12-12T06:40:28.278Z",
+    "httpStatus": 200,
+    "excerptChars": 8320
+  },
+  {
+    "id": "8b9511867a8de9cf",
+    "url": "https://pastisnyc.com/",
+    "readStatus": "readable",
+    "pastisInPage": true,
+    "fetchedAt": "2026-12-12T06:40:28.292Z",
+    "httpStatus": 200,
+    "excerptChars": 6746
+  },
+  {
+    "id": "e74e0754df30fcf3",
+    "url": "https://west10west.com/",
+    "readStatus": "readable",
+    "pastisInPage": false,
+    "fetchedAt": "2026-12-12T06:40:28.460Z",
+    "httpStatus": 200,
+    "excerptChars": 12000
+  },
+  {
+    "id": "cb24ca81778e2a29",
+    "url": "https://tavernonjane.com/",
+    "readStatus": "readable",
+    "pastisInPage": false,
+    "fetchedAt": "2026-12-12T06:40:28.510Z",
+    "httpStatus": 200,
+    "excerptChars": 3090
+  },
+  {
+    "id": "a4cf26a618ea886d",
+    "url": "http://www.jackandcharlies118.com/",
+    "readStatus": "readable",
+    "pastisInPage": false,
+    "fetchedAt": "2026-12-12T06:40:28.511Z",
+    "httpStatus": 200,
+    "excerptChars": 2261
+  },
+  {
+    "id": "cfc2422c8f6d93b9",
+    "url": "http://www.veryfreshnoodles.com/",
+    "readStatus": "empty_or_too_short",
+    "pastisInPage": false,
+    "fetchedAt": "2026-12-12T06:40:28.798Z",
+    "httpStatus": 200,
+    "excerptChars": 0
+  },
+  {
+    "id": "3f1fb8b66eae8e63",
+    "url": "http://www.mokbar.com/",
+    "readStatus": "readable",
+    "pastisInPage": false,
+    "fetchedAt": "2026-12-12T06:40:28.836Z",
+    "httpStatus": 200,
+    "excerptChars": 2364
+  },
+  {
+    "id": "91fc2cd962b052c6",
+    "url": "https://www.bigtings.net/",
+    "readStatus": "readable",
+    "pastisInPage": false,
+    "fetchedAt": "2026-12-12T06:40:28.975Z",
+    "httpStatus": 200,
+    "excerptChars": 384
+  },
+  {
+    "id": "0025e627d1b768d2",
+    "url": "https://www.rosettapizzany.com/",
+    "readStatus": "readable",
+    "pastisInPage": false,
+    "fetchedAt": "2026-12-12T06:40:29.017Z",
+    "httpStatus": 200,
+    "excerptChars": 7691
+  },
+  {
+    "id": "bffced2c70a60cd3",
+    "url": "https://www.eatoffbeat.com/",
+    "readStatus": "readable",
+    "pastisInPage": false,
+    "fetchedAt": "2026-12-12T06:40:29.233Z",
+    "httpStatus": 200,
+    "excerptChars": 1323
+  },
+  {
+    "id": "50cb11a841432a57",
+    "url": "http://ilovecoppelia.com/",
+    "readStatus": "readable",
+    "pastisInPage": false,
+    "fetchedAt": "2026-12-12T06:40:29.423Z",
+    "httpStatus": 200,
+    "excerptChars": 182
+  },
+  {
+    "id": "537231e1132284c9",
+    "url": "https://m.yelp.com/search",
+    "readStatus": "readable",
+    "pastisInPage": false,
+    "fetchedAt": "2026-12-12T06:40:29.476Z",
+    "httpStatus": 200,
+    "excerptChars": 8635
+  },
+  {
+    "id": "fd2cc7e66641762c",
+    "url": "http://simopizza.com/",
+    "readStatus": "readable",
+    "pastisInPage": false,
+    "fetchedAt": "2026-12-12T06:40:29.689Z",
+    "httpStatus": 200,
+    "excerptChars": 3969
+  },
+  {
+    "id": "3a55ac5a9483a94a",
+    "url": "https://www.losmariscos1.com/",
+    "readStatus": "readable",
+    "pastisInPage": false,
+    "fetchedAt": "2026-12-12T06:40:29.988Z",
+    "httpStatus": 200,
+    "excerptChars": 1025
+  },
+  {
+    "id": "308698d59091f586",
+    "url": "https://bleeckerstreetpizza.com/",
+    "readStatus": "readable",
+    "pastisInPage": false,
+    "fetchedAt": "2026-12-12T06:40:30.071Z",
+    "httpStatus": 200,
+    "excerptChars": 2251
+  },
+  {
+    "id": "d9f689096e9aba46",
+    "url": "https://www.mamouns.com/location/mamouns-greenwich-village-nyc/",
+    "readStatus": "readable",
+    "pastisInPage": false,
+    "fetchedAt": "2026-12-12T06:40:30.120Z",
+    "httpStatus": 200,
+    "excerptChars": 4007
+  },
+  {
+    "id": "98949ad61c3f2363",
+    "url": "https://simopizza.com/menu",
+    "readStatus": "readable",
+    "pastisInPage": false,
+    "fetchedAt": "2026-12-12T06:40:30.189Z",
+    "httpStatus": 200,
+    "excerptChars": 5221
+  },
+  {
+    "id": "bd1d8ae1e98b8e7a",
+    "url": "https://www.yelp.com/search",
+    "readStatus": "readable",
+    "pastisInPage": false,
+    "fetchedAt": "2026-12-12T06:40:30.214Z",
+    "httpStatus": 200,
+    "excerptChars": 8510
+  },
+  {
+    "id": "cf277fcac13bfb40",
+    "url": "http://www.barbutonyc.com/",
+    "readStatus": "readable",
+    "pastisInPage": false,
+    "fetchedAt": "2026-12-12T06:40:30.238Z",
+    "httpStatus": 200,
+    "excerptChars": 1443
+  },
+  {
+    "id": "182a804c7d4b8a6a",
+    "url": "https://www.serafinarestaurant.com/meatpacking",
+    "readStatus": "readable",
+    "pastisInPage": false,
+    "fetchedAt": "2026-12-12T06:40:30.458Z",
+    "httpStatus": 200,
+    "excerptChars": 12000
+  },
+  {
+    "id": "3b10719eaab6aa94",
+    "url": "https://www.thestandardgrill.com/",
+    "readStatus": "readable",
+    "pastisInPage": false,
+    "fetchedAt": "2026-12-12T06:40:30.461Z",
+    "httpStatus": 200,
+    "excerptChars": 936
+  },
+  {
+    "id": "94b2c0f396f03bfa",
+    "url": "https://www.catchrestaurants.com/location/catch-nyc/",
+    "readStatus": "readable",
+    "pastisInPage": false,
+    "fetchedAt": "2026-12-12T06:40:30.636Z",
+    "httpStatus": 200,
+    "excerptChars": 12000
+  },
+  {
+    "id": "bffee35e524fb6b6",
+    "url": "https://www.standardhotels.com/new-york/features/biergarten-nyc/",
+    "readStatus": "readable",
+    "pastisInPage": false,
+    "fetchedAt": "2026-12-12T06:40:30.731Z",
+    "httpStatus": 200,
+    "excerptChars": 1625
+  },
+  {
+    "id": "7619e19a57faa3ed",
+    "url": "https://rhguesthouse.com/diningroom",
+    "readStatus": "readable",
+    "pastisInPage": false,
+    "fetchedAt": "2026-12-12T06:40:30.815Z",
+    "httpStatus": 200,
+    "excerptChars": 443
+  },
+  {
+    "id": "d9ca2855c8d31604",
+    "url": "https://www.opentable.com/features/best-restaurants-for-groups-meatpacking-district-ny",
+    "readStatus": "readable",
+    "pastisInPage": false,
+    "fetchedAt": "2026-12-12T06:40:31.149Z",
+    "httpStatus": 200,
+    "excerptChars": 5781
+  },
+  {
+    "id": "dca3c7e9aa5fda8a",
+    "url": "https://s.allsetnow.com/ARFXB04",
+    "readStatus": "empty_or_too_short",
+    "pastisInPage": false,
+    "fetchedAt": "2026-12-12T06:40:31.241Z",
+    "httpStatus": 200,
+    "excerptChars": 6
+  },
+  {
+    "id": "2470034d978edc93",
+    "url": "http://www.modernbreadandbagel.com/",
+    "readStatus": "readable",
+    "pastisInPage": false,
+    "fetchedAt": "2026-12-12T06:40:31.649Z",
+    "httpStatus": 200,
+    "excerptChars": 2150
+  },
+  {
+    "id": "d3d664f9648bc20b",
+    "url": "http://shakeshack.com/",
+    "readStatus": "readable",
+    "pastisInPage": false,
+    "fetchedAt": "2026-12-12T06:40:31.832Z",
+    "httpStatus": 200,
+    "excerptChars": 2080
+  },
+  {
+    "id": "002f7dc6d4be4c2b",
+    "url": "http://www.kimbaplab.com/",
+    "readStatus": "readable",
+    "pastisInPage": false,
+    "fetchedAt": "2026-12-12T06:40:31.998Z",
+    "httpStatus": 200,
+    "excerptChars": 785
+  },
+  {
+    "id": "86e2ed03d07db5cc",
+    "url": "https://www.lasandwicherienyc.com/",
+    "readStatus": "readable",
+    "pastisInPage": false,
+    "fetchedAt": "2026-12-12T06:40:32.007Z",
+    "httpStatus": 200,
+    "excerptChars": 1429
+  },
+  {
+    "id": "adb3e2e56c2d1c12",
+    "url": "https://www.justsalad.com/",
+    "readStatus": "readable",
+    "pastisInPage": false,
+    "fetchedAt": "2026-12-12T06:40:32.140Z",
+    "httpStatus": 200,
+    "excerptChars": 1352
+  },
+  {
+    "id": "2208c784bd6cf5cf",
+    "url": "https://www.friedmansrestaurant.com/",
+    "readStatus": "readable",
+    "pastisInPage": false,
+    "fetchedAt": "2026-12-12T06:40:32.191Z",
+    "httpStatus": 200,
+    "excerptChars": 2333
+  },
+  {
+    "id": "0a502b360c9c02b6",
+    "url": "http://readytoeatnyc.com/",
+    "readStatus": "readable",
+    "pastisInPage": false,
+    "fetchedAt": "2026-12-12T06:40:32.266Z",
+    "httpStatus": 200,
+    "excerptChars": 3223
+  },
+  {
+    "id": "6f0213bc74d7eaeb",
+    "url": "https://www.frenchettebakerywhitney.com/",
+    "readStatus": "readable",
+    "pastisInPage": false,
+    "fetchedAt": "2026-12-12T06:40:32.314Z",
+    "httpStatus": 200,
+    "excerptChars": 868
+  },
+  {
+    "id": "98710e769ef2c8cb",
+    "url": "https://m.yelp.com/biz/bonsignour-new-york",
+    "readStatus": "readable",
+    "pastisInPage": false,
+    "fetchedAt": "2026-12-12T06:40:32.383Z",
+    "httpStatus": 200,
+    "excerptChars": 12000
+  },
+  {
+    "id": "bbffeb61afc1b059",
+    "url": "https://m.yelp.com/biz/maman-new-york-22",
+    "readStatus": "readable",
+    "pastisInPage": false,
+    "fetchedAt": "2026-12-12T06:40:32.428Z",
+    "httpStatus": 200,
+    "excerptChars": 12000
+  },
+  {
+    "id": "7a8761be03f1ae13",
+    "url": "https://www.standardhotels.com/new-york/features/the-living-room",
+    "readStatus": "readable",
+    "pastisInPage": false,
+    "fetchedAt": "2026-12-12T06:40:32.470Z",
+    "httpStatus": 200,
+    "excerptChars": 940
+  },
+  {
+    "id": "8939528183596a27",
+    "url": "https://mamannyc.com/locations/meatpacking",
+    "readStatus": "readable",
+    "pastisInPage": false,
+    "fetchedAt": "2026-12-12T06:40:32.925Z",
+    "httpStatus": 200,
+    "excerptChars": 1503
+  },
+  {
+    "id": "a8ba52b5d5148e39",
+    "url": "https://www.krewe.com/pages/holiday",
+    "readStatus": "readable",
+    "pastisInPage": false,
+    "fetchedAt": "2026-12-12T06:40:33.837Z",
+    "httpStatus": 200,
+    "excerptChars": 6752
+  },
+  {
+    "id": "b4fabe4bc6551acc",
+    "url": "http://www.thelavauxwinebar.com/",
+    "readStatus": "readable",
+    "pastisInPage": false,
+    "fetchedAt": "2026-12-12T06:40:33.984Z",
+    "httpStatus": 200,
+    "excerptChars": 1200
+  },
+  {
+    "id": "7e8b152f5d54e632",
+    "url": "http://rorysrooftop.com/",
+    "readStatus": "readable",
+    "pastisInPage": false,
+    "fetchedAt": "2026-12-12T06:40:34.287Z",
+    "httpStatus": 200,
+    "excerptChars": 66
+  },
+  {
+    "id": "3d0e56b6a0af7fd8",
+    "url": "https://brassmonkeynyc.com/",
+    "readStatus": "readable",
+    "pastisInPage": false,
+    "fetchedAt": "2026-12-12T06:40:34.795Z",
+    "httpStatus": 200,
+    "excerptChars": 1462
+  },
+  {
+    "id": "9ea8e352020207b9",
+    "url": "http://commongroundnyc.com/",
+    "readStatus": "readable",
+    "pastisInPage": false,
+    "fetchedAt": "2026-12-12T06:40:34.891Z",
+    "httpStatus": 200,
+    "excerptChars": 1357
+  },
+  {
+    "id": "d11f6e734544b317",
+    "url": "https://www.nybeerdispensary.com/",
+    "readStatus": "readable",
+    "pastisInPage": false,
+    "fetchedAt": "2026-12-12T06:40:34.958Z",
+    "httpStatus": 200,
+    "excerptChars": 1248
+  },
+  {
+    "id": "3171923494bf387f",
+    "url": "https://www.artbar.com/",
+    "readStatus": "readable",
+    "pastisInPage": false,
+    "fetchedAt": "2026-12-12T06:40:35.516Z",
+    "httpStatus": 200,
+    "excerptChars": 12000
+  },
+  {
+    "id": "bd0861556206f958",
+    "url": "https://www.gansevoorthotelgroup.com/gansevoort-meatpacking-nyc/eat-drink/gansevoort-rooftop",
+    "readStatus": "timeout",
+    "pastisInPage": false,
+    "fetchedAt": "2026-12-12T06:40:35.719Z"
+  },
+  {
+    "id": "e44a98899b16f55d",
+    "url": "https://www.lebainnewyork.com/",
+    "readStatus": "readable",
+    "pastisInPage": false,
+    "fetchedAt": "2026-12-12T06:40:36.571Z",
+    "httpStatus": 200,
+    "excerptChars": 3982
+  }
+]

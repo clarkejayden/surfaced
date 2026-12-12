@@ -3525,5 +3525,183 @@
         "The Otheroom"
       ]
     }
+  ],
+  "facts": [
+    {
+      "key": "address",
+      "label": "Address",
+      "value": "52 Gansevoort Street, New York, NY 10014",
+      "sources": [
+        {
+          "source": "Your website",
+          "value": "52 Gansevoort Street, New York, NY 10014",
+          "url": "https://pastisnyc.com/"
+        },
+        {
+          "source": "guide.michelin.com",
+          "value": "52 Gansevoort Street, New York, 10014",
+          "url": "https://guide.michelin.com/us/en/new-york-state/new-york/restaurant/pastis67390"
+        },
+        {
+          "source": "opentable.com",
+          "value": "9 Ninth Avenue, New York, NY 10014",
+          "url": "https://www.opentable.com/pastis"
+        }
+      ],
+      "disagree": true
+    },
+    {
+      "key": "phone",
+      "label": "Phone",
+      "value": "(212) 929-4844",
+      "sources": [
+        {
+          "source": "Your website",
+          "value": "(212) 929-4844",
+          "url": "https://pastisnyc.com/"
+        },
+        {
+          "source": "opentable.com",
+          "value": "(212) 929-4844",
+          "url": "https://www.opentable.com/pastis"
+        }
+      ],
+      "disagree": false
+    },
+    {
+      "key": "hours",
+      "label": "Hours",
+      "value": "Mon–Thu 8am to 11pm · Fri 8am to midnight · Sat 10am to midnight · Sun 10am to 11pm",
+      "sources": [
+        {
+          "source": "Your website",
+          "value": "Mon–Thu 8am to 11pm · Fri 8am to midnight · Sat 10am to midnight · Sun 10am to 11pm",
+          "url": "https://pastisnyc.com/"
+        },
+        {
+          "source": "guide.michelin.com",
+          "value": "Mon–Thu 8am to 11pm · Fri 8am to midnight · Sat 10am to midnight · Sun 10am to 11pm",
+          "url": "https://guide.michelin.com/us/en/new-york-state/new-york/restaurant/pastis67390"
+        }
+      ],
+      "disagree": false
+    },
+    {
+      "key": "price",
+      "label": "Typical main",
+      "value": "$28 – $46",
+      "sources": [
+        {
+          "source": "Your website",
+          "value": "$28 – $46",
+          "url": "https://pastisnyc.com/"
+        }
+      ],
+      "disagree": false
+    },
+    {
+      "key": "reservations",
+      "label": "Reservations",
+      "value": "Yes, on Resy",
+      "sources": [
+        {
+          "source": "Your website",
+          "value": "Yes, on Resy",
+          "url": "https://pastisnyc.com/"
+        }
+      ],
+      "disagree": false
+    },
+    {
+      "key": "menu",
+      "label": "Vegetarian options",
+      "value": "Yes (not confirmed yet)",
+      "sources": [
+        {
+          "source": "Your website",
+          "value": "Yes",
+          "url": "https://pastisnyc.com/"
+        }
+      ],
+      "disagree": false
+    },
+    {
+      "key": "accessibility",
+      "label": "Wheelchair access",
+      "value": "Yes (not confirmed yet)",
+      "sources": [
+        {
+          "source": "opentable.com",
+          "value": "Yes",
+          "url": "https://www.opentable.com/pastis"
+        }
+      ],
+      "disagree": false
+    }
+  ],
+  "accuracy": {
+    "headline_text": "6 of 6 facts correct",
+    "correct": 6,
+    "measured": 6,
+    "items": [
+      {
+        "question_id": "address",
+        "label": "correct",
+        "label_text": "Correct",
+        "said": "52 Gansevoort St",
+        "truth": "52 Gansevoort Street"
+      },
+      {
+        "question_id": "phone",
+        "label": "correct",
+        "label_text": "Correct",
+        "said": "2129294844",
+        "truth": "2129294844"
+      },
+      {
+        "question_id": "hours_close_fri",
+        "label": "correct",
+        "label_text": "Correct",
+        "said": "00:00",
+        "truth": "00:00"
+      },
+      {
+        "question_id": "hours_open_mon",
+        "label": "correct",
+        "label_text": "Correct",
+        "said": "open 08:00-23:00",
+        "truth": "open 08:00-23:00"
+      },
+      {
+        "question_id": "price",
+        "label": "correct",
+        "label_text": "Correct",
+        "said": "$26-$46",
+        "truth": "$28-$46"
+      },
+      {
+        "question_id": "reservations",
+        "label": "correct",
+        "label_text": "Correct",
+        "said": "yes (resy, phone, website)",
+        "truth": "yes (resy)"
+      }
+    ]
+  },
+  "fixes": [
+    {
+      "id": "answer_first_faq:own_site",
+      "title": "Answer customers' questions on your website",
+      "why": "Opens with one sentence saying what and where the business is, then answers the questions customers ask, all from the fact sheet.",
+      "where": "Your website: add near the top of your homepage, under the title.",
+      "text": "Pastis is a French bistro at 52 Gansevoort Street, New York, NY 10014 in the Meatpacking District.\n\n## Frequently asked questions\n\n### Where is Pastis?\n52 Gansevoort Street, New York, NY 10014, in the Meatpacking District. Phone: (212) 929-4844.\n\n### What are Pastis's hours?\n- Monday: 8am to 11pm\n- Tuesday: 8am to 11pm\n- Wednesday: 8am to 11pm\n- Thursday: 8am to 11pm\n- Friday: 8am to midnight\n- Saturday: 10am to midnight\n- Sunday: 10am to 11pm\n\n### How late is Pastis open on Friday?\nUntil midnight.\n\n### Does Pastis take reservations?\nYes. Book through Resy.\n\n### How much does a meal at Pastis cost?\nMost main courses are $28 to $46.\n\n### Does Pastis have vegetarian options?\nYes, the menu has vegetarian options.\n\n### Is Pastis wheelchair accessible?\nYes, it is wheelchair accessible."
+    },
+    {
+      "id": "structured_data:own_site",
+      "title": "Add structured data to your website",
+      "why": "Adds schema.org Restaurant data (hours, address, phone, price, reservations) built from the fact sheet.",
+      "where": "Your website: paste into the <head> of your homepage.",
+      "text": "<script type=\"application/ld+json\">\n{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"Restaurant\",\n  \"name\": \"Pastis\",\n  \"alternateName\": [\n    \"Pastis NYC\",\n    \"Pastis New York\"\n  ],\n  \"url\": \"https://pastisnyc.com\",\n  \"servesCuisine\": \"French bistro\",\n  \"telephone\": \"+1-212-929-4844\",\n  \"address\": {\n    \"@type\": \"PostalAddress\",\n    \"streetAddress\": \"52 Gansevoort Street\",\n    \"addressLocality\": \"New York\",\n    \"addressRegion\": \"NY\",\n    \"postalCode\": \"10014\",\n    \"addressCountry\": \"US\"\n  },\n  \"openingHoursSpecification\": [\n    {\n      \"@type\": \"OpeningHoursSpecification\",\n      \"dayOfWeek\": \"Monday\",\n      \"opens\": \"08:00\",\n      \"closes\": \"23:00\"\n    },\n    {\n      \"@type\": \"OpeningHoursSpecification\",\n      \"dayOfWeek\": \"Tuesday\",\n      \"opens\": \"08:00\",\n      \"closes\": \"23:00\"\n    },\n    {\n      \"@type\": \"OpeningHoursSpecification\",\n      \"dayOfWeek\": \"Wednesday\",\n      \"opens\": \"08:00\",\n      \"closes\": \"23:00\"\n    },\n    {\n      \"@type\": \"OpeningHoursSpecification\",\n      \"dayOfWeek\": \"Thursday\",\n      \"opens\": \"08:00\",\n      \"closes\": \"23:00\"\n    },\n    {\n      \"@type\": \"OpeningHoursSpecification\",\n      \"dayOfWeek\": \"Friday\",\n      \"opens\": \"08:00\",\n      \"closes\": \"00:00\"\n    },\n    {\n      \"@type\": \"OpeningHoursSpecification\",\n      \"dayOfWeek\": \"Saturday\",\n      \"opens\": \"10:00\",\n      \"closes\": \"00:00\"\n    },\n    {\n      \"@type\": \"OpeningHoursSpecification\",\n      \"dayOfWeek\": \"Sunday\",\n      \"opens\": \"10:00\",\n      \"closes\": \"23:00\"\n    }\n  ],\n  \"priceRange\": \"$28-$46\",\n  \"acceptsReservations\": true,\n  \"amenityFeature\": [\n    {\n      \"@type\": \"LocationFeatureSpecification\",\n      \"name\": \"Wheelchair accessible\",\n      \"value\": true\n    }\n  ]\n}\n</script>"
+    }
   ]
 }

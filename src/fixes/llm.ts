@@ -20,7 +20,7 @@ import type { LlmRewriter } from "./strategies.js";
 import { providerUrl } from "../util/providers.js";
 
 export const DEFAULT_CLAUDE_REWRITE_MODEL = "claude-opus-5-5";
-/** Override with REWRITE_MODEL; the 2a simulator pins gpt-4.1-mini for chatgpt. */
+/** REWRITE_MODEL selects the workstream 2b rewriter model. */
 export const DEFAULT_GPT_REWRITE_MODEL = "gpt-4.1";
 
 export class RewriteRefusedError extends Error {}
