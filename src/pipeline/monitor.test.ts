@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
-import { alertsBetween, historyPoint, nextWeeklyCheck, type BatchLike } from "./monitor.js";
+import { alertsBetween, historyPoint, isReplay, latestPair, nextWeeklyCheck, type BatchLike } from "./monitor.js";
 
 const rec = (prompt: string, named: string[]) => ({ prompt, engine: "google_ai_mode", run: 0, source: "live", businesses_mentioned_in_order: named, cited_urls: [], raw_text: "", status: "ok", created_at: "" });
 const batch = (created_at: string, records: ReturnType<typeof rec>[], facts?: BatchLike["facts"]): BatchLike => ({
@@ -32,7 +32,7 @@ test("alerts: overtaken, dropped and gained questions, new wrong and fixed facts
     { question_id: "hours_close_fri", label: "correct", said: "00:00", truth: "00:00" },
     { question_id: "phone", label: "wrong", said: "(212) 555-0000", truth: "(212) 929-4844" },
   ]);
-  const curr = batch("t2", [rec("q1", ["serafina"]), rec("q2", ["pastis", "serafina"])], [
+  const curr = batch("t2", [rec("q1", ["serafina"]), rec("q1", ["serafina"]), rec("q1", ["serafina"]), rec("q2", ["pastis", "serafina"])], [
     { question_id: "hours_close_fri", label: "wrong", said: "22:00", truth: "00:00" },
     { question_id: "phone", label: "correct", said: "(212) 929-4844", truth: "(212) 929-4844" },
   ]);
@@ -51,4 +51,26 @@ test("no change, no alerts", () => {
 test("the next weekly check is Friday 9am New York time", () => {
   assert.equal(nextWeeklyCheck(new Date("2026-12-12T22:00:00Z")).toISOString(), "2026-12-18T14:00:00.000Z");
   assert.equal(nextWeeklyCheck(new Date("2026-12-18T15:00:00Z")).toISOString(), "2026-12-25T14:00:00.000Z");
+});
+
+test("one answer either way isn't an overtake", () => {
+  const prev = batch("t1", [rec("q1", ["pastis"]), rec("q2", ["pastis"])]);
+  const curr = batch("t2", [rec("q1", ["serafina"]), rec("q2", ["pastis", "serafina"])]);
+  assert.ok(!alertsBetween(prev, curr, "Pastis").some((a) => a.kind === "overtaken"));
+});
+
+test("checks that replayed cached answers aren't compared", () => {
+  const withRaw = (created_at: string, fetched_at: string) => {
+    const b = batch(created_at, [rec("q1", ["pastis"])]);
+    b.files["raw.json"] = [{ fetched_at }, { fetched_at }];
+    return b;
+  };
+  const fresh1 = withRaw("2026-12-12T20:47:37Z", "2026-12-12T20:46:00Z");
+  const fresh2 = withRaw("2026-12-12T22:02:00Z", "2026-12-12T22:01:46Z");
+  const replay = withRaw("2026-12-12T22:08:00Z", "2026-12-12T05:38:32Z");
+  assert.equal(isReplay(replay), true);
+  assert.equal(isReplay(fresh2), false);
+  assert.equal(historyPoint(replay).replayed, true);
+  assert.deepEqual(latestPair([fresh1, fresh2, replay])!.map((b) => b.created_at), [fresh1.created_at, fresh2.created_at]);
+  assert.equal(latestPair([fresh1, replay]), null);
 });

@@ -1,9 +1,10 @@
 /**
  * Monitoring: Surfaced keeps checking what AI says and tells the owner what
  * changed. History is every check saved for this business; alerts compare the
- * latest check with the one before (src/pipeline/monitor.ts). Weekly checks run
- * Fridays at 9am New York time; for the demo the schedule is shown and "Check
- * now" runs a real re-check.
+ * latest check with the one before (src/pipeline/monitor.ts). Every business is
+ * checked weekly by default after its first live check (Fridays 9am New York
+ * time); the owner can move the day and time or turn it off. An hourly
+ * scheduled function starts the checks that are due (src/pipeline/watch.ts).
  */
 import { useCallback, useEffect, useState } from "react";
 import type { DashboardData } from "../../src/pipeline/dashboard.js";
@@ -11,6 +12,8 @@ import { getMonitor, type MonitorInfo, setWatching } from "./api.js";
 
 const day = (iso: string) => new Date(iso).toLocaleDateString([], { weekday: "short", month: "short", day: "numeric" });
 const time = (iso: string) => new Date(iso).toLocaleTimeString([], { hour: "numeric", minute: "2-digit" });
+const DAYS = ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"];
+const hourLabel = (h: number) => `${h % 12 || 12}${h < 12 ? "am" : "pm"}`;
 
 export function Monitor({ d, refresh }: { d: DashboardData; refresh: number }) {
   const [m, setM] = useState<MonitorInfo | null>(null);
@@ -19,10 +22,9 @@ export function Monitor({ d, refresh }: { d: DashboardData; refresh: number }) {
   useEffect(load, [load, refresh]);
 
   if (d.source === "sample") return null;
-  const toggle = async () => {
-    if (!m) return;
-    setM({ ...m, watching: !m.watching });
-    await setWatching(d.business.id, !m.watching);
+  const change = async (c: { weekly?: boolean; day?: number; hour?: number }) => {
+    await setWatching(d.business.id, { ...c, business_name: me, website: d.business.website });
+    load();
   };
 
   return (
@@ -33,18 +35,41 @@ export function Monitor({ d, refresh }: { d: DashboardData; refresh: number }) {
           <p>
             {m?.watching
               ? `Next check ${day(m.next_check)} at ${time(m.next_check)}. We ask AI again and tell you when a rival overtakes you, you drop out of a question, or AI gets a fact wrong.`
-              : "Every Friday we ask AI again and tell you what changed: a rival overtaking you, a question you dropped out of, a fact AI gets wrong."}
+              : "Every week we ask AI again and tell you what changed: a rival overtaking you, a question you dropped out of, a fact AI gets wrong."}
+            {m?.schedule.last_run ? ` Last weekly check ${day(m.schedule.last_run)}.` : ""}
           </p>
         </div>
         <div className="mo-act">
           <a className="link" href="#recheck">
             Check now
           </a>
-          <button className={`sm-btn ${m?.watching ? "" : "dark"}`} onClick={() => void toggle()} disabled={!m}>
+          <button className={`sm-btn ${m?.watching ? "" : "dark"}`} onClick={() => void change({ weekly: !m?.watching })} disabled={!m}>
             {m?.watching ? "Stop weekly checks" : "Watch weekly"}
           </button>
         </div>
       </header>
+
+      {m?.watching && (
+        <p className="mo-sched">
+          Every{" "}
+          <select aria-label="Day" value={m.schedule.day} onChange={(e) => void change({ day: Number(e.target.value) })}>
+            {DAYS.map((n, i) => (
+              <option key={n} value={i}>
+                {n}
+              </option>
+            ))}
+          </select>{" "}
+          at{" "}
+          <select aria-label="Time" value={m.schedule.hour} onChange={(e) => void change({ hour: Number(e.target.value) })}>
+            {Array.from({ length: 24 }, (_, h) => (
+              <option key={h} value={h}>
+                {hourLabel(h)}
+              </option>
+            ))}
+          </select>{" "}
+          New York time
+        </p>
+      )}
 
       {m && <Trend points={m.points} />}
 
@@ -87,7 +112,9 @@ function Trend({ points }: { points: MonitorInfo["points"] }) {
         <path d={path} className="mo-line" />
         {shown.map((p, i) => (
           <g key={p.key}>
-            <circle cx={x(i)} cy={y(p.rate!)} r="4" className="mo-dot" />
+            <circle cx={x(i)} cy={y(p.rate!)} r="4" className={`mo-dot ${p.replayed ? "replayed" : ""}`}>
+              {p.replayed && <title>Replayed earlier answers, not a new measurement</title>}
+            </circle>
             <text x={x(i)} y={y(p.rate!) - 9} textAnchor="middle" className="mo-val">
               {p.named}/{p.questions}
             </text>
@@ -96,6 +123,7 @@ function Trend({ points }: { points: MonitorInfo["points"] }) {
       </svg>
       <figcaption>
         Questions where AI names you, over your last {shown.length} check{shown.length === 1 ? "" : "s"} ({day(shown[0]!.created_at)} to {day(shown.at(-1)!.created_at)})
+        {shown.some((p) => p.replayed) ? ". Grey dots replayed earlier answers and aren't compared." : ""}
       </figcaption>
     </figure>
   );

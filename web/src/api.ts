@@ -200,10 +200,12 @@ export async function previewPage(url: string, fixes: Array<{ id: string; title:
 
 /** History and alerts from a business's saved checks (src/pipeline/monitor.ts). */
 export interface MonitorInfo {
-  points: Array<{ key: string; created_at: string; mode: "fast" | "full"; questions: number; named: number; rate: number | null }>;
+  points: Array<{ key: string; created_at: string; mode: "fast" | "full"; questions: number; named: number; rate: number | null; replayed?: boolean }>;
   alerts: Array<{ kind: string; good: boolean; text: string; at: string }>;
   compared: { from: string; to: string } | null;
   watching: boolean;
+  /** New York time: 0 = Sunday … 6 = Saturday, and the hour. */
+  schedule: { day: number; hour: number; last_run: string | null };
   next_check: string;
 }
 
@@ -212,6 +214,10 @@ export async function getMonitor(businessId: string): Promise<MonitorInfo | null
   return r.ok ? r.json() : null;
 }
 
-export async function setWatching(businessId: string, weekly: boolean): Promise<void> {
-  await fetch(`/api/monitor/${encodeURIComponent(businessId)}/watch`, { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ weekly }) });
+/** Change the weekly schedule (on/off, day, hour New York time). */
+export async function setWatching(
+  businessId: string,
+  change: { weekly?: boolean; day?: number; hour?: number; business_name?: string; website?: string },
+): Promise<void> {
+  await fetch(`/api/monitor/${encodeURIComponent(businessId)}/watch`, { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify(change) });
 }
