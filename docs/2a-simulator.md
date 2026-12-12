@@ -370,3 +370,9 @@ Pass one engine and the same evaluation split per file for an engine-specific re
 ```sh
 node --import tsx src/simulator/cli.ts compare cache/raw/audit/real.json cache/raw/audit/simulated-before.json
 ```
+
+## Replays and live reference collection
+
+The [Pastis homepage experiment](../cache/real/pastis-paired-edit/README.md) replays an unchanged page, a group-dining FAQ, and an irrelevant footer in the dashboard. It includes matched counts for all three arms and the held-out questions.
+
+The [Terra pilot](../cache/real/pastis-terra-pilot/README.md) fixes four queries before the reference audit. The packet includes an independent String evidence receipt and a runner for Kian’s live-search API path.

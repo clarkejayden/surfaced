@@ -1,0 +1,55 @@
+{
+  "fixed_at": "2026-12-12T20:06:18.562231+00:00",
+  "repo_base": "2088e95",
+  "report": "pastis",
+  "engine": "google_ai_mode",
+  "model": "claude-haiku-5-5",
+  "seed": 19,
+  "orders": 3,
+  "fixture": "pastis-meatpacking-2026-12-12-rehearsal",
+  "homepage": {
+    "id": "pastis-home",
+    "url": "https://pastisnyc.com/",
+    "fetched_at": "2026-12-12T05:44:40.352Z"
+  },
+  "sha256": {
+    "pastis-meatpacking/frozen.json": "2bdc4def4520890948791eeb3d8400743405ef1c0512113c371742f8b90e2036",
+    "pastis-meatpacking/businesses.json": "ddf94ed91cc25b7c2d16760cc02bc2ebf068d024380de842c53f8d07027d98e0",
+    "pastis-meatpacking/prompts.json": "8846e898ee8fb244c3738bb61460405042715bf1885e0307f9c018fc41875e49",
+    "pastis-paired-edit/edit.md": "c06780f5a94010b55890a7a778d1696a038786291dd3bfa6b337fd1d7a5a58e1",
+    "pastis-paired-edit/control.md": "f7a8dffdff1b9a0d397e42471c4eb987049a8b1f74b56c25fc754f68a571d5ca"
+  },
+  "selection": "One owner-unapproved, answer-first append, written before inspecting any same-scenario outcomes. Homepage supplies group/event availability contact, flexible space up to 50, phone and Resy link. Control is the exact Jayden footer append.",
+  "primary_metric": "All 10 fixture questions, pooled share of scorable answers naming canonical Pastis; dashboard rounds change to integer percentage points. Also report original/edit/footer matched scorable pairs and matched triplets, and holdout split using lift.ts with 2,000 prompt bootstrap resamples.",
+  "design_limits": "All ten frozen contexts already include the homepage. Measures conditional simulated mentions, not live retrieval, ranking or causality. Small fixed question set; source orders are repeated prompt observations, not independent prompts. No owner approval, live site capture or publication.",
+  "prompt_ids": {
+    "tuning": [
+      "meatpacking.date_night.vegetarian.conversational",
+      "meatpacking.cheap_eats.open_late.short",
+      "meatpacking.cheap_eats.reservations.conversational",
+      "meatpacking.group_dinner.vegetarian.short",
+      "meatpacking.quick_lunch.none.conversational",
+      "meatpacking.drinks.quiet.short"
+    ],
+    "holdout": [
+      "meatpacking.date_night.none.short",
+      "meatpacking.group_dinner.quiet.conversational",
+      "meatpacking.quick_lunch.reservations.short",
+      "meatpacking.drinks.open_late.conversational"
+    ]
+  },
+  "planned_rows": {
+    "all_per_arm": 30,
+    "holdout_per_arm": 12,
+    "tuning_per_arm": 18,
+    "total": 90
+  },
+  "request_budget": {
+    "logical_requests_max": 90,
+    "transient_retries_per_request_max": 1,
+    "total_attempts_max": 180,
+    "output_tokens_per_attempt_cap": 4096,
+    "concurrent_requests_max": 3,
+    "policy": "Reuse content-addressed hits. Retry network failures unless timed out, HTTP 408/429/5xx once; stop new outbound requests on authentication, funding or other nontransient HTTP failure. Small frozen contexts with short structured replies expected."
+  }
+}

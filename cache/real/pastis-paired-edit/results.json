@@ -1,0 +1,800 @@
+{
+  "dashboard": {
+    "rewrite": {
+      "report": "pastis",
+      "before": {
+        "count": 22,
+        "of": 26
+      },
+      "after": {
+        "count": 22,
+        "of": 28
+      },
+      "lift_points": -6,
+      "questions": 10,
+      "orders": 3,
+      "failed": 2,
+      "predicted": true,
+      "note": "Predicted by our simulator, assuming AI reads your homepage. 10 questions, each answered 3 times with the sources in different orders."
+    },
+    "footer": {
+      "report": "pastis",
+      "before": {
+        "count": 22,
+        "of": 26
+      },
+      "after": {
+        "count": 26,
+        "of": 30
+      },
+      "lift_points": 2,
+      "questions": 10,
+      "orders": 3,
+      "failed": 2,
+      "predicted": true,
+      "note": "Predicted by our simulator, assuming AI reads your homepage. 10 questions, each answered 3 times with the sources in different orders."
+    }
+  },
+  "splits": {
+    "all": {
+      "all_rows": {
+        "rewrite": {
+          "prompt_ids": [
+            "meatpacking.date_night.none.short",
+            "meatpacking.date_night.vegetarian.conversational",
+            "meatpacking.cheap_eats.open_late.short",
+            "meatpacking.cheap_eats.reservations.conversational",
+            "meatpacking.group_dinner.vegetarian.short",
+            "meatpacking.group_dinner.quiet.conversational",
+            "meatpacking.quick_lunch.reservations.short",
+            "meatpacking.quick_lunch.none.conversational",
+            "meatpacking.drinks.quiet.short",
+            "meatpacking.drinks.open_late.conversational"
+          ],
+          "before": {
+            "count": 22,
+            "of": 26,
+            "rate": 0.8461538461538461
+          },
+          "after": {
+            "count": 22,
+            "of": 28,
+            "rate": 0.7857142857142857
+          },
+          "lift_points": -6.043956043956045,
+          "range95": [
+            -23.74005305039788,
+            9.402937420178793
+          ],
+          "coverage": {
+            "before": {
+              "total": 30,
+              "scored": 26,
+              "error": 2,
+              "no_answer": 2
+            },
+            "after": {
+              "total": 30,
+              "scored": 28,
+              "error": 0,
+              "no_answer": 2
+            }
+          }
+        },
+        "footer": {
+          "prompt_ids": [
+            "meatpacking.date_night.none.short",
+            "meatpacking.date_night.vegetarian.conversational",
+            "meatpacking.cheap_eats.open_late.short",
+            "meatpacking.cheap_eats.reservations.conversational",
+            "meatpacking.group_dinner.vegetarian.short",
+            "meatpacking.group_dinner.quiet.conversational",
+            "meatpacking.quick_lunch.reservations.short",
+            "meatpacking.quick_lunch.none.conversational",
+            "meatpacking.drinks.quiet.short",
+            "meatpacking.drinks.open_late.conversational"
+          ],
+          "before": {
+            "count": 22,
+            "of": 26,
+            "rate": 0.8461538461538461
+          },
+          "after": {
+            "count": 26,
+            "of": 30,
+            "rate": 0.8666666666666667
+          },
+          "lift_points": 2.051282051282055,
+          "range95": [
+            -15.017857142857144,
+            22.142857142857142
+          ],
+          "coverage": {
+            "before": {
+              "total": 30,
+              "scored": 26,
+              "error": 2,
+              "no_answer": 2
+            },
+            "after": {
+              "total": 30,
+              "scored": 30,
+              "error": 0,
+              "no_answer": 0
+            }
+          }
+        }
+      },
+      "matched_pairs": {
+        "rewrite": {
+          "prompt_ids": [
+            "meatpacking.date_night.none.short",
+            "meatpacking.date_night.vegetarian.conversational",
+            "meatpacking.cheap_eats.open_late.short",
+            "meatpacking.cheap_eats.reservations.conversational",
+            "meatpacking.group_dinner.vegetarian.short",
+            "meatpacking.group_dinner.quiet.conversational",
+            "meatpacking.quick_lunch.reservations.short",
+            "meatpacking.quick_lunch.none.conversational",
+            "meatpacking.drinks.quiet.short",
+            "meatpacking.drinks.open_late.conversational"
+          ],
+          "before": {
+            "count": 21,
+            "of": 24,
+            "rate": 0.875
+          },
+          "after": {
+            "count": 20,
+            "of": 24,
+            "rate": 0.8333333333333334
+          },
+          "lift_points": -4.1666666666666625,
+          "range95": [
+            -23.076923076923073,
+            11.111111111111116
+          ],
+          "coverage": {
+            "before": {
+              "total": 24,
+              "scored": 24,
+              "error": 0,
+              "no_answer": 0
+            },
+            "after": {
+              "total": 24,
+              "scored": 24,
+              "error": 0,
+              "no_answer": 0
+            }
+          }
+        },
+        "footer": {
+          "prompt_ids": [
+            "meatpacking.date_night.none.short",
+            "meatpacking.date_night.vegetarian.conversational",
+            "meatpacking.cheap_eats.open_late.short",
+            "meatpacking.cheap_eats.reservations.conversational",
+            "meatpacking.group_dinner.vegetarian.short",
+            "meatpacking.group_dinner.quiet.conversational",
+            "meatpacking.quick_lunch.reservations.short",
+            "meatpacking.quick_lunch.none.conversational",
+            "meatpacking.drinks.quiet.short",
+            "meatpacking.drinks.open_late.conversational"
+          ],
+          "before": {
+            "count": 22,
+            "of": 26,
+            "rate": 0.8461538461538461
+          },
+          "after": {
+            "count": 24,
+            "of": 26,
+            "rate": 0.9230769230769231
+          },
+          "lift_points": 7.692307692307699,
+          "range95": [
+            0,
+            23.076923076923073
+          ],
+          "coverage": {
+            "before": {
+              "total": 26,
+              "scored": 26,
+              "error": 0,
+              "no_answer": 0
+            },
+            "after": {
+              "total": 26,
+              "scored": 26,
+              "error": 0,
+              "no_answer": 0
+            }
+          }
+        }
+      },
+      "matched_triplets": {
+        "rewrite": {
+          "prompt_ids": [
+            "meatpacking.date_night.none.short",
+            "meatpacking.date_night.vegetarian.conversational",
+            "meatpacking.cheap_eats.open_late.short",
+            "meatpacking.cheap_eats.reservations.conversational",
+            "meatpacking.group_dinner.vegetarian.short",
+            "meatpacking.group_dinner.quiet.conversational",
+            "meatpacking.quick_lunch.reservations.short",
+            "meatpacking.quick_lunch.none.conversational",
+            "meatpacking.drinks.quiet.short",
+            "meatpacking.drinks.open_late.conversational"
+          ],
+          "before": {
+            "count": 21,
+            "of": 24,
+            "rate": 0.875
+          },
+          "after": {
+            "count": 20,
+            "of": 24,
+            "rate": 0.8333333333333334
+          },
+          "lift_points": -4.1666666666666625,
+          "range95": [
+            -23.076923076923073,
+            11.111111111111116
+          ],
+          "coverage": {
+            "before": {
+              "total": 24,
+              "scored": 24,
+              "error": 0,
+              "no_answer": 0
+            },
+            "after": {
+              "total": 24,
+              "scored": 24,
+              "error": 0,
+              "no_answer": 0
+            }
+          }
+        },
+        "footer": {
+          "prompt_ids": [
+            "meatpacking.date_night.none.short",
+            "meatpacking.date_night.vegetarian.conversational",
+            "meatpacking.cheap_eats.open_late.short",
+            "meatpacking.cheap_eats.reservations.conversational",
+            "meatpacking.group_dinner.vegetarian.short",
+            "meatpacking.group_dinner.quiet.conversational",
+            "meatpacking.quick_lunch.reservations.short",
+            "meatpacking.quick_lunch.none.conversational",
+            "meatpacking.drinks.quiet.short",
+            "meatpacking.drinks.open_late.conversational"
+          ],
+          "before": {
+            "count": 21,
+            "of": 24,
+            "rate": 0.875
+          },
+          "after": {
+            "count": 23,
+            "of": 24,
+            "rate": 0.9583333333333334
+          },
+          "lift_points": 8.333333333333337,
+          "range95": [
+            0,
+            25
+          ],
+          "coverage": {
+            "before": {
+              "total": 24,
+              "scored": 24,
+              "error": 0,
+              "no_answer": 0
+            },
+            "after": {
+              "total": 24,
+              "scored": 24,
+              "error": 0,
+              "no_answer": 0
+            }
+          }
+        }
+      },
+      "lift_rule": {
+        "real": false,
+        "reasons": [
+          "Lift -6.0 points is under the 10-point bar"
+        ],
+        "warnings": []
+      }
+    },
+    "holdout": {
+      "all_rows": {
+        "rewrite": {
+          "prompt_ids": [
+            "meatpacking.date_night.none.short",
+            "meatpacking.group_dinner.quiet.conversational",
+            "meatpacking.quick_lunch.reservations.short",
+            "meatpacking.drinks.open_late.conversational"
+          ],
+          "before": {
+            "count": 7,
+            "of": 10,
+            "rate": 0.7
+          },
+          "after": {
+            "count": 10,
+            "of": 12,
+            "rate": 0.8333333333333334
+          },
+          "lift_points": 13.333333333333341,
+          "range95": [
+            0,
+            31.818181818181817
+          ],
+          "coverage": {
+            "before": {
+              "total": 12,
+              "scored": 10,
+              "error": 2,
+              "no_answer": 0
+            },
+            "after": {
+              "total": 12,
+              "scored": 12,
+              "error": 0,
+              "no_answer": 0
+            }
+          }
+        },
+        "footer": {
+          "prompt_ids": [
+            "meatpacking.date_night.none.short",
+            "meatpacking.group_dinner.quiet.conversational",
+            "meatpacking.quick_lunch.reservations.short",
+            "meatpacking.drinks.open_late.conversational"
+          ],
+          "before": {
+            "count": 7,
+            "of": 10,
+            "rate": 0.7
+          },
+          "after": {
+            "count": 11,
+            "of": 12,
+            "rate": 0.9166666666666666
+          },
+          "lift_points": 21.666666666666668,
+          "range95": [
+            0,
+            56.81818181818181
+          ],
+          "coverage": {
+            "before": {
+              "total": 12,
+              "scored": 10,
+              "error": 2,
+              "no_answer": 0
+            },
+            "after": {
+              "total": 12,
+              "scored": 12,
+              "error": 0,
+              "no_answer": 0
+            }
+          }
+        }
+      },
+      "matched_pairs": {
+        "rewrite": {
+          "prompt_ids": [
+            "meatpacking.date_night.none.short",
+            "meatpacking.group_dinner.quiet.conversational",
+            "meatpacking.quick_lunch.reservations.short",
+            "meatpacking.drinks.open_late.conversational"
+          ],
+          "before": {
+            "count": 7,
+            "of": 10,
+            "rate": 0.7
+          },
+          "after": {
+            "count": 8,
+            "of": 10,
+            "rate": 0.8
+          },
+          "lift_points": 10.000000000000009,
+          "range95": [
+            0,
+            27.27272727272727
+          ],
+          "coverage": {
+            "before": {
+              "total": 10,
+              "scored": 10,
+              "error": 0,
+              "no_answer": 0
+            },
+            "after": {
+              "total": 10,
+              "scored": 10,
+              "error": 0,
+              "no_answer": 0
+            }
+          }
+        },
+        "footer": {
+          "prompt_ids": [
+            "meatpacking.date_night.none.short",
+            "meatpacking.group_dinner.quiet.conversational",
+            "meatpacking.quick_lunch.reservations.short",
+            "meatpacking.drinks.open_late.conversational"
+          ],
+          "before": {
+            "count": 7,
+            "of": 10,
+            "rate": 0.7
+          },
+          "after": {
+            "count": 9,
+            "of": 10,
+            "rate": 0.9
+          },
+          "lift_points": 20.000000000000007,
+          "range95": [
+            0,
+            54.54545454545454
+          ],
+          "coverage": {
+            "before": {
+              "total": 10,
+              "scored": 10,
+              "error": 0,
+              "no_answer": 0
+            },
+            "after": {
+              "total": 10,
+              "scored": 10,
+              "error": 0,
+              "no_answer": 0
+            }
+          }
+        }
+      },
+      "matched_triplets": {
+        "rewrite": {
+          "prompt_ids": [
+            "meatpacking.date_night.none.short",
+            "meatpacking.group_dinner.quiet.conversational",
+            "meatpacking.quick_lunch.reservations.short",
+            "meatpacking.drinks.open_late.conversational"
+          ],
+          "before": {
+            "count": 7,
+            "of": 10,
+            "rate": 0.7
+          },
+          "after": {
+            "count": 8,
+            "of": 10,
+            "rate": 0.8
+          },
+          "lift_points": 10.000000000000009,
+          "range95": [
+            0,
+            27.27272727272727
+          ],
+          "coverage": {
+            "before": {
+              "total": 10,
+              "scored": 10,
+              "error": 0,
+              "no_answer": 0
+            },
+            "after": {
+              "total": 10,
+              "scored": 10,
+              "error": 0,
+              "no_answer": 0
+            }
+          }
+        },
+        "footer": {
+          "prompt_ids": [
+            "meatpacking.date_night.none.short",
+            "meatpacking.group_dinner.quiet.conversational",
+            "meatpacking.quick_lunch.reservations.short",
+            "meatpacking.drinks.open_late.conversational"
+          ],
+          "before": {
+            "count": 7,
+            "of": 10,
+            "rate": 0.7
+          },
+          "after": {
+            "count": 9,
+            "of": 10,
+            "rate": 0.9
+          },
+          "lift_points": 20.000000000000007,
+          "range95": [
+            0,
+            54.54545454545454
+          ],
+          "coverage": {
+            "before": {
+              "total": 10,
+              "scored": 10,
+              "error": 0,
+              "no_answer": 0
+            },
+            "after": {
+              "total": 10,
+              "scored": 10,
+              "error": 0,
+              "no_answer": 0
+            }
+          }
+        }
+      },
+      "lift_rule": {
+        "real": false,
+        "reasons": [
+          "Negative control moved 21.7 points, so the simulator is too noisy here"
+        ],
+        "warnings": []
+      }
+    },
+    "tuning": {
+      "all_rows": {
+        "rewrite": {
+          "prompt_ids": [
+            "meatpacking.date_night.vegetarian.conversational",
+            "meatpacking.cheap_eats.open_late.short",
+            "meatpacking.cheap_eats.reservations.conversational",
+            "meatpacking.group_dinner.vegetarian.short",
+            "meatpacking.quick_lunch.none.conversational",
+            "meatpacking.drinks.quiet.short"
+          ],
+          "before": {
+            "count": 15,
+            "of": 16,
+            "rate": 0.9375
+          },
+          "after": {
+            "count": 12,
+            "of": 16,
+            "rate": 0.75
+          },
+          "lift_points": -18.75,
+          "range95": [
+            -41.66666666666667,
+            0
+          ],
+          "coverage": {
+            "before": {
+              "total": 18,
+              "scored": 16,
+              "error": 0,
+              "no_answer": 2
+            },
+            "after": {
+              "total": 18,
+              "scored": 16,
+              "error": 0,
+              "no_answer": 2
+            }
+          }
+        },
+        "footer": {
+          "prompt_ids": [
+            "meatpacking.date_night.vegetarian.conversational",
+            "meatpacking.cheap_eats.open_late.short",
+            "meatpacking.cheap_eats.reservations.conversational",
+            "meatpacking.group_dinner.vegetarian.short",
+            "meatpacking.quick_lunch.none.conversational",
+            "meatpacking.drinks.quiet.short"
+          ],
+          "before": {
+            "count": 15,
+            "of": 16,
+            "rate": 0.9375
+          },
+          "after": {
+            "count": 15,
+            "of": 18,
+            "rate": 0.8333333333333334
+          },
+          "lift_points": -10.416666666666663,
+          "range95": [
+            -25,
+            0
+          ],
+          "coverage": {
+            "before": {
+              "total": 18,
+              "scored": 16,
+              "error": 0,
+              "no_answer": 2
+            },
+            "after": {
+              "total": 18,
+              "scored": 18,
+              "error": 0,
+              "no_answer": 0
+            }
+          }
+        }
+      },
+      "matched_pairs": {
+        "rewrite": {
+          "prompt_ids": [
+            "meatpacking.date_night.vegetarian.conversational",
+            "meatpacking.cheap_eats.open_late.short",
+            "meatpacking.cheap_eats.reservations.conversational",
+            "meatpacking.group_dinner.vegetarian.short",
+            "meatpacking.quick_lunch.none.conversational",
+            "meatpacking.drinks.quiet.short"
+          ],
+          "before": {
+            "count": 14,
+            "of": 14,
+            "rate": 1
+          },
+          "after": {
+            "count": 12,
+            "of": 14,
+            "rate": 0.8571428571428571
+          },
+          "lift_points": -14.28571428571429,
+          "range95": [
+            -40,
+            0
+          ],
+          "coverage": {
+            "before": {
+              "total": 14,
+              "scored": 14,
+              "error": 0,
+              "no_answer": 0
+            },
+            "after": {
+              "total": 14,
+              "scored": 14,
+              "error": 0,
+              "no_answer": 0
+            }
+          }
+        },
+        "footer": {
+          "prompt_ids": [
+            "meatpacking.date_night.vegetarian.conversational",
+            "meatpacking.cheap_eats.open_late.short",
+            "meatpacking.cheap_eats.reservations.conversational",
+            "meatpacking.group_dinner.vegetarian.short",
+            "meatpacking.quick_lunch.none.conversational",
+            "meatpacking.drinks.quiet.short"
+          ],
+          "before": {
+            "count": 15,
+            "of": 16,
+            "rate": 0.9375
+          },
+          "after": {
+            "count": 15,
+            "of": 16,
+            "rate": 0.9375
+          },
+          "lift_points": 0,
+          "range95": [
+            0,
+            0
+          ],
+          "coverage": {
+            "before": {
+              "total": 16,
+              "scored": 16,
+              "error": 0,
+              "no_answer": 0
+            },
+            "after": {
+              "total": 16,
+              "scored": 16,
+              "error": 0,
+              "no_answer": 0
+            }
+          }
+        }
+      },
+      "matched_triplets": {
+        "rewrite": {
+          "prompt_ids": [
+            "meatpacking.date_night.vegetarian.conversational",
+            "meatpacking.cheap_eats.open_late.short",
+            "meatpacking.cheap_eats.reservations.conversational",
+            "meatpacking.group_dinner.vegetarian.short",
+            "meatpacking.quick_lunch.none.conversational",
+            "meatpacking.drinks.quiet.short"
+          ],
+          "before": {
+            "count": 14,
+            "of": 14,
+            "rate": 1
+          },
+          "after": {
+            "count": 12,
+            "of": 14,
+            "rate": 0.8571428571428571
+          },
+          "lift_points": -14.28571428571429,
+          "range95": [
+            -40,
+            0
+          ],
+          "coverage": {
+            "before": {
+              "total": 14,
+              "scored": 14,
+              "error": 0,
+              "no_answer": 0
+            },
+            "after": {
+              "total": 14,
+              "scored": 14,
+              "error": 0,
+              "no_answer": 0
+            }
+          }
+        },
+        "footer": {
+          "prompt_ids": [
+            "meatpacking.date_night.vegetarian.conversational",
+            "meatpacking.cheap_eats.open_late.short",
+            "meatpacking.cheap_eats.reservations.conversational",
+            "meatpacking.group_dinner.vegetarian.short",
+            "meatpacking.quick_lunch.none.conversational",
+            "meatpacking.drinks.quiet.short"
+          ],
+          "before": {
+            "count": 14,
+            "of": 14,
+            "rate": 1
+          },
+          "after": {
+            "count": 14,
+            "of": 14,
+            "rate": 1
+          },
+          "lift_points": 0,
+          "range95": [
+            0,
+            0
+          ],
+          "coverage": {
+            "before": {
+              "total": 14,
+              "scored": 14,
+              "error": 0,
+              "no_answer": 0
+            },
+            "after": {
+              "total": 14,
+              "scored": 14,
+              "error": 0,
+              "no_answer": 0
+            }
+          }
+        }
+      },
+      "lift_rule": {
+        "real": false,
+        "reasons": [
+          "Lift -18.8 points is under the 10-point bar",
+          "Negative control moved -10.4 points, so the simulator is too noisy here"
+        ],
+        "warnings": []
+      }
+    }
+  }
+}

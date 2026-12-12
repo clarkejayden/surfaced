@@ -1,0 +1,13 @@
+{
+  "prompts": "prompts.json",
+  "real": "../../raw/pastis-terra-pilot/api-reference.json",
+  "businesses": "../../exports/pastis/businesses.json",
+  "baseline": "../../raw/pastis-terra-pilot/frozen.json",
+  "target_business_id": "pastis",
+  "engines": [
+    "chatgpt"
+  ],
+  "orders": 2,
+  "seed": 19,
+  "split": "holdout"
+}
