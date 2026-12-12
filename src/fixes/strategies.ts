@@ -1,7 +1,7 @@
 /**
  * Rewrite strategies (2b). One strategy per rewrite, applied only to sources the
- * owner controls: their own site, Google Business Profile and Yelp (Kian's
- * answer 1). Best-of lists and press are never "fixes"; see diagnosis.ts for
+ * owner controls: for a restaurant or bar, its own site, Google Business Profile
+ * and Yelp (Kian's answer 1); for an online service, its own site only. Best-of lists and press are never "fixes"; see diagnosis.ts for
  * labelled what-ifs.
  *
  * Non-manipulative only: content improvement, authoritative tone, answer-first
@@ -12,20 +12,37 @@
  * The other two need an LLM, passed in as `LlmRewriter`, so the provider and
  * key stay a team decision.
  */
-import { DAYS, dayName, formatAddress, formatHours, formatTime, type FactSheet } from "../accuracy/factsheet.js";
+import {
+  DAYS,
+  dayName,
+  formatAddress,
+  formatHours,
+  formatTime,
+  normalizeDomain,
+  type FactSheet,
+  type OnlineServiceFactSheet,
+  type RestaurantFactSheet,
+} from "../accuracy/factsheet.js";
 import type { Snapshot, SnapshotKind } from "../shared/types.js";
 import { factCheckRewrite, type RemovedClaim } from "./factcheck.js";
-import { jsonLdScriptTag, restaurantJsonLd } from "./jsonld.js";
+import { businessJsonLd, eventJsonLd, jsonLdScriptTag, type ListedEvent } from "./jsonld.js";
 
 export type FixTarget = Extract<SnapshotKind, "own_site" | "google_business_profile" | "yelp">;
 export const FIX_TARGETS: FixTarget[] = ["own_site", "google_business_profile", "yelp"];
 export const isFixTarget = (k: SnapshotKind): k is FixTarget => (FIX_TARGETS as SnapshotKind[]).includes(k);
+
+/** Pages the owner can change, by business type. */
+export function fixTargetsFor(sheet: FactSheet): FixTarget[] {
+  return sheet.type === "restaurant_bar" ? FIX_TARGETS : ["own_site"];
+}
 
 export type StrategyId = "answer_first_faq" | "structured_data" | "content_improvement" | "authoritative_tone";
 
 export interface StrategyInput {
   snapshot: Snapshot;
   sheet: FactSheet;
+  /** Online services: events the owner supplies, marked up as schema.org Event. */
+  events?: ListedEvent[];
 }
 
 export type LlmRewriter = (prompt: { system: string; user: string }) => Promise<string>;
@@ -45,17 +62,64 @@ export const FAST_MODE_STRATEGIES: StrategyId[] = ["answer_first_faq", "structur
 
 // ---------- templates ----------
 
-function hoursLines(sheet: FactSheet): string[] {
+function hoursLines(sheet: RestaurantFactSheet): string[] {
   return DAYS.map((d) => `- ${dayName(d)}: ${formatHours(sheet.facts.hours[d])}`);
 }
 
 /** One plain sentence that answers "what and where" first, as engines quote it. */
 export function leadSentence(sheet: FactSheet): string {
+  if (sheet.type === "online_service") {
+    const status = sheet.facts.official
+      ? `It is an official ${sheet.affiliation} service.`
+      : `It is independent and is not an official ${sheet.affiliation} service.`;
+    return `${sheet.name} (${normalizeDomain(sheet.facts.website)}) is ${sheet.description.replace(/\.$/, "")}. ${status}`;
+  }
   const kind = sheet.cuisine ? `a ${sheet.cuisine.toLowerCase()} restaurant` : "a restaurant";
   return `${sheet.name} is ${kind} at ${formatAddress(sheet.facts.address)} in ${sheet.area_name}.`;
 }
 
 export function faqBlock(sheet: FactSheet): string {
+  return sheet.type === "restaurant_bar" ? restaurantFaq(sheet) : onlineServiceFaq(sheet);
+}
+
+const SIGNUP_NAMES: Record<string, string> = {
+  university_email: "your university email", google: "a Google account", website: "the website's sign-up page", app: "the mobile app",
+};
+
+function onlineServiceFaq(sheet: OnlineServiceFactSheet): string {
+  const f = sheet.facts;
+  const n = sheet.name;
+  const yn = (b: boolean, yes: string, no: string) => (b ? yes : no);
+  return [
+    "## Frequently asked questions",
+    "",
+    `### What is ${n}?`,
+    `${n} is ${sheet.description.replace(/\.$/, "")}. The website is ${normalizeDomain(f.website)}.`,
+    "",
+    `### Is ${n} an official ${sheet.affiliation} service?`,
+    yn(f.official, `Yes, ${n} is an official ${sheet.affiliation} service.`, `No. ${n} is independent and is not run by ${sheet.affiliation}.`),
+    "",
+    `### Is ${n} free?`,
+    yn(f.free, `Yes, ${n} is free to use.`, `No, ${n} is not free.`),
+    "",
+    `### How do I sign up for ${n}?`,
+    `Sign up with ${f.signup.channels.map((c) => SIGNUP_NAMES[c] ?? c).join(" or ")}.`,
+    "",
+    `### Does ${n} show club application deadlines?`,
+    yn(f.lists_deadlines, "Yes, it shows application deadlines and timelines for clubs.", "No, it does not track application deadlines."),
+    "",
+    `### Does ${n} list events?`,
+    yn(f.lists_events, "Yes, it lists student organization events.", "No, it does not list events."),
+    "",
+    `### Is there a ${n} mobile app?`,
+    yn(f.mobile_app, `Yes, ${n} has a mobile app.`, `No, ${n} is a website only.`),
+    "",
+    `### How do I contact ${n}?`,
+    `Email ${f.contact_email}.`,
+  ].join("\n");
+}
+
+function restaurantFaq(sheet: RestaurantFactSheet): string {
   const f = sheet.facts;
   const n = sheet.name;
   const fri = f.hours.fri;
@@ -111,6 +175,21 @@ const RULES = [
 ].join("\n- ");
 
 function factSheetForPrompt(sheet: FactSheet): string {
+  if (sheet.type === "online_service") {
+    const f = sheet.facts;
+    return [
+      `Name: ${sheet.name}`,
+      `What it is: ${sheet.description}`,
+      `Website: ${normalizeDomain(f.website)}`,
+      `Official ${sheet.affiliation} service: ${f.official ? "yes" : "no (independent)"}`,
+      `Free: ${f.free ? "yes" : "no"}`,
+      `Sign up with: ${f.signup.channels.map((c) => SIGNUP_NAMES[c] ?? c).join(", ")}`,
+      `Shows club application deadlines: ${f.lists_deadlines ? "yes" : "no"}`,
+      `Lists events: ${f.lists_events ? "yes" : "no"}`,
+      `Mobile app: ${f.mobile_app ? "yes" : "no"}`,
+      `Contact: ${f.contact_email}`,
+    ].join("\n");
+  }
   const f = sheet.facts;
   return [
     `Name: ${sheet.name}`,
@@ -132,7 +211,7 @@ function factSheetForPrompt(sheet: FactSheet): string {
 const llmPrompt =
   (goal: string) =>
   ({ snapshot, sheet }: StrategyInput) => ({
-    system: `You rewrite a local restaurant's ${targetName(snapshot.kind)} text so AI assistants describe it accurately.\nGoal: ${goal}\nRules:\n- ${RULES}${limitNote(snapshot.kind)}`,
+    system: `You rewrite ${sheet.type === "restaurant_bar" ? "a local restaurant's or bar's" : "an online service's"} ${targetName(snapshot.kind)} text so AI assistants describe it accurately.\nGoal: ${goal}\nRules:\n- ${RULES}${limitNote(snapshot.kind)}`,
     user: `FACT SHEET\n${factSheetForPrompt(sheet)}\n\nORIGINAL PAGE\n${snapshot.markdown}`,
   });
 
@@ -158,8 +237,12 @@ export const STRATEGIES: Record<StrategyId, RewriteStrategy> = {
     description: "Adds schema.org Restaurant data (hours, address, phone, price, reservations) built from the fact sheet.",
     targets: ["own_site"],
     needsLlm: false,
-    template: ({ snapshot, sheet }) =>
-      `${snapshot.markdown.trimEnd()}\n\n\`\`\`html\n${jsonLdScriptTag(restaurantJsonLd(sheet))}\n\`\`\`\n`,
+    template: ({ snapshot, sheet, events }) => {
+      const tags = [businessJsonLd(sheet), ...(sheet.type === "online_service" ? (events ?? []).map(eventJsonLd) : [])]
+        .map(jsonLdScriptTag)
+        .join("\n");
+      return `${snapshot.markdown.trimEnd()}\n\n\`\`\`html\n${tags}\n\`\`\`\n`;
+    },
   },
   content_improvement: {
     id: "content_improvement",
@@ -205,7 +288,9 @@ export async function generateRewrite(
   llm?: LlmRewriter,
 ): Promise<Rewrite> {
   const kind = input.snapshot.kind;
-  if (!isFixTarget(kind)) throw new Error(`Fixes only edit own_site, Google Business Profile or Yelp, not ${kind}`);
+  if (!isFixTarget(kind) || !fixTargetsFor(input.sheet).includes(kind)) {
+    throw new Error(`Fixes only edit pages the owner controls (${fixTargetsFor(input.sheet).join(", ")}), not ${kind}`);
+  }
   if (!strategy.targets.includes(kind)) throw new Error(`${strategy.id} does not apply to ${kind}`);
 
   let draft: string;
@@ -254,6 +339,6 @@ export function buildFixPackage(rewrite: Rewrite, sheet: FactSheet): FixPackage 
     target: rewrite.target,
     where: WHERE[rewrite.target],
     paste_text: rewrite.markdown.replace(fence, "").trim(),
-    ...(rewrite.target === "own_site" ? { json_ld_tag: m?.[1] ?? jsonLdScriptTag(restaurantJsonLd(sheet)) } : {}),
+    ...(rewrite.target === "own_site" ? { json_ld_tag: m?.[1] ?? jsonLdScriptTag(businessJsonLd(sheet)) } : {}),
   };
 }

@@ -4,9 +4,10 @@ import { factCheckRewrite } from "./factcheck.js";
 import { estimateLift, formatLift, judgeLift, runFixTournament, type LiftEstimate } from "./lift.js";
 import { STRATEGIES, buildFixPackage, generateRewrite, pickStrategies } from "./strategies.js";
 import { restaurantJsonLd } from "./jsonld.js";
+import { claudeRewriter, rewriterFromEnv } from "./llm.js";
 import { addMissingHours, footerControl, removeCompetitorFaq, removeSection, runExperiment, whatIfListed } from "./diagnosis.js";
 import { withEditedSnapshot } from "../simulator/simulate.js";
-import { demoBusiness as target, demoFactSheet as sheet, demoRival as rival } from "../fixtures/demo.js";
+import { demoBusiness as target, demoFactSheet as sheet, demoOnlineService as online, demoRival as rival } from "../fixtures/demo.js";
 import type { AnswerRecord, Prompt, SimulateFn, Snapshot, SnapshotSet } from "../shared/types.js";
 
 // ---------- fixtures ----------
@@ -223,4 +224,51 @@ test("lift reports coverage: errors and no-answer rows are shown, not scored", (
   assert.equal(l.lift_points, 100);
   assert.deepEqual(l.coverage.after, { total: 2, scored: 1, error: 1, no_answer: 0 });
   assert.match(formatLift(l), /not scored: 0 of 2 before, 1 of 2 after/);
+});
+
+// ---------- online services (shaped like Quad) ----------
+
+test("online service: templates pass the fact-check, JSON-LD is Organization + WebSite + Events", async () => {
+  const page = snap("svc", "own_site", "# Clubhouse Test\n\nFind your clubs.", online.business_id);
+  const faq = await generateRewrite(STRATEGIES.answer_first_faq, { snapshot: page, sheet: online });
+  assert.deepEqual(faq.removed, []);
+  assert.match(faq.markdown, /is not an official Columbia University service/);
+
+  const events = [{ name: "Robotics Club info session", startDate: "2027-01-20T18:00", organizer: "Robotics Club", location: "Room 301" }];
+  const sd = await generateRewrite(STRATEGIES.structured_data, { snapshot: page, sheet: online, events });
+  const pkg = buildFixPackage(sd, online);
+  assert.match(pkg.json_ld_tag!, /"@type": "Organization"/);
+  assert.match(pkg.json_ld_tag!, /"@type": "Event"/);
+});
+
+test("online service: calling it official is removed, and listings it does not have are refused", async () => {
+  const { removed } = factCheckRewrite("Clubhouse Test is the official Columbia club directory.", online, "");
+  assert.match(removed[0]!.reasons[0]!, /not an official Columbia University service/);
+  assert.deepEqual(factCheckRewrite("It is not an official Columbia site.", online, "").removed, []);
+  const gbp = snap("gbp2", "google_business_profile", "x", online.business_id);
+  await assert.rejects(generateRewrite(STRATEGIES.content_improvement, { snapshot: gbp, sheet: online }, async () => "x"), /own_site/);
+});
+
+// ---------- Claude rewriter ----------
+
+test("rewriterFromEnv stays off without credentials or opt-in", () => {
+  assert.equal(rewriterFromEnv({}), undefined);
+  assert.equal(rewriterFromEnv({ ANTHROPIC_API_KEY: "x", REWRITE_LLM: "off" }), undefined);
+  assert.equal(typeof rewriterFromEnv({ REWRITE_LLM: "claude" }), "function");
+});
+
+test("claudeRewriter sends the strategy prompt, reads text, and surfaces refusals", async () => {
+  const sent: any[] = [];
+  const fake = (reply: any) => ({
+    beta: { messages: { create: (async (body: any) => { sent.push(body); return reply; }) as any } },
+  });
+  const ok = claudeRewriter({ cache: false, client: fake({ stop_reason: "end_turn", content: [{ type: "text", text: "# New page" }] }) });
+  assert.equal(await ok({ system: "S", user: "U" }), "# New page");
+  assert.equal(sent[0].model, "claude-opus-5-5");
+  assert.equal(sent[0].system, "S");
+  assert.deepEqual(sent[0].messages, [{ role: "user", content: "U" }]);
+  assert.equal(sent[0].fallbacks, "default");
+
+  const refused = claudeRewriter({ cache: false, client: fake({ stop_reason: "refusal", stop_details: { category: null }, content: [] }) });
+  await assert.rejects(refused({ system: "S", user: "U" }), /declined/);
 });

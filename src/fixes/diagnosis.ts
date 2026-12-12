@@ -13,7 +13,8 @@
  * Only pages already in the frozen set can be edited (Kian's answer 2): if a
  * competitor's FAQ page was never cited, there is nothing to remove.
  */
-import { DAYS, dayName, formatAddress, formatHours, type FactSheet } from "../accuracy/factsheet.js";
+import { DAYS, dayName, formatHours, type FactSheet } from "../accuracy/factsheet.js";
+import { leadSentence } from "./strategies.js";
 import { withEditedSnapshot } from "../simulator/simulate.js";
 import type { Business, Prompt, SimulateFn, Snapshot, SnapshotSet } from "../shared/types.js";
 import { estimateLift, runSet, type LiftEstimate, type PairedOptions } from "./lift.js";
@@ -79,6 +80,7 @@ const HAS_HOURS = /\b(hours|open(?:ing)? (?:hours|times)|mon(?:day)?\b.*\d)/i;
 
 export function addMissingHours(set: SnapshotSet, snapshotId: string, sheet: FactSheet): Experiment {
   const snap = requireInSet(set, snapshotId);
+  if (sheet.type !== "restaurant_bar") throw new Error("addMissingHours applies to restaurants and bars only");
   if (snap.business_id !== sheet.business_id) throw new Error("addMissingHours edits the target's own page or listing");
   if (HAS_HOURS.test(snap.markdown)) throw new Error(`${snap.url} already lists hours`);
   const block = ["## Hours", "", ...DAYS.map((d) => `- ${dayName(d)}: ${formatHours(sheet.facts.hours[d])}`)].join("\n");
@@ -95,7 +97,7 @@ export function addMissingHours(set: SnapshotSet, snapshotId: string, sheet: Fac
 export function whatIfListed(set: SnapshotSet, listicleId: string, sheet: FactSheet): Experiment {
   const snap = requireInSet(set, listicleId);
   if (snap.kind !== "listicle") throw new Error(`${snap.url} is not a best-of list`);
-  const entry = `\n\n## ${sheet.name}\n\n${sheet.name} is ${sheet.cuisine ? `a ${sheet.cuisine.toLowerCase()} restaurant` : "a restaurant"} at ${formatAddress(sheet.facts.address)} in ${sheet.area_name}.\n`;
+  const entry = `\n\n## ${sheet.name}\n\n${leadSentence(sheet)}\n`;
   return {
     id: `what_if_listed:${listicleId}`,
     kind: "what_if",

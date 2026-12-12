@@ -11,6 +11,8 @@
  * - quotes: must appear verbatim in the original (no made-up reviews)
  * - awards and rankings ("award-winning", "Michelin", "#1", "best in NYC"): the
  *   phrase must appear in the original
+ * - online services that are not official: any sentence calling the service
+ *   "official" (an easy, harmful conflation with the university's own portal)
  * Fenced code blocks (the JSON-LD we generate from the fact sheet) are skipped.
  */
 import { DAYS, formatAddress, formatHours, type FactSheet } from "../accuracy/factsheet.js";
@@ -45,6 +47,10 @@ function minutes(m: RegExpMatchArray): number {
 
 /** Everything the fact sheet says, rendered as text, so plain "appears in" checks work. */
 export function factSheetText(sheet: FactSheet): string {
+  if (sheet.type === "online_service") {
+    const f = sheet.facts;
+    return [sheet.name, ...sheet.aliases, sheet.area_name, sheet.descriptor, sheet.description, sheet.affiliation, f.website, f.contact_email].join("\n");
+  }
   const f = sheet.facts;
   const hours = DAYS.map((d) => `${d}: ${formatHours(f.hours[d])}`).join("\n");
   return [
@@ -76,7 +82,17 @@ export function unsupportedClaims(
 ): string[] {
   const reasons: string[] = [];
   const orig = norm(original);
-  const [lo, hi] = sheet.facts.price.typical_main_usd;
+  const [lo, hi] = sheet.type === "restaurant_bar" ? sheet.facts.price.typical_main_usd : [Infinity, -Infinity];
+
+  if (
+    sheet.type === "online_service" &&
+    !sheet.facts.official &&
+    !/\?\s*$/.test(sentence) && // a question ("Is X official?") is not a claim
+    /\bofficial(?:ly)?\b/i.test(sentence) &&
+    !/\b(?:not|isn't|never) (?:an? )?official|\bunofficial\b|\bnot officially\b/i.test(sentence)
+  ) {
+    reasons.push(`calls ${sheet.name} official, but it is not an official ${sheet.affiliation} service`);
+  }
 
   for (const m of sentence.matchAll(PERCENT_RE)) {
     if (!orig.includes(norm(m[0]))) reasons.push(`statistic "${m[0]}" not in the original`);

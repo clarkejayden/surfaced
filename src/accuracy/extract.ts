@@ -3,7 +3,7 @@
  * each extractor pulls one value of the question's type out of an answer, or
  * returns null when the answer gives none or hedges.
  */
-import { normalizeStreet, type Address, type ReservationChannel } from "./factsheet.js";
+import { normalizeDomain, normalizeStreet, type Address, type ReservationChannel, type SignupChannel } from "./factsheet.js";
 
 /** Phrases that mean "I don't know / go check", which turn a missing value into missing_or_hedged. */
 const HEDGES = [
@@ -118,7 +118,7 @@ export const rangesOverlap = (a: [number, number], b: [number, number]) => a[0] 
 // ---------- yes / no ----------
 
 const NEG = /\b(?:no|not|doesn't|does not|don't|do not|isn't|is not|aren't|are not|cannot|can't|without|lacks?|limited to no|unfortunately)\b/i;
-const POS = /\b(?:yes|yeah|offers?|has|have|serves?|features?|includes?|available|accessible|takes?|accepts?|welcomes?)\b/i;
+const POS = /\b(?:yes|yeah|offers?|has|have|serves?|features?|includes?|available|accessible|takes?|accepts?|welcomes?|lists?|shows?|posts?|displays?|tracks?)\b/i;
 
 /**
  * Yes/no from the opening sentence, where engines put the direct answer.
@@ -153,4 +153,57 @@ export function extractReservations(text: string): { accepts: boolean | null; ch
   const channels = CHANNELS.filter(([, re]) => re.test(text)).map(([c]) => c);
   if (accepts === null && channels.some((c) => c !== "phone")) accepts = true;
   return { accepts, channels };
+}
+
+// ---------- online services ----------
+
+/** Every domain named in the answer, normalised ("www.quad.example/clubs" -> "quad.example"). */
+export function extractDomains(text: string): string[] {
+  const found = [...text.matchAll(/\b(?:https?:\/\/)?((?:[a-z0-9-]+\.)+[a-z]{2,})(?:\/[^\s)]*)?/gi)]
+    .filter((m) => !/@/.test(text.slice(Math.max(0, m.index! - 1), m.index!)))
+    .map((m) => normalizeDomain(m[1]!));
+  return [...new Set(found)];
+}
+
+export function extractEmail(text: string): string | null {
+  const m = /\b[a-z0-9._%+-]+@[a-z0-9.-]+\.[a-z]{2,}\b/i.exec(text);
+  return m ? m[0].toLowerCase() : null;
+}
+
+/** "Is X an official <affiliation> service?" Independent or student-run means no. */
+export function extractOfficial(text: string): boolean | null {
+  const first = (text.trim().split(/(?<=[.!?])\s+/)[0] ?? "").trim();
+  if (/^no\b/i.test(first)) return false;
+  if (/^yes\b/i.test(first)) return true;
+  if (/\b(?:not (?:an? )?official|unofficial|independent(?:ly)?|student[- ](?:run|built|made|founded)|not (?:affiliated|endorsed|run by)|isn't (?:affiliated|official|run by)|third[- ]party)\b/i.test(text)) return false;
+  if (/\b(?:official|run by|operated by|managed by|affiliated with|part of)\b/i.test(text)) return true;
+  return null;
+}
+
+/** "Is X free?" */
+export function extractFree(text: string): boolean | null {
+  const first = (text.trim().split(/(?<=[.!?])\s+/)[0] ?? "").trim();
+  if (/^yes\b/i.test(first)) return true;
+  if (/^no\b/i.test(first)) return false;
+  if (/\b(?:not free|paid|subscription|costs? \$|\$\d|fee|premium plan)\b/i.test(text)) return false;
+  if (/\b(?:free|no cost|at no charge|costs? nothing)\b/i.test(text)) return true;
+  return null;
+}
+
+/** "Does X have a mobile app?" Web-only means no. */
+export function extractMobileApp(text: string): boolean | null {
+  if (/\b(?:web[- ]only|only (?:a |as a )?(?:web|website|browser)|no (?:mobile )?app|(?:doesn't|does not|don't) (?:have|offer) (?:a |an )?(?:mobile |dedicated )?app|not (?:available )?on (?:the )?(?:app store|google play))\b/i.test(text)) return false;
+  return extractBoolean(text, /\bapp\b|ios|android|mobile|app store|google play/i) ??
+    (/\b(?:app store|google play|ios app|android app|mobile app)\b/i.test(text) ? true : null);
+}
+
+const SIGNUPS: Array<[SignupChannel, RegExp]> = [
+  ["university_email", /\b(?:\.edu|school email|university email|student email|uni\b|columbia email|lionmail|campus email)/i],
+  ["google", /\b(?:google (?:account|sign[- ]in|login)|sign in with google|continue with google)\b/i],
+  ["app", /\b(?:download the app|app store|google play|in the app)\b/i],
+  ["website", /\b(?:on (?:the|their|its) (?:website|site)|create an account|sign[- ]up page|online form|register on)\b/i],
+];
+
+export function extractSignup(text: string): SignupChannel[] {
+  return SIGNUPS.filter(([, re]) => re.test(text)).map(([c]) => c);
 }

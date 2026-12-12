@@ -3,7 +3,7 @@
  * partner business is picked. Not a real venue; replace with the partner's
  * confirmed sheet for the demo.
  */
-import { DAYS, type FactSheet, type FactSourceReading } from "../accuracy/factsheet.js";
+import { DAYS, type FactSourceReading, type OnlineServiceFactSheet, type RestaurantFactSheet } from "../accuracy/factsheet.js";
 import type { Business } from "../shared/types.js";
 
 export const demoBusiness: Business = {
@@ -22,7 +22,8 @@ export const demoRival: Business = {
 
 const open = (o: string, c: string) => ({ closed: false as const, open: o, close: c });
 
-export const demoFactSheet: FactSheet = {
+export const demoFactSheet: RestaurantFactSheet = {
+  type: "restaurant_bar",
   business_id: demoBusiness.id,
   name: demoBusiness.name,
   aliases: demoBusiness.aliases,
@@ -70,8 +71,36 @@ export const demoReadings: FactSourceReading[] = [
     facts: {
       hours: Object.fromEntries(
         DAYS.map((d) => [d, d === "fri" ? open("17:00", "23:00") : demoFactSheet.facts.hours[d]]),
-      ) as FactSheet["facts"]["hours"],
+      ) as RestaurantFactSheet["facts"]["hours"],
       reservations: { accepts: true, channels: ["resy"] },
     },
   },
 ];
+
+/**
+ * A made-up online service shaped like Quad (a student-club website), for tests
+ * of the online_service type. Not Quad's real facts: replace with Quad's
+ * confirmed sheet if the team picks it.
+ */
+export const demoOnlineService: OnlineServiceFactSheet = {
+  type: "online_service",
+  business_id: "clubhouse_test",
+  name: "Clubhouse Test",
+  aliases: [],
+  area_name: "Columbia",
+  website: "https://clubhousetest.example",
+  descriptor: "student club website",
+  description: "a website that connects Columbia students with student organizations, their events and application timelines",
+  affiliation: "Columbia University",
+  facts: {
+    website: "clubhousetest.example",
+    official: false,
+    free: true,
+    signup: { channels: ["university_email"] },
+    lists_deadlines: true,
+    lists_events: true,
+    mobile_app: false,
+    contact_email: "hello@clubhousetest.example",
+  },
+  confirmed_at: "2026-12-12T00:00:00Z",
+};

@@ -10,11 +10,25 @@
  */
 import { readFile } from "node:fs/promises";
 import type { AccuracyLabel, AnswerStatus, EngineId } from "../shared/types.js";
-import { assertConfirmed, toMinutes, type FactSheet } from "./factsheet.js";
+import {
+  assertConfirmed,
+  normalizeDomain,
+  toMinutes,
+  type BusinessType,
+  type FactSheet,
+  type OnlineServiceFactSheet,
+  type RestaurantFactSheet,
+} from "./factsheet.js";
 import {
   extractAddress,
   extractBoolean,
   extractCloseTime,
+  extractDomains,
+  extractEmail,
+  extractFree,
+  extractMobileApp,
+  extractOfficial,
+  extractSignup,
   extractOpenOrClosed,
   extractPhone,
   extractPriceRange,
@@ -32,7 +46,10 @@ export type QuestionType =
   | "open_or_closed_with_hours"
   | "price_range"
   | "boolean_with_channel"
-  | "boolean";
+  | "boolean"
+  | "domain"
+  | "channels"
+  | "email";
 
 export interface AccuracyQuestion {
   id: string;
@@ -41,16 +58,23 @@ export interface AccuracyQuestion {
   template: string;
 }
 
-const QUESTIONS_PATH = new URL("../../prompts/accuracy_questions.json", import.meta.url);
+const QUESTIONS_PATHS: Record<BusinessType, URL> = {
+  restaurant_bar: new URL("../../prompts/accuracy_questions.json", import.meta.url),
+  online_service: new URL("../../prompts/accuracy_questions_online_service.json", import.meta.url),
+};
 
-export async function loadAccuracyQuestions(): Promise<AccuracyQuestion[]> {
-  const data = JSON.parse(await readFile(QUESTIONS_PATH, "utf8")) as { questions: AccuracyQuestion[] };
+export async function loadAccuracyQuestions(type: BusinessType = "restaurant_bar"): Promise<AccuracyQuestion[]> {
+  const data = JSON.parse(await readFile(QUESTIONS_PATHS[type], "utf8")) as { questions: AccuracyQuestion[] };
   return data.questions;
 }
 
-/** Fill "{name} in {area_name}" for one business. */
-export function renderQuestion(q: AccuracyQuestion, sheet: Pick<FactSheet, "name" | "area_name">): string {
-  return q.template.replaceAll("{name}", sheet.name).replaceAll("{area_name}", sheet.area_name);
+/** Fill {name}, {area_name}, and for online services {descriptor} and {affiliation}. */
+export function renderQuestion(q: AccuracyQuestion, sheet: FactSheet): string {
+  let t = q.template.replaceAll("{name}", sheet.name).replaceAll("{area_name}", sheet.area_name);
+  if (sheet.type === "online_service") {
+    t = t.replaceAll("{descriptor}", sheet.descriptor).replaceAll("{affiliation}", sheet.affiliation);
+  }
+  return t;
 }
 
 /** One engine answer to one accuracy question. */
@@ -99,6 +123,71 @@ const eq = (a: unknown, b: unknown) => JSON.stringify(a) === JSON.stringify(b);
 
 /** Builds the extractor and comparison for one question against one fact sheet. */
 export function checkerFor(q: AccuracyQuestion, sheet: FactSheet): Checker | null {
+  return sheet.type === "restaurant_bar" ? restaurantChecker(q, sheet) : onlineChecker(q, sheet);
+}
+
+function onlineChecker(q: AccuracyQuestion, sheet: OnlineServiceFactSheet): Checker | null {
+  const f = sheet.facts;
+  const bool = (extract: (t: string) => boolean | null, want: boolean): Checker => ({
+    extract: (t) => {
+      const b = extract(t);
+      return b === null ? null : { value: b, shown: b ? "yes" : "no" };
+    },
+    matches: (v) => v === want,
+    same: eq,
+    expected: want ? "yes" : "no",
+  });
+  switch (q.id) {
+    case "website": {
+      const want = normalizeDomain(f.website);
+      return {
+        extract: (t) => {
+          const ds = extractDomains(t);
+          return ds.length ? { value: ds, shown: ds.includes(want) ? want : ds[0]! } : null;
+        },
+        matches: (v) => (v as string[]).includes(want),
+        same: (a, b) => (a as string[]).some((d) => (b as string[]).includes(d)),
+        expected: want,
+      };
+    }
+    case "official":
+      return bool(extractOfficial, f.official);
+    case "free":
+      return bool(extractFree, f.free);
+    case "signup":
+      return {
+        extract: (t) => {
+          const cs = extractSignup(t);
+          return cs.length ? { value: cs, shown: cs.join(", ") } : null;
+        },
+        matches: (v) => (v as string[]).every((c) => (f.signup.channels as string[]).includes(c)),
+        same: (a, b) => (a as string[]).some((c) => (b as string[]).includes(c)),
+        expected: f.signup.channels.join(", "),
+      };
+    case "deadlines":
+      return bool((t) => extractBoolean(t, /deadline|timeline|application|due date/i), f.lists_deadlines);
+    case "events":
+      return bool((t) => extractBoolean(t, /\bevents?\b/i), f.lists_events);
+    case "mobile_app":
+      return bool(extractMobileApp, f.mobile_app);
+    case "contact": {
+      const want = f.contact_email.trim().toLowerCase();
+      return {
+        extract: (t) => {
+          const e = extractEmail(t);
+          return e ? { value: e, shown: e } : null;
+        },
+        matches: (v) => v === want,
+        same: eq,
+        expected: want,
+      };
+    }
+    default:
+      return null;
+  }
+}
+
+function restaurantChecker(q: AccuracyQuestion, sheet: RestaurantFactSheet): Checker | null {
   const f = sheet.facts;
   switch (q.id) {
     case "address":

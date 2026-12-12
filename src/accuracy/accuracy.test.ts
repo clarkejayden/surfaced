@@ -3,7 +3,7 @@ import assert from "node:assert/strict";
 import { confirmFactSheet, draftFactSheet, normalizeStreet } from "./factsheet.js";
 import { extractCloseTime, extractPhone, extractPriceRange, extractBoolean } from "./extract.js";
 import { labelAnswer, loadAccuracyQuestions, renderQuestion, summarizeAccuracy, type AccuracyAnswer } from "./score.js";
-import { demoFactSheet as sheet, demoReadings } from "../fixtures/demo.js";
+import { demoFactSheet as sheet, demoOnlineService as online, demoReadings } from "../fixtures/demo.js";
 
 const ans = (question_id: string, raw_text: string, over: Partial<AccuracyAnswer> = {}): AccuracyAnswer => ({
   question_id,
@@ -17,10 +17,11 @@ const ans = (question_id: string, raw_text: string, over: Partial<AccuracyAnswer
 test("draftFactSheet picks the majority, flags disagreement, and confirm fills gaps", () => {
   const { facts: _x, confirmed_at: _c, ...biz } = sheet;
   const draft = draftFactSheet(biz, demoReadings);
-  assert.equal(draft.fields.hours.disagreement, true); // Yelp says Friday closes at 23:00
-  assert.equal((draft.fields.hours.value!.fri as { close: string }).close, "00:00");
-  assert.equal(draft.fields.phone.disagreement, false); // same digits, different formatting
-  assert.equal(draft.fields.price.value, undefined);
+  assert.equal(draft.fields.hours!.disagreement, true); // Yelp says Friday closes at 23:00
+  assert.equal((draft.fields.hours!.value as typeof sheet.facts.hours).fri.closed, false);
+  assert.equal(((draft.fields.hours!.value as typeof sheet.facts.hours).fri as { close: string }).close, "00:00");
+  assert.equal(draft.fields.phone!.disagreement, false); // same digits, different formatting
+  assert.equal(draft.fields.price!.value, undefined);
   assert.throws(() => confirmFactSheet(draft), /price, menu/);
   const confirmed = confirmFactSheet(draft, {
     price: sheet.facts.price,
@@ -88,4 +89,50 @@ test("an unconfirmed sheet is refused", async () => {
   const qs = await loadAccuracyQuestions();
   const { confirmed_at: _c, ...unconfirmed } = sheet;
   assert.throws(() => labelAnswer(qs[1]!, unconfirmed, ans("address", "100 Example St")), /not confirmed/);
+});
+
+// ---------- online services (shaped like Quad) ----------
+
+test("online-service questions render with descriptor and affiliation", async () => {
+  const qs = await loadAccuracyQuestions("online_service");
+  assert.equal(qs.length, 9);
+  const official = qs.find((q) => q.id === "official")!;
+  assert.equal(
+    renderQuestion(official, online),
+    "Is Clubhouse Test, the student club website at Columbia, an official Columbia University service?",
+  );
+});
+
+test("online-service answers are labelled by type-specific rules", async () => {
+  const qs = await loadAccuracyQuestions("online_service");
+  const q = (id: string) => qs.find((x) => x.id === id)!;
+  const label = (id: string, text: string) => labelAnswer(q(id), online, ans(id, text))!.label;
+
+  assert.equal(label("website", "You can find it at https://www.clubhousetest.example/clubs."), "correct");
+  assert.equal(label("website", "It's at clubhouse.columbia.edu."), "wrong");
+  assert.equal(label("official", "No, it's an independent, student-run site."), "correct");
+  assert.equal(label("official", "Clubhouse Test is Columbia's official club portal."), "wrong");
+  assert.equal(label("free", "Yes, it's free for students."), "correct");
+  assert.equal(label("signup", "Sign up with your Columbia email (UNI)."), "correct");
+  assert.equal(label("signup", "Download the app from the App Store."), "wrong");
+  assert.equal(label("deadlines", "Yes, it shows application deadlines for each club."), "correct");
+  assert.equal(label("events", "It lists upcoming club events."), "correct");
+  assert.equal(label("mobile_app", "It's web only; there is no mobile app."), "correct");
+  assert.equal(label("mobile_app", "Yes, it's on the App Store."), "wrong");
+  assert.equal(label("contact", "Email hello@clubhousetest.example."), "correct");
+  assert.equal(label("contact", "I'm not sure; check their website."), "missing_or_hedged");
+});
+
+test("online-service draft uses its own fact keys and confirms", () => {
+  const { facts, confirmed_at: _c, ...biz } = online;
+  const draft = draftFactSheet(biz, [
+    { source: "own_site", url: "https://clubhousetest.example", fetched_at: "", facts: { website: "https://www.clubhousetest.example/", official: false } },
+    { source: "other", url: "https://reddit.example/r/x", fetched_at: "", facts: { website: "clubhousetest.example", official: true } },
+  ]);
+  assert.equal(draft.fields.website!.disagreement, false); // same domain after normalising
+  assert.equal(draft.fields.official!.disagreement, true);
+  assert.equal(draft.fields.official!.value, false); // own site wins the tie for online services
+  assert.equal(draft.fields.address, undefined);
+  const confirmed = confirmFactSheet(draft, facts);
+  assert.equal(confirmed.type, "online_service");
 });

@@ -6,8 +6,12 @@ design doc, which accepts A1-A12 (section 1a lists what that changed). This file
 part 2a has to match. The rest explains why 2b works the way it does.
 
 Code: `src/accuracy/` (fact sheet, extraction, accuracy scoring), `src/fixes/` (lift,
-fact-check, strategies, JSON-LD, diagnosis), `src/fixtures/demo.ts` (a made-up
-business used until the partner is picked). Tests: `npm test`.
+fact-check, strategies, JSON-LD, diagnosis, Claude rewriter), `src/fixtures/demo.ts`
+(made-up businesses used until the partner is picked). Tests: `npm test`.
+
+2b supports two business types (section 10): `restaurant_bar` (the agreed scope) and
+`online_service` (a website with no storefront, shaped like Quad). The simulator
+interface (section 1) is the same for both.
 
 ---
 
@@ -88,12 +92,12 @@ illustration.
 |---|---|---|---|
 | Answer-first FAQ | Own site | No (template) | Lead sentence (what and where) after the title, then FAQ answers to the 8 accuracy topics, all from the fact sheet |
 | Structured data | Own site | No (template) | schema.org `Restaurant` JSON-LD built only from the fact sheet |
-| Content improvement | Own site, Google Business Profile, Yelp | Yes | Fills gaps (what, where, when, price, reservations, diet, access) in plain sentences |
-| Authoritative tone | Own site, Google Business Profile, Yelp | Yes | Clear, factual voice; no new claims |
+| Content improvement | Own site, Google Business Profile, Yelp (online service: own site) | Yes | Fills gaps (what, where, when, price, reservations, diet, access) in plain sentences |
+| Authoritative tone | Own site, Google Business Profile, Yelp (online service: own site) | Yes | Clear, factual voice; no new claims |
 
 - **Fast mode** runs answer-first FAQ, structured data and content improvement (3 rewrites, Kian's budget). Full runs use all 4.
 - **Only pages the owner controls** can be fixed: own site, Google Business Profile, Yelp (Kian's answer 1). Best-of lists and press are refused by `generateRewrite()` and only appear as labelled what-ifs.
-- **LLM is pluggable** (`LlmRewriter`), because the team rule is no new API keys for now. Without one, only the two template strategies run. Provider and key are **open**.
+- **LLM is pluggable** (`LlmRewriter`). The default implementation is Claude (`src/fixes/llm.ts`, model `claude-opus-5-5`, effort `medium`, server-side refusal fallback on). It only switches on when credentials exist (`ANTHROPIC_API_KEY`, `ANTHROPIC_AUTH_TOKEN`, or `REWRITE_LLM=claude` with an `ant auth login` profile); otherwise only the two template strategies run. No key is in the repo. Every rewrite is cached by model and prompt so a demo replays the approved text (`CACHE_ONLY=1` makes a miss an error). Using the team's Claude credits is the **open** decision; `REWRITE_MODEL` changes the model.
 - **Google Business Profile** descriptions are clipped at the last full sentence within 750 characters.
 - **Prompt rules for LLM rewrites:** only facts from the fact sheet or the original page; no quotes, reviews, awards, rankings, statistics or percentages unless already in the original word for word; no keyword stuffing; keep the owner's voice. This is also the guard against gaming our own generator (Kian's question 9).
 
@@ -149,11 +153,33 @@ Each experiment runs paired, on the prompts whose frozen context holds the edite
 - **Rule choices to review:** reservations naming no channel still counts as a correct "yes"; Monday "open" without both times counts as wrong; price is correct if ranges overlap.
 - **Summary:** per fact, the most common label across engines and runs; ties go to the worse label (conflated > outdated > wrong > missing > correct). Headline: "6 of 8 facts correct". Error rows are skipped. Never mixed into the mention rate.
 
+## 10. Business types
+
+| | `restaurant_bar` | `online_service` (e.g. Quad) |
+|---|---|---|
+| Facts | address, phone, hours, typical main price, reservations, vegetarian options, wheelchair access | website domain, official service of the affiliation (yes/no), free, sign-up channels, shows application deadlines, lists events, mobile app, contact email |
+| Extra sheet fields | cuisine | descriptor ("student club website"), one-line description, affiliation ("Columbia University") |
+| Questions | `prompts/accuracy_questions.json` | `prompts/accuracy_questions_online_service.json`, named as "{name}, the {descriptor} at {area_name}" because a short name like "Quad" is an ordinary word |
+| Source tie-break | Google Business Profile, own site, Yelp | own site, app store, other |
+| Pages a fix may edit | own site, Google Business Profile, Yelp | own site only |
+| Structured data | `Restaurant` | `Organization` + `WebSite`, plus one `Event` per event the owner supplies |
+| Extra fact-check rule | none | a sentence calling an unofficial service "official" is removed (questions are exempt) |
+| Diagnosis | all four experiments | "add missing hours" does not apply |
+
+Choices to review for `online_service`: "independent" or "student-run" in an answer
+counts as "not official"; a sign-up answer is correct if every channel it names is on
+the sheet; application deadlines get FAQ text, not markup (schema.org has no deadline
+type, and marking deadlines up as events would misuse `Event`). Prompts for an online
+service are not written: the 50-prompt grid is food and drink in the Meatpacking
+District (Kian and the team own it). The shared name matcher would also count
+"the quad" as a mention of Quad; that needs a stricter alias rule agreed by the team.
+
 ## 9. Still open
 
 - Generator concurrency for fast mode (section 1a).
 - Partner business and the contact's role (Beat the Bomb is outside the restaurant-and-bar scope; section 1a). Until then 2b uses the made-up "Harbor Test Kitchen" in `src/fixtures/demo.ts`.
-- LLM provider and key for the two LLM rewrite strategies.
+- Whether to spend the team's Claude credits on the two LLM rewrite strategies (code is ready; off until credentials are set).
+- Whether Quad (an `online_service`) or a restaurant or bar is the partner; Quad would need its own prompt grid and a stricter name-matching rule.
 - Whether the negative-control rule in section 2 is what Kian meant.
 - How workstream 1 hands over paragraph-tracing evidence (2b expects the traced paragraph text and source URL per wrong answer, from real answers only).
 - Whether to simulate the accuracy questions after a fix, and through which entry point.

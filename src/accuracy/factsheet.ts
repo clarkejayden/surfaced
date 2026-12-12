@@ -1,9 +1,17 @@
 /**
  * The fact sheet (2b): about 8 facts about the target business, pre-filled from
- * its website, Google Business Profile and Yelp, with disagreements flagged,
- * then confirmed or corrected by the owner. Accuracy scoring and the rewrite
- * fact-check both compare against the confirmed sheet only.
+ * its sources, with disagreements flagged, then confirmed or corrected by the
+ * owner. Accuracy scoring and the rewrite fact-check both compare against the
+ * confirmed sheet only.
+ *
+ * Two business types share the pipeline:
+ * - "restaurant_bar": a venue with hours, prices and a menu; sources are its own
+ *   site, Google Business Profile and Yelp.
+ * - "online_service": a website or app with no storefront (e.g. a student-club
+ *   site such as Quad); sources are its own site and any other pages about it.
  */
+
+export type BusinessType = "restaurant_bar" | "online_service";
 
 export const DAYS = ["mon", "tue", "wed", "thu", "fri", "sat", "sun"] as const;
 export type Day = (typeof DAYS)[number];
@@ -21,7 +29,7 @@ export interface Address {
   postal_code?: string;
 }
 
-/** The facts the accuracy questions check. Field names follow accuracy_questions.json. */
+/** Restaurant or bar facts. Field names follow prompts/accuracy_questions.json. */
 export interface Facts {
   address: Address;
   phone: string; // as written; compared on the last 10 digits
@@ -39,54 +47,98 @@ export interface Facts {
 export type FactKey = keyof Facts;
 export const FACT_KEYS: FactKey[] = ["address", "phone", "hours", "price", "reservations", "menu", "accessibility"];
 
-export interface FactSheet {
+export type SignupChannel = "university_email" | "google" | "website" | "app";
+
+/** Online service facts (no storefront). Field names follow prompts/accuracy_questions_online_service.json. */
+export interface OnlineServiceFacts {
+  /** Bare domain, e.g. "quad.example". */
+  website: string;
+  /** Is it an official service of the `affiliation` (e.g. the university)? */
+  official: boolean;
+  free: boolean;
+  signup: { channels: SignupChannel[] };
+  lists_deadlines: boolean;
+  lists_events: boolean;
+  mobile_app: boolean;
+  contact_email: string;
+}
+
+export type OnlineFactKey = keyof OnlineServiceFacts;
+export const ONLINE_FACT_KEYS: OnlineFactKey[] = [
+  "website", "official", "free", "signup", "lists_deadlines", "lists_events", "mobile_app", "contact_email",
+];
+
+export const factKeysFor = (type: BusinessType): string[] =>
+  type === "restaurant_bar" ? FACT_KEYS : ONLINE_FACT_KEYS;
+
+interface SheetBase {
   business_id: string;
   name: string;
   aliases: string[];
-  area_name: string; // "the Meatpacking District"
+  /** Where customers are: "the Meatpacking District", or "Columbia" for a campus service. */
+  area_name: string;
   website?: string;
-  cuisine?: string;
-  facts: Facts;
   /** Set once the owner has confirmed every field. Scoring refuses an unconfirmed sheet. */
   confirmed_at?: string;
 }
 
-export type FactSourceKind = "own_site" | "google_business_profile" | "yelp";
+export interface RestaurantFactSheet extends SheetBase {
+  type: "restaurant_bar";
+  cuisine?: string;
+  facts: Facts;
+}
+
+export interface OnlineServiceFactSheet extends SheetBase {
+  type: "online_service";
+  /** How customers describe it, used in questions: "student club website". */
+  descriptor: string;
+  /** One sentence on what it does, used in the FAQ and structured data. */
+  description: string;
+  /** The institution it could be confused with or attached to: "Columbia University". */
+  affiliation: string;
+  facts: OnlineServiceFacts;
+}
+
+export type FactSheet = RestaurantFactSheet | OnlineServiceFactSheet;
+export type BusinessInfo = Omit<RestaurantFactSheet, "facts" | "confirmed_at"> | Omit<OnlineServiceFactSheet, "facts" | "confirmed_at">;
+
+export type FactSourceKind = "own_site" | "google_business_profile" | "yelp" | "app_store" | "other";
 
 /** What one source says. Any field may be missing. */
 export interface FactSourceReading {
   source: FactSourceKind;
   url: string;
   fetched_at: string;
-  facts: Partial<Facts>;
+  facts: Partial<Facts> | Partial<OnlineServiceFacts>;
 }
 
-export interface FieldDraft<K extends FactKey = FactKey> {
-  field: K;
+export interface FieldDraft {
+  field: string;
   /** The pre-filled value: the most common reading, ties broken by source priority. */
-  value: Facts[K] | undefined;
+  value: unknown;
   /** Every reading, so the confirm screen can show who says what. */
-  readings: Array<{ source: FactSourceKind; url: string; value: Facts[K] }>;
+  readings: Array<{ source: FactSourceKind; url: string; value: unknown }>;
   /** True when two sources give different values: the confirm screen highlights it. */
   disagreement: boolean;
 }
 
-export interface FactSheetDraft {
-  business_id: string;
-  name: string;
-  aliases: string[];
-  area_name: string;
-  website?: string;
-  cuisine?: string;
-  fields: { [K in FactKey]: FieldDraft<K> };
-}
+export type FactSheetDraft = BusinessInfo & { fields: Record<string, FieldDraft> };
 
-/** Google Business Profile is what engines cite most for local businesses, so it wins ties. */
-const PRIORITY: FactSourceKind[] = ["google_business_profile", "own_site", "yelp"];
+/**
+ * Tie-break order. For a venue, Google Business Profile is what engines cite most
+ * (Kian's answer 1). For an online service, its own site is the authority.
+ */
+const PRIORITY: Record<BusinessType, FactSourceKind[]> = {
+  restaurant_bar: ["google_business_profile", "own_site", "yelp", "app_store", "other"],
+  online_service: ["own_site", "app_store", "other", "google_business_profile", "yelp"],
+};
 
 /** Canonical form for comparing two readings of the same field. */
-export function canonical(field: FactKey, value: unknown): string {
+export function canonical(field: string, value: unknown): string {
   if (field === "phone") return String(value).replace(/\D/g, "").slice(-10);
+  if (field === "website") return normalizeDomain(String(value));
+  if (field === "contact_email") return String(value).trim().toLowerCase();
+  if (field === "signup") return stableStringify([...(value as OnlineServiceFacts["signup"]).channels].sort());
   if (field === "address") {
     const a = value as Address;
     return `${a.number.trim()} ${normalizeStreet(a.street)}`;
@@ -126,18 +178,21 @@ export function normalizeStreet(street: string): string {
     .join(" ");
 }
 
-/** Pre-fill the sheet from the three sources and flag where they disagree. */
-export function draftFactSheet(
-  business: Omit<FactSheetDraft, "fields">,
-  readings: FactSourceReading[],
-): FactSheetDraft {
-  const ordered = [...readings].sort((a, b) => PRIORITY.indexOf(a.source) - PRIORITY.indexOf(b.source));
-  const fields = {} as FactSheetDraft["fields"];
+/** "https://www.Quad.example/clubs" -> "quad.example". */
+export function normalizeDomain(s: string): string {
+  return s.trim().toLowerCase().replace(/^[a-z]+:\/\//, "").replace(/^www\./, "").replace(/[/?#].*$/, "");
+}
 
-  for (const field of FACT_KEYS) {
+/** Pre-fill the sheet from its sources and flag where they disagree. */
+export function draftFactSheet(business: BusinessInfo, readings: FactSourceReading[]): FactSheetDraft {
+  const priority = PRIORITY[business.type];
+  const ordered = [...readings].sort((a, b) => priority.indexOf(a.source) - priority.indexOf(b.source));
+  const fields: Record<string, FieldDraft> = {};
+
+  for (const field of factKeysFor(business.type)) {
     const rs = ordered
-      .filter((r) => r.facts[field] !== undefined)
-      .map((r) => ({ source: r.source, url: r.url, value: r.facts[field]! }));
+      .map((r) => ({ source: r.source, url: r.url, value: (r.facts as Record<string, unknown>)[field] }))
+      .filter((r) => r.value !== undefined);
     const counts = new Map<string, { n: number; first: number }>();
     rs.forEach((r, i) => {
       const key = canonical(field, r.value);
@@ -149,7 +204,7 @@ export function draftFactSheet(
     for (const c of counts.values()) {
       if (!best || c.n > best.n || (c.n === best.n && c.first < best.first)) best = c;
     }
-    (fields as Record<FactKey, FieldDraft>)[field] = {
+    fields[field] = {
       field,
       value: best ? rs[best.first]!.value : undefined,
       readings: rs,
@@ -165,23 +220,27 @@ export function draftFactSheet(
  */
 export function confirmFactSheet(
   draft: FactSheetDraft,
-  corrections: Partial<Facts> = {},
+  corrections: Partial<Facts> | Partial<OnlineServiceFacts> = {},
   confirmedAt: string = new Date().toISOString(),
 ): FactSheet {
-  const facts = {} as Record<FactKey, unknown>;
-  const missing: FactKey[] = [];
-  for (const field of FACT_KEYS) {
-    const v = corrections[field] ?? draft.fields[field].value;
+  const facts: Record<string, unknown> = {};
+  const missing: string[] = [];
+  for (const field of factKeysFor(draft.type)) {
+    const v = (corrections as Record<string, unknown>)[field] ?? draft.fields[field]?.value;
     if (v === undefined) missing.push(field);
     facts[field] = v;
   }
   if (missing.length) throw new Error(`Fact sheet incomplete; owner must fill: ${missing.join(", ")}`);
   const { fields: _fields, ...business } = draft;
-  return { ...business, facts: facts as unknown as Facts, confirmed_at: confirmedAt };
+  return { ...business, facts, confirmed_at: confirmedAt } as unknown as FactSheet;
 }
 
 export function assertConfirmed(sheet: FactSheet): void {
   if (!sheet.confirmed_at) throw new Error("Fact sheet not confirmed by the owner yet");
+}
+
+export function isRestaurant(sheet: FactSheet): sheet is RestaurantFactSheet {
+  return sheet.type === "restaurant_bar";
 }
 
 /** Minutes after midnight. Closing times after midnight count as the next day (e.g. 01:30 -> 1530). */
