@@ -1,0 +1,33 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "Is Quad, the campus events and clubs website at Columbia, free to use?",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 100
+  },
+  "saved_at": "2026-12-12T23:24:24.356Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "Is Quad, the campus events and clubs website at Columbia, free to use?",
+    "run": 100,
+    "text": " The public search results for Quad do not list explicit pricing or a fee to browse Columbia University campus events and clubs.\n\nOn the site, you can browse Columbia listings, view club directories, and check upcoming campus events without a fee listed on the main directory pages. (Note: This covers the campus events and clubs platform at Quad, rather than unrelated tools like Quad Chat, which has separate paid tiers.)\n\nTo help you find what you need on campus, share:\n\n- Specific club or event interests (music, engineering, cultural groups, etc.)\n- Whether you are looking for free campus events or club recruitment info\n\nI can point you toward relevant Columbia listings and resources.\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://joinquad.ai/",
+        "title": "quad · campus events, clubs, and college opportunities"
+      },
+      {
+        "url": "https://www.quad.chat/pricing",
+        "title": "Quad Chat pricing: one AI subscription, every model."
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-12T23:24:18.364Z"
+  }
+}

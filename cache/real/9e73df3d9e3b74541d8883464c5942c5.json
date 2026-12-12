@@ -1,0 +1,29 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "What's the website for Quad, the campus events and clubs website at Columbia?",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 100
+  },
+  "saved_at": "2026-12-12T23:24:21.827Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "What's the website for Quad, the campus events and clubs website at Columbia?",
+    "run": 100,
+    "text": "The website for Quad—the campus events and clubs platform for Columbia—is joinquad.ai .\n\nIf you're looking for specific Columbia events or club directories, let me know what you're into so I can help narrow things down.\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://joinquad.ai/",
+        "title": "quad · campus events, clubs, and college opportunities"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-12T23:24:18.362Z"
+  }
+}

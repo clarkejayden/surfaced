@@ -1,0 +1,349 @@
+[
+  {
+    "target_id": "quad",
+    "target_name": "Quad",
+    "area": "Columbia",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "prompt_id": "columbia.club_events.none.short",
+    "engine": "google_ai_mode",
+    "query": "student club events at Columbia",
+    "run": 0,
+    "status": "ok",
+    "fetched_at": "2026-12-12T23:24:18.366Z",
+    "answer_text": "You can browse student organizations and find event listings through the Columbia Undergraduate Admissions Student Groups Directory . Since student club events vary by semester, group, and campus access rules, let me know what you're looking for so I can point you in the right direction.\n\nTo help narrow down what you're looking for, tell me:\n\n- The type of event or club (performing arts, cultural groups, athletics, speakers, etc.)\n- Your timeframe (upcoming semester, specific dates)\n- Whether you're a current student or visitor (so I can note campus access or RSVP details)\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://undergrad.admissions.columbia.edu/life/here/clubs/listings",
+        "title": "Student Groups - Columbia Undergraduate Admissions"
+      }
+    ],
+    "place_cards": []
+  },
+  {
+    "target_id": "quad",
+    "target_name": "Quad",
+    "area": "Columbia",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "prompt_id": "columbia.club_events.first_year.conversational",
+    "engine": "google_ai_mode",
+    "query": "I'm a student looking for club events to go to at Columbia as a first-year. Where can I find them?",
+    "run": 0,
+    "status": "ok",
+    "fetched_at": "2026-12-12T23:24:18.366Z",
+    "answer_text": "You can find club events and student organizations through Columbia’s campus portals, event calendars, and student directories:\n\n- CampusGroups event feeds: Check Columbia University CampusGroups to browse public events across student organizations, subscribe to group calendars, or sync feeds with Google Calendar, Outlook, or Apple iCal.\n- University Life calendar: Browse Columbia University Life Events for campus-wide events, workshops, and student-focused programs.\n- Student group directory: Search Columbia Undergraduate Admissions Student Groups by category—such as academic, athletics, cultural, identity-based, media, musical, or performing arts—to see active clubs and find out what they do.\n- Activities board: Visit Activities Board at Columbia for information on student group programming, resources, and mailing lists.\n\nIf you share what types of clubs or activities you like (such as cultural groups, performing arts, sports, or academic clubs), I can narrow down specific groups to check out.\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://undergrad.admissions.columbia.edu/life/here/clubs/listings",
+        "title": "Student Groups - Columbia Undergraduate Admissions"
+      },
+      {
+        "url": "https://universitylife.columbia.edu/events",
+        "title": "Events - Columbia University Life"
+      },
+      {
+        "url": "https://columbiaigb.campusgroups.com/ics_helper?modal=true&embed=1&mode=set&width=850&height=550&TB_iframe=true",
+        "title": "UL - Student Clubs - Columbia University - CampusGroups"
+      },
+      {
+        "url": "https://abc.studentgroups.columbia.edu/",
+        "title": "Activities Board at Columbia"
+      }
+    ],
+    "place_cards": []
+  },
+  {
+    "target_id": "quad",
+    "target_name": "Quad",
+    "area": "Columbia",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "prompt_id": "columbia.join_clubs.this_week.short",
+    "engine": "google_ai_mode",
+    "query": "clubs to join at Columbia this week",
+    "run": 0,
+    "status": "ok",
+    "fetched_at": "2026-12-12T23:24:18.367Z",
+    "answer_text": "Most Columbia clubs pause regular meetings this week because Monday, December 14, 2026 is the last day of classes, followed by study days (Dec 15–16) and final exams (Dec 17–23). You can still browse organizations and reach out to leaders now to get on rosters before Spring 2027 kicks off.\n\nBrowse groups on the Columbia Undergraduate Admissions Student Groups page, including:\n\n- Academic & Tech Groups — Options include the Application Development Initiative, Columbia Space Initiative, Mock Trial, Robotics, and Women and Gender Diverse in Computer Science.\n- Hobbies & Recreation — Options include Columbia University Culinary Society, Columbia University Gaming Group, Columbia Minecraft Club, Columbia Poker Club, and Gosh Yarn It.\n- Cultural & Faith Communities — Options include Chabad Student Network, Latinx Professional Education Network (LPEN), Muslim Students Association (MSA), and Yavneh.\n\nCheck official student portals or club social pages for any low-key study breaks or end-of-semester hangouts happening between finals.\n\nIf you tell me your main interests (tech, performing arts, sports, volunteering, career prep, etc.) and whether you're looking for undergraduate or graduate groups, I can narrow down specific clubs to reach out to for next semester.\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://undergrad.admissions.columbia.edu/life/here/clubs/listings",
+        "title": "Student Groups"
+      },
+      {
+        "url": "https://registrar.columbia.edu/content/academic-calendar",
+        "title": "Academic Calendar - Columbia University Registrar"
+      }
+    ],
+    "place_cards": []
+  },
+  {
+    "target_id": "quad",
+    "target_name": "Quad",
+    "area": "Columbia",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "prompt_id": "columbia.join_clubs.pre_professional.conversational",
+    "engine": "google_ai_mode",
+    "query": "I want to find student clubs to join at Columbia in consulting or finance. What's the best way to find them?",
+    "run": 0,
+    "status": "ok",
+    "fetched_at": "2026-12-12T23:24:18.368Z",
+    "answer_text": "The best way to find consulting and finance clubs at Columbia University is to browse the Pre-Professional category in the Columbia Undergraduate Admissions Student Groups directory and attend campus activities fairs at the start of the semester .\n\n#### Notable Clubs to Look For\n\n- Finance & Investing: Columbia Financial Investment Group (CFIG), Columbia Alpha Partners, Columbia Quant Group, Columbia Venture Partners, and Columbia Economics Review.\n- Consulting: Columbia Undergraduate Consulting Club and Columbia Global Research and Consulting Group.\n- Broader Business: Columbia Organization of Rising Entrepreneurs (CORE), Columbia Corporate Law and Business Association, and Womens Business Society.\n\n#### Smart Ways to Explore and Join\n\n- Filter by category: Look under Pre-Professional (and occasionally Academic) in the directory to spot active groups.\n- Hit fall and spring fairs: Many pre-professional clubs host info sessions, coffee chats, and application deadlines right at the beginning of the semester.\n- Check application timelines: Several finance and consulting organizations have competitive recruitment cycles, so watch their social channels and websites early.\n\nIf you share a little more detail, I can help you narrow down your options:\n\n- Consulting, finance, or both\n- Undergraduate or graduate level\n- Competitive recruitment vs. open membership\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://undergrad.admissions.columbia.edu/life/here/clubs/listings",
+        "title": "Student Groups - Columbia Undergraduate Admissions"
+      }
+    ],
+    "place_cards": []
+  },
+  {
+    "target_id": "quad",
+    "target_name": "Quad",
+    "area": "Columbia",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "prompt_id": "columbia.app_deadlines.first_year.short",
+    "engine": "google_ai_mode",
+    "query": "club application deadlines at Columbia for first-years",
+    "run": 0,
+    "status": "ok",
+    "fetched_at": "2026-12-12T23:24:18.368Z",
+    "answer_text": "At Columbia University, there is no single university-wide application deadline to join existing student clubs —each organization sets its own recruitment schedule, usually right at the start of the fall and spring semesters. However, if you are looking to start a new club, official recognition windows have fixed deadlines set by your school's student life or governing board office.\n\n### Joining Existing Clubs (Columbia College & SEAS)\n\n- Fall Recruitment: Most undergraduate clubs hold info sessions, auditions, and applications during the first few weeks of September (right after orientation and the activities fair), with deadlines typically falling in mid-to-late September.\n- Spring Recruitment: A smaller set of clubs recruit in late January or early February when spring classes begin.\n- Rolling / Open Clubs: Many cultural, service, and special-interest groups welcome new members year-round without a formal application.\n\n### Starting a New Club (Official Recognition Deadlines)\n\nIf you want to launch a brand-new organization rather than join an existing one, exact dates depend on which Columbia school you attend:\n\n- Columbia College & SEAS (New Group Recognition): Recent recognition cycles have opened in early February and closed in early March, with governing board interviews in April and operations launching the following semester. Check the Columbia College & SEAS Student Group Recognition page for the current cycle's exact dates.\n- Columbia Business School (CBS) First-Year Window: For the 2026–2027 spring window for first-year applicants, the application opens Friday, January 29, 2027, meetings and endorsements are due Friday, February 26, 2027, and applications close Friday, March 26, 2027 (note that first-semester students cannot serve on a founding board). Full details are on the CBS New Club Application Process page.\n\nTo help you find the exact dates or next steps you need, share:\n\n- Whether you want to join an existing club or start a new one\n- Your school/program (Columbia College, SEAS, CBS, or another school)\n- The type of club you are interested in (finance/consulting, publication, performing arts, cultural, etc.)\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://students.business.columbia.edu/osa/sle/student-clubs/new-club-process",
+        "title": "New Club Application Process - CBS Students - Columbia University"
+      },
+      {
+        "url": "https://www.cc-seas.columbia.edu/student-groups/recognition",
+        "title": "Create a New Student Group"
+      }
+    ],
+    "place_cards": []
+  },
+  {
+    "target_id": "quad",
+    "target_name": "Quad",
+    "area": "Columbia",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "prompt_id": "columbia.app_deadlines.one_place.conversational",
+    "engine": "google_ai_mode",
+    "query": "I'm trying to keep track of club application deadlines at Columbia, ideally all in one place. Where can I check them?",
+    "run": 0,
+    "status": "ok",
+    "fetched_at": "2026-12-12T23:24:18.369Z",
+    "answer_text": " There isn’t one single master calendar or portal at Columbia that lists every club’s recruitment or application deadline in one spot . Individual clubs run their own application cycles, interest meetings, and tryouts at different times.\n\nTo track everything as cleanly as possible, use these spots depending on what you’re looking for:\n\n- LionHub: Use Columbia LionHub (or the Columbia LionHub iOS app) to browse recognized undergraduate student organizations, view group profiles, and watch for upcoming events or interest meetings.\n- Columbia College / SEAS Group Recognition: Check the Columbia College and SEAS New Student Group page if you are tracking official recognition cycles for starting a new group rather than joining an existing club.\n- Columbia Business School (CBS) Clubs: Check the CBS New Club Application Process page and CBS Club Governance & Operations page for business school club timelines and rules.\n- Personal Spreadsheet or Calendar: Because individual clubs post deadlines on their own websites, Instagram accounts, newsletters, or Linktrees, keeping your own spreadsheet or Google Calendar with columns for Club Name, Info Session Date, Application Due, and Status is usually the easiest way to keep everything in one place.\n\nIf you're looking for a specific type of club (like consulting, publications, cultural groups, or CBS clubs), share which ones and I can help look up their specific details.\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://lionhub.columbia.edu/",
+        "title": "Login - Columbia University"
+      },
+      {
+        "url": "https://students.business.columbia.edu/osa/sle/student-clubs/new-club-process",
+        "title": "New Club Application Process - CBS Students - Columbia University"
+      },
+      {
+        "url": "https://apps.apple.com/us/app/columbia-lionhub/id6789559102",
+        "title": "Columbia LionHub - App Store"
+      },
+      {
+        "url": "https://www.cc-seas.columbia.edu/student-groups/recognition",
+        "title": "Columbia College and SEAS New Student Group page"
+      },
+      {
+        "url": "https://students.business.columbia.edu/osa/sle/slr/club-governance",
+        "title": "CBS Club Governance & Operations page"
+      }
+    ],
+    "place_cards": []
+  },
+  {
+    "target_id": "quad",
+    "target_name": "Quad",
+    "area": "Columbia",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "prompt_id": "columbia.events_app.pre_professional.short",
+    "engine": "google_ai_mode",
+    "query": "app for finding campus events at Columbia in consulting or finance",
+    "run": 0,
+    "status": "ok",
+    "fetched_at": "2026-12-12T23:24:18.369Z",
+    "answer_text": "To track consulting and finance events at Columbia University (New York, NY), use a combination of the official student organization app, the career services platform, and club feeds :\n\nIf you share a bit more detail, I can help you narrow this down:\n\n- Student status (undergraduate, GS, SEAS, or grad/CBS) to filter eligible events\n- Focus area (investment banking, private equity, quant, management consulting, etc.)\n- Device or platform (iOS, Android, or web browser)\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://apps.apple.com/us/app/columbia-lionhub/id6789559102",
+        "title": "Columbia LionHub - App Store"
+      },
+      {
+        "url": "https://www.instagram.com/p/DdEqtZQGyzK/",
+        "title": "Come to the Finance & Consulting Career Fair to connect with 45+ ..."
+      },
+      {
+        "url": "https://www.careereducation.columbia.edu/events",
+        "title": "Events | Columbia Career Education"
+      },
+      {
+        "url": "https://lionhub.columbia.edu/events",
+        "title": "LionHub Events"
+      }
+    ],
+    "place_cards": []
+  },
+  {
+    "target_id": "quad",
+    "target_name": "Quad",
+    "area": "Columbia",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "prompt_id": "columbia.events_app.none.conversational",
+    "engine": "google_ai_mode",
+    "query": "I want an app or website that shows student club events at Columbia. Is there one you'd recommend?",
+    "run": 0,
+    "status": "ok",
+    "fetched_at": "2026-12-12T23:24:18.369Z",
+    "answer_text": "The best place to browse student club events at Columbia University in New York City is the Columbia University CampusGroups Portal , which serves as the hub for University Life student organizations and event calendars.\n\nIf you share a bit more about what you're looking for, I can point you toward the best fit:\n\n- Specific interests or club types (e.g., cultural, career, arts, tech, recreational)\n- Affiliated school or campus (e.g., Columbia College, SEAS, Barnard, Morningside vs. Manhattanville)\n- Whether you're browsing or running events for a student group\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://eventmanagement.columbia.edu/content/our-event-management-system-ems",
+        "title": "Our Event Management System (EMS) - Columbia University"
+      },
+      {
+        "url": "https://columbiaigb.campusgroups.com/ics_helper?modal=true&embed=1&mode=set&width=850&height=550&TB_iframe=true",
+        "title": "UL - Student Clubs - Columbia University - CampusGroups"
+      },
+      {
+        "url": "https://columbiaigb.campusgroups.com/home_login",
+        "title": "CampusGroups"
+      },
+      {
+        "url": "https://eventmanagement.columbia.edu/",
+        "title": "Columbia Event Management System"
+      }
+    ],
+    "place_cards": []
+  },
+  {
+    "target_id": "quad",
+    "target_name": "Quad",
+    "area": "Columbia",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "prompt_id": "columbia.things_to_do.one_place.short",
+    "engine": "google_ai_mode",
+    "query": "things to do on campus at Columbia all in one place",
+    "run": 0,
+    "status": "ok",
+    "fetched_at": "2026-12-12T23:24:18.370Z",
+    "answer_text": "Here is a roundup of things to see, explore, and do on Columbia University's campus in New York City:\n\n#### Arts & Culture\n\n- The Miriam and Ira D. Wallach Art Gallery: Check out rotating visual art exhibitions and student-curated shows.\n- Miller Theatre: Catch concerts, new music performances, and talks on the Morningside Heights campus.\n- The Lenfest Center for the Arts: Head up to the Manhattanville campus for contemporary art exhibits, film screenings, and performances.\n- Public Outdoor Sculpture: Spot campus landmarks like Greg Wyatt's bronze Scholars' Lion sculpture.\n\n#### Campus Highlights & Outdoors\n\nBrowse fresh local produce and market goods on Thursdays and Sundays.\n\nTake in the historic architecture and academic atmosphere of one of North America's major university library systems.\n\nColumbia Athletics\n\nCheer on varsity teams or check out recreational offerings, including the Baker Athletics Complex.\n\n#### Tours & Visitor Info\n\n- Campus Tours: See what's currently running—such as guided tours, historical tours, or self-guided options—via the Columbia University Visitors Center Tours Page. (Note: Campus access rules and tour availability can shift day to day, so check ahead before you go.)\n- More Highlights: Browse additional spots and visitor details on the Columbia University Visitors Center Highlights Page.\n\nIf you share when you plan to visit and what you're most into (art, history, food, sports, or a quick stroll), I can help narrow down specific stops and check current access details.\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://visit.columbia.edu/content/tours",
+        "title": "Tours | Visitors Center"
+      },
+      {
+        "url": "https://visit.columbia.edu/content/explore-highlights",
+        "title": "Explore the Highlights - Visitors Center - Columbia University"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//Broadway+%26,+W+114th+St,+New+York,+NY+10025/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c2f63c02e27031:0xd595a8da5804035?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://grownyc.org/locations/columbia-greenmarket/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//535+W+114th+St,+New+York,+NY+10027/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c2f62414955551:0x194cdba12aed31d3?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://library.columbia.edu/",
+        "title": "Website"
+      }
+    ],
+    "place_cards": [
+      {
+        "name": "Columbia Greenmarket",
+        "address": "Broadway &, W 114th St"
+      },
+      {
+        "name": "Columbia University Libraries",
+        "address": "535 W 114th St"
+      }
+    ]
+  },
+  {
+    "target_id": "quad",
+    "target_name": "Quad",
+    "area": "Columbia",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "prompt_id": "columbia.things_to_do.this_week.conversational",
+    "engine": "google_ai_mode",
+    "query": "I'm looking for things to do on campus at Columbia this week. How do I find out what's going on?",
+    "run": 0,
+    "status": "ok",
+    "fetched_at": "2026-12-12T23:24:18.370Z",
+    "answer_text": "To see what's happening on Columbia University's campus in New York City this week, check the central university listings and specific campus venue schedules :\n\n- Columbia University Events Calendar (UEC): This is the main university-wide listing (powered by Bedework) where departments, schools, and organizations post public and ticketed events. You can find details about it through the Columbia IT Event Calendar Service.\n- University Life Events Council (ULEC): If you're looking for student-focused community programming, mixers, and campus traditions, browse the Columbia University Life Events Council.\n- Wallach Art Gallery: Located in the Lenfest Center for the Arts (615 W 129th St), this free gallery hosts rotating exhibitions and performances. Check current shows and hours on the Columbia Wallach Art Gallery Exhibitions page (typically open Wednesday–Sunday, 12:00 PM – 6:00 PM).\n- Columbia-Affiliated Talks & Performances: Keep an eye out for talks and events tied to Columbia faculty and campus organizations in New York, such as The New AI with Columbia robotics professor Hod Lipson on Tuesday, December 15, 2026.\n\nKeep in mind that mid-December falls around finals and end-of-semester wrapping up, so campus event volume can be lighter than during the regular class weeks, and certain buildings or events may require registration or campus affiliation.\n\nIf you share a bit more about what you're looking for, I can point you toward the best options:\n\n- Your connection to campus (current student, alum, or general visitor)\n- Types of activities you enjoy (lectures, art exhibitions, live performances, social mixers)\n- Specific days you're free this week\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://www.cuit.columbia.edu/event-calendar-service",
+        "title": "Event Calendar Service | Columbia University Information Technology"
+      },
+      {
+        "url": "https://wallach.columbia.edu/exhibitions",
+        "title": "EXHIBITIONS - Wallach Art Gallery - Columbia University"
+      },
+      {
+        "url": "https://universitylife.columbia.edu/events-council",
+        "title": "University Life Events Council"
+      }
+    ],
+    "place_cards": []
+  }
+]

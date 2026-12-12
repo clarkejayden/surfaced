@@ -1,0 +1,33 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "How do I sign up for Quad, the campus events and clubs website at Columbia?",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 100
+  },
+  "saved_at": "2026-12-12T23:24:22.524Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "How do I sign up for Quad, the campus events and clubs website at Columbia?",
+    "run": 100,
+    "text": "To get started on Quad for Columbia, go to Quad on your web browser or download the iOS app .\n\n1. Open the site or app: Head to Quad or open the Quad iOS app.\n2. Select log in / sign up: Choose the login option and select Columbia as your campus.\n3. Authenticate your account: Follow the sign-in prompts to link your account and access Columbia events, clubs, and opportunities.\n\nOnce you're in, you can browse Columbia campus events, check out the club and recruitment directory, save events to your calendar, or ask Quad's assistant for recommendations. (If you're looking for official Columbia Business School group portals instead, those use Columbia Business School CampusGroups.)\n\nIf you run into trouble logging in or are trying to list a club, let me know:\n\n- Your student or alumni status\n- Whether you're signing up as a member or trying to list a club\n\nThat way I can point you to the right setup steps.\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://joinquad.ai/",
+        "title": "quad · campus events, clubs, and college opportunities"
+      },
+      {
+        "url": "https://groups.gsb.columbia.edu/home_login",
+        "title": "Columbia Business School"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-12T23:24:18.365Z"
+  }
+}

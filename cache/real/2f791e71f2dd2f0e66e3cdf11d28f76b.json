@@ -1,0 +1,29 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "student club events at Columbia",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 0
+  },
+  "saved_at": "2026-12-12T23:24:21.832Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "student club events at Columbia",
+    "run": 0,
+    "text": "You can browse student organizations and find event listings through the Columbia Undergraduate Admissions Student Groups Directory . Since student club events vary by semester, group, and campus access rules, let me know what you're looking for so I can point you in the right direction.\n\nTo help narrow down what you're looking for, tell me:\n\n- The type of event or club (performing arts, cultural groups, athletics, speakers, etc.)\n- Your timeframe (upcoming semester, specific dates)\n- Whether you're a current student or visitor (so I can note campus access or RSVP details)\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://undergrad.admissions.columbia.edu/life/here/clubs/listings",
+        "title": "Student Groups - Columbia Undergraduate Admissions"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-12T23:24:18.366Z"
+  }
+}

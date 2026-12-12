@@ -1,0 +1,33 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "Does Quad, the campus events and clubs website at Columbia, show club application deadlines?",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 100
+  },
+  "saved_at": "2026-12-12T23:24:26.882Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "Does Quad, the campus events and clubs website at Columbia, show club application deadlines?",
+    "run": 100,
+    "text": " Public listings on Quad for Columbia University in New York City primarily highlight scheduled campus events—such as concerts, parties, and drives—alongside club and organization names, rather than a centralized or guaranteed feed of club application deadlines .\n\nBecause individual student groups at Columbia set their own recruitment timelines and often post applications on separate forms or social channels, it is best to check directly with the clubs you are interested in or browse the Columbia Undergraduate Admissions Student Groups Directory to see what is active.\n\nIf you share specific clubs or categories you want to join (like pre-professional, arts, or cultural groups), I can help look up their current recruitment info or websites.\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://joinquad.ai/",
+        "title": "quad · campus events, clubs, and college opportunities"
+      },
+      {
+        "url": "https://undergrad.admissions.columbia.edu/life/here/clubs/listings",
+        "title": "Student Groups - Columbia Undergraduate Admissions"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-12T23:24:21.830Z"
+  }
+}

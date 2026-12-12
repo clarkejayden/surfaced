@@ -1,0 +1,33 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "clubs to join at Columbia this week",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 0
+  },
+  "saved_at": "2026-12-12T23:24:23.153Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "clubs to join at Columbia this week",
+    "run": 0,
+    "text": "Most Columbia clubs pause regular meetings this week because Monday, December 14, 2026 is the last day of classes, followed by study days (Dec 15–16) and final exams (Dec 17–23). You can still browse organizations and reach out to leaders now to get on rosters before Spring 2027 kicks off.\n\nBrowse groups on the Columbia Undergraduate Admissions Student Groups page, including:\n\n- Academic & Tech Groups — Options include the Application Development Initiative, Columbia Space Initiative, Mock Trial, Robotics, and Women and Gender Diverse in Computer Science.\n- Hobbies & Recreation — Options include Columbia University Culinary Society, Columbia University Gaming Group, Columbia Minecraft Club, Columbia Poker Club, and Gosh Yarn It.\n- Cultural & Faith Communities — Options include Chabad Student Network, Latinx Professional Education Network (LPEN), Muslim Students Association (MSA), and Yavneh.\n\nCheck official student portals or club social pages for any low-key study breaks or end-of-semester hangouts happening between finals.\n\nIf you tell me your main interests (tech, performing arts, sports, volunteering, career prep, etc.) and whether you're looking for undergraduate or graduate groups, I can narrow down specific clubs to reach out to for next semester.\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://undergrad.admissions.columbia.edu/life/here/clubs/listings",
+        "title": "Student Groups"
+      },
+      {
+        "url": "https://registrar.columbia.edu/content/academic-calendar",
+        "title": "Academic Calendar - Columbia University Registrar"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-12T23:24:18.367Z"
+  }
+}

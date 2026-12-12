@@ -1,0 +1,45 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "I'm trying to keep track of club application deadlines at Columbia, ideally all in one place. Where can I check them?",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 0
+  },
+  "saved_at": "2026-12-12T23:24:24.509Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "I'm trying to keep track of club application deadlines at Columbia, ideally all in one place. Where can I check them?",
+    "run": 0,
+    "text": " There isn’t one single master calendar or portal at Columbia that lists every club’s recruitment or application deadline in one spot . Individual clubs run their own application cycles, interest meetings, and tryouts at different times.\n\nTo track everything as cleanly as possible, use these spots depending on what you’re looking for:\n\n- LionHub: Use Columbia LionHub (or the Columbia LionHub iOS app) to browse recognized undergraduate student organizations, view group profiles, and watch for upcoming events or interest meetings.\n- Columbia College / SEAS Group Recognition: Check the Columbia College and SEAS New Student Group page if you are tracking official recognition cycles for starting a new group rather than joining an existing club.\n- Columbia Business School (CBS) Clubs: Check the CBS New Club Application Process page and CBS Club Governance & Operations page for business school club timelines and rules.\n- Personal Spreadsheet or Calendar: Because individual clubs post deadlines on their own websites, Instagram accounts, newsletters, or Linktrees, keeping your own spreadsheet or Google Calendar with columns for Club Name, Info Session Date, Application Due, and Status is usually the easiest way to keep everything in one place.\n\nIf you're looking for a specific type of club (like consulting, publications, cultural groups, or CBS clubs), share which ones and I can help look up their specific details.\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://lionhub.columbia.edu/",
+        "title": "Login - Columbia University"
+      },
+      {
+        "url": "https://students.business.columbia.edu/osa/sle/student-clubs/new-club-process",
+        "title": "New Club Application Process - CBS Students - Columbia University"
+      },
+      {
+        "url": "https://apps.apple.com/us/app/columbia-lionhub/id6789559102",
+        "title": "Columbia LionHub - App Store"
+      },
+      {
+        "url": "https://www.cc-seas.columbia.edu/student-groups/recognition",
+        "title": "Columbia College and SEAS New Student Group page"
+      },
+      {
+        "url": "https://students.business.columbia.edu/osa/sle/slr/club-governance",
+        "title": "CBS Club Governance & Operations page"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-12T23:24:18.369Z"
+  }
+}

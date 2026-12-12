@@ -1,0 +1,795 @@
+{
+  "source": "live",
+  "generated_at": "2026-12-12T23:24:30.217Z",
+  "mode": "fast",
+  "area": "Columbia",
+  "business": {
+    "id": "quad",
+    "name": "Quad",
+    "website": "https://joinquad.ai"
+  },
+  "visibility": {
+    "headline_text": "Named in 0 of 10 answers (0.0%)",
+    "mention": {
+      "count": 0,
+      "of": 10,
+      "rate": 0
+    },
+    "citation": {
+      "count": 0,
+      "of": 10,
+      "rate": 0
+    },
+    "average_rank": null,
+    "share_of_voice": {
+      "count": 0,
+      "of": 4,
+      "rate": 0
+    },
+    "by_engine": {
+      "google_ai_mode": {
+        "count": 0,
+        "of": 10,
+        "rate": 0
+      }
+    },
+    "prompts": 10,
+    "runs_per_prompt": 1,
+    "engines": [
+      "google_ai_mode"
+    ],
+    "rows": {
+      "total": 10,
+      "scored": 10,
+      "error": 0,
+      "no_answer": 0
+    }
+  },
+  "ladder": [
+    {
+      "business_id": "columbia_greenmarket",
+      "name": "Columbia Greenmarket",
+      "is_target": false,
+      "count": 1,
+      "of": 10,
+      "rate": 0.1
+    },
+    {
+      "business_id": "columbia_university_libraries",
+      "name": "Columbia University Libraries",
+      "is_target": false,
+      "count": 1,
+      "of": 10,
+      "rate": 0.1
+    },
+    {
+      "business_id": "notable_clubs_to_look_for",
+      "name": "Notable Clubs to Look For",
+      "is_target": false,
+      "count": 1,
+      "of": 10,
+      "rate": 0.1
+    },
+    {
+      "business_id": "smart_ways_to_explore_and_join",
+      "name": "Smart Ways to Explore and Join",
+      "is_target": false,
+      "count": 1,
+      "of": 10,
+      "rate": 0.1
+    },
+    {
+      "business_id": "quad",
+      "name": "Quad",
+      "is_target": true,
+      "count": 0,
+      "of": 10,
+      "rate": 0
+    }
+  ],
+  "by_intent": [
+    {
+      "intent": "club_events",
+      "label": "club events",
+      "count": 0,
+      "of": 2,
+      "rate": 0
+    },
+    {
+      "intent": "join_clubs",
+      "label": "join clubs",
+      "count": 0,
+      "of": 2,
+      "rate": 0
+    },
+    {
+      "intent": "app_deadlines",
+      "label": "app deadlines",
+      "count": 0,
+      "of": 2,
+      "rate": 0
+    },
+    {
+      "intent": "events_app",
+      "label": "events app",
+      "count": 0,
+      "of": 2,
+      "rate": 0
+    },
+    {
+      "intent": "things_to_do",
+      "label": "things to do",
+      "count": 0,
+      "of": 2,
+      "rate": 0
+    }
+  ],
+  "prompts": [
+    {
+      "id": "columbia.club_events.none.short",
+      "text": "student club events at Columbia",
+      "intent": "club_events",
+      "split": "holdout",
+      "target": {
+        "count": 0,
+        "of": 1,
+        "rate": 0
+      }
+    },
+    {
+      "id": "columbia.club_events.first_year.conversational",
+      "text": "I'm a student looking for club events to go to at Columbia as a first-year. Where can I find them?",
+      "intent": "club_events",
+      "split": "tuning",
+      "target": {
+        "count": 0,
+        "of": 1,
+        "rate": 0
+      }
+    },
+    {
+      "id": "columbia.join_clubs.this_week.short",
+      "text": "clubs to join at Columbia this week",
+      "intent": "join_clubs",
+      "split": "tuning",
+      "target": {
+        "count": 0,
+        "of": 1,
+        "rate": 0
+      }
+    },
+    {
+      "id": "columbia.join_clubs.pre_professional.conversational",
+      "text": "I want to find student clubs to join at Columbia in consulting or finance. What's the best way to find them?",
+      "intent": "join_clubs",
+      "split": "tuning",
+      "target": {
+        "count": 0,
+        "of": 1,
+        "rate": 0
+      },
+      "winner": {
+        "business_id": "notable_clubs_to_look_for",
+        "name": "Notable Clubs to Look For",
+        "count": 1
+      }
+    },
+    {
+      "id": "columbia.app_deadlines.first_year.short",
+      "text": "club application deadlines at Columbia for first-years",
+      "intent": "app_deadlines",
+      "split": "tuning",
+      "target": {
+        "count": 0,
+        "of": 1,
+        "rate": 0
+      }
+    },
+    {
+      "id": "columbia.app_deadlines.one_place.conversational",
+      "text": "I'm trying to keep track of club application deadlines at Columbia, ideally all in one place. Where can I check them?",
+      "intent": "app_deadlines",
+      "split": "holdout",
+      "target": {
+        "count": 0,
+        "of": 1,
+        "rate": 0
+      }
+    },
+    {
+      "id": "columbia.events_app.pre_professional.short",
+      "text": "app for finding campus events at Columbia in consulting or finance",
+      "intent": "events_app",
+      "split": "holdout",
+      "target": {
+        "count": 0,
+        "of": 1,
+        "rate": 0
+      }
+    },
+    {
+      "id": "columbia.events_app.none.conversational",
+      "text": "I want an app or website that shows student club events at Columbia. Is there one you'd recommend?",
+      "intent": "events_app",
+      "split": "tuning",
+      "target": {
+        "count": 0,
+        "of": 1,
+        "rate": 0
+      }
+    },
+    {
+      "id": "columbia.things_to_do.one_place.short",
+      "text": "things to do on campus at Columbia all in one place",
+      "intent": "things_to_do",
+      "split": "tuning",
+      "target": {
+        "count": 0,
+        "of": 1,
+        "rate": 0
+      },
+      "winner": {
+        "business_id": "columbia_greenmarket",
+        "name": "Columbia Greenmarket",
+        "count": 1
+      }
+    },
+    {
+      "id": "columbia.things_to_do.this_week.conversational",
+      "text": "I'm looking for things to do on campus at Columbia this week. How do I find out what's going on?",
+      "intent": "things_to_do",
+      "split": "holdout",
+      "target": {
+        "count": 0,
+        "of": 1,
+        "rate": 0
+      }
+    }
+  ],
+  "insights": [
+    {
+      "kind": "never_named",
+      "title": "AI never suggests you for club_events",
+      "why": "In 2 answers about club_events, you weren't named once. Same for join_clubs, app_deadlines, events_app, things_to_do.",
+      "action": "See which fixes would change that"
+    },
+    {
+      "kind": "top_rival",
+      "title": "Columbia Greenmarket gets the recommendations you don't",
+      "why": "Columbia Greenmarket appeared in 1 of 10 answers; you appeared in 0.",
+      "evidence": []
+    },
+    {
+      "kind": "cited_lists",
+      "title": "The guides AI trusts don't mention you",
+      "why": "When you were left out, AI leaned on undergrad.admissions.columbia.edu (4 answers), universitylife.columbia.edu (2 answers), columbiaigb.campusgroups.com (2 answers).",
+      "action": "Get listed, or ask the editor to take a look",
+      "evidence": [
+        {
+          "url": "https://undergrad.admissions.columbia.edu/life/here/clubs/listings",
+          "title": "Student Groups - Columbia Undergraduate Admissions"
+        },
+        {
+          "url": "https://universitylife.columbia.edu/events",
+          "title": "Events - Columbia University Life"
+        },
+        {
+          "url": "https://columbiaigb.campusgroups.com/ics_helper?modal=true&embed=1&mode=set&width=850&height=550&TB_iframe=true",
+          "title": "UL - Student Clubs - Columbia University - CampusGroups"
+        }
+      ]
+    },
+    {
+      "kind": "own_site",
+      "title": "AI never cites your website",
+      "why": "None of 10 answers linked to joinquad.ai. What AI knows about you comes from other sites.",
+      "action": "Make your site easy for AI to read"
+    }
+  ],
+  "answers": [
+    {
+      "prompt_id": "columbia.club_events.none.short",
+      "prompt": "student club events at Columbia",
+      "engine": "google_ai_mode",
+      "run": 0,
+      "text": "You can browse student organizations and find event listings through the Columbia Undergraduate Admissions Student Groups Directory . Since student club events vary by semester, group, and campus access rules, let me know what you're looking for so I can point you in the right direction.\n\nTo help narrow down what you're looking for, tell me:\n\n- The type of event or club (performing arts, cultural groups, athletics, speakers, etc.)\n- Your timeframe (upcoming semester, specific dates)\n- Whether you're a current student or visitor (so I can note campus access or RSVP details)\n\nAI can make mistakes, so double-check responses",
+      "named_target": false,
+      "named": [],
+      "citations": [
+        {
+          "url": "https://undergrad.admissions.columbia.edu/life/here/clubs/listings",
+          "title": "Student Groups - Columbia Undergraduate Admissions"
+        }
+      ],
+      "places": []
+    },
+    {
+      "prompt_id": "columbia.club_events.first_year.conversational",
+      "prompt": "I'm a student looking for club events to go to at Columbia as a first-year. Where can I find them?",
+      "engine": "google_ai_mode",
+      "run": 0,
+      "text": "You can find club events and student organizations through Columbia’s campus portals, event calendars, and student directories:\n\n- CampusGroups event feeds: Check Columbia University CampusGroups to browse public events across student organizations, subscribe to group calendars, or sync feeds with Google Calendar, Outlook, or Apple iCal.\n- University Life calendar: Browse Columbia University Life Events for campus-wide events, workshops, and student-focused programs.\n- Student group directory: Search Columbia Undergraduate Admissions Student Groups by category—such as academic, athletics, cultural, identity-based, media, musical, or performing arts—to see active clubs and find out what they do.\n- Activities board: Visit Activities Board at Columbia for information on student group programming, resources, and mailing lists.\n\nIf you share what types of clubs or activities you like (such as cultural groups, performing arts, sports, or academic clubs), I can narrow down specific groups to check out.\n\nAI can make mistakes, so double-check responses",
+      "named_target": false,
+      "named": [],
+      "citations": [
+        {
+          "url": "https://undergrad.admissions.columbia.edu/life/here/clubs/listings",
+          "title": "Student Groups - Columbia Undergraduate Admissions"
+        },
+        {
+          "url": "https://universitylife.columbia.edu/events",
+          "title": "Events - Columbia University Life"
+        },
+        {
+          "url": "https://columbiaigb.campusgroups.com/ics_helper?modal=true&embed=1&mode=set&width=850&height=550&TB_iframe=true",
+          "title": "UL - Student Clubs - Columbia University - CampusGroups"
+        },
+        {
+          "url": "https://abc.studentgroups.columbia.edu/",
+          "title": "Activities Board at Columbia"
+        }
+      ],
+      "places": []
+    },
+    {
+      "prompt_id": "columbia.join_clubs.this_week.short",
+      "prompt": "clubs to join at Columbia this week",
+      "engine": "google_ai_mode",
+      "run": 0,
+      "text": "Most Columbia clubs pause regular meetings this week because Monday, December 14, 2026 is the last day of classes, followed by study days (Dec 15–16) and final exams (Dec 17–23). You can still browse organizations and reach out to leaders now to get on rosters before Spring 2027 kicks off.\n\nBrowse groups on the Columbia Undergraduate Admissions Student Groups page, including:\n\n- Academic & Tech Groups — Options include the Application Development Initiative, Columbia Space Initiative, Mock Trial, Robotics, and Women and Gender Diverse in Computer Science.\n- Hobbies & Recreation — Options include Columbia University Culinary Society, Columbia University Gaming Group, Columbia Minecraft Club, Columbia Poker Club, and Gosh Yarn It.\n- Cultural & Faith Communities — Options include Chabad Student Network, Latinx Professional Education Network (LPEN), Muslim Students Association (MSA), and Yavneh.\n\nCheck official student portals or club social pages for any low-key study breaks or end-of-semester hangouts happening between finals.\n\nIf you tell me your main interests (tech, performing arts, sports, volunteering, career prep, etc.) and whether you're looking for undergraduate or graduate groups, I can narrow down specific clubs to reach out to for next semester.\n\nAI can make mistakes, so double-check responses",
+      "named_target": false,
+      "named": [],
+      "citations": [
+        {
+          "url": "https://undergrad.admissions.columbia.edu/life/here/clubs/listings",
+          "title": "Student Groups"
+        },
+        {
+          "url": "https://registrar.columbia.edu/content/academic-calendar",
+          "title": "Academic Calendar - Columbia University Registrar"
+        }
+      ],
+      "places": []
+    },
+    {
+      "prompt_id": "columbia.join_clubs.pre_professional.conversational",
+      "prompt": "I want to find student clubs to join at Columbia in consulting or finance. What's the best way to find them?",
+      "engine": "google_ai_mode",
+      "run": 0,
+      "text": "The best way to find consulting and finance clubs at Columbia University is to browse the Pre-Professional category in the Columbia Undergraduate Admissions Student Groups directory and attend campus activities fairs at the start of the semester .\n\n#### Notable Clubs to Look For\n\n- Finance & Investing: Columbia Financial Investment Group (CFIG), Columbia Alpha Partners, Columbia Quant Group, Columbia Venture Partners, and Columbia Economics Review.\n- Consulting: Columbia Undergraduate Consulting Club and Columbia Global Research and Consulting Group.\n- Broader Business: Columbia Organization of Rising Entrepreneurs (CORE), Columbia Corporate Law and Business Association, and Womens Business Society.\n\n#### Smart Ways to Explore and Join\n\n- Filter by category: Look under Pre-Professional (and occasionally Academic) in the directory to spot active groups.\n- Hit fall and spring fairs: Many pre-professional clubs host info sessions, coffee chats, and application deadlines right at the beginning of the semester.\n- Check application timelines: Several finance and consulting organizations have competitive recruitment cycles, so watch their social channels and websites early.\n\nIf you share a little more detail, I can help you narrow down your options:\n\n- Consulting, finance, or both\n- Undergraduate or graduate level\n- Competitive recruitment vs. open membership\n\nAI can make mistakes, so double-check responses",
+      "named_target": false,
+      "named": [
+        "Notable Clubs to Look For",
+        "Smart Ways to Explore and Join"
+      ],
+      "citations": [
+        {
+          "url": "https://undergrad.admissions.columbia.edu/life/here/clubs/listings",
+          "title": "Student Groups - Columbia Undergraduate Admissions"
+        }
+      ],
+      "places": []
+    },
+    {
+      "prompt_id": "columbia.app_deadlines.first_year.short",
+      "prompt": "club application deadlines at Columbia for first-years",
+      "engine": "google_ai_mode",
+      "run": 0,
+      "text": "At Columbia University, there is no single university-wide application deadline to join existing student clubs —each organization sets its own recruitment schedule, usually right at the start of the fall and spring semesters. However, if you are looking to start a new club, official recognition windows have fixed deadlines set by your school's student life or governing board office.\n\n### Joining Existing Clubs (Columbia College & SEAS)\n\n- Fall Recruitment: Most undergraduate clubs hold info sessions, auditions, and applications during the first few weeks of September (right after orientation and the activities fair), with deadlines typically falling in mid-to-late September.\n- Spring Recruitment: A smaller set of clubs recruit in late January or early February when spring classes begin.\n- Rolling / Open Clubs: Many cultural, service, and special-interest groups welcome new members year-round without a formal application.\n\n### Starting a New Club (Official Recognition Deadlines)\n\nIf you want to launch a brand-new organization rather than join an existing one, exact dates depend on which Columbia school you attend:\n\n- Columbia College & SEAS (New Group Recognition): Recent recognition cycles have opened in early February and closed in early March, with governing board interviews in April and operations launching the following semester. Check the Columbia College & SEAS Student Group Recognition page for the current cycle's exact dates.\n- Columbia Business School (CBS) First-Year Window: For the 2026–2027 spring window for first-year applicants, the application opens Friday, January 29, 2027, meetings and endorsements are due Friday, February 26, 2027, and applications close Friday, March 26, 2027 (note that first-semester students cannot serve on a founding board). Full details are on the CBS New Club Application Process page.\n\nTo help you find the exact dates or next steps you need, share:\n\n- Whether you want to join an existing club or start a new one\n- Your school/program (Columbia College, SEAS, CBS, or another school)\n- The type of club you are interested in (finance/consulting, publication, performing arts, cultural, etc.)\n\nAI can make mistakes, so double-check responses",
+      "named_target": false,
+      "named": [],
+      "citations": [
+        {
+          "url": "https://students.business.columbia.edu/osa/sle/student-clubs/new-club-process",
+          "title": "New Club Application Process - CBS Students - Columbia University"
+        },
+        {
+          "url": "https://www.cc-seas.columbia.edu/student-groups/recognition",
+          "title": "Create a New Student Group"
+        }
+      ],
+      "places": []
+    },
+    {
+      "prompt_id": "columbia.app_deadlines.one_place.conversational",
+      "prompt": "I'm trying to keep track of club application deadlines at Columbia, ideally all in one place. Where can I check them?",
+      "engine": "google_ai_mode",
+      "run": 0,
+      "text": " There isn’t one single master calendar or portal at Columbia that lists every club’s recruitment or application deadline in one spot . Individual clubs run their own application cycles, interest meetings, and tryouts at different times.\n\nTo track everything as cleanly as possible, use these spots depending on what you’re looking for:\n\n- LionHub: Use Columbia LionHub (or the Columbia LionHub iOS app) to browse recognized undergraduate student organizations, view group profiles, and watch for upcoming events or interest meetings.\n- Columbia College / SEAS Group Recognition: Check the Columbia College and SEAS New Student Group page if you are tracking official recognition cycles for starting a new group rather than joining an existing club.\n- Columbia Business School (CBS) Clubs: Check the CBS New Club Application Process page and CBS Club Governance & Operations page for business school club timelines and rules.\n- Personal Spreadsheet or Calendar: Because individual clubs post deadlines on their own websites, Instagram accounts, newsletters, or Linktrees, keeping your own spreadsheet or Google Calendar with columns for Club Name, Info Session Date, Application Due, and Status is usually the easiest way to keep everything in one place.\n\nIf you're looking for a specific type of club (like consulting, publications, cultural groups, or CBS clubs), share which ones and I can help look up their specific details.\n\nAI can make mistakes, so double-check responses",
+      "named_target": false,
+      "named": [],
+      "citations": [
+        {
+          "url": "https://lionhub.columbia.edu/",
+          "title": "Login - Columbia University"
+        },
+        {
+          "url": "https://students.business.columbia.edu/osa/sle/student-clubs/new-club-process",
+          "title": "New Club Application Process - CBS Students - Columbia University"
+        },
+        {
+          "url": "https://apps.apple.com/us/app/columbia-lionhub/id6789559102",
+          "title": "Columbia LionHub - App Store"
+        },
+        {
+          "url": "https://www.cc-seas.columbia.edu/student-groups/recognition",
+          "title": "Columbia College and SEAS New Student Group page"
+        },
+        {
+          "url": "https://students.business.columbia.edu/osa/sle/slr/club-governance",
+          "title": "CBS Club Governance & Operations page"
+        }
+      ],
+      "places": []
+    },
+    {
+      "prompt_id": "columbia.events_app.pre_professional.short",
+      "prompt": "app for finding campus events at Columbia in consulting or finance",
+      "engine": "google_ai_mode",
+      "run": 0,
+      "text": "To track consulting and finance events at Columbia University (New York, NY), use a combination of the official student organization app, the career services platform, and club feeds :\n\nIf you share a bit more detail, I can help you narrow this down:\n\n- Student status (undergraduate, GS, SEAS, or grad/CBS) to filter eligible events\n- Focus area (investment banking, private equity, quant, management consulting, etc.)\n- Device or platform (iOS, Android, or web browser)\n\nAI can make mistakes, so double-check responses",
+      "named_target": false,
+      "named": [],
+      "citations": [
+        {
+          "url": "https://apps.apple.com/us/app/columbia-lionhub/id6789559102",
+          "title": "Columbia LionHub - App Store"
+        },
+        {
+          "url": "https://www.instagram.com/p/DdEqtZQGyzK/",
+          "title": "Come to the Finance & Consulting Career Fair to connect with 45+ ..."
+        },
+        {
+          "url": "https://www.careereducation.columbia.edu/events",
+          "title": "Events | Columbia Career Education"
+        },
+        {
+          "url": "https://lionhub.columbia.edu/events",
+          "title": "LionHub Events"
+        }
+      ],
+      "places": []
+    },
+    {
+      "prompt_id": "columbia.events_app.none.conversational",
+      "prompt": "I want an app or website that shows student club events at Columbia. Is there one you'd recommend?",
+      "engine": "google_ai_mode",
+      "run": 0,
+      "text": "The best place to browse student club events at Columbia University in New York City is the Columbia University CampusGroups Portal , which serves as the hub for University Life student organizations and event calendars.\n\nIf you share a bit more about what you're looking for, I can point you toward the best fit:\n\n- Specific interests or club types (e.g., cultural, career, arts, tech, recreational)\n- Affiliated school or campus (e.g., Columbia College, SEAS, Barnard, Morningside vs. Manhattanville)\n- Whether you're browsing or running events for a student group\n\nAI can make mistakes, so double-check responses",
+      "named_target": false,
+      "named": [],
+      "citations": [
+        {
+          "url": "https://eventmanagement.columbia.edu/content/our-event-management-system-ems",
+          "title": "Our Event Management System (EMS) - Columbia University"
+        },
+        {
+          "url": "https://columbiaigb.campusgroups.com/ics_helper?modal=true&embed=1&mode=set&width=850&height=550&TB_iframe=true",
+          "title": "UL - Student Clubs - Columbia University - CampusGroups"
+        },
+        {
+          "url": "https://columbiaigb.campusgroups.com/home_login",
+          "title": "CampusGroups"
+        },
+        {
+          "url": "https://eventmanagement.columbia.edu/",
+          "title": "Columbia Event Management System"
+        }
+      ],
+      "places": []
+    },
+    {
+      "prompt_id": "columbia.things_to_do.one_place.short",
+      "prompt": "things to do on campus at Columbia all in one place",
+      "engine": "google_ai_mode",
+      "run": 0,
+      "text": "Here is a roundup of things to see, explore, and do on Columbia University's campus in New York City:\n\n#### Arts & Culture\n\n- The Miriam and Ira D. Wallach Art Gallery: Check out rotating visual art exhibitions and student-curated shows.\n- Miller Theatre: Catch concerts, new music performances, and talks on the Morningside Heights campus.\n- The Lenfest Center for the Arts: Head up to the Manhattanville campus for contemporary art exhibits, film screenings, and performances.\n- Public Outdoor Sculpture: Spot campus landmarks like Greg Wyatt's bronze Scholars' Lion sculpture.\n\n#### Campus Highlights & Outdoors\n\nBrowse fresh local produce and market goods on Thursdays and Sundays.\n\nTake in the historic architecture and academic atmosphere of one of North America's major university library systems.\n\nColumbia Athletics\n\nCheer on varsity teams or check out recreational offerings, including the Baker Athletics Complex.\n\n#### Tours & Visitor Info\n\n- Campus Tours: See what's currently running—such as guided tours, historical tours, or self-guided options—via the Columbia University Visitors Center Tours Page. (Note: Campus access rules and tour availability can shift day to day, so check ahead before you go.)\n- More Highlights: Browse additional spots and visitor details on the Columbia University Visitors Center Highlights Page.\n\nIf you share when you plan to visit and what you're most into (art, history, food, sports, or a quick stroll), I can help narrow down specific stops and check current access details.\n\nAI can make mistakes, so double-check responses",
+      "named_target": false,
+      "named": [
+        "Columbia Greenmarket",
+        "Columbia University Libraries"
+      ],
+      "citations": [
+        {
+          "url": "https://visit.columbia.edu/content/tours",
+          "title": "Tours | Visitors Center"
+        },
+        {
+          "url": "https://visit.columbia.edu/content/explore-highlights",
+          "title": "Explore the Highlights - Visitors Center - Columbia University"
+        },
+        {
+          "url": "https://www.google.com/maps/dir//Broadway+%26,+W+114th+St,+New+York,+NY+10025/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c2f63c02e27031:0xd595a8da5804035?entry=s",
+          "title": "Directions"
+        },
+        {
+          "url": "https://grownyc.org/locations/columbia-greenmarket/",
+          "title": "Website"
+        },
+        {
+          "url": "https://www.google.com/maps/dir//535+W+114th+St,+New+York,+NY+10027/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c2f62414955551:0x194cdba12aed31d3?entry=s",
+          "title": "Directions"
+        },
+        {
+          "url": "https://library.columbia.edu/",
+          "title": "Website"
+        }
+      ],
+      "places": [
+        "Columbia Greenmarket",
+        "Columbia University Libraries"
+      ]
+    },
+    {
+      "prompt_id": "columbia.things_to_do.this_week.conversational",
+      "prompt": "I'm looking for things to do on campus at Columbia this week. How do I find out what's going on?",
+      "engine": "google_ai_mode",
+      "run": 0,
+      "text": "To see what's happening on Columbia University's campus in New York City this week, check the central university listings and specific campus venue schedules :\n\n- Columbia University Events Calendar (UEC): This is the main university-wide listing (powered by Bedework) where departments, schools, and organizations post public and ticketed events. You can find details about it through the Columbia IT Event Calendar Service.\n- University Life Events Council (ULEC): If you're looking for student-focused community programming, mixers, and campus traditions, browse the Columbia University Life Events Council.\n- Wallach Art Gallery: Located in the Lenfest Center for the Arts (615 W 129th St), this free gallery hosts rotating exhibitions and performances. Check current shows and hours on the Columbia Wallach Art Gallery Exhibitions page (typically open Wednesday–Sunday, 12:00 PM – 6:00 PM).\n- Columbia-Affiliated Talks & Performances: Keep an eye out for talks and events tied to Columbia faculty and campus organizations in New York, such as The New AI with Columbia robotics professor Hod Lipson on Tuesday, December 15, 2026.\n\nKeep in mind that mid-December falls around finals and end-of-semester wrapping up, so campus event volume can be lighter than during the regular class weeks, and certain buildings or events may require registration or campus affiliation.\n\nIf you share a bit more about what you're looking for, I can point you toward the best options:\n\n- Your connection to campus (current student, alum, or general visitor)\n- Types of activities you enjoy (lectures, art exhibitions, live performances, social mixers)\n- Specific days you're free this week\n\nAI can make mistakes, so double-check responses",
+      "named_target": false,
+      "named": [],
+      "citations": [
+        {
+          "url": "https://www.cuit.columbia.edu/event-calendar-service",
+          "title": "Event Calendar Service | Columbia University Information Technology"
+        },
+        {
+          "url": "https://wallach.columbia.edu/exhibitions",
+          "title": "EXHIBITIONS - Wallach Art Gallery - Columbia University"
+        },
+        {
+          "url": "https://universitylife.columbia.edu/events-council",
+          "title": "University Life Events Council"
+        }
+      ],
+      "places": []
+    }
+  ],
+  "facts": [
+    {
+      "key": "website",
+      "label": "Website",
+      "value": "joinquad.ai",
+      "sources": [
+        {
+          "source": "Your website",
+          "value": "joinquad.ai",
+          "url": "https://joinquad.ai/"
+        }
+      ],
+      "disagree": false
+    },
+    {
+      "key": "official",
+      "label": "Official university service",
+      "value": "No",
+      "sources": [
+        {
+          "source": "Your website",
+          "value": "No",
+          "url": "https://joinquad.ai/"
+        },
+        {
+          "source": "joinquad.ai",
+          "value": "No",
+          "url": "https://joinquad.ai/terms-of-service"
+        },
+        {
+          "source": "columbiaspectator.com",
+          "value": "No",
+          "url": "https://www.columbiaspectator.com/arts-and-culture/2026/08/20/the-network-behind-campus-life-an-upcoming-app-centralizes-opportunities-for-student-engagement/"
+        }
+      ],
+      "disagree": false
+    },
+    {
+      "key": "free",
+      "label": "Free to use",
+      "value": "Yes",
+      "sources": [],
+      "disagree": false
+    },
+    {
+      "key": "signup",
+      "label": "Sign up with",
+      "value": "university_email, google",
+      "sources": [
+        {
+          "source": "Your website",
+          "value": "university_email, google",
+          "url": "https://joinquad.ai/"
+        }
+      ],
+      "disagree": false
+    },
+    {
+      "key": "lists_deadlines",
+      "label": "Shows application deadlines",
+      "value": "Yes",
+      "sources": [],
+      "disagree": false
+    },
+    {
+      "key": "lists_events",
+      "label": "Lists events",
+      "value": "Yes",
+      "sources": [
+        {
+          "source": "Your website",
+          "value": "Yes",
+          "url": "https://joinquad.ai/"
+        }
+      ],
+      "disagree": false
+    },
+    {
+      "key": "mobile_app",
+      "label": "Mobile app",
+      "value": "No",
+      "sources": [
+        {
+          "source": "Your website",
+          "value": "No",
+          "url": "https://joinquad.ai/"
+        }
+      ],
+      "disagree": false
+    },
+    {
+      "key": "contact_email",
+      "label": "Contact",
+      "value": "support@join-quad.com",
+      "sources": [
+        {
+          "source": "Your website",
+          "value": "support@join-quad.com",
+          "url": "https://joinquad.ai/"
+        },
+        {
+          "source": "joinquad.ai",
+          "value": "admin@join-quad.com",
+          "url": "https://joinquad.ai/terms-of-service"
+        }
+      ],
+      "disagree": true
+    }
+  ],
+  "accuracy": {
+    "headline_text": "3 of 8 facts correct",
+    "correct": 3,
+    "measured": 8,
+    "items": [
+      {
+        "question_id": "signup",
+        "label": "missing_or_hedged",
+        "label_text": "Not sure",
+        "said": null,
+        "truth": "university_email, google"
+      },
+      {
+        "question_id": "free",
+        "label": "wrong",
+        "label_text": "Wrong",
+        "said": "no",
+        "truth": "yes"
+      },
+      {
+        "question_id": "mobile_app",
+        "label": "wrong",
+        "label_text": "Wrong",
+        "said": "yes",
+        "truth": "no"
+      },
+      {
+        "question_id": "deadlines",
+        "label": "missing_or_hedged",
+        "label_text": "Not sure",
+        "said": null,
+        "truth": "yes"
+      },
+      {
+        "question_id": "contact",
+        "label": "wrong",
+        "label_text": "Wrong",
+        "said": "admin@join-quad.com",
+        "truth": "support@join-quad.com"
+      },
+      {
+        "question_id": "website",
+        "label": "correct",
+        "label_text": "Correct",
+        "said": "joinquad.ai",
+        "truth": "joinquad.ai"
+      },
+      {
+        "question_id": "official",
+        "label": "correct",
+        "label_text": "Correct",
+        "said": "no",
+        "truth": "no"
+      },
+      {
+        "question_id": "events",
+        "label": "correct",
+        "label_text": "Correct",
+        "said": "yes",
+        "truth": "yes"
+      }
+    ]
+  },
+  "fact_draft": {
+    "type": "restaurant_bar",
+    "business_id": "quad",
+    "name": "Quad",
+    "aliases": [],
+    "area_name": "Columbia",
+    "website": "https://joinquad.ai",
+    "fields": {
+      "address": {
+        "field": "address",
+        "value": {
+          "number": "18",
+          "street": "W Houston St"
+        },
+        "readings": [
+          {
+            "source": "own_site",
+            "url": "https://joinquad.ai",
+            "value": {
+              "number": "18",
+              "street": "W Houston St"
+            }
+          }
+        ],
+        "disagreement": false
+      },
+      "phone": {
+        "field": "phone",
+        "readings": [],
+        "disagreement": false
+      },
+      "hours": {
+        "field": "hours",
+        "readings": [],
+        "disagreement": false
+      },
+      "price": {
+        "field": "price",
+        "readings": [],
+        "disagreement": false
+      },
+      "reservations": {
+        "field": "reservations",
+        "value": {
+          "accepts": true,
+          "channels": [
+            "website"
+          ]
+        },
+        "readings": [
+          {
+            "source": "own_site",
+            "url": "https://joinquad.ai",
+            "value": {
+              "accepts": true,
+              "channels": [
+                "website"
+              ]
+            }
+          }
+        ],
+        "disagreement": false
+      },
+      "menu": {
+        "field": "menu",
+        "readings": [],
+        "disagreement": false
+      },
+      "accessibility": {
+        "field": "accessibility",
+        "readings": [],
+        "disagreement": false
+      }
+    }
+  }
+}

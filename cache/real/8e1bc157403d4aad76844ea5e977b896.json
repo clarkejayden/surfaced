@@ -1,0 +1,37 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "Is Quad, the campus events and clubs website at Columbia, an official Columbia University service?",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 100
+  },
+  "saved_at": "2026-12-12T23:24:22.695Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "Is Quad, the campus events and clubs website at Columbia, an official Columbia University service?",
+    "run": 100,
+    "text": "No, Quad (joinquad.ai) is not an official Columbia University service.\n\n- Independent platform: Quad is a third-party platform founded by Columbia students rather than operated by the university.\n- How it gathers info: Event listings on Quad come from clubs' own public posts and are refreshed hourly, so it is best to double-check details directly with the hosting club before attending.\n- Broader footprint: The site lists clubs, events, and campus opportunities across multiple colleges rather than functioning as a single-school university portal.\n\nAre you looking for official Columbia student organization directories or university-run event calendars, or do you need help verifying a specific club or event? Sharing what you're trying to find will help me point you to the right place.\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://www.facebook.com/columbiaspectator/posts/quad-is-a-platform-founded-by-columbia-students-that-helps-students-discover-clu/1657562279704725/",
+        "title": "Quad is a platform founded by Columbia students that helps ..."
+      },
+      {
+        "url": "https://joinquad.ai/",
+        "title": "quad · campus events, clubs, and college opportunities"
+      },
+      {
+        "url": "https://joinquad.ai/columbia/events-this-week",
+        "title": "Columbia events this week (Dec 12–18) - join"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-12T23:24:18.364Z"
+  }
+}
