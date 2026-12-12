@@ -82,6 +82,24 @@ export function extractCloseTime(text: string): number | null {
 
 export type OpenOrClosed = { closed: true } | { closed: false; open: number | null; close: number | null };
 
+const MERIDIEM = /([ap])\.?m?\.?\s*$/i;
+
+/**
+ * Both ends of a time range in minutes. "3:00–5:00 PM" names AM/PM once: the first
+ * end takes the second's, unless that would put it after the second end
+ * ("11:00–2:00 PM" stays 11 AM).
+ */
+export function rangeMinutes(first: string, second: string): [number | null, number | null] {
+  const b = parseTimeToken(second);
+  let a = parseTimeToken(first);
+  const mer = MERIDIEM.exec(second.trim());
+  if (a !== null && b !== null && mer && !MERIDIEM.test(first.trim()) && /\d/.test(first)) {
+    const inherited = parseTimeToken(`${first.trim()} ${mer[1]}m`);
+    if (inherited !== null && inherited <= b) a = inherited;
+  }
+  return [a, b];
+}
+
 const DAY_WORDS = ["monday", "tuesday", "wednesday", "thursday", "friday", "saturday", "sunday"];
 
 /**
@@ -99,8 +117,7 @@ function daySpan(text: string, dayWord: string): { open: number | null; close: n
   const ranges: Array<[number, number]> = [];
   for (const p of scope) {
     for (const m of p.matchAll(new RegExp(RANGE.source, "gi"))) {
-      const a = parseTimeToken(m[1]!);
-      const b = parseTimeToken(m[2]!);
+      const [a, b] = rangeMinutes(m[1]!, m[2]!);
       if (a !== null && b !== null) ranges.push([a, b <= a ? b + 1440 : b]);
     }
   }
@@ -174,7 +191,11 @@ const CHANNELS: Array<[ReservationChannel, RegExp]> = [
 export function extractReservations(text: string): { accepts: boolean | null; channels: ReservationChannel[] } {
   const t = text.toLowerCase();
   let accepts = extractBoolean(text, /reserv|book/i);
-  if (/\b(?:walk-ins? only|no reservations|doesn't take reservations|does not take reservations|first[- ]come)\b/.test(t)) {
+  // Strong negatives always win. Weak ones ("bar seats are first-come", "no
+  // reservations needed for the bar") only count when the answer did not already say yes.
+  if (/\b(?:walk-ins? only|doesn't take reservations|does not take reservations|don't take reservations|do not take reservations)\b/.test(t)) {
+    accepts = false;
+  } else if (accepts !== true && /\b(?:no reservations|first[- ]come)\b/.test(t)) {
     accepts = false;
   }
   const channels = CHANNELS.filter(([, re]) => re.test(text)).map(([c]) => c);
