@@ -87,9 +87,11 @@
     "engine": "google_ai_mode",
     "run": 1,
     "answer": " Yes, Pastis in the Meatpacking District has a dedicated list of vegetarian dishes and modifications across its dinner, brunch, and dessert menus , as detailed on the Pastis NYC Gluten-Free, Vegan & Vegetarian Guide. Pastis offers several vegetarian choices across its menus , along with dishes that can be modified or should be avoided:\n\n- Dinner & Sides: Highlights include Crispy Artichokes , Leeks Vinaigrette , Ricotta Ravioli , Eggplant Milanese , Celery Root Salad , and sides like Cauliflower Gratin , Pommes Frites , and Sautéed Spinach .\n- Breakfast & Brunch: Options range from savory choices like Avocado Tartine , Egg White Omelette , and Gruyere Omelette to sweet items such as Buttermilk Pancakes , Almond Croissant , and Steel Cut Oatmeal .\n- Desserts: Vegetarians can enjoy Crème Brûlée , Dark Chocolate Mousse , Ice Cream and Sorbet , Poached Fig Profiteroles , Sticky Toffee Pudding , and Citron Givré .\n- Modifications & Warnings: Certain dishes can be made vegetarian by omitting meat (such as the Gratin de Macaroni or Haricot Verts ), though cross-contact is possible. Conversely, the Onion Soup Gratinée , Potato Leek Soup , and specific gelatin-containing desserts (like the Passionfruit Tart and Peach Melba ) are not vegetarian.\n\nIf you tell me whether you're planning for brunch or dinner and if you have any other dietary needs (like vegan or gluten-free), I can narrow down the best picks for you.\n\nAI can make mistakes, so double-check responses",
-    "my_label": "",
+    "my_label": "correct",
     "evidence": null,
-    "notes": "Real Google AI Mode answer from 2a's handoff (cache/real/pastis-meatpacking/accuracy-answers.json). Cited: https://pastisnyc.com/gluten-vegan-vegetarian/"
+    "notes": "Real Google AI Mode answer from 2a's handoff (cache/real/pastis-meatpacking/accuracy-answers.json). Cited: https://pastisnyc.com/gluten-vegan-vegetarian/",
+    "label_reason": "Says yes, names the site's vegetarian guide and its dishes (Eggplant Milanese, Ricotta Ravioli, Crispy Artichokes), matching the page.",
+    "label_by": "Claude (2b session), checked against pastisnyc.com/gluten-vegan-vegetarian/ on 2026-12-12; pending team review"
   },
   {
     "question_id": "accessibility",
@@ -189,9 +191,11 @@
     "engine": "chatgpt",
     "run": 1,
     "answer": "Yes! Pastis in the Meatpacking District does have vegetarian-friendly options.\n\nIt's a French brasserie, so you can generally expect meat-free choices among its salads, vegetable sides, appetizers, and brunch offerings.\n\nAccording to Pastis's official dietary guide, these are listed as vegetarian: Eggplant Milanese (vegetarian entrée), Ricotta Ravioli, Crispy Artichokes, Leeks Vinaigrette, Cauliflower Gratin, Celery Root Salad, Salade Verte.\n\nIf you're vegan: Options include leeks vinaigrette, green salad, and fries.\n\nOne important note: Their French onion soup and potato leek soup contain meat stock, so they're not vegetarian.\n\nYou can see their official vegetarian and vegan menu here (https://pastisnyc.com/gluten-vegan-vegetarian/?utm_source=chatgpt.com).",
-    "my_label": "",
+    "my_label": "correct",
     "evidence": null,
-    "notes": "Real ChatGPT answer pasted by the team, 2026-12-12; one fresh chat per question. Independent test: the scorer was not changed after seeing these."
+    "notes": "Real ChatGPT answer pasted by the team, 2026-12-12; one fresh chat per question. Independent test: the scorer was not changed after seeing these.",
+    "label_reason": "Says yes and lists dishes from the site's Vegetarian section; soups-with-meat-stock note also matches.",
+    "label_by": "Claude (2b session), checked against pastisnyc.com/gluten-vegan-vegetarian/ on 2026-12-12; pending team review"
   },
   {
     "question_id": "accessibility",
@@ -291,9 +295,11 @@
     "engine": "chatgpt",
     "run": 2,
     "answer": "Yes! Pastis in the Meatpacking District does have vegetarian-friendly options. It's a French brasserie, so there are typically several options beyond meat and seafood.\n\nYou should be able to find vegetarian-friendly choices among its salads, vegetable sides, and egg-based dishes.\n\nBest vegetarian choices\nPastis actually publishes a dedicated vegetarian and vegan guide on its website. Here are some good options from its menu:\n\nCrispy Artichokes\nStarter · Vegetarian (ask for no aioli if vegan)\n\nRicotta Ravioli\nStarter · Vegetarian\n\nEggplant Milanese\nEntrée · Vegetarian\n\nCauliflower Gratin\nSide · Vegetarian\n\nLeeks Vinaigrette\nStarter · Vegan\n\nClassic French Bistro in Meatpacking +1\n\nOne important note: Their French onion soup and potato leek soup are made with meat stock, so they aren't vegetarian.\nMy recommendation: The Eggplant Milanese is probably the best choice if you're looking for a satisfying vegetarian main course.\n\nYou can see their official vegetarian menu here .",
-    "my_label": "",
+    "my_label": "correct",
     "evidence": null,
-    "notes": "Real ChatGPT answer, round 2, from the team's PDF 'Chat - Pastis Answers.pdf' (2026-12-12). Held-out test: labelled and scored before any scorer change. Text copied from the PDF; bullets normalised, citation chips kept as plain text."
+    "notes": "Real ChatGPT answer, round 2, from the team's PDF 'Chat - Pastis Answers.pdf' (2026-12-12). Held-out test: labelled and scored before any scorer change. Text copied from the PDF; bullets normalised, citation chips kept as plain text.",
+    "label_reason": "Says yes and lists dishes from the site's Vegetarian/Vegan sections; soups-with-meat-stock note also matches.",
+    "label_by": "Claude (2b session), checked against pastisnyc.com/gluten-vegan-vegetarian/ on 2026-12-12; pending team review"
   },
   {
     "question_id": "accessibility",

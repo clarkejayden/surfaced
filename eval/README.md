@@ -12,7 +12,7 @@ Files in `businesses/pastis/`:
 
 | File | What it is |
 |---|---|
-| `business.json` | Facts read from pastisnyc.com, the Michelin Guide and OpenTable, with source URLs. `unverified` lists facts nobody has checked (wheelchair access, vegetarian options): they are not scored |
+| `business.json` | Facts read from pastisnyc.com, the Michelin Guide and OpenTable, with source URLs. `unverified` lists facts nobody has confirmed (wheelchair access: the site's accessibility page has no access details): they are not scored. Vegetarian options were confirmed on 2026-12-12 against the site's vegetarian guide |
 | `pages/own_site.md` | The website text the rewrites start from: the real pastisnyc.com homepage, copied from the browser by the team on 2026-12-12 (it lists hours, address and phone but no menu prices). Add `google_business_profile.md` or `yelp.md` the same way |
 | `planted.json` | Sentences planted in a fake rewrite to test the fact-check: invented ones it should remove, true ones it should keep |
 | `answers.json` | Where you paste real engine answers and your own labels |
