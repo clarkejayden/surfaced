@@ -1,0 +1,564 @@
+[
+  {
+    "prompt": "cheap eats near the Meatpacking District NYC",
+    "run": 1,
+    "model": "gemini-3.8-flash",
+    "setup": "maps+location",
+    "real": [
+      "LOS TACOS No.1",
+      "Los Mariscos",
+      "Smacking Burger",
+      "La Bonbonniere",
+      "Bonsignour",
+      "Takumi Taco",
+      "Desi flavors Deli",
+      "Yummy Stick",
+      "The Little Taco House",
+      "BURGERHEAD West Village",
+      "7th Street Burger Chelsea",
+      "Chelsea Papaya"
+    ],
+    "named": [
+      "Smacking Burger",
+      "Yummy Stick"
+    ],
+    "queries": [
+      "cheap eats near Meatpacking District NYC",
+      "pizza near Meatpacking District NYC",
+      "Chelsea Market food hall cheap eats"
+    ],
+    "sources": [
+      {
+        "type": "maps",
+        "title": "LOS TACOS No.1 - Google Maps",
+        "uri": "https://maps.google.com/maps?cid=18303949408079626176"
+      },
+      {
+        "type": "maps",
+        "title": "SIMÒ PIZZA - MEATPACKING - Google Maps",
+        "uri": "https://maps.google.com/maps?cid=113925808255438867"
+      },
+      {
+        "type": "maps",
+        "title": "Review of SIMÒ PIZZA - MEATPACKING - Google Maps",
+        "uri": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChdDSUhNMG9nS0VJQ0FnSURYeThfMGh3RRAB!2m1!1s0x89c25905b0f252f9:0x194beeb43d09013"
+      },
+      {
+        "type": "maps",
+        "title": "Review of SIMÒ PIZZA - MEATPACKING - Google Maps",
+        "uri": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChdDSUhNMG9nS0VJQ0FnSUNobTdfb3NnRRAB!2m1!1s0x89c25905b0f252f9:0x194beeb43d09013"
+      },
+      {
+        "type": "maps",
+        "title": "Smacking Burger - Google Maps",
+        "uri": "https://maps.google.com/maps?cid=1812730794381057498"
+      },
+      {
+        "type": "maps",
+        "title": "Chelsea Market - Google Maps",
+        "uri": "https://maps.google.com/maps?cid=9106689863996784802"
+      },
+      {
+        "type": "maps",
+        "title": "Chote Miya - Google Maps",
+        "uri": "https://maps.google.com/maps?cid=8947219069739738512"
+      },
+      {
+        "type": "maps",
+        "title": "Review of Chote Miya - Google Maps",
+        "uri": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChdDSUhNMG9nS0VJQ0FnSURCdHFDd3VnRRAB!2m1!1s0x89c2593139bf37b5:0x7c2ae856eb702590"
+      },
+      {
+        "type": "maps",
+        "title": "Eat Offbeat Shawarma & Co - Google Maps",
+        "uri": "https://maps.google.com/maps?cid=4344974904450175919"
+      },
+      {
+        "type": "maps",
+        "title": "Review of Eat Offbeat Shawarma & Co - Google Maps",
+        "uri": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChdDSUhNMG9nS0VJQ0FnSURoN2Zmc21nRRAB!2m1!1s0x89c2595c797e9f33:0x3c4c73a7a9bd53af"
+      },
+      {
+        "type": "maps",
+        "title": "Review of Eat Offbeat Shawarma & Co - Google Maps",
+        "uri": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChZDSUhNMG9nS0VJQ0FnSURQZ1pqbk1BEAE!2m1!1s0x89c2595c797e9f33:0x3c4c73a7a9bd53af"
+      },
+      {
+        "type": "maps",
+        "title": "Kimbap Lab - Google Maps",
+        "uri": "https://maps.google.com/maps?cid=6419981350412979769"
+      },
+      {
+        "type": "maps",
+        "title": "Yummy Stick - Google Maps",
+        "uri": "https://maps.google.com/maps?cid=868958707643186543"
+      },
+      {
+        "type": "maps",
+        "title": "Review of Yummy Stick - Google Maps",
+        "uri": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT21wRVpHdEZRbmhzUTFKSlMzbExPRlphVFdsek9HYxAB!2m1!1s0x89c259bea0104027:0xc0f2957358dfd6f"
+      },
+      {
+        "type": "maps",
+        "title": "Review of Yummy Stick - Google Maps",
+        "uri": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChZDSUhNMG9nS0VJQ0FnSURoanFlSkJBEAE!2m1!1s0x89c259bea0104027:0xc0f2957358dfd6f"
+      },
+      {
+        "type": "maps",
+        "title": "Bleecker Street Pizza - Google Maps",
+        "uri": "https://maps.google.com/maps?cid=12494014030491732207"
+      },
+      {
+        "type": "maps",
+        "title": "Joe's Pizza - Google Maps",
+        "uri": "https://maps.google.com/maps?cid=4877966330195296067"
+      }
+    ],
+    "text": "While the Meatpacking District is known for high-end dining and nightlife, there are several great budget-friendly spots right in the neighborhood and just steps away into Chelsea and the West Village:\n\n### 1. **LOS TACOS No. 1** (Inside Chelsea Market)\n* **Location:** 75 9th Ave (between 15th & 16th St)\n* **Vibe:** Bustling, standing-room taqueria\n* **What to get:** Adobada (marinated pork) or carne asada tacos on freshly pressed corn or flour tortillas, plus chips and guacamole. It’s widely regarded as having some of the best street tacos in Manhattan, and you can fill up for around $10–$15.\n\n### 2. **SIMÒ PIZZA**\n* **Location:** 90-92 Gansevoort St (right across from the Whitney Museum)\n* **Vibe:** Casual counter-service pizzeria with outdoor patio seating\n* **What to get:** Fast-fired Neapolitan personal pizzas (Margherita, Marinara, Prosciutto). Finding a quality fresh-baked personal pizza right in the center of the Meatpacking District for roughly $10–$15 is rare for this block.\n\n### 3. **Smacking Burger**\n* **Location:** 51-63 8th Ave (at 13th/14th St)\n* **Vibe:** Low-key smash burger counter\n* **What to get:** Signature double smash burgers, loaded fries, and chicken sandwiches. It’s a great grab-and-go or late-night burger spot bordering the West Village.\n\n### 4. **Chelsea Market Food Stalls**\n* **Location:** 75 9th Ave\n* Beyond Los Tacos No. 1, the market has several other quick, affordable lunch counters:\n  * **Chote Miya:** Indian street food serving flavorful kathi rolls, samosas, and chicken bowls.\n  * **Eat Offbeat Shawarma & Co:** Generous chicken shawarma wraps and falafel plates.\n  * **Kimbap Lab:** Fresh Korean kimbap rolls and rice bowls.\n\n### 5. **Yummy Stick**\n* **Location:** 267 W 17th St (a short walk north into Chelsea)\n* **Vibe:** Tiny mom-and-pop hole-in-the-wall\n* **What to get:** Sushi burritos, hand rolls, dumplings, and warm udon soups. Known for big portions, friendly service, and everyday low prices.\n\n### 6. **Classic NYC Pizza Slices (Short Walk to West Village)**\nIf you are willing to walk 5–7 minutes south into the West Village border:\n* **Bleecker Street Pizza** (69 7th Ave S): Famous for their crispy \"Nonna Maria\" grandma slice and classic cheese/pepperoni slices.\n* **Joe's Pizza** (7 Carmine St): The quintessential New York slice shop, open late and consistently reliable."
+  },
+  {
+    "prompt": "cheap eats near the Meatpacking District NYC",
+    "run": 2,
+    "model": "gemini-3.8-flash",
+    "setup": "maps+location",
+    "real": [
+      "LOS TACOS No.1",
+      "Los Mariscos",
+      "Smacking Burger",
+      "La Bonbonniere",
+      "Bonsignour",
+      "Takumi Taco",
+      "Desi flavors Deli",
+      "Yummy Stick",
+      "The Little Taco House",
+      "BURGERHEAD West Village",
+      "7th Street Burger Chelsea",
+      "Chelsea Papaya"
+    ],
+    "named": [
+      "LOS TACOS No.1",
+      "Smacking Burger",
+      "Yummy Stick"
+    ],
+    "queries": [
+      "cheap eats near Meatpacking District NYC",
+      "pizza slice near Meatpacking District NYC"
+    ],
+    "sources": [
+      {
+        "type": "maps",
+        "title": "LOS TACOS No.1 - Google Maps",
+        "uri": "https://maps.google.com/maps?cid=18303949408079626176"
+      },
+      {
+        "type": "maps",
+        "title": "Review of LOS TACOS No.1 - Google Maps",
+        "uri": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChZDSUhNMG9nS0VJQ0FnSUNSNzdhVlhREAE!2m1!1s0x89c25b5ac3fc353f:0xfe04b102174ebfc0"
+      },
+      {
+        "type": "maps",
+        "title": "Smacking Burger - Google Maps",
+        "uri": "https://maps.google.com/maps?cid=1812730794381057498"
+      },
+      {
+        "type": "maps",
+        "title": "Review of Smacking Burger - Google Maps",
+        "uri": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT21jeVIzaDFUVE10UTBORVFpMWxaWFZRU1RSS1ZFRRAB!2m1!1s0x89c25964d0675fbd:0x19281d0da07e9dda"
+      },
+      {
+        "type": "maps",
+        "title": "Review of Smacking Burger - Google Maps",
+        "uri": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChZDSUhNMG9nS0VJQ0FnSURyNk0zdlh3EAE!2m1!1s0x89c25964d0675fbd:0x19281d0da07e9dda"
+      },
+      {
+        "type": "maps",
+        "title": "Gotham Pizza - Google Maps",
+        "uri": "https://maps.google.com/maps?cid=8786817922847057180"
+      },
+      {
+        "type": "maps",
+        "title": "Review of Gotham Pizza - Google Maps",
+        "uri": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChdDSUhNMG9nS0VJQ0FnSUNUdXV2YS1BRRAB!2m1!1s0x89c259b925075821:0x79f10c58a555a51c"
+      },
+      {
+        "type": "maps",
+        "title": "Bleecker Street Pizza - Google Maps",
+        "uri": "https://maps.google.com/maps?cid=12494014030491732207"
+      },
+      {
+        "type": "maps",
+        "title": "Eat Offbeat Shawarma & Co - Google Maps",
+        "uri": "https://maps.google.com/maps?cid=4344974904450175919"
+      },
+      {
+        "type": "maps",
+        "title": "Yummy Stick - Google Maps",
+        "uri": "https://maps.google.com/maps?cid=868958707643186543"
+      },
+      {
+        "type": "maps",
+        "title": "Review of Yummy Stick - Google Maps",
+        "uri": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT21wRVpHdEZRbmhzUTFKSlMzbExPRlphVFdsek9HYxAB!2m1!1s0x89c259bea0104027:0xc0f2957358dfd6f"
+      }
+    ],
+    "text": "While the Meatpacking District is known for high-end dining and nightlife, you can find great, budget-friendly eats ($10–$15 or under) right on its borders in Chelsea and the West Village:\n\n---\n\n### **Tacos & Mexican**\n* **LOS TACOS No.1** *(Inside Chelsea Market – 75 9th Ave)*  \n  * **Price Range:** $10–$20  \n  * **The Vibe:** Stand-up counter service serving some of the best street-style tacos in NYC.  \n  * **Highlights:** Marinated pork (*adobada*), steak (*carne asada*), and grilled cactus (*nopal*) served on fresh corn or flour tortillas with house-made salsas.\n\n---\n\n### **Burgers**\n* **Smacking Burger** *(51–63 8th Ave, near W 13th St)*  \n  * **Price Range:** $10–$15  \n  * **The Vibe:** A no-frills counter spot tucked into a gas station serving smash burgers and seasoned fries.  \n  * **Highlights:** Double smash burgers, loaded fries, and classic smash patties that are filling and wallet-friendly.\n\n---\n\n### **Classic NY Pizza Slices**\n* **Gotham Pizza** *(144 9th Ave, near W 19th St)*  \n  * **Price Range:** Under $10  \n  * **The Vibe:** A classic neighborhood corner slice shop a short walk up 9th Avenue.  \n  * **Highlights:** Thin, crispy New York slices, Grandma slices, and lunchtime slice-and-soda specials.\n* **Bleecker Street Pizza** *(69 7th Ave S, at Bleecker St)*  \n  * **Price Range:** Under $10  \n  * **The Vibe:** A bustling West Village institution known for quick service and award-winning slices.  \n  * **Highlights:** Their signature *Nonna Maria* slice (fresh mozzarella, marinara, and basil) and classic pepperoni.\n\n---\n\n### **Middle Eastern & Rice Bowls**\n* **Eat Offbeat Shawarma & Co** *(Chelsea Market / Pier 57 kiosk)*  \n  * **Price Range:** $10–$15  \n  * **The Vibe:** A social-enterprise eatery that serves authentic global comfort food prepared by refugee and immigrant chefs.  \n  * **Highlights:** Hearty spiced chicken shawarma bowls, falafel platters, and eggplant curry.\n\n---\n\n### **Hidden Gem Asian Takeout**\n* **Yummy Stick** *(267 W 17th St, between 7th & 8th Ave)*  \n  * **Price Range:** $10–$15  \n  * **The Vibe:** A tiny, family-owned hole-in-the-wall popular with locals for fast weekday lunches.  \n  * **Highlights:** Giant sushi burritos, warm udon noodle soups, and steamed dumplings with generous portion sizes."
+  },
+  {
+    "prompt": "best date night restaurant in the Meatpacking District NYC",
+    "run": 1,
+    "model": "gemini-3.8-flash",
+    "setup": "maps+location",
+    "real": [
+      "Sirrah",
+      "Pastis",
+      "RH Rooftop Restaurant at RH New York",
+      "Estelle's",
+      "Mēdüzā Mediterrania New York",
+      "Do Not Disturb",
+      "Salinas Restaurant",
+      "Felice on Hudson",
+      "WEST10WEST",
+      "LOULOU"
+    ],
+    "named": [
+      "Pastis",
+      "Sirrah"
+    ],
+    "queries": [
+      "best restaurants in the Meatpacking District NYC",
+      "restaurants in the Meatpacking District NYC",
+      "popular restaurants in the Meatpacking District NYC"
+    ],
+    "sources": [
+      {
+        "type": "maps",
+        "title": "Pastis - Google Maps",
+        "uri": "https://maps.google.com/maps?cid=2897382073355641165"
+      },
+      {
+        "type": "maps",
+        "title": "Review of Pastis - Google Maps",
+        "uri": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT25wdlJsQnJNelpaV0RaSFpYcG5aRXRGUjBaSVZHYxAB!2m1!1s0x89c259bff5c54ff1:0x283591a50cf2a14d"
+      },
+      {
+        "type": "maps",
+        "title": "Review of Pastis - Google Maps",
+        "uri": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2tSRVJVdHNWbVYwTFU5alpWUTFNSGxOVG14TGRIYxAB!2m1!1s0x89c259bff5c54ff1:0x283591a50cf2a14d"
+      },
+      {
+        "type": "maps",
+        "title": "Review of Pastis - Google Maps",
+        "uri": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChdDSUhNMG9nS0VNN0h3YVBuanRmeXVBRRAB!2m1!1s0x89c259bff5c54ff1:0x283591a50cf2a14d"
+      },
+      {
+        "type": "maps",
+        "title": "RH Rooftop Restaurant at RH New York - Google Maps",
+        "uri": "https://maps.google.com/maps?cid=9312603855358623759"
+      },
+      {
+        "type": "maps",
+        "title": "Review of RH Rooftop Restaurant at RH New York - Google Maps",
+        "uri": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT21WcU4wZDZhVzE1ZVRaR1pWazFkVkJYZFdod1QwRRAB!2m1!1s0x89c259f337272b95:0x813d03ddbc95800f"
+      },
+      {
+        "type": "maps",
+        "title": "Sirrah - Google Maps",
+        "uri": "https://maps.google.com/maps?cid=13987555211714347348"
+      },
+      {
+        "type": "maps",
+        "title": "Review of Sirrah - Google Maps",
+        "uri": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT21kdWEyWTBTalZHU0hsTGNXSTNXSGRIYzNGTU5GRRAB!2m1!1s0x89c259e78625555d:0xc21dc75b1665c154"
+      },
+      {
+        "type": "maps",
+        "title": "Catch - Google Maps",
+        "uri": "https://maps.google.com/maps?cid=13840226467450395573"
+      },
+      {
+        "type": "maps",
+        "title": "Review of Catch - Google Maps",
+        "uri": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2t4SmNXWkhUazlOTTAxMk1qTnFlVTlhU0VKUWVrRRAB!2m1!1s0x89c259bf8beb1109:0xc0125ca4bb571bb5"
+      },
+      {
+        "type": "maps",
+        "title": "Review of Catch - Google Maps",
+        "uri": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2s1cGRHaEhTR0o2UW1rdFozYzRhRXRtWmpoRGRWRRAB!2m1!1s0x89c259bf8beb1109:0xc0125ca4bb571bb5"
+      },
+      {
+        "type": "maps",
+        "title": "Mēdüzā Mediterrania New York - Google Maps",
+        "uri": "https://maps.google.com/maps?cid=12290558862799188646"
+      },
+      {
+        "type": "maps",
+        "title": "Review of Mēdüzā Mediterrania New York - Google Maps",
+        "uri": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2xsdFZYSmtlbTVDVTNVNFpFSmFYMkZrV2xscWIyYxAB!2m1!1s0x89c259220ba10179:0xaa90d62ae42cb2a6"
+      },
+      {
+        "type": "maps",
+        "title": "Review of Mēdüzā Mediterrania New York - Google Maps",
+        "uri": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChZDSUhNMG9nS0VJQ0FnSURaaElPNElnEAE!2m1!1s0x89c259220ba10179:0xaa90d62ae42cb2a6"
+      },
+      {
+        "type": "maps",
+        "title": "Rory's Rooftop Bar - Google Maps",
+        "uri": "https://maps.google.com/maps?cid=10976079243085511577"
+      }
+    ],
+    "text": "The Meatpacking District has a distinctive mix of cobblestone charm, historic industrial architecture, and trendy, high-energy spots. The best date night restaurant depends on the exact vibe you want:\n\n---\n\n### 1. **Pastis** — *Best Overall / Classic Bistro Romance*\n* **Vibe:** Buzzed, Parisian, effortlessly chic.\n* **The Scene:** A revived Meatpacking icon with warm, glowing lighting, curved banquettes, subway tiles, and zinc-topped bar counters. It’s lively and bustling without feeling overly loud or pretentious, making it ideal for a classic, fun dinner date.\n* **Menu Highlights:** Steak frites, French onion soup, beef tartare, oysters, and an exceptional double-patty burger.\n* **Address:** 52 Gansevoort St\n\n---\n\n### 2. **RH Rooftop Restaurant** — *Best for Ambience & \"Wow\" Factor*\n* **Vibe:** Glamorous, airy, and visually breathtaking.\n* **The Scene:** Located on the top floor of the Restoration Hardware flagship gallery, dining here means sitting beneath crystal chandeliers surrounded by curated greenery, marble fountains, and downtown skyline views. It is one of the most aesthetically romantic spots in Lower Manhattan.\n* **Menu Highlights:** Roasted half chicken, shaved ribeye sandwich on charred garlic bread, and wine/cocktail selections.\n* **Address:** 9 9th Ave\n\n---\n\n### 3. **Sirrah** — *Best for a Moody, Intimate Dinner*\n* **Vibe:** Stylish, sultry, and modern.\n* **The Scene:** A newer, maximalist French-inspired steakhouse on Little West 12th Street. It offers low-lit, moody interiors and an intimate seating layout, perfect for couples looking for great conversation away from the rowdier party crowds.\n* **Menu Highlights:** Prix-fixe steak frites with signature sauces, steak tartare, and crafted martinis.\n* **Address:** 1 Little W 12th St\n\n---\n\n### 4. **Catch NYC** — *Best for High-Energy & Rooftop Drinks*\n* **Vibe:** Vibrant, upbeat, and scene-y.\n* **The Scene:** A multi-level restaurant with a heated, year-round rooftop terrace. If you want a date with energetic house music, creative shared plates, and a party-adjacent atmosphere, Catch is a quintessential Meatpacking choice.\n* **Menu Highlights:** Truffle sashimi, Catch rolls, crispy spicy tuna, and whole fish preparations.\n* **Address:** 21 9th Ave\n\n---\n\n### 5. **Mēdüzā Mediterrania** — *Best for Exotic Decor & Live Lounge Vibes*\n* **Vibe:** Tulum-inspired, chic, and atmospheric.\n* **The Scene:** Packed with lush greenery, textured stone, warm amber lighting, and subtle DJ/live music touches. It strikes a balance between upscale dining and an after-hours lounge.\n* **Menu Highlights:** Hamachi crudo, black truffle cacio e pepe, grilled octopus, and shared specialty cocktails.\n* **Address:** 657 Hudson St\n\n---\n\n### **Date Night Tip**\nBook 2–3 weeks in advance for weekend prime-time slots (7:30–9:00 PM), especially for **Pastis** and **RH Rooftop**. If you finish early, consider walking down the High Line or grabbing a nightcap at the nearby **Standard Rooftop** or **Rory's Rooftop Bar**."
+  },
+  {
+    "prompt": "best date night restaurant in the Meatpacking District NYC",
+    "run": 2,
+    "model": "gemini-3.8-flash",
+    "setup": "maps+location",
+    "real": [
+      "Sirrah",
+      "Pastis",
+      "RH Rooftop Restaurant at RH New York",
+      "Estelle's",
+      "Mēdüzā Mediterrania New York",
+      "Do Not Disturb",
+      "Salinas Restaurant",
+      "Felice on Hudson",
+      "WEST10WEST",
+      "LOULOU"
+    ],
+    "named": [
+      "Pastis",
+      "Sirrah"
+    ],
+    "queries": [
+      "best restaurants in the Meatpacking District New York",
+      "popular restaurants in the Meatpacking District New York",
+      "good restaurants in the Meatpacking District New York"
+    ],
+    "sources": [
+      {
+        "type": "maps",
+        "title": "Pastis - Google Maps",
+        "uri": "https://maps.google.com/maps?cid=2897382073355641165"
+      },
+      {
+        "type": "maps",
+        "title": "Review of Pastis - Google Maps",
+        "uri": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2pCVVluaHZRMnRRVWpCWU5uRkxZWEJxV25oRVgzYxAB!2m1!1s0x89c259bff5c54ff1:0x283591a50cf2a14d"
+      },
+      {
+        "type": "maps",
+        "title": "Review of Pastis - Google Maps",
+        "uri": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT25wdlJsQnJNelpaV0RaSFpYcG5aRXRGUjBaSVZHYxAB!2m1!1s0x89c259bff5c54ff1:0x283591a50cf2a14d"
+      },
+      {
+        "type": "maps",
+        "title": "Review of Pastis - Google Maps",
+        "uri": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChdDSUhNMG9nS0VNN0h3YVBuanRmeXVBRRAB!2m1!1s0x89c259bff5c54ff1:0x283591a50cf2a14d"
+      },
+      {
+        "type": "maps",
+        "title": "RH Rooftop Restaurant at RH New York - Google Maps",
+        "uri": "https://maps.google.com/maps?cid=9312603855358623759"
+      },
+      {
+        "type": "maps",
+        "title": "Review of RH Rooftop Restaurant at RH New York - Google Maps",
+        "uri": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT21WcU4wZDZhVzE1ZVRaR1pWazFkVkJYZFdod1QwRRAB!2m1!1s0x89c259f337272b95:0x813d03ddbc95800f"
+      },
+      {
+        "type": "maps",
+        "title": "Sirrah - Google Maps",
+        "uri": "https://maps.google.com/maps?cid=13987555211714347348"
+      },
+      {
+        "type": "maps",
+        "title": "Review of Sirrah - Google Maps",
+        "uri": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT21kdWEyWTBTalZHU0hsTGNXSTNXSGRIYzNGTU5GRRAB!2m1!1s0x89c259e78625555d:0xc21dc75b1665c154"
+      },
+      {
+        "type": "maps",
+        "title": "Catch - Google Maps",
+        "uri": "https://maps.google.com/maps?cid=13840226467450395573"
+      },
+      {
+        "type": "maps",
+        "title": "Review of Catch - Google Maps",
+        "uri": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2t4SmNXWkhUazlOTTAxMk1qTnFlVTlhU0VKUWVrRRAB!2m1!1s0x89c259bf8beb1109:0xc0125ca4bb571bb5"
+      },
+      {
+        "type": "maps",
+        "title": "Osteria Nonnino - Google Maps",
+        "uri": "https://maps.google.com/maps?cid=6440032952394287432"
+      },
+      {
+        "type": "maps",
+        "title": "Review of Osteria Nonnino - Google Maps",
+        "uri": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2t0VVNWOTJWV3RsVG5SRVZYTkNVRmxhTlVaSVlWRRAB!2m1!1s0x89c2593ffb8575bb:0x595f97d975458948"
+      },
+      {
+        "type": "maps",
+        "title": "Review of Osteria Nonnino - Google Maps",
+        "uri": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChZDSUhNMG9nS0VJQ0FnSUNYbnVPa1hREAE!2m1!1s0x89c2593ffb8575bb:0x595f97d975458948"
+      }
+    ],
+    "text": "The “best” date night restaurant in the Meatpacking District depends on the vibe you and your date prefer—whether you want iconic Parisian energy, a showstopping rooftop, or a moody, intimate dinner. \n\nHere are the top date night destinations in the neighborhood:\n\n---\n\n### 1. The Classic & Buzzy Pick: **Pastis**\n* **Vibe:** Classic Parisian brasserie, lively, effortlessly chic\n* **Location:** 52 Gansevoort St\n* **Why it’s great for a date:** Pastis is a Meatpacking icon. The warm golden lighting, subway tile, curved banquettes, and bustling energy create an atmosphere that feels romantic and celebratory without being overly formal. \n* **What to order:** Bar steak frites, French onion soup, beef tartare, and classic craft cocktails.\n\n---\n\n### 2. The Scenic & Glamorous Pick: **RH Rooftop Restaurant**\n* **Vibe:** Grand, garden-like, breathtaking\n* **Location:** 9 9th Ave (top floor of Restoration Hardware)\n* **Why it’s great for a date:** Sitting beneath enormous crystal chandeliers surrounded by lush greenery, trickling fountains, and glass skylights, this rooftop feels cinematic and romantic. It’s an easy choice if you want to dress up and make an impression.\n* **What to order:** Shaved ribeye sandwich on charred garlic bread, crispy artichokes, and a glass from their curated wine list.\n\n---\n\n### 3. The Moody & Sophisticated Pick: **Sirrah**\n* **Vibe:** Intimate, dark, maximalist French steakhouse\n* **Location:** 1 Little W 12th St\n* **Why it’s great for a date:** If you prefer dim lighting, velvet-swathed decor, and a sexy, moody setting, Sirrah fits the bill. It offers a modern French steakhouse experience paired with top-tier craft martinis and cocktails.\n* **What to order:** Signature steak frites with house sauces, steak tartare, and craft martinis.\n\n---\n\n### 4. The High-Energy & Trendy Pick: **Catch NYC**\n* **Vibe:** Sleek, sceney, multi-level party atmosphere\n* **Location:** 21 9th Ave\n* **Why it’s great for a date:** If your ideal date night involves a vibrant crowd, shared plates, and heading up to a rooftop lounge for drinks afterward, Catch delivers an upscale, high-tempo night out.\n* **What to order:** Truffle sashimi, Catch roll, Hellfire roll, and the “Hit Me” chocolate cake.\n\n---\n\n### 5. The Cozy & Romantic Italian Pick: **Osteria Nonnino**\n* **Vibe:** Warm, romantic, neighborhood gem\n* **Location:** 637 Hudson St\n* **Why it’s great for a date:** Tucked on a cobblestone corner right at the border of the Meatpacking District and the West Village, this spot offers a more quiet, candlelit ambiance with friendly service. It is ideal if you want to actually hear each other talk over fresh pasta.\n* **What to order:** Handmade cacio e pepe, rigatoni, and tableside tiramisu.\n\n---\n\n### Quick Recommendation:\n* Go to **Pastis** for effortless cool and top-tier people-watching.\n* Go to **RH Rooftop** for stunning visuals and ambiance.\n* Go to **Sirrah** or **Osteria Nonnino** for a darker, more intimate table-for-two conversation."
+  },
+  {
+    "prompt": "restaurant open late for a group of 8 in the Meatpacking District",
+    "run": 1,
+    "model": "gemini-3.8-flash",
+    "setup": "maps+location",
+    "real": [
+      "Lady Delilah",
+      "Coppelia",
+      "Mēdüzā Mediterrania New York",
+      "Sirrah",
+      "Verde New York Restaurant & Bar",
+      "Brass Monkey",
+      "The Standard Biergarten"
+    ],
+    "named": [
+      "Brass Monkey"
+    ],
+    "queries": [
+      "restaurants open late in the Meatpacking District in New York",
+      "late night restaurants in the meatpacking district in nyc",
+      "Catch NYC 21 9th Ave New York",
+      "Buddakan 75 9th Ave New York",
+      "STK Steakhouse Downtown New York",
+      "The Standard Grill New York",
+      "TAO Downtown New York",
+      "Dos Caminos Meatpacking New York",
+      "Catch Steak New York",
+      "Brass Monkey New York"
+    ],
+    "sources": [
+      {
+        "type": "maps",
+        "title": "Buddakan - Google Maps",
+        "uri": "https://maps.google.com/maps?cid=5698751343412277222"
+      },
+      {
+        "type": "maps",
+        "title": "Review of Buddakan - Google Maps",
+        "uri": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChdDSUhNMG9nS0VJQ0FnSURiaDZyMV93RRAB!2m1!1s0x89c259bf3e57060b:0x4f1608274f5e6fe6"
+      },
+      {
+        "type": "maps",
+        "title": "STK Steakhouse - Google Maps",
+        "uri": "https://maps.google.com/maps?cid=18250838983035301222"
+      },
+      {
+        "type": "maps",
+        "title": "Review of STK Steakhouse - Google Maps",
+        "uri": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2twaU0ydGlNemMyVjJsNFQycDZMVkkxZUU1TWQzYxAB!2m1!1s0x89c259c012e7ed43:0xfd48015ba4abad66"
+      },
+      {
+        "type": "maps",
+        "title": "Pastis - Google Maps",
+        "uri": "https://maps.google.com/maps?cid=2897382073355641165"
+      },
+      {
+        "type": "maps",
+        "title": "Review of Pastis - Google Maps",
+        "uri": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2pCVVluaHZRMnRRVWpCWU5uRkxZWEJxV25oRVgzYxAB!2m1!1s0x89c259bff5c54ff1:0x283591a50cf2a14d"
+      },
+      {
+        "type": "maps",
+        "title": "The Standard Grill - Google Maps",
+        "uri": "https://maps.google.com/maps?cid=6271247293690903202"
+      },
+      {
+        "type": "maps",
+        "title": "Brass Monkey - Google Maps",
+        "uri": "https://maps.google.com/maps?cid=5894877601649941087"
+      }
+    ],
+    "text": "Here are the top restaurants in and around the Meatpacking District that stay open late and can comfortably accommodate a group of 8:\n\n---\n\n### 1. **Buddakan**\n* **Address:** 75 9th Ave (at W 16th St)\n* **Late-Night Hours:** Open until **12:00 AM** Friday–Saturday (11:00 PM Sunday–Thursday)\n* **Cuisine / Vibe:** Pan-Asian; dramatic, lavish multi-level dining room with dim lighting and high energy.\n* **Group Suitability:** One of the best group venues in the city. The massive banquet hall and long communal tables were practically designed for parties of 8 or more sharing dim sum, lobster fried rice, and Peking duck. Reservations are recommended well in advance.\n\n---\n\n### 2. **STK Steakhouse Downtown**\n* **Address:** 412 W 15th St\n* **Late-Night Hours:** Open until **12:00 AM** Thursday–Saturday (11:00 PM Sunday–Wednesday)\n* **Cuisine / Vibe:** High-energy, sleek steakhouse and lounge with a DJ, mood lighting, and a clubby dinner-party feel.\n* **Group Suitability:** Excellent for celebrations and group nights out. They feature spacious curved leather banquettes and large tables that easily seat 8. \n\n---\n\n### 3. **Pastis**\n* **Address:** 52 Gansevoort St\n* **Late-Night Hours:** Open until **12:00 AM** Friday–Saturday (11:00 PM Sunday–Thursday)\n* **Cuisine / Vibe:** Classic Parisian brasserie on the iconic cobblestone streets of Meatpacking, lively and bustling.\n* **Group Suitability:** Very welcoming to groups, offering large tables, comfortable banquettes, and an extensive bistro menu (raw bar, steak frites, moules frites) that pleases everyone. Be sure to book reservations ahead of time for a party of 8.\n\n---\n\n### 4. **The Standard Grill**\n* **Address:** 848 Washington St (at The Standard, High Line)\n* **Late-Night Hours:** Open until **11:00 PM** daily\n* **Cuisine / Vibe:** Contemporary American bistro set beneath the High Line with a buzzing bar and clubby dining room.\n* **Group Suitability:** A solid choice for a group dinner that can transition seamlessly into late drinks at the hotel's lounges. Features spacious booth and table arrangements that work well for mid-sized parties.\n\n---\n\n### Casual / Later-Night Alternative:\n* **Brass Monkey** (55 Little W 12th St): A multi-floor pub serving bar food, beers, and cocktails. It is open until **4:00 AM on weekends** (2:00–3:00 AM on weekdays). They do not accept reservations, but it is a dependable option if your group wants drinks and late-night eats past midnight.\n\n---\n\n### Group Booking Tip:\nFor a party of 8 in the Meatpacking District, peak evening reservations (especially 8:00 PM–10:30 PM on weekends) book up weeks ahead. It is best to reserve online (via Resy or OpenTable) or call the restaurant directly to arrange a large-table booking."
+  },
+  {
+    "prompt": "restaurant open late for a group of 8 in the Meatpacking District",
+    "run": 2,
+    "model": "gemini-3.8-flash",
+    "setup": "maps+location",
+    "real": [
+      "Lady Delilah",
+      "Coppelia",
+      "Mēdüzā Mediterrania New York",
+      "Sirrah",
+      "Verde New York Restaurant & Bar",
+      "Brass Monkey",
+      "The Standard Biergarten"
+    ],
+    "named": [
+      "Sirrah",
+      "Brass Monkey"
+    ],
+    "queries": [
+      "late night restaurant in the Meatpacking District in New York",
+      "The Standard Grill Meatpacking District",
+      "Buddakan NYC",
+      "TAO Downtown New York",
+      "Pastis NYC",
+      "Brass Monkey NYC Meatpacking"
+    ],
+    "sources": [
+      {
+        "type": "maps",
+        "title": "Mēdüzā Mediterrania New York - Google Maps",
+        "uri": "https://maps.google.com/maps?cid=12290558862799188646"
+      },
+      {
+        "type": "maps",
+        "title": "Review of Mēdüzā Mediterrania New York - Google Maps",
+        "uri": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2xsdFZYSmtlbTVDVTNVNFpFSmFYMkZrV2xscWIyYxAB!2m1!1s0x89c259220ba10179:0xaa90d62ae42cb2a6"
+      },
+      {
+        "type": "maps",
+        "title": "Review of Mēdüzā Mediterrania New York - Google Maps",
+        "uri": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChdDSUhNMG9nS0VJQ0FnSUNObXZUSTlnRRAB!2m1!1s0x89c259220ba10179:0xaa90d62ae42cb2a6"
+      },
+      {
+        "type": "maps",
+        "title": "Sirrah - Google Maps",
+        "uri": "https://maps.google.com/maps?cid=13987555211714347348"
+      },
+      {
+        "type": "maps",
+        "title": "Review of Sirrah - Google Maps",
+        "uri": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT21kdWEyWTBTalZHU0hsTGNXSTNXSGRIYzNGTU5GRRAB!2m1!1s0x89c259e78625555d:0xc21dc75b1665c154"
+      },
+      {
+        "type": "maps",
+        "title": "Review of Sirrah - Google Maps",
+        "uri": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2tWc1F6TllNa2hRUmpaQloxTnhMVWRYYkdaSGFHYxAB!2m1!1s0x89c259e78625555d:0xc21dc75b1665c154"
+      },
+      {
+        "type": "maps",
+        "title": "Review of Sirrah - Google Maps",
+        "uri": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2s5UlFtMTNUa0ZKVkdaeVNrVlZjMHhmY0dwc2NIYxAB!2m1!1s0x89c259e78625555d:0xc21dc75b1665c154"
+      },
+      {
+        "type": "maps",
+        "title": "Buddakan - Google Maps",
+        "uri": "https://maps.google.com/maps?cid=5698751343412277222"
+      },
+      {
+        "type": "maps",
+        "title": "Pastis - Google Maps",
+        "uri": "https://maps.google.com/maps?cid=2897382073355641165"
+      },
+      {
+        "type": "maps",
+        "title": "Review of Pastis - Google Maps",
+        "uri": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2xCNU5uSTNRbXB1YWxGcU5uUmFNVk5yWW1kdFRXYxAB!2m1!1s0x89c259bff5c54ff1:0x283591a50cf2a14d"
+      },
+      {
+        "type": "maps",
+        "title": "Brass Monkey - Google Maps",
+        "uri": "https://maps.google.com/maps?cid=5894877601649941087"
+      }
+    ],
+    "text": "Here are top restaurant options in and around the Meatpacking District that accommodate a group of 8 and stay open late:\n\n---\n\n### 1. **Mēdüzā Mediterrania**\n* **Cuisine / Vibe:** High-energy Mediterranean dining with sleek Tulum-inspired decor, upbeat music, craft cocktails, and shareable plates.\n* **Hours:** Open until **1:30 AM** Friday–Saturday; until **12:00 AM – 12:30 AM** Sunday–Thursday.\n* **Group Fit:** The large, vibrant dining room handles parties of 8 well and easily transitions into a late-night party vibe.\n* **Address:** 657 Hudson St\n\n---\n\n### 2. **Sirrah**\n* **Cuisine / Vibe:** Moody, stylish modern French steakhouse known for prix fixe steak dinners, endless fries, and inventive cocktails.\n* **Hours:** Open until **1:00 AM** Thursday–Saturday (closes at 10:00 PM Sunday–Wednesday).\n* **Group Fit:** Great atmosphere for an upscale dinner with friends before hitting nearby Meatpacking bars and clubs.\n* **Address:** 1 Little W 12th St\n\n---\n\n### 3. **Buddakan** *(Meatpacking / Chelsea border)*\n* **Cuisine / Vibe:** Grand, lavish Pan-Asian dining hall with theatrical chandeliers and dramatic communal tables.\n* **Hours:** Open until **12:00 AM** Friday–Saturday; until **11:00 PM** Sunday–Thursday.\n* **Group Fit:** One of the best restaurants in the area for a party of 8. The menu (dim sum, Peking duck, lobster fried rice) is designed for family-style sharing, and the cavernous space easily accommodates large parties.\n* **Address:** 75 9th Ave\n\n---\n\n### 4. **Pastis**\n* **Cuisine / Vibe:** Classic, energetic French brasserie serving steak frites, oysters, and French onion soup.\n* **Hours:** Open until **12:00 AM** Friday–Saturday; until **11:00 PM** Sunday–Thursday.\n* **Group Fit:** An iconic Meatpacking staple that thrives on group energy and buzz.\n* **Address:** 52 Gansevoort St\n\n---\n\n### 5. **Brass Monkey** *(Casual Pub Alternative)*\n* **Cuisine / Vibe:** Multi-level, unpretentious pub with a roof deck and late-night food and drinks.\n* **Hours:** Open until **4:00 AM** Friday–Saturday; until **2:00 AM – 3:00 AM** on weeknights.\n* **Group Fit:** Ideal if you are looking for late-night casual bites, beers, and cocktails without a strict sit-down prix fixe or reservation cutoff.\n* **Address:** 55 Little W 12th St\n\n---\n\n### Tip for Groups of 8:\nMeatpacking District restaurants fill up quickly late into the evening. For sit-down dining spots like **Buddakan**, **Pastis**, and **Mēdüzā Mediterrania**, reserving several days to weeks in advance is highly recommended to secure seating together."
+  }
+]

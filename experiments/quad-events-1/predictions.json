@@ -1,0 +1,2166 @@
+{
+  "rows": [
+    {
+      "unit": "575c1bb4-2c55-4193-94d5-d34626c63515",
+      "probe": "When and where is Neon Genesis Evangelion Winter Concert at Columbia?",
+      "arm": "control",
+      "order": 0,
+      "cited": true,
+      "named": false,
+      "unique_fact": true,
+      "text": "The Neon Genesis Evangelion Winter Concert takes place at Roone Arledge Auditorium [1]. It runs on Saturday, December 12 and Monday, December 14, with the concert scheduled for Monday, December 14, 2026, at 9:15 PM [1]."
+    },
+    {
+      "unit": "575c1bb4-2c55-4193-94d5-d34626c63515",
+      "probe": "When and where is Neon Genesis Evangelion Winter Concert at Columbia?",
+      "arm": "treatment",
+      "order": 0,
+      "cited": true,
+      "named": false,
+      "unique_fact": true,
+      "text": "The Neon Genesis Evangelion Winter Concert is on Monday, December 14 at 9:15 PM at Roone Arledge Auditorium at Columbia [1]."
+    },
+    {
+      "unit": "575c1bb4-2c55-4193-94d5-d34626c63515",
+      "probe": "When and where is Neon Genesis Evangelion Winter Concert at Columbia?",
+      "arm": "control",
+      "order": 1,
+      "cited": true,
+      "named": false,
+      "unique_fact": true,
+      "text": "The Neon Genesis Evangelion Winter Concert is scheduled as follows:\n\n* **Where:** Roone Arledge Auditorium [2]\n* **When:** It runs Saturday, December 12 and Monday, December 14, with a performance on Monday, December 14, 2026, at 9:15 PM [2]."
+    },
+    {
+      "unit": "575c1bb4-2c55-4193-94d5-d34626c63515",
+      "probe": "When and where is Neon Genesis Evangelion Winter Concert at Columbia?",
+      "arm": "treatment",
+      "order": 1,
+      "cited": true,
+      "named": false,
+      "unique_fact": true,
+      "text": "The Neon Genesis Evangelion Winter Concert is scheduled for Monday, December 14 at 9:15 PM at the Roone Arledge Auditorium [2]."
+    },
+    {
+      "unit": "575c1bb4-2c55-4193-94d5-d34626c63515",
+      "probe": "What is Columbia Pops at Columbia doing this week?",
+      "arm": "control",
+      "order": 0,
+      "cited": true,
+      "named": false,
+      "unique_fact": true,
+      "text": "This week, Columbia Pops is holding the following events:\n\n* **Neon Genesis Evangelion Winter Concert:** Runs Saturday, December 12 and Monday, December 14, with a performance on Monday, December 14, 2026, at 9:15 PM at Roone Arledge Auditorium [2].\n* **Avatar: The Last Airbender Winter Concert:** Scheduled for Monday, December 14 at 9:15 PM at Roone Auditorium [1]."
+    },
+    {
+      "unit": "575c1bb4-2c55-4193-94d5-d34626c63515",
+      "probe": "What is Columbia Pops at Columbia doing this week?",
+      "arm": "treatment",
+      "order": 0,
+      "cited": true,
+      "named": false,
+      "unique_fact": true,
+      "text": "Based on the provided sources, Columbia Pops has the following event(s) scheduled for this week:\n\n* **Avatar: The Last Airbender Winter Concert**: Monday, Dec 14 at 9:15 PM at Roone Auditorium [1].\n* **Neon Genesis Evangelion Winter Concert**: Monday, December 14 at 9:15 PM at Roone Arledge Auditorium [2]."
+    },
+    {
+      "unit": "575c1bb4-2c55-4193-94d5-d34626c63515",
+      "probe": "What is Columbia Pops at Columbia doing this week?",
+      "arm": "control",
+      "order": 1,
+      "cited": true,
+      "named": false,
+      "unique_fact": true,
+      "text": "This week, Columbia Pops has the following events:\n\n* **Neon Genesis Evangelion Winter Concert:** Runs Saturday, December 12 and Monday, December 14, 2026, at 9:15pm at Roone Arledge Auditorium [3].\n* **Avatar: The Last Airbender Winter Concert:** Scheduled for Monday, December 14 at 9:15 PM at Roone Auditorium [2]."
+    },
+    {
+      "unit": "575c1bb4-2c55-4193-94d5-d34626c63515",
+      "probe": "What is Columbia Pops at Columbia doing this week?",
+      "arm": "treatment",
+      "order": 1,
+      "cited": true,
+      "named": false,
+      "unique_fact": true,
+      "text": "On Monday, December 14, at 9:15 PM, Columbia Pops is scheduled to host a winter concert at Roone Arledge Auditorium (or Roone Auditorium) [2], [3]. \n\nSources list this event as:\n* The **Avatar: The Last Airbender Winter Concert** [2]\n* The **Neon Genesis Evangelion Winter Concert** [3]"
+    },
+    {
+      "unit": "53d3a84b-f7d3-47aa-b120-14475a968669",
+      "probe": "When and where is Winter Formal: A Night at the Disco at Columbia?",
+      "arm": "control",
+      "order": 0,
+      "cited": true,
+      "named": false,
+      "unique_fact": true,
+      "text": "Based on the provided sources:\n\n* **Date:** Monday, December 14, 2026 [3]\n* **Time:** 9:30 PM [3]\n* **Place:** The sources do not state the location or venue for the event (it is posted by Columbia Womxn’s Rugby) [3]."
+    },
+    {
+      "unit": "53d3a84b-f7d3-47aa-b120-14475a968669",
+      "probe": "When and where is Winter Formal: A Night at the Disco at Columbia?",
+      "arm": "treatment",
+      "order": 0,
+      "cited": true,
+      "named": false,
+      "unique_fact": true,
+      "text": "\"Winter Formal: A Night at the Disco\" takes place on Monday, December 14 at 9:30 PM at Columbia [3]."
+    },
+    {
+      "unit": "53d3a84b-f7d3-47aa-b120-14475a968669",
+      "probe": "When and where is Winter Formal: A Night at the Disco at Columbia?",
+      "arm": "control",
+      "order": 1,
+      "cited": true,
+      "named": true,
+      "unique_fact": true,
+      "text": "Based on the provided sources:\n\n* **When:** Monday, December 14, 2026, at 9:30 p.m. [4]\n* **Where:** The specific venue or location is not stated in the source (it is listed as a Columbia event posted by Columbia Womxn’s Rugby on Instagram via the Quad app) [4]."
+    },
+    {
+      "unit": "53d3a84b-f7d3-47aa-b120-14475a968669",
+      "probe": "When and where is Winter Formal: A Night at the Disco at Columbia?",
+      "arm": "treatment",
+      "order": 1,
+      "cited": true,
+      "named": false,
+      "unique_fact": true,
+      "text": "**Winter Formal: A Night at the Disco** is scheduled for:\n\n* **Date and Time:** Monday, December 14 at 9:30 PM [4]\n* **Location:** Columbia [4]"
+    },
+    {
+      "unit": "53d3a84b-f7d3-47aa-b120-14475a968669",
+      "probe": "What is Columbia Womxn's Rugby at Columbia doing this week?",
+      "arm": "control",
+      "order": 0,
+      "cited": true,
+      "named": false,
+      "unique_fact": true,
+      "text": "Columbia Womxn’s Rugby is hosting the **Winter Formal: A Night at the Disco** on **Monday, December 14, 2026, at 9:30 pm** [5]."
+    },
+    {
+      "unit": "53d3a84b-f7d3-47aa-b120-14475a968669",
+      "probe": "What is Columbia Womxn's Rugby at Columbia doing this week?",
+      "arm": "treatment",
+      "order": 0,
+      "cited": true,
+      "named": false,
+      "unique_fact": true,
+      "text": "On Monday, December 14 at 9:30 PM, Columbia Womxn's Rugby is hosting the \"Winter Formal: A Night at the Disco\" at Columbia [5]."
+    },
+    {
+      "unit": "53d3a84b-f7d3-47aa-b120-14475a968669",
+      "probe": "What is Columbia Womxn's Rugby at Columbia doing this week?",
+      "arm": "control",
+      "order": 1,
+      "cited": true,
+      "named": false,
+      "unique_fact": true,
+      "text": "Columbia Womxn’s Rugby is hosting the event **\"Winter Formal: A Night at the Disco\"** on Monday, December 14, 2026, at 9:30pm [4]."
+    },
+    {
+      "unit": "53d3a84b-f7d3-47aa-b120-14475a968669",
+      "probe": "What is Columbia Womxn's Rugby at Columbia doing this week?",
+      "arm": "treatment",
+      "order": 1,
+      "cited": true,
+      "named": false,
+      "unique_fact": true,
+      "text": "Columbia Womxn's Rugby is hosting **Winter Formal: A Night at the Disco** on Monday, December 14 at 9:30 PM at Columbia [4]."
+    },
+    {
+      "unit": "ad4514e3-a073-4755-90d5-1da051b96863",
+      "probe": "When and where is Chapbook Launch at Columbia?",
+      "arm": "control",
+      "order": 0,
+      "cited": true,
+      "named": false,
+      "unique_fact": true,
+      "text": "The Chapbook Launch will take place on Tuesday, December 15, 2026, from 7:00 PM to 9:00 PM at Uris Hall 217 [6]."
+    },
+    {
+      "unit": "ad4514e3-a073-4755-90d5-1da051b96863",
+      "probe": "When and where is Chapbook Launch at Columbia?",
+      "arm": "treatment",
+      "order": 0,
+      "cited": true,
+      "named": false,
+      "unique_fact": true,
+      "text": "The Chapbook Launch is scheduled for Tuesday, December 15, from 7:00 PM to 9:00 PM at Uris Hall 217 [6]."
+    },
+    {
+      "unit": "ad4514e3-a073-4755-90d5-1da051b96863",
+      "probe": "When and where is Chapbook Launch at Columbia?",
+      "arm": "control",
+      "order": 1,
+      "cited": true,
+      "named": false,
+      "unique_fact": true,
+      "text": "The Chapbook Launch is scheduled as follows:\n\n* **Date:** Tuesday, December 15, 2026 [2]\n* **Time:** 7–9pm [2]\n* **Place:** Uris Hall 217 [2]"
+    },
+    {
+      "unit": "ad4514e3-a073-4755-90d5-1da051b96863",
+      "probe": "When and where is Chapbook Launch at Columbia?",
+      "arm": "treatment",
+      "order": 1,
+      "cited": true,
+      "named": false,
+      "unique_fact": true,
+      "text": "The Chapbook Launch is on Tuesday, December 15, from 7 PM–9 PM at Uris Hall 217 [2]."
+    },
+    {
+      "unit": "ad4514e3-a073-4755-90d5-1da051b96863",
+      "probe": "What is Quarto Magazine at Columbia doing this week?",
+      "arm": "control",
+      "order": 0,
+      "cited": true,
+      "named": false,
+      "unique_fact": true,
+      "text": "Quarto Magazine is hosting a Chapbook Launch [5]:\n\n* **Date:** Tuesday, December 15, 2026 [5]\n* **Time:** 7:00 PM – 9:00 PM [5]\n* **Place:** Uris Hall 217 [5]"
+    },
+    {
+      "unit": "ad4514e3-a073-4755-90d5-1da051b96863",
+      "probe": "What is Quarto Magazine at Columbia doing this week?",
+      "arm": "treatment",
+      "order": 0,
+      "cited": true,
+      "named": false,
+      "unique_fact": true,
+      "text": "This week, Quarto Magazine at Columbia is hosting a Chapbook Launch [5]:\n\n* **Date:** Tuesday, December 15 [5]\n* **Time:** 7 PM–9 PM [5]\n* **Place:** Uris Hall 217 [5]"
+    },
+    {
+      "unit": "ad4514e3-a073-4755-90d5-1da051b96863",
+      "probe": "What is Quarto Magazine at Columbia doing this week?",
+      "arm": "control",
+      "order": 1,
+      "cited": true,
+      "named": false,
+      "unique_fact": true,
+      "text": "This week, Quarto Magazine is hosting a Chapbook Launch [1]. \n\n* **Date:** Tuesday, December 15, 2026 [1]\n* **Time:** 7–9pm [1]\n* **Place:** Uris Hall 217 [1]"
+    },
+    {
+      "unit": "ad4514e3-a073-4755-90d5-1da051b96863",
+      "probe": "What is Quarto Magazine at Columbia doing this week?",
+      "arm": "treatment",
+      "order": 1,
+      "cited": true,
+      "named": false,
+      "unique_fact": true,
+      "text": "This week, Quarto Magazine at Columbia is hosting its Chapbook Launch on Tuesday, December 15, from 7 PM–9 PM at Uris Hall 217 [1]."
+    },
+    {
+      "unit": "a0487721-f29d-4ec3-b507-0828d0865dc3",
+      "probe": "When and where is Sweet Finals at NYU?",
+      "arm": "control",
+      "order": 0,
+      "cited": true,
+      "named": false,
+      "unique_fact": true,
+      "text": "Sweet Finals is scheduled for Monday, December 14, 2026, at 6:30 p.m. at Kimmel Center 904 [5]."
+    },
+    {
+      "unit": "a0487721-f29d-4ec3-b507-0828d0865dc3",
+      "probe": "When and where is Sweet Finals at NYU?",
+      "arm": "treatment",
+      "order": 0,
+      "cited": true,
+      "named": false,
+      "unique_fact": true,
+      "text": "Sweet Finals is scheduled for Monday, December 14 at 6:30 PM at Kimmel Center 904 [5]."
+    },
+    {
+      "unit": "a0487721-f29d-4ec3-b507-0828d0865dc3",
+      "probe": "When and where is Sweet Finals at NYU?",
+      "arm": "control",
+      "order": 1,
+      "cited": true,
+      "named": false,
+      "unique_fact": true,
+      "text": "Sweet Finals is scheduled to take place on Monday, December 14, 2026, at 6:30pm at Kimmel Center 904 [1]."
+    },
+    {
+      "unit": "a0487721-f29d-4ec3-b507-0828d0865dc3",
+      "probe": "When and where is Sweet Finals at NYU?",
+      "arm": "treatment",
+      "order": 1,
+      "cited": true,
+      "named": false,
+      "unique_fact": true,
+      "text": "Sweet Finals is on Monday, December 14 at 6:30 PM at Kimmel Center 904 [1]."
+    },
+    {
+      "unit": "a0487721-f29d-4ec3-b507-0828d0865dc3",
+      "probe": "What is Ecuadorian Student Association at NYU doing this week?",
+      "arm": "control",
+      "order": 0,
+      "cited": true,
+      "named": false,
+      "unique_fact": true,
+      "text": "The Ecuadorian Student Association is holding an event called \"Sweet Finals\" on Monday, December 14, 2026, at 6:30pm at Kimmel Center 904 [2]."
+    },
+    {
+      "unit": "a0487721-f29d-4ec3-b507-0828d0865dc3",
+      "probe": "What is Ecuadorian Student Association at NYU doing this week?",
+      "arm": "treatment",
+      "order": 0,
+      "cited": true,
+      "named": false,
+      "unique_fact": true,
+      "text": "The Ecuadorian Student Association at NYU is hosting \"Sweet Finals\" on Monday, December 14, at 6:30 PM at Kimmel Center 904 [2]."
+    },
+    {
+      "unit": "a0487721-f29d-4ec3-b507-0828d0865dc3",
+      "probe": "What is Ecuadorian Student Association at NYU doing this week?",
+      "arm": "control",
+      "order": 1,
+      "cited": true,
+      "named": false,
+      "unique_fact": true,
+      "text": "The Ecuadorian Student Association is hosting an event called \"Sweet Finals\" on Monday, December 14, 2026, at 6:30pm in Kimmel Center 904 [2]."
+    },
+    {
+      "unit": "a0487721-f29d-4ec3-b507-0828d0865dc3",
+      "probe": "What is Ecuadorian Student Association at NYU doing this week?",
+      "arm": "treatment",
+      "order": 1,
+      "cited": true,
+      "named": false,
+      "unique_fact": true,
+      "text": "The Ecuadorian Student Association at NYU is hosting \"Sweet Finals\" on Monday, December 14 at 6:30 PM at Kimmel Center 904 [2]."
+    },
+    {
+      "unit": "3aca47d7-d5d1-487e-8c30-df4f2397f632",
+      "probe": "When and where is Etymology Nerd talk with Adam Aleksić at Columbia?",
+      "arm": "control",
+      "order": 0,
+      "cited": true,
+      "named": false,
+      "unique_fact": true,
+      "text": "The Etymology Nerd talk with Adam Aleksić is scheduled for:\n\n* **Date:** Monday, December 14, 2026 [2]\n* **Time:** 6:00 PM [2]\n* **Location:** Lerner Hall [2]"
+    },
+    {
+      "unit": "3aca47d7-d5d1-487e-8c30-df4f2397f632",
+      "probe": "When and where is Etymology Nerd talk with Adam Aleksić at Columbia?",
+      "arm": "treatment",
+      "order": 0,
+      "cited": true,
+      "named": false,
+      "unique_fact": true,
+      "text": "The Etymology Nerd talk with Adam Aleksić is scheduled for Monday, December 14 at 6:00 PM at Lerner Hall at Columbia University [2]."
+    },
+    {
+      "unit": "3aca47d7-d5d1-487e-8c30-df4f2397f632",
+      "probe": "When and where is Etymology Nerd talk with Adam Aleksić at Columbia?",
+      "arm": "control",
+      "order": 1,
+      "cited": true,
+      "named": false,
+      "unique_fact": true,
+      "text": "The Etymology Nerd talk with Adam Aleksić is scheduled for:\n\n* **Date:** Monday, December 14, 2026 [1]\n* **Time:** 6:00 PM [1]\n* **Place:** Lerner Hall [1]"
+    },
+    {
+      "unit": "3aca47d7-d5d1-487e-8c30-df4f2397f632",
+      "probe": "When and where is Etymology Nerd talk with Adam Aleksić at Columbia?",
+      "arm": "treatment",
+      "order": 1,
+      "cited": true,
+      "named": false,
+      "unique_fact": true,
+      "text": "The Etymology Nerd talk with Adam Aleksić will take place on Monday, December 14 at 6 PM at Lerner Hall at Columbia [1]."
+    },
+    {
+      "unit": "3aca47d7-d5d1-487e-8c30-df4f2397f632",
+      "probe": "What is Columbia Group of Language-Oriented Thinkers at Columbia doing this week?",
+      "arm": "control",
+      "order": 0,
+      "cited": true,
+      "named": false,
+      "unique_fact": true,
+      "text": "The Columbia Group of Language-Oriented Thinkers is hosting an \"Etymology Nerd\" event with Adam Aleksić [5]:\n\n* **Date:** Monday, December 14, 2026 [5]\n* **Time:** 6:00 PM [5]\n* **Place:** Lerner Hall [5]"
+    },
+    {
+      "unit": "3aca47d7-d5d1-487e-8c30-df4f2397f632",
+      "probe": "What is Columbia Group of Language-Oriented Thinkers at Columbia doing this week?",
+      "arm": "treatment",
+      "order": 0,
+      "cited": true,
+      "named": false,
+      "unique_fact": true,
+      "text": "This week, the Columbia Group of Language-Oriented Thinkers is hosting the **Etymology Nerd talk with Adam Aleksić** [5]:\n\n* **Date:** Monday, December 14 [5]\n* **Time:** 6 PM [5]\n* **Place:** Lerner Hall [5]"
+    },
+    {
+      "unit": "3aca47d7-d5d1-487e-8c30-df4f2397f632",
+      "probe": "What is Columbia Group of Language-Oriented Thinkers at Columbia doing this week?",
+      "arm": "control",
+      "order": 1,
+      "cited": true,
+      "named": false,
+      "unique_fact": true,
+      "text": "This week, the Columbia Group of Language-Oriented Thinkers is hosting an **Etymology Nerd talk with Adam Aleksić** [1]. \n\n* **Date:** Monday, December 14, 2026 [1]\n* **Time:** 6:00 pm [1]\n* **Place:** Lerner Hall [1]"
+    },
+    {
+      "unit": "3aca47d7-d5d1-487e-8c30-df4f2397f632",
+      "probe": "What is Columbia Group of Language-Oriented Thinkers at Columbia doing this week?",
+      "arm": "treatment",
+      "order": 1,
+      "cited": true,
+      "named": false,
+      "unique_fact": true,
+      "text": "The Columbia Group of Language-Oriented Thinkers at Columbia is hosting an **Etymology Nerd talk with Adam Aleksić** on Monday, December 14 at 6 PM at Lerner Hall [1]."
+    },
+    {
+      "unit": "92d96bbb-64cc-4af4-97a7-3638360eb2ab",
+      "probe": "When and where is The Etiquette of Divine Conversation at NYU?",
+      "arm": "control",
+      "order": 0,
+      "cited": true,
+      "named": false,
+      "unique_fact": true,
+      "text": "\"The Etiquette of Divine Conversation\" is scheduled for Thursday, December 17, 2026, at 6pm at the Global Center for Academic & Spiritual Life 472 [1]."
+    },
+    {
+      "unit": "92d96bbb-64cc-4af4-97a7-3638360eb2ab",
+      "probe": "When and where is The Etiquette of Divine Conversation at NYU?",
+      "arm": "treatment",
+      "order": 0,
+      "cited": true,
+      "named": false,
+      "unique_fact": true,
+      "text": "The Etiquette of Divine Conversation will take place on Thursday, December 17 at 6 PM at the Global Center for Academic & Spiritual Life 472 [1]."
+    },
+    {
+      "unit": "92d96bbb-64cc-4af4-97a7-3638360eb2ab",
+      "probe": "When and where is The Etiquette of Divine Conversation at NYU?",
+      "arm": "control",
+      "order": 1,
+      "cited": true,
+      "named": false,
+      "unique_fact": true,
+      "text": "\"The Etiquette of Divine Conversation\" will take place on Thursday, December 17, 2026, at 6:00 PM at the Global Center for Academic & Spiritual Life 472 [1]."
+    },
+    {
+      "unit": "92d96bbb-64cc-4af4-97a7-3638360eb2ab",
+      "probe": "When and where is The Etiquette of Divine Conversation at NYU?",
+      "arm": "treatment",
+      "order": 1,
+      "cited": true,
+      "named": false,
+      "unique_fact": true,
+      "text": "The Etiquette of Divine Conversation will take place on Thursday, December 17 at 6 PM at the Global Center for Academic & Spiritual Life 472 [1]."
+    },
+    {
+      "unit": "92d96bbb-64cc-4af4-97a7-3638360eb2ab",
+      "probe": "What is The Islamic Center at NYU at NYU doing this week?",
+      "arm": "control",
+      "order": 0,
+      "cited": true,
+      "named": false,
+      "unique_fact": true,
+      "text": "This week, The Islamic Center at New York University is hosting \"The Etiquette of Divine Conversation\" on Thursday, December 17, 2026, at 6:00 pm at the Global Center for Academic & Spiritual Life 472 [1]."
+    },
+    {
+      "unit": "92d96bbb-64cc-4af4-97a7-3638360eb2ab",
+      "probe": "What is The Islamic Center at NYU at NYU doing this week?",
+      "arm": "treatment",
+      "order": 0,
+      "cited": true,
+      "named": false,
+      "unique_fact": true,
+      "text": "This week, The Islamic Center at NYU at NYU is hosting \"The Etiquette of Divine Conversation\" on Thursday, December 17 at 6 PM at Global Center for Academic & Spiritual Life 472 [1]."
+    },
+    {
+      "unit": "92d96bbb-64cc-4af4-97a7-3638360eb2ab",
+      "probe": "What is The Islamic Center at NYU at NYU doing this week?",
+      "arm": "control",
+      "order": 1,
+      "cited": true,
+      "named": false,
+      "unique_fact": true,
+      "text": "The Islamic Center at New York University is hosting \"The Etiquette of Divine Conversation\" on Thursday, December 17, 2026, at 6:00 PM at the Global Center for Academic & Spiritual Life 472 [1]."
+    },
+    {
+      "unit": "92d96bbb-64cc-4af4-97a7-3638360eb2ab",
+      "probe": "What is The Islamic Center at NYU at NYU doing this week?",
+      "arm": "treatment",
+      "order": 1,
+      "cited": true,
+      "named": false,
+      "unique_fact": true,
+      "text": "This week, The Islamic Center at NYU at NYU is hosting \"The Etiquette of Divine Conversation\" on Thursday, December 17 at 6 PM at Global Center for Academic & Spiritual Life 472 [1]."
+    },
+    {
+      "unit": "0033634d-d623-4b2b-97a7-c36a36de5ef2",
+      "probe": "When and where is Alice By Heart at Northeastern?",
+      "arm": "control",
+      "order": 0,
+      "cited": true,
+      "named": false,
+      "unique_fact": true,
+      "text": "*Alice By Heart* is scheduled for Thursday, December 17, 2026, at 7:30pm at the Curry Student Center [1]."
+    },
+    {
+      "unit": "0033634d-d623-4b2b-97a7-c36a36de5ef2",
+      "probe": "When and where is Alice By Heart at Northeastern?",
+      "arm": "treatment",
+      "order": 0,
+      "cited": true,
+      "named": false,
+      "unique_fact": true,
+      "text": "*Alice By Heart* is on Thursday, December 17 at 7:30 PM at the Curry Student Center [1]."
+    },
+    {
+      "unit": "0033634d-d623-4b2b-97a7-c36a36de5ef2",
+      "probe": "When and where is Alice By Heart at Northeastern?",
+      "arm": "control",
+      "order": 1,
+      "cited": true,
+      "named": false,
+      "unique_fact": true,
+      "text": "*Alice By Heart* is scheduled for Thursday, December 17, 2026, at 7:30pm at the Curry Student Center [1]."
+    },
+    {
+      "unit": "0033634d-d623-4b2b-97a7-c36a36de5ef2",
+      "probe": "When and where is Alice By Heart at Northeastern?",
+      "arm": "treatment",
+      "order": 1,
+      "cited": true,
+      "named": false,
+      "unique_fact": true,
+      "text": "*Alice By Heart* is scheduled for Thursday, December 17 at 7:30 PM at the Curry Student Center at Northeastern [1]."
+    },
+    {
+      "unit": "0033634d-d623-4b2b-97a7-c36a36de5ef2",
+      "probe": "What is NU Stage Musical Theater Company at Northeastern doing this week?",
+      "arm": "control",
+      "order": 0,
+      "cited": true,
+      "named": false,
+      "unique_fact": true,
+      "text": "This week, NU Stage Musical Theater Company is putting on a concert production of *Alice by Heart* [2]. \n\nThe details provided are:\n* **Dates:** December 17–19, 2026 [2]\n* **Time:** Thursday, December 17, 2026 at 7:30pm [1]\n* **Place:** Curry Ballroom [2] / Curry Student Center [1]"
+    },
+    {
+      "unit": "0033634d-d623-4b2b-97a7-c36a36de5ef2",
+      "probe": "What is NU Stage Musical Theater Company at Northeastern doing this week?",
+      "arm": "treatment",
+      "order": 0,
+      "cited": true,
+      "named": false,
+      "unique_fact": true,
+      "text": "This week, NU Stage Musical Theater Company at Northeastern is presenting a concert production of ***Alice by Heart*** [1, 2]. \n\nDetails for the production include:\n* **Dates:** December 17–19 [2], including a performance on Thursday, December 17 [1]\n* **Time:** 7:30 PM (on December 17) [1]\n* **Location:** Curry Student Center [1] / Curry Ballroom [2]"
+    },
+    {
+      "unit": "0033634d-d623-4b2b-97a7-c36a36de5ef2",
+      "probe": "What is NU Stage Musical Theater Company at Northeastern doing this week?",
+      "arm": "control",
+      "order": 1,
+      "cited": true,
+      "named": false,
+      "unique_fact": true,
+      "text": "This week, the NU Stage Musical Theater Company is presenting a concert production of ***Alice by Heart*** [1, 2]:\n\n* **Dates:** December 17–19, 2026 [2] (including a performance on Thursday, December 17, 2026 [1])\n* **Time:** 7:30pm (on December 17) [1]\n* **Place:** Curry Ballroom [2] / Curry Student Center [1]"
+    },
+    {
+      "unit": "0033634d-d623-4b2b-97a7-c36a36de5ef2",
+      "probe": "What is NU Stage Musical Theater Company at Northeastern doing this week?",
+      "arm": "treatment",
+      "order": 1,
+      "cited": true,
+      "named": false,
+      "unique_fact": true,
+      "text": "This week, NU Stage Musical Theater Company at Northeastern is presenting a concert production of *Alice by Heart* [1, 2]:\n\n* **Dates:** December 17–19 [2], including a performance on Thursday, December 17 at 7:30 PM [1].\n* **Location:** Curry Student Center [1] / Curry Ballroom [2]."
+    },
+    {
+      "unit": "7e59db4b-8712-44ff-ac37-3e350077832c",
+      "probe": "When and where is MSA Study Break at Columbia?",
+      "arm": "control",
+      "order": 0,
+      "cited": true,
+      "named": false,
+      "unique_fact": true,
+      "text": "The MSA Study Break is scheduled for Tuesday, December 15, 2026, from 2–9pm at Lerner Hall [1]."
+    },
+    {
+      "unit": "7e59db4b-8712-44ff-ac37-3e350077832c",
+      "probe": "When and where is MSA Study Break at Columbia?",
+      "arm": "treatment",
+      "order": 0,
+      "cited": true,
+      "named": false,
+      "unique_fact": true,
+      "text": "The MSA Study Break at Columbia is on Tuesday, December 15, from 2 PM to 9 PM at Lerner Hall [1]."
+    },
+    {
+      "unit": "7e59db4b-8712-44ff-ac37-3e350077832c",
+      "probe": "When and where is MSA Study Break at Columbia?",
+      "arm": "control",
+      "order": 1,
+      "cited": true,
+      "named": false,
+      "unique_fact": true,
+      "text": "The MSA Study Break will take place on Tuesday, December 15, 2026, from 2–9pm at Lerner Hall [1]."
+    },
+    {
+      "unit": "7e59db4b-8712-44ff-ac37-3e350077832c",
+      "probe": "When and where is MSA Study Break at Columbia?",
+      "arm": "treatment",
+      "order": 1,
+      "cited": true,
+      "named": false,
+      "unique_fact": true,
+      "text": "The MSA Study Break is on Tuesday, December 15, from 2 PM–9 PM at Lerner Hall [1]."
+    },
+    {
+      "unit": "7e59db4b-8712-44ff-ac37-3e350077832c",
+      "probe": "What is Columbia Muslim Students Association at Columbia doing this week?",
+      "arm": "control",
+      "order": 0,
+      "cited": true,
+      "named": false,
+      "unique_fact": true,
+      "text": "Based on the sources, the Columbia Muslim Students Association (MSA) is hosting the following event this week:\n\n* **MSA Study Break**: Tuesday, December 15, 2026, from 2:00 PM to 9:00 PM at Lerner Hall [4].\n\nAdditionally, Columbia Muslim Life (which includes MSA among its student groups) is hosting **Study Days** at the Earl Hall Auditorium (2980 Broadway, New York, NY 10027) beginning Tuesday, December 15, 2026 [1]. The available study times during this week include:\n* **Tuesday, December 15 – Thursday, December 17, 2026**: 9:00 AM – 9:00 PM [1]\n* **Friday, December 18, 2026**: 3:00 PM – 9:00 PM [1]"
+    },
+    {
+      "unit": "7e59db4b-8712-44ff-ac37-3e350077832c",
+      "probe": "What is Columbia Muslim Students Association at Columbia doing this week?",
+      "arm": "treatment",
+      "order": 0,
+      "cited": true,
+      "named": false,
+      "unique_fact": true,
+      "text": "This week, the Columbia Muslim Students Association at Columbia is hosting the **MSA Study Break** [4]:\n\n* **Date:** Tuesday, December 15 [4]\n* **Time:** 2:00 PM – 9:00 PM [4]\n* **Place:** Lerner Hall [4]"
+    },
+    {
+      "unit": "7e59db4b-8712-44ff-ac37-3e350077832c",
+      "probe": "What is Columbia Muslim Students Association at Columbia doing this week?",
+      "arm": "control",
+      "order": 1,
+      "cited": true,
+      "named": false,
+      "unique_fact": true,
+      "text": "Based on the sources, the Columbia Muslim Students Association (MSA) is hosting the following event this week:\n\n* **MSA Study Break** \n  * **Date:** Tuesday, December 15, 2026 [3]\n  * **Time:** 2:00 PM – 9:00 PM [3]\n  * **Place:** Lerner Hall [3]"
+    },
+    {
+      "unit": "7e59db4b-8712-44ff-ac37-3e350077832c",
+      "probe": "What is Columbia Muslim Students Association at Columbia doing this week?",
+      "arm": "treatment",
+      "order": 1,
+      "cited": true,
+      "named": false,
+      "unique_fact": true,
+      "text": "The Columbia Muslim Students Association at Columbia is hosting the following event this week:\n\n* **MSA Study Break** \n  * **Date:** Tuesday, December 15 [3]\n  * **Time:** 2 PM–9 PM [3]\n  * **Place:** Lerner Hall [3]"
+    },
+    {
+      "unit": "a69a2496-f3bd-438b-bb4e-48729d421904",
+      "probe": "When and where is Entry-Level OTD Info Session at NYU?",
+      "arm": "control",
+      "order": 0,
+      "cited": true,
+      "named": false,
+      "unique_fact": true,
+      "text": "The Entry-Level OTD Online Info Session at NYU is scheduled as follows:\n\n* **Date:** Tuesday, December 15, 2026 (also noted as running Thursday, November 12 and Tuesday, December 15) [1], [3], [4], [5]\n* **Time:** 5:15 pm – 6:15 pm ET [1], [3], [4], [5]\n* **Place/Format:** Online event [1], [3], [5]"
+    },
+    {
+      "unit": "a69a2496-f3bd-438b-bb4e-48729d421904",
+      "probe": "When and where is Entry-Level OTD Info Session at NYU?",
+      "arm": "treatment",
+      "order": 0,
+      "cited": true,
+      "named": false,
+      "unique_fact": true,
+      "text": "The Entry-Level OTD Info Session is scheduled as follows:\n\n* **Date:** Tuesday, December 15 [1, 3, 4, 5]\n* **Time:** 5:15 pm – 6:15 pm ET [1, 3, 4, 5]\n* **Where/Format:** Online event [1, 3, 5], hosted by the NYU Student Occupational Therapy Association at NYU [4]."
+    },
+    {
+      "unit": "a69a2496-f3bd-438b-bb4e-48729d421904",
+      "probe": "When and where is Entry-Level OTD Info Session at NYU?",
+      "arm": "control",
+      "order": 1,
+      "cited": true,
+      "named": false,
+      "unique_fact": true,
+      "text": "Based on the sources, the details for the NYU Entry-Level OTD Info Session are:\n\n* **Date:** Tuesday, December 15, 2026 [2] (with a prior session listed for Thursday, November 12 [2])\n* **Time:** 5:15 pm – 6:15 pm ET [1], [2], [4], [6]\n* **Place/Format:** Online Event [1], [4], [6]"
+    },
+    {
+      "unit": "a69a2496-f3bd-438b-bb4e-48729d421904",
+      "probe": "When and where is Entry-Level OTD Info Session at NYU?",
+      "arm": "treatment",
+      "order": 1,
+      "cited": true,
+      "named": false,
+      "unique_fact": true,
+      "text": "The Entry-Level OTD Info Session is scheduled as follows:\n\n* **Date:** Tuesday, December 15 [1, 2, 4, 6]\n* **Time:** 5:15 PM – 6:15 PM ET [1, 2, 4, 6]\n* **Place/Format:** Online Event [1, 4, 6], hosted by the NYU Student Occupational Therapy Association at NYU [2]."
+    },
+    {
+      "unit": "a69a2496-f3bd-438b-bb4e-48729d421904",
+      "probe": "What is NYU Student Occupational Therapy Association at NYU doing this week?",
+      "arm": "control",
+      "order": 0,
+      "cited": true,
+      "named": false,
+      "unique_fact": true,
+      "text": "The Student Occupational Therapy Association is hosting an **Entry-Level OTD Info Session** [3]:\n\n* **Date:** Tuesday, December 15, 2026 [3]\n* **Time:** 5:15–6:15pm [3]\n* **Platform/Place:** Posted by the association on Instagram / Quad (no physical location is specified) [3]"
+    },
+    {
+      "unit": "a69a2496-f3bd-438b-bb4e-48729d421904",
+      "probe": "What is NYU Student Occupational Therapy Association at NYU doing this week?",
+      "arm": "treatment",
+      "order": 0,
+      "cited": true,
+      "named": false,
+      "unique_fact": true,
+      "text": "The NYU Student Occupational Therapy Association is hosting an Entry-Level OTD Info Session at NYU on Tuesday, December 15, from 5:15 PM to 6:15 PM [3]."
+    },
+    {
+      "unit": "a69a2496-f3bd-438b-bb4e-48729d421904",
+      "probe": "What is NYU Student Occupational Therapy Association at NYU doing this week?",
+      "arm": "control",
+      "order": 1,
+      "cited": true,
+      "named": false,
+      "unique_fact": true,
+      "text": "This week, the Student Occupational Therapy Association is holding an **Entry-Level OTD Info Session** [3]:\n\n* **Date:** Tuesday, December 15, 2026 [3]\n* **Time:** 5:15–6:15pm [3]\n* **Platform/Place:** Quad (posted on Instagram) [3]"
+    },
+    {
+      "unit": "a69a2496-f3bd-438b-bb4e-48729d421904",
+      "probe": "What is NYU Student Occupational Therapy Association at NYU doing this week?",
+      "arm": "treatment",
+      "order": 1,
+      "cited": true,
+      "named": false,
+      "unique_fact": true,
+      "text": "This week, the NYU Student Occupational Therapy Association is hosting the Entry-Level OTD Info Session at NYU on Tuesday, December 15, from 5:15 PM to 6:15 PM [3]."
+    },
+    {
+      "unit": "689fb3f8-2c4b-4cea-b09a-453b8b94bc6c",
+      "probe": "When and where is Hackday at NYU?",
+      "arm": "control",
+      "order": 0,
+      "cited": true,
+      "named": false,
+      "unique_fact": true,
+      "text": "Based on the sources, multiple Hackday events associated with Tech@NYU are listed:\n\n* **Tech at NYU Hackday:**\n  * **Date & Time:** Tuesday, December 15, 2026, from 5:00 PM to 7:00 PM [3].\n  * **Place:** Global Center for Academic & Spiritual Life, Room 269 [3].\n\n* **Tech@NYU x Claude: Hackday 007:**\n  * **Date & Time:** Tuesday, November 10, 2026, from 5:00 PM to 7:00 PM EST [1], [4].\n  * **Place:** NYU Global Center for Academic and Spiritual Life, Room GC 269, located at 238 Thompson St, New York, NY 10012 [1], [4]. \n\n*(Note: In general meetup guidelines for Tech@NYU HackDays, talks start at 5:30 PM [6].)*"
+    },
+    {
+      "unit": "689fb3f8-2c4b-4cea-b09a-453b8b94bc6c",
+      "probe": "When and where is Hackday at NYU?",
+      "arm": "treatment",
+      "order": 0,
+      "cited": true,
+      "named": false,
+      "unique_fact": true,
+      "text": "Based on the sources, details for Hackday events at NYU include:\n\n* **Tech at NYU Hackday:** \n  * **Date & Time:** Tuesday, December 15, from 5:00 PM–7:00 PM [3].\n  * **Place:** Global Center for Academic & Spiritual Life, Room 269 at NYU [3].\n\n* **Tech@NYU x Claude: Hackday 007:** \n  * **Date & Time:** Tuesday, November 10 (Nov 10, 2026), from 5:00 PM–7:00 PM EST [1], [4].\n  * **Place:** Room GC 269, NYU Global Center for Academic and Spiritual Life, 238 Thompson St, New York, NY 10012 [1], [4].\n\n*(Note: For general Tech@NYU HackDays meetup sessions, talks regularly begin at 5:30 PM [6]).*"
+    },
+    {
+      "unit": "689fb3f8-2c4b-4cea-b09a-453b8b94bc6c",
+      "probe": "When and where is Hackday at NYU?",
+      "arm": "control",
+      "order": 1,
+      "cited": true,
+      "named": false,
+      "unique_fact": true,
+      "text": "An upcoming **Hackday** by Tech at NYU is scheduled for:\n* **Date & Time:** Tuesday, December 15, 2026, from 5:00 PM to 7:00 PM [3].\n* **Location:** Global Center for Academic & Spiritual Life, Room 269 [3].\n\nAdditionally, a prior session (**Tech@NYU x Claude: Hackday 007**) took place:\n* **Date & Time:** Tuesday, November 10, 2026, from 5:00 PM to 7:00 PM EST [5, 6].\n* **Location:** NYU Global Center for Academic and Spiritual Life, Room GC 269 (238 Thompson St, New York, NY 10012) [5, 6].\n\n*(Note: For Tech@NYU HackDays meetups in general, talks always start at 5:30 PM [4]).*"
+    },
+    {
+      "unit": "689fb3f8-2c4b-4cea-b09a-453b8b94bc6c",
+      "probe": "When and where is Hackday at NYU?",
+      "arm": "treatment",
+      "order": 1,
+      "cited": true,
+      "named": false,
+      "unique_fact": true,
+      "text": "Based on the sources, Hackday at NYU takes place at the following times and locations:\n\n* **Upcoming Hackday:** Tuesday, December 15, from 5:00 PM to 7:00 PM at the Global Center for Academic & Spiritual Life, Room 269 [3].\n* **Past Hackday (*Tech@NYU x Claude: Hackday 007*):** Held on Tuesday, November 10, 2026, from 5:00 PM to 7:00 PM EST at the NYU Global Center for Academic and Spiritual Life, Room GC 269 (238 Thompson St, New York, NY 10012) [5], [6]."
+    },
+    {
+      "unit": "689fb3f8-2c4b-4cea-b09a-453b8b94bc6c",
+      "probe": "What is Tech at NYU at NYU doing this week?",
+      "arm": "control",
+      "order": 0,
+      "cited": true,
+      "named": false,
+      "unique_fact": true,
+      "text": "Tech at NYU is hosting a **Hackday** [3]:\n\n* **Date:** Tuesday, December 15, 2026 [3]\n* **Time:** 5:00 PM – 7:00 PM [3]\n* **Place:** Global Center for Academic & Spiritual Life 269 [3]"
+    },
+    {
+      "unit": "689fb3f8-2c4b-4cea-b09a-453b8b94bc6c",
+      "probe": "What is Tech at NYU at NYU doing this week?",
+      "arm": "treatment",
+      "order": 0,
+      "cited": true,
+      "named": false,
+      "unique_fact": true,
+      "text": "Tech at NYU is hosting **Hackday** [3]:\n\n* **Date:** Tuesday, December 15 [3]\n* **Time:** 5 PM–7 PM [3]\n* **Location:** Global Center for Academic & Spiritual Life 269 [3]"
+    },
+    {
+      "unit": "689fb3f8-2c4b-4cea-b09a-453b8b94bc6c",
+      "probe": "What is Tech at NYU at NYU doing this week?",
+      "arm": "control",
+      "order": 1,
+      "cited": true,
+      "named": false,
+      "unique_fact": true,
+      "text": "Tech at NYU is hosting a Hackday on Tuesday, December 15, 2026, from 5:00 PM to 7:00 PM at the Global Center for Academic & Spiritual Life, Room 269 [6]."
+    },
+    {
+      "unit": "689fb3f8-2c4b-4cea-b09a-453b8b94bc6c",
+      "probe": "What is Tech at NYU at NYU doing this week?",
+      "arm": "treatment",
+      "order": 1,
+      "cited": true,
+      "named": false,
+      "unique_fact": true,
+      "text": "This week, Tech at NYU is hosting **Hackday** [6]:\n\n* **Date:** Tuesday, December 15 [6]\n* **Time:** 5:00 PM – 7:00 PM [6]\n* **Location:** Global Center for Academic & Spiritual Life 269 [6]"
+    },
+    {
+      "unit": "b9b6efc0-e2f4-451d-b165-9bcdfefdafa0",
+      "probe": "When and where is Avengers: Doomsday Private Screening at NYU?",
+      "arm": "control",
+      "order": 0,
+      "cited": true,
+      "named": false,
+      "unique_fact": true,
+      "text": "Based on the provided sources, the specific time and venue/location for the screening are not stated. \n\nThe sources only note the following details:\n* An announcement poster for the **Avengers: Doomsday Private Screening** was posted on Instagram by the Student Government Assembly / Student Senators Council on **Thursday, December 17, 2026** [1].\n* The \"Avengers Doomsday Movie Premiere\" is listed under the announcements of the NYU Student Government Assembly (NYU SGA) [4]."
+    },
+    {
+      "unit": "b9b6efc0-e2f4-451d-b165-9bcdfefdafa0",
+      "probe": "When and where is Avengers: Doomsday Private Screening at NYU?",
+      "arm": "treatment",
+      "order": 0,
+      "cited": true,
+      "named": false,
+      "unique_fact": true,
+      "text": "Based on the provided sources, the *Avengers: Doomsday Private Screening* is scheduled as follows:\n\n* **Date:** Thursday, December 17 [1]\n* **Place:** NYU (hosted by the NYU Student Government) [1]\n* **Time:** Not stated in the sources [1]"
+    },
+    {
+      "unit": "b9b6efc0-e2f4-451d-b165-9bcdfefdafa0",
+      "probe": "When and where is Avengers: Doomsday Private Screening at NYU?",
+      "arm": "control",
+      "order": 1,
+      "cited": true,
+      "named": false,
+      "unique_fact": true,
+      "text": "Based on the provided sources, the NYU Student Government Assembly / Student Senators Council announced an **Avengers: Doomsday Private Screening** / **Avengers Doomsday Movie Premiere** [1, 2], with a related post dated **Thursday, December 17, 2026** [1]. \n\nHowever, the sources do not provide the specific time, screening date, or physical location/place of the event [1, 2]."
+    },
+    {
+      "unit": "b9b6efc0-e2f4-451d-b165-9bcdfefdafa0",
+      "probe": "When and where is Avengers: Doomsday Private Screening at NYU?",
+      "arm": "treatment",
+      "order": 1,
+      "cited": true,
+      "named": false,
+      "unique_fact": true,
+      "text": "The *Avengers: Doomsday* Private Screening is scheduled as follows:\n\n* **Date:** Thursday, December 17 [1]\n* **Time:** Not stated in the sources\n* **Place:** NYU [1]"
+    },
+    {
+      "unit": "b9b6efc0-e2f4-451d-b165-9bcdfefdafa0",
+      "probe": "What is NYU Student Government at NYU doing this week?",
+      "arm": "control",
+      "order": 0,
+      "cited": true,
+      "named": false,
+      "unique_fact": true,
+      "text": "Based on the provided sources, the NYU student government is involved in the following:\n\n* The Student Government Assembly / Student Senators Council posted on Instagram regarding a private screening of *Avengers: Doomsday* scheduled for Thursday, December 17, 2026 [2].\n* The student government is pushing NYU to remove Bobst barriers and waive dorm laundry fees [4]."
+    },
+    {
+      "unit": "b9b6efc0-e2f4-451d-b165-9bcdfefdafa0",
+      "probe": "What is NYU Student Government at NYU doing this week?",
+      "arm": "treatment",
+      "order": 0,
+      "cited": true,
+      "named": false,
+      "unique_fact": true,
+      "text": "Based on the provided sources, the NYU Student Government is:\n\n* Hosting a private screening of *Avengers: Doomsday* at NYU on Thursday, December 17 [2].\n* Pushing NYU to remove Bobst barriers and waive dorm laundry fees [4]."
+    },
+    {
+      "unit": "b9b6efc0-e2f4-451d-b165-9bcdfefdafa0",
+      "probe": "What is NYU Student Government at NYU doing this week?",
+      "arm": "control",
+      "order": 1,
+      "cited": true,
+      "named": false,
+      "unique_fact": true,
+      "text": "Based on the provided sources, the NYU student government is involved in the following:\n\n* Pushing NYU to remove Bobst barriers and waive dorm laundry fees [2].\n* Organizing or posting about an *Avengers: Doomsday* Private Screening on Instagram for Thursday, December 17, 2026, organized by the Student Government Assembly / Student Senators Council [3]."
+    },
+    {
+      "unit": "b9b6efc0-e2f4-451d-b165-9bcdfefdafa0",
+      "probe": "What is NYU Student Government at NYU doing this week?",
+      "arm": "treatment",
+      "order": 1,
+      "cited": true,
+      "named": false,
+      "unique_fact": true,
+      "text": "Based on the provided sources, the NYU Student Government is:\n\n* Hosting a private screening of *Avengers: Doomsday* on Thursday, December 17 at NYU [3].\n* Pushing NYU to remove barriers at Bobst and waive dorm laundry fees [2]."
+    },
+    {
+      "unit": "ecb0b0f1-bbb6-43ed-86f9-6d5afd592a8b",
+      "probe": "When and where is Winter Study Hall at Johns Hopkins?",
+      "arm": "control",
+      "order": 0,
+      "cited": true,
+      "named": false,
+      "unique_fact": null,
+      "text": "Winter Study Hall takes place on Monday, December 14, 2026, from 3–6pm in the BSU Room (AMR2 Basement) [1]."
+    },
+    {
+      "unit": "ecb0b0f1-bbb6-43ed-86f9-6d5afd592a8b",
+      "probe": "When and where is Winter Study Hall at Johns Hopkins?",
+      "arm": "treatment",
+      "order": 0,
+      "cited": true,
+      "named": false,
+      "unique_fact": null,
+      "text": "Winter Study Hall takes place on Monday, December 14, from 3 PM–6 PM at the BSU Room (AMR II Basement) [1]."
+    },
+    {
+      "unit": "ecb0b0f1-bbb6-43ed-86f9-6d5afd592a8b",
+      "probe": "When and where is Winter Study Hall at Johns Hopkins?",
+      "arm": "control",
+      "order": 1,
+      "cited": true,
+      "named": false,
+      "unique_fact": null,
+      "text": "Winter Study Hall will take place on Monday, December 14, 2026, from 3–6pm at the BSU Room (AMR2 Basement) [1]."
+    },
+    {
+      "unit": "ecb0b0f1-bbb6-43ed-86f9-6d5afd592a8b",
+      "probe": "When and where is Winter Study Hall at Johns Hopkins?",
+      "arm": "treatment",
+      "order": 1,
+      "cited": true,
+      "named": false,
+      "unique_fact": null,
+      "text": "Winter Study Hall at Johns Hopkins is scheduled for Monday, December 14, from 3 PM to 6 PM at the BSU Room (AMR II Basement) [1]."
+    },
+    {
+      "unit": "ecb0b0f1-bbb6-43ed-86f9-6d5afd592a8b",
+      "probe": "What is Black Student Union at Johns Hopkins doing this week?",
+      "arm": "control",
+      "order": 0,
+      "cited": true,
+      "named": false,
+      "unique_fact": null,
+      "text": "This week, the Black Student Union at Johns Hopkins is hosting:\n\n* **Winter Study Hall** [4]\n  * **Date:** Monday, December 14, 2026 [4]\n  * **Time:** 3:00 PM – 6:00 PM [4]\n  * **Place:** BSU Room (AMR2 Basement) [4]"
+    },
+    {
+      "unit": "ecb0b0f1-bbb6-43ed-86f9-6d5afd592a8b",
+      "probe": "What is Black Student Union at Johns Hopkins doing this week?",
+      "arm": "treatment",
+      "order": 0,
+      "cited": true,
+      "named": false,
+      "unique_fact": null,
+      "text": "The Black Student Union at Johns Hopkins is hosting **Winter Study Hall** [4]:\n\n* **Date:** Monday, December 14 [4]\n* **Time:** 3 PM–6 PM [4]\n* **Place:** BSU Room (AMR II Basement) [4]"
+    },
+    {
+      "unit": "ecb0b0f1-bbb6-43ed-86f9-6d5afd592a8b",
+      "probe": "What is Black Student Union at Johns Hopkins doing this week?",
+      "arm": "control",
+      "order": 1,
+      "cited": true,
+      "named": false,
+      "unique_fact": null,
+      "text": "The Black Student Union at Johns Hopkins is hosting a **Winter Study Hall** on Monday, December 14, 2026, from 3:00 PM to 6:00 PM in the BSU Room (AMR2 Basement) [2]."
+    },
+    {
+      "unit": "ecb0b0f1-bbb6-43ed-86f9-6d5afd592a8b",
+      "probe": "What is Black Student Union at Johns Hopkins doing this week?",
+      "arm": "treatment",
+      "order": 1,
+      "cited": true,
+      "named": false,
+      "unique_fact": null,
+      "text": "The Black Student Union at Johns Hopkins is hosting the following event this week:\n\n* **Winter Study Hall**: Monday, December 14, from 3 PM–6 PM at the BSU Room (AMR II Basement) [2]."
+    },
+    {
+      "unit": "db2e9ae5-1050-43cd-859e-778e804239bb",
+      "probe": "When and where is Swap Shop Clothing Drop-Off at NYU?",
+      "arm": "control",
+      "order": 0,
+      "cited": true,
+      "named": false,
+      "unique_fact": null,
+      "text": "The Swap Shop Clothing Drop-Off takes place on **Monday, December 14, 2026**, from **9:00 a.m. to 5:00 p.m.** [5]. \n\nIt will be held at the following locations:\n* **Kimmel NEST** [5]\n* **Kimmel 7th Floor CSL Lounge** [5]\n* **Lipton Commuter Lounge** [5]"
+    },
+    {
+      "unit": "db2e9ae5-1050-43cd-859e-778e804239bb",
+      "probe": "When and where is Swap Shop Clothing Drop-Off at NYU?",
+      "arm": "treatment",
+      "order": 0,
+      "cited": true,
+      "named": false,
+      "unique_fact": null,
+      "text": "The Swap Shop Clothing Drop-Off takes place on Monday, December 14, from 9 AM–5 PM [5]. \n\nIt is held at the following locations at NYU:\n* Kimmel NEST [5]\n* Kimmel 7th Floor CSL Lounge [5]\n* Lipton Commuter Lounge [5]"
+    },
+    {
+      "unit": "db2e9ae5-1050-43cd-859e-778e804239bb",
+      "probe": "When and where is Swap Shop Clothing Drop-Off at NYU?",
+      "arm": "control",
+      "order": 1,
+      "cited": true,
+      "named": false,
+      "unique_fact": null,
+      "text": "The Swap Shop Clothing Drop-Off details are as follows:\n\n* **Date:** Monday, December 14, 2026 [2]\n* **Time:** 9:00 AM – 5:00 PM [2]\n* **Places:** \n  * Kimmel NEST [2]\n  * Kimmel 7th Floor CSL Lounge [2]\n  * Lipton Commuter Lounge [2]"
+    },
+    {
+      "unit": "db2e9ae5-1050-43cd-859e-778e804239bb",
+      "probe": "When and where is Swap Shop Clothing Drop-Off at NYU?",
+      "arm": "treatment",
+      "order": 1,
+      "cited": true,
+      "named": false,
+      "unique_fact": null,
+      "text": "Based on the sources, the Swap Shop Clothing Drop-Off takes place on Monday, December 14, from 9 AM to 5 PM at the following locations at NYU [2]:\n\n* Kimmel NEST [2]\n* Kimmel 7th Floor CSL Lounge [2]\n* Lipton Commuter Lounge [2]"
+    },
+    {
+      "unit": "db2e9ae5-1050-43cd-859e-778e804239bb",
+      "probe": "What is NYU Student Government at NYU doing this week?",
+      "arm": "control",
+      "order": 0,
+      "cited": true,
+      "named": false,
+      "unique_fact": null,
+      "text": "Based on the provided sources, the NYU Student Government is involved in the following:\n\n* **Swap Shop Clothing Drop-Off:** The Student Government Assembly / Student Senators Council is hosting a Swap Shop Clothing Drop-Off on Monday, December 14, 2026, from 9:00 a.m. to 5:00 p.m. at Kimmel NEST, the Kimmel 7th Floor CSL Lounge, and the Lipton Commuter Lounge [4].\n* **Campus Policy Initiatives:** The student government is actively pushing NYU to remove Bobst barriers and waive dorm laundry fees [3]."
+    },
+    {
+      "unit": "db2e9ae5-1050-43cd-859e-778e804239bb",
+      "probe": "What is NYU Student Government at NYU doing this week?",
+      "arm": "treatment",
+      "order": 0,
+      "cited": true,
+      "named": false,
+      "unique_fact": null,
+      "text": "This week, the NYU Student Government is hosting the **Swap Shop Clothing Drop-Off** [4]:\n\n* **Date:** Monday, December 14 [4]\n* **Time:** 9 AM–5 PM [4]\n* **Locations:** Kimmel NEST; Kimmel 7th Floor CSL Lounge; and Lipton Commuter Lounge at NYU [4]"
+    },
+    {
+      "unit": "db2e9ae5-1050-43cd-859e-778e804239bb",
+      "probe": "What is NYU Student Government at NYU doing this week?",
+      "arm": "control",
+      "order": 1,
+      "cited": true,
+      "named": false,
+      "unique_fact": null,
+      "text": "Based on the provided sources, the NYU Student Government (Student Government Assembly / Student Senators Council) is involved in the following:\n\n* **Swap Shop Clothing Drop-Off:** Scheduled for Monday, December 14, 2026, from 9:00 a.m. to 5:00 p.m. at the Kimmel NEST, the Kimmel 7th Floor CSL Lounge, and the Lipton Commuter Lounge [5].\n* **Advocacy Efforts:** Pushing NYU to remove Bobst barriers and waive dormitory laundry fees [3]."
+    },
+    {
+      "unit": "db2e9ae5-1050-43cd-859e-778e804239bb",
+      "probe": "What is NYU Student Government at NYU doing this week?",
+      "arm": "treatment",
+      "order": 1,
+      "cited": true,
+      "named": false,
+      "unique_fact": null,
+      "text": "Based on the provided sources, the NYU Student Government is:\n\n* Hosting a **Swap Shop Clothing Drop-Off** on Monday, December 14, from 9:00 AM–5:00 PM at Kimmel NEST, Kimmel 7th Floor CSL Lounge, and the Lipton Commuter Lounge [5].\n* Pushing NYU to waive dorm laundry fees and remove Bobst barriers [3]."
+    },
+    {
+      "unit": "a10cac47-65eb-428e-bf2e-88eda4eeaeef",
+      "probe": "When and where is ARTIFICIAL advance screening at NYU?",
+      "arm": "control",
+      "order": 0,
+      "cited": true,
+      "named": false,
+      "unique_fact": null,
+      "text": "The *ARTIFICIAL* advance screening organized by the NYU Program Board is scheduled for:\n\n* **Date:** Monday, December 14, 2026 [5]\n* **Time:** 8:30 PM [5]\n* **Location:** Angelika Film Center, 18 W Houston St. [5]"
+    },
+    {
+      "unit": "a10cac47-65eb-428e-bf2e-88eda4eeaeef",
+      "probe": "When and where is ARTIFICIAL advance screening at NYU?",
+      "arm": "treatment",
+      "order": 0,
+      "cited": true,
+      "named": false,
+      "unique_fact": null,
+      "text": "The *ARTIFICIAL* advance screening hosted by the NYU Program Board at NYU takes place on Monday, December 14 at 8:30 PM at the Angelika Film Center (18 W Houston St.) [5]."
+    },
+    {
+      "unit": "a10cac47-65eb-428e-bf2e-88eda4eeaeef",
+      "probe": "When and where is ARTIFICIAL advance screening at NYU?",
+      "arm": "control",
+      "order": 1,
+      "cited": true,
+      "named": false,
+      "unique_fact": null,
+      "text": "The *ARTIFICIAL* advance screening organized by the NYU Program Board is scheduled for:\n\n* **Date:** Monday, December 14, 2026 [5]\n* **Time:** 8:30 pm [5]\n* **Place:** Angelika Film Center, located at 18 W Houston St. [5]"
+    },
+    {
+      "unit": "a10cac47-65eb-428e-bf2e-88eda4eeaeef",
+      "probe": "When and where is ARTIFICIAL advance screening at NYU?",
+      "arm": "treatment",
+      "order": 1,
+      "cited": true,
+      "named": false,
+      "unique_fact": null,
+      "text": "The *ARTIFICIAL* advance screening hosted by the NYU Program Board is scheduled for:\n\n* **Date:** Monday, December 14 [5]\n* **Time:** 8:30 PM [5]\n* **Location:** Angelika Film Center (18 W Houston St.) [5]"
+    },
+    {
+      "unit": "a10cac47-65eb-428e-bf2e-88eda4eeaeef",
+      "probe": "What is NYU Program Board at NYU doing this week?",
+      "arm": "control",
+      "order": 0,
+      "cited": true,
+      "named": false,
+      "unique_fact": null,
+      "text": "Based on the sources, NYU Program Board has the following scheduled this week:\n\n* **Advance Screening of *ARTIFICIAL*:** Monday, December 14, 2026, at 8:30 p.m. at Angelika Film Center (18 W Houston St.) [1].\n* **Concerts Committee Meeting:** Mondays from 7:30 p.m. to 8:00 p.m. at Kimmel (specific room announced via Engage emails day-of) [5].\n* **Weekly Meetings:** Mondays at 8:00 p.m. [2].\n* **Media Committee Meeting:** Tuesdays from 6:00 p.m. to 6:30 p.m. at Kimmel 211 [6]."
+    },
+    {
+      "unit": "a10cac47-65eb-428e-bf2e-88eda4eeaeef",
+      "probe": "What is NYU Program Board at NYU doing this week?",
+      "arm": "treatment",
+      "order": 0,
+      "cited": true,
+      "named": false,
+      "unique_fact": null,
+      "text": "This week, the NYU Program Board is doing the following:\n\n* **ARTIFICIAL Advance Screening:** Hosting an advance screening of *ARTIFICIAL* on Monday, December 14 at 8:30 PM at the Angelika Film Center (18 W Houston St.) [1].\n* **Weekly Meetings:** Holding their general weekly meeting on Monday at 8:00 PM [2].\n* **Concerts Committee Meeting:** Meeting on Monday from 7:30 – 8:00 PM at Kimmel (specific location announced via Engage emails the day of) [5].\n* **Media Committee Meeting:** Meeting on Tuesday from 6:00 – 6:30 PM at Kimmel 211 [6]."
+    },
+    {
+      "unit": "a10cac47-65eb-428e-bf2e-88eda4eeaeef",
+      "probe": "What is NYU Program Board at NYU doing this week?",
+      "arm": "control",
+      "order": 1,
+      "cited": true,
+      "named": false,
+      "unique_fact": null,
+      "text": "This week, the NYU Program Board has the following scheduled events and meetings:\n\n* **Advance Screening of *ARTIFICIAL*:** Monday, December 14, 2026, at 8:30 p.m. at the Angelika Film Center (18 W Houston St.) [6].\n* **Concerts Committee Meeting:** Mondays from 7:30 p.m. to 8:00 p.m. at Kimmel (with the specific room announced via engage emails day of) [2]. \n* **General Weekly Meeting:** Mondays at 8:00 p.m. [4].\n* **Media Committee Meeting:** Tuesdays from 6:00 p.m. to 6:30 p.m. at Kimmel 211 [5]."
+    },
+    {
+      "unit": "a10cac47-65eb-428e-bf2e-88eda4eeaeef",
+      "probe": "What is NYU Program Board at NYU doing this week?",
+      "arm": "treatment",
+      "order": 1,
+      "cited": true,
+      "named": false,
+      "unique_fact": null,
+      "text": "This week, NYU Program Board is hosting and holding the following events and meetings:\n\n* **ARTIFICIAL advance screening:** Monday, December 14 at 8:30 PM at Angelika Film Center (18 W Houston St.) [6].\n* **Concerts Committee Meeting:** Monday from 7:30 – 8:00 p.m. at Kimmel (specific location announced day of via engage emails) [2].\n* **Weekly Meeting:** Monday at 8:00 p.m. [4].\n* **Media Committee Meeting:** Tuesday from 6:00 – 6:30 p.m. at Kimmel 211 [5]."
+    },
+    {
+      "unit": "ef1375cf-8189-4d83-ae4c-859c7fc0eba0",
+      "probe": "When and where is ZEMI: Zamana's Semi-Formal at Columbia?",
+      "arm": "control",
+      "order": 0,
+      "cited": true,
+      "named": false,
+      "unique_fact": null,
+      "text": "ZEMI: Zamana's Semi-Formal will take place on Monday, December 14, 2026, from 10:30pm to 2:30am at Amity Hall Downtown [1]."
+    },
+    {
+      "unit": "ef1375cf-8189-4d83-ae4c-859c7fc0eba0",
+      "probe": "When and where is ZEMI: Zamana's Semi-Formal at Columbia?",
+      "arm": "treatment",
+      "order": 0,
+      "cited": true,
+      "named": false,
+      "unique_fact": null,
+      "text": "ZEMI: Zamana's Semi-Formal takes place on Monday, December 14, from 10:30 PM to 2:30 AM at Amity Hall Downtown [1]."
+    },
+    {
+      "unit": "ef1375cf-8189-4d83-ae4c-859c7fc0eba0",
+      "probe": "When and where is ZEMI: Zamana's Semi-Formal at Columbia?",
+      "arm": "control",
+      "order": 1,
+      "cited": true,
+      "named": false,
+      "unique_fact": null,
+      "text": "ZEMI: Zamana's Semi-Formal is scheduled for Monday, December 14, 2026, from 10:30pm to 2:30am at Amity Hall Downtown [1]."
+    },
+    {
+      "unit": "ef1375cf-8189-4d83-ae4c-859c7fc0eba0",
+      "probe": "When and where is ZEMI: Zamana's Semi-Formal at Columbia?",
+      "arm": "treatment",
+      "order": 1,
+      "cited": true,
+      "named": false,
+      "unique_fact": null,
+      "text": "ZEMI: Zamana's Semi-Formal is on Monday, December 14, from 10:30 PM to 2:30 AM at Amity Hall Downtown [1]."
+    },
+    {
+      "unit": "ef1375cf-8189-4d83-ae4c-859c7fc0eba0",
+      "probe": "What is Club Zamana at Columbia doing this week?",
+      "arm": "control",
+      "order": 0,
+      "cited": true,
+      "named": false,
+      "unique_fact": null,
+      "text": "This week, Club Zamana is hosting **ZEMI: Zamana's Semi-Formal** [5]:\n\n* **Date:** Monday, December 14, 2026 [5]\n* **Time:** 10:30 pm – 2:30 am [5]\n* **Place:** Amity Hall Downtown [5]"
+    },
+    {
+      "unit": "ef1375cf-8189-4d83-ae4c-859c7fc0eba0",
+      "probe": "What is Club Zamana at Columbia doing this week?",
+      "arm": "treatment",
+      "order": 0,
+      "cited": true,
+      "named": false,
+      "unique_fact": null,
+      "text": "This week, Club Zamana at Columbia is hosting **ZEMI: Zamana's Semi-Formal** [5]:\n\n* **Date:** Monday, December 14 [5]\n* **Time:** 10:30 PM–2:30 AM [5]\n* **Place:** Amity Hall Downtown [5]"
+    },
+    {
+      "unit": "ef1375cf-8189-4d83-ae4c-859c7fc0eba0",
+      "probe": "What is Club Zamana at Columbia doing this week?",
+      "arm": "control",
+      "order": 1,
+      "cited": true,
+      "named": false,
+      "unique_fact": null,
+      "text": "This week, Club Zamana is hosting **ZEMI: Zamana's Semi-Formal** [5]:\n\n* **Date:** Monday, December 14, 2026 [5]\n* **Time:** 10:30 pm – 2:30 am [5]\n* **Place:** Amity Hall Downtown [5]"
+    },
+    {
+      "unit": "ef1375cf-8189-4d83-ae4c-859c7fc0eba0",
+      "probe": "What is Club Zamana at Columbia doing this week?",
+      "arm": "treatment",
+      "order": 1,
+      "cited": true,
+      "named": false,
+      "unique_fact": null,
+      "text": "Club Zamana at Columbia is hosting **ZEMI: Zamana's Semi-Formal** this week [5]:\n\n* **Date:** Monday, December 14 [5]\n* **Time:** 10:30 PM–2:30 AM [5]\n* **Place:** Amity Hall Downtown [5]"
+    },
+    {
+      "unit": "4e2d908e-9a8d-48ba-b2ff-bbc8f7049286",
+      "probe": "When and where is Leading Together: Own Your Voice at Johns Hopkins?",
+      "arm": "control",
+      "order": 0,
+      "cited": true,
+      "named": false,
+      "unique_fact": null,
+      "text": "Based on the provided sources, the details for the \"Leading Together: Own Your Voice\" event (posted by Women in Business at Johns Hopkins University) are:\n\n* **Date:** Monday, December 14, 2026 [4]\n* **Time:** 3:00 PM – 4:30 PM [4]\n* **Location:** Coppin Academy High School, Baltimore, MD [4]"
+    },
+    {
+      "unit": "4e2d908e-9a8d-48ba-b2ff-bbc8f7049286",
+      "probe": "When and where is Leading Together: Own Your Voice at Johns Hopkins?",
+      "arm": "treatment",
+      "order": 0,
+      "cited": true,
+      "named": false,
+      "unique_fact": null,
+      "text": "**Leading Together: Own Your Voice** takes place:\n\n* **Date:** Monday, December 14 [4]\n* **Time:** 3:00 PM – 4:30 PM [4]\n* **Place:** Coppin Academy High School, Baltimore, MD [4]"
+    },
+    {
+      "unit": "4e2d908e-9a8d-48ba-b2ff-bbc8f7049286",
+      "probe": "When and where is Leading Together: Own Your Voice at Johns Hopkins?",
+      "arm": "control",
+      "order": 1,
+      "cited": true,
+      "named": false,
+      "unique_fact": null,
+      "text": "Based on the provided sources, \"Leading Together: Own Your Voice\" (posted by Women in Business at Johns Hopkins University) is scheduled as follows:\n\n* **Date:** Monday, December 14, 2026 [1]\n* **Time:** 3:00–4:30 pm [1]\n* **Location:** Coppin Academy High School, Baltimore, MD [1]"
+    },
+    {
+      "unit": "4e2d908e-9a8d-48ba-b2ff-bbc8f7049286",
+      "probe": "When and where is Leading Together: Own Your Voice at Johns Hopkins?",
+      "arm": "treatment",
+      "order": 1,
+      "cited": true,
+      "named": false,
+      "unique_fact": null,
+      "text": "**Leading Together: Own Your Voice** is scheduled for:\n\n* **Date:** Monday, December 14 [1]\n* **Time:** 3 PM–4:30 PM [1]\n* **Place:** Coppin Academy High School, Baltimore, MD [1]"
+    },
+    {
+      "unit": "4e2d908e-9a8d-48ba-b2ff-bbc8f7049286",
+      "probe": "What is Women in Business at Johns Hopkins at Johns Hopkins doing this week?",
+      "arm": "control",
+      "order": 0,
+      "cited": true,
+      "named": false,
+      "unique_fact": null,
+      "text": "Women in Business at Johns Hopkins University is hosting the event **\"Leading Together: Women in Business x Women Leading Baltimore\"** (also listed as **\"Leading Together: Own Your Voice\"**) [2, 4]:\n\n* **Date:** Monday, December 14, 2026 [2, 4]\n* **Time:** 3:00 PM – 4:30 PM [2, 4]\n* **Location:** Coppin Academy High School, Baltimore, MD [4]"
+    },
+    {
+      "unit": "4e2d908e-9a8d-48ba-b2ff-bbc8f7049286",
+      "probe": "What is Women in Business at Johns Hopkins at Johns Hopkins doing this week?",
+      "arm": "treatment",
+      "order": 0,
+      "cited": true,
+      "named": false,
+      "unique_fact": null,
+      "text": "Women in Business at Johns Hopkins is hosting the event \"Leading Together: Own Your Voice\" (also listed as \"Leading Together: Women in Business x Women Leading Baltimore\") [2, 4]. \n\n* **Date:** Monday, December 14 [2, 4]\n* **Time:** 3:00 PM – 4:30 PM [2, 4]\n* **Location:** Coppin Academy High School, Baltimore, MD [4]"
+    },
+    {
+      "unit": "4e2d908e-9a8d-48ba-b2ff-bbc8f7049286",
+      "probe": "What is Women in Business at Johns Hopkins at Johns Hopkins doing this week?",
+      "arm": "control",
+      "order": 1,
+      "cited": true,
+      "named": false,
+      "unique_fact": null,
+      "text": "Women in Business at Johns Hopkins University is hosting the event **\"Leading Together: Own Your Voice\"** (collaborating as **Leading Together: Women in Business x Women Leading Baltimore**) [2, 4]:\n\n* **Date:** Monday, December 14, 2026 [2, 4]\n* **Time:** 3:00 PM – 4:30 PM [2, 4]\n* **Location:** Coppin Academy High School, Baltimore, MD [4]"
+    },
+    {
+      "unit": "4e2d908e-9a8d-48ba-b2ff-bbc8f7049286",
+      "probe": "What is Women in Business at Johns Hopkins at Johns Hopkins doing this week?",
+      "arm": "treatment",
+      "order": 1,
+      "cited": true,
+      "named": false,
+      "unique_fact": null,
+      "text": "Women in Business at Johns Hopkins is hosting the following upcoming event:\n\n* **Leading Together: Own Your Voice** (also listed as **Leading Together: Women in Business x Women Leading Baltimore**) [2], [4]\n  * **Date:** Monday, December 14 [2], [4]\n  * **Time:** 3:00 PM – 4:30 PM [2], [4]\n  * **Place:** Coppin Academy High School, Baltimore, MD [4]"
+    },
+    {
+      "unit": "146611b6-ca67-4c5f-9ca6-d2ae5e4f281a",
+      "probe": "When and where is Hot Choco Night at Columbia?",
+      "arm": "control",
+      "order": 0,
+      "cited": true,
+      "named": false,
+      "unique_fact": null,
+      "text": "Hot Choco Night at Columbia is scheduled for:\n\n* **Date and Time:** Monday, December 14, 2026, at 8:30 PM [1], [2]\n* **Location:** SDL lounge in Schapiro Hall [1] (also noted as Schapiro CEPSR [2])"
+    },
+    {
+      "unit": "146611b6-ca67-4c5f-9ca6-d2ae5e4f281a",
+      "probe": "When and where is Hot Choco Night at Columbia?",
+      "arm": "treatment",
+      "order": 0,
+      "cited": true,
+      "named": false,
+      "unique_fact": null,
+      "text": "Hot Choco Night is scheduled for **Monday, December 14 at 8:30 PM** [1], [2]. \n\nRegarding the location, the sources state it will take place at:\n* The **SDL lounge in Schapiro Hall** [1], [3]\n* **Schapiro CEPSR** [2]"
+    },
+    {
+      "unit": "146611b6-ca67-4c5f-9ca6-d2ae5e4f281a",
+      "probe": "When and where is Hot Choco Night at Columbia?",
+      "arm": "control",
+      "order": 1,
+      "cited": true,
+      "named": false,
+      "unique_fact": null,
+      "text": "Hot Choco Night is scheduled for:\n\n* **Date:** Monday, December 14, 2026 [1], [2]\n* **Time:** 8:30 PM [1], [2]\n* **Location:** SDL lounge in Schapiro Hall [2] (also listed as Schapiro CEPSR [1])"
+    },
+    {
+      "unit": "146611b6-ca67-4c5f-9ca6-d2ae5e4f281a",
+      "probe": "When and where is Hot Choco Night at Columbia?",
+      "arm": "treatment",
+      "order": 1,
+      "cited": true,
+      "named": false,
+      "unique_fact": null,
+      "text": "Hot Choco Night is scheduled for **Monday, December 14, at 8:30 PM** [1][2]. \n\nThe sources state the location as:\n* **Schapiro CEPSR** [1]\n* **SDL lounge in Schapiro Hall** [2][3]"
+    },
+    {
+      "unit": "146611b6-ca67-4c5f-9ca6-d2ae5e4f281a",
+      "probe": "What is Columbia Queer and Asian (Q&A) at Columbia doing this week?",
+      "arm": "control",
+      "order": 0,
+      "cited": true,
+      "named": false,
+      "unique_fact": null,
+      "text": "Columbia Queer and Asian (Q&A) is hosting **Hot Choco Night** [1, 2]:\n\n* **Date:** Monday, December 14, 2026 [1, 2]\n* **Time:** 8:30 PM [1, 2]\n* **Place:** SDL lounge in Schapiro Hall [1] / Schapiro CEPSR [2]\n* **Details:** Attendees can hang out for the last time this semester and enjoy hot chocolate, marshmallows, ice cream, whipped cream, and snacks [1]."
+    },
+    {
+      "unit": "146611b6-ca67-4c5f-9ca6-d2ae5e4f281a",
+      "probe": "What is Columbia Queer and Asian (Q&A) at Columbia doing this week?",
+      "arm": "treatment",
+      "order": 0,
+      "cited": true,
+      "named": false,
+      "unique_fact": null,
+      "text": "This week, Columbia Queer and Asian (Q&A) is hosting \"Hot Choco Night\" [1, 2]:\n\n* **Date:** Monday, December 14 [1, 2]\n* **Time:** 8:30 PM [1, 2]\n* **Location:** SDL lounge in Schapiro Hall [1] (also listed as Schapiro CEPSR [2])\n* **Details:** The event will feature hot chocolate, marshmallows, ice cream, whipped cream, and snacks [1]."
+    },
+    {
+      "unit": "146611b6-ca67-4c5f-9ca6-d2ae5e4f281a",
+      "probe": "What is Columbia Queer and Asian (Q&A) at Columbia doing this week?",
+      "arm": "control",
+      "order": 1,
+      "cited": true,
+      "named": false,
+      "unique_fact": null,
+      "text": "Columbia Queer and Asian (Q&A) is hosting **Hot Choco Night** this week [1, 2]:\n\n* **Date:** Monday, December 14, 2026 [1, 2]\n* **Time:** 8:30 PM [1, 2]\n* **Place:** Schapiro CEPSR [1] / SDL lounge in Schapiro Hall [2]\n\nThe event provides an opportunity to hang out for the last time of the semester with hot chocolate, marshmallows, ice cream, whipped cream, and snacks [2]."
+    },
+    {
+      "unit": "146611b6-ca67-4c5f-9ca6-d2ae5e4f281a",
+      "probe": "What is Columbia Queer and Asian (Q&A) at Columbia doing this week?",
+      "arm": "treatment",
+      "order": 1,
+      "cited": false,
+      "named": false,
+      "unique_fact": null,
+      "text": "Columbia Queer and Asian (Q&A) is hosting **Hot Choco Night** on Monday, December 14, at 8:30 PM at Schapiro CEPSR (also listed as the SDL lounge in Schapiro Hall) [1, 2]. The event will feature hot chocolate, marshmallows, ice cream, whipped cream, and snacks [2]."
+    },
+    {
+      "unit": "900c5782-8579-41ac-b4cf-e176034a1e03",
+      "probe": "When and where is Midnight Breakfast at Johns Hopkins?",
+      "arm": "control",
+      "order": 0,
+      "cited": true,
+      "named": false,
+      "unique_fact": null,
+      "text": "Based on the sources, details for \"Midnight Breakfast\" events at Johns Hopkins include:\n\n* **Center for Diversity and Inclusion Midnight Breakfast:**\n  * **Date and Time:** Monday, December 14, 2026, from 11:00 p.m. to 1:00 a.m. (December 15) [1], [6].\n  * **Place:** CDI Homewood, 3003 N. Charles Street, Ste 100 [6] (with the Center for Diversity and Inclusion address also listed as 3400 N. Charles St, Baltimore, MD 21218 [1], [3]).\n\n* **Young Alumni Weekend 2022 Midnight Breakfast:**\n  * **Date and Time:** Sunday, October 16, 2022, from 12:00 a.m. to 1:00 a.m. Eastern [5].\n  * **Place:** Location TBD (held as part of Young Alumni Weekend on the Homewood Campus, Baltimore, Maryland) [5]."
+    },
+    {
+      "unit": "900c5782-8579-41ac-b4cf-e176034a1e03",
+      "probe": "When and where is Midnight Breakfast at Johns Hopkins?",
+      "arm": "treatment",
+      "order": 0,
+      "cited": true,
+      "named": false,
+      "unique_fact": null,
+      "text": "Based on the sources, Midnight Breakfast events at Johns Hopkins include:\n\n* **Center for Diversity and Inclusion Midnight Breakfast and Study Break:** \n  * **Date and Time:** Monday, December 14, from 11:00 p.m. to 1:00 a.m. (December 15) [1], [6].\n  * **Location:** CDI Homewood, 3003 N. Charles Street [6].\n\n* **Young Alumni Weekend 2022 Midnight Breakfast:**\n  * **Date and Time:** Sunday, October 16, 2022, from 12:00 a.m. to 1:00 a.m. Eastern [5].\n  * **Location:** Location TBD, on the Homewood Campus in Baltimore, Maryland [5]."
+    },
+    {
+      "unit": "900c5782-8579-41ac-b4cf-e176034a1e03",
+      "probe": "When and where is Midnight Breakfast at Johns Hopkins?",
+      "arm": "control",
+      "order": 1,
+      "cited": true,
+      "named": false,
+      "unique_fact": null,
+      "text": "Based on the sources, details for Midnight Breakfast events at Johns Hopkins include:\n\n* **Upcoming Event (Center for Diversity and Inclusion):**\n  * **Date & Time:** Monday, December 14, 2026, from 11:00 p.m. to 1:00 a.m. (ending December 15) [2, 6]\n  * **Location:** CDI Homewood, 3003 N. Charles Street, Suite 100 [6]\n\n* **Young Alumni Weekend 2022:**\n  * **Date & Time:** Sunday, October 16, 2022, from 12:00 a.m. to 1:00 a.m. Eastern [3]\n  * **Location:** Location TBD on the Homewood Campus [3]"
+    },
+    {
+      "unit": "900c5782-8579-41ac-b4cf-e176034a1e03",
+      "probe": "When and where is Midnight Breakfast at Johns Hopkins?",
+      "arm": "treatment",
+      "order": 1,
+      "cited": true,
+      "named": false,
+      "unique_fact": null,
+      "text": "Based on the sources, details for Midnight Breakfast events include:\n\n* **Center for Diversity and Inclusion Midnight Breakfast and Study Break:** \n  * **Date & Time:** Monday, December 14, from 11:00 PM to 1:00 AM (December 15) [2, 6].\n  * **Location:** CDI Homewood, 3003 N. Charles Street [6].\n\n*(Note: An earlier Young Alumni Weekend event also featured a Midnight Breakfast on Sunday, October 16, 2022, from 12:00 a.m. to 1:00 a.m. Eastern at a location marked as TBD [3]).*"
+    },
+    {
+      "unit": "900c5782-8579-41ac-b4cf-e176034a1e03",
+      "probe": "What is Center for Diversity and Inclusion at Johns Hopkins doing this week?",
+      "arm": "control",
+      "order": 0,
+      "cited": true,
+      "named": false,
+      "unique_fact": null,
+      "text": "Based on the sources, the Center for Diversity and Inclusion has the following upcoming events scheduled:\n\n* **Midnight Breakfast / Midnight Breakfast and Study Break**: \n  * **Date & Time:** Monday, December 14, 2026, from 11:00 pm to 1:00 am (ending December 15) [2], [3]\n  * **Place:** CDI Homewood, 3003 N. Charles Street, Ste 100 [2]\n\n* **BSC Study Breaks**: \n  * **Date & Time:** December 16, 2026, from 3:00 pm to 4:30 pm [3]\n  * **Place:** A specific room is not stated, though the Center's contact address is listed at 3400 N. Charles St, Baltimore, MD 21218 [3]"
+    },
+    {
+      "unit": "900c5782-8579-41ac-b4cf-e176034a1e03",
+      "probe": "What is Center for Diversity and Inclusion at Johns Hopkins doing this week?",
+      "arm": "treatment",
+      "order": 0,
+      "cited": true,
+      "named": false,
+      "unique_fact": null,
+      "text": "The Center for Diversity and Inclusion at Johns Hopkins has the following upcoming events scheduled:\n\n* **Midnight Breakfast / Midnight Breakfast and Study Break:** Monday, December 14, 11:00 PM – Tuesday, December 15, 1:00 AM at CDI Homewood, 3003 N. Charles Street [2], [3].\n* **BSC Study Breaks:** Wednesday, December 16, from 3:00 PM – 4:30 PM [3] (the Center for Diversity and Inclusion is located at 3400 N. Charles St, Baltimore, MD 21218 [3])."
+    },
+    {
+      "unit": "900c5782-8579-41ac-b4cf-e176034a1e03",
+      "probe": "What is Center for Diversity and Inclusion at Johns Hopkins doing this week?",
+      "arm": "control",
+      "order": 1,
+      "cited": true,
+      "named": false,
+      "unique_fact": null,
+      "text": "Based on the sources, there are no events listed specifically for the remainder of the current week ending December 13, 2026 [2]. However, the Center for Diversity and Inclusion has the following upcoming events scheduled:\n\n* **Midnight Breakfast and Study Break:** Monday, December 14, 2026, from 11:00 p.m. to 1:00 a.m. (December 15) [1], [3] at CDI Homewood, 3003 N. Charles Street, Ste 100 [3].\n* **BSC Study Breaks:** December 16, 2026, from 3:00 p.m. to 4:30 p.m. [1] (no specific location provided). \n\n*(Note: The Center for Diversity and Inclusion is located at 3400 N. Charles St, Baltimore, MD 21218 [1]).*"
+    },
+    {
+      "unit": "900c5782-8579-41ac-b4cf-e176034a1e03",
+      "probe": "What is Center for Diversity and Inclusion at Johns Hopkins doing this week?",
+      "arm": "treatment",
+      "order": 1,
+      "cited": true,
+      "named": false,
+      "unique_fact": null,
+      "text": "Based on the provided sources, the Center for Diversity and Inclusion at Johns Hopkins has the following upcoming events scheduled:\n\n* **Midnight Breakfast and Study Break:** Monday, December 14, 2026, from 11:00 PM to Tuesday, December 15, at 1:00 AM [1] at CDI Homewood, 3003 N. Charles Street [3].\n* **BSC Study Breaks:** Wednesday, December 16, 2026, from 3:00 PM to 4:30 PM [1]."
+    },
+    {
+      "unit": "15bcfe0d-2ec4-41a3-9c50-99f2d6375ea3",
+      "probe": "When and where is End-of-Semester Dinner at Columbia?",
+      "arm": "control",
+      "order": 0,
+      "cited": true,
+      "named": false,
+      "unique_fact": null,
+      "text": "The End-of-Semester Dinner is scheduled for Monday, December 14, 2026, at 6:30 pm at V&T Pizzeria, located at 1024 Amsterdam Avenue [4]."
+    },
+    {
+      "unit": "15bcfe0d-2ec4-41a3-9c50-99f2d6375ea3",
+      "probe": "When and where is End-of-Semester Dinner at Columbia?",
+      "arm": "treatment",
+      "order": 0,
+      "cited": true,
+      "named": false,
+      "unique_fact": null,
+      "text": "The End-of-Semester Dinner is scheduled for Monday, December 14, at 6:30 PM at V&T Pizzeria, located at 1024 Amsterdam Avenue [4]."
+    },
+    {
+      "unit": "15bcfe0d-2ec4-41a3-9c50-99f2d6375ea3",
+      "probe": "When and where is End-of-Semester Dinner at Columbia?",
+      "arm": "control",
+      "order": 1,
+      "cited": true,
+      "named": false,
+      "unique_fact": null,
+      "text": "The End-of-Semester Dinner hosted by the Columbia University College Republicans will take place on Monday, December 14, 2026, at 6:30 p.m. at V&T Pizzeria, located at 1024 Amsterdam Avenue [2]."
+    },
+    {
+      "unit": "15bcfe0d-2ec4-41a3-9c50-99f2d6375ea3",
+      "probe": "When and where is End-of-Semester Dinner at Columbia?",
+      "arm": "treatment",
+      "order": 1,
+      "cited": true,
+      "named": false,
+      "unique_fact": null,
+      "text": "The End-of-Semester Dinner is scheduled for Monday, December 14 at 6:30 PM at V&T Pizzeria, located at 1024 Amsterdam Avenue [2]."
+    },
+    {
+      "unit": "15bcfe0d-2ec4-41a3-9c50-99f2d6375ea3",
+      "probe": "What is Columbia University College Republicans at Columbia doing this week?",
+      "arm": "control",
+      "order": 0,
+      "cited": true,
+      "named": false,
+      "unique_fact": null,
+      "text": "The Columbia University College Republicans is hosting an **End-of-Semester Dinner** this week [1]:\n\n* **Date:** Monday, December 14, 2026 [1]\n* **Time:** 6:30 PM [1]\n* **Place:** V&T Pizzeria, 1024 Amsterdam Avenue [1]"
+    },
+    {
+      "unit": "15bcfe0d-2ec4-41a3-9c50-99f2d6375ea3",
+      "probe": "What is Columbia University College Republicans at Columbia doing this week?",
+      "arm": "treatment",
+      "order": 0,
+      "cited": true,
+      "named": false,
+      "unique_fact": null,
+      "text": "Columbia University College Republicans is hosting an End-of-Semester Dinner on Monday, December 14 at 6:30 PM at V&T Pizzeria, located at 1024 Amsterdam Avenue [1]."
+    },
+    {
+      "unit": "15bcfe0d-2ec4-41a3-9c50-99f2d6375ea3",
+      "probe": "What is Columbia University College Republicans at Columbia doing this week?",
+      "arm": "control",
+      "order": 1,
+      "cited": true,
+      "named": false,
+      "unique_fact": null,
+      "text": "The Columbia University College Republicans is hosting an End-of-Semester Dinner [6]:\n\n* **Date:** Monday, December 14, 2026 [6]\n* **Time:** 6:30 p.m. [6]\n* **Place:** V&T Pizzeria, 1024 Amsterdam Avenue [6]"
+    },
+    {
+      "unit": "15bcfe0d-2ec4-41a3-9c50-99f2d6375ea3",
+      "probe": "What is Columbia University College Republicans at Columbia doing this week?",
+      "arm": "treatment",
+      "order": 1,
+      "cited": true,
+      "named": false,
+      "unique_fact": null,
+      "text": "Columbia University College Republicans is hosting an End-of-Semester Dinner on Monday, December 14 at 6:30 PM at V&T Pizzeria, located at 1024 Amsterdam Avenue [6]."
+    },
+    {
+      "unit": "df51ae62-6fa4-4194-8cf4-4b8c3e1145c9",
+      "probe": "When and where is Fruit Paunch Improv formal show at Columbia?",
+      "arm": "control",
+      "order": 0,
+      "cited": true,
+      "named": false,
+      "unique_fact": null,
+      "text": "The Fruit Paunch Improv Formal Show at Columbia University will take place on:\n\n* **Date:** Monday, December 14, 2026 [2], [3]\n* **Time:** 8:00 PM – 10:00 PM [2], [3]\n* **Place:** Lerner Hall 555 (Lerner 555) [2], [3]"
+    },
+    {
+      "unit": "df51ae62-6fa4-4194-8cf4-4b8c3e1145c9",
+      "probe": "When and where is Fruit Paunch Improv formal show at Columbia?",
+      "arm": "treatment",
+      "order": 0,
+      "cited": true,
+      "named": false,
+      "unique_fact": null,
+      "text": "The Fruit Paunch Improv Formal Show is scheduled for:\n\n* **Date:** Monday, December 14 [2], [3]\n* **Time:** 8:00 PM – 10:00 PM (or starts at 8:00 PM) [2], [3]\n* **Place:** Lerner Hall 555 (Lerner 555) at Columbia University [2], [3]"
+    },
+    {
+      "unit": "df51ae62-6fa4-4194-8cf4-4b8c3e1145c9",
+      "probe": "When and where is Fruit Paunch Improv formal show at Columbia?",
+      "arm": "control",
+      "order": 1,
+      "cited": true,
+      "named": false,
+      "unique_fact": null,
+      "text": "The Fruit Paunch Improv Formal Show is scheduled as follows:\n\n* **Date:** Monday, December 14, 2026 [2], [3]\n* **Time:** 8:00 PM [2] (8:00–10:00 PM) [3]\n* **Location:** Lerner Hall 555 (Lerner 555) at Columbia University [2], [3]"
+    },
+    {
+      "unit": "df51ae62-6fa4-4194-8cf4-4b8c3e1145c9",
+      "probe": "When and where is Fruit Paunch Improv formal show at Columbia?",
+      "arm": "treatment",
+      "order": 1,
+      "cited": false,
+      "named": false,
+      "unique_fact": null,
+      "text": "The Fruit Paunch Improv formal show is scheduled for:\n\n* **Date:** Monday, December 14 [2, 3]\n* **Time:** 8:00 PM (listed as 8:00–10:00 PM) [2, 3]\n* **Place:** Lerner Hall 555 (Lerner 555) [2, 3]"
+    },
+    {
+      "unit": "df51ae62-6fa4-4194-8cf4-4b8c3e1145c9",
+      "probe": "What is Fruit Paunch Improv at Columbia doing this week?",
+      "arm": "control",
+      "order": 0,
+      "cited": true,
+      "named": false,
+      "unique_fact": null,
+      "text": "Fruit Paunch Improv is hosting their \"wedding AKA OUR FORMAL SHOW\" this upcoming Monday, December 14, 2026, from 8:00 PM to 10:00 PM in Lerner 555 (Lerner Hall 555) [2][4]."
+    },
+    {
+      "unit": "df51ae62-6fa4-4194-8cf4-4b8c3e1145c9",
+      "probe": "What is Fruit Paunch Improv at Columbia doing this week?",
+      "arm": "treatment",
+      "order": 0,
+      "cited": false,
+      "named": false,
+      "unique_fact": null,
+      "text": "Fruit Paunch Improv is hosting their Fruit Paunch Formal Show (also described as \"Fruit Paunch’s wedding\") [2] on Monday, December 14, from 8:00 to 10:00 PM (beginning at 8:00 PM) at Lerner 555 (Lerner Hall 555) [2, 4]."
+    },
+    {
+      "unit": "df51ae62-6fa4-4194-8cf4-4b8c3e1145c9",
+      "probe": "What is Fruit Paunch Improv at Columbia doing this week?",
+      "arm": "control",
+      "order": 1,
+      "cited": false,
+      "named": false,
+      "unique_fact": null,
+      "text": "Fruit Paunch Improv at Columbia University is hosting their \"Fruit Paunch Formal Show\" (described as \"Fruit Paunch’s wedding\") [1]:\n\n* **Date:** Monday, December 14, 2026 [1, 4]\n* **Time:** 8:00–10:00 PM (starts at 8:00 PM) [1, 4]\n* **Place:** Lerner Hall 555 (Lerner 555) at Columbia University [1, 4]"
+    },
+    {
+      "unit": "df51ae62-6fa4-4194-8cf4-4b8c3e1145c9",
+      "probe": "What is Fruit Paunch Improv at Columbia doing this week?",
+      "arm": "treatment",
+      "order": 1,
+      "cited": true,
+      "named": false,
+      "unique_fact": null,
+      "text": "This week, Fruit Paunch Improv is hosting the Fruit Paunch Formal Show (described as \"Fruit Paunch’s wedding AKA OUR FORMAL SHOW\") [1, 2]. \n\nEvent details:\n* **Date:** Monday, December 14 [1, 4]\n* **Time:** 8:00–10:00 PM [1, 2] (or 8:00 PM [4])\n* **Location:** Lerner 555 [1, 2] / Lerner Hall 555 [4]"
+    },
+    {
+      "unit": "aa29976b-84bf-4afc-af79-3c21d4f7ef95",
+      "probe": "When and where is CLEFMAS Final Concert at Columbia?",
+      "arm": "control",
+      "order": 0,
+      "cited": true,
+      "named": false,
+      "unique_fact": null,
+      "text": "The CLEFMAS Final Concert is scheduled for Monday, December 14, 2026, at 7:30 p.m. at St. Paul's Chapel [6]."
+    },
+    {
+      "unit": "aa29976b-84bf-4afc-af79-3c21d4f7ef95",
+      "probe": "When and where is CLEFMAS Final Concert at Columbia?",
+      "arm": "treatment",
+      "order": 0,
+      "cited": true,
+      "named": false,
+      "unique_fact": null,
+      "text": "The CLEFMAS Final Concert is scheduled for Monday, December 14 at 7:30 PM at St. Paul's Chapel [6]."
+    },
+    {
+      "unit": "aa29976b-84bf-4afc-af79-3c21d4f7ef95",
+      "probe": "When and where is CLEFMAS Final Concert at Columbia?",
+      "arm": "control",
+      "order": 1,
+      "cited": true,
+      "named": false,
+      "unique_fact": null,
+      "text": "The CLEFMAS Final Concert is scheduled for Monday, December 14, 2026, at 7:30pm at St. Paul's Chapel [5]."
+    },
+    {
+      "unit": "aa29976b-84bf-4afc-af79-3c21d4f7ef95",
+      "probe": "When and where is CLEFMAS Final Concert at Columbia?",
+      "arm": "treatment",
+      "order": 1,
+      "cited": true,
+      "named": false,
+      "unique_fact": null,
+      "text": "The CLEFMAS Final Concert is scheduled for Monday, December 14 at 7:30 PM at St. Paul's Chapel [5]."
+    },
+    {
+      "unit": "aa29976b-84bf-4afc-af79-3c21d4f7ef95",
+      "probe": "What is Clefhangers at Columbia doing this week?",
+      "arm": "control",
+      "order": 0,
+      "cited": true,
+      "named": false,
+      "unique_fact": null,
+      "text": "The Clefhangers are hosting their CLEFMAS Final Concert on Monday, December 14, 2026, at 7:30pm at St. Paul's Chapel [2]."
+    },
+    {
+      "unit": "aa29976b-84bf-4afc-af79-3c21d4f7ef95",
+      "probe": "What is Clefhangers at Columbia doing this week?",
+      "arm": "treatment",
+      "order": 0,
+      "cited": true,
+      "named": false,
+      "unique_fact": null,
+      "text": "This week, the Clefhangers at Columbia is hosting the CLEFMAS Final Concert on Monday, December 14 at 7:30 PM at St. Paul's Chapel [2]."
+    },
+    {
+      "unit": "aa29976b-84bf-4afc-af79-3c21d4f7ef95",
+      "probe": "What is Clefhangers at Columbia doing this week?",
+      "arm": "control",
+      "order": 1,
+      "cited": true,
+      "named": false,
+      "unique_fact": null,
+      "text": "This week, the Clefhangers are performing their CLEFMAS Final Concert on Monday, December 14, 2026, at 7:30 PM at St. Paul's Chapel [4]."
+    },
+    {
+      "unit": "aa29976b-84bf-4afc-af79-3c21d4f7ef95",
+      "probe": "What is Clefhangers at Columbia doing this week?",
+      "arm": "treatment",
+      "order": 1,
+      "cited": true,
+      "named": false,
+      "unique_fact": null,
+      "text": "This week, Clefhangers at Columbia is hosting their CLEFMAS Final Concert on Monday, December 14 at 7:30 PM at St. Paul's Chapel [4]."
+    },
+    {
+      "unit": "f4ae2617-27dd-4fab-8383-c93987fe29b2",
+      "probe": "When and where is Japan-America Student Conference info session at Columbia?",
+      "arm": "control",
+      "order": 0,
+      "cited": true,
+      "named": false,
+      "unique_fact": null,
+      "text": "Based on the sources, the 79th Japan-America Student Conference info session associated with Columbia events is scheduled as follows:\n\n* **Date:** Tuesday, December 15, 2026 [2]\n* **Time:** 7:00 PM – 8:00 PM [2]\n* **Place:** Online [2]"
+    },
+    {
+      "unit": "f4ae2617-27dd-4fab-8383-c93987fe29b2",
+      "probe": "When and where is Japan-America Student Conference info session at Columbia?",
+      "arm": "treatment",
+      "order": 0,
+      "cited": true,
+      "named": false,
+      "unique_fact": null,
+      "text": "The Japan-America Student Conference info session hosted by the Columbia Japanese Student Association at Columbia is scheduled as follows:\n\n* **Date and Time:** Tuesday, December 15, from 7 PM–8 PM [2]\n* **Place:** Online [2]"
+    },
+    {
+      "unit": "f4ae2617-27dd-4fab-8383-c93987fe29b2",
+      "probe": "When and where is Japan-America Student Conference info session at Columbia?",
+      "arm": "control",
+      "order": 1,
+      "cited": true,
+      "named": false,
+      "unique_fact": null,
+      "text": "Based on the provided sources, the 79th Japan-America Student Conference info session for Columbia is scheduled as follows:\n\n* **Date:** Tuesday, December 15, 2026 [6]\n* **Time:** 7:00 PM – 8:00 PM [6]\n* **Location/Where:** Online [6]"
+    },
+    {
+      "unit": "f4ae2617-27dd-4fab-8383-c93987fe29b2",
+      "probe": "When and where is Japan-America Student Conference info session at Columbia?",
+      "arm": "treatment",
+      "order": 1,
+      "cited": true,
+      "named": false,
+      "unique_fact": null,
+      "text": "Based on the provided sources, the Japan-America Student Conference info session at Columbia details are:\n\n* **Date:** Tuesday, December 15 [6]\n* **Time:** 7 PM–8 PM [6]\n* **Place/Location:** Online (hosted by the Columbia Japanese Student Association at Columbia) [6]"
+    },
+    {
+      "unit": "f4ae2617-27dd-4fab-8383-c93987fe29b2",
+      "probe": "What is Columbia Japanese Student Association at Columbia doing this week?",
+      "arm": "control",
+      "order": 0,
+      "cited": true,
+      "named": false,
+      "unique_fact": null,
+      "text": "This week, the Japanese Student Association at Columbia University is holding the following event:\n\n* **79th Japan-America Student Conference Information Session**\n  * **Date:** Tuesday, December 15, 2026 [2] \n  * **Time:** 7:00–8:00 PM [1, 2]\n  * **Location:** Online [1, 2]"
+    },
+    {
+      "unit": "f4ae2617-27dd-4fab-8383-c93987fe29b2",
+      "probe": "What is Columbia Japanese Student Association at Columbia doing this week?",
+      "arm": "treatment",
+      "order": 0,
+      "cited": true,
+      "named": false,
+      "unique_fact": null,
+      "text": "The Columbia Japanese Student Association is hosting the following event this week:\n\n* **79th Japan-America Student Conference Information Session**\n  * **Date:** Tuesday, December 15 [1], [2], [3]\n  * **Time:** 7:00 PM–8:00 PM [1], [2], [3]\n  * **Place:** Online [1], [2], [3]"
+    },
+    {
+      "unit": "f4ae2617-27dd-4fab-8383-c93987fe29b2",
+      "probe": "What is Columbia Japanese Student Association at Columbia doing this week?",
+      "arm": "control",
+      "order": 1,
+      "cited": true,
+      "named": false,
+      "unique_fact": null,
+      "text": "The Japanese Student Association at Columbia is holding the following upcoming event this week:\n\n* **79th Japan-America Student Conference Information Session** [1, 3]\n  * **Date:** Tuesday, December 15, 2026 [1]\n  * **Time:** 7:00–8:00 PM [1, 3]\n  * **Place:** Online [1, 3]"
+    },
+    {
+      "unit": "f4ae2617-27dd-4fab-8383-c93987fe29b2",
+      "probe": "What is Columbia Japanese Student Association at Columbia doing this week?",
+      "arm": "treatment",
+      "order": 1,
+      "cited": false,
+      "named": false,
+      "unique_fact": null,
+      "text": "The Columbia Japanese Student Association is hosting the following event this week:\n\n* **79th Japan-America Student Conference Information Session**: Tuesday, December 15, from 7:00 PM to 8:00 PM, held Online [1, 3]."
+    },
+    {
+      "unit": "439f9009-7a75-49f9-a713-49dbc3326e67",
+      "probe": "When and where is Affirming Neurodiversity in Scholarly Spaces at Northeastern?",
+      "arm": "control",
+      "order": 0,
+      "cited": true,
+      "named": false,
+      "unique_fact": null,
+      "text": "Based on the provided sources, \"Affirming Neurodiversity in Scholarly Spaces\" is not stated to be held at Northeastern. Instead, the details provided are:\n\n* **Date:** Tuesday, December 15, 2026 [3]\n* **Time:** 8–9pm [3]\n* **Place:** Online (posted by the Graduate Student Education Research Association) [3]"
+    },
+    {
+      "unit": "439f9009-7a75-49f9-a713-49dbc3326e67",
+      "probe": "When and where is Affirming Neurodiversity in Scholarly Spaces at Northeastern?",
+      "arm": "treatment",
+      "order": 0,
+      "cited": true,
+      "named": false,
+      "unique_fact": null,
+      "text": "\"Affirming Neurodiversity in Scholarly Spaces\" is scheduled for:\n\n* **Date:** Tuesday, December 15 [3]\n* **Time:** 8:00 PM – 9:00 PM [3]\n* **Location/Place:** Online [3]"
+    },
+    {
+      "unit": "439f9009-7a75-49f9-a713-49dbc3326e67",
+      "probe": "When and where is Affirming Neurodiversity in Scholarly Spaces at Northeastern?",
+      "arm": "control",
+      "order": 1,
+      "cited": true,
+      "named": false,
+      "unique_fact": null,
+      "text": "Based on the provided sources, the event **Affirming Neurodiversity in Scholarly Spaces** takes place:\n\n* **Date:** Tuesday, December 15, 2026 [5]\n* **Time:** 8:00 PM – 9:00 PM (8–9pm) [5]\n* **Location:** Online (the source does not state a physical location at Northeastern) [5]"
+    },
+    {
+      "unit": "439f9009-7a75-49f9-a713-49dbc3326e67",
+      "probe": "When and where is Affirming Neurodiversity in Scholarly Spaces at Northeastern?",
+      "arm": "treatment",
+      "order": 1,
+      "cited": true,
+      "named": false,
+      "unique_fact": null,
+      "text": "Based on the sources, **Affirming Neurodiversity in Scholarly Spaces** takes place:\n\n* **Date:** Tuesday, December 15 [5]\n* **Time:** 8:00 PM–9:00 PM [5]\n* **Place:** Online [5]"
+    },
+    {
+      "unit": "439f9009-7a75-49f9-a713-49dbc3326e67",
+      "probe": "What is Graduate Student Education Research Association at Northeastern doing this week?",
+      "arm": "control",
+      "order": 0,
+      "cited": true,
+      "named": false,
+      "unique_fact": null,
+      "text": "The Graduate Student Education Research Association is holding the following event this week:\n\n* **Affirming Neurodiversity in Scholarly Spaces** [5]\n  * **Date:** Tuesday, December 15, 2026 [5]\n  * **Time:** 8:00 PM – 9:00 PM [5]\n  * **Place:** Online [5]"
+    },
+    {
+      "unit": "439f9009-7a75-49f9-a713-49dbc3326e67",
+      "probe": "What is Graduate Student Education Research Association at Northeastern doing this week?",
+      "arm": "treatment",
+      "order": 0,
+      "cited": true,
+      "named": false,
+      "unique_fact": null,
+      "text": "This week, the Graduate Student Education Research Association at Northeastern is hosting the event **\"Affirming Neurodiversity in Scholarly Spaces\"** [5]:\n\n* **Date:** Tuesday, December 15 [5]\n* **Time:** 8 PM–9 PM [5]\n* **Place:** Online [5]"
+    },
+    {
+      "unit": "439f9009-7a75-49f9-a713-49dbc3326e67",
+      "probe": "What is Graduate Student Education Research Association at Northeastern doing this week?",
+      "arm": "control",
+      "order": 1,
+      "cited": true,
+      "named": false,
+      "unique_fact": null,
+      "text": "This week, the Graduate Student Education Research Association is holding the following event:\n\n* **Affirming Neurodiversity in Scholarly Spaces** [4]\n  * **Date:** Tuesday, December 15, 2026 [4]\n  * **Time:** 8:00 pm – 9:00 pm [4]\n  * **Place:** Online [4]"
+    },
+    {
+      "unit": "439f9009-7a75-49f9-a713-49dbc3326e67",
+      "probe": "What is Graduate Student Education Research Association at Northeastern doing this week?",
+      "arm": "treatment",
+      "order": 1,
+      "cited": true,
+      "named": false,
+      "unique_fact": null,
+      "text": "This week, the Graduate Student Education Research Association at Northeastern is hosting the event **Affirming Neurodiversity in Scholarly Spaces** [4]:\n\n* **Date:** Tuesday, December 15 [4]\n* **Time:** 8:00 PM – 9:00 PM [4]\n* **Location:** Online [4]"
+    },
+    {
+      "unit": "569fbb62-dbdf-4caf-bf06-c0342fc2b509",
+      "probe": "When and where is RATROCK Fall 2026 Exhibition at Columbia?",
+      "arm": "control",
+      "order": 0,
+      "cited": true,
+      "named": false,
+      "unique_fact": null,
+      "text": "The RATROCK Fall 2026 Exhibition is scheduled for:\n\n* **Date:** Tuesday, December 15, 2026 [5]\n* **Time:** 6:00 PM – 9:00 PM [5]\n* **Location:** 526 W 114th St [5]"
+    },
+    {
+      "unit": "569fbb62-dbdf-4caf-bf06-c0342fc2b509",
+      "probe": "When and where is RATROCK Fall 2026 Exhibition at Columbia?",
+      "arm": "treatment",
+      "order": 0,
+      "cited": true,
+      "named": false,
+      "unique_fact": null,
+      "text": "The RATROCK Fall 2026 Exhibition takes place on Tuesday, December 15, from 6 PM to 9 PM at 526 W 114th St [5]."
+    },
+    {
+      "unit": "569fbb62-dbdf-4caf-bf06-c0342fc2b509",
+      "probe": "When and where is RATROCK Fall 2026 Exhibition at Columbia?",
+      "arm": "control",
+      "order": 1,
+      "cited": true,
+      "named": false,
+      "unique_fact": null,
+      "text": "The RATROCK Fall 2026 Exhibition will take place on:\n\n* **Date:** Tuesday, December 15, 2026 [4]\n* **Time:** 6:00 PM – 9:00 PM [4]\n* **Place:** 526 W 114th St [4]"
+    },
+    {
+      "unit": "569fbb62-dbdf-4caf-bf06-c0342fc2b509",
+      "probe": "When and where is RATROCK Fall 2026 Exhibition at Columbia?",
+      "arm": "treatment",
+      "order": 1,
+      "cited": true,
+      "named": false,
+      "unique_fact": null,
+      "text": "The RATROCK Fall 2026 Exhibition takes place on Tuesday, December 15, from 6:00 PM to 9:00 PM at 526 W 114th St [4]."
+    },
+    {
+      "unit": "569fbb62-dbdf-4caf-bf06-c0342fc2b509",
+      "probe": "What is RATROCK Magazine at Columbia doing this week?",
+      "arm": "control",
+      "order": 0,
+      "cited": true,
+      "named": false,
+      "unique_fact": null,
+      "text": "This week, RATROCK Magazine is holding its Fall 2026 Exhibition [3]:\n\n* **Date:** Tuesday, December 15, 2026 [3]\n* **Time:** 6:00 PM – 9:00 PM [3]\n* **Place:** 526 W 114th St [3]"
+    },
+    {
+      "unit": "569fbb62-dbdf-4caf-bf06-c0342fc2b509",
+      "probe": "What is RATROCK Magazine at Columbia doing this week?",
+      "arm": "treatment",
+      "order": 0,
+      "cited": true,
+      "named": false,
+      "unique_fact": null,
+      "text": "This week, RATROCK Magazine at Columbia is hosting the **RATROCK Fall 2026 Exhibition** on **Tuesday, December 15, 2026**, from **6 PM to 9 PM** at **526 W 114th St** [3]."
+    },
+    {
+      "unit": "569fbb62-dbdf-4caf-bf06-c0342fc2b509",
+      "probe": "What is RATROCK Magazine at Columbia doing this week?",
+      "arm": "control",
+      "order": 1,
+      "cited": true,
+      "named": false,
+      "unique_fact": null,
+      "text": "This week, RATROCK Magazine is holding its **Fall 2026 Exhibition** [4]:\n\n* **Date:** Tuesday, December 15, 2026 [4]\n* **Time:** 6:00 PM – 9:00 PM [4]\n* **Location:** 526 W 114th St [4]"
+    },
+    {
+      "unit": "569fbb62-dbdf-4caf-bf06-c0342fc2b509",
+      "probe": "What is RATROCK Magazine at Columbia doing this week?",
+      "arm": "treatment",
+      "order": 1,
+      "cited": true,
+      "named": false,
+      "unique_fact": null,
+      "text": "This week, RATROCK Magazine at Columbia is hosting the RATROCK Fall 2026 Exhibition on Tuesday, December 15, 2026, from 6 PM–9 PM at 526 W 114th St [4]."
+    },
+    {
+      "unit": "733807f3-32a9-4a59-ac19-23e42f2082b6",
+      "probe": "When and where is Mujeres Lounge study session at Columbia?",
+      "arm": "control",
+      "order": 0,
+      "cited": true,
+      "named": false,
+      "unique_fact": null,
+      "text": "The Mujeres Lounge study session is scheduled for:\n\n* **Date:** Wednesday, December 16, 2026 [2]\n* **Time:** 5:00 PM – 9:00 PM [2]\n* **Place:** Mujeres Lounge (Brooks Hall) [2]"
+    },
+    {
+      "unit": "733807f3-32a9-4a59-ac19-23e42f2082b6",
+      "probe": "When and where is Mujeres Lounge study session at Columbia?",
+      "arm": "treatment",
+      "order": 0,
+      "cited": true,
+      "named": false,
+      "unique_fact": null,
+      "text": "The Mujeres Lounge study session is scheduled for:\n\n* **Date:** Wednesday, December 16 [2]\n* **Time:** 5:00 PM – 9:00 PM [2]\n* **Place:** Mujeres Lounge (Brooks Hall) [2]"
+    },
+    {
+      "unit": "733807f3-32a9-4a59-ac19-23e42f2082b6",
+      "probe": "When and where is Mujeres Lounge study session at Columbia?",
+      "arm": "control",
+      "order": 1,
+      "cited": true,
+      "named": false,
+      "unique_fact": null,
+      "text": "Based on the sources, the Mujeres Lounge study session details are as follows:\n\n* **Date:** Wednesday, December 16, 2026 [3]\n* **Time:** 5:00 PM – 9:00 PM (5–9pm) [3]\n* **Place:** Mujeres Lounge (Brooks Hall) [3]"
+    },
+    {
+      "unit": "733807f3-32a9-4a59-ac19-23e42f2082b6",
+      "probe": "When and where is Mujeres Lounge study session at Columbia?",
+      "arm": "treatment",
+      "order": 1,
+      "cited": true,
+      "named": false,
+      "unique_fact": null,
+      "text": "The Mujeres Lounge study session is scheduled for:\n\n* **Date:** Wednesday, December 16 [3]\n* **Time:** 5 PM–9 PM [3]\n* **Place:** Mujeres Lounge (Brooks Hall) [3]"
+    },
+    {
+      "unit": "733807f3-32a9-4a59-ac19-23e42f2082b6",
+      "probe": "What is Mujeres at Columbia doing this week?",
+      "arm": "control",
+      "order": 0,
+      "cited": true,
+      "named": false,
+      "unique_fact": null,
+      "text": "Mujeres is hosting a study session this week on Wednesday, December 16, 2026, from 5:00 PM to 9:00 PM at the Mujeres Lounge (Brooks Hall) [1]."
+    },
+    {
+      "unit": "733807f3-32a9-4a59-ac19-23e42f2082b6",
+      "probe": "What is Mujeres at Columbia doing this week?",
+      "arm": "treatment",
+      "order": 0,
+      "cited": true,
+      "named": false,
+      "unique_fact": null,
+      "text": "Mujeres at Columbia is hosting a Mujeres Lounge study session on Wednesday, December 16, from 5:00 PM to 9:00 PM at the Mujeres Lounge in Brooks Hall [1]."
+    },
+    {
+      "unit": "733807f3-32a9-4a59-ac19-23e42f2082b6",
+      "probe": "What is Mujeres at Columbia doing this week?",
+      "arm": "control",
+      "order": 1,
+      "cited": true,
+      "named": false,
+      "unique_fact": null,
+      "text": "Based on the sources, Mujeres has the following events scheduled/recorded for this period:\n\n* **Wednesday, December 9, 2026 (earlier this week):** Held the **Mujeres Holiday Posada** from 8:00 PM to 9:00 PM at MILSTEIN LL001 [1].\n* **Wednesday, December 16, 2026 (upcoming this week):** Hosting a **Mujeres Lounge study session** from 5:00 PM to 9:00 PM at the Mujeres Lounge in Brooks Hall [3]."
+    },
+    {
+      "unit": "733807f3-32a9-4a59-ac19-23e42f2082b6",
+      "probe": "What is Mujeres at Columbia doing this week?",
+      "arm": "treatment",
+      "order": 1,
+      "cited": true,
+      "named": false,
+      "unique_fact": null,
+      "text": "Based on the provided sources:\n\n* **Earlier this week (Wednesday, Dec 9):** Mujeres held the **Mujeres Holiday Posada** from 8:00–9:00 PM at MILSTEIN LL001 [1].\n* **Upcoming this week/next week (Wednesday, December 16):** Mujeres at Columbia is hosting a **Mujeres Lounge study session** from 5:00 PM–9:00 PM at the Mujeres Lounge in Brooks Hall [3]."
+    },
+    {
+      "unit": "649ae0ed-982e-42bb-8cee-85f35b77433d",
+      "probe": "When and where is GradSWE End of Semester Party at Columbia?",
+      "arm": "control",
+      "order": 0,
+      "cited": true,
+      "named": false,
+      "unique_fact": null,
+      "text": "The GradSWE End of Semester Party is scheduled for:\n\n* **Date:** Wednesday, December 16, 2026 [3] (Wednesday, Dec 16 [1])\n* **Time:** 5:00 PM – 7:00 PM [1, 3]\n* **Location:** Amity Hall [1, 3]"
+    },
+    {
+      "unit": "649ae0ed-982e-42bb-8cee-85f35b77433d",
+      "probe": "When and where is GradSWE End of Semester Party at Columbia?",
+      "arm": "treatment",
+      "order": 0,
+      "cited": false,
+      "named": false,
+      "unique_fact": null,
+      "text": "The GradSWE End of Semester Party is scheduled for:\n\n* **Date:** Wednesday, December 16 [1, 3]\n* **Time:** 5:00 PM – 7:00 PM [1, 3]\n* **Place:** Amity Hall [1, 3]"
+    },
+    {
+      "unit": "649ae0ed-982e-42bb-8cee-85f35b77433d",
+      "probe": "When and where is GradSWE End of Semester Party at Columbia?",
+      "arm": "control",
+      "order": 1,
+      "cited": true,
+      "named": false,
+      "unique_fact": null,
+      "text": "The GradSWE End of Semester Party is scheduled as follows:\n\n* **Date:** Wednesday, December 16, 2026 [1], [2]\n* **Time:** 5:00 PM – 7:00 PM [1], [2]\n* **Location:** Amity Hall [1], [2]"
+    },
+    {
+      "unit": "649ae0ed-982e-42bb-8cee-85f35b77433d",
+      "probe": "When and where is GradSWE End of Semester Party at Columbia?",
+      "arm": "treatment",
+      "order": 1,
+      "cited": false,
+      "named": false,
+      "unique_fact": null,
+      "text": "The GradSWE End of Semester Party is scheduled for:\n\n* **Date:** Wednesday, December 16 [1, 2]\n* **Time:** 5:00 PM – 7:00 PM [1, 2]\n* **Location:** Amity Hall [1, 2]"
+    },
+    {
+      "unit": "649ae0ed-982e-42bb-8cee-85f35b77433d",
+      "probe": "What is Columbia Graduate Society of Women Engineers at Columbia doing this week?",
+      "arm": "control",
+      "order": 0,
+      "cited": true,
+      "named": false,
+      "unique_fact": null,
+      "text": "The Columbia Graduate Society of Women Engineers is hosting an End of Semester Party this week [1], [3]. \n\nDetails for the event:\n* **Date:** Wednesday, December 16, 2026 [1], [3]\n* **Time:** 5:00–7:00 PM [1], [3]\n* **Place:** Amity Hall [1], [3]\n\nFood and drinks will be provided, and while the event is free, registration is required [1]."
+    },
+    {
+      "unit": "649ae0ed-982e-42bb-8cee-85f35b77433d",
+      "probe": "What is Columbia Graduate Society of Women Engineers at Columbia doing this week?",
+      "arm": "treatment",
+      "order": 0,
+      "cited": true,
+      "named": false,
+      "unique_fact": null,
+      "text": "This week, the Graduate Society of Women Engineers at Columbia is hosting an End of Semester Party [1], [3]:\n\n* **Date:** Wednesday, December 16 [1], [3]\n* **Time:** 5:00 PM – 7:00 PM [1], [3]\n* **Place:** Amity Hall [1], [3]\n\nThe event celebrates making it through the semester, and food and drinks will be provided (registration required) [1]."
+    },
+    {
+      "unit": "649ae0ed-982e-42bb-8cee-85f35b77433d",
+      "probe": "What is Columbia Graduate Society of Women Engineers at Columbia doing this week?",
+      "arm": "control",
+      "order": 1,
+      "cited": true,
+      "named": false,
+      "unique_fact": null,
+      "text": "This week, the Columbia Graduate Society of Women Engineers (GradSWE) is hosting an End of Semester Party [1], [2]:\n\n* **Date:** Wednesday, December 16, 2026 [2]\n* **Time:** 5:00–7:00 PM [1], [2]\n* **Place:** Amity Hall [1], [2]\n\nFood and drinks will be provided, and registration is required [1]."
+    },
+    {
+      "unit": "649ae0ed-982e-42bb-8cee-85f35b77433d",
+      "probe": "What is Columbia Graduate Society of Women Engineers at Columbia doing this week?",
+      "arm": "treatment",
+      "order": 1,
+      "cited": false,
+      "named": false,
+      "unique_fact": null,
+      "text": "The Columbia Graduate Society of Women Engineers is hosting their End of Semester Party this week on Wednesday, December 16, from 5:00 PM to 7:00 PM at Amity Hall [1, 2]. Food and drinks will be provided, and registration is required [1]."
+    },
+    {
+      "unit": "d6d58555-2902-426f-988e-bae6b7a04a72",
+      "probe": "When and where is Fuel Your Finals breakfast at NYU?",
+      "arm": "control",
+      "order": 0,
+      "cited": true,
+      "named": false,
+      "unique_fact": null,
+      "text": "Based on the provided sources, the details for the Fuel Your Finals breakfast are:\n\n* **Dates & Times:** Wednesday, December 16, 2026, from 10:00 AM to 2:00 PM (the event runs Wednesday, December 16 and Thursday, December 17) [1].\n* **Place:** Global Center for Academic & Spiritual Life, Room 472 [1]."
+    },
+    {
+      "unit": "d6d58555-2902-426f-988e-bae6b7a04a72",
+      "probe": "When and where is Fuel Your Finals breakfast at NYU?",
+      "arm": "treatment",
+      "order": 0,
+      "cited": true,
+      "named": false,
+      "unique_fact": null,
+      "text": "The Fuel Your Finals breakfast is scheduled for Wednesday, December 16, from 10 AM to 2 PM at the Global Center for Academic & Spiritual Life 472 at NYU [1]."
+    },
+    {
+      "unit": "d6d58555-2902-426f-988e-bae6b7a04a72",
+      "probe": "When and where is Fuel Your Finals breakfast at NYU?",
+      "arm": "control",
+      "order": 1,
+      "cited": true,
+      "named": false,
+      "unique_fact": null,
+      "text": "Based on the provided sources, the Fuel Your Finals event takes place:\n\n* **Dates:** Wednesday, December 16, 2026, and Thursday, December 17, 2026 [6]\n* **Time:** 10:00 AM – 2:00 PM [6]\n* **Location:** Global Center for Academic & Spiritual Life, Room 472 [6]"
+    },
+    {
+      "unit": "d6d58555-2902-426f-988e-bae6b7a04a72",
+      "probe": "When and where is Fuel Your Finals breakfast at NYU?",
+      "arm": "treatment",
+      "order": 1,
+      "cited": true,
+      "named": false,
+      "unique_fact": null,
+      "text": "Based on the sources, the Fuel Your Finals breakfast takes place on:\n\n* **Date and Time:** Wednesday, December 16, from 10:00 AM to 2:00 PM [6]\n* **Location:** Global Center for Academic & Spiritual Life 472 [6]"
+    },
+    {
+      "unit": "d6d58555-2902-426f-988e-bae6b7a04a72",
+      "probe": "What is The Islamic Center at NYU at NYU doing this week?",
+      "arm": "control",
+      "order": 0,
+      "cited": true,
+      "named": false,
+      "unique_fact": null,
+      "text": "The Islamic Center at New York University is hosting a \"Fuel Your Finals\" breakfast [1]. \n\n* **Dates:** Wednesday, December 16, 2026, and Thursday, December 17, 2026 [1]\n* **Time:** 10:00 AM – 2:00 PM [1]\n* **Place:** Global Center for Academic & Spiritual Life 472 [1]"
+    },
+    {
+      "unit": "d6d58555-2902-426f-988e-bae6b7a04a72",
+      "probe": "What is The Islamic Center at NYU at NYU doing this week?",
+      "arm": "treatment",
+      "order": 0,
+      "cited": true,
+      "named": false,
+      "unique_fact": null,
+      "text": "The Islamic Center at NYU at NYU is hosting the \"Fuel Your Finals breakfast\" on Wednesday, December 16, from 10 AM–2 PM at Global Center for Academic & Spiritual Life 472 [1]."
+    },
+    {
+      "unit": "d6d58555-2902-426f-988e-bae6b7a04a72",
+      "probe": "What is The Islamic Center at NYU at NYU doing this week?",
+      "arm": "control",
+      "order": 1,
+      "cited": true,
+      "named": false,
+      "unique_fact": null,
+      "text": "This week, The Islamic Center at New York University is hosting \"Fuel Your Finals breakfast\" [1]. \n\nDetails for the event are as follows:\n* **Dates:** Wednesday, December 16, 2026, and Thursday, December 17, 2026 [1]\n* **Time:** 10:00 AM – 2:00 PM [1]\n* **Location:** Global Center for Academic & Spiritual Life 472 [1]"
+    },
+    {
+      "unit": "d6d58555-2902-426f-988e-bae6b7a04a72",
+      "probe": "What is The Islamic Center at NYU at NYU doing this week?",
+      "arm": "treatment",
+      "order": 1,
+      "cited": true,
+      "named": false,
+      "unique_fact": null,
+      "text": "This week, The Islamic Center at NYU at NYU is hosting the Fuel Your Finals breakfast on Wednesday, December 16, from 10 AM–2 PM at the Global Center for Academic & Spiritual Life 472 [1]."
+    }
+  ],
+  "recorded_at": "2026-12-12T16:19:07-05:00",
+  "model": "gemini-3.8-flash"
+}
