@@ -218,3 +218,14 @@ export function magnetic(selector: string, strength = 0.25, root: ParentNode = d
     el.addEventListener("pointerleave", () => animate(el, { x: 0, y: 0 }, { type: "spring", stiffness: 350, damping: 15, mass: 0.5 }));
   }
 }
+
+/** Chips drift gently around the hero card, each on its own slow loop, and pop in first. */
+export function floatChips(selector: string) {
+  const chips = [...document.querySelectorAll<HTMLElement>(selector)];
+  if (reduced()) return;
+  animate(chips, { opacity: [0, 1], scale: [0.85, 1] }, { type: "spring", stiffness: 260, damping: 20, delay: stagger(0.08, { startDelay: 0.5 }) });
+  chips.forEach((c, i) => {
+    const dy = 6 + (i % 3) * 3;
+    animate(c, { y: [0, -dy, 0] }, { duration: 5 + i * 0.7, repeat: Infinity, ease: "easeInOut", delay: i * 0.3 });
+  });
+}
