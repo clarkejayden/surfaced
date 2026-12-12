@@ -9,16 +9,16 @@ import { auditFiles, exportAudit } from "./export.js";
 import { summarizeAccuracy } from "../accuracy/score.js";
 import { checkFacts, confirmedFactsFor, factActivity } from "./facts-live.js";
 import { attach2b } from "./twob.js";
-import grid from "../../prompts/prompts.json" with { type: "json" };
 import { engineAvailable, type AreaSpec } from "../engines/index.js";
-import { byFastMode, loadPrompts } from "../shared/prompts.js";
+import { byFastMode } from "../shared/prompts.js";
+import { PROFILES, profileFor, type GridArea, type ProfileId } from "./profiles.js";
 import type { EngineId, ProgressEvent } from "../shared/types.js";
 import { collectAnswers, discoverBusinesses, mentionsWithPlaces, parseAnswers } from "./audit.js";
 import { buildDashboard, ENGINE_LABELS } from "./build.js";
 import type { DashboardData } from "./dashboard.js";
 import { answerActivity, type Activity } from "./activity.js";
 import { screenshotPage } from "../engines/string.js";
-import { onboardBusiness, snapshotOwnSite } from "./onboard.js";
+import { onboardBusiness, snapshotOwnSite, type OnboardedBusiness } from "./onboard.js";
 import { Roster } from "./roster.js";
 
 export type Emit = (step: ProgressEvent["step"], message: string, data?: unknown) => void;
@@ -26,6 +26,8 @@ export type Emit = (step: ProgressEvent["step"], message: string, data?: unknown
 export interface RunOptions {
   business: string;
   website?: string;
+  /** Which business type and prompt grid to run. Default: "quad" when the name typed is Quad's, else "restaurant". */
+  profile?: ProfileId;
   mode?: "fast" | "full";
   emit?: Emit;
   /** A re-check: ask the engines fresh instead of replaying cached answers, so a change can show up. */
@@ -40,16 +42,10 @@ export class NoEnginesError extends Error {
   }
 }
 
-interface GridArea {
-  short: string;
-  api_location: string;
-  api_coordinates: { latitude: number; longitude: number; radius_m?: number };
-}
-
-export async function loadArea(): Promise<AreaSpec & { label: string }> {
-  const a = (grid as unknown as { area: GridArea }).area;
+export async function loadArea(area: GridArea = PROFILES.restaurant.area): Promise<AreaSpec & { label: string }> {
+  const a = area;
   return {
-    label: a.short.replace(/^in\s+/, ""),
+    label: a.short.replace(/^(in|at)\s+/, ""),
     location: a.api_location,
     coordinates: { latitude: a.api_coordinates.latitude, longitude: a.api_coordinates.longitude, radius: a.api_coordinates.radius_m },
   };
@@ -67,26 +63,39 @@ export async function runOnboarding(opts: RunOptions): Promise<DashboardData> {
   const engines = pickEngines(mode);
   if (!engines.length) throw new NoEnginesError();
 
-  const area = await loadArea();
-  const all = await loadPrompts();
+  const profile = profileFor(opts.business, opts.profile);
+  const area = await loadArea(profile.area);
+  const all = profile.prompts;
   const prompts = mode === "fast" ? all.filter(byFastMode) : all;
   const runs = mode === "fast" ? Number(process.env.FAST_RUNS ?? 1) : 3;
 
-  emit("scrape", `Looking up ${opts.business} near ${area.label}…`);
-  const onboarded = await onboardBusiness(opts.business, area, { website: opts.website });
+  let onboarded: OnboardedBusiness;
+  if (profile.business) {
+    onboarded = { business: profile.business, competitors: [] };
+    act("scrape", `Checking ${profile.business.name} (${profile.business.domains[0] ?? "no website"}) for people at ${area.label}`, {
+      kind: "found",
+      name: profile.business.name,
+    });
+    emit("scrape", "Rivals come from whoever the AI answers name");
+  } else {
+    emit("scrape", `Looking up ${opts.business} near ${area.label}…`);
+    onboarded = await onboardBusiness(opts.business, area, { website: opts.website, competitorQueries: profile.competitorQueries });
+  }
   const { business, place, competitors } = onboarded;
-  emit(
-    "scrape",
-    place
-      ? `Found ${business.name}${place.address ? ` at ${place.address}` : ""}${place.rating ? `, rated ${place.rating}` : ""}`
-      : `Couldn't find ${opts.business} on Google Maps; carrying on with the name you gave`,
-    { kind: "found", name: business.name, address: place?.address, rating: place?.rating, business } as Activity,
-  );
-  act("scrape", `${competitors.length} places nearby compete for the same customers`, {
-    kind: "rivals",
-    names: competitors.slice(0, 6).map((c) => c.name),
-    total: competitors.length,
-  });
+  if (!profile.business) {
+    emit(
+      "scrape",
+      place
+        ? `Found ${business.name}${place.address ? ` at ${place.address}` : ""}${place.rating ? `, rated ${place.rating}` : ""}`
+        : `Couldn't find ${opts.business} on Google Maps; carrying on with the name you gave`,
+      { kind: "found", name: business.name, address: place?.address, rating: place?.rating, business } as Activity,
+    );
+    act("scrape", `${competitors.length} places nearby compete for the same customers`, {
+      kind: "rivals",
+      names: competitors.slice(0, 6).map((c) => c.name),
+      total: competitors.length,
+    });
+  }
 
   const site = business.domains[0] ? `https://${business.domains[0]}` : undefined;
   // The screenshot is evidence for the feed only: it runs beside the audit and
