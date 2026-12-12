@@ -1,0 +1,73 @@
+{
+  "coverage": [
+    {
+      "prompt": "terra.pilot.nyc.date",
+      "query": "best date night restaurants in NYC",
+      "fetched_at": "2026-12-12T20:07:35.929Z",
+      "coordinates": {
+        "latitude": 40.7406,
+        "longitude": -74.008,
+        "radius": 16000
+      },
+      "organic": 5,
+      "fetchedPages": 3,
+      "localCards": 3,
+      "skippedResults": 0,
+      "skippedPlaces": 0,
+      "invalidPageTimestamps": 0
+    },
+    {
+      "prompt": "terra.pilot.nyc.group",
+      "query": "restaurants for a group dinner in NYC",
+      "fetched_at": "2026-12-12T20:07:34.543Z",
+      "coordinates": {
+        "latitude": 40.7406,
+        "longitude": -74.008,
+        "radius": 16000
+      },
+      "organic": 5,
+      "fetchedPages": 3,
+      "localCards": 3,
+      "skippedResults": 0,
+      "skippedPlaces": 0,
+      "invalidPageTimestamps": 0
+    },
+    {
+      "prompt": "terra.pilot.meatpacking.lunch",
+      "query": "lunch spots in the Meatpacking District NYC",
+      "fetched_at": "2026-12-12T20:07:34.633Z",
+      "coordinates": {
+        "latitude": 40.7406,
+        "longitude": -74.008,
+        "radius": 16000
+      },
+      "organic": 5,
+      "fetchedPages": 0,
+      "localCards": 3,
+      "skippedResults": 0,
+      "skippedPlaces": 0,
+      "invalidPageTimestamps": 0
+    },
+    {
+      "prompt": "terra.pilot.meatpacking.dinner",
+      "query": "where to eat near the Whitney Museum in NYC",
+      "fetched_at": "2026-12-12T20:07:44.965Z",
+      "coordinates": {
+        "latitude": 40.7406,
+        "longitude": -74.008,
+        "radius": 16000
+      },
+      "organic": 1,
+      "fetchedPages": 0,
+      "localCards": 3,
+      "skippedResults": 0,
+      "skippedPlaces": 0,
+      "invalidPageTimestamps": 0
+    }
+  ],
+  "sha256": {
+    "prompts.json": "368ae224e44c8269dbfbffedaf9ac5915f82160271008df5fe3cf9a282afa4b3",
+    "searches.json": "a0e9ed7bd9933fb60df77554b206eda1963b666b57d490b3a570f851239e1f86",
+    "frozen.json": "53b59f12f6ab6142a62842dade9d46fde4ba4f8c2d0a25daa022334c45886dfa"
+  }
+}

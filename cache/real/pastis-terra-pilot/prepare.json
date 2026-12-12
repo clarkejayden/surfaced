@@ -1,0 +1,5 @@
+{
+  "id": "pastis-terra-pilot-nyc-v1",
+  "prompts": "prompts.json",
+  "searches": "../../raw/pastis-terra-pilot/searches.json"
+}

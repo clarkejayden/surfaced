@@ -736,7 +736,9 @@ function wireFixes(d: DashboardData) {
       o.classList.remove("on");
       o.setAttribute("aria-checked", "false");
     });
-    const diff = x.after.count - x.before.count;
+    const prediction = x.lift_points === null
+      ? "There are too few scorable simulated answers to compare mention rates."
+      : `The predicted mention rate changes by <b>${x.lift_points === 0 ? "0" : signed(x.lift_points)} percentage point${Math.abs(x.lift_points) === 1 ? "" : "s"}</b>.`;
     box.innerHTML = `
       <p class="fd-k">Your change</p>
       <div class="paste"><p>${esc(text)}</p></div>
@@ -745,7 +747,7 @@ function wireFixes(d: DashboardData) {
         <span class="fd-arrow">${icon("arrow", "ic sm")}</span>
         <div class="after"><span>With your change</span><b class="num" id="own-after">${x.before.count}</b><small>of ${x.after.of} · predicted</small></div>
       </div>
-      <p class="fd-why" style="margin-top:14px">${diff > 0 ? `Predicted to get you named in <b>${diff} more</b> answer${diff === 1 ? "" : "s"}.` : diff < 0 ? `Predicted to get you named in <b>${-diff} fewer</b> answer${diff === -1 ? "" : "s"}.` : "Predicted to make no difference."}</p>
+      <p class="fd-why" style="margin-top:14px">${prediction}</p>
       <p class="fine">${esc(x.note)}${x.failed ? ` ${x.failed} simulated answers failed and aren't counted.` : ""} These are simulated answers, so they won't match the real check above.</p>`;
     countTo(document.getElementById("own-after")!, x.before.count, x.after.count);
     box.scrollIntoView({ behavior: "smooth", block: "nearest" });

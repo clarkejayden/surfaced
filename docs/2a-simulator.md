@@ -370,3 +370,21 @@ Pass one engine and the same evaluation split per file for an engine-specific re
 ```sh
 node --import tsx src/simulator/cli.ts compare cache/raw/audit/real.json cache/raw/audit/simulated-before.json
 ```
+
+## Replays and live reference collection
+
+The [Pastis homepage experiment](../cache/real/pastis-paired-edit/README.md) replays an unchanged page, a group-dining FAQ, and an irrelevant footer in the dashboard. It includes matched counts for all three arms and the held-out questions.
+
+The [Terra pilot](../cache/real/pastis-terra-pilot/README.md) fixes four queries before the reference audit. The packet includes an independent String evidence receipt and a runner for Kian’s live-search API path.
+
+## Baseline accuracy before running edit experiments
+
+Use the [unchanged-site acceptance test](../cache/real/pastis-replication/baseline-gate/README.md) for the measured Pastis result, the proposed practical tolerance, and the Google-versus-Google comparison. Fix the tolerance according to the smallest change an owner would act on, before looking at a new evaluation. [Equivalence testing and choosing bounds](https://lakens.github.io/statistical_inferences/09-equivalencetest.html)
+
+### First retrieval experiment
+
+1. **Use the current 25 questions for diagnosis.** For every prompt where Google mentions the venue, check whether it appeared in the independently frozen listings, ordinary result snippets, or fetched page text. For false positives, inspect which source led to the recommendation. Apply the same identity matcher to all venues. Keep answer-text mentions and place cards as separate outcomes.
+2. **Change retrieval alone.** On tuning questions, compare today’s search with the same search plus a separately queried local places index. Use the unbranded query, the same coordinates, and the same collection window. Deduplicate by place ID or verified location. In a separate arm, fetch six eligible organic pages instead of three. Log actual results and readable pages. A larger cap cannot recover listings the provider never returns. Freeze inputs, keep Haiku and shuffled orders fixed, and measure source recall, precision and downstream mention predictions across the full restaurant panel.
+3. **Choose one candidate before testing.** If candidates are missing, improve the source channels. If the right venues are in the evidence but the answer chooses the wrong ones, compare a simple candidate-ranking rule and one generator change on identical snapshots. Keep Google's audit answers, observed cards and citations out of independent retrieval. They are useful for diagnosing misses after scoring.
+4. **Run a fresh, unbranded panel.** Start with 25–50 previously unused questions as a feasibility check. Hold whole intent variants together when splitting development and evaluation, and repeat the real audit on a later day. Measure each engine separately. Use representative prompts for the main bias and Brier scores. Report a deliberately positive-enriched set separately for recall. Keep false positives visible on the representative set and score competitors too.
+5. **Test whether edits transfer.** Once the unchanged system meets its gate, preregister the predicted direction and size for a specific edit. Compare the edit to an irrelevant footer on matched scorable runs, then verify with an owner-approved published change and fresh unbranded audits after indexing. Repeat on other changes and businesses before using simulated lift for decisions. A simulator that gets today’s average right can still get the effect of an edit wrong.

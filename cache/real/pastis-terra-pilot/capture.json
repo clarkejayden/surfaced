@@ -1,0 +1,13 @@
+{
+  "prompts": "prompts.json",
+  "where": {
+    "coordinates": {
+      "latitude": 40.7406,
+      "longitude": -74.008,
+      "radius": 16000
+    }
+  },
+  "cache": {
+    "batch": "pastis-terra-pilot-2026-12-12-v1"
+  }
+}

@@ -1,0 +1,38 @@
+[
+  {
+    "id": "terra.pilot.nyc.date",
+    "text": "best date night restaurants in NYC",
+    "intent": "date_night",
+    "qualifier": "",
+    "phrasing": "short",
+    "split": "holdout",
+    "fast_mode": true
+  },
+  {
+    "id": "terra.pilot.nyc.group",
+    "text": "restaurants for a group dinner in NYC",
+    "intent": "group_dinner",
+    "qualifier": "",
+    "phrasing": "short",
+    "split": "holdout",
+    "fast_mode": true
+  },
+  {
+    "id": "terra.pilot.meatpacking.lunch",
+    "text": "lunch spots in the Meatpacking District NYC",
+    "intent": "quick_lunch",
+    "qualifier": "",
+    "phrasing": "short",
+    "split": "holdout",
+    "fast_mode": true
+  },
+  {
+    "id": "terra.pilot.meatpacking.dinner",
+    "text": "where to eat near the Whitney Museum in NYC",
+    "intent": "dinner",
+    "qualifier": "",
+    "phrasing": "short",
+    "split": "holdout",
+    "fast_mode": true
+  }
+]
