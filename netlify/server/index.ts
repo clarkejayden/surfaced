@@ -34,7 +34,8 @@ export const config: Config = {
   // Bisecting showed that shipping cache/real's new sub-folders (the 2a/2b
   // handoff data) keeps Netlify Server from starting: "no handler exported
   // within 10000ms". The plan bundles the few handoff files it needs instead.
-  includedFiles: ["../../cache/*/*.json"],
+  // Bisect: ship nothing from cache/ (plan inputs are bundled).
+  includedFiles: [],
 };
 
 interface Run {
