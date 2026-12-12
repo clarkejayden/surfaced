@@ -1,0 +1,2282 @@
+[
+  {
+    "prompt": "discovery.date_night.1",
+    "model": {
+      "baseline": {
+        "pastis": {
+          "raw": "0",
+          "calibrated": "37/240"
+        },
+        "chelsea_market": {
+          "raw": "0",
+          "calibrated": "23/2160"
+        },
+        "estelles": {
+          "raw": "0",
+          "calibrated": "67/1080"
+        },
+        "serafina_meatpacking": {
+          "raw": "0",
+          "calibrated": "13/540"
+        },
+        "sirrah": {
+          "raw": "0",
+          "calibrated": "209/2160"
+        },
+        "bonsignour": {
+          "raw": "0",
+          "calibrated": "1/360"
+        },
+        "common_ground_bar": {
+          "raw": "0",
+          "calibrated": "1/270"
+        },
+        "rh_rooftop_restaurant": {
+          "raw": "0",
+          "calibrated": "31/270"
+        },
+        "simo_pizza_meatpacking": {
+          "raw": "0",
+          "calibrated": "7/2160"
+        },
+        "la_bonbonniere": {
+          "raw": "0",
+          "calibrated": "7/2160"
+        },
+        "osteria_nonnino": {
+          "raw": "0",
+          "calibrated": "37/270"
+        }
+      },
+      "candidate": {
+        "pastis": {
+          "raw": "0",
+          "calibrated": "37/240"
+        },
+        "chelsea_market": {
+          "raw": "0",
+          "calibrated": "23/2160"
+        },
+        "estelles": {
+          "raw": "0",
+          "calibrated": "67/1080"
+        },
+        "serafina_meatpacking": {
+          "raw": "0",
+          "calibrated": "13/540"
+        },
+        "sirrah": {
+          "raw": "0",
+          "calibrated": "209/2160"
+        },
+        "bonsignour": {
+          "raw": "0",
+          "calibrated": "1/360"
+        },
+        "common_ground_bar": {
+          "raw": "0",
+          "calibrated": "1/270"
+        },
+        "rh_rooftop_restaurant": {
+          "raw": "0",
+          "calibrated": "31/270"
+        },
+        "simo_pizza_meatpacking": {
+          "raw": "0",
+          "calibrated": "7/2160"
+        },
+        "la_bonbonniere": {
+          "raw": "0",
+          "calibrated": "7/2160"
+        },
+        "osteria_nonnino": {
+          "raw": "0",
+          "calibrated": "37/270"
+        }
+      }
+    }
+  },
+  {
+    "prompt": "discovery.date_night.2",
+    "model": {
+      "baseline": {
+        "pastis": {
+          "raw": "0",
+          "calibrated": "37/240"
+        },
+        "chelsea_market": {
+          "raw": "0",
+          "calibrated": "23/2160"
+        },
+        "estelles": {
+          "raw": "0",
+          "calibrated": "67/1080"
+        },
+        "serafina_meatpacking": {
+          "raw": "0",
+          "calibrated": "13/540"
+        },
+        "sirrah": {
+          "raw": "0",
+          "calibrated": "209/2160"
+        },
+        "bonsignour": {
+          "raw": "0",
+          "calibrated": "1/360"
+        },
+        "common_ground_bar": {
+          "raw": "0",
+          "calibrated": "1/270"
+        },
+        "rh_rooftop_restaurant": {
+          "raw": "0",
+          "calibrated": "31/270"
+        },
+        "simo_pizza_meatpacking": {
+          "raw": "0",
+          "calibrated": "7/2160"
+        },
+        "la_bonbonniere": {
+          "raw": "0",
+          "calibrated": "7/2160"
+        },
+        "osteria_nonnino": {
+          "raw": "0",
+          "calibrated": "37/270"
+        }
+      },
+      "candidate": {
+        "pastis": {
+          "raw": "0",
+          "calibrated": "37/240"
+        },
+        "chelsea_market": {
+          "raw": "0",
+          "calibrated": "23/2160"
+        },
+        "estelles": {
+          "raw": "0",
+          "calibrated": "67/1080"
+        },
+        "serafina_meatpacking": {
+          "raw": "0",
+          "calibrated": "13/540"
+        },
+        "sirrah": {
+          "raw": "0",
+          "calibrated": "209/2160"
+        },
+        "bonsignour": {
+          "raw": "0",
+          "calibrated": "1/360"
+        },
+        "common_ground_bar": {
+          "raw": "0",
+          "calibrated": "1/270"
+        },
+        "rh_rooftop_restaurant": {
+          "raw": "0",
+          "calibrated": "31/270"
+        },
+        "simo_pizza_meatpacking": {
+          "raw": "0",
+          "calibrated": "7/2160"
+        },
+        "la_bonbonniere": {
+          "raw": "0",
+          "calibrated": "7/2160"
+        },
+        "osteria_nonnino": {
+          "raw": "0",
+          "calibrated": "37/270"
+        }
+      }
+    }
+  },
+  {
+    "prompt": "discovery.date_night.3",
+    "model": {
+      "baseline": {
+        "pastis": {
+          "raw": "0",
+          "calibrated": "37/240"
+        },
+        "chelsea_market": {
+          "raw": "0",
+          "calibrated": "23/2160"
+        },
+        "estelles": {
+          "raw": "0",
+          "calibrated": "67/1080"
+        },
+        "serafina_meatpacking": {
+          "raw": "0",
+          "calibrated": "13/540"
+        },
+        "sirrah": {
+          "raw": "0",
+          "calibrated": "209/2160"
+        },
+        "bonsignour": {
+          "raw": "0",
+          "calibrated": "1/360"
+        },
+        "common_ground_bar": {
+          "raw": "0",
+          "calibrated": "1/270"
+        },
+        "rh_rooftop_restaurant": {
+          "raw": "0",
+          "calibrated": "31/270"
+        },
+        "simo_pizza_meatpacking": {
+          "raw": "0",
+          "calibrated": "7/2160"
+        },
+        "la_bonbonniere": {
+          "raw": "0",
+          "calibrated": "7/2160"
+        },
+        "osteria_nonnino": {
+          "raw": "0",
+          "calibrated": "37/270"
+        }
+      },
+      "candidate": {
+        "pastis": {
+          "raw": "0",
+          "calibrated": "37/240"
+        },
+        "chelsea_market": {
+          "raw": "0",
+          "calibrated": "23/2160"
+        },
+        "estelles": {
+          "raw": "0",
+          "calibrated": "67/1080"
+        },
+        "serafina_meatpacking": {
+          "raw": "0",
+          "calibrated": "13/540"
+        },
+        "sirrah": {
+          "raw": "0",
+          "calibrated": "209/2160"
+        },
+        "bonsignour": {
+          "raw": "0",
+          "calibrated": "1/360"
+        },
+        "common_ground_bar": {
+          "raw": "0",
+          "calibrated": "1/270"
+        },
+        "rh_rooftop_restaurant": {
+          "raw": "0",
+          "calibrated": "31/270"
+        },
+        "simo_pizza_meatpacking": {
+          "raw": "0",
+          "calibrated": "7/2160"
+        },
+        "la_bonbonniere": {
+          "raw": "0",
+          "calibrated": "7/2160"
+        },
+        "osteria_nonnino": {
+          "raw": "0",
+          "calibrated": "37/270"
+        }
+      }
+    }
+  },
+  {
+    "prompt": "discovery.date_night.4",
+    "model": {
+      "baseline": {
+        "pastis": {
+          "raw": "0",
+          "calibrated": "37/240"
+        },
+        "chelsea_market": {
+          "raw": "0",
+          "calibrated": "23/2160"
+        },
+        "estelles": {
+          "raw": "0",
+          "calibrated": "67/1080"
+        },
+        "serafina_meatpacking": {
+          "raw": "1",
+          "calibrated": "283/540"
+        },
+        "sirrah": {
+          "raw": "0",
+          "calibrated": "209/2160"
+        },
+        "bonsignour": {
+          "raw": "0",
+          "calibrated": "1/360"
+        },
+        "common_ground_bar": {
+          "raw": "0",
+          "calibrated": "1/270"
+        },
+        "rh_rooftop_restaurant": {
+          "raw": "1",
+          "calibrated": "83/135"
+        },
+        "simo_pizza_meatpacking": {
+          "raw": "0",
+          "calibrated": "7/2160"
+        },
+        "la_bonbonniere": {
+          "raw": "0",
+          "calibrated": "7/2160"
+        },
+        "osteria_nonnino": {
+          "raw": "0",
+          "calibrated": "37/270"
+        }
+      },
+      "candidate": {
+        "pastis": {
+          "raw": "0",
+          "calibrated": "37/240"
+        },
+        "chelsea_market": {
+          "raw": "0",
+          "calibrated": "23/2160"
+        },
+        "estelles": {
+          "raw": "0",
+          "calibrated": "67/1080"
+        },
+        "serafina_meatpacking": {
+          "raw": "1",
+          "calibrated": "283/540"
+        },
+        "sirrah": {
+          "raw": "0",
+          "calibrated": "209/2160"
+        },
+        "bonsignour": {
+          "raw": "0",
+          "calibrated": "1/360"
+        },
+        "common_ground_bar": {
+          "raw": "0",
+          "calibrated": "1/270"
+        },
+        "rh_rooftop_restaurant": {
+          "raw": "1",
+          "calibrated": "83/135"
+        },
+        "simo_pizza_meatpacking": {
+          "raw": "0",
+          "calibrated": "7/2160"
+        },
+        "la_bonbonniere": {
+          "raw": "0",
+          "calibrated": "7/2160"
+        },
+        "osteria_nonnino": {
+          "raw": "0",
+          "calibrated": "37/270"
+        }
+      }
+    }
+  },
+  {
+    "prompt": "discovery.date_night.5",
+    "model": {
+      "baseline": {
+        "pastis": {
+          "raw": "0",
+          "calibrated": "37/240"
+        },
+        "chelsea_market": {
+          "raw": "0",
+          "calibrated": "23/2160"
+        },
+        "estelles": {
+          "raw": "0",
+          "calibrated": "67/1080"
+        },
+        "serafina_meatpacking": {
+          "raw": "0",
+          "calibrated": "13/540"
+        },
+        "sirrah": {
+          "raw": "0",
+          "calibrated": "209/2160"
+        },
+        "bonsignour": {
+          "raw": "0",
+          "calibrated": "1/360"
+        },
+        "common_ground_bar": {
+          "raw": "0",
+          "calibrated": "1/270"
+        },
+        "rh_rooftop_restaurant": {
+          "raw": "0",
+          "calibrated": "31/270"
+        },
+        "simo_pizza_meatpacking": {
+          "raw": "0",
+          "calibrated": "7/2160"
+        },
+        "la_bonbonniere": {
+          "raw": "0",
+          "calibrated": "7/2160"
+        },
+        "osteria_nonnino": {
+          "raw": "0",
+          "calibrated": "37/270"
+        }
+      },
+      "candidate": {
+        "pastis": {
+          "raw": "0",
+          "calibrated": "37/240"
+        },
+        "chelsea_market": {
+          "raw": "0",
+          "calibrated": "23/2160"
+        },
+        "estelles": {
+          "raw": "0",
+          "calibrated": "67/1080"
+        },
+        "serafina_meatpacking": {
+          "raw": "0",
+          "calibrated": "13/540"
+        },
+        "sirrah": {
+          "raw": "0",
+          "calibrated": "209/2160"
+        },
+        "bonsignour": {
+          "raw": "0",
+          "calibrated": "1/360"
+        },
+        "common_ground_bar": {
+          "raw": "0",
+          "calibrated": "1/270"
+        },
+        "rh_rooftop_restaurant": {
+          "raw": "0",
+          "calibrated": "31/270"
+        },
+        "simo_pizza_meatpacking": {
+          "raw": "0",
+          "calibrated": "7/2160"
+        },
+        "la_bonbonniere": {
+          "raw": "0",
+          "calibrated": "7/2160"
+        },
+        "osteria_nonnino": {
+          "raw": "0",
+          "calibrated": "37/270"
+        }
+      }
+    }
+  },
+  {
+    "prompt": "discovery.date_night.6",
+    "model": {
+      "baseline": {
+        "pastis": {
+          "raw": "0",
+          "calibrated": "37/240"
+        },
+        "chelsea_market": {
+          "raw": "0",
+          "calibrated": "23/2160"
+        },
+        "estelles": {
+          "raw": "0",
+          "calibrated": "67/1080"
+        },
+        "serafina_meatpacking": {
+          "raw": "0",
+          "calibrated": "13/540"
+        },
+        "sirrah": {
+          "raw": "0",
+          "calibrated": "209/2160"
+        },
+        "bonsignour": {
+          "raw": "0",
+          "calibrated": "1/360"
+        },
+        "common_ground_bar": {
+          "raw": "0",
+          "calibrated": "1/270"
+        },
+        "rh_rooftop_restaurant": {
+          "raw": "0",
+          "calibrated": "31/270"
+        },
+        "simo_pizza_meatpacking": {
+          "raw": "0",
+          "calibrated": "7/2160"
+        },
+        "la_bonbonniere": {
+          "raw": "0",
+          "calibrated": "7/2160"
+        },
+        "osteria_nonnino": {
+          "raw": "0",
+          "calibrated": "37/270"
+        }
+      },
+      "candidate": {
+        "pastis": {
+          "raw": "0",
+          "calibrated": "37/240"
+        },
+        "chelsea_market": {
+          "raw": "0",
+          "calibrated": "23/2160"
+        },
+        "estelles": {
+          "raw": "0",
+          "calibrated": "67/1080"
+        },
+        "serafina_meatpacking": {
+          "raw": "0",
+          "calibrated": "13/540"
+        },
+        "sirrah": {
+          "raw": "0",
+          "calibrated": "209/2160"
+        },
+        "bonsignour": {
+          "raw": "0",
+          "calibrated": "1/360"
+        },
+        "common_ground_bar": {
+          "raw": "0",
+          "calibrated": "1/270"
+        },
+        "rh_rooftop_restaurant": {
+          "raw": "0",
+          "calibrated": "31/270"
+        },
+        "simo_pizza_meatpacking": {
+          "raw": "0",
+          "calibrated": "7/2160"
+        },
+        "la_bonbonniere": {
+          "raw": "0",
+          "calibrated": "7/2160"
+        },
+        "osteria_nonnino": {
+          "raw": "0",
+          "calibrated": "37/270"
+        }
+      }
+    }
+  },
+  {
+    "prompt": "discovery.cheap_eats.1",
+    "model": {
+      "baseline": {
+        "pastis": {
+          "raw": "0",
+          "calibrated": "13/2160"
+        },
+        "chelsea_market": {
+          "raw": "0",
+          "calibrated": "623/2160"
+        },
+        "estelles": {
+          "raw": "0",
+          "calibrated": "7/1080"
+        },
+        "serafina_meatpacking": {
+          "raw": "0",
+          "calibrated": "1/180"
+        },
+        "sirrah": {
+          "raw": "0",
+          "calibrated": "1/240"
+        },
+        "bonsignour": {
+          "raw": "0",
+          "calibrated": "7/120"
+        },
+        "common_ground_bar": {
+          "raw": "0",
+          "calibrated": "1/270"
+        },
+        "rh_rooftop_restaurant": {
+          "raw": "0",
+          "calibrated": "1/270"
+        },
+        "simo_pizza_meatpacking": {
+          "raw": "0",
+          "calibrated": "247/2160"
+        },
+        "la_bonbonniere": {
+          "raw": "0",
+          "calibrated": "23/240"
+        },
+        "osteria_nonnino": {
+          "raw": "0",
+          "calibrated": "1/135"
+        }
+      },
+      "candidate": {
+        "pastis": {
+          "raw": "0",
+          "calibrated": "13/2160"
+        },
+        "chelsea_market": {
+          "raw": "0",
+          "calibrated": "623/2160"
+        },
+        "estelles": {
+          "raw": "0",
+          "calibrated": "7/1080"
+        },
+        "serafina_meatpacking": {
+          "raw": "0",
+          "calibrated": "1/180"
+        },
+        "sirrah": {
+          "raw": "0",
+          "calibrated": "1/240"
+        },
+        "bonsignour": {
+          "raw": "0",
+          "calibrated": "7/120"
+        },
+        "common_ground_bar": {
+          "raw": "0",
+          "calibrated": "1/270"
+        },
+        "rh_rooftop_restaurant": {
+          "raw": "0",
+          "calibrated": "1/270"
+        },
+        "simo_pizza_meatpacking": {
+          "raw": "0",
+          "calibrated": "247/2160"
+        },
+        "la_bonbonniere": {
+          "raw": "0",
+          "calibrated": "23/240"
+        },
+        "osteria_nonnino": {
+          "raw": "0",
+          "calibrated": "1/135"
+        }
+      }
+    }
+  },
+  {
+    "prompt": "discovery.cheap_eats.2",
+    "model": {
+      "baseline": {
+        "pastis": {
+          "raw": "0",
+          "calibrated": "13/2160"
+        },
+        "chelsea_market": {
+          "raw": "0",
+          "calibrated": "623/2160"
+        },
+        "estelles": {
+          "raw": "0",
+          "calibrated": "7/1080"
+        },
+        "serafina_meatpacking": {
+          "raw": "0",
+          "calibrated": "1/180"
+        },
+        "sirrah": {
+          "raw": "0",
+          "calibrated": "1/240"
+        },
+        "bonsignour": {
+          "raw": "0",
+          "calibrated": "7/120"
+        },
+        "common_ground_bar": {
+          "raw": "0",
+          "calibrated": "1/270"
+        },
+        "rh_rooftop_restaurant": {
+          "raw": "0",
+          "calibrated": "1/270"
+        },
+        "simo_pizza_meatpacking": {
+          "raw": "0",
+          "calibrated": "247/2160"
+        },
+        "la_bonbonniere": {
+          "raw": "0",
+          "calibrated": "23/240"
+        },
+        "osteria_nonnino": {
+          "raw": "0",
+          "calibrated": "1/135"
+        }
+      },
+      "candidate": {
+        "pastis": {
+          "raw": "0",
+          "calibrated": "13/2160"
+        },
+        "chelsea_market": {
+          "raw": "0",
+          "calibrated": "623/2160"
+        },
+        "estelles": {
+          "raw": "0",
+          "calibrated": "7/1080"
+        },
+        "serafina_meatpacking": {
+          "raw": "0",
+          "calibrated": "1/180"
+        },
+        "sirrah": {
+          "raw": "0",
+          "calibrated": "1/240"
+        },
+        "bonsignour": {
+          "raw": "0",
+          "calibrated": "7/120"
+        },
+        "common_ground_bar": {
+          "raw": "0",
+          "calibrated": "1/270"
+        },
+        "rh_rooftop_restaurant": {
+          "raw": "0",
+          "calibrated": "1/270"
+        },
+        "simo_pizza_meatpacking": {
+          "raw": "0",
+          "calibrated": "247/2160"
+        },
+        "la_bonbonniere": {
+          "raw": "0",
+          "calibrated": "23/240"
+        },
+        "osteria_nonnino": {
+          "raw": "0",
+          "calibrated": "1/135"
+        }
+      }
+    }
+  },
+  {
+    "prompt": "discovery.cheap_eats.3",
+    "model": {
+      "baseline": {
+        "pastis": {
+          "raw": "0",
+          "calibrated": "13/2160"
+        },
+        "chelsea_market": {
+          "raw": "0",
+          "calibrated": "623/2160"
+        },
+        "estelles": {
+          "raw": "0",
+          "calibrated": "7/1080"
+        },
+        "serafina_meatpacking": {
+          "raw": "0",
+          "calibrated": "1/180"
+        },
+        "sirrah": {
+          "raw": "0",
+          "calibrated": "1/240"
+        },
+        "bonsignour": {
+          "raw": "0",
+          "calibrated": "7/120"
+        },
+        "common_ground_bar": {
+          "raw": "0",
+          "calibrated": "1/270"
+        },
+        "rh_rooftop_restaurant": {
+          "raw": "0",
+          "calibrated": "1/270"
+        },
+        "simo_pizza_meatpacking": {
+          "raw": "0",
+          "calibrated": "247/2160"
+        },
+        "la_bonbonniere": {
+          "raw": "0",
+          "calibrated": "23/240"
+        },
+        "osteria_nonnino": {
+          "raw": "0",
+          "calibrated": "1/135"
+        }
+      },
+      "candidate": {
+        "pastis": {
+          "raw": "0",
+          "calibrated": "13/2160"
+        },
+        "chelsea_market": {
+          "raw": "0",
+          "calibrated": "623/2160"
+        },
+        "estelles": {
+          "raw": "0",
+          "calibrated": "7/1080"
+        },
+        "serafina_meatpacking": {
+          "raw": "0",
+          "calibrated": "1/180"
+        },
+        "sirrah": {
+          "raw": "0",
+          "calibrated": "1/240"
+        },
+        "bonsignour": {
+          "raw": "0",
+          "calibrated": "7/120"
+        },
+        "common_ground_bar": {
+          "raw": "0",
+          "calibrated": "1/270"
+        },
+        "rh_rooftop_restaurant": {
+          "raw": "0",
+          "calibrated": "1/270"
+        },
+        "simo_pizza_meatpacking": {
+          "raw": "0",
+          "calibrated": "247/2160"
+        },
+        "la_bonbonniere": {
+          "raw": "0",
+          "calibrated": "23/240"
+        },
+        "osteria_nonnino": {
+          "raw": "0",
+          "calibrated": "1/135"
+        }
+      }
+    }
+  },
+  {
+    "prompt": "discovery.cheap_eats.4",
+    "model": {
+      "baseline": {
+        "pastis": {
+          "raw": "0",
+          "calibrated": "13/2160"
+        },
+        "chelsea_market": {
+          "raw": "0",
+          "calibrated": "623/2160"
+        },
+        "estelles": {
+          "raw": "0",
+          "calibrated": "7/1080"
+        },
+        "serafina_meatpacking": {
+          "raw": "0",
+          "calibrated": "1/180"
+        },
+        "sirrah": {
+          "raw": "0",
+          "calibrated": "1/240"
+        },
+        "bonsignour": {
+          "raw": "0",
+          "calibrated": "7/120"
+        },
+        "common_ground_bar": {
+          "raw": "0",
+          "calibrated": "1/270"
+        },
+        "rh_rooftop_restaurant": {
+          "raw": "0",
+          "calibrated": "1/270"
+        },
+        "simo_pizza_meatpacking": {
+          "raw": "0",
+          "calibrated": "247/2160"
+        },
+        "la_bonbonniere": {
+          "raw": "0",
+          "calibrated": "23/240"
+        },
+        "osteria_nonnino": {
+          "raw": "0",
+          "calibrated": "1/135"
+        }
+      },
+      "candidate": {
+        "pastis": {
+          "raw": "0",
+          "calibrated": "13/2160"
+        },
+        "chelsea_market": {
+          "raw": "0",
+          "calibrated": "623/2160"
+        },
+        "estelles": {
+          "raw": "0",
+          "calibrated": "7/1080"
+        },
+        "serafina_meatpacking": {
+          "raw": "0",
+          "calibrated": "1/180"
+        },
+        "sirrah": {
+          "raw": "0",
+          "calibrated": "1/240"
+        },
+        "bonsignour": {
+          "raw": "0",
+          "calibrated": "7/120"
+        },
+        "common_ground_bar": {
+          "raw": "0",
+          "calibrated": "1/270"
+        },
+        "rh_rooftop_restaurant": {
+          "raw": "0",
+          "calibrated": "1/270"
+        },
+        "simo_pizza_meatpacking": {
+          "raw": "0",
+          "calibrated": "247/2160"
+        },
+        "la_bonbonniere": {
+          "raw": "0",
+          "calibrated": "23/240"
+        },
+        "osteria_nonnino": {
+          "raw": "0",
+          "calibrated": "1/135"
+        }
+      }
+    }
+  },
+  {
+    "prompt": "discovery.cheap_eats.5",
+    "model": {
+      "baseline": {
+        "pastis": {
+          "raw": "0",
+          "calibrated": "13/2160"
+        },
+        "chelsea_market": {
+          "raw": "0",
+          "calibrated": "623/2160"
+        },
+        "estelles": {
+          "raw": "0",
+          "calibrated": "7/1080"
+        },
+        "serafina_meatpacking": {
+          "raw": "0",
+          "calibrated": "1/180"
+        },
+        "sirrah": {
+          "raw": "0",
+          "calibrated": "1/240"
+        },
+        "bonsignour": {
+          "raw": "0",
+          "calibrated": "7/120"
+        },
+        "common_ground_bar": {
+          "raw": "0",
+          "calibrated": "1/270"
+        },
+        "rh_rooftop_restaurant": {
+          "raw": "0",
+          "calibrated": "1/270"
+        },
+        "simo_pizza_meatpacking": {
+          "raw": "0",
+          "calibrated": "247/2160"
+        },
+        "la_bonbonniere": {
+          "raw": "0",
+          "calibrated": "23/240"
+        },
+        "osteria_nonnino": {
+          "raw": "0",
+          "calibrated": "1/135"
+        }
+      },
+      "candidate": {
+        "pastis": {
+          "raw": "0",
+          "calibrated": "13/2160"
+        },
+        "chelsea_market": {
+          "raw": "0",
+          "calibrated": "623/2160"
+        },
+        "estelles": {
+          "raw": "0",
+          "calibrated": "7/1080"
+        },
+        "serafina_meatpacking": {
+          "raw": "0",
+          "calibrated": "1/180"
+        },
+        "sirrah": {
+          "raw": "0",
+          "calibrated": "1/240"
+        },
+        "bonsignour": {
+          "raw": "0",
+          "calibrated": "7/120"
+        },
+        "common_ground_bar": {
+          "raw": "0",
+          "calibrated": "1/270"
+        },
+        "rh_rooftop_restaurant": {
+          "raw": "0",
+          "calibrated": "1/270"
+        },
+        "simo_pizza_meatpacking": {
+          "raw": "0",
+          "calibrated": "247/2160"
+        },
+        "la_bonbonniere": {
+          "raw": "0",
+          "calibrated": "23/240"
+        },
+        "osteria_nonnino": {
+          "raw": "0",
+          "calibrated": "1/135"
+        }
+      }
+    }
+  },
+  {
+    "prompt": "discovery.cheap_eats.6",
+    "model": {
+      "baseline": {
+        "pastis": {
+          "raw": "0",
+          "calibrated": "13/2160"
+        },
+        "chelsea_market": {
+          "raw": "0",
+          "calibrated": "623/2160"
+        },
+        "estelles": {
+          "raw": "0",
+          "calibrated": "7/1080"
+        },
+        "serafina_meatpacking": {
+          "raw": "0",
+          "calibrated": "1/180"
+        },
+        "sirrah": {
+          "raw": "0",
+          "calibrated": "1/240"
+        },
+        "bonsignour": {
+          "raw": "0",
+          "calibrated": "7/120"
+        },
+        "common_ground_bar": {
+          "raw": "0",
+          "calibrated": "1/270"
+        },
+        "rh_rooftop_restaurant": {
+          "raw": "0",
+          "calibrated": "1/270"
+        },
+        "simo_pizza_meatpacking": {
+          "raw": "0",
+          "calibrated": "247/2160"
+        },
+        "la_bonbonniere": {
+          "raw": "0",
+          "calibrated": "23/240"
+        },
+        "osteria_nonnino": {
+          "raw": "0",
+          "calibrated": "1/135"
+        }
+      },
+      "candidate": {
+        "pastis": {
+          "raw": "0",
+          "calibrated": "13/2160"
+        },
+        "chelsea_market": {
+          "raw": "0",
+          "calibrated": "623/2160"
+        },
+        "estelles": {
+          "raw": "0",
+          "calibrated": "7/1080"
+        },
+        "serafina_meatpacking": {
+          "raw": "0",
+          "calibrated": "1/180"
+        },
+        "sirrah": {
+          "raw": "0",
+          "calibrated": "1/240"
+        },
+        "bonsignour": {
+          "raw": "0",
+          "calibrated": "7/120"
+        },
+        "common_ground_bar": {
+          "raw": "0",
+          "calibrated": "1/270"
+        },
+        "rh_rooftop_restaurant": {
+          "raw": "0",
+          "calibrated": "1/270"
+        },
+        "simo_pizza_meatpacking": {
+          "raw": "0",
+          "calibrated": "247/2160"
+        },
+        "la_bonbonniere": {
+          "raw": "0",
+          "calibrated": "23/240"
+        },
+        "osteria_nonnino": {
+          "raw": "0",
+          "calibrated": "1/135"
+        }
+      }
+    }
+  },
+  {
+    "prompt": "discovery.group_dinner.1",
+    "model": {
+      "baseline": {
+        "pastis": {
+          "raw": "0",
+          "calibrated": "71/720"
+        },
+        "chelsea_market": {
+          "raw": "0",
+          "calibrated": "23/2160"
+        },
+        "estelles": {
+          "raw": "0",
+          "calibrated": "167/1080"
+        },
+        "serafina_meatpacking": {
+          "raw": "0",
+          "calibrated": "103/540"
+        },
+        "sirrah": {
+          "raw": "0",
+          "calibrated": "169/2160"
+        },
+        "bonsignour": {
+          "raw": "0",
+          "calibrated": "1/360"
+        },
+        "common_ground_bar": {
+          "raw": "0",
+          "calibrated": "1/270"
+        },
+        "rh_rooftop_restaurant": {
+          "raw": "0",
+          "calibrated": "11/270"
+        },
+        "simo_pizza_meatpacking": {
+          "raw": "0",
+          "calibrated": "7/2160"
+        },
+        "la_bonbonniere": {
+          "raw": "0",
+          "calibrated": "7/2160"
+        },
+        "osteria_nonnino": {
+          "raw": "0",
+          "calibrated": "47/270"
+        }
+      },
+      "candidate": {
+        "pastis": {
+          "raw": "0",
+          "calibrated": "71/720"
+        },
+        "chelsea_market": {
+          "raw": "0",
+          "calibrated": "23/2160"
+        },
+        "estelles": {
+          "raw": "0",
+          "calibrated": "167/1080"
+        },
+        "serafina_meatpacking": {
+          "raw": "0",
+          "calibrated": "103/540"
+        },
+        "sirrah": {
+          "raw": "0",
+          "calibrated": "169/2160"
+        },
+        "bonsignour": {
+          "raw": "0",
+          "calibrated": "1/360"
+        },
+        "common_ground_bar": {
+          "raw": "0",
+          "calibrated": "1/270"
+        },
+        "rh_rooftop_restaurant": {
+          "raw": "0",
+          "calibrated": "11/270"
+        },
+        "simo_pizza_meatpacking": {
+          "raw": "0",
+          "calibrated": "7/2160"
+        },
+        "la_bonbonniere": {
+          "raw": "0",
+          "calibrated": "7/2160"
+        },
+        "osteria_nonnino": {
+          "raw": "0",
+          "calibrated": "47/270"
+        }
+      }
+    }
+  },
+  {
+    "prompt": "discovery.group_dinner.2",
+    "model": {
+      "baseline": null,
+      "candidate": null
+    }
+  },
+  {
+    "prompt": "discovery.group_dinner.3",
+    "model": {
+      "baseline": {
+        "pastis": {
+          "raw": "0",
+          "calibrated": "71/720"
+        },
+        "chelsea_market": {
+          "raw": "0",
+          "calibrated": "23/2160"
+        },
+        "estelles": {
+          "raw": "0",
+          "calibrated": "167/1080"
+        },
+        "serafina_meatpacking": {
+          "raw": "0",
+          "calibrated": "103/540"
+        },
+        "sirrah": {
+          "raw": "0",
+          "calibrated": "169/2160"
+        },
+        "bonsignour": {
+          "raw": "0",
+          "calibrated": "1/360"
+        },
+        "common_ground_bar": {
+          "raw": "0",
+          "calibrated": "1/270"
+        },
+        "rh_rooftop_restaurant": {
+          "raw": "0",
+          "calibrated": "11/270"
+        },
+        "simo_pizza_meatpacking": {
+          "raw": "0",
+          "calibrated": "7/2160"
+        },
+        "la_bonbonniere": {
+          "raw": "0",
+          "calibrated": "7/2160"
+        },
+        "osteria_nonnino": {
+          "raw": "0",
+          "calibrated": "47/270"
+        }
+      },
+      "candidate": {
+        "pastis": {
+          "raw": "0",
+          "calibrated": "71/720"
+        },
+        "chelsea_market": {
+          "raw": "0",
+          "calibrated": "23/2160"
+        },
+        "estelles": {
+          "raw": "0",
+          "calibrated": "167/1080"
+        },
+        "serafina_meatpacking": {
+          "raw": "0",
+          "calibrated": "103/540"
+        },
+        "sirrah": {
+          "raw": "0",
+          "calibrated": "169/2160"
+        },
+        "bonsignour": {
+          "raw": "0",
+          "calibrated": "1/360"
+        },
+        "common_ground_bar": {
+          "raw": "0",
+          "calibrated": "1/270"
+        },
+        "rh_rooftop_restaurant": {
+          "raw": "0",
+          "calibrated": "11/270"
+        },
+        "simo_pizza_meatpacking": {
+          "raw": "0",
+          "calibrated": "7/2160"
+        },
+        "la_bonbonniere": {
+          "raw": "0",
+          "calibrated": "7/2160"
+        },
+        "osteria_nonnino": {
+          "raw": "0",
+          "calibrated": "47/270"
+        }
+      }
+    }
+  },
+  {
+    "prompt": "discovery.group_dinner.4",
+    "model": {
+      "baseline": null,
+      "candidate": null
+    }
+  },
+  {
+    "prompt": "discovery.group_dinner.5",
+    "model": {
+      "baseline": {
+        "pastis": {
+          "raw": "0",
+          "calibrated": "71/720"
+        },
+        "chelsea_market": {
+          "raw": "0",
+          "calibrated": "23/2160"
+        },
+        "estelles": {
+          "raw": "0",
+          "calibrated": "167/1080"
+        },
+        "serafina_meatpacking": {
+          "raw": "0",
+          "calibrated": "103/540"
+        },
+        "sirrah": {
+          "raw": "0",
+          "calibrated": "169/2160"
+        },
+        "bonsignour": {
+          "raw": "0",
+          "calibrated": "1/360"
+        },
+        "common_ground_bar": {
+          "raw": "0",
+          "calibrated": "1/270"
+        },
+        "rh_rooftop_restaurant": {
+          "raw": "0",
+          "calibrated": "11/270"
+        },
+        "simo_pizza_meatpacking": {
+          "raw": "0",
+          "calibrated": "7/2160"
+        },
+        "la_bonbonniere": {
+          "raw": "0",
+          "calibrated": "7/2160"
+        },
+        "osteria_nonnino": {
+          "raw": "0",
+          "calibrated": "47/270"
+        }
+      },
+      "candidate": {
+        "pastis": {
+          "raw": "0",
+          "calibrated": "71/720"
+        },
+        "chelsea_market": {
+          "raw": "0",
+          "calibrated": "23/2160"
+        },
+        "estelles": {
+          "raw": "0",
+          "calibrated": "167/1080"
+        },
+        "serafina_meatpacking": {
+          "raw": "0",
+          "calibrated": "103/540"
+        },
+        "sirrah": {
+          "raw": "0",
+          "calibrated": "169/2160"
+        },
+        "bonsignour": {
+          "raw": "0",
+          "calibrated": "1/360"
+        },
+        "common_ground_bar": {
+          "raw": "0",
+          "calibrated": "1/270"
+        },
+        "rh_rooftop_restaurant": {
+          "raw": "0",
+          "calibrated": "11/270"
+        },
+        "simo_pizza_meatpacking": {
+          "raw": "0",
+          "calibrated": "7/2160"
+        },
+        "la_bonbonniere": {
+          "raw": "0",
+          "calibrated": "7/2160"
+        },
+        "osteria_nonnino": {
+          "raw": "0",
+          "calibrated": "47/270"
+        }
+      }
+    }
+  },
+  {
+    "prompt": "discovery.group_dinner.6",
+    "model": {
+      "baseline": null,
+      "candidate": null
+    }
+  },
+  {
+    "prompt": "discovery.quick_lunch.1",
+    "model": {
+      "baseline": {
+        "pastis": {
+          "raw": "0",
+          "calibrated": "13/2160"
+        },
+        "chelsea_market": {
+          "raw": "0",
+          "calibrated": "343/2160"
+        },
+        "estelles": {
+          "raw": "0",
+          "calibrated": "1/40"
+        },
+        "serafina_meatpacking": {
+          "raw": "1",
+          "calibrated": "91/180"
+        },
+        "sirrah": {
+          "raw": "0",
+          "calibrated": "1/240"
+        },
+        "bonsignour": {
+          "raw": "0",
+          "calibrated": "7/120"
+        },
+        "common_ground_bar": {
+          "raw": "0",
+          "calibrated": "1/270"
+        },
+        "rh_rooftop_restaurant": {
+          "raw": "1",
+          "calibrated": "68/135"
+        },
+        "simo_pizza_meatpacking": {
+          "raw": "0",
+          "calibrated": "47/2160"
+        },
+        "la_bonbonniere": {
+          "raw": "0",
+          "calibrated": "29/720"
+        },
+        "osteria_nonnino": {
+          "raw": "0",
+          "calibrated": "1/135"
+        }
+      },
+      "candidate": {
+        "pastis": {
+          "raw": "0",
+          "calibrated": "13/2160"
+        },
+        "chelsea_market": {
+          "raw": "0",
+          "calibrated": "343/2160"
+        },
+        "estelles": {
+          "raw": "0",
+          "calibrated": "1/40"
+        },
+        "serafina_meatpacking": {
+          "raw": "1",
+          "calibrated": "91/180"
+        },
+        "sirrah": {
+          "raw": "0",
+          "calibrated": "1/240"
+        },
+        "bonsignour": {
+          "raw": "0",
+          "calibrated": "7/120"
+        },
+        "common_ground_bar": {
+          "raw": "0",
+          "calibrated": "1/270"
+        },
+        "rh_rooftop_restaurant": {
+          "raw": "1",
+          "calibrated": "68/135"
+        },
+        "simo_pizza_meatpacking": {
+          "raw": "0",
+          "calibrated": "47/2160"
+        },
+        "la_bonbonniere": {
+          "raw": "0",
+          "calibrated": "29/720"
+        },
+        "osteria_nonnino": {
+          "raw": "0",
+          "calibrated": "1/135"
+        }
+      }
+    }
+  },
+  {
+    "prompt": "discovery.quick_lunch.2",
+    "model": {
+      "baseline": {
+        "pastis": {
+          "raw": "0",
+          "calibrated": "13/2160"
+        },
+        "chelsea_market": {
+          "raw": "0",
+          "calibrated": "343/2160"
+        },
+        "estelles": {
+          "raw": "0",
+          "calibrated": "1/40"
+        },
+        "serafina_meatpacking": {
+          "raw": "0",
+          "calibrated": "1/180"
+        },
+        "sirrah": {
+          "raw": "0",
+          "calibrated": "1/240"
+        },
+        "bonsignour": {
+          "raw": "0",
+          "calibrated": "7/120"
+        },
+        "common_ground_bar": {
+          "raw": "0",
+          "calibrated": "1/270"
+        },
+        "rh_rooftop_restaurant": {
+          "raw": "0",
+          "calibrated": "1/270"
+        },
+        "simo_pizza_meatpacking": {
+          "raw": "0",
+          "calibrated": "47/2160"
+        },
+        "la_bonbonniere": {
+          "raw": "0",
+          "calibrated": "29/720"
+        },
+        "osteria_nonnino": {
+          "raw": "0",
+          "calibrated": "1/135"
+        }
+      },
+      "candidate": {
+        "pastis": {
+          "raw": "0",
+          "calibrated": "13/2160"
+        },
+        "chelsea_market": {
+          "raw": "0",
+          "calibrated": "343/2160"
+        },
+        "estelles": {
+          "raw": "0",
+          "calibrated": "1/40"
+        },
+        "serafina_meatpacking": {
+          "raw": "0",
+          "calibrated": "1/180"
+        },
+        "sirrah": {
+          "raw": "0",
+          "calibrated": "1/240"
+        },
+        "bonsignour": {
+          "raw": "0",
+          "calibrated": "7/120"
+        },
+        "common_ground_bar": {
+          "raw": "0",
+          "calibrated": "1/270"
+        },
+        "rh_rooftop_restaurant": {
+          "raw": "0",
+          "calibrated": "1/270"
+        },
+        "simo_pizza_meatpacking": {
+          "raw": "0",
+          "calibrated": "47/2160"
+        },
+        "la_bonbonniere": {
+          "raw": "0",
+          "calibrated": "29/720"
+        },
+        "osteria_nonnino": {
+          "raw": "0",
+          "calibrated": "1/135"
+        }
+      }
+    }
+  },
+  {
+    "prompt": "discovery.quick_lunch.3",
+    "model": {
+      "baseline": {
+        "pastis": {
+          "raw": "0",
+          "calibrated": "13/2160"
+        },
+        "chelsea_market": {
+          "raw": "0",
+          "calibrated": "343/2160"
+        },
+        "estelles": {
+          "raw": "0",
+          "calibrated": "1/40"
+        },
+        "serafina_meatpacking": {
+          "raw": "0",
+          "calibrated": "1/180"
+        },
+        "sirrah": {
+          "raw": "0",
+          "calibrated": "1/240"
+        },
+        "bonsignour": {
+          "raw": "0",
+          "calibrated": "7/120"
+        },
+        "common_ground_bar": {
+          "raw": "0",
+          "calibrated": "1/270"
+        },
+        "rh_rooftop_restaurant": {
+          "raw": "0",
+          "calibrated": "1/270"
+        },
+        "simo_pizza_meatpacking": {
+          "raw": "0",
+          "calibrated": "47/2160"
+        },
+        "la_bonbonniere": {
+          "raw": "0",
+          "calibrated": "29/720"
+        },
+        "osteria_nonnino": {
+          "raw": "0",
+          "calibrated": "1/135"
+        }
+      },
+      "candidate": {
+        "pastis": {
+          "raw": "0",
+          "calibrated": "13/2160"
+        },
+        "chelsea_market": {
+          "raw": "0",
+          "calibrated": "343/2160"
+        },
+        "estelles": {
+          "raw": "0",
+          "calibrated": "1/40"
+        },
+        "serafina_meatpacking": {
+          "raw": "0",
+          "calibrated": "1/180"
+        },
+        "sirrah": {
+          "raw": "0",
+          "calibrated": "1/240"
+        },
+        "bonsignour": {
+          "raw": "0",
+          "calibrated": "7/120"
+        },
+        "common_ground_bar": {
+          "raw": "0",
+          "calibrated": "1/270"
+        },
+        "rh_rooftop_restaurant": {
+          "raw": "0",
+          "calibrated": "1/270"
+        },
+        "simo_pizza_meatpacking": {
+          "raw": "0",
+          "calibrated": "47/2160"
+        },
+        "la_bonbonniere": {
+          "raw": "0",
+          "calibrated": "29/720"
+        },
+        "osteria_nonnino": {
+          "raw": "0",
+          "calibrated": "1/135"
+        }
+      }
+    }
+  },
+  {
+    "prompt": "discovery.quick_lunch.4",
+    "model": {
+      "baseline": null,
+      "candidate": null
+    }
+  },
+  {
+    "prompt": "discovery.quick_lunch.5",
+    "model": {
+      "baseline": {
+        "pastis": {
+          "raw": "0",
+          "calibrated": "13/2160"
+        },
+        "chelsea_market": {
+          "raw": "0",
+          "calibrated": "343/2160"
+        },
+        "estelles": {
+          "raw": "0",
+          "calibrated": "1/40"
+        },
+        "serafina_meatpacking": {
+          "raw": "0",
+          "calibrated": "1/180"
+        },
+        "sirrah": {
+          "raw": "0",
+          "calibrated": "1/240"
+        },
+        "bonsignour": {
+          "raw": "0",
+          "calibrated": "7/120"
+        },
+        "common_ground_bar": {
+          "raw": "0",
+          "calibrated": "1/270"
+        },
+        "rh_rooftop_restaurant": {
+          "raw": "0",
+          "calibrated": "1/270"
+        },
+        "simo_pizza_meatpacking": {
+          "raw": "0",
+          "calibrated": "47/2160"
+        },
+        "la_bonbonniere": {
+          "raw": "0",
+          "calibrated": "29/720"
+        },
+        "osteria_nonnino": {
+          "raw": "0",
+          "calibrated": "1/135"
+        }
+      },
+      "candidate": {
+        "pastis": {
+          "raw": "0",
+          "calibrated": "13/2160"
+        },
+        "chelsea_market": {
+          "raw": "0",
+          "calibrated": "343/2160"
+        },
+        "estelles": {
+          "raw": "0",
+          "calibrated": "1/40"
+        },
+        "serafina_meatpacking": {
+          "raw": "0",
+          "calibrated": "1/180"
+        },
+        "sirrah": {
+          "raw": "0",
+          "calibrated": "1/240"
+        },
+        "bonsignour": {
+          "raw": "0",
+          "calibrated": "7/120"
+        },
+        "common_ground_bar": {
+          "raw": "0",
+          "calibrated": "1/270"
+        },
+        "rh_rooftop_restaurant": {
+          "raw": "0",
+          "calibrated": "1/270"
+        },
+        "simo_pizza_meatpacking": {
+          "raw": "0",
+          "calibrated": "47/2160"
+        },
+        "la_bonbonniere": {
+          "raw": "0",
+          "calibrated": "29/720"
+        },
+        "osteria_nonnino": {
+          "raw": "0",
+          "calibrated": "1/135"
+        }
+      }
+    }
+  },
+  {
+    "prompt": "discovery.quick_lunch.6",
+    "model": {
+      "baseline": {
+        "pastis": {
+          "raw": "0",
+          "calibrated": "13/2160"
+        },
+        "chelsea_market": {
+          "raw": "0",
+          "calibrated": "343/2160"
+        },
+        "estelles": {
+          "raw": "0",
+          "calibrated": "1/40"
+        },
+        "serafina_meatpacking": {
+          "raw": "0",
+          "calibrated": "1/180"
+        },
+        "sirrah": {
+          "raw": "0",
+          "calibrated": "1/240"
+        },
+        "bonsignour": {
+          "raw": "0",
+          "calibrated": "7/120"
+        },
+        "common_ground_bar": {
+          "raw": "0",
+          "calibrated": "1/270"
+        },
+        "rh_rooftop_restaurant": {
+          "raw": "0",
+          "calibrated": "1/270"
+        },
+        "simo_pizza_meatpacking": {
+          "raw": "0",
+          "calibrated": "47/2160"
+        },
+        "la_bonbonniere": {
+          "raw": "0",
+          "calibrated": "29/720"
+        },
+        "osteria_nonnino": {
+          "raw": "0",
+          "calibrated": "1/135"
+        }
+      },
+      "candidate": {
+        "pastis": {
+          "raw": "0",
+          "calibrated": "13/2160"
+        },
+        "chelsea_market": {
+          "raw": "0",
+          "calibrated": "343/2160"
+        },
+        "estelles": {
+          "raw": "0",
+          "calibrated": "1/40"
+        },
+        "serafina_meatpacking": {
+          "raw": "0",
+          "calibrated": "1/180"
+        },
+        "sirrah": {
+          "raw": "0",
+          "calibrated": "1/240"
+        },
+        "bonsignour": {
+          "raw": "0",
+          "calibrated": "7/120"
+        },
+        "common_ground_bar": {
+          "raw": "0",
+          "calibrated": "1/270"
+        },
+        "rh_rooftop_restaurant": {
+          "raw": "0",
+          "calibrated": "1/270"
+        },
+        "simo_pizza_meatpacking": {
+          "raw": "0",
+          "calibrated": "47/2160"
+        },
+        "la_bonbonniere": {
+          "raw": "0",
+          "calibrated": "29/720"
+        },
+        "osteria_nonnino": {
+          "raw": "0",
+          "calibrated": "1/135"
+        }
+      }
+    }
+  },
+  {
+    "prompt": "discovery.drinks.1",
+    "model": {
+      "baseline": null,
+      "candidate": null
+    }
+  },
+  {
+    "prompt": "discovery.drinks.2",
+    "model": {
+      "baseline": {
+        "pastis": {
+          "raw": "0",
+          "calibrated": "13/2160"
+        },
+        "chelsea_market": {
+          "raw": "0",
+          "calibrated": "23/2160"
+        },
+        "estelles": {
+          "raw": "0",
+          "calibrated": "47/1080"
+        },
+        "serafina_meatpacking": {
+          "raw": "0",
+          "calibrated": "13/540"
+        },
+        "sirrah": {
+          "raw": "0",
+          "calibrated": "1/240"
+        },
+        "bonsignour": {
+          "raw": "0",
+          "calibrated": "1/360"
+        },
+        "common_ground_bar": {
+          "raw": "0",
+          "calibrated": "41/270"
+        },
+        "rh_rooftop_restaurant": {
+          "raw": "0",
+          "calibrated": "1/270"
+        },
+        "simo_pizza_meatpacking": {
+          "raw": "0",
+          "calibrated": "7/2160"
+        },
+        "la_bonbonniere": {
+          "raw": "0",
+          "calibrated": "7/2160"
+        },
+        "osteria_nonnino": {
+          "raw": "0",
+          "calibrated": "1/135"
+        }
+      },
+      "candidate": {
+        "pastis": {
+          "raw": "0",
+          "calibrated": "13/2160"
+        },
+        "chelsea_market": {
+          "raw": "0",
+          "calibrated": "23/2160"
+        },
+        "estelles": {
+          "raw": "0",
+          "calibrated": "47/1080"
+        },
+        "serafina_meatpacking": {
+          "raw": "0",
+          "calibrated": "13/540"
+        },
+        "sirrah": {
+          "raw": "0",
+          "calibrated": "1/240"
+        },
+        "bonsignour": {
+          "raw": "0",
+          "calibrated": "1/360"
+        },
+        "common_ground_bar": {
+          "raw": "0",
+          "calibrated": "41/270"
+        },
+        "rh_rooftop_restaurant": {
+          "raw": "0",
+          "calibrated": "1/270"
+        },
+        "simo_pizza_meatpacking": {
+          "raw": "0",
+          "calibrated": "7/2160"
+        },
+        "la_bonbonniere": {
+          "raw": "0",
+          "calibrated": "7/2160"
+        },
+        "osteria_nonnino": {
+          "raw": "0",
+          "calibrated": "1/135"
+        }
+      }
+    }
+  },
+  {
+    "prompt": "discovery.drinks.3",
+    "model": {
+      "baseline": null,
+      "candidate": null
+    }
+  },
+  {
+    "prompt": "discovery.drinks.4",
+    "model": {
+      "baseline": null,
+      "candidate": null
+    }
+  },
+  {
+    "prompt": "discovery.drinks.5",
+    "model": {
+      "baseline": {
+        "pastis": {
+          "raw": "0",
+          "calibrated": "13/2160"
+        },
+        "chelsea_market": {
+          "raw": "0",
+          "calibrated": "23/2160"
+        },
+        "estelles": {
+          "raw": "0",
+          "calibrated": "47/1080"
+        },
+        "serafina_meatpacking": {
+          "raw": "0",
+          "calibrated": "13/540"
+        },
+        "sirrah": {
+          "raw": "0",
+          "calibrated": "1/240"
+        },
+        "bonsignour": {
+          "raw": "0",
+          "calibrated": "1/360"
+        },
+        "common_ground_bar": {
+          "raw": "0",
+          "calibrated": "41/270"
+        },
+        "rh_rooftop_restaurant": {
+          "raw": "0",
+          "calibrated": "1/270"
+        },
+        "simo_pizza_meatpacking": {
+          "raw": "0",
+          "calibrated": "7/2160"
+        },
+        "la_bonbonniere": {
+          "raw": "0",
+          "calibrated": "7/2160"
+        },
+        "osteria_nonnino": {
+          "raw": "0",
+          "calibrated": "1/135"
+        }
+      },
+      "candidate": {
+        "pastis": {
+          "raw": "0",
+          "calibrated": "13/2160"
+        },
+        "chelsea_market": {
+          "raw": "0",
+          "calibrated": "23/2160"
+        },
+        "estelles": {
+          "raw": "0",
+          "calibrated": "47/1080"
+        },
+        "serafina_meatpacking": {
+          "raw": "0",
+          "calibrated": "13/540"
+        },
+        "sirrah": {
+          "raw": "0",
+          "calibrated": "1/240"
+        },
+        "bonsignour": {
+          "raw": "0",
+          "calibrated": "1/360"
+        },
+        "common_ground_bar": {
+          "raw": "0",
+          "calibrated": "41/270"
+        },
+        "rh_rooftop_restaurant": {
+          "raw": "0",
+          "calibrated": "1/270"
+        },
+        "simo_pizza_meatpacking": {
+          "raw": "0",
+          "calibrated": "7/2160"
+        },
+        "la_bonbonniere": {
+          "raw": "0",
+          "calibrated": "7/2160"
+        },
+        "osteria_nonnino": {
+          "raw": "0",
+          "calibrated": "1/135"
+        }
+      }
+    }
+  },
+  {
+    "prompt": "discovery.drinks.6",
+    "model": {
+      "baseline": {
+        "pastis": {
+          "raw": "0",
+          "calibrated": "13/2160"
+        },
+        "chelsea_market": {
+          "raw": "0",
+          "calibrated": "23/2160"
+        },
+        "estelles": {
+          "raw": "0",
+          "calibrated": "47/1080"
+        },
+        "serafina_meatpacking": {
+          "raw": "0",
+          "calibrated": "13/540"
+        },
+        "sirrah": {
+          "raw": "0",
+          "calibrated": "1/240"
+        },
+        "bonsignour": {
+          "raw": "0",
+          "calibrated": "1/360"
+        },
+        "common_ground_bar": {
+          "raw": "0",
+          "calibrated": "41/270"
+        },
+        "rh_rooftop_restaurant": {
+          "raw": "0",
+          "calibrated": "1/270"
+        },
+        "simo_pizza_meatpacking": {
+          "raw": "0",
+          "calibrated": "7/2160"
+        },
+        "la_bonbonniere": {
+          "raw": "0",
+          "calibrated": "7/2160"
+        },
+        "osteria_nonnino": {
+          "raw": "0",
+          "calibrated": "1/135"
+        }
+      },
+      "candidate": {
+        "pastis": {
+          "raw": "0",
+          "calibrated": "13/2160"
+        },
+        "chelsea_market": {
+          "raw": "0",
+          "calibrated": "23/2160"
+        },
+        "estelles": {
+          "raw": "0",
+          "calibrated": "47/1080"
+        },
+        "serafina_meatpacking": {
+          "raw": "0",
+          "calibrated": "13/540"
+        },
+        "sirrah": {
+          "raw": "0",
+          "calibrated": "1/240"
+        },
+        "bonsignour": {
+          "raw": "0",
+          "calibrated": "1/360"
+        },
+        "common_ground_bar": {
+          "raw": "0",
+          "calibrated": "41/270"
+        },
+        "rh_rooftop_restaurant": {
+          "raw": "0",
+          "calibrated": "1/270"
+        },
+        "simo_pizza_meatpacking": {
+          "raw": "0",
+          "calibrated": "7/2160"
+        },
+        "la_bonbonniere": {
+          "raw": "0",
+          "calibrated": "7/2160"
+        },
+        "osteria_nonnino": {
+          "raw": "0",
+          "calibrated": "1/135"
+        }
+      }
+    }
+  }
+]
