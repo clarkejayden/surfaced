@@ -8,9 +8,7 @@
  *   GET  /api/runs/:id                   -> { status, result?, error? }
  *   GET  /api/runs/:id/events (WS)       -> ProgressEvent stream, replaying past events first
  *   GET  /api/runs/:id/events (no WS)    -> ProgressEvent[] so far (polling fallback)
- *   GET  /api/plan/:business_id          -> { available, plan? } saved action plan (cache/plans)
- *   POST /api/plan { business_id }       -> { run_id } live fix tournament; stream via /api/runs/:id/events
- *   POST /api/simulate                   -> 501 until "test your own change" is connected
+ *   POST /api/simulate                   -> 501 until the simulator (2a) is connected
  *
  * Without engine keys, a run replays the sample dashboard with a paced feed,
  * flagged `sample: true`, so the stage demo never depends on a live call.
@@ -21,7 +19,6 @@ import { getWebSockets, onShutdown, upgradeWebSocket, type Config, type WebSocke
 import { sampleDashboard } from "../../src/fixtures/sample-dashboard.js";
 import type { DashboardData } from "../../src/pipeline/dashboard.js";
 import { pickEngines, runOnboarding } from "../../src/pipeline/run.js";
-import type { Plan } from "../../src/plan/plan.js";
 import { loadPrompts } from "../../src/shared/prompts.js";
 import type { ProgressEvent } from "../../src/shared/types.js";
 
@@ -30,9 +27,7 @@ export const config: Config = {
   // stickySessions needs Netlify Pro; this fork deploys on Free, so a run's
   // WebSocket can miss its instance on a cold start (see the polling fallback).
   // Curated demo caches, so CACHE_ONLY=1 runs need no live calls on stage.
-  // Data only: a script such as cache/real/pastis-kian/prepare.mjs in the bundle
-  // kept Netlify Server from starting ("no handler exported within 10000ms").
-  includedFiles: ["../../cache/**/*.json"],
+  includedFiles: ["../../cache/**"],
 };
 
 interface Run {
@@ -40,7 +35,7 @@ interface Run {
   sample: boolean;
   events: ProgressEvent[];
   sockets: Set<WebSocket>;
-  result?: DashboardData | Plan;
+  result?: DashboardData;
   error?: string;
 }
 const runs = new Map<string, Run>();
@@ -94,20 +89,6 @@ async function startRun(runId: string, body: { business: string; website?: strin
   }
 }
 
-async function startPlan(runId: string, businessId: string) {
-  const run = runs.get(runId)!;
-  try {
-    const { buildPlan } = await import("../../src/plan/plan.js");
-    run.result = await buildPlan(businessId, (message, progress) => emit(runId, "simulate", message, progress));
-    run.status = "done";
-    emit(runId, "done", "Your plan is ready");
-  } catch (err) {
-    run.status = "error";
-    run.error = err instanceof Error ? err.message : String(err);
-    emit(runId, "error", "The simulator couldn't finish. Try again.", { error: run.error });
-  }
-}
-
 const json = (body: unknown, status = 200) => Response.json(body, { status });
 
 export default async (req: Request) => {
@@ -153,24 +134,6 @@ export default async (req: Request) => {
     });
     socket.addEventListener("close", () => run.sockets.delete(socket));
     return response;
-  }
-
-  const planFor = url.pathname.match(/^\/api\/plan\/([\w-]+)$/);
-  if (planFor && req.method === "GET") {
-    const id = planFor[1]!;
-    const { cachedPlan, canPlan } = await import("../../src/plan/plan.js");
-    return json({ available: canPlan(id), plan: await cachedPlan(id) });
-  }
-
-  if (url.pathname === "/api/plan" && req.method === "POST") {
-    const body = (await req.json().catch(() => ({}))) as { business_id?: string };
-    const id = body.business_id?.trim() ?? "";
-    const { canPlan } = await import("../../src/plan/plan.js");
-    if (!canPlan(id)) return json({ error: "No frozen sources for this business yet" }, 404);
-    const runId = crypto.randomUUID();
-    runs.set(runId, { status: "running", sample: false, events: [], sockets: new Set() });
-    void startPlan(runId, id);
-    return json({ run_id: runId }, 202);
   }
 
   if (url.pathname === "/api/simulate" && req.method === "POST") {

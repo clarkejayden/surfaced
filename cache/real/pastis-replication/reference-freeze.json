@@ -1,7 +1,0 @@
-{
-  "frozen_at": "2026-12-12T06:31:38.219246+00:00",
-  "records": 75,
-  "real_sha256": "994c31a451347d089af41ea2b462a633f8f78965587cf32493132792df9ffe4e",
-  "raw_set_hash_sha256": "1e4e0b0c982a1cf290bb307575e1dc8b31fee965dc73190e9ec1e12e2ca42cc2",
-  "hash_recipe": "Hash the concatenated lines of lowercase SHA-256, two spaces, basename, newline for each raw Google file in basename order."
-}

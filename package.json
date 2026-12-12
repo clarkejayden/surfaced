@@ -14,12 +14,7 @@
     "dev:server": "NODE_USE_ENV_PROXY=1 tsx scripts/dev-server.ts",
     "dev": "npm run build:web && npm run dev:server",
     "sample": "tsx scripts/print-sample.ts",
-    "onboard": "NODE_USE_ENV_PROXY=1 tsx scripts/onboard.ts",
-    "publish-report": "tsx scripts/publish-report.ts",
-    "eval:questions": "tsx src/eval/accuracy-eval.ts questions",
-    "eval:accuracy": "tsx src/eval/accuracy-eval.ts score",
-    "eval:rewrites": "tsx src/eval/rewrite-eval.ts",
-    "report:2b": "tsx scripts/report-2b.ts"
+    "onboard": "NODE_USE_ENV_PROXY=1 tsx scripts/onboard.ts"
   },
   "dependencies": {
     "@netlify/server": "^0.2.1",
