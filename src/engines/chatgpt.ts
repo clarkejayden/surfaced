@@ -11,6 +11,7 @@
  *   `user_location`. Model from OPENAI_MODEL (default below).
  */
 import { fetchOk, withRetry } from "../util/async.js";
+import { providerUrl } from "../util/providers.js";
 
 export interface ChatGptCitation {
   url: string;
@@ -73,7 +74,7 @@ async function viaOpenAi(query: string, loc: ChatGptLocation): Promise<ChatGptAn
   const key = process.env.OPENAI_API_KEY;
   if (!key) throw new Error("ChatGPT: set OPENAI_API_KEY (or STRING_CHATGPT=1 with a String key)");
   const res = await withRetry(() =>
-    fetchOk("https://api.openai.com/v1/responses", {
+    fetchOk(providerUrl("openai", "/responses"), {
       method: "POST",
       headers: { "Content-Type": "application/json", Authorization: `Bearer ${key}` },
       body: JSON.stringify({

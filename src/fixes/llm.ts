@@ -17,6 +17,7 @@
 import Anthropic from "@anthropic-ai/sdk";
 import { cached } from "../cache/cache.js";
 import type { LlmRewriter } from "./strategies.js";
+import { providerUrl } from "../util/providers.js";
 
 export const DEFAULT_CLAUDE_REWRITE_MODEL = "claude-opus-5-5";
 /** Override with REWRITE_MODEL; the 2a simulator pins gpt-4.1-mini for chatgpt. */
@@ -38,7 +39,7 @@ export function gptRewriter(
   const call = async (prompt: { system: string; user: string }): Promise<string> => {
     const key = (opts.apiKey ?? process.env.OPENAI_API_KEY)?.trim();
     if (!key) throw new Error("Missing OPENAI_API_KEY for the GPT rewriter");
-    const response = await doFetch("https://api.openai.com/v1/chat/completions", {
+    const response = await doFetch(providerUrl("openai", "/chat/completions"), {
       method: "POST",
       headers: { "Content-Type": "application/json", Authorization: `Bearer ${key}` },
       body: JSON.stringify({
