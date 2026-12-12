@@ -29,9 +29,32 @@ export interface PlanVerdict {
  * (before/after counts, lift_points, range95) and plan.control.
  */
 export function planVerdict(plan: Plan): PlanVerdict {
-  // TODO(human)
-  throw new Error("planVerdict not implemented");
+  const top = plan.fixes[0];
+  const h = plan.heldout;
+  const lift = h?.lift_points ?? null;
+  if (!top || !h || lift === null || h.before.rate === null || h.after.rate === null) {
+    return {
+      tone: "unclear",
+      headline: top
+        ? `We couldn't measure a clear effect yet. Start with <b>${esc(top.title)}</b>, our best guess.`
+        : "We couldn't find a change we're confident in yet.",
+    };
+  }
+  const name = `<b>${esc(top.title)}</b>`;
+  const from = Math.round(h.before.rate * 100);
+  const to = Math.round(h.after.rate * 100);
+  if (plan.verdict?.real) {
+    return { tone: "proven", headline: `Make the change ${name} and AI is predicted to name you in ${to}% of answers, up from ${from}%.` };
+  }
+  if (lift > 0) {
+    return {
+      tone: "promising",
+      headline: `Your best change is ${name}: predicted ${pts(lift)} pts (${from}% → ${to}%), not yet enough to call it proven.`,
+    };
+  }
+  return { tone: "unclear", headline: `None of the changes we tested clearly helped yet. ${name} came closest.` };
 }
+
 
 const pts = (n: number) => `${n >= 0 ? "+" : "−"}${Math.abs(Math.round(n))}`;
 const doneKey = (plan: Plan, f: Fix) => `seora:done:${plan.business_id}:${f.id}`;
