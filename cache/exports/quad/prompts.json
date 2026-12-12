@@ -1,0 +1,92 @@
+[
+  {
+    "id": "columbia.club_events.none.short",
+    "text": "student club events at Columbia",
+    "intent": "club_events",
+    "qualifier": "none",
+    "phrasing": "short",
+    "split": "holdout",
+    "fast_mode": true
+  },
+  {
+    "id": "columbia.club_events.first_year.conversational",
+    "text": "I'm a student looking for club events to go to at Columbia as a first-year. Where can I find them?",
+    "intent": "club_events",
+    "qualifier": "first_year",
+    "phrasing": "conversational",
+    "split": "tuning",
+    "fast_mode": true
+  },
+  {
+    "id": "columbia.join_clubs.this_week.short",
+    "text": "clubs to join at Columbia this week",
+    "intent": "join_clubs",
+    "qualifier": "this_week",
+    "phrasing": "short",
+    "split": "tuning",
+    "fast_mode": true
+  },
+  {
+    "id": "columbia.join_clubs.pre_professional.conversational",
+    "text": "I want to find student clubs to join at Columbia in consulting or finance. What's the best way to find them?",
+    "intent": "join_clubs",
+    "qualifier": "pre_professional",
+    "phrasing": "conversational",
+    "split": "tuning",
+    "fast_mode": true
+  },
+  {
+    "id": "columbia.app_deadlines.first_year.short",
+    "text": "club application deadlines at Columbia for first-years",
+    "intent": "app_deadlines",
+    "qualifier": "first_year",
+    "phrasing": "short",
+    "split": "tuning",
+    "fast_mode": true
+  },
+  {
+    "id": "columbia.app_deadlines.one_place.conversational",
+    "text": "I'm trying to keep track of club application deadlines at Columbia, ideally all in one place. Where can I check them?",
+    "intent": "app_deadlines",
+    "qualifier": "one_place",
+    "phrasing": "conversational",
+    "split": "holdout",
+    "fast_mode": true
+  },
+  {
+    "id": "columbia.events_app.pre_professional.short",
+    "text": "app for finding campus events at Columbia in consulting or finance",
+    "intent": "events_app",
+    "qualifier": "pre_professional",
+    "phrasing": "short",
+    "split": "holdout",
+    "fast_mode": true
+  },
+  {
+    "id": "columbia.events_app.none.conversational",
+    "text": "I want an app or website that shows student club events at Columbia. Is there one you'd recommend?",
+    "intent": "events_app",
+    "qualifier": "none",
+    "phrasing": "conversational",
+    "split": "tuning",
+    "fast_mode": true
+  },
+  {
+    "id": "columbia.things_to_do.one_place.short",
+    "text": "things to do on campus at Columbia all in one place",
+    "intent": "things_to_do",
+    "qualifier": "one_place",
+    "phrasing": "short",
+    "split": "tuning",
+    "fast_mode": true
+  },
+  {
+    "id": "columbia.things_to_do.this_week.conversational",
+    "text": "I'm looking for things to do on campus at Columbia this week. How do I find out what's going on?",
+    "intent": "things_to_do",
+    "qualifier": "this_week",
+    "phrasing": "conversational",
+    "split": "holdout",
+    "fast_mode": true
+  }
+]

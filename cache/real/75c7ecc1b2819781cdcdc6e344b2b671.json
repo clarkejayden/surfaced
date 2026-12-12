@@ -1,0 +1,33 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "club application deadlines at Columbia for first-years",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 0
+  },
+  "saved_at": "2026-12-12T23:24:23.500Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "club application deadlines at Columbia for first-years",
+    "run": 0,
+    "text": "At Columbia University, there is no single university-wide application deadline to join existing student clubs —each organization sets its own recruitment schedule, usually right at the start of the fall and spring semesters. However, if you are looking to start a new club, official recognition windows have fixed deadlines set by your school's student life or governing board office.\n\n### Joining Existing Clubs (Columbia College & SEAS)\n\n- Fall Recruitment: Most undergraduate clubs hold info sessions, auditions, and applications during the first few weeks of September (right after orientation and the activities fair), with deadlines typically falling in mid-to-late September.\n- Spring Recruitment: A smaller set of clubs recruit in late January or early February when spring classes begin.\n- Rolling / Open Clubs: Many cultural, service, and special-interest groups welcome new members year-round without a formal application.\n\n### Starting a New Club (Official Recognition Deadlines)\n\nIf you want to launch a brand-new organization rather than join an existing one, exact dates depend on which Columbia school you attend:\n\n- Columbia College & SEAS (New Group Recognition): Recent recognition cycles have opened in early February and closed in early March, with governing board interviews in April and operations launching the following semester. Check the Columbia College & SEAS Student Group Recognition page for the current cycle's exact dates.\n- Columbia Business School (CBS) First-Year Window: For the 2026–2027 spring window for first-year applicants, the application opens Friday, January 29, 2027, meetings and endorsements are due Friday, February 26, 2027, and applications close Friday, March 26, 2027 (note that first-semester students cannot serve on a founding board). Full details are on the CBS New Club Application Process page.\n\nTo help you find the exact dates or next steps you need, share:\n\n- Whether you want to join an existing club or start a new one\n- Your school/program (Columbia College, SEAS, CBS, or another school)\n- The type of club you are interested in (finance/consulting, publication, performing arts, cultural, etc.)\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://students.business.columbia.edu/osa/sle/student-clubs/new-club-process",
+        "title": "New Club Application Process - CBS Students - Columbia University"
+      },
+      {
+        "url": "https://www.cc-seas.columbia.edu/student-groups/recognition",
+        "title": "Create a New Student Group"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-12T23:24:18.368Z"
+  }
+}

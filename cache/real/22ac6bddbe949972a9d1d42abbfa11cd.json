@@ -1,0 +1,58 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "things to do on campus at Columbia all in one place",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 0
+  },
+  "saved_at": "2026-12-12T23:24:24.967Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "things to do on campus at Columbia all in one place",
+    "run": 0,
+    "text": "Here is a roundup of things to see, explore, and do on Columbia University's campus in New York City:\n\n#### Arts & Culture\n\n- The Miriam and Ira D. Wallach Art Gallery: Check out rotating visual art exhibitions and student-curated shows.\n- Miller Theatre: Catch concerts, new music performances, and talks on the Morningside Heights campus.\n- The Lenfest Center for the Arts: Head up to the Manhattanville campus for contemporary art exhibits, film screenings, and performances.\n- Public Outdoor Sculpture: Spot campus landmarks like Greg Wyatt's bronze Scholars' Lion sculpture.\n\n#### Campus Highlights & Outdoors\n\nBrowse fresh local produce and market goods on Thursdays and Sundays.\n\nTake in the historic architecture and academic atmosphere of one of North America's major university library systems.\n\nColumbia Athletics\n\nCheer on varsity teams or check out recreational offerings, including the Baker Athletics Complex.\n\n#### Tours & Visitor Info\n\n- Campus Tours: See what's currently running—such as guided tours, historical tours, or self-guided options—via the Columbia University Visitors Center Tours Page. (Note: Campus access rules and tour availability can shift day to day, so check ahead before you go.)\n- More Highlights: Browse additional spots and visitor details on the Columbia University Visitors Center Highlights Page.\n\nIf you share when you plan to visit and what you're most into (art, history, food, sports, or a quick stroll), I can help narrow down specific stops and check current access details.\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://visit.columbia.edu/content/tours",
+        "title": "Tours | Visitors Center"
+      },
+      {
+        "url": "https://visit.columbia.edu/content/explore-highlights",
+        "title": "Explore the Highlights - Visitors Center - Columbia University"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//Broadway+%26,+W+114th+St,+New+York,+NY+10025/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c2f63c02e27031:0xd595a8da5804035?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://grownyc.org/locations/columbia-greenmarket/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//535+W+114th+St,+New+York,+NY+10027/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c2f62414955551:0x194cdba12aed31d3?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://library.columbia.edu/",
+        "title": "Website"
+      }
+    ],
+    "places": [
+      {
+        "name": "Columbia Greenmarket",
+        "address": "Broadway &, W 114th St"
+      },
+      {
+        "name": "Columbia University Libraries",
+        "address": "535 W 114th St"
+      }
+    ],
+    "fetched_at": "2026-12-12T23:24:18.370Z"
+  }
+}

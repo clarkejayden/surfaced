@@ -1,0 +1,33 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "Does Quad, the campus events and clubs website at Columbia, list student organization events?",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 100
+  },
+  "saved_at": "2026-12-12T23:24:26.450Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "Does Quad, the campus events and clubs website at Columbia, list student organization events?",
+    "run": 100,
+    "text": " Yes, Quad lists student organization events at Columbia University. You can browse events and clubs on the Quad Instagram, which features listings from student groups across campus. Examples of student-run happenings featured include:\n\n- Cultural & showcase events: Dinners, trivia, art exhibitions, and dance or theater performances put on by student groups.\n- Career & speaker events: Panels, coffee chats, and discussions hosted by academic, pre-professional, or political student clubs.\n- Campus forums & initiatives: Student council events, awareness forums, and community gatherings.\n\nFor a broad overview of recognized campus clubs, you can also check Columbia's Student Groups Directory.\n\nIf you tell me what type of student events you're looking for (cultural, career, performing arts, activism, etc.) or whether you're looking to list a club event, I can point you toward the most relevant options and next steps.\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://www.instagram.com/columbia.quad/",
+        "title": "quad columbia (@columbia.quad) • Instagram photos and videos"
+      },
+      {
+        "url": "https://undergrad.admissions.columbia.edu/life/here/clubs/listings",
+        "title": "Student Groups - Columbia Undergraduate Admissions"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-12T23:24:22.526Z"
+  }
+}

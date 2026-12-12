@@ -1,0 +1,107 @@
+[
+  {
+    "id": "quad",
+    "name": "Quad",
+    "aliases": [
+      "joinquad",
+      "joinquad.ai",
+      "join-quad.com",
+      "join quad"
+    ],
+    "domains": [
+      "joinquad.ai",
+      "join-quad.com"
+    ],
+    "ambiguous": {
+      "names": [
+        "Quad"
+      ],
+      "context": [
+        "app",
+        "apps",
+        "website",
+        "site",
+        "web app",
+        "platform",
+        "startup",
+        "tool",
+        "ai advisor",
+        "college advisor",
+        "built by students",
+        "student-built",
+        "student-founded",
+        "club events",
+        "club directory",
+        "events this week",
+        "application deadlines"
+      ],
+      "strong_after": [
+        "app",
+        "website",
+        "platform"
+      ],
+      "exclude_before": [
+        "the",
+        "a",
+        "barnard's",
+        "barnard",
+        "columbia's",
+        "campus",
+        "main",
+        "south",
+        "north",
+        "east",
+        "west",
+        "residential",
+        "first-year"
+      ],
+      "exclude_after": [
+        "dorm",
+        "dorms",
+        "residence",
+        "residences",
+        "hall",
+        "halls",
+        "lawn",
+        "housing",
+        "building",
+        "buildings"
+      ],
+      "exclude_near": [
+        "college unfiltered",
+        "unfiltered",
+        "quadpay",
+        "quad cities",
+        "quad core",
+        "quad bike",
+        "quadriceps",
+        "quads"
+      ],
+      "window": 100
+    }
+  },
+  {
+    "id": "notable_clubs_to_look_for",
+    "name": "Notable Clubs to Look For",
+    "aliases": [],
+    "domains": []
+  },
+  {
+    "id": "smart_ways_to_explore_and_join",
+    "name": "Smart Ways to Explore and Join",
+    "aliases": [],
+    "domains": []
+  },
+  {
+    "id": "columbia_greenmarket",
+    "name": "Columbia Greenmarket",
+    "aliases": [],
+    "domains": []
+  },
+  {
+    "id": "columbia_university_libraries",
+    "name": "Columbia University Libraries",
+    "aliases": [],
+    "domains": []
+  }
+]
