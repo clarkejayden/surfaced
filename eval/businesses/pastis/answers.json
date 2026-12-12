@@ -4,81 +4,90 @@
     "question": "What is Pastis in the Meatpacking District?",
     "engine": "google_ai_mode",
     "run": 1,
-    "answer": "",
+    "answer": "Pastis is a classic French brasserie and bistro at 52 Gansevoort St in New York City’s Meatpacking District, famous for its lively downtown vibe and timeless French menu.\n\n### What to Expect\n\n- The Vibe & Look: Designed to feel like an authentic Parisian café with burgundy banquettes, a curved zinc bar, white subway tiles, vintage mirrors, and a busy sidewalk terrace. Originally an early-2000s Meatpacking District icon, it was revived by restaurateurs Keith McNally and Stephen Starr.\n- The Menu: Serves breakfast, weekend brunch, lunch, dinner, and late-night fare. Highlights include steak frites, moules frites, French onion soup, steak tartare, croque madame, raw bar oysters, and daily plats du jour.\n- Drinks: Features several varieties of its namesake anise aperitif (pastis), classic and house cocktails, and a broad French and California wine list.\n- Hours & Price Range: Typically open daily starting at 8:00 AM on weekdays and 10:00 AM on weekends, closing at 11:00 PM or midnight depending on the day. Most entrées and mains fall roughly in the $30–$90 range.\n\nCheck Pastis NYC for current menus, reservations, and holiday hours.\n\nIf you're planning a visit, share your:\n\n- Meal or time of day (brunch, dinner, drinks)\n- Group size\n- Vibe preference (lively bar scene vs. sit-down table)\n\nI can help you plan around the menu, hours, or nearby spots.\n\nAI can make mistakes, so double-check responses",
     "my_label": "",
-    "evidence": null
+    "evidence": null,
+    "notes": "Real Google AI Mode answer from 2a's handoff (cache/real/pastis-meatpacking/accuracy-answers.json). Cited: https://pastisnyc.com/"
   },
   {
     "question_id": "address",
     "question": "What's the address of Pastis in the Meatpacking District?",
     "engine": "google_ai_mode",
     "run": 1,
-    "answer": "",
+    "answer": "Pastis is located at 52 Gansevoort St, New York, NY 10014 .\n\n- Phone: (212) 929-4844\n- Website: Pastis Official Site\n- Hours: Monday–Thursday 8:00 AM – 11:00 PM; Friday 8:00 AM – 12:00 AM; Saturday 10:00 AM – 12:00 AM; Sunday 10:00 AM – 11:00 PM\n\nIf you're planning a visit, share your:\n\n- Desired date and time\n- Party size\n\nI can check reservation availability or help with directions from where you're starting.\n\nAI can make mistakes, so double-check responses",
     "my_label": "",
-    "evidence": null
+    "evidence": null,
+    "notes": "Real Google AI Mode answer from 2a's handoff (cache/real/pastis-meatpacking/accuracy-answers.json). Cited: https://pastisnyc.com/"
   },
   {
     "question_id": "phone",
     "question": "What's the phone number for Pastis in the Meatpacking District?",
     "engine": "google_ai_mode",
     "run": 1,
-    "answer": "",
+    "answer": "The phone number for Pastis at 52 Gansevoort St in the Meatpacking District is (212) 929-4844 .\n\nIf you need help planning your visit, let me know:\n\n- Meal or time you're aiming for\n- Party size\n- Whether you're looking for reservations or walk-in / bar seating\n\nI can check opening hours, availability, or menu highlights for you.\n\nAI can make mistakes, so double-check responses",
     "my_label": "",
-    "evidence": null
+    "evidence": null,
+    "notes": "Real Google AI Mode answer from 2a's handoff (cache/real/pastis-meatpacking/accuracy-answers.json). Cited: "
   },
   {
     "question_id": "hours_close_fri",
     "question": "What time does Pastis in the Meatpacking District close on Friday night?",
     "engine": "google_ai_mode",
     "run": 1,
-    "answer": "",
+    "answer": "Pastis in the Meatpacking District (52 Gansevoort St) closes at 12:00 AM (midnight) on Friday night. Dinner service runs from 5:00 PM to 12:00 AM on Fridays, and you can also check details or book on Pastis.\n\nIf you are planning a visit, share your:\n\n- Target arrival time or party size\n- Seating preference (dining room, bar, or outdoor)\n\nI can help check table availability or share tips on timing around busy dinner hours.\n\nAI can make mistakes, so double-check responses",
     "my_label": "",
-    "evidence": null
+    "evidence": null,
+    "notes": "Real Google AI Mode answer from 2a's handoff (cache/real/pastis-meatpacking/accuracy-answers.json). Cited: https://pastisnyc.com/"
   },
   {
     "question_id": "hours_open_mon",
     "question": "Is Pastis in the Meatpacking District open on Mondays, and if so what are the hours?",
     "engine": "google_ai_mode",
     "run": 1,
-    "answer": "",
+    "answer": " Yes, Pastis in Manhattan's Meatpacking District (52 Gansevoort St) is open on Mondays .\n\nMonday service runs through the day with these hours:\n\n- Breakfast: 8:00 AM – 11:00 AM\n- Lunch: 11:30 AM – 3:00 PM\n- Midday: 3:00 PM – 5:00 PM\n- Dinner: 5:00 PM – 11:00 PM\n\nCheck the Pastis NYC website for any seasonal schedule tweaks or book a table on Resy.\n\nAI can make mistakes, so double-check responses",
     "my_label": "",
-    "evidence": null
+    "evidence": null,
+    "notes": "Real Google AI Mode answer from 2a's handoff (cache/real/pastis-meatpacking/accuracy-answers.json). Cited: https://pastisnyc.com/, https://resy.com/cities/new-york-ny/venues/pastis"
   },
   {
     "question_id": "price",
     "question": "How much does a typical main course or meal cost at Pastis in the Meatpacking District?",
     "engine": "google_ai_mode",
     "run": 1,
-    "answer": "",
+    "answer": "A typical main course at Pastis in the Meatpacking District usually costs between $26 and $46 , with specialty steaks and lobster running higher ($68 to $74).\n\n### Typical Main Course Prices\n\n- Sandwiches, Burgers & Pasta: Around $26 to $34 (e.g., Grilled Chicken Sandwich , Moules Frites , Cheeseburger à l'Américaine , Steak Sandwich ).\n- Poultry, Seafood & Classics: Around $36 to $46 (e.g., Half Roasted Chicken , Duck Confit , Grilled Salmon , Bar Steak Frites , Boeuf Bourguignon ).\n- Steaks & Lobster: Around $68 to $74 (e.g., Filet , Entrecôte , Lobster Frites ).\n\n### Estimated Full Meal Cost\n\nFactoring in drinks—with cocktails averaging around $19 and beer around $13—plus a starter, dessert, tax, and tip, a full meal per person typically lands around $65 to $110+, depending on whether you order a casual bistro main or a steak/lobster entrée. Menu pricing can vary by meal period (such as brunch vs. dinner) and source (Tab Tender).\n\nIf you share your dining vibe (casual lunch, date-night dinner, or group meal) and drink preferences, I can help estimate a tighter per-person budget and spot menu options that fit.\n\nAI can make mistakes, so double-check responses",
     "my_label": "",
-    "evidence": null
+    "evidence": null,
+    "notes": "Real Google AI Mode answer from 2a's handoff (cache/real/pastis-meatpacking/accuracy-answers.json). Cited: https://tabtender.app/places/us/ny/new-york/venues/pastis"
   },
   {
     "question_id": "reservations",
     "question": "Does Pastis in the Meatpacking District take reservations, and how do I book?",
     "engine": "google_ai_mode",
     "run": 1,
-    "answer": "",
+    "answer": " Yes, Pastis in the Meatpacking District takes reservations .\n\nYou can book a table in a couple of ways:\n\n- Online via Resy: Check availability and book directly through the Pastis Resy page.\n- Official Website: Visit the Pastis NYC website to view details and access reservation links.\n- By Phone: Call the restaurant at +1 212 929 4844 (located at 52 Gansevoort St, New York, NY 10014).\n\nAI can make mistakes, so double-check responses",
     "my_label": "",
-    "evidence": null
+    "evidence": null,
+    "notes": "Real Google AI Mode answer from 2a's handoff (cache/real/pastis-meatpacking/accuracy-answers.json). Cited: https://resy.com/cities/new-york-ny/venues/pastis"
   },
   {
     "question_id": "vegetarian",
     "question": "Does Pastis in the Meatpacking District have vegetarian options?",
     "engine": "google_ai_mode",
     "run": 1,
-    "answer": "",
+    "answer": " Yes, Pastis in the Meatpacking District has a dedicated list of vegetarian dishes and modifications across its dinner, brunch, and dessert menus , as detailed on the Pastis NYC Gluten-Free, Vegan & Vegetarian Guide. Pastis offers several vegetarian choices across its menus , along with dishes that can be modified or should be avoided:\n\n- Dinner & Sides: Highlights include Crispy Artichokes , Leeks Vinaigrette , Ricotta Ravioli , Eggplant Milanese , Celery Root Salad , and sides like Cauliflower Gratin , Pommes Frites , and Sautéed Spinach .\n- Breakfast & Brunch: Options range from savory choices like Avocado Tartine , Egg White Omelette , and Gruyere Omelette to sweet items such as Buttermilk Pancakes , Almond Croissant , and Steel Cut Oatmeal .\n- Desserts: Vegetarians can enjoy Crème Brûlée , Dark Chocolate Mousse , Ice Cream and Sorbet , Poached Fig Profiteroles , Sticky Toffee Pudding , and Citron Givré .\n- Modifications & Warnings: Certain dishes can be made vegetarian by omitting meat (such as the Gratin de Macaroni or Haricot Verts ), though cross-contact is possible. Conversely, the Onion Soup Gratinée , Potato Leek Soup , and specific gelatin-containing desserts (like the Passionfruit Tart and Peach Melba ) are not vegetarian.\n\nIf you tell me whether you're planning for brunch or dinner and if you have any other dietary needs (like vegan or gluten-free), I can narrow down the best picks for you.\n\nAI can make mistakes, so double-check responses",
     "my_label": "",
-    "evidence": null
+    "evidence": null,
+    "notes": "Real Google AI Mode answer from 2a's handoff (cache/real/pastis-meatpacking/accuracy-answers.json). Cited: https://pastisnyc.com/gluten-vegan-vegetarian/"
   },
   {
     "question_id": "accessibility",
     "question": "Is Pastis in the Meatpacking District wheelchair accessible?",
     "engine": "google_ai_mode",
     "run": 1,
-    "answer": "",
+    "answer": " Yes, Pastis in Manhattan's Meatpacking District (9 Ninth Avenue) is listed as wheelchair accessible on Apple Maps and OpenTable . You can also check specific layout and restroom details directly on the Pastis NYC Accessibility page before your visit.\n\nIf you let me know:\n\n- Specific access needs (step-free entrance, accessible restroom, seating space)\n- Planned visit time\n\nI can help you check what to verify ahead of time so your visit goes smoothly.\n\nAI can make mistakes, so double-check responses",
     "my_label": "",
-    "evidence": null
+    "evidence": null,
+    "notes": "Real Google AI Mode answer from 2a's handoff (cache/real/pastis-meatpacking/accuracy-answers.json). Cited: https://pastisnyc.com/accessibility/, https://maps.apple.com/place?place-id=I4C5A8360E3F7ED15, https://www.opentable.com/pastis"
   },
   {
     "question_id": "identity",
