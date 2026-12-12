@@ -1,0 +1,37 @@
+{
+  "key": {
+    "v": 2,
+    "engine": "chatgpt",
+    "query": "things to do on campus at Columbia all in one place",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 1,
+    "model": "gpt-6.1-terra",
+    "stringChatGpt": false
+  },
+  "saved_at": "2026-12-12T23:42:06.950Z",
+  "value": {
+    "engine": "chatgpt",
+    "query": "things to do on campus at Columbia all in one place",
+    "run": 1,
+    "text": "If you mean **Columbia University in New York**, try **Wat2Do** for a single, searchable list of club events, performances, free food, workshops, and more. You can filter by date, location, and interest. It’s a third-party site, so check the event details before going. ([columbia.wat2do.io](https://columbia.wat2do.io/events))\n\nFor official listings, Columbia also has a **University Events calendar** and **LionHub** for student organizations. ([esc.studentgroups.columbia.edu](https://esc.studentgroups.columbia.edu/content/student-life-0))",
+    "citations": [
+      {
+        "url": "https://columbia.wat2do.io/events",
+        "title": "Columbia University Networking and Social Opportunities",
+        "snippet": "([columbia.wat2do.io](https://columbia.wat2do.io/events))"
+      },
+      {
+        "url": "https://esc.studentgroups.columbia.edu/content/student-life-0",
+        "title": "Student Life | Engineering Student Council",
+        "snippet": "([esc.studentgroups.columbia.edu](https://esc.studentgroups.columbia.edu/content/student-life-0))"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-12T23:41:56.011Z"
+  }
+}

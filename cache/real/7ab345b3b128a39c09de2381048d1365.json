@@ -1,0 +1,33 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "clubs to join at Columbia",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 2
+  },
+  "saved_at": "2026-12-12T23:42:31.545Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "clubs to join at Columbia",
+    "run": 2,
+    "text": "#### Quick results from the web:\n\nColumbia University·https://undergrad.admissions.columbia.edu\n\nThe Columbia community draws inspiration from a city and a neighborhood in constant motion—and a campus alive with opportunity. You'll tap into the energy and ideas inspired by more than 500 student c\n\nColumbia University·https://undergrad.admissions.columbia.edu\n\nStudent Government and Advisory Boards. Activities Board at Columbia (ABC) · Columbia College Student Council (CCSC) · Engineering Student Council (ESC) · Student Government and Advisory Boards. Activ\n\nColumbia University in New York City has hundreds of student organizations across academics, arts, athletics, culture, and special interests . You can browse the full directory on the Columbia Undergraduate Admissions Student Groups page.\n\nA sampling of popular clubs across categories includes:\n\n- Academic & STEM: Application Development Initiative (ADI), Columbia Space Initiative, Mock Trial, Columbia Debate Society, Neuroscience Society, and Women and Gender Diverse in Computer Science.\n- Arts, Music & Media: Bach Society, Barnard/Columbia Flute Choir, Barnard Columbia Ancient Drama Group, and Philolexian Society.\n- Cultural & Identity-Based: African Students Association, Columbia Queer Alliance (CQA), and Latinx Professional Education Network (LPEN).\n- Athletics & Outdoors: Club Archery, Rock Climbing, Hiking, Rowing, Fencing, and intramural leagues like 5v5 Basketball or 7v7 Outdoor Soccer.\n- Special Interest: Columbia University Culinary Society, Columbia University Formula Racing, Columbia Poker Club, Columbia University Gardening Club, and Columbia Vegan Society.\n- Religious & Spiritual: Muslim Students Association (MSA), Chabad Student Network, Columbia Catholic Ministry, Atheist and Agnostic Students Society, and Intervarsity Christian Fellowship (IVCF).\n\nIf you share your major or academic interests, vibe/energy level (competitive, chill, social, career-focused), or specific hobbies, I can narrow down a tailored list of clubs to check out.\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://undergrad.admissions.columbia.edu/life/here/clubs/listings",
+        "title": "Student Groups - Columbia Undergraduate Admissions"
+      },
+      {
+        "url": "https://undergrad.admissions.columbia.edu/life/here/clubs",
+        "title": "Clubs & Organizations - Columbia Undergraduate Admissions"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-12T23:42:27.431Z"
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "key": {
+    "v": 2,
+    "engine": "chatgpt",
+    "query": "I want an app or website that shows student club events at Columbia, ideally all in one place. Is there one you'd recommend?",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 2,
+    "model": "gpt-6.1-terra",
+    "stringChatGpt": false
+  },
+  "saved_at": "2026-12-12T23:43:34.897Z",
+  "value": {
+    "engine": "chatgpt",
+    "query": "I want an app or website that shows student club events at Columbia, ideally all in one place. Is there one you'd recommend?",
+    "run": 2,
+    "text": "Yes—start with **Columbia LionHub**. It’s Columbia’s hub for student organizations, with an events calendar and a searchable group directory. It’s especially geared toward undergraduates. ([esc.studentgroups.columbia.edu](https://esc.studentgroups.columbia.edu/))\n\n- **Website:** Open LionHub and choose **Events** or **Groups**. ([lionhub.columbia.edu](https://lionhub.columbia.edu/home_login))\n- **App:** Search for “Columbia LionHub” on the App Store or Google Play. ([apps.apple.com](https://apps.apple.com/us/app/columbia-lionhub/id6789559102?platform=ipad&utm_source=openai))\n\nIt’s probably the closest starting point to what you want, though I wouldn’t assume every club event makes it onto one calendar. If you’re at a graduate school, check your school’s platform too—for example, Business School uses CampusGroups, and SPS uses SPS Engage. ([students.business.columbia.edu](https://students.business.columbia.edu/quick-links?utm_source=openai))",
+    "citations": [
+      {
+        "url": "https://esc.studentgroups.columbia.edu/",
+        "title": "Engineering Student Council",
+        "snippet": "([esc.studentgroups.columbia.edu](https://esc.studentgroups.columbia.edu/))"
+      },
+      {
+        "url": "https://lionhub.columbia.edu/home_login",
+        "title": "Login",
+        "snippet": "([lionhub.columbia.edu](https://lionhub.columbia.edu/home_login))"
+      },
+      {
+        "url": "https://apps.apple.com/us/app/columbia-lionhub/id6789559102?platform=ipad",
+        "title": "‎Columbia LionHub App - App Store",
+        "snippet": "([apps.apple.com](https://apps.apple.com/us/app/columbia-lionhub/id6789559102?platform=ipad&utm_source=openai))"
+      },
+      {
+        "url": "https://students.business.columbia.edu/quick-links",
+        "title": "Quick Links for Students | Students",
+        "snippet": "([students.business.columbia.edu](https://students.business.columbia.edu/quick-links?utm_source=openai))"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-12T23:43:16.318Z"
+  }
+}

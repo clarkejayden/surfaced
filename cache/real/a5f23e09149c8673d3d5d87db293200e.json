@@ -1,0 +1,33 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "I'm a student looking for club events to go to at Columbia, ideally all in one place. Where can I find them?",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 2
+  },
+  "saved_at": "2026-12-12T23:42:29.611Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "I'm a student looking for club events to go to at Columbia, ideally all in one place. Where can I find them?",
+    "run": 2,
+    "text": "Your best central spot for Columbia University club events in New York City is the LionHub Events List , which pulls together upcoming activities from student organizations, cultural groups, and campus life offices in one place.\n\nHere are a few ways to browse and keep track of what's happening:\n\n- LionHub Events List: Check the LionHub Events List to scroll upcoming events by organization, use the calendar sync options, or look back at past events.\n- Student Organizations Directory: If you want to see who is out there first and jump straight to specific clubs, browse the Columbia Undergraduate Admissions Student Groups Directory across categories like academic, athletics, cultural, media, performing arts, and special interest.\n\nIf you tell me what kinds of clubs or activities you're into (like performing arts, pre-professional, cultural, or casual hangouts), I can point you toward specific Columbia organizations to watch.\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://undergrad.admissions.columbia.edu/life/here/clubs/listings",
+        "title": "Student Groups - Columbia Undergraduate Admissions"
+      },
+      {
+        "url": "https://lionhub.columbia.edu/events",
+        "title": "Events List - LionHub"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-12T23:42:25.546Z"
+  }
+}

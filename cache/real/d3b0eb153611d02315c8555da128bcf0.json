@@ -1,0 +1,29 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "student club events at Columbia in consulting or finance",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 1
+  },
+  "saved_at": "2026-12-12T23:40:46.936Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "student club events at Columbia in consulting or finance",
+    "run": 1,
+    "text": "Specific live event dates aren't posted right now for mid-December, but Columbia hosts regular consulting and finance student club programming across campus and Columbia Business School .\n\n- Small Business Consulting Program (SBCP): Connects Columbia Business School students with pro-bono consulting projects for NYC small businesses and startups. Browse student organizations and events on CBS Student Clubs.\n- Columbia Student Investment Management Association (CSIMA): Focuses on investment training, recruiting events, and alumni networking in finance. Check details through CBS Student Clubs.\n- Columbia Entrepreneurs Organization (CEO) & ETA: Offers panels, workshops, and networking for aspiring venture capitalists and search fund entrepreneurs. Explore club listings via CBS Student Clubs.\n- Silfen Leadership Series: Brings market and business leaders to campus for student-run talks and discussions. Find series information on CBS Student Clubs.\n\nTo help narrow down what to check next, share your:\n\n- Affiliation (undergraduate, CBS MBA/MS, external guest)\n- Focus area (management consulting, investment banking, venture capital, private equity)\n- Timing (upcoming winter break or spring semester)\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://students.business.columbia.edu/office-of-student-affairs/student-life-and-engagement/student-clubs",
+        "title": "Student Clubs - CBS Students"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-12T23:40:41.670Z"
+  }
+}

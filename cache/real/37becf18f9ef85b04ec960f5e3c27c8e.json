@@ -1,0 +1,37 @@
+{
+  "key": {
+    "v": 2,
+    "engine": "chatgpt",
+    "query": "things to do on campus at Columbia all in one place",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 0,
+    "model": "gpt-6.1-terra",
+    "stringChatGpt": false
+  },
+  "saved_at": "2026-12-12T23:40:34.355Z",
+  "value": {
+    "engine": "chatgpt",
+    "query": "things to do on campus at Columbia all in one place",
+    "run": 0,
+    "text": "For **Columbia University in NYC**, try **Wat2Do’s Columbia events page**: it puts club events, free food, parties, workshops, and career events in one place. ([columbia.wat2do.io](https://columbia.wat2do.io/events?utm_source=openai))\n\nFor official listings, **LionLink** has a calendar of student-group events, while Columbia’s **Arts & Recreation guide** gathers links to arts and campus activities. ([gs.columbia.edu](https://www.gs.columbia.edu/content/student-organizations?utm_source=openai))",
+    "citations": [
+      {
+        "url": "https://columbia.wat2do.io/events",
+        "title": "Columbia University Networking and Social Opportunities",
+        "snippet": "([columbia.wat2do.io](https://columbia.wat2do.io/events?utm_source=openai))"
+      },
+      {
+        "url": "https://www.gs.columbia.edu/content/student-organizations",
+        "title": "Student Organizations | School of General Studies",
+        "snippet": "([gs.columbia.edu](https://www.gs.columbia.edu/content/student-organizations?utm_source=openai))"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-12T23:40:25.957Z"
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "I want an app or website that shows student club events at Columbia, ideally all in one place. Is there one you'd recommend?",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 0
+  },
+  "saved_at": "2026-12-12T23:40:22.659Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "I want an app or website that shows student club events at Columbia, ideally all in one place. Is there one you'd recommend?",
+    "run": 0,
+    "text": "For a single hub of student club events at Columbia University, start with LionHub (for undergraduate and General Studies student organizations) or SPS Engage (if you're in the School of Professional Studies) .\n\n#### 1. LionHub (Main Undergraduate & GS Hub)\n\nIf you're looking for the broadest look at student club meetings, study breaks, performances, and org events across Columbia's main student organizations, LionHub is the primary spot.\n\n- What's listed: Hundreds of upcoming club events—ranging from weekly practices, general body meetings, and panels to study breaks, fundraisers, and cultural or arts events.\n- Handy features: You can browse by organization, filter upcoming vs. past events, and sync events to your calendar.\n\n#### 2. SPS Engage (School of Professional Studies)\n\nIf your focus is on the School of Professional Studies, SPS Engage acts as the central hub for SPS student activities, club showcases, workshops, and career/academic events.\n\n- What's listed: Student activities, campus-wide events, professional development sessions, socials, and excursions (both on-campus and online).\n\n#### Practical Tips for Finding Events\n\n- Not everything hits one master feed: Because Columbia has many schools and independent clubs, some smaller meetings, drop-ins, or last-minute socials are still promoted directly by individual clubs or through school-specific channels—so checking LionHub/SPS Engage alongside the specific clubs you care about works best.\n- Keep an eye on seasonal timing: Event volume slows down during finals, winter break, and summer recess, when on-campus student programming is lighter than during regular class weeks.\n\nIf you share your school or affiliation (such as Columbia College, SEAS, GS, SPS, or a grad program) and the types of clubs or events you're into (like arts, tech, cultural groups, sports, or career panels), I can help point you toward the most relevant groups and calendars.\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://spscolumbia.campusgroups.com/home_login",
+        "title": "SPS Engage"
+      },
+      {
+        "url": "https://eventmanagement.columbia.edu/content/resources-students",
+        "title": "Resources for Students | Event Management"
+      },
+      {
+        "url": "https://lionhub.columbia.edu/",
+        "title": "Login - Columbia University"
+      },
+      {
+        "url": "https://lionhub.columbia.edu/home/financial-requests/",
+        "title": "LionHub"
+      },
+      {
+        "url": "https://sps.columbia.edu/about-sps-engage",
+        "title": "SPS Engage"
+      },
+      {
+        "url": "https://lionhub.columbia.edu/events",
+        "title": "Columbia University"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-12T23:40:17.749Z"
+  }
+}

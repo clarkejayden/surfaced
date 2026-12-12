@@ -1,0 +1,41 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "I'm a student looking for club events to go to at Columbia in consulting or finance. Where can I find them?",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 1
+  },
+  "saved_at": "2026-12-12T23:40:57.038Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "I'm a student looking for club events to go to at Columbia in consulting or finance. Where can I find them?",
+    "run": 1,
+    "text": "You can find consulting and finance club events at Columbia University in New York through the Columbia Business School Events Calendar for graduate business clubs and the Columbia Undergraduate Admissions Student Groups directory to locate undergrad groups .\n\n#### Graduate & Business School Events\n\n- Columbia Business School Events Calendar: Check the Columbia Business School Events Calendar to filter upcoming panels, speakers, and conferences by topics like Consulting and Finance, or by specific hosts such as the Columbia Student Investment Management Association (CSIMA) and the Heilbrunn Center for Graham & Dodd Investing.\n- CBS CampusGroups Events: Browse club-specific schedules on the Columbia Business School Events List, which includes groups like the Management Consulting Association, Investment Banking Club, Private Equity Club, and Quantitative Markets and Trading Club.\n\n#### Undergraduate Clubs & Student Engagement\n\n- Undergraduate Club Directory: Look up pre-professional organizations on the Columbia Undergraduate Admissions Student Groups page—including the Columbia Financial Investment Group (CFIG), Columbia Undergraduate Consulting Club, Columbia Global Research and Consulting Group, and Columbia Venture Partners—to find their individual websites, social pages, and event announcements.\n- Undergraduate Student Life: Reach out to Columbia University Undergraduate Student Engagement (2920 Broadway #515) for help connecting with active student organizations and campus event platforms.\n\nAre you an undergraduate or graduate student, and what specific focus (like management consulting, investment banking, or venture capital) are you aiming for? Sharing that will help me point you to the most relevant clubs and event channels.\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://undergrad.admissions.columbia.edu/life/here/clubs/listings",
+        "title": "Student Groups - Columbia Undergraduate Admissions"
+      },
+      {
+        "url": "https://events.business.columbia.edu/",
+        "title": "Events Calendar | Columbia Business School Events"
+      },
+      {
+        "url": "https://groups.gsb.columbia.edu/events",
+        "title": "Events List - Columbia Business School"
+      },
+      {
+        "url": "https://www.cc-seas.columbia.edu/engagement",
+        "title": "Columbia University Undergraduate Student Engagement"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-12T23:40:51.460Z"
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "key": {
+    "v": 2,
+    "engine": "chatgpt",
+    "query": "I'm looking for things to do on campus at Columbia as a first-year. How do I find out what's going on?",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 2,
+    "model": "gpt-6.1-terra",
+    "stringChatGpt": false
+  },
+  "saved_at": "2026-12-12T23:43:46.072Z",
+  "value": {
+    "engine": "chatgpt",
+    "query": "I'm looking for things to do on campus at Columbia as a first-year. How do I find out what's going on?",
+    "run": 2,
+    "text": "A good place to start is **LionLink**: you can search student organizations by interest and look at their upcoming events. You don’t have to know what you want to join—try a few events and see what feels fun. ([gs.columbia.edu](https://www.gs.columbia.edu/content/student-organizations?utm_source=openai))\n\nA few other useful ways to hear what’s happening:\n\n- **University Life:** Check its upcoming-events listings and *University Life Weekly* newsletter for activities across Columbia. ([universitylife.columbia.edu](https://universitylife.columbia.edu/?utm_source=openai))\n- **Activities Day and Welcome Week:** At the start of the semester, these are easy ways to meet club members and other students in person. ([gs.columbia.edu](https://www.gs.columbia.edu/content/student-organizations?utm_source=openai))\n- **Your residence hall:** Ask your RA or hallmates what’s coming up. Hall councils also organize events throughout the semester. ([rhlo.cc-seas.columbia.edu](https://rhlo.cc-seas.columbia.edu/content/hall-council?utm_source=openai))\n- **Arts Initiative:** Its events calendar lists performances and other arts events; the Ticket and Information Center in Lerner Hall also has student-event tickets. ([artsinitiative.columbia.edu](https://artsinitiative.columbia.edu/events/?utm_source=openai))\n\nFor an easy first step, pick one event from LionLink and invite someone from your floor or a class to go with you. Check the listing for any RSVP or ticket requirements.\n\nWhat kinds of things are you into—arts, sports, volunteering, cultural groups, or something else?",
+    "citations": [
+      {
+        "url": "https://www.gs.columbia.edu/content/student-organizations",
+        "title": "Student Organizations | School of General Studies",
+        "snippet": "([gs.columbia.edu](https://www.gs.columbia.edu/content/student-organizations?utm_source=openai))"
+      },
+      {
+        "url": "https://universitylife.columbia.edu/",
+        "title": "University Life",
+        "snippet": "([universitylife.columbia.edu](https://universitylife.columbia.edu/?utm_source=openai))"
+      },
+      {
+        "url": "https://www.gs.columbia.edu/content/student-organizations",
+        "title": "Student Organizations | School of General Studies",
+        "snippet": "([gs.columbia.edu](https://www.gs.columbia.edu/content/student-organizations?utm_source=openai))"
+      },
+      {
+        "url": "https://rhlo.cc-seas.columbia.edu/content/hall-council",
+        "title": "Hall Council | Residence Hall Leadership Organization",
+        "snippet": "([rhlo.cc-seas.columbia.edu](https://rhlo.cc-seas.columbia.edu/content/hall-council?utm_source=openai))"
+      },
+      {
+        "url": "https://artsinitiative.columbia.edu/events/",
+        "title": "Events Calendar - Arts Initiative at Columbia University",
+        "snippet": "([artsinitiative.columbia.edu](https://artsinitiative.columbia.edu/events/?utm_source=openai))"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-12T23:43:31.487Z"
+  }
+}

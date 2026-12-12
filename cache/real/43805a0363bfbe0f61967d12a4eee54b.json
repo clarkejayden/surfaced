@@ -1,0 +1,29 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "things to do on campus at Columbia this week",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 2
+  },
+  "saved_at": "2026-12-12T23:43:23.216Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "things to do on campus at Columbia this week",
+    "run": 2,
+    "text": "Here are a few happenings around Columbia University in New York City for the week of December 12–19, 2026:\n\n- CMTS Presents: Dogfight: Student musical production at Roone Arledge Auditorium running through December 13, 2026 ($8.50–$18.50).\n- Collegium Musicum Winter Concert: Free evening of Renaissance choral music on December 14, 2026, at 4:30 PM at St. Hilda's and Hugh's School.\n\nCheck the Arts Initiative at Columbia University Events Calendar for full schedules, late additions, and campus access details.\n\nTo help narrow down what fits best, tell me:\n\n- Day or time you're free\n- Vibe or interest (live music, theater, art exhibits, casual stroll)\n- Campus access (Columbia ID vs. general public)\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://artsinitiative.columbia.edu/events/",
+        "title": "Events Calendar - Arts Initiative at Columbia University"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-12T23:43:18.863Z"
+  }
+}

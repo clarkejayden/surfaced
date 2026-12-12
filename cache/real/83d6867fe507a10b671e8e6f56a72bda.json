@@ -1,0 +1,42 @@
+{
+  "key": {
+    "v": 2,
+    "engine": "chatgpt",
+    "query": "club application deadlines at Columbia all in one place",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 2,
+    "model": "gpt-6.1-terra",
+    "stringChatGpt": false
+  },
+  "saved_at": "2026-12-12T23:43:06.404Z",
+  "value": {
+    "engine": "chatgpt",
+    "query": "club application deadlines at Columbia all in one place",
+    "run": 2,
+    "text": "Assuming you mean **Columbia University student clubs**, I couldn’t find a reliable, comprehensive page listing every club’s application deadline in one place.\n\nThe closest starting points are:\n\n- **LionHub:** Columbia’s student-organization directory, where you can find groups and their websites. ([lionhub.columbia.edu](https://lionhub.columbia.edu/club_signup?utm_source=openai))\n- **Wat2Do:** An unofficial directory that lists Columbia clubs, events, and some positions. ([columbia.wat2do.io](https://columbia.wat2do.io/clubs?utm_source=openai))\n\nNeither appears to be a complete deadline tracker, so check each club’s website or social media for its current application details. Some clubs don’t require applications. ([reddit.com](https://www.reddit.com/r/columbia/comments/iqvrcn?utm_source=openai))\n\nIf you tell me **which semester and what types of clubs** you’re interested in, I can put together a deadline list for you.",
+    "citations": [
+      {
+        "url": "https://lionhub.columbia.edu/club_signup",
+        "title": "Columbia",
+        "snippet": "([lionhub.columbia.edu](https://lionhub.columbia.edu/club_signup?utm_source=openai))"
+      },
+      {
+        "url": "https://columbia.wat2do.io/clubs",
+        "title": "Columbia University Clubs & Student Groups | Wat2Do",
+        "snippet": "([columbia.wat2do.io](https://columbia.wat2do.io/clubs?utm_source=openai))"
+      },
+      {
+        "url": "https://www.reddit.com/r/columbia/comments/iqvrcn",
+        "title": "How do you join clubs as a grad student?",
+        "snippet": "([reddit.com](https://www.reddit.com/r/columbia/comments/iqvrcn?utm_source=openai))"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-12T23:42:53.430Z"
+  }
+}

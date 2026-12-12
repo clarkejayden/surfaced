@@ -1,0 +1,42 @@
+{
+  "key": {
+    "v": 2,
+    "engine": "chatgpt",
+    "query": "I'm trying to keep track of club application deadlines at Columbia this week. Where can I check them?",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 1,
+    "model": "gpt-6.1-terra",
+    "stringChatGpt": false
+  },
+  "saved_at": "2026-12-12T23:41:36.283Z",
+  "value": {
+    "engine": "chatgpt",
+    "query": "I'm trying to keep track of club application deadlines at Columbia this week. Where can I check them?",
+    "run": 1,
+    "text": "For **Columbia University**, start with these sources:\n\n- **LionHub’s group directory:** Find a club and follow its website or contact information to check its application details. ([lionhub.columbia.edu](https://lionhub.columbia.edu/club_signup?utm_source=openai))\n- **Each club’s own channels:** Check its website, Instagram and mailing list—or contact its officers directly—for the latest deadline.\n- **Governing-board lists:** The Activities Board at Columbia and Interschool Governing Board publish lists of their current groups, useful if you’re still deciding which clubs to track. ([abc.studentgroups.columbia.edu](https://abc.studentgroups.columbia.edu/content/current-groups?utm_source=openai))\n- **University Life newsletters:** These include campus opportunities worth checking alongside individual club announcements. ([universitylife.columbia.edu](https://universitylife.columbia.edu/content/get-involved?utm_source=openai))\n\nI couldn’t verify a comprehensive list of deadlines for **December 7–13**. If you tell me which clubs you’re interested in, I can look for their specific application pages.",
+    "citations": [
+      {
+        "url": "https://lionhub.columbia.edu/club_signup",
+        "title": "Columbia",
+        "snippet": "([lionhub.columbia.edu](https://lionhub.columbia.edu/club_signup?utm_source=openai))"
+      },
+      {
+        "url": "https://abc.studentgroups.columbia.edu/content/current-groups",
+        "title": "Current Groups | ABC",
+        "snippet": "([abc.studentgroups.columbia.edu](https://abc.studentgroups.columbia.edu/content/current-groups?utm_source=openai))"
+      },
+      {
+        "url": "https://universitylife.columbia.edu/content/get-involved",
+        "title": "Get Involved | University Life",
+        "snippet": "([universitylife.columbia.edu](https://universitylife.columbia.edu/content/get-involved?utm_source=openai))"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-12T23:41:24.846Z"
+  }
+}

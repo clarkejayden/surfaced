@@ -1,0 +1,42 @@
+{
+  "key": {
+    "v": 2,
+    "engine": "chatgpt",
+    "query": "student club events at Columbia for first-years",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 0,
+    "model": "gpt-6.1-terra",
+    "stringChatGpt": false
+  },
+  "saved_at": "2026-12-12T23:39:32.649Z",
+  "value": {
+    "engine": "chatgpt",
+    "query": "student club events at Columbia for first-years",
+    "run": 0,
+    "text": "Assuming you mean **Columbia University in New York**, here are a few upcoming student-group events that could be good ways to explore campus life. They aren’t specifically for first-years, so check each listing for eligibility and RSVP details. ([columbia.wat2do.io](https://columbia.wat2do.io/events))\n\n- **Sunday, December 13:** Barnard Bacchantae holiday concert, Barnard Hall 304.\n- **Monday, December 14, 12:30–3 p.m.:** Midday Breakfast with Skip Stop and McAC, Commuter Lounge, Reid 119.\n- **Monday, December 14:** Columbia Pops winter concert, Roone Auditorium.\n- **Monday, December 14, 8:30 p.m.:** Hot Choco Night with Columbia Queer and Asian, Schapiro Hall SDL lounge.\n- **Tuesday, December 15, 2–9 p.m.:** Muslim Students Association study break, Lerner 569. ([columbia.wat2do.io](https://columbia.wat2do.io/events))\n\nFor more options, Columbia’s student-organization directory and event calendar are a good starting point; the **Activities Board’s club list** is another way to find groups by interest. Activities Day, held at the start of the fall semester, is especially useful for meeting lots of clubs at once. ([gs.columbia.edu](https://www.gs.columbia.edu/content/student-organizations?utm_source=openai))\n\nWhat are you interested in—arts, sports, cultural groups, volunteering, or something else? I can narrow the list down.",
+    "citations": [
+      {
+        "url": "https://columbia.wat2do.io/events",
+        "title": "Columbia University Networking and Social Opportunities",
+        "snippet": "([columbia.wat2do.io](https://columbia.wat2do.io/events))"
+      },
+      {
+        "url": "https://columbia.wat2do.io/events",
+        "title": "Columbia University Networking and Social Opportunities",
+        "snippet": "([columbia.wat2do.io](https://columbia.wat2do.io/events))"
+      },
+      {
+        "url": "https://www.gs.columbia.edu/content/student-organizations",
+        "title": "Student Organizations | School of General Studies",
+        "snippet": "([gs.columbia.edu](https://www.gs.columbia.edu/content/student-organizations?utm_source=openai))"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-12T23:39:16.340Z"
+  }
+}

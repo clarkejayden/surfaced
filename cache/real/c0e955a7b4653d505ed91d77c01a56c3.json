@@ -1,0 +1,33 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "things to do on campus at Columbia in consulting or finance",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 1
+  },
+  "saved_at": "2026-12-12T23:41:57.488Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "things to do on campus at Columbia in consulting or finance",
+    "run": 1,
+    "text": "At Columbia, you can join student consulting projects, attend speaker panels, and practice case interviews or market analysis through both Columbia Business School (CBS) and campus-wide programs.\n\n### Hands-On Consulting & Finance Experience\n\n- Small Business Consulting Program: Work with local business owners on strategy, operations, and growth challenges. Browse upcoming sessions and opportunities on the Columbia Business School Groups & Events Directory.\n- Columbia CaseWorks: Build practical problem-solving skills through case-based workshops and consulting-style projects. Check listings and schedule details on the Columbia Business School Groups & Events Directory.\n- Investment & Trading Groups: Join student-focused finance communities such as the Columbia Student Investment Management Association (CSIMA), Investment Banking Club, Quantitative Markets and Trading Club, or Private Equity Club to dive into valuation, markets, and deal flow.\n\n### Talks, Conferences & Career Events\n\n- Speaker Series & Panels: Watch for talks hosted by groups like the Heilbrunn Center for Graham and Dodd Investing (such as Wealth Management Voices on January 27, 2027) and the Management Consulting Association. You can filter upcoming sessions by topic on the Columbia Business School Events Calendar.\n- Annual Finance Conferences: Attend large-scale campus events like the 30th Annual CSIMA Conference on January 29, 2027, which brings together asset managers, institutional investors, and industry speakers.\n\nTo point you to the best fit, let me know:\n\n- Your student status (undergrad, CBS MBA, other grad program, or non-Columbia visitor)\n- Your main focus (management consulting, investment banking, investing/markets, or general exploration)\n- Whether you want hands-on projects or talks and networking\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://events.business.columbia.edu/",
+        "title": "Events Calendar | Columbia Business School Events"
+      },
+      {
+        "url": "https://groups.gsb.columbia.edu/events",
+        "title": "Events List - Columbia Business School"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-12T23:41:52.477Z"
+  }
+}

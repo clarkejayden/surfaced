@@ -1,0 +1,47 @@
+{
+  "key": {
+    "v": 2,
+    "engine": "chatgpt",
+    "query": "student club events at Columbia in consulting or finance",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 0,
+    "model": "gpt-6.1-terra",
+    "stringChatGpt": false
+  },
+  "saved_at": "2026-12-12T23:39:36.725Z",
+  "value": {
+    "engine": "chatgpt",
+    "query": "student club events at Columbia in consulting or finance",
+    "run": 0,
+    "text": "I found one upcoming **student-run finance event** at Columbia, plus a few places to watch for consulting events:\n\n### Upcoming event\n\n**30th Annual CSIMA Conference** — Friday, **January 29, 2027, 9 a.m.–6 p.m.** Hosted by the Columbia Student Investment Management Association, this conference brings together investors, students and alumni for panels, talks and networking. The event page includes registration; check it for eligibility and ticket details. ([events.business.columbia.edu](https://events.business.columbia.edu/event/30th-annual-csima-conference-co-hosted-heilbrunn-center-graham-dodd-investing))\n\n### More events to watch\n\n- **Consulting:** The Columbia Graduate Consulting Club posts panels, case workshops and networking events on its calendar and in its newsletter. It says most events are open to nonmembers unless designated member-exclusive. I couldn’t verify another upcoming consulting-club event with a date yet. ([consulting.studentgroups.columbia.edu](https://consulting.studentgroups.columbia.edu/content/faqs?utm_source=openai))\n- **Undergraduate finance:** The Columbia Financial Investment Group’s event listing is worth following for recruiting workshops, firm info sessions and coffee chats. ([columbia.wat2do.io](https://columbia.wat2do.io/clubs/12255?utm_source=openai))\n- **Finance workshop, not club-run:** Columbia’s Enterprise Risk Management program lists an online **M&A and leveraged buyout analysis workshop on December 19, 11 a.m.–12:30 p.m. ET**. Its page says students may attend any workshop and provides a Zoom link. ([sps.columbia.edu](https://sps.columbia.edu/academics/masters/enterprise-risk-management/events/introduction-finance-seminar-presented-erm))\n\nAre you looking for **undergraduate, graduate/MBA, or events open to anyone**?",
+    "citations": [
+      {
+        "url": "https://events.business.columbia.edu/event/30th-annual-csima-conference-co-hosted-heilbrunn-center-graham-dodd-investing",
+        "title": "30th Annual CSIMA Conference | Co-hosted with the Heilbrunn Center for Graham & Dodd Investing | Columbia Business School Events",
+        "snippet": "([events.business.columbia.edu](https://events.business.columbia.edu/event/30th-annual-csima-conference-co-hosted-heilbrunn-center-graham-dodd-investing))"
+      },
+      {
+        "url": "https://consulting.studentgroups.columbia.edu/content/faqs",
+        "title": "FAQs | Columbia Graduate Consulting Club",
+        "snippet": "([consulting.studentgroups.columbia.edu](https://consulting.studentgroups.columbia.edu/content/faqs?utm_source=openai))"
+      },
+      {
+        "url": "https://columbia.wat2do.io/clubs/12255",
+        "title": "Columbia Financial Investment Group Events and Positions at Columbia University | Wat2Do",
+        "snippet": "([columbia.wat2do.io](https://columbia.wat2do.io/clubs/12255?utm_source=openai))"
+      },
+      {
+        "url": "https://sps.columbia.edu/academics/masters/enterprise-risk-management/events/introduction-finance-seminar-presented-erm",
+        "title": "Academics | Master's Degrees | Enterprise Risk Management | Events Introduction to Finance Seminar, Presented by the ERM Program | Columbia University School of Professional Studies",
+        "snippet": "([sps.columbia.edu](https://sps.columbia.edu/academics/masters/enterprise-risk-management/events/introduction-finance-seminar-presented-erm))"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-12T23:39:16.336Z"
+  }
+}

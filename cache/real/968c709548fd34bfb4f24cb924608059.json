@@ -1,0 +1,33 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "I want to find student clubs to join at Columbia as a first-year. What's the best way to find them?",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 0
+  },
+  "saved_at": "2026-12-12T23:39:51.030Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "I want to find student clubs to join at Columbia as a first-year. What's the best way to find them?",
+    "run": 0,
+    "text": "Start by browsing the Columbia Undergraduate Admissions Student Groups directory to see what exists across campus, and plan to walk the campus fair at the start of the semester.\n\nHere are the best ways to find and join clubs as a first-year:\n\n- Campus activities fair: Check out Columbia College and Columbia Engineering Activities Day when it happens each fall on Low Plaza, Butler Plaza, and College Walk to talk directly to club leaders and sign up for mailing lists.\n- Online club listings: Use the Columbia Undergraduate Admissions Student Groups directory to scan categories like pre-professional, cultural, advocacy, religious/spiritual, and special-interest groups.\n- Open general body meetings: Many clubs hold low-stakes intro meetings or info sessions at the start of each semester—pick two or three that sound interesting and show up to get a feel for the vibe.\n- Peers and dorm mates: Ask upperclassmen, orientation leaders, or people on your floor what they're involved in; word of mouth is one of the easiest ways to find active groups and application timelines.\n\nIf you share your intended major or academic interests and what kind of vibe you want (career-focused, casual hobby, advocacy, performance, etc.), I can point you toward specific types of clubs to look up.\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://undergrad.admissions.columbia.edu/life/here/clubs/listings",
+        "title": "Student Groups - Columbia Undergraduate Admissions"
+      },
+      {
+        "url": "https://www.cc-seas.columbia.edu/student-life/announcements/activities-day-2026",
+        "title": "Activities Day 2026 | Columbia College and Columbia Engineering"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-12T23:39:42.471Z"
+  }
+}

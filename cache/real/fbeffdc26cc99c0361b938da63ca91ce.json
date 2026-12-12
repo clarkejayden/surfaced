@@ -1,0 +1,37 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "I'm looking for things to do on campus at Columbia, ideally all in one place. How do I find out what's going on?",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 1
+  },
+  "saved_at": "2026-12-12T23:42:10.515Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "I'm looking for things to do on campus at Columbia, ideally all in one place. How do I find out what's going on?",
+    "run": 1,
+    "text": "Columbia University pulls campus-wide listings together through its central Event Calendar Service (Bedework / University Events Calendar), while the Columbia School of the Arts Upcoming Events page highlights performances, screenings, and exhibitions across campus venues in New York City.\n\n#### Best All-in-One Spots to Check\n\n- University Events Calendar (Bedework): Columbia’s main hub for university-wide happenings, with department feeds, guest event registration, and tools to add events to your personal calendar.\n- School of the Arts Events: Focuses on theater productions, film screenings, literary talks, visual arts, and sound events at spots like the Lenfest Center for the Arts, Dodge Hall, and Miller Theatre.\n- Academic Calendar: Useful when you want to check term dates, holidays, and exam periods alongside campus schedules via the Columbia University Registrar Academic Calendar.\n\n#### Key Venues to Watch on Campus\n\n- The Forum at Columbia University (601 W 125th St): Hosts public lectures, conferences, and cultural programs (including events like the Signature Speaker Series).\n- Lenfest Center for the Arts & Wallach Art Gallery (615 W 129th St): Features art exhibitions, festivals, and public programs on the Manhattanville campus.\n- Miller Theatre (2960 Broadway): Presents contemporary and classical music, jazz, dance, and opera.\n- Alfred Lerner Hall (2920 Broadway): Home to student life spaces, screenings, and campus gatherings.\n\nIf you share a bit more about what you're looking for, I can help narrow things down:\n\n- Your visit window (specific dates or days of the week)\n- Types of activities (talks and lectures, concerts and theater, art galleries, or casual campus spots)\n- Visitor status (general public vs. student, faculty, or staff)",
+    "citations": [
+      {
+        "url": "https://arts.columbia.edu/events",
+        "title": "Upcoming Events | School of the Arts"
+      },
+      {
+        "url": "https://www.cuit.columbia.edu/event-calendar-service",
+        "title": "Event Calendar Service | Columbia University Information Technology"
+      },
+      {
+        "url": "https://registrar.columbia.edu/content/academic-calendar",
+        "title": "Academic Calendar | University Registrar"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-12T23:42:03.809Z"
+  }
+}

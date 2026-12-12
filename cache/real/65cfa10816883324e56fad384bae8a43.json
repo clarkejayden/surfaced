@@ -1,0 +1,37 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "clubs to join at Columbia all in one place",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 0
+  },
+  "saved_at": "2026-12-12T23:39:44.178Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "clubs to join at Columbia all in one place",
+    "run": 0,
+    "text": "You can explore and join student organizations at Columbia University in New York City through the Columbia Undergraduate Admissions Student Groups Directory, the Columbia Student Governing Board Groups Directory, and Columbia Physical Education and Recreation Club Sports.\n\n#### Academic, Career & Pre-Professional\n\n- Academic Success Programs: Peer academic support and study resources.\n- Alexander Hamilton Society: Foreign policy and national security discussions.\n- American Institute of Aeronautics and Astronautics: Aerospace engineering projects and networking.\n- Columbia University Formula Racing: Student-built race car engineering and competition.\n- Recruitment Committees (ERC, GRC, MRC): Engineering, Global, and Multicultural student admissions outreach.\n\n#### Athletics, Recreation & Club Sports\n\n- Club Sports (Competitive & Instructional): Student-run teams and leagues requiring a valid Dodge Fitness Center membership, UNI login, liability waiver, and dues via Columbia Physical Education and Recreation Club Sports.\n- Intramural & Campus Leagues: Casual and tournament play such as 3v3 Basketball, 5v5 Basketball, and 7v7 Outdoor Soccer.\n- Martial Arts & Target Sports: Aikido and Archery clubs.\n\n#### Cultural, Identity, Religious & Advocacy\n\n- Cultural & Identity Groups: Organizations like African Students Association, Columbia Queer Alliance (CQA), Columbia Mentoring Initiative, Dar: The Palestinian Student Society, FLI-Net, and Que(e)ry Collective.\n- Religious & Spiritual Life: Groups listed via the Columbia Student Governing Board Groups Directory such as Hillel, MSA, and Columbia Catholic Ministry.\n- Political, Activist & Service: Student-run groups including College Democrats, Red Cross, Camp Kesem, and DWB.\n\n#### Arts, Music, Media & Performance\n\n- Music Ensembles: Bach Society, Barnard/Columbia Flute Choir, and Classical Performers.\n- Theater & Visual Arts: Barnard Columbia Ancient Drama Group and Postcrypt Art Gallery.\n- Media & Publications: Campus journals, art collectives, and student publications.\n\n#### Hobby, Food & Special Interest\n\n- Games & Tabletop/Digital: Columbia Minecraft Club (CMC), Columbia Poker Club, Columbia University Gaming Group, and Games Club.\n- Food & Lifestyle: Columbia University Culinary Society, Columbia University Gourmand Club, Columbia Vegan Society, and Columbia University Gardening Club.\n- Niche & Community: Columbia University Society for Baseball Research (SBR), Columbia Recovery Coalition, Columbia University Family Student Network (CUFSN), Gosh Yarn It, and Nefesh.\n\nIf you tell me what topics or activities you're into and whether you're an undergraduate, graduate student, or Barnard affiliate, I can narrow down specific clubs and how to sign up.\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://undergrad.admissions.columbia.edu/life/here/clubs/listings",
+        "title": "Student Groups - Columbia Undergraduate Admissions"
+      },
+      {
+        "url": "https://perec.columbia.edu/club-sports",
+        "title": "Club Sports | Physical Education and Recreation"
+      },
+      {
+        "url": "https://sgb.studentgroups.columbia.edu/groups",
+        "title": "Groups | Student Governing Board"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-12T23:39:38.240Z"
+  }
+}

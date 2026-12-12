@@ -1,0 +1,37 @@
+{
+  "key": {
+    "v": 2,
+    "engine": "chatgpt",
+    "query": "student club events at Columbia",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 2,
+    "model": "gpt-6.1-terra",
+    "stringChatGpt": false
+  },
+  "saved_at": "2026-12-12T23:42:21.327Z",
+  "value": {
+    "engine": "chatgpt",
+    "query": "student club events at Columbia",
+    "run": 2,
+    "text": "Assuming you mean **Columbia University in New York**, here are a few upcoming student-group events:\n\n- **Posada Navideña** — Mexican Students Association and ChicanX Caucus; Saturday, December 12, 7:30–9:30 p.m., Lerner 477.\n- **Holiday Treat Sale** — Columbia Undergraduate Moot Court Team; Monday, December 14, noon–7 p.m., Lerner Table Ramps.\n- **Hot Choco Night** — Columbia Queer and Asian; Monday, December 14, 8:30 p.m., SDL lounge in Schapiro Hall.\n- **Clothing Swap** — Columbia/Barnard Hillel and Adamah; Tuesday, December 15, noon–4 p.m., Bishop Library, Kraft Center. ([columbia.wat2do.io](https://columbia.wat2do.io/events))\n\nCheck the listings before going for any changes, registration requirements, or campus-access restrictions. Columbia also recommends **LionLink** for searching student organizations and their event calendars. ([gs.columbia.edu](https://www.gs.columbia.edu/content/student-organizations?utm_source=openai))\n\nAre you looking for events on a particular date or around a specific interest?",
+    "citations": [
+      {
+        "url": "https://columbia.wat2do.io/events",
+        "title": "Columbia University Networking and Social Opportunities",
+        "snippet": "([columbia.wat2do.io](https://columbia.wat2do.io/events))"
+      },
+      {
+        "url": "https://www.gs.columbia.edu/content/student-organizations",
+        "title": "Student Organizations | School of General Studies",
+        "snippet": "([gs.columbia.edu](https://www.gs.columbia.edu/content/student-organizations?utm_source=openai))"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-12T23:42:10.309Z"
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "key": {
+    "v": 2,
+    "engine": "chatgpt",
+    "query": "I'm looking for things to do on campus at Columbia. How do I find out what's going on?",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 2,
+    "model": "gpt-6.1-terra",
+    "stringChatGpt": false
+  },
+  "saved_at": "2026-12-12T23:43:38.447Z",
+  "value": {
+    "engine": "chatgpt",
+    "query": "I'm looking for things to do on campus at Columbia. How do I find out what's going on?",
+    "run": 2,
+    "text": "A good place to start is **Columbia’s University Events calendar** for lectures, performances, academic events and more. Columbia says most listed events are free, though you should check each listing for registration and access requirements. ([news.columbia.edu](https://news.columbia.edu/content/campus-community?utm_source=openai))\n\nFor more student-focused options:\n\n- **LionLink:** Browse student organizations and their upcoming events—useful if you’d like to meet people or find a club. ([gs.columbia.edu](https://www.gs.columbia.edu/content/student-organizations?utm_source=openai))\n- **Arts Initiative:** Check its events and ticket listings for student performances and other arts programming. ([columbia.edu](https://www.columbia.edu/content/arts-columbia/arts-initiative?utm_source=openai))\n- **University Life:** Look at its events and weekly newsletters for activities across Columbia’s schools. ([isso.columbia.edu](https://isso.columbia.edu/content/resources-scholars?utm_source=openai))\n\nTry searching those names on Columbia’s site. Before heading over, check the event’s location, eligibility and campus-access instructions; access restrictions can change. ([visit.columbia.edu](https://visit.columbia.edu/content/explore-highlights?utm_source=openai))\n\nAre you a student, or visiting campus? I can help narrow this down to the kinds of events you’re interested in.",
+    "citations": [
+      {
+        "url": "https://news.columbia.edu/content/campus-community",
+        "title": "Campus & Community | Columbia News",
+        "snippet": "([news.columbia.edu](https://news.columbia.edu/content/campus-community?utm_source=openai))"
+      },
+      {
+        "url": "https://www.gs.columbia.edu/content/student-organizations",
+        "title": "Student Organizations | School of General Studies",
+        "snippet": "([gs.columbia.edu](https://www.gs.columbia.edu/content/student-organizations?utm_source=openai))"
+      },
+      {
+        "url": "https://www.columbia.edu/content/arts-columbia/arts-initiative",
+        "title": "Arts Initiative | Columbia University in the City of New York",
+        "snippet": "([columbia.edu](https://www.columbia.edu/content/arts-columbia/arts-initiative?utm_source=openai))"
+      },
+      {
+        "url": "https://isso.columbia.edu/content/resources-scholars",
+        "title": "Resources for Scholars | ISSO",
+        "snippet": "([isso.columbia.edu](https://isso.columbia.edu/content/resources-scholars?utm_source=openai))"
+      },
+      {
+        "url": "https://visit.columbia.edu/content/explore-highlights",
+        "title": "Explore the Highlights | Visitors Center",
+        "snippet": "([visit.columbia.edu](https://visit.columbia.edu/content/explore-highlights?utm_source=openai))"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-12T23:43:28.129Z"
+  }
+}

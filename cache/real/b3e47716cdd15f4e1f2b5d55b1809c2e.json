@@ -1,0 +1,45 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "app for finding campus events at Columbia for first-years",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 0
+  },
+  "saved_at": "2026-12-12T23:40:11.573Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "app for finding campus events at Columbia for first-years",
+    "run": 0,
+    "text": " Columbia LionHub is the official mobile app for Columbia University undergraduates in New York City to discover campus events, browse student organizations, and connect with peers.\n\n- Columbia LionHub: Built for Columbia undergrads to find upcoming events, search clubs by interest, and stay plugged into campus life on Apple App Store or Google Play.\n- Columbia SPS Engage: Tailored specifically to students at the School of Professional Studies for student orgs, events, and campus resources via Google Play.\n\nIf you let me know your:\n\n- School or program (e.g., Columbia College, SEAS, General Studies, SPS)\n- Types of events you like (clubs, mixers, lectures, NYC outings)\n\nI can point you toward the best specific groups and orientation resources for first-years.\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://apps.apple.com/us/app/columbia-lionhub/id6789559102",
+        "title": "Columbia LionHub - App Store"
+      },
+      {
+        "url": "https://play.google.com/store/apps/details?id=com.novalsys.spscolumbia",
+        "title": "Columbia SPS Engage - Apps on Google Play"
+      },
+      {
+        "url": "https://play.google.com/store/apps/details?id=com.novalsys.columbia",
+        "title": "Columbia LionHub - Apps on Google Play"
+      },
+      {
+        "url": "https://play.google.com/store/apps/details?id=com.novalsys.columbia&hl=en_US",
+        "title": "Google Play"
+      },
+      {
+        "url": "https://play.google.com/store/apps/details?id=com.novalsys.spscolumbia&hl=en_US",
+        "title": "Google Play"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-12T23:40:08.316Z"
+  }
+}

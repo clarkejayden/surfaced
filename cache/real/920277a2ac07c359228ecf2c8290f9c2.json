@@ -1,0 +1,37 @@
+{
+  "key": {
+    "v": 2,
+    "engine": "chatgpt",
+    "query": "club application deadlines at Columbia",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 0,
+    "model": "gpt-6.1-terra",
+    "stringChatGpt": false
+  },
+  "saved_at": "2026-12-12T23:39:57.316Z",
+  "value": {
+    "engine": "chatgpt",
+    "query": "club application deadlines at Columbia",
+    "run": 0,
+    "text": "Assuming you mean **Columbia University**, there isn’t one deadline for all clubs; it depends on the club and the position.\n\nAs of **December 12, 2026**, these upcoming deadlines are listed for **club roles**, rather than general membership:\n\n- **December 14:** The Varsity Show — orchestrator and assistant orchestrator\n- **December 16:** King’s Crown Shakespeare Troupe — spring executive board\n- **December 18 at 11:59 p.m.:** Human Rights Working Group — several executive-board roles\n- **December 28 at 11:59 p.m.:** Columbia Ballet Collaborative — assistant development and PR directors ([columbia.wat2do.io](https://columbia.wat2do.io/positions?utm_source=openai))\n\nThe student-run **Wat2Do positions page** lists these and other openings; check each club’s application for eligibility and any updates. ([columbia.wat2do.io](https://columbia.wat2do.io/positions?utm_source=openai))\n\nAre you looking for **general membership or leadership positions**? If you share the clubs or types of clubs you’re interested in, I can check their specific deadlines.",
+    "citations": [
+      {
+        "url": "https://columbia.wat2do.io/positions",
+        "title": "Columbia University Club Positions & Exec Roles | Wat2Do",
+        "snippet": "- **December 28 at 11:59 p.m.:** Columbia Ballet Collaborative — assistant development and PR directors ([columbia.wat2do.io](https://columbia.wat2do.io/positions?utm_source=openai))"
+      },
+      {
+        "url": "https://columbia.wat2do.io/positions",
+        "title": "Columbia University Club Positions & Exec Roles | Wat2Do",
+        "snippet": "([columbia.wat2do.io](https://columbia.wat2do.io/positions?utm_source=openai))"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-12T23:39:48.597Z"
+  }
+}

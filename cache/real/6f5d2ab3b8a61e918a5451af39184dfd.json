@@ -1,0 +1,37 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "I'm looking for things to do on campus at Columbia this week. How do I find out what's going on?",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 1
+  },
+  "saved_at": "2026-12-12T23:42:03.126Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "I'm looking for things to do on campus at Columbia this week. How do I find out what's going on?",
+    "run": 1,
+    "text": "The quickest way to check what's happening on campus is through the official calendars and student hubs listed below:\n\n- Columbia University Life Events: Browse talks, roundtables, student showcases, and campus-wide gatherings on the Columbia University Life Events calendar.\n- Arts Initiative Calendar: Find concerts, performances, film screenings, and comedy shows on the Arts Initiative at Columbia University Events Calendar.\n- School & Department Pages: Check specific schools (like Columbia Law, SIPA, or the Climate School) or campus spaces like Miller Theatre and The Forum for specialized lectures and performances.\n- Student Club Feeds & Flyers: Follow student organizations, theater groups, and campus media on social media or check bulletin boards around Lerner Hall and Mudd for last-minute events.\n\n(Note: Mid-December often lines up with finals period and winter break, so campus programming can be lighter than during regular weeks.)\n\nIf you share what kind of events you like (lectures, concerts, comedy, film, sports) and whether you're affiliated with Columbia, I can help you narrow down the best options and check visitor access rules.\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://universitylife.columbia.edu/events",
+        "title": "Events - Columbia University Life"
+      },
+      {
+        "url": "https://artsinitiative.columbia.edu/events/",
+        "title": "Events Calendar - Arts Initiative at Columbia University"
+      },
+      {
+        "url": "https://www.climate.columbia.edu/events/signature-speaker-series-kim-stanley-robinson",
+        "title": "Signature Speaker Series: Kim Stanley Robinson"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-12T23:41:58.630Z"
+  }
+}

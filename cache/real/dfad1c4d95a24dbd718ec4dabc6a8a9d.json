@@ -1,0 +1,33 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "I want to find student clubs to join at Columbia, ideally all in one place. What's the best way to find them?",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 0
+  },
+  "saved_at": "2026-12-12T23:39:50.956Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "I want to find student clubs to join at Columbia, ideally all in one place. What's the best way to find them?",
+    "run": 0,
+    "text": "The easiest place to browse student clubs at Columbia University in one spot is the Columbia Undergraduate Admissions Student Groups Directory . It lets you search by keyword or filter across 14 categories, including Academic, Athletics, Cultural, Pre-Professional, Religious/Spiritual, and Special Interest.\n\nBecause different governing boards oversee different types of clubs at Columbia, you can also check individual board rosters if you want a specific type of organization:\n\nA quick tip once you spot a few you like: look up each club's Instagram or website to see when they hold general interest meetings or application cycles, since many active clubs recruit at the start of the semester.\n\nTo help narrow this down, share your:\n\n- Interests or major (pre-professional, arts, activism, sports, cultural, etc.)\n- Student status (undergraduate, General Studies, graduate, or prospective student)\n\nI can point you toward specific clubs or next steps that fit.\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://undergrad.admissions.columbia.edu/life/here/clubs/listings",
+        "title": "Student Groups - Columbia Undergraduate Admissions"
+      },
+      {
+        "url": "https://sgb.studentgroups.columbia.edu/groups",
+        "title": "Groups - Student Governing Board - Columbia University"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-12T23:39:44.931Z"
+  }
+}

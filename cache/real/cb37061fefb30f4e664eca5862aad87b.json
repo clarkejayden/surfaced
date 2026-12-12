@@ -1,0 +1,82 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "things to do on campus at Columbia all in one place",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 1
+  },
+  "saved_at": "2026-12-12T23:41:59.824Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "things to do on campus at Columbia all in one place",
+    "run": 1,
+    "text": "Columbia University’s Morningside Heights and Manhattanville campuses pack in historic architecture, galleries, live performances, and campus spots . (Note: Morningside Heights campus access is limited to CUID holders and pre-registered guests, so plan ahead before heading over.)\n\n### Landmarks & Outdoor Spaces\n\n- Low Memorial Library & South Lawn: Take in the 1897 neoclassical dome and colonnade, relax by the central plaza, or hang out on the lawn (open 24 hours).\n- Butler Library: Admire the grand columns and campus plaza surroundings on West 114th Street.\n- Outdoor Sculptures: Spot Auguste Rodin’s The Thinker near Philosophy Hall, the Sundial, and Greg Wyatt’s bronze Scholars' Lion.\n- Columbia University Visitors Center: Book hourly weekday student-led walking tours through the Columbia Undergraduate Admissions Visit Page.\n\n### Arts & Culture\n\n- Miller Theatre: Catch contemporary and classical music, jazz, dance, and opera in an intimate setting at 2960 Broadway.\n- Lenfest Center for the Arts: Check out exhibitions, screenings, and performances on the Manhattanville campus at 615 W 129th St.\n- Arthur Ross Architecture Gallery & Wallach Art Gallery: Browse visual arts and architectural exhibitions on campus.\n\n### Food, Shopping & Student Hubs\n\nShop farm and small-batch food producers along Broadway at West 114th Street on Thursdays and Sundays (8:00 AM – 4:00 PM).\n\nVisit the student center at 2920 Broadway, including counter-serve options like Cafe East for bubble tea, smoothies, and Asian eats.\n\nPick up Columbia apparel, books, and gifts at 2922 Broadway.\n\nUse the public space at 601 W 125th St with seating, restrooms, and room to work or grab lunch (8:00 AM – 8:00 PM daily).\n\nIf you share who is visiting (prospective student, casual tourist, or CUID holder) and what you enjoy most (arts, architecture, food, or quick stops), I can put together a focused itinerary for your trip.\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://visit.columbia.edu/content/explore-highlights",
+        "title": "Explore the Highlights - Visitors Center"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//Broadway+%26,+W+114th+St,+New+York,+NY+10025/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c2f63c02e27031:0xd595a8da5804035?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://grownyc.org/locations/columbia-greenmarket/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//2920+Broadway,+New+York,+NY+10027/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c2f63ea1bb7e83:0x1bc00fa069284ecb?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://lernerhall.columbia.edu/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//2922+Broadway,+New+York,+NY+10027/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c2f63eebde9207:0x94e239c78ab052cd?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://columbia.bncollege.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//601+W+125th+St,+New+York,+NY+10027/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c2f74d8e3614a9:0x9b22d67119ed7a48?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://theforum.columbia.edu/",
+        "title": "Website"
+      },
+      {
+        "url": "https://undergrad.admissions.columbia.edu/visit",
+        "title": "Columbia Undergraduate Admissions Visit Page"
+      }
+    ],
+    "places": [
+      {
+        "name": "Columbia Greenmarket",
+        "address": "Broadway &, W 114th St"
+      },
+      {
+        "name": "Alfred Lerner Hall",
+        "address": "2920 Broadway"
+      },
+      {
+        "name": "Columbia University Bookstore",
+        "address": "2922 Broadway"
+      },
+      {
+        "name": "The Forum",
+        "address": "601 W 125th St"
+      }
+    ],
+    "fetched_at": "2026-12-12T23:41:53.388Z"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "key": {
+    "v": 2,
+    "engine": "chatgpt",
+    "query": "I'm trying to keep track of club application deadlines at Columbia. Where can I check them?",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 2,
+    "model": "gpt-6.1-terra",
+    "stringChatGpt": false
+  },
+  "saved_at": "2026-12-12T23:43:06.783Z",
+  "value": {
+    "engine": "chatgpt",
+    "query": "I'm trying to keep track of club application deadlines at Columbia. Where can I check them?",
+    "run": 2,
+    "text": "Assuming you mean **Columbia University student clubs**, start with **LionHub’s Groups directory**. You can search for a club and use its listing to find its website or contact information. ([lionhub.columbia.edu](https://lionhub.columbia.edu/club_signup?utm_source=openai))\n\nFor application deadlines, I’d check:\n\n- **The club’s own website, Instagram, or mailing list.** Look for recruitment or audition announcements.\n- **The club’s officers.** If you don’t see a date, use the contact details in LionHub to ask when applications open and close.\n- **The student-group events calendar.** Information sessions and recruiting events can be useful reminders. ([gs.columbia.edu](https://www.gs.columbia.edu/content/student-organizations?utm_source=openai))\n\nI couldn’t verify a single complete calendar of every club’s application deadlines, so it’s safest to confirm with each club. Not every club requires an application. ([reddit.com](https://www.reddit.com/r/columbia/comments/iqf8y2?utm_source=openai))\n\nIf you tell me which clubs you’re interested in, I can help look for their current deadlines.",
+    "citations": [
+      {
+        "url": "https://lionhub.columbia.edu/club_signup",
+        "title": "Columbia",
+        "snippet": "([lionhub.columbia.edu](https://lionhub.columbia.edu/club_signup?utm_source=openai))"
+      },
+      {
+        "url": "https://www.gs.columbia.edu/content/student-organizations",
+        "title": "Student Organizations | School of General Studies",
+        "snippet": "([gs.columbia.edu](https://www.gs.columbia.edu/content/student-organizations?utm_source=openai))"
+      },
+      {
+        "url": "https://www.reddit.com/r/columbia/comments/iqf8y2",
+        "title": "How do I go about joining clubs?",
+        "snippet": "([reddit.com](https://www.reddit.com/r/columbia/comments/iqf8y2?utm_source=openai))"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-12T23:42:54.157Z"
+  }
+}

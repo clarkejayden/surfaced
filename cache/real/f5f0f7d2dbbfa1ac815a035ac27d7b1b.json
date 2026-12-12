@@ -1,0 +1,37 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "I want to find student clubs to join at Columbia, ideally all in one place. What's the best way to find them?",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 1
+  },
+  "saved_at": "2026-12-12T23:41:19.278Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "I want to find student clubs to join at Columbia, ideally all in one place. What's the best way to find them?",
+    "run": 1,
+    "text": "The best way to browse Columbia University student clubs in one spot is through the Columbia Student Groups directory , alongside the Columbia Undergraduate Admissions club listings and Columbia College and SEAS Student Clubs and Organizations hub. Columbia has over 350 recognized student groups spanning academic, cultural, athletic, and special-interest categories.\n\n#### Ways to Find Clubs in One Place\n\n#### Tips for Narrowing Down Your Options\n\n1. Pick a category first: Decide whether you want career/academic clubs, arts and media, service, cultural groups, or casual hobbies.\n2. Check time commitment: Look for application deadlines, audition schedules, or weekly meeting expectations before signing up for multiple groups.\n3. Ask student life staff: Reach out to Undergraduate Student Life or email engagement@columbia.edu if you cannot find a specific type of club.\n\nIf you share a few details, I can help narrow down the best options for you:\n\n- Interests or major (STEM, humanities, arts, service, sports, hobbies)\n- Student status (undergraduate, graduate, Barnard/GS/SEAS)\n- Time commitment (casual drop-in vs. competitive or leadership-heavy)\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://undergrad.admissions.columbia.edu/life/here/clubs/listings",
+        "title": "Student Groups"
+      },
+      {
+        "url": "https://www.cc-seas.columbia.edu/studentlife/resources",
+        "title": "Student Clubs and Organizations"
+      },
+      {
+        "url": "https://studentgroups.columbia.edu/",
+        "title": "Student Groups - Columbia University"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-12T23:41:13.472Z"
+  }
+}

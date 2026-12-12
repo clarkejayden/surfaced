@@ -1,0 +1,33 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "I'm a student looking for club events to go to at Columbia, ideally all in one place. Where can I find them?",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 0
+  },
+  "saved_at": "2026-12-12T23:39:31.803Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "I'm a student looking for club events to go to at Columbia, ideally all in one place. Where can I find them?",
+    "run": 0,
+    "text": "At Columbia University in New York City, the closest thing to a central hub for student organization listings is the Columbia Undergraduate Admissions Student Groups directory , while specific school portals like the Columbia SIPA CampusGroups Events List aggregate events for their respective student groups. Because Columbia’s clubs span multiple schools, governing boards, and platforms rather than living on a single master event feed, checking a few key spots will help you catch everything:\n\n- School & Governing Board Portals: Look up your specific school or governing council’s events or organization portal (such as CampusGroups feeds for specific schools) to see upcoming meetings, workshops, and socials hosted by recognized clubs.\n- Club Directories: Use the Columbia Undergraduate Admissions Student Groups page to browse clubs by category—including Academic, Athletics, Cultural, Media and Publications, Musical, Performing Arts, Pre-Professional, Service, and Special Interest—and find individual club links or social pages.\n- Campus Newsletters & Flyers: Watch student digests, governing board emails, and bulletin boards in Lerner Hall and departmental buildings for one-off events, auditions, and general body meetings.\n- Club Social Media: Many student organizations post last-minute room changes, RSVP links, and event reminders directly on Instagram or their own websites rather than a central calendar.\n\nTo help narrow down where to look, let me know:\n\n- Your school or program (e.g., Columbia College, SEAS, GS, SIPA, or another graduate school)\n- The types of clubs you're interested in (performing arts, pre-professional, cultural, service, sports, etc.)\n\nI can point you toward the most relevant student groups and resources for your track.\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://sipa.campusgroups.com/events",
+        "title": "Events List - Columbia University"
+      },
+      {
+        "url": "https://undergrad.admissions.columbia.edu/life/here/clubs/listings",
+        "title": "Student Groups - Columbia Undergraduate Admissions"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-12T23:39:26.873Z"
+  }
+}

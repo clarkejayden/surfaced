@@ -1,0 +1,57 @@
+{
+  "key": {
+    "v": 2,
+    "engine": "chatgpt",
+    "query": "things to do on campus at Columbia for first-years",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 1,
+    "model": "gpt-6.1-terra",
+    "stringChatGpt": false
+  },
+  "saved_at": "2026-12-12T23:42:10.566Z",
+  "value": {
+    "engine": "chatgpt",
+    "query": "things to do on campus at Columbia for first-years",
+    "run": 1,
+    "text": "Assuming you mean **Columbia University’s Morningside campus**, here are some good first-year activities—especially if you want to meet people without committing to a packed schedule.\n\n### Easy ways to meet people\n\n- **Go to orientation and Welcome Week events.** Look for mixers, resource fairs, and activities like speed friending or silent disco. They’re designed for showing up and meeting people. ([rhlo.cc-seas.columbia.edu](https://rhlo.cc-seas.columbia.edu/content/nsop?utm_source=openai))\n- **Try a few club meetings.** Columbia has everything from Games Club and Gosh Yarn It to dance groups, cultural organizations, and improv. Browse the **Activities Board at Columbia’s current groups list** or visit an activities fair. Some groups have auditions or applications, so check before joining. ([abc.studentgroups.columbia.edu](https://abc.studentgroups.columbia.edu/content/current-groups?utm_source=openai))\n- **Hang out in Lerner Hall.** Grab food, study with classmates, or see what’s happening at the student center. ([eventmanagement.columbia.edu](https://eventmanagement.columbia.edu/content/lerner-hall?utm_source=openai))\n- **Invite someone from your residence hall to dinner.** It’s a low-pressure way to get to know people—especially if a big social event sounds exhausting.\n\n### For a fun break\n\n- **See a student performance.** Look out for theater, improv, dance, poetry, and music shows. Columbia’s student groups include everything from Third Wheel Improv to the Columbia Musical Theater Society. ([abc.studentgroups.columbia.edu](https://abc.studentgroups.columbia.edu/content/current-groups?utm_source=openai))\n- **Try Dodge Fitness Center.** Swim, use the gym, or look into intramurals and recreational sports. Check costs and registration for particular classes. ([bulletin.columbia.edu](https://bulletin.columbia.edu/columbia-engineering/student-life-and-services/intercollegiate-athletics/?utm_source=openai))\n- **Spend an afternoon on the steps or lawns.** Bring a coffee, a book, or a friend and people-watch when the weather’s nice.\n- **Explore the libraries.** Visit Butler and try a few different study spots until you find one you actually enjoy.\n- **Look for campus-wide events.** University Life has organized events such as *Dinner with Strangers* and *Night at Butler*; check its student events listings for what’s scheduled. ([universitylife.columbia.edu](https://universitylife.columbia.edu/events-council?utm_source=openai))\n\n**A simple first-week plan:** invite someone to a meal, attend one club meeting, and pick one event you wouldn’t normally go to. You don’t need to join everything at once.\n\nAre you looking more for **making friends, free activities, or things to do this weekend**?",
+    "citations": [
+      {
+        "url": "https://rhlo.cc-seas.columbia.edu/content/nsop",
+        "title": "NSOP | Residence Hall Leadership Organization",
+        "snippet": "([rhlo.cc-seas.columbia.edu](https://rhlo.cc-seas.columbia.edu/content/nsop?utm_source=openai))"
+      },
+      {
+        "url": "https://abc.studentgroups.columbia.edu/content/current-groups",
+        "title": "Current Groups | ABC",
+        "snippet": "([abc.studentgroups.columbia.edu](https://abc.studentgroups.columbia.edu/content/current-groups?utm_source=openai))"
+      },
+      {
+        "url": "https://eventmanagement.columbia.edu/content/lerner-hall",
+        "title": "Lerner Hall | Event Management",
+        "snippet": "([eventmanagement.columbia.edu](https://eventmanagement.columbia.edu/content/lerner-hall?utm_source=openai))"
+      },
+      {
+        "url": "https://abc.studentgroups.columbia.edu/content/current-groups",
+        "title": "Current Groups | ABC",
+        "snippet": "([abc.studentgroups.columbia.edu](https://abc.studentgroups.columbia.edu/content/current-groups?utm_source=openai))"
+      },
+      {
+        "url": "https://bulletin.columbia.edu/columbia-engineering/student-life-and-services/intercollegiate-athletics/",
+        "title": "Intercollegiate Athletics < Columbia Engineering Academic Catalog | Columbia University",
+        "snippet": "([bulletin.columbia.edu](https://bulletin.columbia.edu/columbia-engineering/student-life-and-services/intercollegiate-athletics/?utm_source=openai))"
+      },
+      {
+        "url": "https://universitylife.columbia.edu/events-council",
+        "title": "University Life Events Council | University Life",
+        "snippet": "([universitylife.columbia.edu](https://universitylife.columbia.edu/events-council?utm_source=openai))"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-12T23:41:51.744Z"
+  }
+}

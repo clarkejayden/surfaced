@@ -1,0 +1,45 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "I want an app or website that shows student club events at Columbia. Is there one you'd recommend?",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 2
+  },
+  "saved_at": "2026-12-12T23:43:15.582Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "I want an app or website that shows student club events at Columbia. Is there one you'd recommend?",
+    "run": 2,
+    "text": "The best starting point for student club events at Columbia University in New York is LionHub , which tracks public events across campus student organizations.\n\n- LionHub: Lists public events from student groups and lets you sync calendar feeds to Outlook, Google Calendar, or Apple iCal on the LionHub Calendar Subscription Page.\n- Columbia University Life Events: Aggregates broader university and campus-wide happenings on the Columbia University Life Events Page.\n- School-Specific CampusGroups Portals: If you are looking at graduate or professional clubs, check school portals such as the Columbia Business School CampusGroups Portal and the Columbia SIPA CampusGroups Events List.\n\nTo point you to the best fit, let me know your:\n\n- Affiliation (undergraduate, specific graduate school, or non-student)\n- Club interests (cultural, career, arts, sports, etc.)\n- Platform preference (web browser vs. mobile calendar sync)\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://groups.gsb.columbia.edu/home_login",
+        "title": "Columbia Business School"
+      },
+      {
+        "url": "https://sipa.campusgroups.com/events",
+        "title": "Events List - Columbia University - CampusGroups"
+      },
+      {
+        "url": "https://universitylife.columbia.edu/events",
+        "title": "Events - Columbia University Life"
+      },
+      {
+        "url": "https://lionhub.columbia.edu/webapp/auth/login",
+        "title": "LionHub"
+      },
+      {
+        "url": "https://lionhub.columbia.edu/ics_helper?modal=true&embed=1&mode=set&width=850&height=550&TB_iframe=true&TB_context=Subscribe_To_Calendars",
+        "title": "Columbia University"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-12T23:43:11.855Z"
+  }
+}

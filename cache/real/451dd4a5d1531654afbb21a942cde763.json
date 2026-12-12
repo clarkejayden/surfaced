@@ -1,0 +1,41 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "I'm trying to keep track of club application deadlines at Columbia this week. Where can I check them?",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 0
+  },
+  "saved_at": "2026-12-12T23:40:02.348Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "I'm trying to keep track of club application deadlines at Columbia this week. Where can I check them?",
+    "run": 0,
+    "text": "Columbia doesn't keep one central calendar for individual club recruitment deadlines, so you'll need to check club pages, governing boards, and school-specific portals directly .\n\nKeep in mind that mid-December sits right around finals and end-of-semester wrapping up, so many clubs won't post spring recruitment or application deadlines until late January or early February.\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://students.business.columbia.edu/osa/sle/student-clubs/new-club-process",
+        "title": "New Club Application Process - CBS Students - Columbia University"
+      },
+      {
+        "url": "https://www.cc-seas.columbia.edu/studentlife/resources",
+        "title": "Student Clubs and Organizations"
+      },
+      {
+        "url": "https://lionhub.columbia.edu/home/groups/",
+        "title": "List Of Groups - LionHub - Columbia University"
+      },
+      {
+        "url": "https://www.cc-seas.columbia.edu/studentlife/groups/updates",
+        "title": "Columbia Student Group Updates"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-12T23:39:57.319Z"
+  }
+}

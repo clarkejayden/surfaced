@@ -1,0 +1,62 @@
+{
+  "key": {
+    "v": 2,
+    "engine": "chatgpt",
+    "query": "things to do on campus at Columbia this week",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 0,
+    "model": "gpt-6.1-terra",
+    "stringChatGpt": false
+  },
+  "saved_at": "2026-12-12T23:40:36.191Z",
+  "value": {
+    "engine": "chatgpt",
+    "query": "things to do on campus at Columbia this week",
+    "run": 0,
+    "text": "Here are some picks for **Saturday, December 12 through Friday, December 18**, including both Columbia’s Morningside and Manhattanville campuses:\n\n### This weekend\n\n- **Jazz and World Music Festival** — **Saturday, Dec. 12**, starting at **3 p.m.**, Wang Pavilion in Lerner Hall. Hear the pop/contemporary ensemble followed by jazz ensembles. Free and open to the public; non-CUID holders must register. ([alumni.columbia.edu](https://www.alumni.columbia.edu/events/fall-jazz-and-world-music-festival-free-concerts?utm_source=openai))\n- **Columbia Gospel Choir concert** — **Saturday, Dec. 12, 5–8:30 p.m.**, Earl Hall Auditorium. ([columbia.wat2do.io](https://columbia.wat2do.io/events))\n- **Holiday Choral Concert** — **Saturday, Dec. 12, 6 p.m.**, St. Paul’s Chapel, with the Barnard-Columbia Chorus and Chamber Singers. ([columbia.wat2do.io](https://columbia.wat2do.io/events))\n- **See *John Proctor is the Villain*** — Columbia MFA actors perform the play at the **Lenfest Center in Manhattanville**. Remaining showtimes are **Saturday at 2 and 8 p.m.** and **Sunday at 2 p.m.** Check ticket availability; the production includes sensitive subject matter. ([lenfest.arts.columbia.edu](https://www.lenfest.arts.columbia.edu/fall-2026-events/acting-thesis-john-proctor-is-the-villain))\n\n### Next week\n\n- **Poetry reading with Rae Armantrout** — **Monday, Dec. 14, 7–8:30 p.m.**, Lenfest Center. She’ll read from her book *Safe Rooms*. ([lenfest.arts.columbia.edu](https://www.lenfest.arts.columbia.edu/fall-2026-events/the-wolf-reading-series-with-rae-armantrout))\n- **Holiday Market** — **Thursday and Friday, Dec. 17–18, 1–6 p.m.**, the Forum at 601 W. 125th St. Browse gifts and treats from local vendors. ([visit.columbia.edu](https://visit.columbia.edu/events/holiday-market-lee-c-bollinger-forum?utm_source=openai))\n- **Drop into an art exhibition** — Adama Delphine Fawundu’s *We be the luminous blues…* is on view in the Lenfest Center lobby **daily, 10 a.m.–6 p.m.** It’s open to the public. ([lenfest.arts.columbia.edu](https://www.lenfest.arts.columbia.edu/fall-2026-events/we-be-the-luminous-blues))\n\n**Access tip:** If you don’t have a Columbia ID, check the event listing for registration or campus-entry requirements before heading over.",
+    "citations": [
+      {
+        "url": "https://www.alumni.columbia.edu/events/fall-jazz-and-world-music-festival-free-concerts",
+        "title": "Fall Jazz and World Music Festival (Free Concerts) | Columbia Alumni Association",
+        "snippet": "([alumni.columbia.edu](https://www.alumni.columbia.edu/events/fall-jazz-and-world-music-festival-free-concerts?utm_source=openai))"
+      },
+      {
+        "url": "https://columbia.wat2do.io/events",
+        "title": "Columbia University Networking and Social Opportunities",
+        "snippet": "([columbia.wat2do.io](https://columbia.wat2do.io/events))"
+      },
+      {
+        "url": "https://columbia.wat2do.io/events",
+        "title": "Columbia University Networking and Social Opportunities",
+        "snippet": "([columbia.wat2do.io](https://columbia.wat2do.io/events))"
+      },
+      {
+        "url": "https://www.lenfest.arts.columbia.edu/fall-2026-events/acting-thesis-john-proctor-is-the-villain",
+        "title": "Acting Thesis: 'John Proctor is the Villain' — Lenfest Center for the Arts",
+        "snippet": "([lenfest.arts.columbia.edu](https://www.lenfest.arts.columbia.edu/fall-2026-events/acting-thesis-john-proctor-is-the-villain))"
+      },
+      {
+        "url": "https://www.lenfest.arts.columbia.edu/fall-2026-events/the-wolf-reading-series-with-rae-armantrout",
+        "title": "The Wolf Reading Series with Rae Armantrout — Lenfest Center for the Arts",
+        "snippet": "([lenfest.arts.columbia.edu](https://www.lenfest.arts.columbia.edu/fall-2026-events/the-wolf-reading-series-with-rae-armantrout))"
+      },
+      {
+        "url": "https://visit.columbia.edu/events/holiday-market-lee-c-bollinger-forum",
+        "title": "Holiday Market at The Lee C. Bollinger Forum | Visitors Center",
+        "snippet": "([visit.columbia.edu](https://visit.columbia.edu/events/holiday-market-lee-c-bollinger-forum?utm_source=openai))"
+      },
+      {
+        "url": "https://www.lenfest.arts.columbia.edu/fall-2026-events/we-be-the-luminous-blues",
+        "title": "'We be the luminous blues…' — Lenfest Center for the Arts",
+        "snippet": "([lenfest.arts.columbia.edu](https://www.lenfest.arts.columbia.edu/fall-2026-events/we-be-the-luminous-blues))"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-12T23:40:20.391Z"
+  }
+}

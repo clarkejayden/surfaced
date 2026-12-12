@@ -1,0 +1,33 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "student club events at Columbia for first-years",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 0
+  },
+  "saved_at": "2026-12-12T23:39:21.738Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "student club events at Columbia for first-years",
+    "run": 0,
+    "text": "Columbia University has over 500 student clubs and organizations, with first-year-friendly events clustered around orientation/Welcome Week and ongoing campus life . Because it is mid-December, campus activity is wrapping up around finals and winter break, while major club fairs and mixers typically peak at the start of the fall semester.\n\nHere are key ways first-years find and join club events at Columbia:\n\n- Welcome Week & Resource Fairs: Held at the start of the fall semester—such as the University Life Resource Fair on Butler Lawn, Speed Friending mixers, and the Religious Life Activities Fair—these events help new students meet groups and find community early. Check Columbia University Life for announcements and schedules.\n- Academic, Career & Identity Groups: First-years often join open meetings and info sessions through groups like the Society of Women Engineers, investment clubs, philosophy journals, and the Native American Council. Browse options on Columbia Undergraduate Admissions Clubs & Organizations.\n- Service, Arts & Recreation: Low-barrier ways to get involved include intramural athletics, culinary societies, arts and performance groups, and service initiatives like the Columbia Community Impact food pantry.\n- Religious & Interfaith Gatherings: Programs such as Religious Life info sessions at Earl Hall and weekly Sacred Music concerts at St. Paul's Chapel offer casual opportunities to meet students and explore campus faith groups.\n\nIf you share what types of clubs you're into (arts, service, career/pre-professional, sports, cultural/faith) and whether you're looking for upcoming winter/spring options or fall semester prep, I can point you toward more specific programs and calendars.\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://undergrad.admissions.columbia.edu/life/here/clubs",
+        "title": "Clubs & Organizations | Columbia Undergraduate Admissions"
+      },
+      {
+        "url": "https://universitylife.columbia.edu/news/university-life-weekly-get-ready-welcome-week",
+        "title": "University Life Weekly: Get ready for Welcome Week"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-12T23:39:16.337Z"
+  }
+}

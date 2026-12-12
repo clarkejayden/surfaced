@@ -1,0 +1,42 @@
+{
+  "key": {
+    "v": 2,
+    "engine": "chatgpt",
+    "query": "clubs to join at Columbia for first-years",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 0,
+    "model": "gpt-6.1-terra",
+    "stringChatGpt": false
+  },
+  "saved_at": "2026-12-12T23:39:48.594Z",
+  "value": {
+    "engine": "chatgpt",
+    "query": "clubs to join at Columbia for first-years",
+    "run": 0,
+    "text": "Assuming you mean **Columbia University in New York**, I’d start by trying a mix of clubs: one for fun, one connected to an interest or career goal, and one where you might find community.\n\n### Clubs worth checking out\n\n- **Games Club, Chess Club, or Columbia University Culinary Society** — good places to meet people around a shared hobby.\n- **Columbia Space Initiative, Application Development Initiative, or Engineers Without Borders** — options for engineering and tech interests.\n- **Columbia Organization of Rising Entrepreneurs (CORE)** — for entrepreneurship.\n- **Columbia Science Review or The Columbia Review** — for science writing or literary interests.\n- **Philolexian Society or Quiz Bowl** — for debate, literature, or trivia.\n- **Black Students Organization, Asian American Alliance, Liga Filipina, or another cultural group** — ways to connect around identity and culture.\n- **Orchesis, CU Players, or Columbia SLAM! Poetry** — for dance, theater, or performance. ([abc.studentgroups.columbia.edu](https://abc.studentgroups.columbia.edu/content/current-groups?utm_source=openai))\n- **Camp Kesem, EcoReps, or Columbia University Red Cross** — options if you’re interested in service or advocacy. ([sgb.studentgroups.columbia.edu](https://sgb.studentgroups.columbia.edu/groups?utm_source=openai))\n\n### How to get started\n\nBrowse the **Activities Board at Columbia’s current groups list** and **LionHub**, then attend an introductory meeting or contact a club that interests you. Activities Day at the start of the fall semester is also a chance to meet student leaders. ([abc.studentgroups.columbia.edu](https://abc.studentgroups.columbia.edu/content/current-groups?utm_source=openai))\n\nAsk about the commitment and joining process: some teams or roles may involve applications, auditions, or tryouts. You don’t need to commit to everything at once.\n\nWhat are you interested in—making friends, arts, volunteering, sports, or something career-related? I can narrow this down.",
+    "citations": [
+      {
+        "url": "https://abc.studentgroups.columbia.edu/content/current-groups",
+        "title": "Current Groups | ABC",
+        "snippet": "([abc.studentgroups.columbia.edu](https://abc.studentgroups.columbia.edu/content/current-groups?utm_source=openai))"
+      },
+      {
+        "url": "https://sgb.studentgroups.columbia.edu/groups",
+        "title": "Groups | Student Governing Board",
+        "snippet": "([sgb.studentgroups.columbia.edu](https://sgb.studentgroups.columbia.edu/groups?utm_source=openai))"
+      },
+      {
+        "url": "https://abc.studentgroups.columbia.edu/content/current-groups",
+        "title": "Current Groups | ABC",
+        "snippet": "([abc.studentgroups.columbia.edu](https://abc.studentgroups.columbia.edu/content/current-groups?utm_source=openai))"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-12T23:39:35.033Z"
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "key": {
+    "v": 2,
+    "engine": "chatgpt",
+    "query": "I'm trying to keep track of club application deadlines at Columbia in consulting or finance. Where can I check them?",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 1,
+    "model": "gpt-6.1-terra",
+    "stringChatGpt": false
+  },
+  "saved_at": "2026-12-12T23:41:42.601Z",
+  "value": {
+    "engine": "chatgpt",
+    "query": "I'm trying to keep track of club application deadlines at Columbia in consulting or finance. Where can I check them?",
+    "run": 1,
+    "text": "The best approach is to use **LionLink to find clubs**, then check each club’s own recruitment page for its deadline.\n\n- **LionLink:** Search for “consulting,” “finance,” or “investment” to find student organizations and their upcoming events. It’s a useful directory, though you should confirm deadlines with each club. ([gs.columbia.edu](https://www.gs.columbia.edu/content/student-organizations?utm_source=openai))\n- **Consulting:** Columbia CYC’s page has an analyst application, interest form, and recruiting-event information. ([linktr.ee](https://linktr.ee/cyccolumbia?utm_source=openai))\n- **Finance:** Check the recruitment pages for the Columbia Financial Investment Group and Columbia Undergraduate Wealth Management Club. Both list their fall 2026 applications as closed; both had a September 19 deadline, so those dates are useful as a reference—not upcoming deadlines. ([cfig-columbia.com](https://www.cfig-columbia.com/recruitment?utm_source=openai))\n- **Columbia Business School:** If you’re an MBA or other CBS student, use the CBS student-club directory and CampusGroups instead. ([students.business.columbia.edu](https://students.business.columbia.edu/office-of-student-affairs/student-life-and-engagement/student-clubs?utm_source=openai))\n\nFor tracking, make a small spreadsheet with each club’s recruitment-page link, eligibility, deadline, and info-session date. Sign up for its newsletter or interest form too; CFIG, for example, recommends its newsletter and social channels for application updates. ([cfig-columbia.com](https://www.cfig-columbia.com/recruitment?utm_source=openai))\n\nAre you an undergraduate, a CBS student, or in another Columbia graduate program? That would help narrow the list.",
+    "citations": [
+      {
+        "url": "https://www.gs.columbia.edu/content/student-organizations",
+        "title": "Student Organizations | School of General Studies",
+        "snippet": "([gs.columbia.edu](https://www.gs.columbia.edu/content/student-organizations?utm_source=openai))"
+      },
+      {
+        "url": "https://linktr.ee/cyccolumbia",
+        "title": "Columbia CYC | Linktree",
+        "snippet": "([linktr.ee](https://linktr.ee/cyccolumbia?utm_source=openai))"
+      },
+      {
+        "url": "https://www.cfig-columbia.com/recruitment",
+        "title": "Recruitment — Columbia Financial Investment Group",
+        "snippet": "([cfig-columbia.com](https://www.cfig-columbia.com/recruitment?utm_source=openai))"
+      },
+      {
+        "url": "https://students.business.columbia.edu/office-of-student-affairs/student-life-and-engagement/student-clubs",
+        "title": "Student Clubs | Students",
+        "snippet": "([students.business.columbia.edu](https://students.business.columbia.edu/office-of-student-affairs/student-life-and-engagement/student-clubs?utm_source=openai))"
+      },
+      {
+        "url": "https://www.cfig-columbia.com/recruitment",
+        "title": "Recruitment — Columbia Financial Investment Group",
+        "snippet": "([cfig-columbia.com](https://www.cfig-columbia.com/recruitment?utm_source=openai))"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-12T23:41:27.730Z"
+  }
+}

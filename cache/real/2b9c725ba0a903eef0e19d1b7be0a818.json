@@ -1,0 +1,42 @@
+{
+  "key": {
+    "v": 2,
+    "engine": "chatgpt",
+    "query": "I'm looking for things to do on campus at Columbia as a first-year. How do I find out what's going on?",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 0,
+    "model": "gpt-6.1-terra",
+    "stringChatGpt": false
+  },
+  "saved_at": "2026-12-12T23:40:44.879Z",
+  "value": {
+    "engine": "chatgpt",
+    "query": "I'm looking for things to do on campus at Columbia as a first-year. How do I find out what's going on?",
+    "run": 0,
+    "text": "A good place to start is **LionLink** for student groups and **University Life** for campus-wide events. You don’t have to join a club right away—going to an open event is a low-pressure way to meet people.\n\n- **Browse student groups:** Columbia’s LionLink lists organizations and upcoming student-group events. Look for a few interests, then check for meetings or events that welcome new people. ([gs.columbia.edu](https://www.gs.columbia.edu/content/student-organizations?utm_source=openai))\n- **Check University Life’s upcoming events:** Its site lists activities across the university, including opportunities to meet students beyond your class or school. ([universitylife.columbia.edu](https://universitylife.columbia.edu/?utm_source=openai))\n- **Watch your Columbia email:** Look out for student-life newsletters and announcements from your school and residence hall. If you live on campus, your RA is also a good person to ask about upcoming events.\n- **Go to activities fairs:** Activities Day at the start of the fall semester is a chance to meet club members in person. Welcome Week also offers small gatherings and interest-based meetups. ([gs.columbia.edu](https://www.gs.columbia.edu/content/student-organizations?utm_source=openai))\n\nA simple first step: pick one event that sounds fun this week, then ask someone there what else they recommend. What kinds of things are you into—arts, sports, volunteering, games, or something else?",
+    "citations": [
+      {
+        "url": "https://www.gs.columbia.edu/content/student-organizations",
+        "title": "Student Organizations | School of General Studies",
+        "snippet": "([gs.columbia.edu](https://www.gs.columbia.edu/content/student-organizations?utm_source=openai))"
+      },
+      {
+        "url": "https://universitylife.columbia.edu/",
+        "title": "University Life",
+        "snippet": "([universitylife.columbia.edu](https://universitylife.columbia.edu/?utm_source=openai))"
+      },
+      {
+        "url": "https://www.gs.columbia.edu/content/student-organizations",
+        "title": "Student Organizations | School of General Studies",
+        "snippet": "([gs.columbia.edu](https://www.gs.columbia.edu/content/student-organizations?utm_source=openai))"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-12T23:40:29.576Z"
+  }
+}

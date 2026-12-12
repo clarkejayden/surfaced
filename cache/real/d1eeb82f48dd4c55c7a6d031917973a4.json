@@ -1,0 +1,37 @@
+{
+  "key": {
+    "v": 2,
+    "engine": "chatgpt",
+    "query": "I want an app or website that shows student club events at Columbia in consulting or finance. Is there one you'd recommend?",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 0,
+    "model": "gpt-6.1-terra",
+    "stringChatGpt": false
+  },
+  "saved_at": "2026-12-12T23:40:27.099Z",
+  "value": {
+    "engine": "chatgpt",
+    "query": "I want an app or website that shows student club events at Columbia in consulting or finance. Is there one you'd recommend?",
+    "run": 0,
+    "text": "Yes—I’d start with **Wat2Do’s Columbia club directory**. It lets you search clubs and filter by **Business**; it lists both the Columbia Financial Investment Group and the Undergraduate Wealth Management Club, with event listings. Try searching “consulting” as well. ([columbia.wat2do.io](https://columbia.wat2do.io/clubs))\n\nIf you’re at **Columbia Business School**, its official **CampusGroups** platform is another good option for club events and registration. Some event details may require signing in. ([groups.gsb.columbia.edu](https://groups.gsb.columbia.edu/home_login?utm_source=openai))\n\nAre you looking for undergraduate events or Business School events?",
+    "citations": [
+      {
+        "url": "https://columbia.wat2do.io/clubs",
+        "title": "columbia.wat2do.io",
+        "snippet": "([columbia.wat2do.io](https://columbia.wat2do.io/clubs))"
+      },
+      {
+        "url": "https://groups.gsb.columbia.edu/home_login",
+        "title": "Columbia Business School",
+        "snippet": "([groups.gsb.columbia.edu](https://groups.gsb.columbia.edu/home_login?utm_source=openai))"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-12T23:40:15.953Z"
+  }
+}

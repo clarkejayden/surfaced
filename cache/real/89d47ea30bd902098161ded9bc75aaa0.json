@@ -1,0 +1,47 @@
+{
+  "key": {
+    "v": 2,
+    "engine": "chatgpt",
+    "query": "I'm a student looking for club events to go to at Columbia in consulting or finance. Where can I find them?",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 0,
+    "model": "gpt-6.1-terra",
+    "stringChatGpt": false
+  },
+  "saved_at": "2026-12-12T23:39:40.205Z",
+  "value": {
+    "engine": "chatgpt",
+    "query": "I'm a student looking for club events to go to at Columbia in consulting or finance. Where can I find them?",
+    "run": 0,
+    "text": "Assuming you mean **Columbia University in New York**, I’d start with these:\n\n- **LionHub’s student group directory:** Search for “consulting,” “finance” or “investment” to find clubs and their pages. Good starting points include Columbia Financial Investment Group and Global Research and Consulting Group. ([lionhub.columbia.edu](https://lionhub.columbia.edu/club_signup?view=all&utm_source=openai))\n- **Columbia Financial Investment Group (CFIG):** Its FAQ describes a weekly speaker series featuring people in finance and consulting. It says nonmembers can attend speaker events, and many other events are open to undergraduate and graduate students. ([cfig-columbia.com](https://www.cfig-columbia.com/faq?utm_source=openai))\n- **Columbia Graduate Consulting Club:** Check its website’s news section or follow its newsletter, LinkedIn or Instagram for panels, workshops and case prep. It’s geared toward graduate students, though most non-member-exclusive events are open to nonmembers. ([consulting.studentgroups.columbia.edu](https://consulting.studentgroups.columbia.edu/content/faqs?utm_source=openai))\n- **Columbia Business School’s club directory:** If you’re a CBS student, browse its professional clubs, including the Management Consulting Association and finance-related groups. ([students.business.columbia.edu](https://students.business.columbia.edu/office-of-student-affairs/student-life-and-engagement/student-clubs?utm_source=openai))\n\nClick the citations to open the relevant pages. Event access and registration can vary, so check each listing before going.\n\nAre you an **undergraduate, graduate or CBS student**? I can narrow this down to the most relevant clubs.",
+    "citations": [
+      {
+        "url": "https://lionhub.columbia.edu/club_signup?view=all",
+        "title": "Columbia",
+        "snippet": "([lionhub.columbia.edu](https://lionhub.columbia.edu/club_signup?view=all&utm_source=openai))"
+      },
+      {
+        "url": "https://www.cfig-columbia.com/faq",
+        "title": "FAQ — Columbia Financial Investment Group",
+        "snippet": "([cfig-columbia.com](https://www.cfig-columbia.com/faq?utm_source=openai))"
+      },
+      {
+        "url": "https://consulting.studentgroups.columbia.edu/content/faqs",
+        "title": "FAQs | Columbia Graduate Consulting Club",
+        "snippet": "([consulting.studentgroups.columbia.edu](https://consulting.studentgroups.columbia.edu/content/faqs?utm_source=openai))"
+      },
+      {
+        "url": "https://students.business.columbia.edu/office-of-student-affairs/student-life-and-engagement/student-clubs",
+        "title": "Student Clubs | Students",
+        "snippet": "([students.business.columbia.edu](https://students.business.columbia.edu/office-of-student-affairs/student-life-and-engagement/student-clubs?utm_source=openai))"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-12T23:39:26.516Z"
+  }
+}

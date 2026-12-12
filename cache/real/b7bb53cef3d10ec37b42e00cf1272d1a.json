@@ -1,0 +1,33 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "I'm a student looking for club events to go to at Columbia. Where can I find them?",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 0
+  },
+  "saved_at": "2026-12-12T23:39:23.140Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "I'm a student looking for club events to go to at Columbia. Where can I find them?",
+    "run": 0,
+    "text": "You can browse cultural, academic, and athletic clubs through the Columbia University Student Groups Directory , and check campus event logistics and booking info via Columbia University Event Management.\n\n### Best Ways to Find Club Events\n\n- Columbia Student Groups Directory: Browse organizations across cultural, academic, and athletic categories to find club pages, contact details, and upcoming activity links.\n- Lerner Hall & Campus Bulletin Boards: Look around Lerner Hall (the hub of student life on campus) for flyers, tabling, and announcements from student groups—including the Student Events office in Lerner Hall, Room 704.\n- Club Social Media & Mailing Lists: Most student clubs post meeting times, workshops, and social events directly on Instagram or their own group sites/newsletters rather than a single centralized public feed.\n\nIf you share what types of clubs you're into (like arts, sports, tech, cultural, or pre-professional) and whether you're looking for this week or next semester, I can help narrow down specific groups and events to look for.\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://eventmanagement.columbia.edu/content/our-event-management-system-ems",
+        "title": "Our Event Management System (EMS) - Columbia University"
+      },
+      {
+        "url": "https://studentgroups.columbia.edu/",
+        "title": "Student Groups - Columbia University"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-12T23:39:16.355Z"
+  }
+}

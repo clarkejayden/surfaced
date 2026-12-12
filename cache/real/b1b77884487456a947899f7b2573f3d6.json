@@ -1,0 +1,37 @@
+{
+  "key": {
+    "v": 2,
+    "engine": "chatgpt",
+    "query": "student club events at Columbia all in one place",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 1,
+    "model": "gpt-6.1-terra",
+    "stringChatGpt": false
+  },
+  "saved_at": "2026-12-12T23:40:56.884Z",
+  "value": {
+    "engine": "chatgpt",
+    "query": "student club events at Columbia all in one place",
+    "run": 1,
+    "text": "For Columbia University, try **LionHub**: it’s Columbia’s central student-organization hub, with an events calendar and club directory. Open it and select **All Events**. ([lionhub.columbia.edu](https://lionhub.columbia.edu/home_login))\n\nAnother option is **Wat2Do’s Columbia events page**, which lists club events alongside workshops, free food and other campus activities. ([columbia.wat2do.io](https://columbia.wat2do.io/events))\n\nNeither is guaranteed to include every event, so check individual clubs’ channels too.",
+    "citations": [
+      {
+        "url": "https://lionhub.columbia.edu/home_login",
+        "title": "Login",
+        "snippet": "([lionhub.columbia.edu](https://lionhub.columbia.edu/home_login))"
+      },
+      {
+        "url": "https://columbia.wat2do.io/events",
+        "title": "Columbia University Networking and Social Opportunities",
+        "snippet": "([columbia.wat2do.io](https://columbia.wat2do.io/events))"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-12T23:40:45.220Z"
+  }
+}

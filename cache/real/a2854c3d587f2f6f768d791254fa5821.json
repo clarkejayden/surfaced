@@ -1,0 +1,47 @@
+{
+  "key": {
+    "v": 2,
+    "engine": "chatgpt",
+    "query": "I'm a student looking for club events to go to at Columbia this week. Where can I find them?",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 0,
+    "model": "gpt-6.1-terra",
+    "stringChatGpt": false
+  },
+  "saved_at": "2026-12-12T23:39:37.005Z",
+  "value": {
+    "engine": "chatgpt",
+    "query": "I'm a student looking for club events to go to at Columbia this week. Where can I find them?",
+    "run": 0,
+    "text": "Assuming you mean Columbia University in New York, these are good places to look:\n\n- **LionHub** is Columbia’s central hub for student organizations. Look there for clubs and their events; some listings may require a student login. ([esc.studentgroups.columbia.edu](https://esc.studentgroups.columbia.edu/content/student-life-0))\n- **Wat2Do’s Columbia events page** lists club events and lets you filter by date, interest, free food and more. ([columbia.wat2do.io](https://columbia.wat2do.io/events))\n- **University Life’s events calendar** is useful for broader campus events, not just club activities. ([universitylife.columbia.edu](https://universitylife.columbia.edu/events?utm_source=openai))\n\nFor a starting point, Wat2Do lists these for **Saturday, December 12**:\n\n- Columbia Gospel Choir final concert, **5–8:30 p.m.**, Earl Hall Auditorium\n- Student Disability Network’s *Frida* screening, **6:30 p.m.**, Roone Arledge Cinema\n- Postcrypt Coffeehouse bluegrass ensemble, **7:30–11:30 p.m.**, St. Paul’s Chapel ([columbia.wat2do.io](https://columbia.wat2do.io/events))\n\nCheck the listing before heading out for any registration requirements or changes.",
+    "citations": [
+      {
+        "url": "https://esc.studentgroups.columbia.edu/content/student-life-0",
+        "title": "Student Life | Engineering Student Council",
+        "snippet": "([esc.studentgroups.columbia.edu](https://esc.studentgroups.columbia.edu/content/student-life-0))"
+      },
+      {
+        "url": "https://columbia.wat2do.io/events",
+        "title": "Columbia University Networking and Social Opportunities",
+        "snippet": "([columbia.wat2do.io](https://columbia.wat2do.io/events))"
+      },
+      {
+        "url": "https://universitylife.columbia.edu/events",
+        "title": "Events | University Life",
+        "snippet": "([universitylife.columbia.edu](https://universitylife.columbia.edu/events?utm_source=openai))"
+      },
+      {
+        "url": "https://columbia.wat2do.io/events",
+        "title": "Columbia University Networking and Social Opportunities",
+        "snippet": "Paul’s Chapel ([columbia.wat2do.io](https://columbia.wat2do.io/events))"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-12T23:39:22.258Z"
+  }
+}

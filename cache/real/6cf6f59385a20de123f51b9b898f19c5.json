@@ -1,0 +1,52 @@
+{
+  "key": {
+    "v": 2,
+    "engine": "chatgpt",
+    "query": "club application deadlines at Columbia in consulting or finance",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 0,
+    "model": "gpt-6.1-terra",
+    "stringChatGpt": false
+  },
+  "saved_at": "2026-12-12T23:40:08.630Z",
+  "value": {
+    "engine": "chatgpt",
+    "query": "club application deadlines at Columbia in consulting or finance",
+    "run": 0,
+    "text": "Assuming you mean **Columbia University in New York**, here are the latest deadlines I could verify as of **December 12, 2026**. The dated undergraduate application rounds below have passed.\n\n| Club | Area | Latest published deadline |\n|---|---|---|\n| Columbia Global Research & Consulting Group | Undergraduate social-impact consulting | **September 18, 2026, 11:59 p.m. ET** for fall recruitment. The page also says applications are open, but doesn’t list a newer deadline; email **grc@columbia.edu** to check. ([columbiagrc.com](https://columbiagrc.com/recruitment)) |\n| Columbia Undergraduate Wealth Management Club | Undergraduate finance | **September 19, 2026, 11:59 p.m.** for fall analyst recruitment. The club says it recruits each semester; I couldn’t find a spring 2027 deadline. ([columbiawm.org](https://columbiawm.org/recruitment?utm_source=openai)) |\n| Columbia Financial Investment Group | Undergraduate finance | **September 19, 2026, 11:59 p.m.** for its operating committee. Those applications open each fall, but its events are open to the broader Columbia community. ([cfig-columbia.com](https://www.cfig-columbia.com/recruitment?utm_source=openai)) |\n| Columbia Graduate Consulting Club | Graduate consulting | **No membership deadline:** you can join throughout the year. Individual consulting projects may have separate application timelines. ([consulting.studentgroups.columbia.edu](https://consulting.studentgroups.columbia.edu/content/faqs?utm_source=openai)) |\n| Pangea Advisors | Columbia Business School consulting projects | Its usual spring project application window closes in **late January**; an exact spring 2027 date isn’t listed. ([columbiasocialenterprise.org](https://columbiasocialenterprise.org/pangeaadvisors/students/?utm_source=openai)) |\n\nAre you an **undergraduate or graduate student**, and are you looking specifically for **spring 2027**? I can narrow the list accordingly.",
+    "citations": [
+      {
+        "url": "https://columbiagrc.com/recruitment",
+        "title": "Recruitment — Columbia Global Research & Consulting Group",
+        "snippet": "([columbiagrc.com](https://columbiagrc.com/recruitment)) |"
+      },
+      {
+        "url": "https://columbiawm.org/recruitment",
+        "title": "Columbia Undergraduate Wealth Management Club",
+        "snippet": "([columbiawm.org](https://columbiawm.org/recruitment?utm_source=openai)) |"
+      },
+      {
+        "url": "https://www.cfig-columbia.com/recruitment",
+        "title": "Recruitment — Columbia Financial Investment Group",
+        "snippet": "([cfig-columbia.com](https://www.cfig-columbia.com/recruitment?utm_source=openai)) |"
+      },
+      {
+        "url": "https://consulting.studentgroups.columbia.edu/content/faqs",
+        "title": "FAQs | Columbia Graduate Consulting Club",
+        "snippet": "([consulting.studentgroups.columbia.edu](https://consulting.studentgroups.columbia.edu/content/faqs?utm_source=openai)) |"
+      },
+      {
+        "url": "https://columbiasocialenterprise.org/pangeaadvisors/students/",
+        "title": "Applying to Projects – Pangea Advisors",
+        "snippet": "([columbiasocialenterprise.org](https://columbiasocialenterprise.org/pangeaadvisors/students/?utm_source=openai)) |"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-12T23:39:53.465Z"
+  }
+}

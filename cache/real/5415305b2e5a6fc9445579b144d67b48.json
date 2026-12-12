@@ -1,0 +1,33 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "student club events at Columbia for first-years",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 1
+  },
+  "saved_at": "2026-12-12T23:40:45.338Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "student club events at Columbia for first-years",
+    "run": 1,
+    "text": "First-year student club and community events at Columbia run throughout the year—starting with the First-Year Students Orientation Program (NSOP) and University Life Welcome Week in late August and September —and continue via club mixers, workshops, and interest groups across campus. Because it is mid-December, most fall semester events and finals are winding down, so major club recruitment and kickoff events will pick back up for the spring semester.\n\n### Ways First-Years Connect Through Clubs & Events\n\n- Orientation & Immersion Tracks: Incoming first-years take part in NSOP tracks like Explore NYC, Columbia Outdoor Orientation Program (COÖP), Arts and Media, and Community Action, Responsibility and Engagement (CARE).\n- Campus & Club Fairs: Fairs such as the University Life Resource Fair and Religious Life Activities Fair help new students browse student organizations, faith groups, and campus resources.\n- Interest Mixers & Socials: Events like Find a Friend meetups (such as fiber arts or film trivia), cultural socials, and volunteer outings (like Columbia Serves park cleanups) offer low-pressure ways to meet people.\n\n### Where to Find Upcoming Club Events\n\n- University Life Calendar & Newsletters: Check Columbia University Life for campus-wide community socials, resource fairs, and student engagement events.\n- First-Year Orientation & Class Councils: Look at Columbia College and Columbia Engineering First-Year Resources for class-specific programming and traditions.\n\nIf you tell me what types of clubs you're into (arts, outdoors, service, cultural, academic, etc.) and whether you're looking ahead to spring semester, I can help point you toward relevant groups and event ideas.\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://www.cc-seas.columbia.edu/orientation/firstyear",
+        "title": "First-Year Students | Columbia College and Columbia Engineering"
+      },
+      {
+        "url": "https://universitylife.columbia.edu/news/university-life-weekly-get-ready-welcome-week",
+        "title": "University Life Weekly: Get ready for Welcome Week"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-12T23:40:40.952Z"
+  }
+}

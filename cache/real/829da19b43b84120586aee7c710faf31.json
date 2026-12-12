@@ -1,0 +1,37 @@
+{
+  "key": {
+    "v": 2,
+    "engine": "chatgpt",
+    "query": "I'm looking for things to do on campus at Columbia, ideally all in one place. How do I find out what's going on?",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 0,
+    "model": "gpt-6.1-terra",
+    "stringChatGpt": false
+  },
+  "saved_at": "2026-12-12T23:40:47.683Z",
+  "value": {
+    "engine": "chatgpt",
+    "query": "I'm looking for things to do on campus at Columbia, ideally all in one place. How do I find out what's going on?",
+    "run": 0,
+    "text": "Assuming you mean Columbia University in New York, start with the **University Events Calendar**—it’s Columbia’s main listing for events across the university. Look for talks, concerts, performances and other activities, and check each listing for location, registration and eligibility. ([cuit.columbia.edu](https://www.cuit.columbia.edu/event-calendar-service?utm_source=openai))\n\nFor more student-run activities, check **LionHub’s Events page**. You can search events by keyword or date and explore student organizations. ([lionhub.columbia.edu](https://lionhub.columbia.edu/events))\n\nThe university calendar is the best single starting point, though it may not capture every student-group event.",
+    "citations": [
+      {
+        "url": "https://www.cuit.columbia.edu/event-calendar-service",
+        "title": "Event Calendar Service | Columbia University Information Technology",
+        "snippet": "([cuit.columbia.edu](https://www.cuit.columbia.edu/event-calendar-service?utm_source=openai))"
+      },
+      {
+        "url": "https://lionhub.columbia.edu/events",
+        "title": "Events List",
+        "snippet": "([lionhub.columbia.edu](https://lionhub.columbia.edu/events))"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-12T23:40:35.463Z"
+  }
+}

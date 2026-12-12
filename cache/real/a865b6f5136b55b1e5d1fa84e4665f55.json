@@ -1,0 +1,41 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "clubs to join at Columbia",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 1
+  },
+  "saved_at": "2026-12-12T23:41:01.258Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "clubs to join at Columbia",
+    "run": 1,
+    "text": "#### Quick results from the web:\n\nColumbia University·https://undergrad.admissions.columbia.edu\n\nThe Columbia community draws inspiration from a city and a neighborhood in constant motion—and a campus alive with opportunity. You'll tap into the energy and ideas inspired by more than 500 student c\n\nColumbia University·https://undergrad.admissions.columbia.edu\n\nStudent Government and Advisory Boards. Activities Board at Columbia (ABC) · Columbia College Student Council (CCSC) · Engineering Student Council (ESC) · Student Government and Advisory Boards. Activ\n\nColumbia University in New York City has over 500 student organizations spanning academics, media, sports, culture, and special interests. You can browse the full directory through Columbia Undergraduate Admissions Clubs & Organizations and Columbia Activities Board Current Groups .\n\n#### Academic & Pre-Professional\n\n- Columbia Debate Society (CDS) & Mock Trial (CUMT): Competitive speaking, argument, and courtroom simulation groups.\n- Columbia Pre-Law Society (CPLS) & Marketing Club (CMC): Career exploration, networking, and skill-building in law and business.\n- Chandler Society for Undergraduate Chemistry & Society of Physics Students (SPS): Subject-focused communities for STEM majors and enthusiasts.\n- Columbia University Systems Biology Initiative (SBI) & Neuroscience Society (CNS): Research- and interest-driven groups in the life sciences.\n\n#### Publications & Media\n\n- The Blue and White & The Columbia Review (TCR): Campus magazines and literary publications featuring essays, reporting, and creative writing.\n- Columbia Science Review & Undergraduate Law Review (CULR): Student-run journals covering science and legal topics.\n- Columbia University Double Exposure: Photography and visual storytelling community.\n\n#### Cultural & Identity Groups\n\n- Native American Council: Community, advocacy, and cultural programming for Native and Indigenous students.\n- Regional & Cultural Associations: Groups such as Club Bangla, Liga Filipina, Pakistani Student Association (PSA), Singapore Students Association (SSA), Thai Club, and Vietnamese Students Association (VSA).\n- Society of Women Engineers: Support, mentorship, and professional events for women in engineering.\n\n#### Sports & Recreation\n\n- Columbia Club Sports: Student-run competitive, instructional, and recreational teams open to eligible members with a valid Dodge Fitness Center membership; details are listed on Columbia Physical Education and Recreation Club Sports.\n- Intramural Athletics: Casual and league-style campus sports for a range of skill levels.\n\n#### Special Interests & Service\n\n- Columbia University Culinary Society & Gourmand Club: Food-focused events, cooking, and dining together.\n- Gaming & Hobby Clubs: Options include Chess Club, Columbia Gaming Group, Columbia Poker Club, and Columbia University Science Fiction Society (CUSFS).\n- Columbia Community Impact & Nightline: Service initiatives (including campus food pantry work) and peer-support programs.\n\nIf you share your major or academic interests, favored activities (sports, writing, gaming, volunteering, etc.), and desired time commitment, I can narrow this down to a few specific groups to check out first.\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://perec.columbia.edu/club-sports",
+        "title": "Club Sports | Physical Education and Recreation"
+      },
+      {
+        "url": "https://undergrad.admissions.columbia.edu/life/here/clubs",
+        "title": "Clubs & Organizations | Columbia Undergraduate Admissions"
+      },
+      {
+        "url": "https://abc.studentgroups.columbia.edu/content/current-groups",
+        "title": "Current Groups | ABC"
+      },
+      {
+        "url": "https://undergrad.admissions.columbia.edu/life/here/clubs/listings",
+        "title": "Student Groups - Columbia Undergraduate Admissions"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-12T23:40:56.887Z"
+  }
+}

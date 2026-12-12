@@ -1,0 +1,45 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "clubs to join at Columbia for first-years",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 0
+  },
+  "saved_at": "2026-12-12T23:39:38.238Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "clubs to join at Columbia for first-years",
+    "run": 0,
+    "text": "Columbia University (in New York City) has over 500 student organizations, making it easy for first-years to find community, build skills, and explore New York.\n\nGreat categories and examples to check out as a first-year include:\n\n- Community & Service: Groups like Columbia Undergraduate Admissions highlight the Columbia Community Impact food pantry and service initiatives as low-pressure ways to meet people and give back around the city.\n- Identity & Mentorship: Organizations such as the Native American Council or the Society of Women Engineers (which offers first-year mentorship on classes and adjusting to campus) help you find community and advice early on.\n- Academic & Pre-Professional: Clubs like Mock Trial, the Application Development Initiative, Columbia Space Initiative, or Women and Gender Diverse in Computer Science let you try out fields without a huge commitment.\n- Arts, Media & Performance: Campus publications, music, theater, and culinary societies are great creative outlets outside the Core Curriculum.\n- Recreation & Intramurals: Intramural sports and outdoor or fitness groups offer a fun, active way to unwind and make friends after classes.\n\nYou can browse the full directory on the Columbia Undergraduate Admissions Student Groups page. A smart first-year move is to go to the activities fair, sign up for a few listservs, and stick with one or two groups that fit your schedule.\n\nIf you share a bit about yourself, I can narrow down specific groups to look into:\n\n- Your intended major or academic interests (STEM, humanities, pre-law, finance, etc.)\n- What you want most (making casual friends, career prep, creative outlets, or staying active)\n- How much weekly time you want to commit\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://undergrad.admissions.columbia.edu/life/here/clubs/listings",
+        "title": "Student Groups"
+      },
+      {
+        "url": "https://undergrad.admissions.columbia.edu/life/here/clubs",
+        "title": "Clubs & Organizations | Columbia Undergraduate Admissions"
+      },
+      {
+        "url": "https://www.communityimpact.columbia.edu/",
+        "title": "Columbia Community Impact"
+      },
+      {
+        "url": "https://www.columbia.edu/cu/nac/",
+        "title": "Native American Council"
+      },
+      {
+        "url": "https://outreach.engineering.columbia.edu/content/society-women-engineers",
+        "title": "Society of Women Engineers"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-12T23:39:32.973Z"
+  }
+}

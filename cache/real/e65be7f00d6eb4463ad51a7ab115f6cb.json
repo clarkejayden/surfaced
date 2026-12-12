@@ -1,0 +1,46 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "things to do on campus at Columbia",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 1
+  },
+  "saved_at": "2026-12-12T23:41:52.471Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "things to do on campus at Columbia",
+    "run": 1,
+    "text": "At Columbia University in New York, what you can do on campus depends on whether you have a Columbia ID (CUID) or a pre-registered pass, as access to the main Morningside Heights campus is currently restricted.\n\n#### Public & Nearby Options\n\nLocated in the Lenfest Center for the Arts (615 West 129th Street), this public visual arts space hosts rotating contemporary and historical exhibitions (including Allan Sekula: Fish Story through December 20, 2026) and is free to visit. Check the Wallach Art Gallery Plan Your Visit page for current hours and group registration rules.\n\n#### With Campus Access (CUID or Registered Guest)\n\n- Explore Morningside Heights Grounds: Walk around Low Plaza, Alma Mater, and the surrounding historic academic buildings if you are a CUID holder or registered visitor. Check the Columbia Visitors Center for current entry rules before heading over, as campus access policies can shift day-to-day.\n- Visit Butler Library & Campus Libraries: Study, browse collections, or take in the architecture inside Butler Library and Columbia's specialty libraries if you have access privileges.\n\nIf you let me know:\n\n- Whether you have a Columbia ID or plan to visit as a guest\n- Your main interests (art exhibitions, campus landmarks, public events, or surrounding Morningside Heights/Harlem spots)\n\nI can tailor suggestions and check specific options that fit your visit.\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://wallach.columbia.edu/",
+        "title": "Wallach Art Gallery"
+      },
+      {
+        "url": "https://visit.columbia.edu/wallach-art-gallery",
+        "title": "Wallach Art Gallery - Visitors Center"
+      },
+      {
+        "url": "https://wallach.columbia.edu/content/plan-your-visit",
+        "title": "PLAN YOUR VISIT | Wallach Art Gallery"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//615+W+129th+St,+New+York,+NY+10027/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c2f669e5c529db:0x9e1f1165c253bcfa?entry=s",
+        "title": "Directions"
+      }
+    ],
+    "places": [
+      {
+        "name": "Wallach Art Gallery",
+        "address": "615 W 129th St"
+      }
+    ],
+    "fetched_at": "2026-12-12T23:41:47.314Z"
+  }
+}

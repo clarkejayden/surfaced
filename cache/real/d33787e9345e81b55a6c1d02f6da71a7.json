@@ -1,0 +1,33 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "things to do on campus at Columbia for first-years",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 2
+  },
+  "saved_at": "2026-12-12T23:43:28.586Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "things to do on campus at Columbia for first-years",
+    "run": 2,
+    "text": "First-years at Columbia University in Morningside Heights can dive into orientation programs, student clubs, arts and performances, and everyday hangout and study spots right on campus.\n\n#### Orientation & Campus Kickoffs\n\n- New Student Orientation Program (NSOP): Kicks off the year with Convocation on South and Butler Lawns, evening social events, and two-day immersion tracks like Explore NYC, COÖP, Arts and Media, and CARE. Check the Columbia College and Columbia Engineering Orientation page for schedules and details.\n- Activities Fair & Student Clubs: Join student-run groups—ranging from dance ensembles like Orchesis to service, activist, and cultural organizations—that recruit heavily at the start of the semester.\n\n#### Arts, Culture & Campus Events\n\n- Concerts, Theater & Exhibitions: Catch public concerts, student theater productions, lectures, and art shows around campus, including exhibitions at the Rose Center for the Arts gallery.\n- Campus Landmarks & Grounds: Spend time around College Walk, Low Memorial Library, Butler Library, and the open lawns between classes.\n\n#### Hangout & Study Spots\n\n- Alfred Lerner Hall: Grab food or coffee on the ground floor at the 212 Café and Lounge, Blue Java Lerner, or Cafe East (2920 Broadway) for bubble tea, smoothies, and casual eats between classes or study sessions.\n- Pupin Hall Café: Stop by for Joe Coffee and glass-walled study space.\n- Avery Library & Sakura Park: Head to Avery Library's lower floor for a quieter corner (open until 10:30 PM) or step out to Sakura Park for a semi-enclosed outdoor spot near campus. Explore more options on the Columbia University Life study guide.\n\nIf you share what you're most into—such as student clubs and arts, quiet study spots, or food and hangouts—I can narrow down specific spots and activities that fit your routine.",
+    "citations": [
+      {
+        "url": "https://www.cc-seas.columbia.edu/orientation/firstyear",
+        "title": "First-Year Students | Columbia College and Columbia Engineering"
+      },
+      {
+        "url": "https://universitylife.columbia.edu/content/where-study-columbia-university-and-around-new-york-city",
+        "title": "Where to Study at Columbia University and Around New York City | University Life"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-12T23:43:20.802Z"
+  }
+}

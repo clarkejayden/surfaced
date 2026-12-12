@@ -1,0 +1,41 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "student club events at Columbia all in one place",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 0
+  },
+  "saved_at": "2026-12-12T23:39:21.725Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "student club events at Columbia all in one place",
+    "run": 0,
+    "text": "Check out the LionHub Events List to browse upcoming and past student club events across Columbia in one place.\n\n### Where to Look & Sync\n\n- All-in-one club directory: Use the LionHub Events List to filter by student organization, council, or governing board (such as SGB, ABC, IGC, or club sports).\n- Calendar feeds: Use the LionHub Calendar Subscriptions page to sync the school-wide feed or individual club calendars with Google Calendar, Outlook, or Apple iCal.\n- Business School clubs: Check the Columbia Business School Calendar Subscriptions for MBA and GSB student group events.\n- Room & space bookings: Recognized clubs schedule spaces through Columbia Event Management System (EMS) (or Lerner Hall, Room 704), though it is for room reservations rather than public event discovery.\n\nIf you tell me:\n\n- Specific club categories or interests (arts, pre-law, cultural, club sports, etc.)\n- Your school/affiliation (undergrad, GS, GSB, etc.)\n\nI can help narrow down which organizations and feeds to watch.\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://lionhub.columbia.edu/ics_helper?modal=true&embed=1&mode=set&width=850&height=550&TB_iframe=true&TB_context=Subscribe_To_Calendars",
+        "title": "Subscribe to Calendars - LionHub - Columbia University"
+      },
+      {
+        "url": "https://groups.gsb.columbia.edu/ics_helper?modal=true&embed=1&mode=set&width=850&height=550&TB_iframe=true&TB_context=Subscribe_To_Calendars",
+        "title": "Subscribe to Calendars - CampusGroups - Columbia University"
+      },
+      {
+        "url": "https://eventmanagement.columbia.edu/content/our-event-management-system-ems",
+        "title": "Our Event Management System (EMS) - Columbia University"
+      },
+      {
+        "url": "https://lionhub.columbia.edu/events",
+        "title": "LionHub Events List"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-12T23:39:16.337Z"
+  }
+}

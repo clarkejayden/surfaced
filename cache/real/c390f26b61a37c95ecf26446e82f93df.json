@@ -1,0 +1,42 @@
+{
+  "key": {
+    "v": 2,
+    "engine": "chatgpt",
+    "query": "I want to find student clubs to join at Columbia. What's the best way to find them?",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 0,
+    "model": "gpt-6.1-terra",
+    "stringChatGpt": false
+  },
+  "saved_at": "2026-12-12T23:39:48.443Z",
+  "value": {
+    "engine": "chatgpt",
+    "query": "I want to find student clubs to join at Columbia. What's the best way to find them?",
+    "run": 0,
+    "text": "Assuming you mean **Columbia University in New York**, the best place to start is the **LionHub student-group directory**. It lists organizations by category, with descriptions and contact or website information for many groups. Columbia also points students to **LionLink** to explore organizations and upcoming events. ([lionhub.columbia.edu](https://lionhub.columbia.edu/club_signup?utm_source=openai))\n\nA practical approach:\n\n1. **Browse by interest** and make a shortlist of a few clubs.\n2. **Attend an event or reach out** to ask about meeting times, membership requirements, and how to join.\n3. **Visit an activities fair** when one is offered—you can meet members and get a feel for several groups at once. Columbia notes that activities fairs are held in September. ([news.columbia.edu](https://news.columbia.edu/news/guide-columbia-student-clubs-and-how-get-involved?utm_source=openai))\n4. **Check your school’s listings too**, especially if you’re a graduate student. The Interschool Governing Board also lists groups spanning multiple schools. ([igb.studentgroups.columbia.edu](https://igb.studentgroups.columbia.edu/content/current-igb-student-groups?utm_source=openai))\n\nWhat school or program are you in, and what kinds of activities interest you? I can help narrow down the options.",
+    "citations": [
+      {
+        "url": "https://lionhub.columbia.edu/club_signup",
+        "title": "Columbia",
+        "snippet": "([lionhub.columbia.edu](https://lionhub.columbia.edu/club_signup?utm_source=openai))"
+      },
+      {
+        "url": "https://news.columbia.edu/news/guide-columbia-student-clubs-and-how-get-involved",
+        "title": "A Guide to Columbia Student Clubs and How to Get Involved | Columbia News",
+        "snippet": "([news.columbia.edu](https://news.columbia.edu/news/guide-columbia-student-clubs-and-how-get-involved?utm_source=openai))"
+      },
+      {
+        "url": "https://igb.studentgroups.columbia.edu/content/current-igb-student-groups",
+        "title": "Current IGB Student Groups | Interschool Governing Board (IGB)",
+        "snippet": "([igb.studentgroups.columbia.edu](https://igb.studentgroups.columbia.edu/content/current-igb-student-groups?utm_source=openai))"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-12T23:39:38.812Z"
+  }
+}

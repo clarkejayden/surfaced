@@ -1,0 +1,52 @@
+{
+  "key": {
+    "v": 2,
+    "engine": "chatgpt",
+    "query": "I'm looking for things to do on campus at Columbia as a first-year. How do I find out what's going on?",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 1,
+    "model": "gpt-6.1-terra",
+    "stringChatGpt": false
+  },
+  "saved_at": "2026-12-12T23:42:14.905Z",
+  "value": {
+    "engine": "chatgpt",
+    "query": "I'm looking for things to do on campus at Columbia as a first-year. How do I find out what's going on?",
+    "run": 1,
+    "text": "A good place to start is **LionLink**: search for student organizations that match your interests and check their upcoming events. It’s useful whether you want to join a club or just try an event. ([gs.columbia.edu](https://www.gs.columbia.edu/content/student-organizations?utm_source=openai))\n\nA few other ways to find things:\n\n- **Check University Life’s events and weekly newsletter** for social events, performances, workshops and other activities across Columbia. ([universitylife.columbia.edu](https://universitylife.columbia.edu/?utm_source=openai))\n- **Go to Activities Day** at the start of the fall semester to meet club members and hear what their groups do. Welcome Week also offers events for meeting people across the university. ([gs.columbia.edu](https://www.gs.columbia.edu/content/student-organizations?utm_source=openai))\n- **Ask your RA or hallmates**, and keep an eye on hall announcements. Hall Councils organize events throughout the semester. ([rhlo.cc-seas.columbia.edu](https://rhlo.cc-seas.columbia.edu/content/hall-council?utm_source=openai))\n- **Look at flyers and student publications** like *Columbia Daily Spectator* and *Bwog* for another view of campus happenings. ([health.columbia.edu](https://www.health.columbia.edu/content/friendships?utm_source=openai))\n\nAn easy first step: pick one event on LionLink and invite someone from your floor or a class to go with you. Check the listing for registration, cost and location first.\n\nWhat kinds of things are you into—sports, performances, volunteering, casual social events, or something else?",
+    "citations": [
+      {
+        "url": "https://www.gs.columbia.edu/content/student-organizations",
+        "title": "Student Organizations | School of General Studies",
+        "snippet": "([gs.columbia.edu](https://www.gs.columbia.edu/content/student-organizations?utm_source=openai))"
+      },
+      {
+        "url": "https://universitylife.columbia.edu/",
+        "title": "University Life",
+        "snippet": "([universitylife.columbia.edu](https://universitylife.columbia.edu/?utm_source=openai))"
+      },
+      {
+        "url": "https://www.gs.columbia.edu/content/student-organizations",
+        "title": "Student Organizations | School of General Studies",
+        "snippet": "([gs.columbia.edu](https://www.gs.columbia.edu/content/student-organizations?utm_source=openai))"
+      },
+      {
+        "url": "https://rhlo.cc-seas.columbia.edu/content/hall-council",
+        "title": "Hall Council | Residence Hall Leadership Organization",
+        "snippet": "([rhlo.cc-seas.columbia.edu](https://rhlo.cc-seas.columbia.edu/content/hall-council?utm_source=openai))"
+      },
+      {
+        "url": "https://www.health.columbia.edu/content/friendships",
+        "title": "Friendships | Columbia Health",
+        "snippet": "([health.columbia.edu](https://www.health.columbia.edu/content/friendships?utm_source=openai))"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-12T23:42:01.716Z"
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "key": {
+    "v": 2,
+    "engine": "chatgpt",
+    "query": "I want to find student clubs to join at Columbia. What's the best way to find them?",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 2,
+    "model": "gpt-6.1-terra",
+    "stringChatGpt": false
+  },
+  "saved_at": "2026-12-12T23:42:50.291Z",
+  "value": {
+    "engine": "chatgpt",
+    "query": "I want to find student clubs to join at Columbia. What's the best way to find them?",
+    "run": 2,
+    "text": "Assuming you mean **Columbia University in New York**, the best place to start is its **LionHub Groups directory**. You can browse organizations, read their descriptions, and select groups to join. Some listings also offer a way to contact club officers. ([lionhub.columbia.edu](https://lionhub.columbia.edu/club_signup?utm_source=openai))\n\nI’d take this approach:\n\n1. **Browse by interest** and make a shortlist. The Activities Board at Columbia also has an undergraduate group list organized by category, from engineering and dance to special interests. ([abc.studentgroups.columbia.edu](https://abc.studentgroups.columbia.edu/content/current-groups?utm_source=openai))\n2. **Contact a few groups or attend an event.** Ask when they next meet, whether they’re accepting members, and whether joining involves an application or audition.\n3. **Check out an activities fair.** Columbia holds resource and activities fairs in September where you can talk to members in person. ([news.columbia.edu](https://news.columbia.edu/news/guide-columbia-student-clubs-and-how-get-involved?utm_source=openai))\n4. **If you’re a graduate student**, also check your school’s student-life listings and the Interschool Governing Board’s list of cross-school groups. ([gsas.columbia.edu](https://www.gsas.columbia.edu/content/student-affinity-groups?utm_source=openai))\n\nAre you an undergraduate or graduate student, and what kinds of activities interest you? I can help narrow the list.",
+    "citations": [
+      {
+        "url": "https://lionhub.columbia.edu/club_signup",
+        "title": "Columbia",
+        "snippet": "([lionhub.columbia.edu](https://lionhub.columbia.edu/club_signup?utm_source=openai))"
+      },
+      {
+        "url": "https://abc.studentgroups.columbia.edu/content/current-groups",
+        "title": "Current Groups | ABC",
+        "snippet": "([abc.studentgroups.columbia.edu](https://abc.studentgroups.columbia.edu/content/current-groups?utm_source=openai))"
+      },
+      {
+        "url": "https://news.columbia.edu/news/guide-columbia-student-clubs-and-how-get-involved",
+        "title": "A Guide to Columbia Student Clubs and How to Get Involved | Columbia News",
+        "snippet": "([news.columbia.edu](https://news.columbia.edu/news/guide-columbia-student-clubs-and-how-get-involved?utm_source=openai))"
+      },
+      {
+        "url": "https://www.gsas.columbia.edu/content/student-affinity-groups",
+        "title": "Student Affinity Groups | GSAS",
+        "snippet": "([gsas.columbia.edu](https://www.gsas.columbia.edu/content/student-affinity-groups?utm_source=openai))"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-12T23:42:37.234Z"
+  }
+}

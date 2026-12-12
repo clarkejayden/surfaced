@@ -1,0 +1,33 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "I want to find student clubs to join at Columbia. What's the best way to find them?",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 1
+  },
+  "saved_at": "2026-12-12T23:41:13.203Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "I want to find student clubs to join at Columbia. What's the best way to find them?",
+    "run": 1,
+    "text": "The best way to find clubs at Columbia is to start with Undergraduate Student Life for official directories and resources, and walk the campus during Activities Day to meet members in person .\n\n- Activities Day: Held at the start of the semester across Low Plaza, Butler Plaza, and College Walk, featuring 300+ undergraduate student groups all in one spot.\n- Undergraduate Student Life: Check out student engagement hubs and co-curricular listings to browse active clubs and contact info year-round.\n- Governing boards & newsletters: Look up specific governing councils (like club sports, arts, media, or academic/pre-professional groups) and student publications to spot open meetings, tryouts, and info sessions.\n- Barnard & graduate cross-registration: Depending on your program, check if you can join Barnard clubs or graduate/department organizations.\n\nIf you share a bit more about what you're looking for, I can point you toward the right corner of campus:\n\n- Your student status (undergrad, GS, Barnard, or grad)\n- Interests or vibes (sports, arts, pre-professional, cultural, activism, or casual hobbies)\n- Whether you're hunting right now or planning ahead for next semester\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://www.gs.columbia.edu/events/activities-day-columbia-club-fair",
+        "title": "Events - Activities Day - Columbia Club Fair"
+      },
+      {
+        "url": "https://request.usestring.ai/v1/search/link/v1.eyJwIjoiL2dvdG8_dXJsPUNBRVNad0hFSWtYWDVONVhBZllIb20xSEpoREcxal85NEVZNVFsY2dMQkFDdlJFSEoxZ0xmbnFoRW40RGZXaWFmR1BtdXpsRmtVTVFoNDJjWlp3eC1yaTJtZG95ODBkX1NrX1BUXzNmOEhrU2NlT0oxd3BvdzdaakNuRjVGOVd0UmE0LVVTSTd2bjhBU204IiwiYyI6InVzIiwidCI6MTc5NzExODg2OH0.EXL3ONT8u6kVgpKdpZ6xyg",
+        "title": "Undergraduate Student Life"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-12T23:41:04.613Z"
+  }
+}

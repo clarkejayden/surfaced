@@ -1,0 +1,52 @@
+{
+  "key": {
+    "v": 2,
+    "engine": "chatgpt",
+    "query": "I'm looking for things to do on campus at Columbia. How do I find out what's going on?",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 1,
+    "model": "gpt-6.1-terra",
+    "stringChatGpt": false
+  },
+  "saved_at": "2026-12-12T23:42:11.767Z",
+  "value": {
+    "engine": "chatgpt",
+    "query": "I'm looking for things to do on campus at Columbia. How do I find out what's going on?",
+    "run": 1,
+    "text": "Assuming you mean **Columbia University in New York**, I’d start with these:\n\n- **Columbia University Events Calendar:** Search by date or keyword, and filter by campus—such as Morningside or Manhattanville—and event type. It covers everything from talks to concerts and sports. The calendar currently displays a maintenance notice saying registrations aren’t being recorded, so check with the organizer if you need to RSVP. ([events.columbia.edu](https://events.columbia.edu/cal/main/showEventList.rdo))\n- **LionLink:** If you’re a student, use it to find student organizations and browse their upcoming events. ([gs.columbia.edu](https://www.gs.columbia.edu/content/student-organizations))\n- **University Life:** Check its upcoming events and *University Life Weekly* newsletter for student activities and other opportunities. ([universitylife.columbia.edu](https://universitylife.columbia.edu/))\n- **Arts at Columbia:** Look through its collection of calendars for theater, music, film, exhibitions, and other arts events. ([universitylife.columbia.edu](https://universitylife.columbia.edu/content/arts-recreation?utm_source=openai))\n\nFor something more spontaneous, student groups often table in **Lerner Hall**, where you can ask what they have coming up. ([eventmanagement.columbia.edu](https://eventmanagement.columbia.edu/content/student-events?utm_source=openai))\n\nAre you looking for student activities, public events, or a particular interest like music or sports?",
+    "citations": [
+      {
+        "url": "https://events.columbia.edu/cal/main/showEventList.rdo",
+        "title": "Columbia University Events Calendar",
+        "snippet": "([events.columbia.edu](https://events.columbia.edu/cal/main/showEventList.rdo))"
+      },
+      {
+        "url": "https://www.gs.columbia.edu/content/student-organizations",
+        "title": "Student Organizations | School of General Studies",
+        "snippet": "([gs.columbia.edu](https://www.gs.columbia.edu/content/student-organizations))"
+      },
+      {
+        "url": "https://universitylife.columbia.edu/",
+        "title": "University Life",
+        "snippet": "([universitylife.columbia.edu](https://universitylife.columbia.edu/))"
+      },
+      {
+        "url": "https://universitylife.columbia.edu/content/arts-recreation",
+        "title": "Arts & Recreation | University Life",
+        "snippet": "([universitylife.columbia.edu](https://universitylife.columbia.edu/content/arts-recreation?utm_source=openai))"
+      },
+      {
+        "url": "https://eventmanagement.columbia.edu/content/student-events",
+        "title": "Student Events | Event Management",
+        "snippet": "([eventmanagement.columbia.edu](https://eventmanagement.columbia.edu/content/student-events?utm_source=openai))"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-12T23:41:58.495Z"
+  }
+}

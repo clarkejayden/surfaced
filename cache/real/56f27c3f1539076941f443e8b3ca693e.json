@@ -1,0 +1,37 @@
+{
+  "key": {
+    "v": 2,
+    "engine": "chatgpt",
+    "query": "clubs to join at Columbia for first-years",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 2,
+    "model": "gpt-6.1-terra",
+    "stringChatGpt": false
+  },
+  "saved_at": "2026-12-12T23:42:42.216Z",
+  "value": {
+    "engine": "chatgpt",
+    "query": "clubs to join at Columbia for first-years",
+    "run": 2,
+    "text": "Assuming you mean **Columbia University in NYC**, I’d start by trying a mix of social, interest-based and career-oriented groups. These are good options to explore as a first-year:\n\n- **Games Club or Columbia Gaming Group** — for meeting people over a shared hobby.\n- **Philolexian Society** — for literature, lively discussion and debate.\n- **Columbia University Culinary Society or Gardening Club** — for a creative break from classes.\n- **Columbia Organization of Rising Entrepreneurs (CORE)** — if you’re curious about startups and entrepreneurship.\n- **Society of Women Engineers or National Society of Black Engineers** — for engineering community and professional development.\n- **Asian American Alliance, African Students Association or Student Organization of Latines** — examples of cultural communities on campus.\n- **Columbia Musical Theatre Society, Fruit Paunch Improv or Columbia SLAM! Poetry** — if you’re interested in performing or creative work. ([abc.studentgroups.columbia.edu](https://abc.studentgroups.columbia.edu/content/current-groups?utm_source=openai))\n\n**How to choose:** Go to a few introductory meetings before committing, and ask about time commitments, dues, auditions and applications. Some groups or particular roles may have selection processes; you don’t need a résumé-focused club to make your first year worthwhile.\n\nFor more options, search **LionLink** or visit the fall **Activities Day** fair. ([gs.columbia.edu](https://www.gs.columbia.edu/content/student-organizations?utm_source=openai))\n\nWhat are you interested in—making friends, arts, sports, volunteering, or something career-related? I can narrow the list down.",
+    "citations": [
+      {
+        "url": "https://abc.studentgroups.columbia.edu/content/current-groups",
+        "title": "Current Groups | ABC",
+        "snippet": "([abc.studentgroups.columbia.edu](https://abc.studentgroups.columbia.edu/content/current-groups?utm_source=openai))"
+      },
+      {
+        "url": "https://www.gs.columbia.edu/content/student-organizations",
+        "title": "Student Organizations | School of General Studies",
+        "snippet": "([gs.columbia.edu](https://www.gs.columbia.edu/content/student-organizations?utm_source=openai))"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-12T23:42:32.027Z"
+  }
+}

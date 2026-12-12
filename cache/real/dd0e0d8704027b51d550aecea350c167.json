@@ -1,0 +1,42 @@
+{
+  "key": {
+    "v": 2,
+    "engine": "chatgpt",
+    "query": "student club events at Columbia in consulting or finance",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 2,
+    "model": "gpt-6.1-terra",
+    "stringChatGpt": false
+  },
+  "saved_at": "2026-12-12T23:42:28.074Z",
+  "value": {
+    "engine": "chatgpt",
+    "query": "student club events at Columbia in consulting or finance",
+    "run": 2,
+    "text": "Here are two **upcoming student-led events at Columbia** with a finance connection:\n\n| Event | When and where | What to expect |\n|---|---|---|\n| **30th Annual CSIMA Conference** | **Friday, January 29, 2027, 9 a.m.–6 p.m.**; Lerner Hall | Organized by the Columbia Student Investment Management Association, this conference brings together students and investment professionals for talks, panels and networking. Check the event page for registration and eligibility. ([events.business.columbia.edu](https://events.business.columbia.edu/event/30th-annual-csima-conference-co-hosted-heilbrunn-center-graham-dodd-investing?utm_source=openai)) |\n| **Alleycon: ASCEND** | **Friday, February 12, 2027**; Cooperman Commons | A student-led conference focused on technology, venture capital and startups, with planned panels and a pitch competition. Registration details are still to be announced. ([groups.gsb.columbia.edu](https://groups.gsb.columbia.edu/tech/alleycon/?utm_source=openai)) |\n\nFor **consulting**, I couldn’t verify a dated upcoming club event. The Columbia Graduate Consulting Club posts panels, case workshops and networking events through its newsletter and website; it says most non-member-exclusive events are open to nonmembers. ([consulting.studentgroups.columbia.edu](https://consulting.studentgroups.columbia.edu/content/faqs?utm_source=openai))\n\nAre you looking for **undergraduate, graduate/MBA, or public events**? I can narrow the list by eligibility.",
+    "citations": [
+      {
+        "url": "https://events.business.columbia.edu/event/30th-annual-csima-conference-co-hosted-heilbrunn-center-graham-dodd-investing",
+        "title": "30th Annual CSIMA Conference | Co-hosted with the Heilbrunn Center for Graham & Dodd Investing | Columbia Business School Events",
+        "snippet": "([events.business.columbia.edu](https://events.business.columbia.edu/event/30th-annual-csima-conference-co-hosted-heilbrunn-center-graham-dodd-investing?utm_source=openai)) |"
+      },
+      {
+        "url": "https://groups.gsb.columbia.edu/tech/alleycon/",
+        "title": "Alleycon 2027 | ASCEND",
+        "snippet": "([groups.gsb.columbia.edu](https://groups.gsb.columbia.edu/tech/alleycon/?utm_source=openai)) |"
+      },
+      {
+        "url": "https://consulting.studentgroups.columbia.edu/content/faqs",
+        "title": "FAQs | Columbia Graduate Consulting Club",
+        "snippet": "([consulting.studentgroups.columbia.edu](https://consulting.studentgroups.columbia.edu/content/faqs?utm_source=openai))"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-12T23:42:13.736Z"
+  }
+}

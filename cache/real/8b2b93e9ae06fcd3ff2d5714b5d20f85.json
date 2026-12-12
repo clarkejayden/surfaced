@@ -1,0 +1,57 @@
+{
+  "key": {
+    "v": 2,
+    "engine": "chatgpt",
+    "query": "student club events at Columbia this week",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 1,
+    "model": "gpt-6.1-terra",
+    "stringChatGpt": false
+  },
+  "saved_at": "2026-12-12T23:41:00.977Z",
+  "value": {
+    "engine": "chatgpt",
+    "query": "student club events at Columbia this week",
+    "run": 1,
+    "text": "Here are some Columbia student-group events for **the rest of this week, December 12–13**. Times are Eastern.\n\n### Saturday, December 12\n\n- **Frida screening** — Columbia Student Disability Network hosts a film night and brief discussion of Frida Kahlo’s experiences with disability. **6:30 p.m.**, Roone Arledge Cinema, Lerner Hall; doors open at 6. ([columbia.wat2do.io](https://columbia.wat2do.io/events/66219))\n- **Uptown Vocal final concert** — **6:30 p.m.**, Lerner 555. Registration is required. ([columbia.wat2do.io](https://columbia.wat2do.io/events/64842))\n- **Formula Racing holiday party** — A potluck-style end-of-year gathering, **7–9 p.m.**, Shapiro Hall Lounge. ([columbia.wat2do.io](https://columbia.wat2do.io/events/61479))\n- **Posada Navideña** — Join the Mexican Students Association and ChicanX Caucus for tamales, champurrado, games and holiday music. **7:30–9:30 p.m.**, Lerner 477. ([columbia.wat2do.io](https://columbia.wat2do.io/events/66295))\n- **Postcrypt Coffeehouse: Bluegrass Ensemble** — **7:30–11:30 p.m.**, St. Paul’s Chapel. The ensemble is listed for 9:30, followed by a jam. ([columbia.wat2do.io](https://columbia.wat2do.io/events/63324))\n\n### Sunday, December 13\n\n- **Chess tournament** — Hosted by The Chinsta, with rated and unrated sections. Check-in begins at **11:15 a.m.**, Uris Hall, third floor. Registration is required. ([columbia.wat2do.io](https://columbia.wat2do.io/events/66720))\n\nCheck the event listings before heading over for registration, campus-access requirements and any changes.",
+    "citations": [
+      {
+        "url": "https://columbia.wat2do.io/events/66219",
+        "title": "Frida Screening at Columbia University | Wat2Do",
+        "snippet": "([columbia.wat2do.io](https://columbia.wat2do.io/events/66219))"
+      },
+      {
+        "url": "https://columbia.wat2do.io/events/64842",
+        "title": "Uptown Vocal Final Concert at Columbia University | Wat2Do",
+        "snippet": "([columbia.wat2do.io](https://columbia.wat2do.io/events/64842))"
+      },
+      {
+        "url": "https://columbia.wat2do.io/events/61479",
+        "title": "CUFR Holiday Party at Columbia University | Wat2Do",
+        "snippet": "([columbia.wat2do.io](https://columbia.wat2do.io/events/61479))"
+      },
+      {
+        "url": "https://columbia.wat2do.io/events/66295",
+        "title": "Posada Navideña at Columbia University | Wat2Do",
+        "snippet": "([columbia.wat2do.io](https://columbia.wat2do.io/events/66295))"
+      },
+      {
+        "url": "https://columbia.wat2do.io/events/63324",
+        "title": "Postcrypt Coffeehouse: Bluegrass Ensemble | Wat2Do",
+        "snippet": "([columbia.wat2do.io](https://columbia.wat2do.io/events/63324))"
+      },
+      {
+        "url": "https://columbia.wat2do.io/events/66720",
+        "title": "Chess Tournament at Columbia University | Wat2Do",
+        "snippet": "([columbia.wat2do.io](https://columbia.wat2do.io/events/66720))"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-12T23:40:40.527Z"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "club application deadlines at Columbia in consulting or finance",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 0
+  },
+  "saved_at": "2026-12-12T23:39:55.962Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "club application deadlines at Columbia in consulting or finance",
+    "run": 0,
+    "text": " There is no single university-wide deadline for consulting or finance clubs at Columbia ; each organization sets its own recruitment cycle, though most run major application windows in early fall (September) and early spring (January–February).\n\n### How Recruitment Typically Works at Columbia\n\n- Club-specific cycles: Undergraduate consulting and finance organizations (such as student-run consulting groups, investment societies, and banking clubs) manage their own applications, case studies, and interviews independently rather than through one centralized deadline.\n- Graduate & open-membership clubs: Some graduate groups, like the Columbia Graduate Consulting Club, allow membership sign-ups year-round without a fixed cutoff date (though membership runs through the academic year).\n- Program-specific & new-club timelines: For Columbia Business School (CBS) new student club proposals in the 2026–2027 cycle, the fall window closed on October 30, 2026, and the spring window opens January 29, 2027, closing March 26, 2027. Career-prep bootcamps like Columbia Career Education's Lionsbridge: Consulting follow their own program calendars (with applications for the January 2027 cohort closing November 4, 2026).\n\nBecause individual club deadlines shift each semester and depend on whether you are applying as an undergraduate or graduate student, check each club's official page or student organization portal right before the start of the fall or spring semester.\n\nTo help you track down exact dates and next steps, let me know:\n\n- Undergraduate or graduate level\n- Consulting, finance, or both\n- Specific clubs you already have in mind\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://students.business.columbia.edu/osa/sle/student-clubs/new-club-process",
+        "title": "New Club Application Process - CBS Students - Columbia University"
+      },
+      {
+        "url": "https://consulting.studentgroups.columbia.edu/content/faqs",
+        "title": "FAQs | Columbia Graduate Consulting Club"
+      },
+      {
+        "url": "https://www.careereducation.columbia.edu/programs/lionsbridge-consulting",
+        "title": "Lionsbridge: Consulting | Columbia Career Education"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-12T23:39:51.933Z"
+  }
+}

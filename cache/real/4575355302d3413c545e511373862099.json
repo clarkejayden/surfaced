@@ -1,0 +1,33 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "things to do on campus at Columbia for first-years",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 1
+  },
+  "saved_at": "2026-12-12T23:41:58.908Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "things to do on campus at Columbia for first-years",
+    "run": 1,
+    "text": "As a first-year at Columbia University in Morningside Heights, you can join over 500 student organizations, take part in campus traditions, and hang out at main student hubs like Lerner Hall, Low Plaza, and Butler Plaza.\n\n#### Campus Traditions & Big Events\n\n- Activities Day: Student clubs fill College Walk, Low Plaza, and Butler Plaza with banners, info tables, and giveaways so you can explore interests from arts and politics to sports and culture.\n- First Snow snowball fight: Students gather on Low Plaza for a free-for-all snowball fight near the Alma Mater statue after the first snowfall.\n- Glass House Rocks: A large student-organized night in February at Lerner Hall featuring free food and drinks, performances on the building's ramps, and activities like improv sketches or laser tag.\n- Battle of the Dining Halls: Campus dining halls compete with themed dishes and creative menus judged by students and guest judges.\n- Seasonal & cultural celebrations: Watch the campus calendar for events like Morningside Lights, Tree Lighting, Friendsgiving, Holi, Bacchanal, and cultural heritage programming.\n\n#### Clubs, Hubs & Everyday Hangouts\n\n- Student organizations: Over 500 university-wide groups cover personal, professional, identity, religious, and recreational interests across the undergraduate schools.\n- First-year engagement & lotteries: Check out Columbia University Undergraduate Student Engagement for leadership programs, workshops, and fall first-year lotteries open to new Columbia College and Columbia Engineering students.\n- Campus plazas and lounges: Spend downtime between classes around Low Plaza, Butler Plaza, and Lerner Hall, or look through Columbia Undergraduate Admissions Traditions to plan ahead for upcoming events.\n\nIf you tell me your interests (such as arts, sports, clubs, or study spots) and time of year you're planning for, I can highlight specific campus activities and groups that fit best.",
+    "citations": [
+      {
+        "url": "https://undergrad.admissions.columbia.edu/life/here/traditions",
+        "title": "Traditions | Columbia Undergraduate Admissions"
+      },
+      {
+        "url": "https://www.cc-seas.columbia.edu/engagement",
+        "title": "Columbia University Undergraduate Student Engagement"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-12T23:41:51.428Z"
+  }
+}

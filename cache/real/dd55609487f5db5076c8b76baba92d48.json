@@ -1,0 +1,29 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "clubs to join at Columbia all in one place",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 2
+  },
+  "saved_at": "2026-12-12T23:42:39.878Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "clubs to join at Columbia all in one place",
+    "run": 2,
+    "text": "You can browse the full directory of student organizations on the Columbia Undergraduate Admissions Student Groups page, which breaks clubs down across more than a dozen categories in New York.\n\n#### Academic\n\n- Application Development Initiative – Hands-on software and tech building.\n- Columbia Debate Society & Mock Trial – Competitive speaking, argumentation, and courtroom simulation.\n- Columbia Space Initiative & Robotics – Engineering projects in aerospace, rockets, and autonomous systems.\n- Neuroscience Society & Chandler Society for Undergraduate Chemistry – Science communities, talks, and peer connection.\n- Philolexian Society – Columbia’s historic literary and debating society.\n- Student Union for Sustainable Development – Sustainability research and campus projects.\n\n#### Pre-Professional\n\n- Columbia Financial Investment Group (CFIG) & Columbia Quant Group – Finance, markets, and quantitative investing.\n- Columbia Organization of Rising Entrepreneurs (CORE) & Columbia Venture Partners – Startups, venture capital, and entrepreneurship.\n- Columbia Undergraduate Consulting Club – Case prep and management consulting.\n- Pre-Law Society & Charles Drew Pre-Medical Society – Career prep for law and medicine.\n- Society of Women Engineers, National Society of Black Engineers & Society of Hispanic Professional Engineers – Engineering networks and career support.\n\n#### Athletics & Recreation\n\n- Club & Intramural Sports – Options include rock climbing, sailing, fencing, squash, ultimate frisbee, martial arts, and intramural leagues.\n- Outdoor & Fitness – Hiking, road runners, cycling, and ski & snowboard.\n\n##### Cultural & Identity\n\n- Cultural Unions & Associations – Groups such as the Black Students Organization, Asian American Alliance, Student Organization of Latines (SOL), African Students Association, Hillel, and Native American Council.\n\n##### Politics, Activism & Service\n\n- Policy & Political Groups – Includes College Democrats, College Republicans, and the Columbia Political Union.\n- Advocacy & Service – Includes community-focused groups like Columbia EcoReps, ColumbiaVotes, Active Minds, and health/relief chapters.\n\n##### Special Interest\n\n- Food, Games & Hobbies – Options ranging from the Culinary and Vegan societies to the Chess, Anime, and Gaming groups.\n- Campus Traditions & Misc. – Features iconic groups like Bacchanal, the Columbia Bartending Agency, and the Gardening Club.\n\n(Additional categories like Media, Performing Arts, Greek Life, and Student Government can be found on the main directory.)\n\nIf you share a few details, I can pull a tighter list of clubs to check out first:\n\n- Academic major or career path (tech, finance, pre-med, humanities, etc.)\n- Hobbies or sports you want to keep up in college\n- Time commitment you're aiming for (casual hangouts vs. competitive/pre-professional teams)\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://undergrad.admissions.columbia.edu/life/here/clubs/listings",
+        "title": "Student Groups - Columbia Undergraduate Admissions"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-12T23:42:35.003Z"
+  }
+}
