@@ -20,12 +20,7 @@ what 2a and 2b can rely on.
 6. **Score and build** `DashboardData` with the shared `scoreVisibility()`.
 
 Every engine answer is cached in `cache/real` (key: engine, query, location, run), so a
-rehearsed run replays with `CACHE_ONLY=1`. ChatGPT uses a new cache key scoped
-to the configured OpenAI model and String opt-in. For an independent OpenAI
-search reference, leave `STRING_CHATGPT` unset and use a fresh `CACHE_DIR` with
-`CACHE_ONLY` unset. The OpenAI audit requires a completed live web search,
-keeps the approximate NYC location and defaults to `gpt-6.1-terra` when
-`OPENAI_MODEL` is blank or unset.
+rehearsed run replays with `CACHE_ONLY=1`.
 
 ## Checked live (keyless String, 2026-12-12)
 

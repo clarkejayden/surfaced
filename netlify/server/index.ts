@@ -8,7 +8,7 @@
  *   GET  /api/runs/:id                   -> { status, result?, error? }
  *   GET  /api/runs/:id/events (WS)       -> ProgressEvent stream, replaying past events first
  *   GET  /api/runs/:id/events (no WS)    -> ProgressEvent[] so far (polling fallback)
- *   POST /api/simulate                   -> 501 until "test your own change" is connected
+ *   POST /api/simulate                   -> 501 until the simulator (2a) is connected
  *
  * Without engine keys, a run replays the sample dashboard with a paced feed,
  * flagged `sample: true`, so the stage demo never depends on a live call.
@@ -17,7 +17,6 @@
  */
 import { getWebSockets, onShutdown, upgradeWebSocket, type Config, type WebSocket } from "@netlify/server";
 import { sampleDashboard } from "../../src/fixtures/sample-dashboard.js";
-import { answerActivity, type Activity } from "../../src/pipeline/activity.js";
 import type { DashboardData } from "../../src/pipeline/dashboard.js";
 import { pickEngines, runOnboarding } from "../../src/pipeline/run.js";
 import { loadPrompts } from "../../src/shared/prompts.js";
@@ -28,11 +27,7 @@ export const config: Config = {
   // stickySessions needs Netlify Pro; this fork deploys on Free, so a run's
   // WebSocket can miss its instance on a cold start (see the polling fallback).
   // Curated demo caches, so CACHE_ONLY=1 runs need no live calls on stage.
-  // Only the flat cache layout: shipping cache/real's 2a/2b handoff
-  // sub-folders kept Netlify Server from starting ("no handler exported
-  // within 10000ms"). The Pastis plan is computed at build time instead
-  // (scripts/build-plan.ts -> web/dist/plans/pastis.json).
-  includedFiles: ["../../cache/*/*.json"],
+  includedFiles: ["../../cache/**"],
 };
 
 interface Run {
@@ -63,26 +58,15 @@ async function replaySample(runId: string): Promise<DashboardData> {
     await sleep(ms);
   };
   await say("scrape", `Looking up ${data.business.name} near ${data.area}… (sample data)`);
-  const me = data.business.name;
-  const rivals = data.ladder.map((r) => r.name).filter((n) => n !== me);
-  await say("scrape", `Found ${me} at ${data.business.address}, rated ${data.business.rating}`, 700, {
-    kind: "found",
-    name: me,
-    address: data.business.address,
-    rating: data.business.rating,
-  } satisfies Activity);
-  await say("scrape", `${rivals.length} places nearby compete for the same customers`, 700, { kind: "rivals", names: rivals.slice(0, 6), total: rivals.length } satisfies Activity);
-  await say("scrape", "Read your website (1,240 words)", 700, { kind: "page", url: "https://harbortestkitchen.example", ok: true, words: 1240 } satisfies Activity);
-  const shown = data.answers.slice(0, 8);
-  await say("audit", `Asking Google AI Mode and ChatGPT ${data.visibility.rows.total} questions customers ask…`, 500, {
-    kind: "plan",
-    total: shown.length,
-    engines: ["google_ai_mode", "chatgpt"],
-  } satisfies Activity);
-  for (const [i, a] of shown.entries()) {
-    const others = a.named.filter((n) => n !== me).length;
-    const activity = answerActivity({ engine: a.engine, query: a.prompt, text: a.text, citations: a.citations, named: a.named, target: me, done: i + 1, of: shown.length });
-    await say("audit", `${a.engine === "chatgpt" ? "ChatGPT" : "Google AI Mode"}: “${a.prompt}” → ${a.named_target ? "named you" : `named ${others} other places, not you`}`, 900, activity);
+  await say("scrape", `Found ${data.business.name} at ${data.business.address}, rated ${data.business.rating}`);
+  await say("scrape", `${data.ladder.length - 1} places nearby compete for the same customers`);
+  await say("scrape", "Read your website (1,240 words)");
+  await say("audit", `Asking Google AI Mode and ChatGPT ${data.visibility.rows.total} questions customers ask…`, 500, { total: Math.min(8, data.answers.length) });
+  for (const a of data.answers.slice(0, 8)) {
+    const others = a.named.filter((n) => n !== data.business.name).length;
+    await say("audit", `${a.engine === "chatgpt" ? "ChatGPT" : "Google AI Mode"}: “${a.prompt}” → ${a.named_target ? "named you" : `named ${others} other places, not you`}`, 450, {
+      named_target: a.named_target,
+    });
   }
   await say("audit", data.visibility.headline_text);
   await say("accuracy", `Checking ${data.accuracy?.measured ?? 8} facts AI tells customers about you…`);

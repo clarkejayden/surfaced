@@ -68,33 +68,6 @@ export async function fetchMarkdown(
   return { url, status, markdown: await res.text() };
 }
 
-/**
- * A screenshot of the page as a visitor sees it, for the live feed's evidence.
- * Runs in String's browser (needs a key; keyless refuses screenshots) and is
- * billed as one browser fetch. The response is the JSON envelope with
- * `screenshot: { format, base64 }` (docs.usestring.ai/screenshots/browser-actions).
- * Returns a data URI, or undefined when String gave no image.
- */
-export async function screenshotPage(url: string, opts: { quality?: number; timeoutMs?: number } = {}): Promise<string | undefined> {
-  if (!hasStringKey()) return undefined;
-  const res = await fetchOk(`${BASE}/fetch`, {
-    method: "POST",
-    headers: headers(),
-    body: JSON.stringify({
-      url,
-      format: "markdown",
-      waitUntil: "load",
-      actions: [{ type: "screenshot", quality: opts.quality ?? 55 }],
-    }),
-    timeoutMs: opts.timeoutMs ?? 60_000,
-  });
-  const raw = (await res.json()) as { screenshot?: { format?: string; base64?: string } };
-  const shot = raw.screenshot;
-  if (!shot?.base64) return undefined;
-  const type = shot.format === "jpeg" || shot.format === "jpg" ? "jpeg" : (shot.format ?? "png");
-  return `data:image/${type};base64,${shot.base64}`;
-}
-
 // ---------------------------------------------------------------------------
 // String redirect links
 

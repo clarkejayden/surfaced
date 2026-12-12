@@ -1,146 +1,21 @@
-import { createHash } from "node:crypto";
-import { readFile } from "node:fs/promises";
-import { resolve } from "node:path";
-import { fileURLToPath } from "node:url";
-import { findMentions, normalize } from "../scoring/match.js";
-import type { AnswerRecord, Business, EngineId, SimulateFn, Snapshot, SnapshotSet } from "../shared/types.js";
-import { modelGenerator, type Generator, type GeneratorRequest } from "./generate.js";
-import { editOrganicSnapshots } from "./organic.js";
-import { resultFor } from "./results-cache.js";
+/**
+ * Simulator entry point: the interface between 2a (Kuljot, simulator engine) and
+ * 2b (Jayden, fixes and accuracy). See SimulateFn in src/shared/types.ts.
+ *
+ * 2a implements this: for each prompt and each of `orders` shuffled source orders
+ * (seeded, so before and after runs are paired), an LLM writes a cited answer from
+ * the prompt's snapshots, and the answer is parsed into an AnswerRecord with
+ * source "simulated". Approaches and open questions are in the planning doc under
+ * "Simulating a changed page".
+ *
+ * 2b calls it twice, with the original and the edited SnapshotSet, and compares
+ * the two with scoreVisibility() on holdout prompts.
+ */
+import type { SimulateFn, Snapshot, SnapshotSet } from "../shared/types.js";
 
-const defaultCache = fileURLToPath(new URL("../../cache/raw/simulated/", import.meta.url));
-const foldWhitespace = (text: string) => text.replace(/\s+/g, " ").trim();
-
-interface SimulatorConfig {
-  businesses: Business[];
-  generators?: Partial<Record<EngineId, Generator>>;
-  cacheDir?: string;
-}
-
-function registry(value: unknown): Business[] {
-  const isBusiness = (b: Partial<Business> | null): b is Business =>
-    !!b && typeof b.id === "string" && !!b.id.trim() &&
-    typeof b.name === "string" && !!b.name.trim() &&
-    Array.isArray(b.aliases) && b.aliases.every((a) => typeof a === "string") &&
-    Array.isArray(b.domains) && b.domains.every((d) => typeof d === "string");
-
-  if (!Array.isArray(value) || !value.length || !value.every(isBusiness)) {
-    throw new Error("Simulator requires a non-empty canonical Business[] registry (id, name, aliases, domains)");
-  }
-  if (new Set(value.map(({ id }) => id)).size !== value.length) {
-    throw new Error("Simulator Business registry contains duplicate ids");
-  }
-  return structuredClone(value);
-}
-
-interface GeneratedAnswer {
-  raw_text: string;
-  cited_urls: string[];
-  created_at: string;
-}
-
-function render(value: unknown, { sources }: GeneratorRequest): GeneratedAnswer {
-  const recommendations = (value as { recommendations?: unknown } | null)?.recommendations;
-  if (!Array.isArray(recommendations) || recommendations.length > 5) {
-    throw new Error("Invalid simulator generator response: expected up to five recommendations");
-  }
-  const cited_urls: string[] = [];
-  const used = new Set<string>();
-  const lines = recommendations.map((recommendation) => {
-    const { name, source, excerpt } = recommendation ?? {};
-    const page = Number.isInteger(source) && source > 0 ? sources[source - 1] : undefined;
-    const label = typeof name === "string" ? foldWhitespace(name) : "";
-    const quote = typeof excerpt === "string" ? foldWhitespace(excerpt) : "";
-    const supported = page && label && label.length <= 180 && findMentions(page.markdown, [
-      { id: "candidate", name: label, aliases: [], domains: [] },
-    ]).length > 0;
-    if (!page || !supported || !quote || !foldWhitespace(page.markdown).includes(quote) || used.has(normalize(label))) {
-      throw new Error("Invalid simulator recommendation: expected a supported business, frozen source and verbatim excerpt");
-    }
-    used.add(normalize(label));
-    if (!cited_urls.includes(page.url)) cited_urls.push(page.url);
-    return `${label} — “${quote}” [${cited_urls.indexOf(page.url) + 1}]`;
-  });
-  return { raw_text: lines.join("\n"), cited_urls, created_at: new Date().toISOString() };
-}
-
-async function loadRegistry(): Promise<Business[]> {
-  const path = process.env.SIMULATOR_BUSINESSES_FILE?.trim();
-  if (!path) throw new Error("Set SIMULATOR_BUSINESSES_FILE to a JSON file containing the canonical Business[] registry");
-  let value: unknown;
-  try {
-    value = JSON.parse(await readFile(path, "utf8"));
-  } catch {
-    throw new Error("Could not read SIMULATOR_BUSINESSES_FILE as JSON for the canonical Business registry");
-  }
-  return registry(value);
-}
-
-function buildSimulator(
-  getBusinesses: () => Promise<Business[]>,
-  { generators, cacheDir }: Omit<SimulatorConfig, "businesses"> = {},
-): SimulateFn {
-  return async (prompts, set, { engine, orders, seed }) => {
-    if (!Number.isSafeInteger(orders) || orders < 1 || !Number.isSafeInteger(seed)) {
-      throw new Error("Simulator requires positive integer orders and an integer seed");
-    }
-    const pagesByPrompt = prompts.map(({ id }) => Object.hasOwn(set.context, id) ? set.context[id]! : []);
-    const businesses = pagesByPrompt.some((pages) => pages.length > 0) ? await getBusinesses() : [];
-    const generator = generators?.[engine] ?? modelGenerator(engine);
-    const directory = resolve(cacheDir ?? process.env.SIMULATOR_CACHE_DIR ?? defaultCache);
-    const cacheOnly = process.env.CACHE_ONLY === "1";
-    const jobs = prompts.flatMap((prompt, index) => {
-      const ids = pagesByPrompt[index]!;
-      return Array.from({ length: orders }, async (_, run): Promise<AnswerRecord> => {
-        const record: AnswerRecord = {
-          prompt: prompt.id, run, engine, source: "simulated", snapshot_set_id: set.id,
-          status: "no_answer", businesses_mentioned_in_order: [], cited_urls: [], raw_text: "",
-          created_at: new Date().toISOString(),
-        };
-        if (!ids.length) return record;
-        try {
-          // Position-based shuffle with a seed independent of snapshot IDs/content.
-          const orderSeed = createHash("sha256").update(JSON.stringify([seed, prompt.id, run])).digest().readUInt32BE();
-          const pages = seededShuffle(ids, orderSeed).map((id) => {
-            if (!Object.hasOwn(set.snapshots, id)) throw new Error(`Missing frozen snapshot "${id}" for prompt "${prompt.id}"`);
-            const page = set.snapshots[id]!;
-            const url = new URL(page.url);
-            if (!["https:", "http:"].includes(url.protocol) || url.username || url.password) {
-              throw new Error(`Invalid public URL on frozen snapshot "${id}"`);
-            }
-            return page;
-          });
-          if (pages.every(({ markdown }) => !markdown.trim())) return record;
-
-          const request: GeneratorRequest = {
-            prompt: prompt.text, run, seed: orderSeed,
-            sources: pages.map(({ url, markdown }) => ({ url, markdown })),
-          };
-          const key = createHash("sha256").update(JSON.stringify(["open-names-v1", engine, generator.id, prompt.id, request])).digest("hex");
-          const answer = await resultFor(directory, key, cacheOnly, async () =>
-            render(await generator.generate(request), request)) as GeneratedAnswer;
-          return {
-            ...record, ...answer,
-            status: answer.raw_text ? "ok" : "no_answer",
-            businesses_mentioned_in_order: findMentions(answer.raw_text, businesses),
-          };
-        } catch (error) {
-          return { ...record, status: "error", error: error instanceof Error ? error.message : "Simulator generation failed" };
-        }
-      });
-    });
-    return Promise.all(jobs);
-  };
-}
-
-/** Bind the same canonical registry used by the real audit and shared scoring. */
-export function createSimulator({ businesses, ...config }: SimulatorConfig): SimulateFn {
-  const validated = registry(businesses);
-  return buildSimulator(async () => validated, config);
-}
-
-/** Environment-configured SimulateFn for callers that do not inject dependencies. */
-export const simulate: SimulateFn = buildSimulator(loadRegistry);
+export const simulate: SimulateFn = async () => {
+  throw new Error("simulate: not implemented yet (workstream 2a)");
+};
 
 /** Deterministic shuffle so paired before/after runs see identical source orders. */
 export function seededShuffle<T>(items: T[], seed: number): T[] {
@@ -156,17 +31,15 @@ export function seededShuffle<T>(items: T[], seed: number): T[] {
 
 /** Copy a snapshot set with one page replaced: the counterfactual "after" set. */
 export function withEditedSnapshot(set: SnapshotSet, original: Snapshot, markdown: string, newSetId: string): SnapshotSet {
-  if (original.retrieval || (Object.hasOwn(set.snapshots, original.id) && set.snapshots[original.id]?.retrieval)) {
-    return editOrganicSnapshots(set, original, markdown, newSetId);
-  }
   const edited: Snapshot = {
     ...original,
     id: `${original.id}~edit`,
     markdown,
     edited_from: original.id,
   };
-  const context = Object.fromEntries(Object.entries(set.context).map(([promptId, ids]) => [
-    promptId, ids.map((id) => (id === original.id ? edited.id : id)),
-  ]));
+  const context: SnapshotSet["context"] = {};
+  for (const [promptId, ids] of Object.entries(set.context)) {
+    context[promptId] = ids.map((id) => (id === original.id ? edited.id : id));
+  }
   return { id: newSetId, context, snapshots: { ...set.snapshots, [edited.id]: edited } };
 }

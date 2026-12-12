@@ -10,7 +10,6 @@
  * - OpenAI: Responses API with the `web_search` tool and an approximate
  *   `user_location`. Model from OPENAI_MODEL (default below).
  */
-import { openAIModel } from "../shared/openai-model.js";
 import { fetchOk, withRetry } from "../util/async.js";
 import { providerUrl } from "../util/providers.js";
 
@@ -61,11 +60,8 @@ async function viaString(query: string, loc: ChatGptLocation): Promise<ChatGptAn
 }
 
 interface OpenAiResponse {
-  status?: string;
   output?: Array<{
     type: string;
-    status?: string;
-    action?: { type: string };
     content?: Array<{
       type: string;
       text?: string;
@@ -82,24 +78,18 @@ async function viaOpenAi(query: string, loc: ChatGptLocation): Promise<ChatGptAn
       method: "POST",
       headers: { "Content-Type": "application/json", Authorization: `Bearer ${key}` },
       body: JSON.stringify({
-        model: openAIModel(),
-        tools: [{ type: "web_search", external_web_access: true, user_location: { type: "approximate", ...loc } }],
-        tool_choice: "required",
+        model: process.env.OPENAI_MODEL ?? "gpt-5-mini",
+        tools: [{ type: "web_search", user_location: { type: "approximate", ...loc } }],
+        tool_choice: "auto",
         input: query,
       }),
       timeoutMs: 120_000,
     }),
   );
   const raw = (await res.json()) as OpenAiResponse;
-  if (raw.status !== "completed") throw new Error("OpenAI did not complete the ChatGPT audit answer");
-  const output = raw.output ?? [];
-  if (!output.some((item) => item.type === "web_search_call" &&
-      item.status === "completed" && item.action?.type === "search")) {
-    throw new Error("OpenAI ChatGPT audit returned no completed web search");
-  }
   let text = "";
   const citations: ChatGptCitation[] = [];
-  for (const item of output) {
+  for (const item of raw.output ?? []) {
     if (item.type !== "message") continue;
     for (const part of item.content ?? []) {
       if (part.type !== "output_text" || !part.text) continue;
@@ -115,7 +105,6 @@ async function viaOpenAi(query: string, loc: ChatGptLocation): Promise<ChatGptAn
       }
     }
   }
-  if (!text.trim()) throw new Error("OpenAI ChatGPT audit returned no answer text");
   return { text, citations, via: "openai" };
 }
 

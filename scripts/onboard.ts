@@ -1,8 +1,7 @@
 /**
  * Run a live onboarding from the terminal and save the dashboard JSON:
  *   npm run onboard -- "Pastis" [--full] [--website https://pastisnyc.com]
- * Needs STRING_API_KEY (and OPENAI_API_KEY for the OpenAI ChatGPT audit in full mode).
- * OPENAI_MODEL can override the gpt-6.1-terra web-search default.
+ * Needs STRING_API_KEY (and OPENAI_API_KEY for ChatGPT in full mode).
  */
 import { mkdir, writeFile } from "node:fs/promises";
 import { runOnboarding } from "../src/pipeline/run.js";

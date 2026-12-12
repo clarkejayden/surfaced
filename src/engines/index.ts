@@ -4,7 +4,6 @@
  * which is what paragraph tracing and the "What AI says" screen use.
  */
 import { cached } from "../cache/cache.js";
-import { openAIModel } from "../shared/openai-model.js";
 import type { EngineId } from "../shared/types.js";
 import { askChatGpt, hasChatGpt, NYC, stripUtm } from "./chatgpt.js";
 import { askAiMode, hasStringKey, stripHighlights, type Coordinates } from "./string.js";
@@ -40,11 +39,7 @@ export function engineAvailable(engine: EngineId): boolean {
 /** Ask one engine once. `run` is part of the cache key, so repeats are separate answers. */
 export async function askEngine(engine: EngineId, query: string, area: AreaSpec, run: number): Promise<EngineAnswer> {
   const key = { v: 1, engine, query, location: area.location, coordinates: area.coordinates, run };
-  // Older ChatGPT answers may predate the required search or use a different model.
-  const cacheKey = engine === "chatgpt"
-    ? { ...key, v: 2, model: openAIModel(), stringChatGpt: process.env.STRING_CHATGPT === "1" }
-    : key;
-  const answer = await cached("real", cacheKey, async (): Promise<EngineAnswer> => {
+  const answer = await cached("real", key, async (): Promise<EngineAnswer> => {
     const fetched_at = new Date().toISOString();
     if (engine === "google_ai_mode") {
       const a = await askAiMode(query, { location: area.location, coordinates: area.coordinates });
