@@ -19,6 +19,7 @@ import type { FixView } from "../pipeline/dashboard.js";
 import { createSimulator, withEditedSnapshot } from "../simulator/simulate.js";
 import type { AnswerRecord, Business, Prompt, SimulateFn, SnapshotSet } from "../shared/types.js";
 
+import { winningExamples } from "./honesty.js";
 import pastisBusinesses from "./data/pastis/businesses.json" with { type: "json" };
 import pastisDraft from "./data/pastis/facts-draft.json" with { type: "json" };
 import pastisFrozen from "./data/pastis/frozen.json" with { type: "json" };
@@ -114,7 +115,8 @@ export function expectedCalls(prompts: Prompt[], candidates: number): number {
 }
 
 function examplesFrom(result: TournamentResult, prompts: Prompt[], target: string, limit = 3): PairedExample[] {
-  if (!result.winner) return [];
+  // Proof only for a fix that helped on questions it wasn't picked on.
+  if (!result.winner || !result.heldout?.lift_points || result.heldout.lift_points <= 0) return [];
   const text = new Map(prompts.map((p) => [p.id, p.text]));
   const key = (r: AnswerRecord) => `${r.prompt}#${r.run}`;
   const after = new Map(result.records.candidates[result.winner.id]!.filter((r) => r.status === "ok").map((r) => [key(r), r]));
@@ -126,11 +128,9 @@ function examplesFrom(result: TournamentResult, prompts: Prompt[], target: strin
   const pairs = result.records.baseline
     .filter((b) => b.status === "ok" && after.has(key(b)))
     .map((b) => ({ prompt: text.get(b.prompt) ?? b.prompt, run: b.run, before: view(b), after: view(after.get(key(b))!) }));
-  // Lead with answers the fix changed in the owner's favour, then any change at all.
-  const score = (p: PairedExample) => (!p.before.named_target && p.after.named_target ? 2 : p.before.named_target !== p.after.named_target ? 1 : 0);
+  // Only answers the fix turned in the owner's favour: skipped before, named after.
   const seen = new Set<string>();
-  return pairs
-    .sort((a, b) => score(b) - score(a))
+  return winningExamples(pairs)
     .filter((p) => (seen.has(p.prompt) ? false : (seen.add(p.prompt), true)))
     .slice(0, limit);
 }
