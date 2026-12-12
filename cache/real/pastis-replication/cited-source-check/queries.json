@@ -1,0 +1,1003 @@
+[
+  {
+    "id": "replication.date_night.1",
+    "eligibleCount": 5,
+    "excluded": {},
+    "selected": [
+      {
+        "url": "http://www.oneifbyland.com/",
+        "run": 0,
+        "citationOrder": 1,
+        "eligibleOrder": 1,
+        "id": "9bbc45ac12e8610f"
+      },
+      {
+        "url": "http://www.osterianonnino.com/",
+        "run": 0,
+        "citationOrder": 2,
+        "eligibleOrder": 2,
+        "id": "edf15d70d4e6e80a"
+      },
+      {
+        "url": "http://www.salinasnyc.com/",
+        "run": 0,
+        "citationOrder": 3,
+        "eligibleOrder": 3,
+        "id": "cc26c464723454ac"
+      }
+    ],
+    "observedMentions": 0,
+    "ordinarySourceURLsWithTarget": [
+      "https://www.google.com/maps?cid=2897382073355641165"
+    ],
+    "readable": 3,
+    "pageMatches": [],
+    "pastisCardRuns": [],
+    "pastisHomepageCitedRuns": [],
+    "pastisHomepageEligible": null,
+    "ordinaryFetchedPageURLsWithTarget": [],
+    "readableOrdinaryFetchedPages": 1
+  },
+  {
+    "id": "replication.date_night.2",
+    "eligibleCount": 8,
+    "excluded": {},
+    "selected": [
+      {
+        "url": "https://www.chelsealivingroomnyc.com/",
+        "run": 0,
+        "citationOrder": 1,
+        "eligibleOrder": 1,
+        "id": "1a115e9ee41bd906"
+      },
+      {
+        "url": "https://www.marsannenyc.com/",
+        "run": 0,
+        "citationOrder": 2,
+        "eligibleOrder": 2,
+        "id": "330bc14b653c12c1"
+      },
+      {
+        "url": "http://www.shukettenyc.com/",
+        "run": 0,
+        "citationOrder": 3,
+        "eligibleOrder": 3,
+        "id": "cea9f016ad03afae"
+      }
+    ],
+    "observedMentions": 0,
+    "ordinarySourceURLsWithTarget": [
+      "https://www.instagram.com/reel/DgvlGWazqZM/"
+    ],
+    "readable": 3,
+    "pageMatches": [],
+    "pastisCardRuns": [],
+    "pastisHomepageCitedRuns": [],
+    "pastisHomepageEligible": null,
+    "ordinaryFetchedPageURLsWithTarget": [],
+    "readableOrdinaryFetchedPages": 3
+  },
+  {
+    "id": "replication.date_night.3",
+    "eligibleCount": 9,
+    "excluded": {},
+    "selected": [
+      {
+        "url": "https://estellesnyc.com/",
+        "run": 0,
+        "citationOrder": 1,
+        "eligibleOrder": 1,
+        "id": "064793894fa9bc40"
+      },
+      {
+        "url": "https://www.themarylanenyc.com/",
+        "run": 0,
+        "citationOrder": 2,
+        "eligibleOrder": 2,
+        "id": "038418938154b35f"
+      },
+      {
+        "url": "https://www.loulounyc.com/",
+        "run": 0,
+        "citationOrder": 3,
+        "eligibleOrder": 3,
+        "id": "ea9618f09289ea57"
+      }
+    ],
+    "observedMentions": 2,
+    "ordinarySourceURLsWithTarget": [],
+    "readable": 3,
+    "pageMatches": [],
+    "pastisCardRuns": [
+      1,
+      2
+    ],
+    "pastisHomepageCitedRuns": [
+      1,
+      2
+    ],
+    "pastisHomepageEligible": {
+      "url": "https://pastisnyc.com/",
+      "run": 1,
+      "citationOrder": 1,
+      "eligibleOrder": 5
+    },
+    "ordinaryFetchedPageURLsWithTarget": [],
+    "readableOrdinaryFetchedPages": 1
+  },
+  {
+    "id": "replication.date_night.4",
+    "eligibleCount": 8,
+    "excluded": {},
+    "selected": [
+      {
+        "url": "https://pastisnyc.com/",
+        "run": 0,
+        "citationOrder": 1,
+        "eligibleOrder": 1,
+        "id": "8b9511867a8de9cf"
+      },
+      {
+        "url": "http://www.salinasnyc.com/",
+        "run": 0,
+        "citationOrder": 2,
+        "eligibleOrder": 2,
+        "id": "cc26c464723454ac"
+      },
+      {
+        "url": "https://west10west.com/",
+        "run": 0,
+        "citationOrder": 3,
+        "eligibleOrder": 3,
+        "id": "e74e0754df30fcf3"
+      }
+    ],
+    "observedMentions": 2,
+    "ordinarySourceURLsWithTarget": [],
+    "readable": 3,
+    "pageMatches": [
+      "8b9511867a8de9cf"
+    ],
+    "pastisCardRuns": [
+      0,
+      2
+    ],
+    "pastisHomepageCitedRuns": [
+      0,
+      2
+    ],
+    "pastisHomepageEligible": {
+      "url": "https://pastisnyc.com/",
+      "run": 0,
+      "citationOrder": 1,
+      "eligibleOrder": 1,
+      "id": "8b9511867a8de9cf"
+    },
+    "ordinaryFetchedPageURLsWithTarget": [],
+    "readableOrdinaryFetchedPages": 2
+  },
+  {
+    "id": "replication.date_night.5",
+    "eligibleCount": 9,
+    "excluded": {},
+    "selected": [
+      {
+        "url": "http://www.osterianonnino.com/",
+        "run": 0,
+        "citationOrder": 1,
+        "eligibleOrder": 1,
+        "id": "edf15d70d4e6e80a"
+      },
+      {
+        "url": "https://tavernonjane.com/",
+        "run": 0,
+        "citationOrder": 2,
+        "eligibleOrder": 2,
+        "id": "cb24ca81778e2a29"
+      },
+      {
+        "url": "http://www.jackandcharlies118.com/",
+        "run": 0,
+        "citationOrder": 3,
+        "eligibleOrder": 3,
+        "id": "a4cf26a618ea886d"
+      }
+    ],
+    "observedMentions": 0,
+    "ordinarySourceURLsWithTarget": [],
+    "readable": 3,
+    "pageMatches": [],
+    "pastisCardRuns": [
+      1
+    ],
+    "pastisHomepageCitedRuns": [
+      1
+    ],
+    "pastisHomepageEligible": {
+      "url": "https://pastisnyc.com/",
+      "run": 1,
+      "citationOrder": 4,
+      "eligibleOrder": 6
+    },
+    "ordinaryFetchedPageURLsWithTarget": [],
+    "readableOrdinaryFetchedPages": 3
+  },
+  {
+    "id": "replication.cheap_eats.1",
+    "eligibleCount": 11,
+    "excluded": {},
+    "selected": [
+      {
+        "url": "http://www.veryfreshnoodles.com/",
+        "run": 0,
+        "citationOrder": 1,
+        "eligibleOrder": 1,
+        "id": "cfc2422c8f6d93b9"
+      },
+      {
+        "url": "http://www.mokbar.com/",
+        "run": 0,
+        "citationOrder": 2,
+        "eligibleOrder": 2,
+        "id": "3f1fb8b66eae8e63"
+      },
+      {
+        "url": "https://www.bigtings.net/",
+        "run": 0,
+        "citationOrder": 3,
+        "eligibleOrder": 3,
+        "id": "91fc2cd962b052c6"
+      }
+    ],
+    "observedMentions": 0,
+    "ordinarySourceURLsWithTarget": [],
+    "readable": 2,
+    "pageMatches": [],
+    "pastisCardRuns": [],
+    "pastisHomepageCitedRuns": [],
+    "pastisHomepageEligible": null,
+    "ordinaryFetchedPageURLsWithTarget": [],
+    "readableOrdinaryFetchedPages": 2
+  },
+  {
+    "id": "replication.cheap_eats.2",
+    "eligibleCount": 7,
+    "excluded": {},
+    "selected": [
+      {
+        "url": "https://www.rosettapizzany.com/",
+        "run": 0,
+        "citationOrder": 1,
+        "eligibleOrder": 1,
+        "id": "0025e627d1b768d2"
+      },
+      {
+        "url": "https://www.eatoffbeat.com/",
+        "run": 0,
+        "citationOrder": 2,
+        "eligibleOrder": 2,
+        "id": "bffced2c70a60cd3"
+      },
+      {
+        "url": "http://ilovecoppelia.com/",
+        "run": 0,
+        "citationOrder": 3,
+        "eligibleOrder": 3,
+        "id": "50cb11a841432a57"
+      }
+    ],
+    "observedMentions": 0,
+    "ordinarySourceURLsWithTarget": [],
+    "readable": 3,
+    "pageMatches": [],
+    "pastisCardRuns": [],
+    "pastisHomepageCitedRuns": [],
+    "pastisHomepageEligible": null,
+    "ordinaryFetchedPageURLsWithTarget": [],
+    "readableOrdinaryFetchedPages": 2
+  },
+  {
+    "id": "replication.cheap_eats.3",
+    "eligibleCount": 12,
+    "excluded": {},
+    "selected": [
+      {
+        "url": "https://m.yelp.com/search",
+        "run": 0,
+        "citationOrder": 1,
+        "eligibleOrder": 1,
+        "id": "537231e1132284c9"
+      },
+      {
+        "url": "https://www.rosettapizzany.com/",
+        "run": 0,
+        "citationOrder": 2,
+        "eligibleOrder": 2,
+        "id": "0025e627d1b768d2"
+      },
+      {
+        "url": "http://simopizza.com/",
+        "run": 0,
+        "citationOrder": 3,
+        "eligibleOrder": 3,
+        "id": "fd2cc7e66641762c"
+      }
+    ],
+    "observedMentions": 0,
+    "ordinarySourceURLsWithTarget": [],
+    "readable": 3,
+    "pageMatches": [],
+    "pastisCardRuns": [],
+    "pastisHomepageCitedRuns": [],
+    "pastisHomepageEligible": null,
+    "ordinaryFetchedPageURLsWithTarget": [],
+    "readableOrdinaryFetchedPages": 1
+  },
+  {
+    "id": "replication.cheap_eats.4",
+    "eligibleCount": 9,
+    "excluded": {
+      "social": 3
+    },
+    "selected": [
+      {
+        "url": "https://www.losmariscos1.com/",
+        "run": 0,
+        "citationOrder": 1,
+        "eligibleOrder": 1,
+        "id": "3a55ac5a9483a94a"
+      },
+      {
+        "url": "https://bleeckerstreetpizza.com/",
+        "run": 0,
+        "citationOrder": 3,
+        "eligibleOrder": 2,
+        "id": "308698d59091f586"
+      },
+      {
+        "url": "https://www.mamouns.com/location/mamouns-greenwich-village-nyc/",
+        "run": 0,
+        "citationOrder": 4,
+        "eligibleOrder": 3,
+        "id": "d9f689096e9aba46"
+      }
+    ],
+    "observedMentions": 0,
+    "ordinarySourceURLsWithTarget": [],
+    "readable": 3,
+    "pageMatches": [],
+    "pastisCardRuns": [],
+    "pastisHomepageCitedRuns": [],
+    "pastisHomepageEligible": null,
+    "ordinaryFetchedPageURLsWithTarget": [],
+    "readableOrdinaryFetchedPages": 2
+  },
+  {
+    "id": "replication.cheap_eats.5",
+    "eligibleCount": 6,
+    "excluded": {
+      "social": 2
+    },
+    "selected": [
+      {
+        "url": "https://simopizza.com/menu",
+        "run": 0,
+        "citationOrder": 1,
+        "eligibleOrder": 1,
+        "id": "98949ad61c3f2363"
+      },
+      {
+        "url": "https://m.yelp.com/search",
+        "run": 0,
+        "citationOrder": 2,
+        "eligibleOrder": 2,
+        "id": "537231e1132284c9"
+      },
+      {
+        "url": "https://www.yelp.com/search",
+        "run": 0,
+        "citationOrder": 3,
+        "eligibleOrder": 3,
+        "id": "bd1d8ae1e98b8e7a"
+      }
+    ],
+    "observedMentions": 0,
+    "ordinarySourceURLsWithTarget": [],
+    "readable": 3,
+    "pageMatches": [],
+    "pastisCardRuns": [],
+    "pastisHomepageCitedRuns": [],
+    "pastisHomepageEligible": null,
+    "ordinaryFetchedPageURLsWithTarget": [],
+    "readableOrdinaryFetchedPages": 3
+  },
+  {
+    "id": "replication.group_dinner.1",
+    "eligibleCount": 8,
+    "excluded": {},
+    "selected": [
+      {
+        "url": "http://www.barbutonyc.com/",
+        "run": 0,
+        "citationOrder": 1,
+        "eligibleOrder": 1,
+        "id": "cf277fcac13bfb40"
+      },
+      {
+        "url": "http://www.osterianonnino.com/",
+        "run": 0,
+        "citationOrder": 2,
+        "eligibleOrder": 2,
+        "id": "edf15d70d4e6e80a"
+      },
+      {
+        "url": "https://www.serafinarestaurant.com/meatpacking",
+        "run": 0,
+        "citationOrder": 3,
+        "eligibleOrder": 3,
+        "id": "182a804c7d4b8a6a"
+      }
+    ],
+    "observedMentions": 1,
+    "ordinarySourceURLsWithTarget": [],
+    "readable": 3,
+    "pageMatches": [],
+    "pastisCardRuns": [
+      1
+    ],
+    "pastisHomepageCitedRuns": [
+      1
+    ],
+    "pastisHomepageEligible": {
+      "url": "https://pastisnyc.com/",
+      "run": 1,
+      "citationOrder": 4,
+      "eligibleOrder": 6
+    },
+    "ordinaryFetchedPageURLsWithTarget": [],
+    "readableOrdinaryFetchedPages": 1
+  },
+  {
+    "id": "replication.group_dinner.2",
+    "eligibleCount": 7,
+    "excluded": {},
+    "selected": [
+      {
+        "url": "http://www.barbutonyc.com/",
+        "run": 0,
+        "citationOrder": 1,
+        "eligibleOrder": 1,
+        "id": "cf277fcac13bfb40"
+      },
+      {
+        "url": "https://www.thestandardgrill.com/",
+        "run": 0,
+        "citationOrder": 2,
+        "eligibleOrder": 2,
+        "id": "3b10719eaab6aa94"
+      },
+      {
+        "url": "https://www.catchrestaurants.com/location/catch-nyc/",
+        "run": 0,
+        "citationOrder": 3,
+        "eligibleOrder": 3,
+        "id": "94b2c0f396f03bfa"
+      }
+    ],
+    "observedMentions": 0,
+    "ordinarySourceURLsWithTarget": [],
+    "readable": 3,
+    "pageMatches": [],
+    "pastisCardRuns": [],
+    "pastisHomepageCitedRuns": [],
+    "pastisHomepageEligible": null,
+    "ordinaryFetchedPageURLsWithTarget": [],
+    "readableOrdinaryFetchedPages": 2
+  },
+  {
+    "id": "replication.group_dinner.3",
+    "eligibleCount": 8,
+    "excluded": {},
+    "selected": [
+      {
+        "url": "https://www.serafinarestaurant.com/meatpacking",
+        "run": 0,
+        "citationOrder": 1,
+        "eligibleOrder": 1,
+        "id": "182a804c7d4b8a6a"
+      },
+      {
+        "url": "https://www.thestandardgrill.com/",
+        "run": 0,
+        "citationOrder": 2,
+        "eligibleOrder": 2,
+        "id": "3b10719eaab6aa94"
+      },
+      {
+        "url": "https://www.standardhotels.com/new-york/features/biergarten-nyc/",
+        "run": 1,
+        "citationOrder": 1,
+        "eligibleOrder": 3,
+        "id": "bffee35e524fb6b6"
+      }
+    ],
+    "observedMentions": 0,
+    "ordinarySourceURLsWithTarget": [],
+    "readable": 3,
+    "pageMatches": [],
+    "pastisCardRuns": [],
+    "pastisHomepageCitedRuns": [],
+    "pastisHomepageEligible": null,
+    "ordinaryFetchedPageURLsWithTarget": [],
+    "readableOrdinaryFetchedPages": 1
+  },
+  {
+    "id": "replication.group_dinner.4",
+    "eligibleCount": 10,
+    "excluded": {},
+    "selected": [
+      {
+        "url": "https://rhguesthouse.com/diningroom",
+        "run": 0,
+        "citationOrder": 1,
+        "eligibleOrder": 1,
+        "id": "7619e19a57faa3ed"
+      },
+      {
+        "url": "https://www.themarylanenyc.com/",
+        "run": 0,
+        "citationOrder": 2,
+        "eligibleOrder": 2,
+        "id": "038418938154b35f"
+      },
+      {
+        "url": "https://www.opentable.com/features/best-restaurants-for-groups-meatpacking-district-ny",
+        "run": 0,
+        "citationOrder": 3,
+        "eligibleOrder": 3,
+        "id": "d9ca2855c8d31604"
+      }
+    ],
+    "observedMentions": 1,
+    "ordinarySourceURLsWithTarget": [],
+    "readable": 3,
+    "pageMatches": [],
+    "pastisCardRuns": [
+      2
+    ],
+    "pastisHomepageCitedRuns": [
+      1,
+      2
+    ],
+    "pastisHomepageEligible": {
+      "url": "https://pastisnyc.com/",
+      "run": 1,
+      "citationOrder": 1,
+      "eligibleOrder": 4
+    },
+    "ordinaryFetchedPageURLsWithTarget": [],
+    "readableOrdinaryFetchedPages": 1
+  },
+  {
+    "id": "replication.group_dinner.5",
+    "eligibleCount": 5,
+    "excluded": {},
+    "selected": [
+      {
+        "url": "https://estellesnyc.com/",
+        "run": 0,
+        "citationOrder": 1,
+        "eligibleOrder": 1,
+        "id": "064793894fa9bc40"
+      },
+      {
+        "url": "https://www.themarylanenyc.com/",
+        "run": 0,
+        "citationOrder": 2,
+        "eligibleOrder": 2,
+        "id": "038418938154b35f"
+      },
+      {
+        "url": "http://www.osterianonnino.com/",
+        "run": 0,
+        "citationOrder": 3,
+        "eligibleOrder": 3,
+        "id": "edf15d70d4e6e80a"
+      }
+    ],
+    "observedMentions": 0,
+    "ordinarySourceURLsWithTarget": [],
+    "readable": 3,
+    "pageMatches": [],
+    "pastisCardRuns": [],
+    "pastisHomepageCitedRuns": [],
+    "pastisHomepageEligible": null,
+    "ordinaryFetchedPageURLsWithTarget": [],
+    "readableOrdinaryFetchedPages": 0
+  },
+  {
+    "id": "replication.quick_lunch.1",
+    "eligibleCount": 8,
+    "excluded": {
+      "social": 1
+    },
+    "selected": [
+      {
+        "url": "https://s.allsetnow.com/ARFXB04",
+        "run": 0,
+        "citationOrder": 1,
+        "eligibleOrder": 1,
+        "id": "dca3c7e9aa5fda8a"
+      },
+      {
+        "url": "http://www.modernbreadandbagel.com/",
+        "run": 0,
+        "citationOrder": 2,
+        "eligibleOrder": 2,
+        "id": "2470034d978edc93"
+      },
+      {
+        "url": "http://ilovecoppelia.com/",
+        "run": 0,
+        "citationOrder": 3,
+        "eligibleOrder": 3,
+        "id": "50cb11a841432a57"
+      }
+    ],
+    "observedMentions": 0,
+    "ordinarySourceURLsWithTarget": [],
+    "readable": 2,
+    "pageMatches": [],
+    "pastisCardRuns": [],
+    "pastisHomepageCitedRuns": [],
+    "pastisHomepageEligible": null,
+    "ordinaryFetchedPageURLsWithTarget": [],
+    "readableOrdinaryFetchedPages": 0
+  },
+  {
+    "id": "replication.quick_lunch.2",
+    "eligibleCount": 5,
+    "excluded": {
+      "social": 2
+    },
+    "selected": [
+      {
+        "url": "http://shakeshack.com/",
+        "run": 0,
+        "citationOrder": 2,
+        "eligibleOrder": 1,
+        "id": "d3d664f9648bc20b"
+      },
+      {
+        "url": "http://www.kimbaplab.com/",
+        "run": 0,
+        "citationOrder": 3,
+        "eligibleOrder": 2,
+        "id": "002f7dc6d4be4c2b"
+      },
+      {
+        "url": "https://www.lasandwicherienyc.com/",
+        "run": 0,
+        "citationOrder": 4,
+        "eligibleOrder": 3,
+        "id": "86e2ed03d07db5cc"
+      }
+    ],
+    "observedMentions": 0,
+    "ordinarySourceURLsWithTarget": [],
+    "readable": 3,
+    "pageMatches": [],
+    "pastisCardRuns": [],
+    "pastisHomepageCitedRuns": [],
+    "pastisHomepageEligible": null,
+    "ordinaryFetchedPageURLsWithTarget": [],
+    "readableOrdinaryFetchedPages": 3
+  },
+  {
+    "id": "replication.quick_lunch.3",
+    "eligibleCount": 5,
+    "excluded": {},
+    "selected": [
+      {
+        "url": "https://www.justsalad.com/",
+        "run": 0,
+        "citationOrder": 1,
+        "eligibleOrder": 1,
+        "id": "adb3e2e56c2d1c12"
+      },
+      {
+        "url": "https://www.friedmansrestaurant.com/",
+        "run": 0,
+        "citationOrder": 2,
+        "eligibleOrder": 2,
+        "id": "2208c784bd6cf5cf"
+      },
+      {
+        "url": "http://readytoeatnyc.com/",
+        "run": 0,
+        "citationOrder": 3,
+        "eligibleOrder": 3,
+        "id": "0a502b360c9c02b6"
+      }
+    ],
+    "observedMentions": 0,
+    "ordinarySourceURLsWithTarget": [],
+    "readable": 3,
+    "pageMatches": [],
+    "pastisCardRuns": [],
+    "pastisHomepageCitedRuns": [],
+    "pastisHomepageEligible": null,
+    "ordinaryFetchedPageURLsWithTarget": [],
+    "readableOrdinaryFetchedPages": 3
+  },
+  {
+    "id": "replication.quick_lunch.4",
+    "eligibleCount": 11,
+    "excluded": {
+      "social": 1
+    },
+    "selected": [
+      {
+        "url": "https://www.frenchettebakerywhitney.com/",
+        "run": 0,
+        "citationOrder": 1,
+        "eligibleOrder": 1,
+        "id": "6f0213bc74d7eaeb"
+      },
+      {
+        "url": "https://m.yelp.com/biz/bonsignour-new-york",
+        "run": 0,
+        "citationOrder": 2,
+        "eligibleOrder": 2,
+        "id": "98710e769ef2c8cb"
+      },
+      {
+        "url": "https://m.yelp.com/biz/maman-new-york-22",
+        "run": 0,
+        "citationOrder": 3,
+        "eligibleOrder": 3,
+        "id": "bbffeb61afc1b059"
+      }
+    ],
+    "observedMentions": 0,
+    "ordinarySourceURLsWithTarget": [
+      "https://www.reddit.com/r/FoodNYC/comments/1j0q9m5/lunch_nearish_whitney/",
+      "https://www.yelp.com/search?cflt=restaurants&find_near=whitney-museum-of-american-art-new-york-4"
+    ],
+    "readable": 3,
+    "pageMatches": [],
+    "pastisCardRuns": [],
+    "pastisHomepageCitedRuns": [],
+    "pastisHomepageEligible": null,
+    "ordinaryFetchedPageURLsWithTarget": [],
+    "readableOrdinaryFetchedPages": 3
+  },
+  {
+    "id": "replication.quick_lunch.5",
+    "eligibleCount": 6,
+    "excluded": {
+      "social": 4
+    },
+    "selected": [
+      {
+        "url": "https://www.standardhotels.com/new-york/features/the-living-room",
+        "run": 0,
+        "citationOrder": 1,
+        "eligibleOrder": 1,
+        "id": "7a8761be03f1ae13"
+      },
+      {
+        "url": "https://mamannyc.com/locations/meatpacking",
+        "run": 0,
+        "citationOrder": 2,
+        "eligibleOrder": 2,
+        "id": "8939528183596a27"
+      },
+      {
+        "url": "http://www.veryfreshnoodles.com/",
+        "run": 0,
+        "citationOrder": 4,
+        "eligibleOrder": 3,
+        "id": "cfc2422c8f6d93b9"
+      }
+    ],
+    "observedMentions": 0,
+    "ordinarySourceURLsWithTarget": [
+      "https://www.lemon8-app.com/experience/best-lunch-places-in-the-meatpacking-district?region=us"
+    ],
+    "readable": 2,
+    "pageMatches": [],
+    "pastisCardRuns": [],
+    "pastisHomepageCitedRuns": [],
+    "pastisHomepageEligible": null,
+    "ordinaryFetchedPageURLsWithTarget": [
+      "https://www.lemon8-app.com/experience/best-lunch-places-in-the-meatpacking-district?region=us"
+    ],
+    "readableOrdinaryFetchedPages": 1
+  },
+  {
+    "id": "replication.drinks.1",
+    "eligibleCount": 5,
+    "excluded": {},
+    "selected": [
+      {
+        "url": "https://estellesnyc.com/",
+        "run": 0,
+        "citationOrder": 1,
+        "eligibleOrder": 1,
+        "id": "064793894fa9bc40"
+      },
+      {
+        "url": "https://www.krewe.com/pages/holiday",
+        "run": 0,
+        "citationOrder": 2,
+        "eligibleOrder": 2,
+        "id": "a8ba52b5d5148e39"
+      },
+      {
+        "url": "http://www.thelavauxwinebar.com/",
+        "run": 0,
+        "citationOrder": 3,
+        "eligibleOrder": 3,
+        "id": "b4fabe4bc6551acc"
+      }
+    ],
+    "observedMentions": 0,
+    "ordinarySourceURLsWithTarget": [],
+    "readable": 3,
+    "pageMatches": [],
+    "pastisCardRuns": [],
+    "pastisHomepageCitedRuns": [],
+    "pastisHomepageEligible": null,
+    "ordinaryFetchedPageURLsWithTarget": [],
+    "readableOrdinaryFetchedPages": 2
+  },
+  {
+    "id": "replication.drinks.2",
+    "eligibleCount": 6,
+    "excluded": {},
+    "selected": [
+      {
+        "url": "http://rorysrooftop.com/",
+        "run": 0,
+        "citationOrder": 1,
+        "eligibleOrder": 1,
+        "id": "7e8b152f5d54e632"
+      },
+      {
+        "url": "https://brassmonkeynyc.com/",
+        "run": 0,
+        "citationOrder": 2,
+        "eligibleOrder": 2,
+        "id": "3d0e56b6a0af7fd8"
+      },
+      {
+        "url": "http://commongroundnyc.com/",
+        "run": 0,
+        "citationOrder": 3,
+        "eligibleOrder": 3,
+        "id": "9ea8e352020207b9"
+      }
+    ],
+    "observedMentions": 0,
+    "ordinarySourceURLsWithTarget": [],
+    "readable": 3,
+    "pageMatches": [],
+    "pastisCardRuns": [],
+    "pastisHomepageCitedRuns": [],
+    "pastisHomepageEligible": null,
+    "ordinaryFetchedPageURLsWithTarget": [],
+    "readableOrdinaryFetchedPages": 3
+  },
+  {
+    "id": "replication.drinks.3",
+    "eligibleCount": 5,
+    "excluded": {},
+    "selected": [
+      {
+        "url": "https://brassmonkeynyc.com/",
+        "run": 0,
+        "citationOrder": 1,
+        "eligibleOrder": 1,
+        "id": "3d0e56b6a0af7fd8"
+      },
+      {
+        "url": "https://www.standardhotels.com/new-york/features/biergarten-nyc/",
+        "run": 0,
+        "citationOrder": 2,
+        "eligibleOrder": 2,
+        "id": "bffee35e524fb6b6"
+      },
+      {
+        "url": "https://www.nybeerdispensary.com/",
+        "run": 0,
+        "citationOrder": 3,
+        "eligibleOrder": 3,
+        "id": "d11f6e734544b317"
+      }
+    ],
+    "observedMentions": 0,
+    "ordinarySourceURLsWithTarget": [],
+    "readable": 3,
+    "pageMatches": [],
+    "pastisCardRuns": [],
+    "pastisHomepageCitedRuns": [],
+    "pastisHomepageEligible": null,
+    "ordinaryFetchedPageURLsWithTarget": [],
+    "readableOrdinaryFetchedPages": 2
+  },
+  {
+    "id": "replication.drinks.4",
+    "eligibleCount": 8,
+    "excluded": {},
+    "selected": [
+      {
+        "url": "https://www.artbar.com/",
+        "run": 0,
+        "citationOrder": 1,
+        "eligibleOrder": 1,
+        "id": "3171923494bf387f"
+      },
+      {
+        "url": "https://brassmonkeynyc.com/",
+        "run": 0,
+        "citationOrder": 2,
+        "eligibleOrder": 2,
+        "id": "3d0e56b6a0af7fd8"
+      },
+      {
+        "url": "http://rorysrooftop.com/",
+        "run": 0,
+        "citationOrder": 3,
+        "eligibleOrder": 3,
+        "id": "7e8b152f5d54e632"
+      }
+    ],
+    "observedMentions": 0,
+    "ordinarySourceURLsWithTarget": [],
+    "readable": 3,
+    "pageMatches": [],
+    "pastisCardRuns": [],
+    "pastisHomepageCitedRuns": [],
+    "pastisHomepageEligible": null,
+    "ordinaryFetchedPageURLsWithTarget": [],
+    "readableOrdinaryFetchedPages": 2
+  },
+  {
+    "id": "replication.drinks.5",
+    "eligibleCount": 7,
+    "excluded": {},
+    "selected": [
+      {
+        "url": "https://www.gansevoorthotelgroup.com/gansevoort-meatpacking-nyc/eat-drink/gansevoort-rooftop",
+        "run": 0,
+        "citationOrder": 1,
+        "eligibleOrder": 1,
+        "id": "bd0861556206f958"
+      },
+      {
+        "url": "https://www.lebainnewyork.com/",
+        "run": 0,
+        "citationOrder": 2,
+        "eligibleOrder": 2,
+        "id": "e44a98899b16f55d"
+      },
+      {
+        "url": "http://rorysrooftop.com/",
+        "run": 0,
+        "citationOrder": 3,
+        "eligibleOrder": 3,
+        "id": "7e8b152f5d54e632"
+      }
+    ],
+    "observedMentions": 0,
+    "ordinarySourceURLsWithTarget": [],
+    "readable": 2,
+    "pageMatches": [],
+    "pastisCardRuns": [],
+    "pastisHomepageCitedRuns": [],
+    "pastisHomepageEligible": null,
+    "ordinaryFetchedPageURLsWithTarget": [],
+    "readableOrdinaryFetchedPages": 2
+  }
+]

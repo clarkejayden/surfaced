@@ -1,0 +1,32 @@
+# Pastis source recall on Google AI Mode citations
+
+December 12, 2026. This is conditional citation replay on the 25-query Meatpacking replication. The reference was 75 saved Google AI Mode answers collected through String, with three scored runs per query. Google named Pastis in six answers spanning four queries. The other 21 queries had zero prose mentions.
+
+| Source measure | Google-positive queries | Google-negative queries |
+| --- | ---: | ---: |
+| Queries with three eligible cited pages selected | 4/4 | 21/21 |
+| Readable selected slots | 12/12 | 59/63 |
+| Queries with at least one readable cited page | 4/4 | 21/21 |
+| Pastis in prior ordinary frozen text or URL | 0/4 | 4/21 |
+| Pastis in prior ordinary fetched page text alone | 0/4 | 1/21 |
+| Pastis in replayed cited page text alone | 1/4 | 0/21 |
+| Pastis in ordinary or replayed fetched page text | 1/4 | 1/21 |
+| Pastis in ordinary frozen evidence or replayed page text | 1/4 | 4/21 |
+
+There were 188 eligible distinct destinations summed per query across the three runs. The three-slot cap yielded 75 slots and 55 unique fetch URLs. String returned 52 readable pages, two empty or very short payloads and one timeout. Three URLs accounted for the four unreadable slots. The replay recovered the wine-list date prompt through the live content of the cited Pastis homepage. Its other two selected pages had no match. All nine slots were readable for the three missed positive queries. The homepage ranked 5th, 6th and 4th respectively in their pooled eligible order. Some relevant URLs were emitted on later repeats.
+
+The raw place cards contained Pastis on all six prose-positive runs. Those same six runs cited its homepage. Two additional runs cited the homepage without a prose mention, and one of those also had a Pastis place card. The raw cards support including a local/place channel in the next independent retrieval test. Google’s internal candidate set and source selection process are unobserved.
+
+## Selection and measurement
+
+- Read the prior normalized `../real.json` observation rows, traversed runs 0, 1 and 2 in order, and kept each answer’s retained citation order. Applied the same cap to every query before using the labels. The normalized reference had already dropped Maps directions and filtered unresolved links. Excluded public links to social platforms, Maps/search navigational results and ad redirects. Of the retained citation occurrences, 11 Instagram and two Reddit links were excluded. No other retained citation was excluded.
+- Removed tracking parameters and fragments and deduplicated equivalent URLs differing only in scheme or leading `www.` within a query. Fetched each unique selected URL once through the signed-in String MCP `web_access_fetch` with four workers, a 19-second per-page limit and a 235-second overall fetch budget. Cached outcome metadata for each URL, including failures. No additional search queries were run.
+- Matched case-insensitive whole-word “Pastis” within up to 12,000 characters of cleaned Markdown per page, after removing link destinations, residual URLs and image URLs. Page text was evaluated in memory. A citation URL, citation title, Google answer, or place card never counted as replay page evidence. The ordinary fetched-page-only baseline uses the labeled fetched text sections in the raw `frozen.json` snapshot. The broader baseline uses the existing `../pastis-source-check.json` result, which includes ordinary snippets, URLs and cards. No frozen fallback was used for the live replay.
+- `queries.json` maps query IDs to selected evidence IDs, citation positions, coverage and separate raw-card diagnostics. `pages.json` gives sanitized URLs and per-URL read outcomes. A no-match means the bounded readable excerpt lacked the target. With observed citations as input, these results diagnose source recall conditional on Google’s output. Independent retrieval performance, generator accuracy and ChatGPT Search agreement remain unmeasured.
+
+## December 12, 2026 pre-migration ChatGPT paths and next test
+
+- At capture time, Kian’s audit branch `e224642` used `gpt-5-mini` by default via Responses with `web_search`, `tool_choice: "auto"` and approximate New York City location from the engine dispatch. An opt-in String ChatGPT route is attempted first when configured. The OpenAI adapter collects `url_citation` annotations and answer snippets. It skips non-message items and recorded neither a verified `web_search_call` nor the complete consulted-source list. The main branch `c02eae3` still has an `askChatGpt` stub.
+- The 2a worktree at `c0ca641` defaulted to `gpt-4.1-mini` on Chat Completions. Its tool-free request uses the query and frozen page text, `temperature: 0`, JSON mode and `max_completion_tokens: 1500`. Its citations refer back to the provided pages and validated excerpts. OpenAI shut down `gpt-5-mini` on December 11. Use the [current provider plan](../../../../docs/2a-provider-plan.md#chatgpt-search-model-status-on-december-12-2026) when designing a generator comparison. Hold retrieval, evidence order and schema fixed. Budget for reasoning tokens and track completions and refusals per arm. Responses JSON mode uses `text.format`. [OpenAI model parameter compatibility](https://developers.openai.com/api/docs/guides/latest-model?model=gpt-5.2) · [OpenAI structured output](https://developers.openai.com/api/docs/guides/structured-outputs?api-mode=responses)
+- No app key was found in the exported environment, project env files or dedicated Surfaced Keychain entries. Kian’s 150-row Pastis export contains 150 successful Google AI Mode rows and zero ChatGPT observations. The 75-row replication is also Google-only. No fresh GPT requests were made.
+- For the first ChatGPT pilot, fix four unbranded queries before observation, two city-wide and two neighborhood-specific. Freeze independently retrieved ordinary web pages and local listings, then collect two fresh reference responses per query with the same explicit locale. Require a completed `web_search_call` plus a URL citation for each scored OpenAI proxy response. Record provenance, exact model, usable counts, venue recall and repeat agreement. Actual ChatGPT product observations are needed to measure product agreement. Keep reference answers and citations out of both simulator arms. Compare venue coverage before testing the two GPT generators on identical frozen inputs. [OpenAI web search output and tool choice](https://developers.openai.com/api/docs/guides/tools-web-search?api-mode=responses)

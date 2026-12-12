@@ -36,12 +36,14 @@ node --import tsx src/simulator/cli.ts demo
 CACHE_ONLY=1 node --import tsx src/simulator/cli.ts demo
 ```
 
-Fresh 2a simulations default to Claude Haiku 5.5 for `google_ai_mode` and GPT-4.1 mini
-for `chatgpt`. Both generate recommendations from frozen pages. Set
+Fresh 2a simulations default to Claude Haiku 5.5 for `google_ai_mode` and
+`gpt-6.1-terra` for `chatgpt`. Both generate recommendations from frozen pages.
+For existing GPT-4.1 mini cache entries, set `SIMULATOR_GPT_MODEL=gpt-4.1-mini`
+and `CACHE_ONLY=1`. Set
 `SIMULATOR_GOOGLE_PROVIDER=gemini` to generate with Gemini or replay saved Gemini
 results. Copy `.env.example` to `.env` and fill in the keys for the fresh paths
 you use. See the [simulator commands](docs/2a-simulator.md) and
-[held-out calibration plan](docs/2a-provider-plan.md). Jayden can use the
+[provider plan and ChatGPT Search model status](docs/2a-provider-plan.md#chatgpt-search-model-status-on-december-12-2026). Jayden can use the
 [Pastis baseline and editable 2b handoff](cache/real/pastis-organic/README.md).
 
 ## Secrets
