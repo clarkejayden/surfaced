@@ -1,0 +1,75 @@
+{
+  "_note": "Quad is the partner business for the lift test (picked 2026-12-12). Facts read from joinquad.ai on 2026-12-12 through the user's browser (the cloud container cannot reach the site), plus answers from the team, who are in direct contact with Quad's founder. See `corrections_source` for which facts came from the team rather than a public page.",
+  "business": {
+    "type": "online_service",
+    "business_id": "quad",
+    "name": "Quad",
+    "aliases": ["joinquad", "joinquad.ai", "quad · campus events, clubs, and college opportunities"],
+    "area_name": "Columbia",
+    "website": "https://joinquad.ai",
+    "descriptor": "campus events and clubs website",
+    "description": "a website where students at Columbia and about ten other campuses find club events, explore clubs and their application deadlines, and ask q, an AI college advisor",
+    "affiliation": "Columbia University"
+  },
+  "readings": [
+    {
+      "source": "own_site",
+      "url": "https://joinquad.ai/",
+      "fetched_at": "2026-12-12T20:28:00Z",
+      "_note": "Homepage, /signin, /coming-soon-ios, /terms-of-service. Sign-up page offers 'enter your university email' and 'continue with google'. iOS page: 'coming soon to app store'. Footer mailto: support@join-quad.com. Terms: operated by Quad, LLC (600 Columbus Avenue, New York); contact admin@join-quad.com.",
+      "facts": {
+        "website": "joinquad.ai",
+        "official": false,
+        "signup": { "channels": ["university_email", "google"] },
+        "lists_events": true,
+        "mobile_app": false,
+        "contact_email": "support@join-quad.com"
+      }
+    },
+    {
+      "source": "other",
+      "url": "https://joinquad.ai/terms-of-service",
+      "fetched_at": "2026-12-12T20:28:00Z",
+      "_note": "Terms list a second address. Kept as a reading so the confirm step shows the disagreement.",
+      "facts": {
+        "official": false,
+        "contact_email": "admin@join-quad.com"
+      }
+    },
+    {
+      "source": "other",
+      "url": "https://www.columbiaspectator.com/arts-and-culture/2026/08/20/the-network-behind-campus-life-an-upcoming-app-centralizes-opportunities-for-student-engagement/",
+      "fetched_at": "2026-12-12T20:29:00Z",
+      "_note": "Spectator, 2026-08-20: student-founded by Kian Lakhani (CC '29) and Benjamin Trau (CC '26); written by a co-founder. Does not call it an official Columbia service.",
+      "facts": {
+        "official": false
+      }
+    }
+  ],
+  "corrections": {
+    "free": true,
+    "lists_deadlines": true
+  },
+  "corrections_source": {
+    "free": "Team, 2026-12-12 (direct contact with the founder). No public page states the price.",
+    "lists_deadlines": "Team, 2026-12-12 (direct contact with the founder). The club directory ('explore clubs, recruitment') is behind login, so no public page shows a deadline.",
+    "mobile_app": "Team confirmed 2026-12-12: no app yet. The site footer says 'find us on any browser + ios', but /coming-soon-ios says 'coming soon to app store'. Update when the iOS app ships.",
+    "contact_email": "support@join-quad.com is the footer contact; the Terms list admin@join-quad.com. The founder can confirm which is public. Note the emails use join-quad.com while the site is joinquad.ai."
+  },
+  "unverified": [],
+  "confirmed_by": "2b session from joinquad.ai, the Terms and the Spectator, plus the team's answers (founder contact), 2026-12-12. Not yet signed off by the founder.",
+  "sources_seen": [
+    "https://joinquad.ai/ (tagline 'built by students, for students'; events for 9 campuses; campus list of 12; q, the AI advisor)",
+    "https://joinquad.ai/signin (university email or Google)",
+    "https://joinquad.ai/coming-soon-ios ('coming soon to app store')",
+    "https://joinquad.ai/terms-of-service (Quad, LLC; admin@join-quad.com; assistant powered by OpenAI)",
+    "https://joinquad.ai/columbia/events-this-week (31 events from 26 clubs, Dec 12-18; refreshed hourly from clubs' public posts)",
+    "https://joinquad.ai/robots.txt (Cloudflare managed: blocks GPTBot, ClaudeBot, Google-Extended and other training crawlers; allows Googlebot, Bingbot and all others, incl. OAI-SearchBot and ChatGPT-User)",
+    "https://www.columbiaspectator.com/arts-and-culture/2026/08/20/the-network-behind-campus-life-an-upcoming-app-centralizes-opportunities-for-student-engagement/"
+  ],
+  "conflation_risks": [
+    "Unrelated App Store apps also named Quad: https://apps.apple.com/us/app/id1466830919 ('Quad | College Unfiltered') and https://apps.apple.com/us/app/quad/id1565910610",
+    "Contact emails are on join-quad.com, the site is joinquad.ai",
+    "'Quad' is also an ordinary campus word (a quadrangle)"
+  ]
+}

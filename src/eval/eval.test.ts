@@ -45,3 +45,22 @@ test("planted claims: invented values are removed and supported ones kept", asyn
   assert.equal(r.caught, 1);
   assert.equal(r.wrongly_removed, 0);
 });
+
+test("the Quad partner sheet loads as an online service, with team-confirmed facts filled and the two contact emails flagged", async () => {
+  const b = await loadEvalBusiness("eval/businesses/quad");
+  assert.equal(b.sheet.type, "online_service");
+  const f = b.sheet.facts as unknown as Record<string, unknown>;
+  assert.equal(f.website, "joinquad.ai");
+  assert.equal(f.official, false);
+  assert.equal(f.free, true);
+  assert.equal(f.lists_deadlines, true);
+  assert.equal(f.mobile_app, false);
+  assert.equal(f.contact_email, "support@join-quad.com");
+  assert.deepEqual((f.signup as { channels: string[] }).channels, ["university_email", "google"]);
+  assert.equal(b.draft.fields.contact_email!.disagreement, true);
+  assert.equal(b.unverified.size, 0);
+  assert.equal((await loadPages(b))[0]!.kind, "own_site");
+  const qs = await questionsFor(b);
+  assert.equal(qs.length, 9);
+  assert.equal(answerTemplate(b, qs)[0]!.question, "What is Quad, the campus events and clubs website at Columbia?");
+});
