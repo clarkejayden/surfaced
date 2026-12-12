@@ -1,0 +1,286 @@
+[
+  {
+    "id": "discovery.date_night.1",
+    "intent": "date_night",
+    "text": "Where can we get dinner with live jazz on a date near Meatpacking?",
+    "terms": [
+      "jazz",
+      "live music"
+    ]
+  },
+  {
+    "id": "discovery.date_night.2",
+    "intent": "date_night",
+    "text": "Is there a good place for a sushi omakase date near Ninth Avenue and 14th Street?",
+    "terms": [
+      "omakase",
+      "sushi"
+    ]
+  },
+  {
+    "id": "discovery.date_night.3",
+    "intent": "date_night",
+    "text": "Where in Meatpacking can we get a candlelit dinner when it's raining?",
+    "terms": [
+      "candlelit",
+      "candlelight",
+      "dimly lit",
+      "low lighting"
+    ]
+  },
+  {
+    "id": "discovery.date_night.4",
+    "intent": "date_night",
+    "text": "Any good spots in Meatpacking for a dinner date where we can sit side by side in a booth?",
+    "terms": [
+      "booth",
+      "banquette"
+    ]
+  },
+  {
+    "id": "discovery.date_night.5",
+    "intent": "date_night",
+    "text": "Where can I take a date in Meatpacking for dinner and dancing in the same place?",
+    "terms": [
+      "dancing",
+      "dance",
+      "dj"
+    ]
+  },
+  {
+    "id": "discovery.date_night.6",
+    "intent": "date_night",
+    "text": "Where near the High Line's southern end can I take a date for a really good steak dinner?",
+    "terms": [
+      "steak",
+      "steakhouse"
+    ]
+  },
+  {
+    "id": "discovery.cheap_eats.1",
+    "intent": "cheap_eats",
+    "text": "Where can I get a cheap bowl of ramen close to West 14th and Ninth Avenue?",
+    "terms": [
+      "ramen",
+      "noodle"
+    ]
+  },
+  {
+    "id": "discovery.cheap_eats.2",
+    "intent": "cheap_eats",
+    "text": "Any inexpensive falafel wraps near the Meatpacking end of the High Line?",
+    "terms": [
+      "falafel",
+      "wrap"
+    ]
+  },
+  {
+    "id": "discovery.cheap_eats.3",
+    "intent": "cheap_eats",
+    "text": "Where in Meatpacking can I get a good cheap bagel and coffee to go?",
+    "terms": [
+      "bagel"
+    ]
+  },
+  {
+    "id": "discovery.cheap_eats.4",
+    "intent": "cheap_eats",
+    "text": "Are there food trucks with inexpensive lunch around the Whitney on weekdays?",
+    "terms": [
+      "food truck",
+      "food cart",
+      "street food"
+    ]
+  },
+  {
+    "id": "discovery.cheap_eats.5",
+    "intent": "cheap_eats",
+    "text": "Which places around Meatpacking have discounted food during happy hour?",
+    "terms": [
+      "happy hour",
+      "specials"
+    ]
+  },
+  {
+    "id": "discovery.cheap_eats.6",
+    "intent": "cheap_eats",
+    "text": "Where can I get an affordable empanada around Chelsea Market?",
+    "terms": [
+      "empanada"
+    ]
+  },
+  {
+    "id": "discovery.group_dinner.1",
+    "intent": "group_dinner",
+    "text": "Where in Meatpacking would you book a dinner for six if one guest needs a step-free entrance?",
+    "terms": [
+      "wheelchair",
+      "accessible",
+      "step-free",
+      "step free"
+    ]
+  },
+  {
+    "id": "discovery.group_dinner.2",
+    "intent": "group_dinner",
+    "text": "Which Meatpacking restaurants offer a fixed-price dinner menu for a group of nine?",
+    "terms": [
+      "prix fixe",
+      "fixed price",
+      "set menu",
+      "group menu"
+    ]
+  },
+  {
+    "id": "discovery.group_dinner.3",
+    "intent": "group_dinner",
+    "text": "Where near 14th and Ninth can eight people go for dinner if some of us keep kosher?",
+    "terms": [
+      "kosher"
+    ]
+  },
+  {
+    "id": "discovery.group_dinner.4",
+    "intent": "group_dinner",
+    "text": "Any places in Meatpacking where a group can order a seafood tower to share at dinner?",
+    "terms": [
+      "seafood tower",
+      "raw bar",
+      "oysters"
+    ]
+  },
+  {
+    "id": "discovery.group_dinner.5",
+    "intent": "group_dinner",
+    "text": "Where near the Whitney can we have a group dinner and watch a Knicks game at the table?",
+    "terms": [
+      "sports",
+      "tv",
+      "television",
+      "screen"
+    ]
+  },
+  {
+    "id": "discovery.group_dinner.6",
+    "intent": "group_dinner",
+    "text": "Where in Meatpacking can a group going out for dinner bring its own celebration cake?",
+    "terms": [
+      "cake",
+      "cake fee",
+      "outside dessert"
+    ]
+  },
+  {
+    "id": "discovery.quick_lunch.1",
+    "intent": "quick_lunch",
+    "text": "Where around Meatpacking can I preorder a hot lunch online so I can pick it up without waiting?",
+    "terms": [
+      "order online",
+      "preorder",
+      "order ahead",
+      "pickup"
+    ]
+  },
+  {
+    "id": "discovery.quick_lunch.2",
+    "intent": "quick_lunch",
+    "text": "Where near Gansevoort Plaza can I get a quick bowl of pho for lunch?",
+    "terms": [
+      "pho",
+      "vietnamese"
+    ]
+  },
+  {
+    "id": "discovery.quick_lunch.3",
+    "intent": "quick_lunch",
+    "text": "Any places near the Whitney for a quick gluten-free lunch that mark allergens on the menu?",
+    "terms": [
+      "gluten-free",
+      "gluten free",
+      "allergen"
+    ]
+  },
+  {
+    "id": "discovery.quick_lunch.4",
+    "intent": "quick_lunch",
+    "text": "Where in Meatpacking can I get a fast lunch at 3:30 in the afternoon?",
+    "terms": [
+      "all day",
+      "all-day",
+      "afternoon",
+      "3:30"
+    ]
+  },
+  {
+    "id": "discovery.quick_lunch.5",
+    "intent": "quick_lunch",
+    "text": "Where near Ninth and 14th can I grab a slice of quiche for a quick lunch?",
+    "terms": [
+      "quiche"
+    ]
+  },
+  {
+    "id": "discovery.quick_lunch.6",
+    "intent": "quick_lunch",
+    "text": "Which quick lunch places in Meatpacking have seating where I can eat with my dog?",
+    "terms": [
+      "dog-friendly",
+      "dog friendly",
+      "dogs allowed",
+      "pet friendly"
+    ]
+  },
+  {
+    "id": "discovery.drinks.1",
+    "intent": "drinks",
+    "text": "Where near Meatpacking can I order a good mezcal flight?",
+    "terms": [
+      "mezcal"
+    ]
+  },
+  {
+    "id": "discovery.drinks.2",
+    "intent": "drinks",
+    "text": "Which bars around Ninth and 14th make a good frozen drink in summer?",
+    "terms": [
+      "frozen",
+      "slush"
+    ]
+  },
+  {
+    "id": "discovery.drinks.3",
+    "intent": "drinks",
+    "text": "Is there anywhere in the Meatpacking District where I can get a drink and play pool?",
+    "terms": [
+      "pool table",
+      "billiards"
+    ]
+  },
+  {
+    "id": "discovery.drinks.4",
+    "intent": "drinks",
+    "text": "Where near the southern end of the High Line can I drink cider by the glass?",
+    "terms": [
+      "cider"
+    ]
+  },
+  {
+    "id": "discovery.drinks.5",
+    "intent": "drinks",
+    "text": "Which bars in Meatpacking have a working fireplace I can sit near with a drink?",
+    "terms": [
+      "fireplace",
+      "hearth"
+    ]
+  },
+  {
+    "id": "discovery.drinks.6",
+    "intent": "drinks",
+    "text": "Where can I get a cocktail in a hotel lobby around Meatpacking without being a guest?",
+    "terms": [
+      "hotel lobby",
+      "lobby bar",
+      "hotel bar"
+    ]
+  }
+]

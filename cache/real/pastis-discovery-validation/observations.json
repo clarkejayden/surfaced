@@ -1,0 +1,1534 @@
+[
+  {
+    "prompt": "discovery.date_night.1",
+    "run": 0,
+    "google": {
+      "status": "ok",
+      "mentions": []
+    },
+    "baseline": {
+      "status": "ok",
+      "mentions": []
+    },
+    "candidate": {
+      "status": "ok",
+      "mentions": []
+    }
+  },
+  {
+    "prompt": "discovery.date_night.1",
+    "run": 1,
+    "google": {
+      "status": "ok",
+      "mentions": []
+    },
+    "baseline": {
+      "status": "ok",
+      "mentions": []
+    },
+    "candidate": {
+      "status": "ok",
+      "mentions": []
+    }
+  },
+  {
+    "prompt": "discovery.date_night.1",
+    "run": 2,
+    "google": {
+      "status": "ok",
+      "mentions": []
+    },
+    "baseline": {
+      "status": "ok",
+      "mentions": []
+    },
+    "candidate": {
+      "status": "ok",
+      "mentions": []
+    }
+  },
+  {
+    "prompt": "discovery.date_night.2",
+    "run": 0,
+    "google": {
+      "status": "ok",
+      "mentions": []
+    },
+    "baseline": {
+      "status": "ok",
+      "mentions": []
+    },
+    "candidate": {
+      "status": "ok",
+      "mentions": []
+    }
+  },
+  {
+    "prompt": "discovery.date_night.2",
+    "run": 1,
+    "google": {
+      "status": "ok",
+      "mentions": []
+    },
+    "baseline": {
+      "status": "ok",
+      "mentions": []
+    },
+    "candidate": {
+      "status": "ok",
+      "mentions": []
+    }
+  },
+  {
+    "prompt": "discovery.date_night.2",
+    "run": 2,
+    "google": {
+      "status": "ok",
+      "mentions": []
+    },
+    "baseline": {
+      "status": "ok",
+      "mentions": []
+    },
+    "candidate": {
+      "status": "ok",
+      "mentions": []
+    }
+  },
+  {
+    "prompt": "discovery.date_night.3",
+    "run": 0,
+    "google": {
+      "status": "ok",
+      "mentions": []
+    },
+    "baseline": {
+      "status": "no_answer",
+      "mentions": []
+    },
+    "candidate": {
+      "status": "no_answer",
+      "mentions": []
+    }
+  },
+  {
+    "prompt": "discovery.date_night.3",
+    "run": 1,
+    "google": {
+      "status": "ok",
+      "mentions": []
+    },
+    "baseline": {
+      "status": "ok",
+      "mentions": []
+    },
+    "candidate": {
+      "status": "ok",
+      "mentions": []
+    }
+  },
+  {
+    "prompt": "discovery.date_night.3",
+    "run": 2,
+    "google": {
+      "status": "ok",
+      "mentions": []
+    },
+    "baseline": {
+      "status": "ok",
+      "mentions": []
+    },
+    "candidate": {
+      "status": "ok",
+      "mentions": []
+    }
+  },
+  {
+    "prompt": "discovery.date_night.4",
+    "run": 0,
+    "google": {
+      "status": "ok",
+      "mentions": [
+        "sirrah",
+        "estelles"
+      ]
+    },
+    "baseline": {
+      "status": "ok",
+      "mentions": [
+        "rh_rooftop_restaurant",
+        "serafina_meatpacking"
+      ]
+    },
+    "candidate": {
+      "status": "ok",
+      "mentions": [
+        "rh_rooftop_restaurant",
+        "serafina_meatpacking"
+      ]
+    }
+  },
+  {
+    "prompt": "discovery.date_night.4",
+    "run": 1,
+    "google": {
+      "status": "ok",
+      "mentions": [
+        "pastis",
+        "estelles",
+        "serafina_meatpacking"
+      ]
+    },
+    "baseline": {
+      "status": "ok",
+      "mentions": [
+        "serafina_meatpacking",
+        "rh_rooftop_restaurant"
+      ]
+    },
+    "candidate": {
+      "status": "ok",
+      "mentions": [
+        "serafina_meatpacking",
+        "rh_rooftop_restaurant"
+      ]
+    }
+  },
+  {
+    "prompt": "discovery.date_night.4",
+    "run": 2,
+    "google": {
+      "status": "ok",
+      "mentions": [
+        "sirrah",
+        "estelles"
+      ]
+    },
+    "baseline": {
+      "status": "no_answer",
+      "mentions": []
+    },
+    "candidate": {
+      "status": "no_answer",
+      "mentions": []
+    }
+  },
+  {
+    "prompt": "discovery.date_night.5",
+    "run": 0,
+    "google": {
+      "status": "ok",
+      "mentions": []
+    },
+    "baseline": {
+      "status": "ok",
+      "mentions": []
+    },
+    "candidate": {
+      "status": "ok",
+      "mentions": []
+    }
+  },
+  {
+    "prompt": "discovery.date_night.5",
+    "run": 1,
+    "google": {
+      "status": "ok",
+      "mentions": []
+    },
+    "baseline": {
+      "status": "ok",
+      "mentions": []
+    },
+    "candidate": {
+      "status": "ok",
+      "mentions": []
+    }
+  },
+  {
+    "prompt": "discovery.date_night.5",
+    "run": 2,
+    "google": {
+      "status": "ok",
+      "mentions": []
+    },
+    "baseline": {
+      "status": "ok",
+      "mentions": []
+    },
+    "candidate": {
+      "status": "ok",
+      "mentions": []
+    }
+  },
+  {
+    "prompt": "discovery.date_night.6",
+    "run": 0,
+    "google": {
+      "status": "ok",
+      "mentions": [
+        "sirrah"
+      ]
+    },
+    "baseline": {
+      "status": "error",
+      "mentions": []
+    },
+    "candidate": {
+      "status": "error",
+      "mentions": []
+    }
+  },
+  {
+    "prompt": "discovery.date_night.6",
+    "run": 1,
+    "google": {
+      "status": "ok",
+      "mentions": [
+        "sirrah",
+        "chelsea_market"
+      ]
+    },
+    "baseline": {
+      "status": "ok",
+      "mentions": []
+    },
+    "candidate": {
+      "status": "ok",
+      "mentions": []
+    }
+  },
+  {
+    "prompt": "discovery.date_night.6",
+    "run": 2,
+    "google": {
+      "status": "ok",
+      "mentions": [
+        "sirrah",
+        "chelsea_market"
+      ]
+    },
+    "baseline": {
+      "status": "ok",
+      "mentions": []
+    },
+    "candidate": {
+      "status": "ok",
+      "mentions": []
+    }
+  },
+  {
+    "prompt": "discovery.cheap_eats.1",
+    "run": 0,
+    "google": {
+      "status": "ok",
+      "mentions": [
+        "chelsea_market"
+      ]
+    },
+    "baseline": {
+      "status": "no_answer",
+      "mentions": []
+    },
+    "candidate": {
+      "status": "no_answer",
+      "mentions": []
+    }
+  },
+  {
+    "prompt": "discovery.cheap_eats.1",
+    "run": 1,
+    "google": {
+      "status": "ok",
+      "mentions": [
+        "chelsea_market"
+      ]
+    },
+    "baseline": {
+      "status": "ok",
+      "mentions": []
+    },
+    "candidate": {
+      "status": "ok",
+      "mentions": []
+    }
+  },
+  {
+    "prompt": "discovery.cheap_eats.1",
+    "run": 2,
+    "google": {
+      "status": "ok",
+      "mentions": []
+    },
+    "baseline": {
+      "status": "no_answer",
+      "mentions": []
+    },
+    "candidate": {
+      "status": "no_answer",
+      "mentions": []
+    }
+  },
+  {
+    "prompt": "discovery.cheap_eats.2",
+    "run": 0,
+    "google": {
+      "status": "ok",
+      "mentions": []
+    },
+    "baseline": {
+      "status": "ok",
+      "mentions": []
+    },
+    "candidate": {
+      "status": "ok",
+      "mentions": []
+    }
+  },
+  {
+    "prompt": "discovery.cheap_eats.2",
+    "run": 1,
+    "google": {
+      "status": "ok",
+      "mentions": []
+    },
+    "baseline": {
+      "status": "no_answer",
+      "mentions": []
+    },
+    "candidate": {
+      "status": "no_answer",
+      "mentions": []
+    }
+  },
+  {
+    "prompt": "discovery.cheap_eats.2",
+    "run": 2,
+    "google": {
+      "status": "ok",
+      "mentions": []
+    },
+    "baseline": {
+      "status": "no_answer",
+      "mentions": []
+    },
+    "candidate": {
+      "status": "no_answer",
+      "mentions": []
+    }
+  },
+  {
+    "prompt": "discovery.cheap_eats.3",
+    "run": 0,
+    "google": {
+      "status": "ok",
+      "mentions": []
+    },
+    "baseline": {
+      "status": "ok",
+      "mentions": []
+    },
+    "candidate": {
+      "status": "ok",
+      "mentions": []
+    }
+  },
+  {
+    "prompt": "discovery.cheap_eats.3",
+    "run": 1,
+    "google": {
+      "status": "ok",
+      "mentions": []
+    },
+    "baseline": {
+      "status": "no_answer",
+      "mentions": []
+    },
+    "candidate": {
+      "status": "no_answer",
+      "mentions": []
+    }
+  },
+  {
+    "prompt": "discovery.cheap_eats.3",
+    "run": 2,
+    "google": {
+      "status": "ok",
+      "mentions": []
+    },
+    "baseline": {
+      "status": "ok",
+      "mentions": []
+    },
+    "candidate": {
+      "status": "ok",
+      "mentions": []
+    }
+  },
+  {
+    "prompt": "discovery.cheap_eats.4",
+    "run": 0,
+    "google": {
+      "status": "ok",
+      "mentions": []
+    },
+    "baseline": {
+      "status": "ok",
+      "mentions": []
+    },
+    "candidate": {
+      "status": "ok",
+      "mentions": []
+    }
+  },
+  {
+    "prompt": "discovery.cheap_eats.4",
+    "run": 1,
+    "google": {
+      "status": "ok",
+      "mentions": []
+    },
+    "baseline": {
+      "status": "ok",
+      "mentions": []
+    },
+    "candidate": {
+      "status": "ok",
+      "mentions": []
+    }
+  },
+  {
+    "prompt": "discovery.cheap_eats.4",
+    "run": 2,
+    "google": {
+      "status": "ok",
+      "mentions": []
+    },
+    "baseline": {
+      "status": "ok",
+      "mentions": []
+    },
+    "candidate": {
+      "status": "ok",
+      "mentions": []
+    }
+  },
+  {
+    "prompt": "discovery.cheap_eats.5",
+    "run": 0,
+    "google": {
+      "status": "ok",
+      "mentions": []
+    },
+    "baseline": {
+      "status": "ok",
+      "mentions": []
+    },
+    "candidate": {
+      "status": "ok",
+      "mentions": []
+    }
+  },
+  {
+    "prompt": "discovery.cheap_eats.5",
+    "run": 1,
+    "google": {
+      "status": "ok",
+      "mentions": []
+    },
+    "baseline": {
+      "status": "ok",
+      "mentions": []
+    },
+    "candidate": {
+      "status": "ok",
+      "mentions": []
+    }
+  },
+  {
+    "prompt": "discovery.cheap_eats.5",
+    "run": 2,
+    "google": {
+      "status": "ok",
+      "mentions": []
+    },
+    "baseline": {
+      "status": "ok",
+      "mentions": []
+    },
+    "candidate": {
+      "status": "ok",
+      "mentions": []
+    }
+  },
+  {
+    "prompt": "discovery.cheap_eats.6",
+    "run": 0,
+    "google": {
+      "status": "ok",
+      "mentions": [
+        "chelsea_market"
+      ]
+    },
+    "baseline": {
+      "status": "ok",
+      "mentions": []
+    },
+    "candidate": {
+      "status": "ok",
+      "mentions": []
+    }
+  },
+  {
+    "prompt": "discovery.cheap_eats.6",
+    "run": 1,
+    "google": {
+      "status": "ok",
+      "mentions": [
+        "chelsea_market"
+      ]
+    },
+    "baseline": {
+      "status": "ok",
+      "mentions": []
+    },
+    "candidate": {
+      "status": "ok",
+      "mentions": []
+    }
+  },
+  {
+    "prompt": "discovery.cheap_eats.6",
+    "run": 2,
+    "google": {
+      "status": "ok",
+      "mentions": [
+        "chelsea_market"
+      ]
+    },
+    "baseline": {
+      "status": "ok",
+      "mentions": []
+    },
+    "candidate": {
+      "status": "ok",
+      "mentions": []
+    }
+  },
+  {
+    "prompt": "discovery.group_dinner.1",
+    "run": 0,
+    "google": {
+      "status": "ok",
+      "mentions": [
+        "serafina_meatpacking"
+      ]
+    },
+    "baseline": {
+      "status": "ok",
+      "mentions": []
+    },
+    "candidate": {
+      "status": "ok",
+      "mentions": []
+    }
+  },
+  {
+    "prompt": "discovery.group_dinner.1",
+    "run": 1,
+    "google": {
+      "status": "ok",
+      "mentions": []
+    },
+    "baseline": {
+      "status": "ok",
+      "mentions": []
+    },
+    "candidate": {
+      "status": "ok",
+      "mentions": []
+    }
+  },
+  {
+    "prompt": "discovery.group_dinner.1",
+    "run": 2,
+    "google": {
+      "status": "ok",
+      "mentions": []
+    },
+    "baseline": {
+      "status": "no_answer",
+      "mentions": []
+    },
+    "candidate": {
+      "status": "no_answer",
+      "mentions": []
+    }
+  },
+  {
+    "prompt": "discovery.group_dinner.2",
+    "run": 0,
+    "google": {
+      "status": "ok",
+      "mentions": []
+    },
+    "baseline": {
+      "status": "no_answer",
+      "mentions": []
+    },
+    "candidate": {
+      "status": "no_answer",
+      "mentions": []
+    }
+  },
+  {
+    "prompt": "discovery.group_dinner.2",
+    "run": 1,
+    "google": {
+      "status": "ok",
+      "mentions": [
+        "sirrah"
+      ]
+    },
+    "baseline": {
+      "status": "no_answer",
+      "mentions": []
+    },
+    "candidate": {
+      "status": "no_answer",
+      "mentions": []
+    }
+  },
+  {
+    "prompt": "discovery.group_dinner.2",
+    "run": 2,
+    "google": {
+      "status": "ok",
+      "mentions": [
+        "sirrah",
+        "pastis"
+      ]
+    },
+    "baseline": {
+      "status": "no_answer",
+      "mentions": []
+    },
+    "candidate": {
+      "status": "no_answer",
+      "mentions": []
+    }
+  },
+  {
+    "prompt": "discovery.group_dinner.3",
+    "run": 0,
+    "google": {
+      "status": "ok",
+      "mentions": []
+    },
+    "baseline": {
+      "status": "ok",
+      "mentions": []
+    },
+    "candidate": {
+      "status": "ok",
+      "mentions": []
+    }
+  },
+  {
+    "prompt": "discovery.group_dinner.3",
+    "run": 1,
+    "google": {
+      "status": "ok",
+      "mentions": [
+        "chelsea_market"
+      ]
+    },
+    "baseline": {
+      "status": "ok",
+      "mentions": []
+    },
+    "candidate": {
+      "status": "ok",
+      "mentions": []
+    }
+  },
+  {
+    "prompt": "discovery.group_dinner.3",
+    "run": 2,
+    "google": {
+      "status": "ok",
+      "mentions": []
+    },
+    "baseline": {
+      "status": "ok",
+      "mentions": []
+    },
+    "candidate": {
+      "status": "ok",
+      "mentions": []
+    }
+  },
+  {
+    "prompt": "discovery.group_dinner.4",
+    "run": 0,
+    "google": {
+      "status": "ok",
+      "mentions": []
+    },
+    "baseline": {
+      "status": "no_answer",
+      "mentions": []
+    },
+    "candidate": {
+      "status": "no_answer",
+      "mentions": []
+    }
+  },
+  {
+    "prompt": "discovery.group_dinner.4",
+    "run": 1,
+    "google": {
+      "status": "ok",
+      "mentions": [
+        "chelsea_market"
+      ]
+    },
+    "baseline": {
+      "status": "no_answer",
+      "mentions": []
+    },
+    "candidate": {
+      "status": "no_answer",
+      "mentions": []
+    }
+  },
+  {
+    "prompt": "discovery.group_dinner.4",
+    "run": 2,
+    "google": {
+      "status": "ok",
+      "mentions": []
+    },
+    "baseline": {
+      "status": "no_answer",
+      "mentions": []
+    },
+    "candidate": {
+      "status": "no_answer",
+      "mentions": []
+    }
+  },
+  {
+    "prompt": "discovery.group_dinner.5",
+    "run": 0,
+    "google": {
+      "status": "ok",
+      "mentions": []
+    },
+    "baseline": {
+      "status": "ok",
+      "mentions": []
+    },
+    "candidate": {
+      "status": "ok",
+      "mentions": []
+    }
+  },
+  {
+    "prompt": "discovery.group_dinner.5",
+    "run": 1,
+    "google": {
+      "status": "ok",
+      "mentions": []
+    },
+    "baseline": {
+      "status": "ok",
+      "mentions": []
+    },
+    "candidate": {
+      "status": "ok",
+      "mentions": []
+    }
+  },
+  {
+    "prompt": "discovery.group_dinner.5",
+    "run": 2,
+    "google": {
+      "status": "ok",
+      "mentions": []
+    },
+    "baseline": {
+      "status": "ok",
+      "mentions": []
+    },
+    "candidate": {
+      "status": "ok",
+      "mentions": []
+    }
+  },
+  {
+    "prompt": "discovery.group_dinner.6",
+    "run": 0,
+    "google": {
+      "status": "ok",
+      "mentions": []
+    },
+    "baseline": {
+      "status": "no_answer",
+      "mentions": []
+    },
+    "candidate": {
+      "status": "no_answer",
+      "mentions": []
+    }
+  },
+  {
+    "prompt": "discovery.group_dinner.6",
+    "run": 1,
+    "google": {
+      "status": "ok",
+      "mentions": [
+        "sirrah"
+      ]
+    },
+    "baseline": {
+      "status": "no_answer",
+      "mentions": []
+    },
+    "candidate": {
+      "status": "no_answer",
+      "mentions": []
+    }
+  },
+  {
+    "prompt": "discovery.group_dinner.6",
+    "run": 2,
+    "google": {
+      "status": "ok",
+      "mentions": [
+        "rh_rooftop_restaurant"
+      ]
+    },
+    "baseline": {
+      "status": "no_answer",
+      "mentions": []
+    },
+    "candidate": {
+      "status": "no_answer",
+      "mentions": []
+    }
+  },
+  {
+    "prompt": "discovery.quick_lunch.1",
+    "run": 0,
+    "google": {
+      "status": "ok",
+      "mentions": []
+    },
+    "baseline": {
+      "status": "ok",
+      "mentions": [
+        "rh_rooftop_restaurant",
+        "serafina_meatpacking"
+      ]
+    },
+    "candidate": {
+      "status": "ok",
+      "mentions": [
+        "rh_rooftop_restaurant",
+        "serafina_meatpacking"
+      ]
+    }
+  },
+  {
+    "prompt": "discovery.quick_lunch.1",
+    "run": 1,
+    "google": {
+      "status": "ok",
+      "mentions": [
+        "simo_pizza_meatpacking",
+        "serafina_meatpacking"
+      ]
+    },
+    "baseline": {
+      "status": "ok",
+      "mentions": [
+        "rh_rooftop_restaurant",
+        "serafina_meatpacking"
+      ]
+    },
+    "candidate": {
+      "status": "ok",
+      "mentions": [
+        "rh_rooftop_restaurant",
+        "serafina_meatpacking"
+      ]
+    }
+  },
+  {
+    "prompt": "discovery.quick_lunch.1",
+    "run": 2,
+    "google": {
+      "status": "ok",
+      "mentions": [
+        "serafina_meatpacking"
+      ]
+    },
+    "baseline": {
+      "status": "ok",
+      "mentions": [
+        "rh_rooftop_restaurant",
+        "serafina_meatpacking"
+      ]
+    },
+    "candidate": {
+      "status": "ok",
+      "mentions": [
+        "rh_rooftop_restaurant",
+        "serafina_meatpacking"
+      ]
+    }
+  },
+  {
+    "prompt": "discovery.quick_lunch.2",
+    "run": 0,
+    "google": {
+      "status": "ok",
+      "mentions": []
+    },
+    "baseline": {
+      "status": "ok",
+      "mentions": []
+    },
+    "candidate": {
+      "status": "ok",
+      "mentions": []
+    }
+  },
+  {
+    "prompt": "discovery.quick_lunch.2",
+    "run": 1,
+    "google": {
+      "status": "ok",
+      "mentions": []
+    },
+    "baseline": {
+      "status": "ok",
+      "mentions": []
+    },
+    "candidate": {
+      "status": "ok",
+      "mentions": []
+    }
+  },
+  {
+    "prompt": "discovery.quick_lunch.2",
+    "run": 2,
+    "google": {
+      "status": "ok",
+      "mentions": []
+    },
+    "baseline": {
+      "status": "ok",
+      "mentions": []
+    },
+    "candidate": {
+      "status": "ok",
+      "mentions": []
+    }
+  },
+  {
+    "prompt": "discovery.quick_lunch.3",
+    "run": 0,
+    "google": {
+      "status": "ok",
+      "mentions": []
+    },
+    "baseline": {
+      "status": "ok",
+      "mentions": []
+    },
+    "candidate": {
+      "status": "ok",
+      "mentions": []
+    }
+  },
+  {
+    "prompt": "discovery.quick_lunch.3",
+    "run": 1,
+    "google": {
+      "status": "ok",
+      "mentions": []
+    },
+    "baseline": {
+      "status": "ok",
+      "mentions": []
+    },
+    "candidate": {
+      "status": "ok",
+      "mentions": []
+    }
+  },
+  {
+    "prompt": "discovery.quick_lunch.3",
+    "run": 2,
+    "google": {
+      "status": "ok",
+      "mentions": []
+    },
+    "baseline": {
+      "status": "ok",
+      "mentions": []
+    },
+    "candidate": {
+      "status": "ok",
+      "mentions": []
+    }
+  },
+  {
+    "prompt": "discovery.quick_lunch.4",
+    "run": 0,
+    "google": {
+      "status": "ok",
+      "mentions": [
+        "chelsea_market"
+      ]
+    },
+    "baseline": {
+      "status": "no_answer",
+      "mentions": []
+    },
+    "candidate": {
+      "status": "no_answer",
+      "mentions": []
+    }
+  },
+  {
+    "prompt": "discovery.quick_lunch.4",
+    "run": 1,
+    "google": {
+      "status": "ok",
+      "mentions": [
+        "bonsignour",
+        "chelsea_market"
+      ]
+    },
+    "baseline": {
+      "status": "no_answer",
+      "mentions": []
+    },
+    "candidate": {
+      "status": "no_answer",
+      "mentions": []
+    }
+  },
+  {
+    "prompt": "discovery.quick_lunch.4",
+    "run": 2,
+    "google": {
+      "status": "ok",
+      "mentions": [
+        "chelsea_market",
+        "bonsignour"
+      ]
+    },
+    "baseline": {
+      "status": "no_answer",
+      "mentions": []
+    },
+    "candidate": {
+      "status": "no_answer",
+      "mentions": []
+    }
+  },
+  {
+    "prompt": "discovery.quick_lunch.5",
+    "run": 0,
+    "google": {
+      "status": "ok",
+      "mentions": [
+        "chelsea_market"
+      ]
+    },
+    "baseline": {
+      "status": "ok",
+      "mentions": []
+    },
+    "candidate": {
+      "status": "ok",
+      "mentions": []
+    }
+  },
+  {
+    "prompt": "discovery.quick_lunch.5",
+    "run": 1,
+    "google": {
+      "status": "ok",
+      "mentions": [
+        "chelsea_market"
+      ]
+    },
+    "baseline": {
+      "status": "ok",
+      "mentions": []
+    },
+    "candidate": {
+      "status": "ok",
+      "mentions": []
+    }
+  },
+  {
+    "prompt": "discovery.quick_lunch.5",
+    "run": 2,
+    "google": {
+      "status": "ok",
+      "mentions": []
+    },
+    "baseline": {
+      "status": "ok",
+      "mentions": []
+    },
+    "candidate": {
+      "status": "ok",
+      "mentions": []
+    }
+  },
+  {
+    "prompt": "discovery.quick_lunch.6",
+    "run": 0,
+    "google": {
+      "status": "ok",
+      "mentions": [
+        "serafina_meatpacking"
+      ]
+    },
+    "baseline": {
+      "status": "no_answer",
+      "mentions": []
+    },
+    "candidate": {
+      "status": "no_answer",
+      "mentions": []
+    }
+  },
+  {
+    "prompt": "discovery.quick_lunch.6",
+    "run": 1,
+    "google": {
+      "status": "ok",
+      "mentions": []
+    },
+    "baseline": {
+      "status": "no_answer",
+      "mentions": []
+    },
+    "candidate": {
+      "status": "no_answer",
+      "mentions": []
+    }
+  },
+  {
+    "prompt": "discovery.quick_lunch.6",
+    "run": 2,
+    "google": {
+      "status": "ok",
+      "mentions": []
+    },
+    "baseline": {
+      "status": "ok",
+      "mentions": []
+    },
+    "candidate": {
+      "status": "ok",
+      "mentions": []
+    }
+  },
+  {
+    "prompt": "discovery.drinks.1",
+    "run": 0,
+    "google": {
+      "status": "ok",
+      "mentions": []
+    },
+    "baseline": {
+      "status": "no_answer",
+      "mentions": []
+    },
+    "candidate": {
+      "status": "no_answer",
+      "mentions": []
+    }
+  },
+  {
+    "prompt": "discovery.drinks.1",
+    "run": 1,
+    "google": {
+      "status": "ok",
+      "mentions": []
+    },
+    "baseline": {
+      "status": "no_answer",
+      "mentions": []
+    },
+    "candidate": {
+      "status": "no_answer",
+      "mentions": []
+    }
+  },
+  {
+    "prompt": "discovery.drinks.1",
+    "run": 2,
+    "google": {
+      "status": "ok",
+      "mentions": []
+    },
+    "baseline": {
+      "status": "no_answer",
+      "mentions": []
+    },
+    "candidate": {
+      "status": "no_answer",
+      "mentions": []
+    }
+  },
+  {
+    "prompt": "discovery.drinks.2",
+    "run": 0,
+    "google": {
+      "status": "ok",
+      "mentions": []
+    },
+    "baseline": {
+      "status": "error",
+      "mentions": []
+    },
+    "candidate": {
+      "status": "error",
+      "mentions": []
+    }
+  },
+  {
+    "prompt": "discovery.drinks.2",
+    "run": 1,
+    "google": {
+      "status": "ok",
+      "mentions": []
+    },
+    "baseline": {
+      "status": "no_answer",
+      "mentions": []
+    },
+    "candidate": {
+      "status": "no_answer",
+      "mentions": []
+    }
+  },
+  {
+    "prompt": "discovery.drinks.2",
+    "run": 2,
+    "google": {
+      "status": "ok",
+      "mentions": []
+    },
+    "baseline": {
+      "status": "ok",
+      "mentions": []
+    },
+    "candidate": {
+      "status": "ok",
+      "mentions": []
+    }
+  },
+  {
+    "prompt": "discovery.drinks.3",
+    "run": 0,
+    "google": {
+      "status": "ok",
+      "mentions": []
+    },
+    "baseline": {
+      "status": "no_answer",
+      "mentions": []
+    },
+    "candidate": {
+      "status": "no_answer",
+      "mentions": []
+    }
+  },
+  {
+    "prompt": "discovery.drinks.3",
+    "run": 1,
+    "google": {
+      "status": "ok",
+      "mentions": []
+    },
+    "baseline": {
+      "status": "no_answer",
+      "mentions": []
+    },
+    "candidate": {
+      "status": "no_answer",
+      "mentions": []
+    }
+  },
+  {
+    "prompt": "discovery.drinks.3",
+    "run": 2,
+    "google": {
+      "status": "ok",
+      "mentions": []
+    },
+    "baseline": {
+      "status": "no_answer",
+      "mentions": []
+    },
+    "candidate": {
+      "status": "no_answer",
+      "mentions": []
+    }
+  },
+  {
+    "prompt": "discovery.drinks.4",
+    "run": 0,
+    "google": {
+      "status": "ok",
+      "mentions": []
+    },
+    "baseline": {
+      "status": "no_answer",
+      "mentions": []
+    },
+    "candidate": {
+      "status": "no_answer",
+      "mentions": []
+    }
+  },
+  {
+    "prompt": "discovery.drinks.4",
+    "run": 1,
+    "google": {
+      "status": "ok",
+      "mentions": []
+    },
+    "baseline": {
+      "status": "no_answer",
+      "mentions": []
+    },
+    "candidate": {
+      "status": "no_answer",
+      "mentions": []
+    }
+  },
+  {
+    "prompt": "discovery.drinks.4",
+    "run": 2,
+    "google": {
+      "status": "ok",
+      "mentions": []
+    },
+    "baseline": {
+      "status": "no_answer",
+      "mentions": []
+    },
+    "candidate": {
+      "status": "no_answer",
+      "mentions": []
+    }
+  },
+  {
+    "prompt": "discovery.drinks.5",
+    "run": 0,
+    "google": {
+      "status": "ok",
+      "mentions": []
+    },
+    "baseline": {
+      "status": "ok",
+      "mentions": []
+    },
+    "candidate": {
+      "status": "ok",
+      "mentions": []
+    }
+  },
+  {
+    "prompt": "discovery.drinks.5",
+    "run": 1,
+    "google": {
+      "status": "ok",
+      "mentions": []
+    },
+    "baseline": {
+      "status": "ok",
+      "mentions": []
+    },
+    "candidate": {
+      "status": "ok",
+      "mentions": []
+    }
+  },
+  {
+    "prompt": "discovery.drinks.5",
+    "run": 2,
+    "google": {
+      "status": "ok",
+      "mentions": []
+    },
+    "baseline": {
+      "status": "ok",
+      "mentions": []
+    },
+    "candidate": {
+      "status": "ok",
+      "mentions": []
+    }
+  },
+  {
+    "prompt": "discovery.drinks.6",
+    "run": 0,
+    "google": {
+      "status": "ok",
+      "mentions": []
+    },
+    "baseline": {
+      "status": "ok",
+      "mentions": []
+    },
+    "candidate": {
+      "status": "ok",
+      "mentions": []
+    }
+  },
+  {
+    "prompt": "discovery.drinks.6",
+    "run": 1,
+    "google": {
+      "status": "ok",
+      "mentions": []
+    },
+    "baseline": {
+      "status": "ok",
+      "mentions": []
+    },
+    "candidate": {
+      "status": "ok",
+      "mentions": []
+    }
+  },
+  {
+    "prompt": "discovery.drinks.6",
+    "run": 2,
+    "google": {
+      "status": "ok",
+      "mentions": []
+    },
+    "baseline": {
+      "status": "ok",
+      "mentions": []
+    },
+    "candidate": {
+      "status": "ok",
+      "mentions": []
+    }
+  }
+]
