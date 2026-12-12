@@ -1,7 +1,7 @@
 /**
- * Surfaced owner dashboard.
+ * Seora owner dashboard.
  *
- * Visual references (from the "Surfaced UI references" board), followed closely:
+ * Visual references (from the "Seora UI references" board), followed closely:
  *  - Start: the Standout hero. Warm off-white, a two-tone serif headline, one
  *    dark-green pill button, three small product cards on a green band.
  *  - Checking: one plain sentence and one progress bar. No feeds or counters.
@@ -13,11 +13,13 @@
  *    panels for before and after, sized by the numbers.
  * References only: no app's branding is copied.
  */
+import "./fonts.css";
 import "./styles.css";
 import type { AnswerView, Count, DashboardData, FixView, Insight } from "../../src/pipeline/dashboard.js";
 import type { ProgressEvent } from "../../src/shared/types.js";
 import { followRun, getSample, simulateChange, startRun } from "./api.js";
 import { esc, renderMarkdown } from "./md.js";
+import { chatLoop, magnetic, countTo, growBars, lift, progressTo, reveal, sheetIn, slidingTabs, tactile, ticker, wordsIn } from "./motion.js";
 
 const app = document.getElementById("app")!;
 const ENGINE: Record<string, string> = { google_ai_mode: "Google AI Mode", chatgpt: "ChatGPT" };
@@ -99,7 +101,7 @@ const INSIGHT_ICON: Record<Insight["kind"], string> = {
   engine_gap: "swap",
 };
 
-const brand = () => `<div class="brand"><span class="mark"><i></i></span>Surfaced</div>`;
+const brand = () => `<div class="brand"><span class="mark"><i></i></span>Seora</div>`;
 
 // ---------------------------------------------------------------------------
 // Start (Standout hero)
@@ -114,7 +116,7 @@ function renderStart(error?: string) {
   <main class="hero">
     <span class="badge"><span class="badge-dot"></span>For restaurants and bars · Meatpacking District</span>
     <h1 class="display">See what AI tells<br/><span class="soft">your next guest.</span></h1>
-    <p class="hero-sub">Surfaced asks Google AI Mode and ChatGPT the questions your guests ask, shows who gets recommended and why, and tests fixes before you publish anything.</p>
+    <p class="hero-sub">Seora asks Google AI Mode and ChatGPT the questions your guests ask, shows who gets recommended and why, and tests fixes before you publish anything.</p>
     <form id="start-form" class="hero-form" autocomplete="off">
       <label class="hf-field"><span>Restaurant or bar</span><input id="biz" name="business" placeholder="e.g. Pastis" required /></label>
       <label class="hf-field"><span>Website <em>optional</em></span><input id="site" name="website" placeholder="yourplace.com" /></label>
@@ -128,7 +130,7 @@ function renderStart(error?: string) {
     </ul>
   </main>
   <section class="band">
-    <div class="band-cards">
+    <div class="band-cards" data-stagger=".pcard">
       <article class="pcard">
         <p class="day">Step one</p>
         <h3 class="pcard-title">We ask what your guests ask.</h3>
@@ -141,7 +143,7 @@ function renderStart(error?: string) {
       <article class="pcard">
         <p class="day">Step two</p>
         <h3 class="pcard-title">You see who gets picked, and why.</h3>
-        <div class="mini bars">
+        <div class="mini bars" data-bars>
           ${(
             [
               ["Lantern Room", 60, false],
@@ -174,6 +176,14 @@ function renderStart(error?: string) {
     if (business) void runLive(business, website || undefined);
   });
   document.getElementById("sample-top")!.addEventListener("click", () => void runLive("Harbor Test Kitchen", undefined, true));
+  wordsIn(document.querySelector(".hero .display"));
+  reveal(".badge, .hero-sub, .hero-form, .hero-meta");
+  reveal(".band-cards[data-stagger]");
+  growBars(".mini.bars .mb b");
+  chatLoop(document.querySelector<HTMLElement>(".mini.chat"));
+  lift(".pcard");
+  magnetic(".hero-form .pill-btn, #sample-top");
+  tactile(".pill-btn, .round-btn, .dark-btn, .sm-btn, .step-card, .t-opt, .outline-btn");
 }
 
 // ---------------------------------------------------------------------------
@@ -194,10 +204,11 @@ async function runLive(business: string, website?: string, sample = false) {
   let answers = 0;
   let expected = 20;
   const setPct = (p: number) => {
-    bar.style.width = `${Math.max(4, Math.min(100, p))}%`;
+    progressTo(bar, p);
     bar.parentElement!.setAttribute("aria-valuenow", String(Math.round(p)));
   };
   setPct(4);
+  wordsIn(document.querySelector(".checking .display"));
   const onEvent = (e: ProgressEvent) => {
     const d = (e.data ?? {}) as { named_target?: boolean; total?: number };
     if (typeof d.total === "number" && d.total > 0) expected = d.total;
@@ -264,7 +275,7 @@ function renderDashboard(d: DashboardData) {
       <div>
         <h1 class="h-welcome">${greeting()}${d.source === "sample" ? "" : `, ${esc(me)}`}.</h1>
         <p class="sub">AI recommended ${esc(me)} in ${v.mention.count} of ${v.mention.of} searches near ${esc(d.area)}${top ? `. ${esc(top.name)} came up in ${top.count}` : ""}.</p>
-        ${d.source === "sample" ? `<p class="sample-note">${icon("alert", "ic xs")} A made-up restaurant with made-up answers, run through the real scoring, to show how Surfaced works.</p>` : ""}
+        ${d.source === "sample" ? `<p class="sample-note">${icon("alert", "ic xs")} A made-up restaurant with made-up answers, run through the real scoring, to show how Seora works.</p>` : ""}
       </div>
       ${toConfirm ? `<a class="alert-card" href="#facts">
         <div><b>Confirm ${toConfirm} detail${toConfirm > 1 ? "s" : ""}</b><span>AI gets ${wrongFacts.length ? `${wrongFacts.length} fact${wrongFacts.length > 1 ? "s" : ""} wrong` : "some facts unsure"} about you</span><u>Start</u></div>
@@ -281,7 +292,7 @@ function renderDashboard(d: DashboardData) {
         We ask each question to ${v.engines.map((e) => ENGINE[e]).join(" and ")} and count the answers that name you. Answers that failed${v.rows.error ? ` (${v.rows.error} this time)` : ""} aren't counted. How accurate AI is about you is scored separately, so a wrong fact never hides inside this number.
       </div>
 
-      <div class="cats">
+      <div class="cats" data-stagger=".cat">
         <div class="cat overall">
           <span class="cat-k">By engine</span>
           ${v.engines
@@ -303,7 +314,7 @@ function renderDashboard(d: DashboardData) {
         ${d.accuracy ? cat("Facts right", `${d.accuracy.correct}/${d.accuracy.measured}`, "checked", "check") : ""}
       </div>
 
-      <div class="chips-row">
+      <div class="chips-row" data-stagger=".chip-int">
         ${d.by_intent
           .map((i) => `<span class="chip-int ${i.count === 0 ? "zero" : ""}">${esc(cap(i.label))} <em>${i.count} of ${i.of}</em></span>`)
           .join("")}
@@ -318,7 +329,7 @@ function renderDashboard(d: DashboardData) {
         <h2 class="h2">${top ? `${esc(top.name)} is named ${ratio(top.count, v.mention.count)} you.` : "Where you rank nearby."}</h2>
         <p class="sub">How often AI names each place nearby, out of ${v.mention.of} answers. Your row is in green.</p>
       </div>
-      <div class="bench">
+      <div class="bench" data-bars>
         <div class="bench-head"><span>Places AI names near ${esc(d.area)}</span><span>Answers</span></div>
         ${ladderRows(d)}
       </div>
@@ -327,7 +338,7 @@ function renderDashboard(d: DashboardData) {
     <section class="wrap">
       <p class="kicker">Why others get picked</p>
       <h2 class="h2">What's holding you back</h2>
-      <div class="why-grid">${d.insights.map(insightCard).join("") || `<p class="sub">Nothing stands out: AI recommends you as often as anyone nearby.</p>`}</div>
+      <div class="why-grid" data-stagger=".why">${d.insights.map(insightCard).join("") || `<p class="sub">Nothing stands out: AI recommends you as often as anyone nearby.</p>`}</div>
     </section>
 
     <section id="answers" class="wrap">
@@ -358,6 +369,15 @@ function renderDashboard(d: DashboardData) {
   wireTest(d);
   wireFacts();
   wireTabs();
+  slidingTabs(document.querySelector<HTMLElement>(".tabs"));
+  wordsIn(document.querySelector(".h-welcome"));
+  wordsIn(document.querySelector(".score-word"), 0.3);
+  ticker(".score-num, .cat-v, .ba-p b, .br-val");
+  growBars(".br-bar i, .eng-row b");
+  reveal(".score .cats[data-stagger], .chips-row[data-stagger], .ba-in, .split-l, .bench, .why-grid[data-stagger], .reviews, .info-card, .wrongs[data-stagger], .step-cards[data-stagger], .test-num, .test-opts[data-stagger]");
+  lift(".why, .step-card");
+  magnetic(".ba .pill-btn, #again");
+  tactile(".pill-btn, .round-btn, .dark-btn, .sm-btn, .step-card, .t-opt, .outline-btn, .seg button");
   document.getElementById("how")!.addEventListener("click", () => {
     const b = document.getElementById("how-box")!;
     b.hidden = !b.hidden;
@@ -510,6 +530,7 @@ function openAnswer(a: AnswerView, me: string, others: string[]) {
 function openSheet() {
   const sheet = document.getElementById("sheet")!;
   sheet.hidden = false;
+  sheetIn(sheet);
   document.body.classList.add("locked");
   const close = () => {
     sheet.hidden = true;
@@ -532,7 +553,7 @@ function factsSection(d: DashboardData): string {
       <p class="kicker">Your facts</p>
       <h2 class="h2">${a ? `AI gets ${a.correct} of ${a.measured} facts right` : "Confirm your details"}</h2>
       <p class="sub">Confirm what's true, and we'll check AI against it. Accuracy is scored on its own, never mixed into your visibility score.</p>
-      ${wrong.length ? `<div class="wrongs">${wrong
+      ${wrong.length ? `<div class="wrongs" data-stagger=".wrong">${wrong
         .map(
           (w) => `<article class="wrong">
         <span class="w-tag ${w.label}">${esc(w.label_text)}</span>
@@ -562,7 +583,7 @@ function stepsSection(fixes: FixView[]): string {
     <div class="wrap">
       <h2 class="h2">Your next steps</h2>
       <p class="sub">Each change was tested in our simulator before we suggest it. Nothing goes live until you publish it.</p>
-      <div class="step-cards">${fixes
+      <div class="step-cards" data-stagger=".step-card">${fixes
         .map(
           (f) => `<button class="step-card ${f.what_if ? "whatif" : ""}" data-fix="${esc(f.id)}">
         ${icon(fixIcon(f), "ic step-ic")}
@@ -616,7 +637,7 @@ function testSection(d: DashboardData): string {
     <p class="sub">Pick a change, or write your own, and see how often AI would name you. Predicted, before anything goes live.</p>
     <div class="test-num"><span id="test-n">${base.count}</span><span class="of"> of ${base.of}</span></div>
     <p class="test-line" id="test-line">answers would name you, the same as today</p>
-    <div class="test-opts" role="radiogroup">
+    <div class="test-opts" role="radiogroup" data-stagger=".t-opt">
       <button class="t-opt on" data-t="none" role="radio" aria-checked="true"><span>No change</span><b>0</b></button>
       ${opts.map((f) => `<button class="t-opt" data-t="${esc(f.id)}" role="radio" aria-checked="false"><span>${esc(f.title)}</span><b>${signed(f.lift_points!)}</b></button>`).join("")}
     </div>
@@ -637,15 +658,8 @@ function wireTest(d: DashboardData) {
   const base = d.visibility.mention;
   let shown = base.count;
   const animateTo = (to: number) => {
-    const from = shown;
+    countTo(n, shown, to);
     shown = to;
-    const t0 = performance.now();
-    const step = (t: number) => {
-      const k = Math.min(1, (t - t0) / 350);
-      n.textContent = String(Math.round(from + (to - from) * (1 - (1 - k) ** 3)));
-      if (k < 1) requestAnimationFrame(step);
-    };
-    requestAnimationFrame(step);
   };
   document.querySelectorAll<HTMLButtonElement>(".t-opt").forEach((b) =>
     b.addEventListener("click", () => {

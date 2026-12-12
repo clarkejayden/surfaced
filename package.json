@@ -17,7 +17,8 @@
     "onboard": "NODE_USE_ENV_PROXY=1 tsx scripts/onboard.ts"
   },
   "dependencies": {
-    "@netlify/server": "^0.2.1"
+    "@netlify/server": "^0.2.1",
+    "motion": "^15.0.2"
   },
   "devDependencies": {
     "@types/node": "^26.6.12",

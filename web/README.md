@@ -1,7 +1,7 @@
 # web/
 
 Owner dashboard (Kian, workstream 3). Vite + plain TypeScript, no framework.
-Design rules come from the "Surfaced UI references" board: one thing first, plain
+Design rules come from the "Seora UI references" board: one thing first, plain
 words, a clear next step, calm, numbers set with care, warm not corporate. Warm cream
 background, one coral accent (`#e0533a`), Fraunces for headlines, Inter for text.
 

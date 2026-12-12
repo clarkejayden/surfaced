@@ -1,4 +1,4 @@
-/* Surfaced. Start screen after the Standout hero; results after the Airbnb
+/* Seora. Start screen after the Standout hero; results after the Airbnb
    host app. One brand green, one "you" green, greys for everyone else. */
 :root {
   --ink: #222222;
@@ -18,8 +18,8 @@
   --red: #c13515;
   --amber: #b4690e;
   --r: 12px;
-  --sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-  --serif: "Instrument Serif", Georgia, serif;
+  --sans: "General Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --display: "General Sans", -apple-system, sans-serif;
 }
 * { box-sizing: border-box; }
 html { scroll-behavior: smooth; scroll-padding-top: 96px; }
@@ -57,9 +57,9 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .hero { max-width: 900px; margin: 0 auto; padding: 48px 24px 64px; text-align: center; }
 .badge { display: inline-flex; align-items: center; gap: 8px; background: #fff; border-radius: 999px; padding: 6px 14px 6px 8px; font-size: 13px; font-weight: 500; box-shadow: 0 1px 2px rgba(0,0,0,.06), 0 0 0 1px rgba(0,0,0,.04); }
 .badge-dot { width: 18px; height: 18px; border-radius: 50%; background: var(--forest); box-shadow: inset 0 0 0 5px var(--forest), inset 0 0 0 9px var(--mint); }
-.display { font: 400 clamp(52px, 8.4vw, 104px)/0.98 var(--serif); letter-spacing: -0.02em; color: #14261c; margin: 28px 0 22px; }
+.display { font: 600 clamp(48px, 7.4vw, 92px)/1 var(--display); letter-spacing: -0.045em; color: #14261c; margin: 28px 0 22px; }
 .display .soft { color: var(--sage); }
-.display.sm { font-size: clamp(40px, 6vw, 68px); }
+.display.sm { font-size: clamp(36px, 5vw, 60px); }
 .hero-sub { font-size: 18px; line-height: 1.55; color: #4b4b4b; max-width: 620px; margin: 0 auto 34px; }
 .hero-form { display: flex; gap: 8px; align-items: stretch; background: #fff; border-radius: 999px; padding: 8px 8px 8px 12px; max-width: 720px; margin: 0 auto; box-shadow: 0 1px 2px rgba(0,0,0,.05), 0 12px 32px rgba(20,38,28,.08), 0 0 0 1px rgba(0,0,0,.05); }
 .hf-field { flex: 1; display: flex; flex-direction: column; text-align: left; padding: 6px 18px; border-radius: 999px; }
@@ -77,8 +77,8 @@ button { font: inherit; color: inherit; cursor: pointer; }
   linear-gradient(var(--warm) 0 70px, #b7ecd3 70px 100px, #8fe0bb 100px 130px, #4fcf96 130px 160px, var(--forest) 160px); }
 .band-cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px; max-width: 1040px; margin: 0 auto; }
 .pcard { background: #fff; border-radius: 10px; padding: 20px 18px 22px; box-shadow: 0 10px 30px rgba(0,0,0,.12); min-height: 270px; }
-.day { margin: 0; font: 400 13px var(--serif); text-transform: uppercase; letter-spacing: .04em; color: var(--ink-3); }
-.pcard-title { font: 400 22px/1.2 var(--serif); margin: 4px 0 16px; color: #14261c; }
+.day { margin: 0; font: 600 12px var(--sans); text-transform: uppercase; letter-spacing: .08em; color: var(--ink-3); }
+.pcard-title { font: 600 19px/1.25 var(--display); letter-spacing: -0.02em; margin: 4px 0 16px; color: #14261c; }
 .mini { border-radius: 10px; border: 1px solid var(--line-2); padding: 14px; font-size: 13px; }
 .bubble { border-radius: 10px; padding: 9px 12px; margin-bottom: 8px; line-height: 1.4; }
 .bubble.q { background: var(--forest); color: #fff; margin-left: 30px; }
@@ -158,14 +158,14 @@ button { font: inherit; color: inherit; cursor: pointer; }
 /* Before / after: two panels sized by the numbers */
 .ba { background: var(--forest); color: #f3f1e8; }
 .ba-in { max-width: 1120px; margin: 0 auto; padding: 80px 40px; text-align: center; }
-.ba-h { font: 400 clamp(44px, 6vw, 72px)/1 var(--serif); margin: 0 0 18px; letter-spacing: -0.01em; }
-.ba-h .it { font-style: italic; }
+.ba-h { font: 600 clamp(40px, 5.4vw, 64px)/1.05 var(--display); margin: 0 0 18px; letter-spacing: -0.04em; }
+.ba-h .it { color: #9fb8a8; }
 .ba-sub { max-width: 620px; margin: 0 auto 44px; font-size: 17px; color: #d5dbd3; }
 .ba-panels { display: flex; align-items: stretch; justify-content: center; gap: 0; max-width: 960px; margin: 0 auto 40px; }
 .ba-p { border-radius: 28px; padding: 56px 24px; display: flex; flex-direction: column; align-items: center; justify-content: center; }
 .ba-p span { font-size: 16px; }
 .ba-p em { font-style: normal; font-size: 12px; background: rgba(255,255,255,.18); border-radius: 999px; padding: 2px 8px; margin-left: 4px; }
-.ba-p b { font: 400 52px/1.1 var(--serif); margin: 6px 0 2px; }
+.ba-p b { font: 600 52px/1.1 var(--display); letter-spacing: -0.04em; margin: 6px 0 2px; }
 .ba-p small { font-size: 14px; opacity: .75; }
 .ba-p.before { border: 1.5px solid rgba(255,255,255,.18); position: relative; z-index: 1; margin-right: -24px; background: var(--forest); }
 .ba-p.after { background: linear-gradient(135deg, #2f7a63, #3a6f8f); padding-left: 48px; }
@@ -328,3 +328,21 @@ mark.you { background: var(--you-soft); color: #126a42; border-radius: 3px; padd
   .sheet-card { padding: 48px 22px 24px; }
   .h-welcome { font-size: 28px; }
 }
+
+/* Motion helpers */
+.w { display: inline-block; will-change: transform, filter; }
+.tabs { position: relative; }
+.tabs a { position: relative; z-index: 1; }
+.tabs a.on::after { display: none; }
+.tab-pill { position: absolute; left: 0; top: 50%; height: 38px; margin-top: -19px; border-radius: 999px; background: var(--bg-2); box-shadow: inset 0 0 0 1px var(--line-2); z-index: 0; pointer-events: none; }
+.pcard, .why, .step-card { transform-style: preserve-3d; will-change: transform; }
+.pcard { background: radial-gradient(400px circle at var(--mx, 50%) var(--my, 0%), rgba(67,211,154,.08), transparent 45%), #fff; }
+.typing { display: inline-flex; gap: 4px; padding: 3px 0; }
+.typing i { width: 6px; height: 6px; border-radius: 50%; background: #8a958d; animation: blink 1s infinite ease-in-out; }
+.typing i:nth-child(2) { animation-delay: .15s; }
+.typing i:nth-child(3) { animation-delay: .3s; }
+@keyframes blink { 0%, 80%, 100% { opacity: .3; transform: translateY(0); } 40% { opacity: 1; transform: translateY(-2px); } }
+.pbar i { transition: none; position: relative; overflow: hidden; }
+.pbar i::after { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, transparent, rgba(255,255,255,.35), transparent); animation: sweep 1.4s linear infinite; }
+@keyframes sweep { from { transform: translateX(-100%); } to { transform: translateX(100%); } }
+@media (prefers-reduced-motion: reduce) { .typing i, .pbar i::after { animation: none; } }
