@@ -3,10 +3,14 @@
 Model: `gemini-3.8-flash` via the `google-genai` Python SDK (`pip install google-genai`).
 Billing used: a Gemini API key from AI Studio with prepaid billing, in `GEMINI_API_KEY`. Never commit a key.
 
-## Running on Google Cloud trial credits instead (Vertex AI)
+## Running on Vertex AI instead of an AI Studio key
 
-Google Cloud free-trial credits pay for **Vertex AI**, not for the AI Studio Gemini API. The same scripts run on
-Vertex with no code change: `genai.Client()` reads these environment variables.
+**Trial credits probably don't cover this.** Google's free-trial terms (updated 16 Nov 2026, per a ChatGPT summary
+of the Cloud docs; not yet checked against the docs themselves) exclude the AI Studio Gemini API **and Gemini models on
+Vertex AI** from new free-trial credits. A Vertex call that works is billed to the billing account, which can mean the
+card. Before relying on credits, check Cloud Console > Billing > Credits / Reports. The cheapest path is still an
+AI Studio key with a few dollars prepaid. The same scripts run on Vertex with no code change: `genai.Client()` reads
+these environment variables.
 
 ```bash
 gcloud auth application-default login
@@ -19,7 +23,7 @@ python3 list_models.py                           # smoke test
 
 Enable the API once per project: `gcloud services enable aiplatform.googleapis.com --project=<your-project-id>`.
 
-Tested 12 Dec on Vertex (project on the trial billing account, location `global`): `gemini-3.8-flash` works, with both
+Tested 12 Dec on Vertex (location `global`): `gemini-3.8-flash` works, with both
 Google Search grounding and Google Maps grounding plus `lat_lng`. Maps returned place cards for the Meatpacking
 location. The model ID is the same as on AI Studio.
 
