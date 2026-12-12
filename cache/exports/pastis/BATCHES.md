@@ -7,3 +7,4 @@ businesses.json, raw.json with answer text and citations) plus batch.json.
 | Batch | Engines | Mode | Runs | Answered | Named Pastis |
 | --- | --- | --- | ---: | ---: | ---: |
 | [2026-12-12 20:34 UTC](2026-12-12T20-34-02-646Z/) | Google AI Mode | fast | 1 | 10/10 | 1 |
+| [2026-12-12 20:47 UTC](2026-12-12T20-47-37-760Z/) | Google AI Mode + ChatGPT | full | 3 | 168/300 | 31 |
