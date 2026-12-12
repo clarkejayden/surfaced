@@ -43,6 +43,12 @@ Commit `46112ea` froze the selection, forecasts, thresholds, label extraction an
 
 The String account spend increased by $0.0936 across five authenticated balance reads, with 78 calls and zero retries. The account-level delta may include concurrent usage. The same blind venue matcher scored visible prose, excluding place cards and citation metadata. Only labels, hashes and timestamps are tracked. Raw answers and envelopes are kept in the ignored local cache. [Collection receipt](receipt.json)
 
+## Check against the deployed app’s audit exports
+
+The [merchant example plan](example-merchant-recheck.json) uses the original 50-question Pastis audit, including the three earlier answers to each of its ten fast-mode questions. It uses the app’s exported mention definition, which can include place cards. All inputs are from before the [fresh 22:02 UTC recheck](../../exports/pastis/2026-12-12T22-02-00-045Z/batch.json).
+
+In a retrospective replay, the ten forecasts averaged 16.1% and the later check named Pastis on 2/10 questions. Repeat Brier was .1311, compared with .1667 for the last exact rate and .1230 for intent history alone. The latest capture has just one answer per question. This product example uses different questions and a different mention definition from the 26-question text-only study. Keep the two scorecards separate.
+
 ## Apply and replay
 
 Run the opt-in `forecast-repeat` command on saved real audit exports. The example runs offline and returns counts, the historical prior and the probability of a mention on one future answer. [2A command and input format](../../../docs/2a-simulator.md#forecast-a-repeated-merchant-question) · [Example plan](example-plan.json)

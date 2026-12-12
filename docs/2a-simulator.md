@@ -407,6 +407,8 @@ example from the repository root:
 node --import tsx src/simulator/cli.ts forecast-repeat cache/real/pastis-repeat-forecast/example-plan.json
 ```
 
+To replay the deployed app’s ten fast-mode Pastis questions, use the [merchant audit example](../cache/real/pastis-repeat-forecast/example-merchant-recheck.json) in place of `example-plan.json`. Its output uses the app’s saved labels, which can include place cards. The [evaluation](../cache/real/pastis-repeat-forecast/README.md#check-against-the-deployed-apps-audit-exports) compares that forecast with the later captured recheck.
+
 Copy the example plan and set these fields. Paths are relative to the plan.
 
 - `exact` points to the audit supplying the latest exact observations. Each
