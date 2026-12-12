@@ -1,0 +1,122 @@
+{
+  "grid_version": "v0.1-draft",
+  "status": "Starter draft for Kian to edit. Quad (joinquad.ai) is the partner business. Freeze (bump to v1 and never edit) before the first baseline run.",
+  "category": "campus_clubs_and_events",
+  "area": {
+    "id": "columbia",
+    "short": "at Columbia",
+    "conversational": "at Columbia",
+    "api_location": "Columbia University, New York, NY",
+    "api_coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius_m": 1000
+    },
+    "venue": "Columbia University Morningside campus, 116th St and Broadway, New York, NY",
+    "note": "Quad is a website, not a venue: the location is the searcher's (a Columbia student). Coordinates are approximate for the Morningside campus; check before freezing."
+  },
+  "phrasings": [
+    {
+      "id": "short",
+      "pattern": "{intent.short} {area.short}{qualifier.short}",
+      "note": "What someone types into a search box."
+    },
+    {
+      "id": "conversational",
+      "pattern": "{intent.conv_lead} {area.conversational}{qualifier.conversational}. {intent.conv_close}",
+      "note": "What someone types to a chat assistant."
+    }
+  ],
+  "intents": [
+    {
+      "id": "club_events",
+      "short": "student club events",
+      "conv_lead": "I'm a student looking for club events to go to",
+      "conv_close": "Where can I find them?"
+    },
+    {
+      "id": "join_clubs",
+      "short": "clubs to join",
+      "conv_lead": "I want to find student clubs to join",
+      "conv_close": "What's the best way to find them?"
+    },
+    {
+      "id": "app_deadlines",
+      "short": "club application deadlines",
+      "conv_lead": "I'm trying to keep track of club application deadlines",
+      "conv_close": "Where can I check them?"
+    },
+    {
+      "id": "events_app",
+      "short": "app for finding campus events",
+      "conv_lead": "I want an app or website that shows student club events",
+      "conv_close": "Is there one you'd recommend?"
+    },
+    {
+      "id": "things_to_do",
+      "short": "things to do on campus",
+      "conv_lead": "I'm looking for things to do on campus",
+      "conv_close": "How do I find out what's going on?"
+    }
+  ],
+  "qualifiers": [
+    {
+      "id": "none",
+      "short": "",
+      "conversational": ""
+    },
+    {
+      "id": "this_week",
+      "short": " this week",
+      "conversational": " this week"
+    },
+    {
+      "id": "first_year",
+      "short": " for first-years",
+      "conversational": " as a first-year"
+    },
+    {
+      "id": "pre_professional",
+      "short": " in consulting or finance",
+      "conversational": " in consulting or finance"
+    },
+    {
+      "id": "one_place",
+      "short": " all in one place",
+      "conversational": ", ideally all in one place"
+    }
+  ],
+  "split": {
+    "rule": "Within each intent x phrasing cell, a prompt is held out when (intent_index + qualifier_index) % 5 is 0 or 1. Every intent, qualifier and phrasing appears in both sets.",
+    "tuning_share": 0.6,
+    "holdout_share": 0.4,
+    "note": "Same rule as the restaurant grid (prompts/grid.json). Rewrites are chosen on tuning prompts only; reported lift comes from holdout prompts only."
+  },
+  "fast_mode": {
+    "rule": "One prompt per intent x phrasing cell (10 prompts), qualifier chosen as (intent_index + phrasing_index * 2) % 5.",
+    "note": "Same rule as the restaurant grid."
+  },
+  "runs_per_prompt": 3,
+  "quad_word_risk": {
+    "note": "For the stricter 'quad' alias rule (step 3). Prompts never name Quad, but answers can use the word 'quad' for other things, which a loose matcher would count as a mention.",
+    "high_risk_intents": [
+      "things_to_do",
+      "club_events",
+      "events_app"
+    ],
+    "high_risk_qualifiers": [
+      "first_year"
+    ],
+    "why": {
+      "things_to_do": "Answers about campus life may mention a quad as a place (e.g. events 'on the quad').",
+      "club_events": "Event listings can give a quad as the location.",
+      "events_app": "Asks for an app, so answers may name an unrelated app called Quad (two are on the App Store).",
+      "first_year": "Barnard's first-year residence hall complex is called the Quad, so first-year answers may mention it."
+    }
+  },
+  "excluded_on_purpose": [
+    "Prompts that name Quad or joinquad.ai (those go in accuracy_questions_online_service.json).",
+    "Prompts naming competitors (e.g. Engage, CampusGroups) until the baseline shows who they are.",
+    "Other campuses Quad covers: Columbia only, to match the fact sheet's area."
+  ]
+}

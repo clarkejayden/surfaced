@@ -44,6 +44,17 @@ Known rough edge: some combinations read oddly (a bar "with vegetarian options")
 Kept on purpose so the grid stays complete; drop the qualifier for the drinks
 intent only if the team prefers natural wording over a full grid.
 
+## Quad grid
+
+`grid_quad.json` is the grid for Quad (joinquad.ai), the partner business: 5 intents
+(club events, clubs to join, application deadlines, an events app, things to do on
+campus) × 5 qualifiers × 2 phrasings at Columbia, same split and fast-mode rules.
+Starter draft approved by Kian on 2026-12-12. Regenerate with
+`python3 build_prompts.py grid_quad.json prompts_quad.json`. The pipeline still reads
+`prompts.json` (restaurants) until the team switches it. `quad_word_risk` lists the
+intents and qualifiers whose answers may use "quad" for something else (a campus quad,
+Barnard's first-year Quad, unrelated Quad apps), for the stricter alias rule.
+
 ## Accuracy questions
 
 1. **About 8 facts:** address, phone, Friday closing time, Monday hours, price,
