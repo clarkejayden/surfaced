@@ -86,6 +86,10 @@ export function formatFact(key: string, value: unknown): string {
   switch (key) {
     case "address":
       return formatAddress(value as never);
+    case "phone": {
+      const d = String(value).replace(/\D/g, "").slice(-10);
+      return d.length === 10 ? `(${d.slice(0, 3)}) ${d.slice(3, 6)}-${d.slice(6)}` : String(value);
+    }
     case "hours":
       return formatWeek(value as Record<string, DayHours>);
     case "price": {

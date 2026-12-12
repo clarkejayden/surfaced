@@ -4,6 +4,7 @@
  * that 2a (simulator) and 2b (accuracy and fixes) fill in once connected.
  * Kian owns this shape; it only reads the shared types.
  */
+import type { FactSheetDraft } from "../accuracy/factsheet.js";
 import type { EngineId } from "../shared/types.js";
 
 export interface Count {
@@ -66,6 +67,10 @@ export interface DashboardData {
 
   /** 2b: the facts the owner confirms. */
   facts?: FactView[];
+  /** Pre-filled facts awaiting the owner's confirmation (no confirmed facts yet). */
+  fact_draft?: FactSheetDraft;
+  /** The owner confirmed every fact in Surfaced. */
+  facts_by_owner?: boolean;
   /** 2b: accuracy pillar, never mixed into visibility. */
   accuracy?: {
     headline_text: string;

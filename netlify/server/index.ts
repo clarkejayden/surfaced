@@ -20,6 +20,7 @@
  *   GET  /api/monitor/:business          -> { points (history), alerts (latest vs previous check), watching, next_check }
  *   POST /api/monitor/:business/watch    -> { weekly?, day?, hour?, business_name?, website? } weekly schedule
  *   POST /api/monitor/run-due            -> start the weekly checks that are due (hourly scheduled function)
+ *   POST /api/facts/:business { draft, facts } -> confirm the owner's facts, save them, check AI against them now
  *   POST /api/simulate { report, text }  -> predicted before/after for an owner's change (2a simulator)
  *
  * Without engine keys, a run replays the sample dashboard with a paced feed,
@@ -30,6 +31,7 @@
 import { getWebSockets, onShutdown, upgradeWebSocket, type Config, type WebSocket } from "@netlify/server";
 import { sampleDashboard } from "../../src/fixtures/sample-dashboard.js";
 import { answerActivity, type Activity } from "../../src/pipeline/activity.js";
+import type { FactSheetDraft } from "../../src/accuracy/factsheet.js";
 import type { DashboardData } from "../../src/pipeline/dashboard.js";
 import { pickEngines, runOnboarding } from "../../src/pipeline/run.js";
 import { isProfileId, type ProfileId } from "../../src/pipeline/profiles.js";
@@ -345,6 +347,40 @@ export default async (req: Request) => {
         next_check: w?.weekly ? w.next_run : watch.nextRunAt(w?.day ?? watch.DEFAULT_DAY, w?.hour ?? watch.DEFAULT_HOUR).toISOString(),
       });
     }
+  }
+
+  // Confirm your facts: the owner confirms (or corrects) the pre-filled facts, we
+  // save them and ask AI the fact questions right away.
+  const factsRoute = url.pathname.match(/^\/api\/facts\/([a-z0-9_-]+)$/);
+  if (factsRoute && req.method === "POST") {
+    const id = factsRoute[1]!;
+    const body = (await req.json().catch(() => ({}))) as { draft?: FactSheetDraft; facts?: Record<string, unknown> };
+    if (!body.draft || body.draft.business_id !== id || body.draft.type !== "restaurant_bar") return json({ error: "Missing the facts to confirm." }, 400);
+    const [{ confirmFactSheet }, store, live, twob, { summarizeAccuracy }, { loadArea }] = await Promise.all([
+      import("../../src/accuracy/factsheet.js"),
+      import("../../src/accuracy/facts-store.js"),
+      import("../../src/pipeline/facts-live.js"),
+      import("../../src/pipeline/twob.js"),
+      import("../../src/accuracy/score.js"),
+      import("../../src/pipeline/run.js"),
+    ]);
+    let sheet;
+    try {
+      sheet = confirmFactSheet(body.draft, (body.facts ?? {}) as never);
+    } catch (err) {
+      return json({ error: err instanceof Error ? err.message.replace("Fact sheet incomplete; owner must fill:", "Please fill in:") : String(err) }, 400);
+    }
+    await store.saveConfirmedFacts(id, { draft: body.draft, sheet });
+    const engine = pickEngines("fast")[0];
+    const results = engine
+      ? await live.checkFacts({ facts: { draft: body.draft, sheet, unverified: new Set() }, engine, area: await loadArea(), onResult: () => undefined }).catch(() => [])
+      : [];
+    const report = summarizeAccuracy(results);
+    return json({
+      facts: twob.factViews(body.draft, sheet),
+      accuracy: report.measured > 0 ? twob.accuracyView(report) : undefined,
+      checked: results.filter((r) => !r.skipped).length,
+    });
   }
 
   if (url.pathname === "/api/simulate" && req.method === "POST") {
