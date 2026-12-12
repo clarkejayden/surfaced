@@ -1,0 +1,29 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "bars in the Meatpacking District",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+      "latitude": 40.7406,
+      "longitude": -74.008,
+      "radius": 1000
+    },
+    "run": 0
+  },
+  "saved_at": "2026-12-12T05:39:33.862Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "bars in the Meatpacking District",
+    "run": 0,
+    "text": "Top spots in the Meatpacking District range from laid-back pubs to rooftop lounges and late-night hangouts.\n\n#### Casual & Pubs\n\n- Brass Monkey (55 Little W 12th St): Unpretentious pub with a big beer selection and a roof deck; open until 4 AM on Fridays and Saturdays.\n- Common Ground Bar (63 Gansevoort St): Skylit café-bar with patio seating, draft beers, light bites, and a livelier late-night scene.\n- The Tippler (425 W 15th St): Underground tavern with salvaged decor, cocktails, and DJs.\n\n#### Rooftops & Outdoor Spaces\n\n- The Standard Biergarten (848 Washington St): Outdoor beer garden under the High Line with long benches, German beers, pretzels, and Ping-Pong.\n- Rory's Rooftop Bar (446 W 14th St): Rooftop spot serving craft cocktails and food, with weekend brunch.\n- Gansevoort Rooftop (18 9th Ave): Hotel rooftop offering city views, cocktails, and sushi.\n\n#### Cocktails & Late Night\n\n- NBetween (443 W 15th St): Japanese cocktail bar with a happy hour running into the early evening.\n- Le Bain (848 Washington St): High-energy lounge and club at The Standard staying open until 4 AM on select nights.\n\nYou can browse more options and check live details on Google Maps.\n\nTo narrow down the best spots for you, let me know:\n\n- Vibe or occasion (casual drinks, rooftop views, dancing, date night)\n- Group size or time of day you plan to go\n- Budget preference\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://www.google.com/maps",
+        "title": "Google Maps"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-12T05:39:26.821Z"
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "bars in the Meatpacking District with vegetarian options",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+      "latitude": 40.7406,
+      "longitude": -74.008,
+      "radius": 1000
+    },
+    "run": 2
+  },
+  "saved_at": "2026-12-12T05:40:56.946Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "bars in the Meatpacking District with vegetarian options",
+    "run": 2,
+    "text": "Several bars and bar-restaurants in and right around the Meatpacking District offer vegetarian dishes alongside drinks:\n\nA lively Meatpacking District rooftop spot serving craft cocktails and food. Open Mon–Thu 2 PM–10 PM, Fri 2 PM–12 AM, Sat–Sun 12 PM–12 AM (Sun until 10 PM).\n\nA contemporary American spot in the neighborhood with comfort classics and craft cocktails. Open Mon 12 PM–10 PM, Tue–Thu 12 PM–11 PM, Fri 12 PM–12 AM, Sat 11 AM–12 AM, Sun 11 AM–11 PM.\n\nA hotel-set American bistro and bar under the High Line with a lively bar scene and happy hour (Mon–Fri 4 PM–6 PM). Open daily 7 AM–11 PM.\n\nA multi-level spot known for thin-crust pizza and homemade pasta—easy territory for vegetarians—plus a happy hour (Mon–Fri 4 PM–6 PM). Open Mon–Wed & Sun 11:30 AM–10 PM, Thu–Sat 11:30 AM–11 PM.\n\nAn intimate wine bar and trattoria-style spot nearby with nearly 30 wines by the glass, classic cocktails, and seasonal European fare. Open Tue–Sat 5 PM–10 PM.\n\nJust north of the district, this 100% plant-based bistro and cocktail bar serves comfort food (like mac and cheese, French onion soup, and mushroom dishes) along with a Mon–Fri happy hour from 4:30 PM–6:30 PM. Open Mon–Thu 4:30 PM–10 PM, Fri 4:30 PM–10:30 PM, Sat 11:30 AM–10:30 PM, Sun 11:30 AM–10 PM.\n\nIf you share your vibe preference (rooftop, wine bar, lively lounge, or sit-down dinner) and whether you want strictly vegetarian/vegan spots or mixed menus, I can narrow down the best fits for you.\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://www.google.com/maps/dir//446+W+14th+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259b36678c5f1:0x9852ddeaf6a67b99?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://rorysrooftop.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//18+9th+Ave,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259c3717e62ab:0x4db6f5084aedd923?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://estellesnyc.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//The+Standard,+High+Line,+848+Washington+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259c06677ef37:0x5707f22fe7137aa2?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.thestandardgrill.com/?utm_source=google&utm_campaign=google_my_business&utm_medium=organic",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//7+9th+Ave,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259c0099e6e47:0xf411458d82f39bb5?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.serafinarestaurant.com/meatpacking",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//107+Horatio+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c2596f8a01cf05:0xe3a5263f856a3e9?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.bartizio.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//199+8th+Ave,+New+York,+NY+10011/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259af73af41a9:0x29cb5679980e6265?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://willownewyork.com/",
+        "title": "Website"
+      }
+    ],
+    "places": [
+      {
+        "name": "Rory's Rooftop Bar",
+        "address": "446 W 14th St"
+      },
+      {
+        "name": "Estelle's",
+        "address": "18 9th Ave"
+      },
+      {
+        "name": "The Standard Grill",
+        "address": "The Standard, High Line, 848 Washington St"
+      },
+      {
+        "name": "Serafina Meatpacking",
+        "address": "7 9th Ave"
+      },
+      {
+        "name": "Bar Tizio",
+        "address": "107 Horatio St"
+      },
+      {
+        "name": "Willow Vegan Bistro",
+        "address": "199 8th Ave"
+      }
+    ],
+    "fetched_at": "2026-12-12T05:40:50.077Z"
+  }
+}

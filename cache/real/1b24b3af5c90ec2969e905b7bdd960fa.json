@@ -1,0 +1,86 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "I'm a student on a budget and want somewhere cheap to eat in the Meatpacking District with good vegetarian options. Any recommendations?",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+      "latitude": 40.7406,
+      "longitude": -74.008,
+      "radius": 1000
+    },
+    "run": 0
+  },
+  "saved_at": "2026-12-12T05:39:32.660Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "I'm a student on a budget and want somewhere cheap to eat in the Meatpacking District with good vegetarian options. Any recommendations?",
+    "run": 0,
+    "text": " Chelsea Market (right at the edge of the Meatpacking District) is your best bet for budget-friendly, filling vegetarian food in the $10–$20 range.\n\nOffers solid Indian street food like chana masala rolls ($10), pani puri ($10), vegetable biryani ($15), and magic masala fries ($6). Check out the Chote Miya menu for more details.\n\nServes global home-style dishes including eggplant curry, falafel sandwiches, and hummus, with many items ranging from around $5 to $16.\n\nKnown for filling, budget-friendly hand-pulled noodle soups and bowls, including vegan options.\n\nA casual spot serving vegan ramen and dumplings.\n\nOffers fresh hand-rolled kimbap and bowls with vegetable fillings.\n\nTell me a bit more so I can narrow down the best spots for you:\n\n- Meal budget (e.g., under $10, $10–$15, or up to $20)\n- Dining vibe (quick grab-and-go between classes or a sit-down spot)\n- Dietary preferences (vegan, dairy-free, gluten-free, or spice tolerance)\n\nTo get more features, update your settings\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://www.google.com/maps/dir//Chelsea+Market,+75+9th+Ave,+New+York,+NY+10011/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c2593139bf37b5:0x7c2ae856eb702590",
+        "title": "Directions"
+      },
+      {
+        "url": "http://www.chotemiya.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//25+11th+Ave+Kiosk+12,+New+York,+NY+10011/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c2595c797e9f33:0x3c4c73a7a9bd53af",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.eatoffbeat.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//409+W+15th+St,+New+York,+NY+10011/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259bf609ef01d:0xf9b2b09c373f9058",
+        "title": "Directions"
+      },
+      {
+        "url": "http://www.veryfreshnoodles.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//75+9th+Ave,+New+York,+NY+10011/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259bf42f2f0a7:0x243535f388851750",
+        "title": "Directions"
+      },
+      {
+        "url": "http://www.mokbar.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//Lower+Level,+75+9th+Ave,+New+York,+NY+10011/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c2590e7f4a26eb:0x59185b060fff8e39",
+        "title": "Directions"
+      },
+      {
+        "url": "http://www.kimbaplab.com/",
+        "title": "Website"
+      }
+    ],
+    "places": [
+      {
+        "name": "Chote Miya",
+        "address": "Chelsea Market, 75 9th Ave"
+      },
+      {
+        "name": "Eat Offbeat Shawarma & Co",
+        "address": "25 11th Ave Kiosk 12"
+      },
+      {
+        "name": "Very Fresh Noodles",
+        "address": "409 W 15th St"
+      },
+      {
+        "name": "mŏkbar",
+        "address": "75 9th Ave"
+      },
+      {
+        "name": "Kimbap Lab",
+        "address": "Lower Level, 75 9th Ave"
+      }
+    ],
+    "fetched_at": "2026-12-12T05:39:11.892Z"
+  }
+}

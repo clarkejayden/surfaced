@@ -1,0 +1,54 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "quick lunch spots in the Meatpacking District open late",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+      "latitude": 40.7406,
+      "longitude": -74.008,
+      "radius": 1000
+    },
+    "run": 2
+  },
+  "saved_at": "2026-12-12T05:40:46.134Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "quick lunch spots in the Meatpacking District open late",
+    "run": 2,
+    "text": "For quick casual food in or right next to the Meatpacking District that stays open late into the night, Coppelia is your best bet for lunch staples served around the clock.\n\n### Quick & Late-Night Spots\n\nOpen 24/7 with a diner counter and booths serving Cuban sandwiches, empanadas, tacos, and hearty plates fast.\n\nRight in the Meatpacking District with casual bar bites, sliders, and tacos; opens at noon on weekends and stays open until 2 AM–4 AM on Thursdays through Saturdays (note that the full kitchen menu kicks in later in the afternoon).\n\nIf you're looking for true fast-casual counter spots (like slices, chopped cheeses, or quick bowls) in the area, check the Yelp Late Night Food Guide for Meatpacking District for nearby delis and pizza counters along 8th Ave and 14th St.\n\nTo narrow down the best options, let me know:\n\n- Preferred food style (sandwiches, pizza, tacos, diner fare)\n- Dine-in vs. takeout\n- Approximate budget\n\nTo get more features, update your settings\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://m.yelp.com/search?find_desc=Late+Night+Food&find_loc=Meatpacking+District%2C+Manhattan%2C+NY",
+        "title": "Best Late Night Food near Meatpacking District, Manhattan, NY"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//207+W+14th+St,+New+York,+NY+10011/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259bde7aeae67:0x208885887e95659c?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://ilovecoppelia.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//63+Gansevoort+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259c011c808af:0xad6cc888adc3a816?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://commongroundnyc.com/",
+        "title": "Website"
+      }
+    ],
+    "places": [
+      {
+        "name": "Coppelia",
+        "address": "207 W 14th St"
+      },
+      {
+        "name": "Common Ground Bar",
+        "address": "· Closes 4 AM"
+      }
+    ],
+    "fetched_at": "2026-12-12T05:40:41.355Z"
+  }
+}

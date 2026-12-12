@@ -1,0 +1,54 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "I'm a student on a budget and want somewhere cheap to eat in the Meatpacking District that takes reservations. Any recommendations?",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+      "latitude": 40.7406,
+      "longitude": -74.008,
+      "radius": 1000
+    },
+    "run": 2
+  },
+  "saved_at": "2026-12-12T05:40:50.074Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "I'm a student on a budget and want somewhere cheap to eat in the Meatpacking District that takes reservations. Any recommendations?",
+    "run": 2,
+    "text": "SIMÒ PIZZA - MEATPACKING is a standout budget pick in the Meatpacking District that takes reservations, with Neapolitan-style pizzas and salads mostly in the $10–$20 range.\n\nServes Neapolitan pies (like Margherita and Italian Ham & Funghi) plus vegan and gluten-free options at solid value for the neighborhood. Check out SIMÒ PIZZA for menu details and booking.\n\nOpen Monday through Friday from 11:30 AM to 3:00 PM with fresh sandwiches, wraps, and rotating lunch plates generally in the $10–$20 range. Visit Feast on Us to see the daily menu and hours.\n\nMore casual budget options nearby\n\nSpots like Los Mariscos, Los Tacos No. 1, mŏkbar, and Big Tings keep prices around $10–$20, though many are walk-in or counter-service rather than sit-down reservation spots. You can also browse OpenTable's Meatpacking District casual listings for other bookable tables nearby.\n\nShare a few details so I can narrow down spots and check availability:\n\n- Day and time you plan to eat (lunch, dinner, or weekday vs. weekend)\n- Party size\n- Target budget per person and food preferences\n\nTo get more features, update your settings\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://www.opentable.com/features/best-casual-restaurants-meatpacking-district-ny",
+        "title": "72 Best Casual Restaurants in Meatpacking District | OpenTable"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//90-92+Gansevoort+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25905b0f252f9:0x194beeb43d09013?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://request.usestring.ai/v1/search/link/v1.eyJwIjoiL2dvdG8_dXJsPUNBRVNVQUhFSWtYWGlBWVByaXJ0cGkzWkhZMlhTbm1JNktYLUluSE5WdkpKbl85YVh4QXBWcG5zNkdQNHhoQ0h5R0FmSTA3cENmSnBMSWR4VVVqelJLdzlDc1lDWG1oYlR5U1JZdlUzdU1OLTZMUFMiLCJjIjoidXMiLCJ0IjoxNzk3MDU0MDM1fQ.DRc_i62PNxJ5aHglx9sFOQ",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//645+Hudson+St+%23+A,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259bfe5804bbf:0xc48e3f95f37a1e1a?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.feastonus.com/",
+        "title": "Website"
+      }
+    ],
+    "places": [
+      {
+        "name": "SIMÒ PIZZA - MEATPACKING",
+        "address": "90-92 Gansevoort St"
+      },
+      {
+        "name": "Feast on Us",
+        "address": "645 Hudson St # A"
+      }
+    ],
+    "fetched_at": "2026-12-12T05:40:30.822Z"
+  }
+}

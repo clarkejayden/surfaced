@@ -1,0 +1,86 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "I need a restaurant for a group dinner of about 8 people in the Meatpacking District that takes reservations. What are my best options?",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+      "latitude": 40.7406,
+      "longitude": -74.008,
+      "radius": 1000
+    },
+    "run": 2
+  },
+  "saved_at": "2026-12-12T05:40:45.682Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "I need a restaurant for a group dinner of about 8 people in the Meatpacking District that takes reservations. What are my best options?",
+    "run": 2,
+    "text": "For a group of about 8 in the Meatpacking District, several spots stand out for taking reservations and handling larger tables or private spaces smoothly:\n\nPastis (52 Gansevoort St): A lively French bistro with a high-energy crowd and classic dishes like Steak Frites, Moules Frites, and French Onion Soup ($30–$90 per person). Reservations are recommended and available through Resy, plus they accommodate group dining.\n\nSerafina Meatpacking (7 9th Ave): A spacious townhouse spot serving thin-crust pizza, homemade pasta, and Italian classics ($30–$90 per person). They take reservations, have private dining spaces, and regularly host larger parties.\n\nOsteria Nonnino (637 Hudson St, right where the Meatpacking District meets the West Village): A cozy, popular Italian spot known for fresh pasta, tableside preparations, and handmade tiramisu ($40–$100 per person). Reservations are recommended for groups over 4, and they also have group/private options.\n\nThe Mary Lane (99 Bank St, just north of the district in the West Village): A warm, seasonal New American restaurant with a private dining room and a heated outdoor tent ($40–$100 per person). Great if you want something slightly more tucked-away than the main Meatpacking bustle while still being a short walk away.\n\nTavern On Jane (31 8th Ave, nearby in the West Village): A laid-back, old-school pub with burgers, steaks, pasta, and a private back room ($20–$30 per person). A solid pick if your group wants something casual and budget-friendly.\n\nTo help narrow this down, let me know your preferred:\n\n- Vibe & noise level (lively scene vs. cozy and easy to talk across the table)\n- Cuisine or dietary needs (e.g., Italian, French, steakhouse, vegetarian/gluten-free options)\n- Target price per person\n\nTo get more features, update your settings\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://www.google.com/maps/dir//52+Gansevoort+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259bff5c54ff1:0x283591a50cf2a14d?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://pastisnyc.com/?utm_source=GoogleBusinessProfile&utm_medium=Website&utm_campaign=MapLabs",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//7+9th+Ave,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259c0099e6e47:0xf411458d82f39bb5?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.serafinarestaurant.com/meatpacking",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//637+Hudson+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c2593ffb8575bb:0x595f97d975458948?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://www.osterianonnino.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//99+Bank+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c2596adc65fabd:0xfcbb8a5e97323af4?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.themarylanenyc.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//31+8th+Ave,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259957d5092bd:0x6e0cd41bbb63ea30?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://tavernonjane.com/",
+        "title": "Website"
+      }
+    ],
+    "places": [
+      {
+        "name": "Pastis",
+        "address": "52 Gansevoort St"
+      },
+      {
+        "name": "Serafina Meatpacking",
+        "address": "7 9th Ave"
+      },
+      {
+        "name": "Osteria Nonnino",
+        "address": "637 Hudson St"
+      },
+      {
+        "name": "The Mary Lane",
+        "address": "99 Bank St"
+      },
+      {
+        "name": "Tavern On Jane",
+        "address": "31 8th Ave"
+      }
+    ],
+    "fetched_at": "2026-12-12T05:40:39.475Z"
+  }
+}

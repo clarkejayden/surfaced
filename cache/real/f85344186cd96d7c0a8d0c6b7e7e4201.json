@@ -1,0 +1,70 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "bars in the Meatpacking District quiet enough to talk",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+      "latitude": 40.7406,
+      "longitude": -74.008,
+      "radius": 1000
+    },
+    "run": 2
+  },
+  "saved_at": "2026-12-12T05:40:57.412Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "bars in the Meatpacking District quiet enough to talk",
+    "run": 2,
+    "text": "Meatpacking itself leans heavily toward loud clubs and high-energy lounges, so the best spots for an actual conversation sit right on its northern and western edges toward the West Village .\n\nTucked on Washington Street right near West 12th, this duplex wine and cocktail bar blends neighborhood warmth with a candlelit lounge vibe. The upstairs and patio offer a more relaxed hang, though the downstairs room can pick up energy later on weekend nights.\n\nStyled like a vintage train car with warm amber lighting, wood paneling, and plenty of two-person tables, it’s compact and intimate with classic cocktails and a crowd that isn't trying to shout over a DJ.\n\nRight next door on West 11th, this antiques-filled spot leans into wine, cocktails, and Turkish small plates with a calm, dimly lit room built for catching up.\n\nA short walk into the West Village, this dark, candlelit hideaway keeps music at a reasonable volume and has a laid-back, intimate feel for drinks and conversation.\n\nIf you share a bit more about what you're looking for, I can narrow these down further:\n\n- Vibe & drinks (wine bar, classic cocktails, cozy date spot, or casual group hang)\n- Timing & group size (weeknight vs. weekend peak hours, party of two vs. a small group)\n- Walking radius (sticking right around Washington/Gansevoort vs. walking 10–15 minutes into the West Village)\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://www.google.com/maps/dir//765+Washington+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259eac1e0defb:0xbb97640ea8e00df6?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://www.entwinenyc.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//325+W+11th+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259eb24d292a3:0x348c7c6c6155f570?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://www.orientexpressnyc.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//323+W+11th+St+%232,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259eb252e557b:0x8ef1ea4c618c78b7?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://www.turksandfrogs.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//143+Perry+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259eb69f2f8c1:0xe4a4a0af51c4354c?entry=s",
+        "title": "Directions"
+      }
+    ],
+    "places": [
+      {
+        "name": "Entwine Cocktail Bar",
+        "address": "765 Washington St"
+      },
+      {
+        "name": "Orient Express Cocktail Bar",
+        "address": "325 W 11th St"
+      },
+      {
+        "name": "Turks & Frogs",
+        "address": "323 W 11th St #2"
+      },
+      {
+        "name": "The Otheroom",
+        "address": "143 Perry St"
+      }
+    ],
+    "fetched_at": "2026-12-12T05:40:50.467Z"
+  }
+}

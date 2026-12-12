@@ -1,0 +1,74 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "bars in the Meatpacking District that take reservations",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+      "latitude": 40.7406,
+      "longitude": -74.008,
+      "radius": 1000
+    },
+    "run": 2
+  },
+  "saved_at": "2026-12-12T05:40:59.288Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "bars in the Meatpacking District that take reservations",
+    "run": 2,
+    "text": "Several bars and lounges in and around the Meatpacking District accept reservations:\n\nRory's Rooftop Bar — Located at 446 W 14th St, this fourth-floor rooftop bar above Puttery NYC offers craft cocktails, shareable plates, and skyline/High Line views, with reservations accepted (including via Resy).\n\nCommon Ground Bar — Located at 63 Gansevoort St, this skylit café-bar with patio seating serves cocktails, beers, and light bites, with table reservations recommended for groups or special occasions.\n\nLocated at 9 9th Ave and 55 Gansevoort St, these upscale spots serve drinks and small or large plates in glass-atrium and lounge settings, with reservations available.\n\nLocated at 52 Gansevoort St and 7 9th Ave, both lively neighborhood staples offer full bar programs alongside dining and accept reservations.\n\nWant to check live availability for a specific date, time, or party size at one of these spots?\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://www.google.com/maps/dir//446+W+14th+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259b36678c5f1:0x9852ddeaf6a67b99?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://rorysrooftop.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//63+Gansevoort+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259c011c808af:0xad6cc888adc3a816?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://commongroundnyc.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//9+9th+Ave,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259f337272b95:0x813d03ddbc95800f?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://www.rh.com/newyork/restaurant",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//52+Gansevoort+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259bff5c54ff1:0x283591a50cf2a14d?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://pastisnyc.com/?utm_source=GoogleBusinessProfile&utm_medium=Website&utm_campaign=MapLabs",
+        "title": "Website"
+      }
+    ],
+    "places": [
+      {
+        "name": "Rory's Rooftop Bar",
+        "address": "446 W 14th St"
+      },
+      {
+        "name": "Common Ground Bar",
+        "address": "63 Gansevoort St"
+      },
+      {
+        "name": "RH Rooftop Restaurant & The Champagne & Caviar Bar",
+        "address": "9 9th Ave"
+      },
+      {
+        "name": "Pastis & Serafina Meatpacking",
+        "address": "52 Gansevoort St"
+      }
+    ],
+    "fetched_at": "2026-12-12T05:40:50.303Z"
+  }
+}

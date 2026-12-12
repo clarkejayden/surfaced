@@ -1,0 +1,58 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "cheap eats in the Meatpacking District that take reservations",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+      "latitude": 40.7406,
+      "longitude": -74.008,
+      "radius": 1000
+    },
+    "run": 0
+  },
+  "saved_at": "2026-12-12T05:39:18.210Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "cheap eats in the Meatpacking District that take reservations",
+    "run": 0,
+    "text": "True \"cheap eats\" ( under $15–$20 a plate ) in NYC's Meatpacking District are mostly counter-service or walk-in spots, so places that take reservations tend to lean moderately priced rather than ultra-cheap.\n\nHere are the best budget-friendly options in the Meatpacking District that accept reservations:\n\nA casual contemporary American spot on Gansevoort Plaza offering burgers, small plates, and comfort classics, plus a weekday bar Aperitivo Hour (Mon–Fri, 2–6 PM) with $12 cocktails and bites, $10 wine, and $8 beer. You can book a table on Resy or check out Estelle's.\n\nPriced roughly in the $30–$90 range depending on drinks and entrees, it's a solid sit-down option for pasta, pizza, and weekday happy hour (Mon–Fri, 4–6 PM) compared to pricier steakhouses nearby. Menus and booking details are on Serafina Meatpacking.\n\nA quick heads-up on walk-ins: Most of the cheapest spots right in the area—like Feast on Us (weekday lunches around $15), Brass Monkey (pub food and drinks), Simò Pizza (Neapolitan pies), and counters at Chelsea Market—don't take standard table reservations, so showing up slightly off-peak is usually your best bet.\n\nTo get more features, update your settings\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://resy.com/cities/new-york-ny/venues/estelles-nyc",
+        "title": "Book Your Estelle's Reservation Now on Resy"
+      },
+      {
+        "url": "https://simopizza.com/",
+        "title": "SIMÒ Pizza"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//18+9th+Ave,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259c3717e62ab:0x4db6f5084aedd923?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://estellesnyc.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//7+9th+Ave,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259c0099e6e47:0xf411458d82f39bb5?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.serafinarestaurant.com/meatpacking",
+        "title": "Website"
+      }
+    ],
+    "places": [
+      {
+        "name": "Estelle's",
+        "address": "18 9th Ave"
+      },
+      {
+        "name": "Serafina Meatpacking",
+        "address": "7 9th Ave"
+      }
+    ],
+    "fetched_at": "2026-12-12T05:39:11.154Z"
+  }
+}

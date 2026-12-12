@@ -1,0 +1,70 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "quick lunch spots in the Meatpacking District quiet enough to talk",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+      "latitude": 40.7406,
+      "longitude": -74.008,
+      "radius": 1000
+    },
+    "run": 1
+  },
+  "saved_at": "2026-12-12T05:40:08.573Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "quick lunch spots in the Meatpacking District quiet enough to talk",
+    "run": 1,
+    "text": "Here are a few solid spots in and right around New York City's Meatpacking District where you can get lunch quickly without yelling over loud music or crowds:\n\nThe Living Room at The Standard, High Line (848 Washington St) offers a casual daytime lobby-lounge feel that is generally not too busy during weekday or weekend lunch hours. You can grab soups in sourdough bowls, melts and toasties (like a patty melt or wild mushroom toast), and salads for a quick meeting or catch-up. Check out The Living Room at The Standard for hours and menu details.\n\nFeast on Us (645 Hudson St # A) is a low-key, affordable weekday lunch spot (Monday–Friday, 11:30 AM–3:00 PM) with rotating wraps, sandwiches, and entrees around $15. It's geared toward quick, fresh lunches rather than a noisy scene. See the daily menu on Feast on Us.\n\nPetite Boucherie (14 Christopher St, just on the edge of the West Village/Meatpacking border) is a snug Parisian-style cafe that reviewers note is calm and soothing at lunch compared to its livelier dinner and peak weekend brunch rushes. It's a nice pick if you have a little extra time for classic French fare like a croque madame or steak frites. Visit Petite Boucherie to view lunch options and make a reservation.\n\nFor fast-casual options nearby—such as spots in Chelsea Market or around the Whitney—some users agree on Reddit's FoodNYC that there are plenty of quick, affordable choices, though bustling food halls can get noisy at peak lunch hours.\n\nTo narrow down the best spot for you, let me know:\n\n- Day of the week and rough time window you need to eat\n- Diet or budget preferences (e.g., vegetarian, under $20, sit-down vs. counter)\n\nThat way I can point you to a spot that won't be packed or rushed when you go.\n\nTo get more features, update your settings\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://www.reddit.com/r/FoodNYC/comments/1sjmimj/good_quick_lunch_spots_near_the_whitney/",
+        "title": "Good quick lunch spots near the Whitney / Meatpacking? - Reddit"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//848+Washington+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259000500626d:0xf2cd563def7c300d?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.standardhotels.com/new-york/features/the-living-room",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//645+Hudson+St+%23+A,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259bfe5804bbf:0xc48e3f95f37a1e1a?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.feastonus.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//First+Floor,+14+Christopher+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259941967edc9:0xb134b1b0991fdfa6?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.boucherieus.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.boucherieus.com/reservations/",
+        "title": "make a reservation"
+      }
+    ],
+    "places": [
+      {
+        "name": "The Living Room",
+        "address": "848 Washington St"
+      },
+      {
+        "name": "Feast on Us",
+        "address": "645 Hudson St # A"
+      },
+      {
+        "name": "Petite Boucherie",
+        "address": "First Floor, 14 Christopher St"
+      }
+    ],
+    "fetched_at": "2026-12-12T05:40:01.987Z"
+  }
+}

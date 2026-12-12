@@ -1,0 +1,74 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "date night restaurants in the Meatpacking District open late",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+      "latitude": 40.7406,
+      "longitude": -74.008,
+      "radius": 1000
+    },
+    "run": 0
+  },
+  "saved_at": "2026-12-12T05:39:12.236Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "date night restaurants in the Meatpacking District open late",
+    "run": 0,
+    "text": "For late-night date spots in and right around the Meatpacking District, Pastis and Buddakan stay open until midnight on weekends (and 11:00 PM weeknights), while Serafina Meatpacking runs until 11:00 PM on Thursdays through Saturdays . (Note that it's just past midnight right now, so most kitchen doors are wrapping up for the night, though these are solid bets for future late evenings.)\n\nA classic French bistro with dim lighting and a lively sidewalk/indoor scene that stays open until 12:00 AM on Fridays and Saturdays (11:00 PM Sun–Thu). Check out Pastis NYC for menus and reservations.\n\nMoody, dramatic pan-Asian dining and lounge spaces great for sharing small plates and cocktails late into the night—open until 12:00 AM on Fridays and Saturdays (11:00 PM Sun–Thu). See hours and booking info on Buddakan New York.\n\nA cozy, exposed-brick townhouse spot serving thin-crust pizzas, pastas, and cocktails until 11:00 PM on Thursdays through Saturdays (10:00 PM Sun–Wed). Browse the menu and hours at Serafina Meatpacking.\n\nIf you tell me your target night and vibe preference (quiet and intimate vs. loud and lively), I can help narrow down the best fit and check timing.\n\nTo get more features, update your settings\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://pastisnyc.com/",
+        "title": "Pastis NYC - Classic French Bistro in Meatpacking"
+      },
+      {
+        "url": "https://buddakannyc.com/hello-world/",
+        "title": "Hello world! - Buddakan New York - Pan-Asian Cuisine"
+      },
+      {
+        "url": "https://www.yelp.com/search?find_desc=Late+Night+Date+Spots&find_loc=Meatpacking+District%2C+Manhattan%2C+NY",
+        "title": "Best Late Night Date Spots near Meatpacking District, Manhattan, NY"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//52+Gansevoort+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259bff5c54ff1:0x283591a50cf2a14d?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://pastisnyc.com/?utm_source=GoogleBusinessProfile&utm_medium=Website&utm_campaign=MapLabs",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//75+9th+Ave,+New+York,+NY+10011/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259bf3e57060b:0x4f1608274f5e6fe6?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.buddakannyc.com/?utm_source=GoogleBusinessProfile&utm_medium=Website&utm_campaign=MapLabs",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//7+9th+Ave,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259c0099e6e47:0xf411458d82f39bb5?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.serafinarestaurant.com/meatpacking",
+        "title": "Website"
+      }
+    ],
+    "places": [
+      {
+        "name": "Pastis",
+        "address": "· Opens 10 AM"
+      },
+      {
+        "name": "Buddakan",
+        "address": "· Opens 4 PM"
+      },
+      {
+        "name": "Serafina Meatpacking",
+        "address": "· Opens 11 AM"
+      }
+    ],
+    "fetched_at": "2026-12-12T05:39:05.283Z"
+  }
+}

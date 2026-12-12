@@ -103,9 +103,11 @@ export class Roster {
 
   /** Add a business unless one of its names already belongs to someone on the roster. Returns the roster's id for it. */
   add(b: Business): string {
-    const names = [b.name, ...b.aliases].map(normalize);
+    // Compare without spaces and punctuation, so "Los Tacos No.1" and "Los Tacos No. 1" merge.
+    const key = (n: string) => normalize(n).replace(/[^a-z0-9]+/g, "");
+    const names = [b.name, ...b.aliases].map(key);
     for (const existing of this.byId.values()) {
-      const theirs = [existing.name, ...existing.aliases].map(normalize);
+      const theirs = [existing.name, ...existing.aliases].map(key);
       if (names.some((n) => theirs.includes(n))) {
         for (const d of b.domains) if (!existing.domains.includes(d)) existing.domains.push(d);
         return existing.id;
@@ -141,24 +143,43 @@ export class Roster {
 const NOT_NAMES =
   /^(why|vibe|price|prices|best for|tip|tips|note|notes|budget|location|hours|what to order|must[- ]try|atmosphere|highlights?|pros|cons|top picks?|summary|overview|reservations?|address|good for|cuisine|ambiance|ambience|recommended|bottom line|quick (?:comparison|picks?|guide|take)|comparison|at a glance|key takeaways?|final thoughts|in short|options|more options|other options|also consider|honou?rable mentions?|best (?:overall|options|bets?)|for (?:groups|dates?|drinks|lunch|dinner|brunch))\b/i;
 
+/** Words that mark a section heading, not a business ("Top Late-Night Spots"). */
+const SECTION_WORDS = /\b(spots|comparison|options|picks|recommendations|alternatives|places to|where to)\b/i;
+
 /**
  * Business names an answer lists without us knowing them yet: bold text that
  * opens a list item or forms a heading, e.g. "- **Pastis** – French bistro".
  * Heuristic, so callers only add these to the roster, never score them alone.
  */
 export function extractCandidateNames(markdown: string): string[] {
+  const lines = markdown.split("\n").map((l) => l.trim());
+  const clean = (raw: string | undefined): string | undefined => {
+    if (!raw) return undefined;
+    const name = raw.trim().replace(/[:–—-]+$/, "").trim().replace(/^\d+[.)]\s*/, "");
+    if (!name || NOT_NAMES.test(name) || SECTION_WORDS.test(name) || name.endsWith("?")) return undefined;
+    if (name.split(/\s+/).length > 6 || !/^[A-Z0-9'"“‘(]/.test(name)) return undefined;
+    return name;
+  };
+  const itemName = (t: string) =>
+    clean(
+      (/^(?:[-*+]|\d+[.)])\s+\*\*([^*]{2,60})\*\*/.exec(t) ??
+        // "- Brass Monkey (55 Little W 12th St): ..." — a plain list item with an address
+        /^(?:[-*+]|\d+[.)])\s+([^()*:]{2,60}?)\s+\([^)]*\d[^)]*\)\s*[:–—-]/.exec(t))?.[1],
+    );
   const out: string[] = [];
-  for (const line of markdown.split("\n")) {
-    const t = line.trim();
-    const m =
-      /^(?:[-*+]|\d+[.)])\s+\*\*([^*]{2,60})\*\*/.exec(t) ??
-      /^#{2,4}\s+(?:\d+[.)]\s*)?\**([^*#]{2,60}?)\**\s*$/.exec(t);
-    if (!m) continue;
-    let name = m[1]!.trim().replace(/[:–—-]+$/, "").trim();
-    name = name.replace(/^\d+[.)]\s*/, "");
-    if (!name || NOT_NAMES.test(name) || name.endsWith("?")) continue;
-    if (name.split(/\s+/).length > 6 || !/^[A-Z0-9'"“‘(]/.test(name)) continue;
-    out.push(name);
-  }
+  lines.forEach((t, i) => {
+    const item = itemName(t);
+    if (item) {
+      out.push(item);
+      return;
+    }
+    const heading = /^#{2,4}\s+(?:\d+[.)]\s*)?\**([^*#]{2,60}?)\**\s*$/.exec(t);
+    if (!heading) return;
+    // A heading over a list of places is a section label ("Casual & Pubs"), not a place.
+    const next = lines.slice(i + 1).find((l) => l) ?? "";
+    if (itemName(next)) return;
+    const name = clean(heading[1]);
+    if (name) out.push(name);
+  });
   return out;
 }

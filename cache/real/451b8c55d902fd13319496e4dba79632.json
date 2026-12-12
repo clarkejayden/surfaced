@@ -1,0 +1,74 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "I want to go out for drinks with friends at a bar in the Meatpacking District that takes reservations. Which bars would you recommend?",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+      "latitude": 40.7406,
+      "longitude": -74.008,
+      "radius": 1000
+    },
+    "run": 0
+  },
+  "saved_at": "2026-12-12T05:39:40.176Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "I want to go out for drinks with friends at a bar in the Meatpacking District that takes reservations. Which bars would you recommend?",
+    "run": 0,
+    "text": "Here are a few great spots in and right around the Meatpacking District that take reservations for drinks with friends:\n\nThe Standard Grill (848 Washington St): Located right beneath The Standard, High Line, this spot has a lively, classic New York night-out vibe with booths and a solid cocktail, wine, and raw bar menu. Reservations are recommended for groups and dining tables.\n\nGansevoort Rooftop (18 9th Ave): An upscale rooftop lounge with skyline views, cocktails, and shareable plates. Reservations are strongly encouraged for groups and tables.\n\nRory's Rooftop Bar (446 W 14th St): A casual, lively rooftop bar above Puttery NYC with signature cocktails, group-friendly shareables, and an energetic hangout vibe.\n\nCommon Ground Bar (63 Gansevoort St): A laid-back bar on Gansevoort Street that leans more casual early on and picks up a party/group energy later in the night, with table reservations helpful for groups.\n\nIf you share your group size, preferred vibe (chill lounge vs. lively/party), or whether you want food alongside drinks, I can help narrow it down or check availability!\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://www.google.com/maps/dir//The+Standard,+High+Line,+848+Washington+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259c06677ef37:0x5707f22fe7137aa2?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.thestandardgrill.com/?utm_source=google&utm_campaign=google_my_business&utm_medium=organic",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//18+9th+Ave,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259bf920f29a7:0x81dbd2ca800ffd2b?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.gansevoorthotelgroup.com/gansevoort-meatpacking-nyc/eat-drink/gansevoort-rooftop",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//446+W+14th+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259b36678c5f1:0x9852ddeaf6a67b99?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://rorysrooftop.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//63+Gansevoort+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259c011c808af:0xad6cc888adc3a816?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://commongroundnyc.com/",
+        "title": "Website"
+      }
+    ],
+    "places": [
+      {
+        "name": "The Standard Grill",
+        "address": "The Standard, High Line, 848 Washington St"
+      },
+      {
+        "name": "Gansevoort Rooftop",
+        "address": "18 9th Ave"
+      },
+      {
+        "name": "Rory's Rooftop Bar",
+        "address": "446 W 14th St"
+      },
+      {
+        "name": "Common Ground Bar",
+        "address": "63 Gansevoort St"
+      }
+    ],
+    "fetched_at": "2026-12-12T05:39:32.660Z"
+  }
+}

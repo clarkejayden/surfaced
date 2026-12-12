@@ -85,6 +85,11 @@ test("AI Mode: place cards count as mentions, headings like 'Quick Comparison' a
     places: [{ name: "The Tippler" }, { name: "Bathtub Gin" }],
   };
   assert.deepEqual(mentionsWithPlaces(a, r), ["bathtub_gin", "the_tippler"]);
-  assert.deepEqual(extractCandidateNames("## Quick Comparison\n- **Sirrah** – wine bar"), ["Sirrah"]);
+  assert.deepEqual(extractCandidateNames("## Quick Comparison\n## Top Late-Night Spots\n- **Sirrah** – wine bar"), ["Sirrah"]);
   assert.equal(stripHighlights("from [Highlight start] buzzy bistros [Highlight end] to"), "from buzzy bistros to");
+});
+
+test("section headings over a list aren't names; plain 'Name (address):' items are", () => {
+  const md = "#### Casual & Pubs\n\n- Brass Monkey (55 Little W 12th St): pub\n- Common Ground Bar (63 Gansevoort St) – bar";
+  assert.deepEqual(extractCandidateNames(md), ["Brass Monkey", "Common Ground Bar"]);
 });

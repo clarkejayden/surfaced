@@ -1,0 +1,62 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "restaurants for a group of 8 in the Meatpacking District quiet enough to talk",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+      "latitude": 40.7406,
+      "longitude": -74.008,
+      "radius": 1000
+    },
+    "run": 2
+  },
+  "saved_at": "2026-12-12T05:40:42.067Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "restaurants for a group of 8 in the Meatpacking District quiet enough to talk",
+    "run": 2,
+    "text": "The Meatpacking District leans loud and clubby, so a group of 8 that actually wants to hear each other talk is better off booking a dedicated private/semi-private space or stepping just onto the quieter West Village edge.\n\nThe Dining Room at RH Guesthouse New York (55 Gansevoort St) — Offers a more tucked-away, residential feel than typical scene-y Meatpacking spots, plus private dining for groups up to 32. Ask specifically for a quieter or private space, as the main room can get lively at peak times.\n\nThe Mary Lane (99 Bank St, just on the West Village border) — A calmer cobblestone-corner spot with market-driven American food and a lower-level private room for up to 30 seated. It is an easy option if you want a more relaxed vibe than standard Meatpacking nightlife.\n\nSociety Cafe (52 W 13th St, inside Walker Hotel Greenwich Village) — A bit farther north toward the Village, with a cozy Art Deco room, seasonal American dishes, and group/private dining options. Keep an eye on timing if you want quiet, since the lobby Parlour hosts live music in the evening.\n\nQuick tips for a group of 8 around here:\n\n- Skip loud party/scene spots and high-turnover beer halls like The Standard Biergarten if conversation is your priority.\n- Check split-table policies before booking—places like RH Rooftop Restaurant at RH New York split parties of 7 to 12 across two nearby tables rather than seating everyone together.\n- Aim for an earlier seating (around 5:30 PM or 6:00 PM) and inquire about a back or private room so everyone at an 8-top can talk comfortably.\n\nShare a few details so I can help narrow this down:\n\n- Occasion & budget (casual catch-up, client dinner, birthday, splurge)\n- Time of day (brunch, early dinner, late dinner)\n- Willingness to walk a few extra blocks into the West Village or Chelsea\n\nTo get more features, update your settings\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://www.google.com/maps/dir//55+Gansevoort+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259baaaa4d065:0x3732606948317214?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://rhguesthouse.com/diningroom",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//99+Bank+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c2596adc65fabd:0xfcbb8a5e97323af4?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.themarylanenyc.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//52+W+13th+St,+New+York,+NY+10011/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25997c6cb2157:0x74168f52ad5975c1?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.societycafenyc.com/",
+        "title": "Website"
+      }
+    ],
+    "places": [
+      {
+        "name": "The Dining Room at RH Guesthouse New York",
+        "address": "55 Gansevoort St"
+      },
+      {
+        "name": "The Mary Lane",
+        "address": "99 Bank St"
+      },
+      {
+        "name": "Society Cafe",
+        "address": "52 W 13th St"
+      }
+    ],
+    "fetched_at": "2026-12-12T05:40:36.060Z"
+  }
+}

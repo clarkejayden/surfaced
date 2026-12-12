@@ -1,0 +1,70 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "restaurants for a group of 8 in the Meatpacking District that take reservations",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+      "latitude": 40.7406,
+      "longitude": -74.008,
+      "radius": 1000
+    },
+    "run": 0
+  },
+  "saved_at": "2026-12-12T05:39:18.787Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "restaurants for a group of 8 in the Meatpacking District that take reservations",
+    "run": 0,
+    "text": "Here are solid options in and right around NYC's Meatpacking District that take reservations and accommodate a group of 8:\n\nLocated at 113 Horatio St, this Italian spot serves pasta, steak, and small plates with group seating and private/semi-private dining options; reservations open 30 days ahead via Resy (Barbuto).\n\nLocated at 848 Washington St under the High Line, this lively American bistro and steakhouse offers reservations via Resy or OpenTable along with private and semi-private spaces for larger parties (The Standard Grill).\n\nLocated at 9 9th Ave, this upscale dining spot is known for accommodating larger groups and taking reservations (Yelp's Meatpacking District Large Group Guide).\n\nFor a party of 8 in the Meatpacking District, booking a few weeks ahead—or checking directly with the restaurant's group or private dining desk—gives you the best shot at prime evening times.\n\nTo get more features, update your settings\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://m.yelp.com/search?find_desc=Restaurants+For+Large+Groups&find_loc=Meatpacking+District%2C+Manhattan%2C+NY",
+        "title": "Best Restaurants For Large Groups near Meatpacking District ..."
+      },
+      {
+        "url": "https://www.google.com/maps/dir//113+Horatio+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259fa2b5e7855:0x43e34a4243e8d20c",
+        "title": "Directions"
+      },
+      {
+        "url": "http://www.barbutonyc.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//The+Standard,+High+Line,+848+Washington+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259c06677ef37:0x5707f22fe7137aa2",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.thestandardgrill.com/?utm_source=google&utm_campaign=google_my_business&utm_medium=organic",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//9+9th+Ave,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259f337272b95:0x813d03ddbc95800f",
+        "title": "Directions"
+      },
+      {
+        "url": "http://www.rh.com/newyork/restaurant",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.yelp.com/search?find_desc=Restaurants+For+Large+Groups&find_loc=Meatpacking+District%2C+Manhattan%2C+NY",
+        "title": "Yelp's Meatpacking District Large Group Guide"
+      }
+    ],
+    "places": [
+      {
+        "name": "Barbuto",
+        "address": "113 Horatio St"
+      },
+      {
+        "name": "The Standard Grill",
+        "address": "The Standard, High Line, 848 Washington St"
+      },
+      {
+        "name": "RH Rooftop Restaurant",
+        "address": "9 9th Ave"
+      }
+    ],
+    "fetched_at": "2026-12-12T05:39:12.832Z"
+  }
+}

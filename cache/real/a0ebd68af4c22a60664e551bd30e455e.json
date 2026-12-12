@@ -1,0 +1,74 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "I need a restaurant for a group dinner of about 8 people in the Meatpacking District with good vegetarian options. What are my best options?",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+      "latitude": 40.7406,
+      "longitude": -74.008,
+      "radius": 1000
+    },
+    "run": 0
+  },
+  "saved_at": "2026-12-12T05:39:26.817Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "I need a restaurant for a group dinner of about 8 people in the Meatpacking District with good vegetarian options. What are my best options?",
+    "run": 0,
+    "text": "For a group of about 8 in or right next to the Meatpacking District with strong vegetarian options, Serafina Meatpacking, The Standard Grill, and Sirrah are great fits in the neighborhood, with Wild just a short walk away in the West Village.\n\nA lively, multi-level Italian spot in the heart of the district that handles large groups easily and has dedicated vegetarian and vegan sections. Look for pasta norma, porcini or spinach-and-ricotta ravioli, eggplant parmigiana, and pizzas. Visit Serafina Meatpacking for details and group reservations.\n\nSituated under the High Line, this New American bistro offers a buzzy group vibe, a strong cocktail and wine list, and accommodating staff for vegetarian diners alongside meat and seafood staples. Check out The Standard Grill to book.\n\nA moody, upscale French steakhouse option with a four-course prix-fixe menu that includes a mushroom entrée, sides, and unlimited fries (with vegan fries available on request), making ordering straightforward for a table of eight. See menus and booking info at Sirrah.\n\nIf your group loves creative pizzas, handmade pastas, and easy crowd-pleasing vegetarian and vegan dishes (plus a 100% gluten-free kitchen), it's a standout nearby option. View their menu and seating options on Wild.\n\nTo help narrow down the best pick, share a few details:\n\n- Vibe & budget (casual and lively, upscale splurge, or middle-of-the-road)\n- Dietary mix (strict vegetarians/vegans or mixed with meat-eaters)\n- Target night & time for your reservation\n\nTo get more features, update your settings\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://www.google.com/maps/dir//7+9th+Ave,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259c0099e6e47:0xf411458d82f39bb5?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.serafinarestaurant.com/meatpacking",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//The+Standard,+High+Line,+848+Washington+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259c06677ef37:0x5707f22fe7137aa2?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.thestandardgrill.com/?utm_source=google&utm_campaign=google_my_business&utm_medium=organic",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//1+Little+W+12th+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259e78625555d:0xc21dc75b1665c154?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://sirrahny.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//535+Hudson+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25994b4f25379:0xfc3ba7dd257e3760?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.wildrestaurantnyc.com/",
+        "title": "Website"
+      }
+    ],
+    "places": [
+      {
+        "name": "Serafina Meatpacking",
+        "address": "7 9th Ave"
+      },
+      {
+        "name": "The Standard Grill",
+        "address": "The Standard, High Line, 848 Washington St"
+      },
+      {
+        "name": "Sirrah",
+        "address": "1 Little W 12th St"
+      },
+      {
+        "name": "Wild",
+        "address": "535 Hudson St"
+      }
+    ],
+    "fetched_at": "2026-12-12T05:39:17.750Z"
+  }
+}

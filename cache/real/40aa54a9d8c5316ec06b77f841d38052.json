@@ -1,0 +1,78 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "I need a restaurant for a group dinner of about 8 people in the Meatpacking District. What are my best options?",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+      "latitude": 40.7406,
+      "longitude": -74.008,
+      "radius": 1000
+    },
+    "run": 2
+  },
+  "saved_at": "2026-12-12T05:40:42.533Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "I need a restaurant for a group dinner of about 8 people in the Meatpacking District. What are my best options?",
+    "run": 2,
+    "text": "For a group dinner of around 8 in the Meatpacking District, Pastis, Serafina Meatpacking, Osteria Nonnino, and Mēdüzā Mediterrania stand out for different vibes and group setups.\n\n#### Top Picks for ~8 People\n\n4.6★ (3,412 reviews) | ~$30–90/person\n\n- Vibe: Lively, classic Parisian brasserie with high energy and a crowd-pleasing menu (steak frites, moules frites, raw bar).\n- Group note: Very popular for celebratory dinners; group inquiries typically start around 9+ guests, and prime evening slots (7:00–8:30 PM) book up fast.\n\n4.2★ (1,688 reviews) | ~$30–90/person\n\n- Vibe: Casual-trendy Italian across a multi-story space with thin-crust pizzas, pasta, and solid vegetarian/vegan options.\n- Group note: Reviewers highlight smooth service for larger parties (10+ guests), a private dining room option, and a 20% recommended gratuity for parties of 6 or more.\n\n4.8★ (6,326 reviews) | ~$40–100/person\n\n- Vibe: Warm, cozy Italian spot right on the Meatpacking/West Village border, famous for homemade pasta and tableside cacio e pepe and tiramisu.\n- Group note: Great fit for a group of up to 8 (especially birthdays), with a private room/chef's table option—though tables can feel snug when packed.\n\n4.1★ (1,484 reviews) | ~$100+/person\n\n- Vibe: High-energy, upscale pan-Mediterranean dining room with seafood, mezze, cocktails, live music/DJs, and event spaces.\n- Group note: Ideal if you want a nightlife-leaning celebration with shareable dishes, though larger parties (6+) may face minimum spend requirements.\n\n#### Quick Comparison\n\n| Restaurant | Cuisine | Est. Price / Person | Group Perk / Watch-out |\n| --- | --- | --- | --- |\n| Pastis | French Bistro | $30–90 | Great buzz & menu; loud room, hard to get prime slots |\n| Serafina Meatpacking | Italian / Pizza | $30–90 | Easy for groups, lots of veg/vegan choices, private room |\n| Osteria Nonnino | Italian | $40–100 | Fun tableside pasta/tiramisu; cozy/tight seating |\n| Mēdüzā Mediterrania | Mediterranean | $100+ | Glamorous vibe & group spaces; higher spend minimums |\n\nIf you share your target budget per person, preferred cuisine or vibe (quiet/intimate vs. loud/party), and approximate date/time, I can narrow this down and check specific group policies.\n\nTo get more features, update your settings\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://blog.resy.com/guides/round-tables-group-dining-nyc/",
+        "title": "The Resy Guide to New York's Top Round Tables for Group ..."
+      },
+      {
+        "url": "https://www.google.com/maps/dir//52+Gansevoort+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259bff5c54ff1:0x283591a50cf2a14d?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://pastisnyc.com/?utm_source=GoogleBusinessProfile&utm_medium=Website&utm_campaign=MapLabs",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//7+9th+Ave,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259c0099e6e47:0xf411458d82f39bb5?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.serafinarestaurant.com/meatpacking",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//637+Hudson+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c2593ffb8575bb:0x595f97d975458948?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://www.osterianonnino.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//657+Hudson+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259220ba10179:0xaa90d62ae42cb2a6?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://restaurants.meduza33.com/en/meduza-mediterranean-cuisine/657-hudson-st-new-york/",
+        "title": "Website"
+      }
+    ],
+    "places": [
+      {
+        "name": "Pastis",
+        "address": "52 Gansevoort St"
+      },
+      {
+        "name": "Serafina Meatpacking",
+        "address": "7 9th Ave"
+      },
+      {
+        "name": "Osteria Nonnino",
+        "address": "637 Hudson St"
+      },
+      {
+        "name": "Mēdüzā Mediterrania New York",
+        "address": "657 Hudson St"
+      }
+    ],
+    "fetched_at": "2026-12-12T05:40:36.463Z"
+  }
+}

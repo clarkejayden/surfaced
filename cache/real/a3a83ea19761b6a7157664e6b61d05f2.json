@@ -1,0 +1,62 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "I'm looking for a good date night restaurant in the Meatpacking District with good vegetarian options. Where would you suggest?",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+      "latitude": 40.7406,
+      "longitude": -74.008,
+      "radius": 1000
+    },
+    "run": 0
+  },
+  "saved_at": "2026-12-12T05:38:40.420Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "I'm looking for a good date night restaurant in the Meatpacking District with good vegetarian options. Where would you suggest?",
+    "run": 0,
+    "text": "For a date night in or right around the Meatpacking District with strong vegetarian options, Osteria Nonnino stands out as a cozy, romantic spot right on the border of the neighborhood.\n\nOffers an intimate, candlelit vibe with homemade pasta, tableside tiramisu, and a solid lineup of vegetarian choices like pasta cacio e pepe, melanzane al forno, and caprese di bufala. Dinner runs around $40–$100 per person, and reservations are a good idea.\n\nFeatures a romantic, rustic setting with a floral courtyard garden and organic Italian dishes. Vegetarian and vegan standouts include carciofi fritti (crispy artichokes), fettuccine ai funghi e tartufo, and ravioli cacio e pepe.\n\nFocuses exclusively on vegetarian and seafood Italian fare in a dimly lit, intimate space with plenty of vegetarian and vegan plates like truffle ricotta toast, crispy cauliflower, and paccheri pomodoro burrata.\n\nTo help narrow this down, let me know your preferred:\n\n- Vibe (cozy and tucked-away vs. lively and trendy)\n- Dietary needs (strictly vegetarian, vegan-friendly, or gluten-free)\n- Approximate budget per person\n\nI can also check table availability if you share a target date and time.\n\nTo get more features, update your settings\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://www.google.com/maps/dir//637+Hudson+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c2593ffb8575bb:0x595f97d975458948?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://www.osterianonnino.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//28+Cornelia+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25993b75afcc3:0xfbb05d3ab4816fa5?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.palmanyc.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//453+6th+Ave,+New+York,+NY+10011/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25996fc4503e7:0x9760794f08ff7774?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://www.osteria57.com/",
+        "title": "Website"
+      }
+    ],
+    "places": [
+      {
+        "name": "Osteria Nonnino",
+        "address": "637 Hudson St"
+      },
+      {
+        "name": "Palma",
+        "address": "28 Cornelia St"
+      },
+      {
+        "name": "Osteria 57",
+        "address": "453 6th Ave"
+      }
+    ],
+    "fetched_at": "2026-12-12T05:38:32.272Z"
+  }
+}

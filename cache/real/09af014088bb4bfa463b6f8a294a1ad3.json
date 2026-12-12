@@ -1,0 +1,78 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "I'm a student on a budget and want somewhere cheap to eat in the Meatpacking District that takes reservations. Any recommendations?",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+      "latitude": 40.7406,
+      "longitude": -74.008,
+      "radius": 1000
+    },
+    "run": 0
+  },
+  "saved_at": "2026-12-12T05:38:38.896Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "I'm a student on a budget and want somewhere cheap to eat in the Meatpacking District that takes reservations. Any recommendations?",
+    "run": 0,
+    "text": "Budget-friendly spots in the Meatpacking District that take reservations are rare because most cheap eats here are walk-in, fast-casual counters or food halls. If you're willing to skip reservations or grab a walk-in seat, these spots keep prices around $10–$20:\n\nServes whole Neapolitan pizzas around $17–$20 with indoor and patio seating (90-92 Gansevoort St). It runs fast-casual walk-in service rather than standard table reservations, though you can reach out through SIMÒ Pizza for group or event inquiries.\n\nA weekday lunch spot (Mon–Fri, 11:30 AM–3:00 PM) with rotating wraps and sandwiches around $15 and generous portions (645 Hudson St # A). Check their Feast on Us page for daily specials and ordering info.\n\nLocated just north at Chelsea Market (75 9th Ave), offering street-style tacos and quesadillas typically around $4–$8 each with no reservations and standing-room/shared seating. Visit the LOS TACOS No.1 Chelsea Market page for hours and menu details.\n\nAlso inside Chelsea Market (75 9th Ave) for walk-in Japanese-Mexican fusion tacos, burritos, and bowls generally in the $10–$20 range. See hours and options on the Takumi Taco site.\n\nIf you tell me your:\n\n- Strict per-meal budget (under $15, $15–$25, etc.)\n- Meal time (lunch vs. dinner)\n- Willingness to go walk-in or step just outside the Meatpacking District\n\nI can narrow this down to the best matches for your wallet and schedule.\n\nTo get more features, update your settings\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://simopizza.com/",
+        "title": "SIMÒ Pizza"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//90-92+Gansevoort+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25905b0f252f9:0x194beeb43d09013?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://simopizza.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//645+Hudson+St+%23+A,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259bfe5804bbf:0xc48e3f95f37a1e1a?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.feastonus.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//75+9th+Ave,+New+York,+NY+10011/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25b5ac3fc353f:0xfe04b102174ebfc0?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.lostacos1.com/location/los-tacos-chelsea-market/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//75+9th+Ave,+New+York,+NY+10011/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259bf5cc935ab:0x14374b11034f050?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://takumitaco.com/",
+        "title": "Website"
+      }
+    ],
+    "places": [
+      {
+        "name": "SIMÒ PIZZA - MEATPACKING",
+        "address": "90-92 Gansevoort St"
+      },
+      {
+        "name": "Feast on Us",
+        "address": "645 Hudson St # A"
+      },
+      {
+        "name": "LOS TACOS No.1",
+        "address": "75 9th Ave"
+      },
+      {
+        "name": "Takumi Taco",
+        "address": "75 9th Ave"
+      }
+    ],
+    "fetched_at": "2026-12-12T05:38:32.273Z"
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "restaurants for a group of 8 in the Meatpacking District quiet enough to talk",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+      "latitude": 40.7406,
+      "longitude": -74.008,
+      "radius": 1000
+    },
+    "run": 0
+  },
+  "saved_at": "2026-12-12T05:39:21.684Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "restaurants for a group of 8 in the Meatpacking District quiet enough to talk",
+    "run": 0,
+    "text": "The Meatpacking District leans loud and clubby, so the easiest way to get a table for 8 where you can actually hear each other is to book a private or semi-private room at a nearby spot right on the edge of the West Village .\n\nThe Mary Lane (99 Bank St): Located just north of the Meatpacking District on a quiet cobblestone corner, this seasonal American restaurant has a lower-level private dining room that fits up to 24–30 seated guests, making a group of 8 feel comfortable and tucked away. Reviewers note the spot is generally chill and quiet compared to neighboring nightlife hubs.\n\nLe Petit Village (173 7th Ave S): A cozy Provençal bistro nearby with a private mezzanine space (seats up to 22) that works well for group celebrations away from the main floor. Going earlier in the evening helps keep the background energy low for conversation.\n\nMalaparte (753 Washington St): Tucked on a quieter corner near the Meatpacking/West Village border, this Italian spot offers group family-style menus for larger parties and sits on a calmer street than the district's main drags. Note that the main room can get lively at peak hours, so an earlier seating or asking about group table placement is smart.\n\nFor a party of 8, call or email the restaurant directly rather than relying on standard online table widgets—many places hold larger tables or private rooms off-platform and cap standard bookings at 4 to 6.\n\nTo help narrow this down, let me know your:\n\n- Preferred meal and time (early dinner is usually much quieter than prime time)\n- Budget per person or desire for a private room\n- Food preferences or restrictions\n\nI can check options that match your exact setup.\n\nTo get more features, update your settings\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://www.google.com/maps/dir//99+Bank+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c2596adc65fabd:0xfcbb8a5e97323af4?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.themarylanenyc.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//173+7th+Ave+S,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259934da5b85b:0x47673705f0386cec?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.lepetitvillagenyc.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//753+Washington+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259eae7a6555f:0x482f47e51ae557c8?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://www.malapartenyc.com/",
+        "title": "Website"
+      }
+    ],
+    "places": [
+      {
+        "name": "The Mary Lane",
+        "address": "99 Bank St"
+      },
+      {
+        "name": "Le Petit Village",
+        "address": "173 7th Ave S"
+      },
+      {
+        "name": "Malaparte",
+        "address": "753 Washington St"
+      }
+    ],
+    "fetched_at": "2026-12-12T05:39:15.190Z"
+  }
+}

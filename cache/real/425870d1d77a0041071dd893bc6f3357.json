@@ -1,0 +1,58 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "Where can I grab a quick lunch in the Meatpacking District with good vegetarian options. Give me a few options.",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+      "latitude": 40.7406,
+      "longitude": -74.008,
+      "radius": 1000
+    },
+    "run": 2
+  },
+  "saved_at": "2026-12-12T05:40:51.646Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "Where can I grab a quick lunch in the Meatpacking District with good vegetarian options. Give me a few options.",
+    "run": 2,
+    "text": "You can grab a quick vegetarian lunch right around the Meatpacking District and Chelsea Market at counter-service spots like Miznon, Chote Miya, and Yummy Stick .\n\nLocated at Chelsea Market (435 W 15th St), this fast-paced Mediterranean counter spot serves warm stuffed pitas and roasted veggies made to order. Vegetarian favorites include the Wild Mushrooms pita, Falafel Pita, Lavan cauliflower pita, and sides like the Run over Potato or Bag of Green Beans. Check the Miznon website for menu details and hours.\n\nAlso inside Chelsea Market (75 9th Ave), this casual Indian street-food counter offers fast service and plenty of vegetarian and vegan options. Standouts include Palak Patta Chaat, Pani Puri, Chana Masala, Paneer Makhani, and Vegetable Biryani. See the Chote Miya website for more details.\n\nSituated nearby at 267 W 17th St, this grab-and-go spot is great for a quick, budget-friendly weekday lunch (Mon–Fri, 11 AM–4 PM) with Korean-style sushi burritos/rolls (like Vegetable and Avocado) and udon noodle soup.\n\nTo narrow down the best spot for today, let me know:\n\n- Day and time you plan to eat (especially if you're going on a weekend, since some spots are weekday-only)\n- Dining style (grab-and-go takeout vs. quick counter seating)\n- Strict vegan or dairy preferences\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://www.google.com/maps/dir//435+W+15th+St,+New+York,+NY+10011/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259bf5c1654f1:0xfe3413ce38f637bf?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://miznonusa.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//Chelsea+Market,+75+9th+Ave,+New+York,+NY+10011/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c2593139bf37b5:0x7c2ae856eb702590?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://www.chotemiya.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//267+W+17th+St,+New+York,+NY+10011/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259bea0104027:0xc0f2957358dfd6f?entry=s",
+        "title": "Directions"
+      }
+    ],
+    "places": [
+      {
+        "name": "Miznon",
+        "address": "435 W 15th St"
+      },
+      {
+        "name": "Chote Miya",
+        "address": "Chelsea Market, 75 9th Ave"
+      },
+      {
+        "name": "Yummy Stick",
+        "address": "267 W 17th St"
+      }
+    ],
+    "fetched_at": "2026-12-12T05:40:45.673Z"
+  }
+}

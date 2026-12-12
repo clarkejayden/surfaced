@@ -1,0 +1,74 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "I'm looking for a good date night restaurant in the Meatpacking District. Where would you suggest?",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+      "latitude": 40.7406,
+      "longitude": -74.008,
+      "radius": 1000
+    },
+    "run": 1
+  },
+  "saved_at": "2026-12-12T05:39:47.003Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "I'm looking for a good date night restaurant in the Meatpacking District. Where would you suggest?",
+    "run": 1,
+    "text": "Great options for a date night in or right around the Meatpacking District depend on the vibe you want:\n\nPastis (52 Gansevoort St) offers a lively, classic Parisian bistro atmosphere with steak frites, moules frites, and a buzzing scene. Typical prices run around $30–$90.\n\nThe Dining Room at RH Guesthouse New York (55 Gansevoort St) brings an intimate, upscale setting with wagyu steak, caviar, and a champagne-focused vibe. Typical prices are $100+.\n\nSirrah (1 Little W 12th St) blends a moody, stylish supper-club look with a French steakhouse menu, prix fixe options, and unlimited fries. Typical prices are $100+.\n\nFelice on Hudson (615 Hudson St) sits just on the edge of the area in the West Village, giving you a cozy, candlelit Italian dining room and wine list. Typical prices run around $30–$90.\n\nIf you share a bit more about what you're looking for, I can help narrow this down:\n\n- Vibe & noise level (quiet and candlelit vs. energetic and social)\n- Budget per person\n- Cuisine preferences or dietary needs\n\nTo get more features, update your settings\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://www.google.com/maps/dir//52+Gansevoort+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259bff5c54ff1:0x283591a50cf2a14d?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://pastisnyc.com/?utm_source=GoogleBusinessProfile&utm_medium=Website&utm_campaign=MapLabs",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//55+Gansevoort+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259baaaa4d065:0x3732606948317214?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://rhguesthouse.com/diningroom",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//1+Little+W+12th+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259e78625555d:0xc21dc75b1665c154?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://sirrahny.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//615+Hudson+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25932896b79cb:0x18de14309e1cd173?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.felicerestaurants.com/felice-hudson/",
+        "title": "Website"
+      }
+    ],
+    "places": [
+      {
+        "name": "Pastis",
+        "address": "52 Gansevoort St"
+      },
+      {
+        "name": "The Dining Room at RH Guesthouse New York",
+        "address": "55 Gansevoort St"
+      },
+      {
+        "name": "Sirrah",
+        "address": "1 Little W 12th St"
+      },
+      {
+        "name": "Felice on Hudson",
+        "address": "615 Hudson St"
+      }
+    ],
+    "fetched_at": "2026-12-12T05:39:37.567Z"
+  }
+}

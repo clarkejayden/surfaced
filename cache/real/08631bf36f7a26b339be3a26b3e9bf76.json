@@ -1,0 +1,58 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "I want to go out for drinks with friends at a bar in the Meatpacking District that's quiet enough to have a conversation. Which bars would you recommend?",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+      "latitude": 40.7406,
+      "longitude": -74.008,
+      "radius": 1000
+    },
+    "run": 1
+  },
+  "saved_at": "2026-12-12T05:40:22.975Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "I want to go out for drinks with friends at a bar in the Meatpacking District that's quiet enough to have a conversation. Which bars would you recommend?",
+    "run": 1,
+    "text": "For a low-key spot with friends where you can actually hear each other talk, try The Tippler right in the Meatpacking District or Entwine Cocktail Bar and The Otheroom just on the edge in the West Village.\n\nTucked beneath Chelsea Market, this dimly lit basement spot is much more relaxed and conversational than the surrounding nightlife. It offers craft cocktails, beer, and a cozy industrial feel, though it does not take reservations. Check out the Tippler website for hours and updates.\n\nJust on the Meatpacking/West Village border, this cozy duplex has warm lighting, a back patio, and seating that works well for small groups. It serves cocktails, wine, beer, and Mediterranean small plates, and accepts reservations. You can find details and booking info on the Entwine Cocktail Bar website.\n\nA short walk south into the West Village, this dark, candlelit hideaway has couches and booths built for unhurried chats over wine, beer, and cocktails. It runs on a walk-in basis without reservations.\n\nIf you share how many friends are coming and what time or day you plan to go, I can help narrow down spots that fit your group size and usually have seats available.",
+    "citations": [
+      {
+        "url": "https://www.google.com/maps/dir//425+W+15th+St,+New+York,+NY+10011/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259bf605766c3:0xe59082d159b965?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://www.thetippler.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//765+Washington+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259eac1e0defb:0xbb97640ea8e00df6?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://www.entwinenyc.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//143+Perry+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259eb69f2f8c1:0xe4a4a0af51c4354c?entry=s",
+        "title": "Directions"
+      }
+    ],
+    "places": [
+      {
+        "name": "The Tippler",
+        "address": "425 W 15th St"
+      },
+      {
+        "name": "Entwine Cocktail Bar",
+        "address": "765 Washington St"
+      },
+      {
+        "name": "The Otheroom",
+        "address": "143 Perry St"
+      }
+    ],
+    "fetched_at": "2026-12-12T05:40:17.692Z"
+  }
+}

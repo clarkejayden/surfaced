@@ -1,0 +1,78 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "date night restaurants in the Meatpacking District with vegetarian options",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+      "latitude": 40.7406,
+      "longitude": -74.008,
+      "radius": 1000
+    },
+    "run": 1
+  },
+  "saved_at": "2026-12-12T05:39:42.167Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "date night restaurants in the Meatpacking District with vegetarian options",
+    "run": 1,
+    "text": "For a date night in the Meatpacking District with solid vegetarian options, these standout spots pair romantic settings with meat-free dishes:\n\nPastis (52 Gansevoort St): A classic, buzzy French bistro with a dedicated Pastis Vegetarian & Vegan Menu featuring eggplant Milanese, ricotta ravioli, crispy artichokes, and cauliflower gratin—though watch out for animal stocks and gelatin in select soups and desserts.\n\nSerafina Meatpacking (7 9th Ave): A lively, exposed-brick townhouse spot offering an easygoing Italian date vibe with pasta alla Norma, porcini risotto, spinach and ricotta ravioli, and a vegan spaghetti squash dish.\n\nRH Rooftop Restaurant at RH New York (9 9th Ave): A dramatic, chandelier-lit glass atrium and landscaped terrace that shines for a glamorous evening, offering sides like crispy artichokes and truffle fries alongside wine, Champagne, and beer (no hard liquor).\n\nOsteria 57 (453 6th Ave, just east in Greenwich Village): An intimate, cozy Italian spot focused on seafood and vegetarian plates—great for a quieter date night with dishes like paccheri with pomodoro and burrata, spaghetti cacio e pepe, and grilled maitake mushrooms.\n\nTo help narrow down the best fit, tell me:\n\n- Vibe preference (lively and buzzy, dramatic and glamorous, or cozy and intimate)\n- Dietary specifics (strictly vegetarian, vegan-friendly, or gluten-free)\n- Rough budget per person\n\nTo get more features, update your settings\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://www.google.com/maps/dir//52+Gansevoort+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259bff5c54ff1:0x283591a50cf2a14d?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://pastisnyc.com/?utm_source=GoogleBusinessProfile&utm_medium=Website&utm_campaign=MapLabs",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//7+9th+Ave,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259c0099e6e47:0xf411458d82f39bb5?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.serafinarestaurant.com/meatpacking",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//9+9th+Ave,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259f337272b95:0x813d03ddbc95800f?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://www.rh.com/newyork/restaurant",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//453+6th+Ave,+New+York,+NY+10011/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25996fc4503e7:0x9760794f08ff7774?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://www.osteria57.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://pastisnyc.com/gluten-vegan-vegetarian/",
+        "title": "Pastis Vegetarian & Vegan Menu"
+      }
+    ],
+    "places": [
+      {
+        "name": "Pastis",
+        "address": "52 Gansevoort St"
+      },
+      {
+        "name": "Serafina Meatpacking",
+        "address": "7 9th Ave"
+      },
+      {
+        "name": "RH Rooftop Restaurant at RH New York",
+        "address": "9 9th Ave"
+      },
+      {
+        "name": "Osteria 57",
+        "address": "453 6th Ave"
+      }
+    ],
+    "fetched_at": "2026-12-12T05:39:34.301Z"
+  }
+}

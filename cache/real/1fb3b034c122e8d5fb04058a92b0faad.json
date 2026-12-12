@@ -1,0 +1,74 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "Where can I grab a quick lunch in the Meatpacking District that's open late. Give me a few options.",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+      "latitude": 40.7406,
+      "longitude": -74.008,
+      "radius": 1000
+    },
+    "run": 0
+  },
+  "saved_at": "2026-12-12T05:39:30.792Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "Where can I grab a quick lunch in the Meatpacking District that's open late. Give me a few options.",
+    "run": 0,
+    "text": "Here are a few spots in and right around the Meatpacking District where you can grab a quick lunch and stay out late:\n\nCounter-serve burgers, fries, and shakes near the High Line. Open 10:00 AM–10:00 PM Sun–Thu and 10:00 AM–12:00 AM Fri–Sat (typically $10–$20 per person). Check out the Shake Shack website for menu details.\n\nSmash burgers and seasoned fries served in a casual gas-station spot. Open 12:00 PM–11:00 PM Mon–Thu, 12:00 PM–1:00 AM Fri–Sat, and 12:00 PM–10:00 PM Sun (typically $10–$20 per person). Visit the Smacking Burger website for more info.\n\nClassic diner comfort food, all-day breakfast, and burgers just north of the district. Open daily from 7:30 AM–10:30 PM (typically $20–$30 per person). Browse the menu on the Bus Stop Cafe website.\n\nThin-crust pizza and pasta in a multi-level townhouse. Open 11:30 AM–10:00 PM Mon–Wed, 11:30 AM–11:00 PM Thu–Fri, 11:00 AM–11:00 PM Sat, and 11:00 AM–10:00 PM Sun (typically $30–$90 per person). See hours and menus on the Serafina Meatpacking website.\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://www.google.com/maps/dir//820+Washington+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259be2d461dc7:0xb668445cb228a55e?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://shakeshack.com/?utm_source=google&utm_medium=listing",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//51-63+8th+Ave,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25964d0675fbd:0x19281d0da07e9dda?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://smackingburger.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//597+Hudson+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c2599530d9db7d:0x9faa0b253db40a31?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.busstopcafe-nyc.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//7+9th+Ave,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259c0099e6e47:0xf411458d82f39bb5?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.serafinarestaurant.com/meatpacking",
+        "title": "Website"
+      }
+    ],
+    "places": [
+      {
+        "name": "Shake Shack Meatpacking District",
+        "address": "820 Washington St"
+      },
+      {
+        "name": "Smacking Burger",
+        "address": "51-63 8th Ave"
+      },
+      {
+        "name": "Bus Stop Cafe",
+        "address": "597 Hudson St"
+      },
+      {
+        "name": "Serafina Meatpacking",
+        "address": "7 9th Ave"
+      }
+    ],
+    "fetched_at": "2026-12-12T05:39:23.655Z"
+  }
+}

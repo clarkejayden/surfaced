@@ -1,0 +1,62 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "quick lunch spots in the Meatpacking District with vegetarian options",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+      "latitude": 40.7406,
+      "longitude": -74.008,
+      "radius": 1000
+    },
+    "run": 2
+  },
+  "saved_at": "2026-12-12T05:40:48.370Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "quick lunch spots in the Meatpacking District with vegetarian options",
+    "run": 2,
+    "text": "Here are quick lunch spots right in the Meatpacking District with vegetarian options:\n\nsweetgreen (32 Gansevoort St) is a fast-casual spot built around salads, bowls, and wraps. You can order vegetarian favorites like the Shroomami bowl (with roasted tofu and warm portobello mix) or the Hummus Crunch salad, or build your own. Note that the lunch line can get busy, so ordering ahead on sweetgreen or arriving slightly off-peak helps keep things quick.\n\nmaman (800 Washington St) is a French-inspired café good for a quick bite near the High Line and Whitney Museum. It offers vegetarian-friendly café fare like avocado toast, soup, quiche, and pastries, with kitchen hours running 8:00 AM–4:00 PM. You can check details on maman.\n\nSerafina Meatpacking (7 9th Ave) is a sit-down option rather than counter-service, though reviewers often highlight fast service at lunch. Vegetarian and vegan choices include Eggplant Parmigiana, Spaghetti Squash, and various pastas and pizzas. See the menu on Serafina.\n\nTo help narrow down the best spot, let me know:\n\n- How fast you need to eat (grab-and-go counter vs. quick sit-down)\n- Any dietary extras (vegan, gluten-free, high-protein)\n- Your target budget\n\nTo get more features, update your settings\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://www.google.com/maps/dir//32+Gansevoort+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259bffa9f79cf:0x2d181eb79e58c89b?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.sweetgreen.com/locations/meatpacking",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//800+Washington+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c2590381553405:0xf86ec2722e609909?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://mamannyc.com/locations/meatpacking",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//7+9th+Ave,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259c0099e6e47:0xf411458d82f39bb5?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.serafinarestaurant.com/meatpacking",
+        "title": "Website"
+      }
+    ],
+    "places": [
+      {
+        "name": "sweetgreen",
+        "address": "32 Gansevoort St"
+      },
+      {
+        "name": "maman",
+        "address": "800 Washington St"
+      },
+      {
+        "name": "Serafina Meatpacking",
+        "address": "7 9th Ave"
+      }
+    ],
+    "fetched_at": "2026-12-12T05:40:42.070Z"
+  }
+}

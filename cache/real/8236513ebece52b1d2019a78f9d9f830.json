@@ -1,0 +1,74 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "I'm a student on a budget and want somewhere cheap to eat in the Meatpacking District that's quiet enough to have a conversation. Any recommendations?",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+      "latitude": 40.7406,
+      "longitude": -74.008,
+      "radius": 1000
+    },
+    "run": 1
+  },
+  "saved_at": "2026-12-12T05:39:58.359Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "I'm a student on a budget and want somewhere cheap to eat in the Meatpacking District that's quiet enough to have a conversation. Any recommendations?",
+    "run": 1,
+    "text": "Finding somewhere cheap and quiet in the Meatpacking District takes a little strategy since the area gets lively, but a few low-key spots offer reasonable prices and space to talk:\n\nA low-key spot with indoor and patio seating, serving Neapolitan-style pizzas and salads in a relaxed setting. Pizzas and salads generally land in the $17–$20 range, making it easy to split a pie or grab a casual bite. Check out SIMÒ PIZZA - MEATPACKING for menu options.\n\nA casual weekday lunch option (Mon–Fri, 11:30 AM–3 PM) with rotating sandwiches, wraps, and lunch boxes. It's a straightforward spot to grab a fresh, reasonably priced meal without the loud scene of a nightspot. See Feast on Us for daily offerings.\n\nA cozy, calm French-inspired café with wooden tables and coffee, pastries, and light food like daily quiche. It's typically less hectic during off-peak hours and evenings, which helps if you want a calmer chat. Browse options at maman.\n\nA small Swedish bakery and café known for cardamom buns, coffee, and sandwiches on sourdough rolls and croissants (often around $7.75–$8.75 for sandwiches). Seating is limited, so going outside the busiest morning and weekend rushes gives you a much better shot at a quiet table. Visit Fabrique Artisan Bakery for hours and details.\n\nIf you share what time of day you plan to go and roughly how much you want to spend per person, I can narrow down the best quiet option and timing for your budget.\n\nTo get more features, update your settings\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://www.google.com/maps/dir//90-92+Gansevoort+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25905b0f252f9:0x194beeb43d09013?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://simopizza.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//645+Hudson+St+%23+A,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259bfe5804bbf:0xc48e3f95f37a1e1a?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.feastonus.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//800+Washington+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c2590381553405:0xf86ec2722e609909?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://mamannyc.com/locations/meatpacking",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//348+W+14th+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c2591dfa7d103f:0xf076dd95447fc641?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://fabriquebakery.com/",
+        "title": "Website"
+      }
+    ],
+    "places": [
+      {
+        "name": "SIMÒ PIZZA - MEATPACKING",
+        "address": "90-92 Gansevoort St"
+      },
+      {
+        "name": "Feast on Us",
+        "address": "645 Hudson St # A"
+      },
+      {
+        "name": "maman",
+        "address": "800 Washington St"
+      },
+      {
+        "name": "Fabrique Artisan Bakery",
+        "address": "348 W 14th St"
+      }
+    ],
+    "fetched_at": "2026-12-12T05:39:49.846Z"
+  }
+}

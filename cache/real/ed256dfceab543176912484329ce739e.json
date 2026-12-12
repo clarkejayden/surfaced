@@ -1,0 +1,86 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "bars in the Meatpacking District with vegetarian options",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+      "latitude": 40.7406,
+      "longitude": -74.008,
+      "radius": 1000
+    },
+    "run": 1
+  },
+  "saved_at": "2026-12-12T05:40:21.645Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "bars in the Meatpacking District with vegetarian options",
+    "run": 1,
+    "text": "If you're looking for spots in or right around the Meatpacking District where you can grab drinks and solid vegetarian food, these bars and bar-forward restaurants fit the bill:\n\nEntwine Cocktail Bar (765 Washington St): A cozy duplex cocktail and wine bar right on the edge of the Meatpacking District/West Village with seasonal cocktails, a back patio, and light bar bites including vegetarian grilled cheese.\n\nSerafina Meatpacking (7 9th Ave): A multi-level Italian restaurant and bar in the heart of the district offering cocktails, wine, and dedicated vegetarian and vegan plates like spaghetti squash with vegetables, burrata/mozzarella dishes, and pizza alla vodka.\n\nWild (535 Hudson St): Just south in the West Village, this casual bar-and-restaurant spot serves drinks alongside a 100% gluten-free menu with plenty of vegetarian and vegan options—like poached truffle pizza, butternut squash ravioli, and veggie burgers.\n\nWhite Maize + (228 W 18th St): A short walk north in Chelsea with a bar program, happy hour deals, and vegetarian Venezuelan staples like pabellón vegetariano arepas, grilled portabella arepas, and tequeños.\n\nBAR V (10 Morton St): Located nearby in the West Village, this laid-back wine and cocktail bar pairs drinks with small plates and mains, including vegetarian options like artichoke gratin, burrata, and artichoke lasagna.\n\nIf you tell me your:\n\n- Vibe preference (laid-back wine bar, lively cocktail spot, sit-down dinner with drinks)\n- Group size and rough budget\n\nI can help narrow this down to the best fit for your night.\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://www.google.com/maps/dir//765+Washington+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259eac1e0defb:0xbb97640ea8e00df6?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://www.entwinenyc.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//7+9th+Ave,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259c0099e6e47:0xf411458d82f39bb5?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.serafinarestaurant.com/meatpacking",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//535+Hudson+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25994b4f25379:0xfc3ba7dd257e3760?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.wildrestaurantnyc.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//228+W+18th+St,+New+York,+NY+10011/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25916f66ff543:0x7b493f73a53bde4d?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.whitemaizechelsea.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//10+Morton+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259005391dcf1:0x1cddd62f8aeb20d0?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://www.barvnyc.com/",
+        "title": "Website"
+      }
+    ],
+    "places": [
+      {
+        "name": "Entwine Cocktail Bar",
+        "address": "765 Washington St"
+      },
+      {
+        "name": "Serafina Meatpacking",
+        "address": "7 9th Ave"
+      },
+      {
+        "name": "Wild",
+        "address": "535 Hudson St"
+      },
+      {
+        "name": "White Maize +",
+        "address": "228 W 18th St"
+      },
+      {
+        "name": "BAR V",
+        "address": "10 Morton St"
+      }
+    ],
+    "fetched_at": "2026-12-12T05:40:12.648Z"
+  }
+}

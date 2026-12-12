@@ -1,0 +1,70 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "bars in the Meatpacking District that take reservations",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+      "latitude": 40.7406,
+      "longitude": -74.008,
+      "radius": 1000
+    },
+    "run": 0
+  },
+  "saved_at": "2026-12-12T05:39:37.308Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "bars in the Meatpacking District that take reservations",
+    "run": 0,
+    "text": "Here are a few bars in the Meatpacking District in NYC that take reservations:\n\nCommon Ground Bar (63 Gansevoort St) – A casual, skylit café-bar with outdoor seating, cocktails, draft beer, and light bites. Reviewers often recommend reserving a table for groups or nights out.\n\nTerraza Standard Hotel (444 W 13th St) – A trendy spot at The Standard offering cocktails and late-night hours.\n\nStudio Bar (99 Gansevoort St) – Located by the Whitney Museum, serving craft cocktails and light bites during daytime and early evening hours.\n\nYou can also browse additional options in the area on Yelp. Let me know if you have a specific vibe, date, or group size in mind!\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://m.yelp.com/search?cflt=cocktailbars&find_loc=Meatpacking+District%2C+Manhattan%2C+NY",
+        "title": "THE BEST 10 COCKTAIL BARS NEAR MEATPACKING DISTRICT ..."
+      },
+      {
+        "url": "https://www.google.com/maps/dir//63+Gansevoort+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259c011c808af:0xad6cc888adc3a816?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://commongroundnyc.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//444+W+13th+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259c05c1da33d:0x1ba0c78d83cf7e59?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.standardhotels.com/new-york/features/le-bain",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//99+Gansevoort+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259553ce98627:0x57a86a6b8e8dd41c?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://whitney.org/visit/dining",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.yelp.com/search?cflt=cocktailbars&find_loc=Meatpacking+District%2C+Manhattan%2C+NY",
+        "title": "Yelp"
+      }
+    ],
+    "places": [
+      {
+        "name": "Common Ground Bar",
+        "address": "63 Gansevoort St"
+      },
+      {
+        "name": "Terraza Standard Hotel",
+        "address": "444 W 13th St"
+      },
+      {
+        "name": "Studio Bar",
+        "address": "99 Gansevoort St"
+      }
+    ],
+    "fetched_at": "2026-12-12T05:39:29.630Z"
+  }
+}

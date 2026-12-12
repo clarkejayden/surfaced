@@ -1,0 +1,62 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "I'm looking for a good date night restaurant in the Meatpacking District with good vegetarian options. Where would you suggest?",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+      "latitude": 40.7406,
+      "longitude": -74.008,
+      "radius": 1000
+    },
+    "run": 2
+  },
+  "saved_at": "2026-12-12T05:40:29.301Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "I'm looking for a good date night restaurant in the Meatpacking District with good vegetarian options. Where would you suggest?",
+    "run": 2,
+    "text": " Salinas Restaurant and Osteria Nonnino are strong date-night picks in and around the Meatpacking District with plenty of vegetarian dishes and romantic settings.\n\nOffers an upscale, dimly lit Spanish Mediterranean setting with a stone fireplace and a retractable-roof garden room. Vegetarian tapas and plates include Pan Tumaca, Patatas Bravas, Coliflor, and Setas Al Mojo (shiitake with capricho goat cheese), alongside cocktails and wine. Check out the Salinas Restaurant website for reservations and menus.\n\nLocated right where the Meatpacking District meets the West Village, this cozy Italian spot features homemade pasta and tableside touches like Cacio e Pepe and tiramisu. Vegetarian-friendly options include Pasta Cacio E Pepe, Melanzane Al Forno, and Caprese Di Bufala. Browse menus and book a table on the Osteria Nonnino website.\n\nSituated nearby in Chelsea, it combines a Parisian bistro feel and craft cocktails with a lower-level speakeasy. Vegetarian choices include Ratatouille, Cavatelli with wild mushroom ragu, and Truffle Mushroom flatbread. Visit the LOULOU website for details and hours.\n\nTo narrow this down for your night out, let me know your:\n\n- Preferred vibe (intimate and quiet, lively, or speakeasy/late-night)\n- Dietary specifics (strict vegetarian, vegan, or gluten-free)\n- Approximate budget per person\n\nI can tailor the top match and help you plan around those preferences.\n\nTo get more features, update your settings\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://www.google.com/maps/dir//136+9th+Ave,+New+York,+NY+10011/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259b92fa3c71d:0xb8dbc9965cf2d536?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://www.salinasnyc.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//637+Hudson+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c2593ffb8575bb:0x595f97d975458948?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://www.osterianonnino.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//176+8th+Ave,+New+York,+NY+10011/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259ca86d93f2d:0xe41155e89f119ee6?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.loulounyc.com/",
+        "title": "Website"
+      }
+    ],
+    "places": [
+      {
+        "name": "Salinas Restaurant",
+        "address": "136 9th Ave"
+      },
+      {
+        "name": "Osteria Nonnino",
+        "address": "637 Hudson St"
+      },
+      {
+        "name": "LOULOU",
+        "address": "176 8th Ave"
+      }
+    ],
+    "fetched_at": "2026-12-12T05:40:22.978Z"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "I want to go out for drinks with friends at a bar in the Meatpacking District with good vegetarian options. Which bars would you recommend?",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+      "latitude": 40.7406,
+      "longitude": -74.008,
+      "radius": 1000
+    },
+    "run": 0
+  },
+  "saved_at": "2026-12-12T05:39:37.103Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "I want to go out for drinks with friends at a bar in the Meatpacking District with good vegetarian options. Which bars would you recommend?",
+    "run": 0,
+    "text": "Here are top spots in and right around the Meatpacking District with good drinks for groups and solid vegetarian bites:\n\n- Art Bar (52 8th Ave, right at the edge of the Meatpacking District/West Village): A cozy, lively spot with a spacious back lounge that works well for groups, offering cocktails, beer, and happy hour specials daily from 4–7 PM. Vegetarian options include vegetable curry samosas, vegetarian Thai spring rolls, vegetarian dumplings, jalapeño poppers, edamame, and quesadillas.\n- The Standard Biergarten (848 Washington St, under the High Line): A bustling beer hall with long bench seating made for groups, German drafts, and a full cocktail bar. Vegetarian and vegan choices include a giant Bavarian pretzel, white cabbage salad, potato cucumber salad, fries, and apple strudel.\n- The Tippler (425 W 15th St, beneath Chelsea Market): An atmospheric cellar tavern known for creative cocktails, beers, and casual bar snacks like pretzels in a group-friendly setting.\n\nTo help narrow down the best fit for your crew, let me know:\n\n- Vibe or seating preference (lively beer hall, laid-back lounge, or late-night cocktails)\n- Group size\n- Dietary needs (strictly vegetarian, vegan-friendly, or gluten-free)\n\nAI can make mistakes, so double-check responses",
+    "citations": [],
+    "places": [],
+    "fetched_at": "2026-12-12T05:39:30.796Z"
+  }
+}

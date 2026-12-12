@@ -1,0 +1,62 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "I need a restaurant for a group dinner of about 8 people in the Meatpacking District. What are my best options?",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+      "latitude": 40.7406,
+      "longitude": -74.008,
+      "radius": 1000
+    },
+    "run": 1
+  },
+  "saved_at": "2026-12-12T05:40:02.171Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "I need a restaurant for a group dinner of about 8 people in the Meatpacking District. What are my best options?",
+    "run": 1,
+    "text": "For a group of about 8 in the Meatpacking District, Buddakan and The Standard Grill are two of the strongest picks—one built around dramatic, family-style sharing and the other around classic steaks, raw bar items, and a lively bistro crowd. Catch is another high-energy option if your group wants seafood, sushi, and large-format plates.\n\nBuddakan (75 9th Ave) is a dramatic, chandelier-lit pan-Asian spot with a large communal table and side dining rooms that shine for group celebrations. Dim sum, Peking duck, chili rock shrimp, and family-style tasting menus (offered for groups of 4 or more at $95, $110, or $130 per person) make ordering for 8 straightforward. Dinner runs Mon–Thu 5 PM–11 PM, Fri 5 PM–12 AM, Sat 4 PM–12 AM, and Sun 4 PM–11 PM; check Buddakan for reservations and group details.\n\nThe Standard Grill (848 Washington St) sits right under the High Line and pairs a clubby, old-New-York steakhouse room with a lively crowd and plenty of vegan and vegetarian options alongside steaks, oysters, and pasta. Dinner runs daily until 11 PM, with a suggested 20% gratuity on groups of 8 or more; see The Standard Grill to book.\n\nCatch (21 9th Ave) offers a sleek, multi-level space known for creative seafood, sushi flights, and big-shareable cuts like a 32 oz New York strip, 84 oz USDA Prime porterhouse, or whole crispy snapper. Dinner starts at 5:30 PM Mon–Thu and 5 PM Fri–Sun (ending at 10:15 PM), and tends to run on the pricier side ($100+ per person with drinks and shared plates); check Catch for table availability.\n\nIf you share a bit more about your plans, I can help narrow this down or check specific details:\n\n- Vibe & budget (upscale scene, casual/cozy, or target price per person)\n- Dietary needs (vegan, vegetarian, gluten-free, or seafood-heavy)\n- Day of the week and preferred time\n\nTo get more features, update your settings\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://www.google.com/maps/dir//75+9th+Ave,+New+York,+NY+10011/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259bf3e57060b:0x4f1608274f5e6fe6?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.buddakannyc.com/?utm_source=GoogleBusinessProfile&utm_medium=Website&utm_campaign=MapLabs",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//The+Standard,+High+Line,+848+Washington+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259c06677ef37:0x5707f22fe7137aa2?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.thestandardgrill.com/?utm_source=google&utm_campaign=google_my_business&utm_medium=organic",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//21+9th+Ave,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259bf8beb1109:0xc0125ca4bb571bb5?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.catchrestaurants.com/location/catch-nyc/",
+        "title": "Website"
+      }
+    ],
+    "places": [
+      {
+        "name": "Buddakan",
+        "address": "75 9th Ave"
+      },
+      {
+        "name": "The Standard Grill",
+        "address": "The Standard, High Line, 848 Washington St"
+      },
+      {
+        "name": "Catch",
+        "address": "21 9th Ave"
+      }
+    ],
+    "fetched_at": "2026-12-12T05:39:53.708Z"
+  }
+}

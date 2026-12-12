@@ -1,0 +1,74 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "I'm looking for a good date night restaurant in the Meatpacking District with good vegetarian options. Where would you suggest?",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+      "latitude": 40.7406,
+      "longitude": -74.008,
+      "radius": 1000
+    },
+    "run": 1
+  },
+  "saved_at": "2026-12-12T05:39:49.141Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "I'm looking for a good date night restaurant in the Meatpacking District with good vegetarian options. Where would you suggest?",
+    "run": 1,
+    "text": "For a date night in or right around the Meatpacking District with strong vegetarian options, Salinas Restaurant is a standout pick for a cozy, romantic vibe and shareable Spanish dishes.\n\n### Top Picks for Date Night & Vegetarians\n\nSalinas Restaurant — Located just north of the Meatpacking District on 9th Ave, this warm, candlelit spot features a fireplace, garden room, and upscale cocktails. It offers clearly marked vegetarian tapas and mains like Pan Tumaca and Arroz Negro, alongside meat and seafood dishes.\n\nThe Dining Room at RH Guesthouse New York — Tucked on Gansevoort Street, it brings an intimate, stylish atmosphere with champagne and wine pairings. The menu features dedicated plant-based mains like Maitake Mushroom, Cauliflower Steak, and Beet Carpaccio.\n\nOsteria Nonnino — Sitting right where the Meatpacking District meets the West Village on Hudson Street, this cozy Italian spot is known for homemade pasta and tableside preparations. Vegetarian highlights include Pasta Cacio e Pepe, Fettuccine di Emma, and Melanzane al Forno.\n\nLOULOU — Just up the street in Chelsea on 8th Ave, it offers a lively, romantic French bistro setting with craft cocktails and a hidden lower-level speakeasy. You can get vegetarian options like Ratatouille, Truffle Mushroom flatbread, and Cavatelli with wild mushroom ragu.\n\nTo narrow down the best spot for your night, tell me:\n\n- Preferred vibe (intimate and quiet, lively and trendy, or upscale)\n- Whether vegan options are also needed\n- Approximate budget per person\n\nTo get more features, update your settings\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://www.google.com/maps/dir//136+9th+Ave,+New+York,+NY+10011/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259b92fa3c71d:0xb8dbc9965cf2d536?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://www.salinasnyc.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//55+Gansevoort+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259baaaa4d065:0x3732606948317214?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://rhguesthouse.com/diningroom",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//637+Hudson+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c2593ffb8575bb:0x595f97d975458948?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://www.osterianonnino.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//176+8th+Ave,+New+York,+NY+10011/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259ca86d93f2d:0xe41155e89f119ee6?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.loulounyc.com/",
+        "title": "Website"
+      }
+    ],
+    "places": [
+      {
+        "name": "Salinas Restaurant",
+        "address": "136 9th Ave"
+      },
+      {
+        "name": "The Dining Room at RH Guesthouse New York",
+        "address": "55 Gansevoort St"
+      },
+      {
+        "name": "Osteria Nonnino",
+        "address": "637 Hudson St"
+      },
+      {
+        "name": "LOULOU",
+        "address": "176 8th Ave"
+      }
+    ],
+    "fetched_at": "2026-12-12T05:39:39.687Z"
+  }
+}

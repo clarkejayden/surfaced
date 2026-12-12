@@ -1,0 +1,78 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "date night restaurants in the Meatpacking District",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+      "latitude": 40.7406,
+      "longitude": -74.008,
+      "radius": 1000
+    },
+    "run": 0
+  },
+  "saved_at": "2026-12-12T05:38:38.169Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "date night restaurants in the Meatpacking District",
+    "run": 0,
+    "text": "The Meatpacking District offers standout date night spots ranging from [Highlight start] buzzy French brasseries to moody steakhouses and glamorous rooftops [Highlight end] .\n\n#### Top Picks for Date Night\n\n- Vibe: Lively, classic Parisian brasserie with warm lighting and burgundy banquettes.\n- Standouts: Steak frites, moules frites, French onion soup, and a bustling scene that works well for people-watching.\n- Price Range: $30–$90 per person | Rating: 4.6/5 (3,412 reviews)\n\n- Vibe: Dimly lit, moody, and maximalist modern French steakhouse with velvet drapes and chandeliers.\n- Standouts: Dry-aged steaks, unlimited fries, martinis, and a four-course prix fixe dinner ($75–$78 per person).\n- Price Range: $100+ per person | Rating: 4.7/5 (402 reviews)\n\n- Vibe: Glamorous, glass-enclosed skylit atrium with crystal chandeliers, greenery, and a landscaped terrace.\n- Standouts: American classics like lobster rolls, roasted half chicken, truffle fries ($18), and Champagne.\n- Price Range: $30–$90+ (listed as $40–$100 / $100+ depending on menu items) | Rating: 4.4/5 (2,862 reviews)\n\n- Vibe: Intimate, cozy lounge feel bordering the Meatpacking District with cocktails and late-night hours.\n- Standouts: Shareable caviar spaghetti ($98), lobster pasta ($46), CLR burger ($30), and creative martinis.\n- Price Range: $100+ per person | Rating: 4.3/5 (191 reviews)\n\n#### Quick Comparison\n\n| Restaurant | Cuisine / Style | Typical Price | Rating |\n| --- | --- | --- | --- |\n| Pastis | French Brasserie | $30–$90 | 4.6/5 |\n| Sirrah | Modern French Steakhouse | $100+ | 4.7/5 |\n| RH Rooftop Restaurant | New American / Rooftop | $30–$90+ | 4.4/5 |\n| Chelsea Living Room | American Bistro & Lounge | $100+ | 4.3/5 |\n\nTo help narrow this down, let me know your:\n\n- Preferred vibe (buzzy and energetic, dark and intimate, or scenic and upscale)\n- Target budget per person\n- Dietary preferences or favorite cuisines\n\nI can tailor the best match and check reservation details for your night.\n\nTo get more features, update your settings\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://www.opentable.com/features/best-romantic-restaurants-meatpacking-district-ny",
+        "title": "Best Romantic Restaurants in Meatpacking District - OpenTable"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//52+Gansevoort+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259bff5c54ff1:0x283591a50cf2a14d?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://pastisnyc.com/?utm_source=GoogleBusinessProfile&utm_medium=Website&utm_campaign=MapLabs",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//1+Little+W+12th+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259e78625555d:0xc21dc75b1665c154?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://sirrahny.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//9+9th+Ave,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259f337272b95:0x813d03ddbc95800f?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://www.rh.com/newyork/restaurant",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//243+W+14th+St,+New+York,+NY+10011/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25900ef3d490f:0x3f64ec858a3d8440?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.chelsealivingroomnyc.com/",
+        "title": "Website"
+      }
+    ],
+    "places": [
+      {
+        "name": "Pastis",
+        "address": "52 Gansevoort St"
+      },
+      {
+        "name": "Sirrah",
+        "address": "1 Little W 12th St"
+      },
+      {
+        "name": "RH Rooftop Restaurant at RH New York",
+        "address": "9 9th Ave"
+      },
+      {
+        "name": "Chelsea Living Room",
+        "address": "243 W 14th St"
+      }
+    ],
+    "fetched_at": "2026-12-12T05:38:32.271Z"
+  }
+}

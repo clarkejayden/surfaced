@@ -1,0 +1,62 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "I'm a student on a budget and want somewhere cheap to eat in the Meatpacking District. Any recommendations?",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+      "latitude": 40.7406,
+      "longitude": -74.008,
+      "radius": 1000
+    },
+    "run": 0
+  },
+  "saved_at": "2026-12-12T05:39:16.644Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "I'm a student on a budget and want somewhere cheap to eat in the Meatpacking District. Any recommendations?",
+    "run": 0,
+    "text": "For a student budget in or right next to the Meatpacking District, Shake Shack Meatpacking District and La Bonbonniere are your most reliable, affordable bets . The Meatpacking District leans pricey overall, so sticking to straightforward counters, diners, or walking slightly inward toward Greenwich Village helps keep costs down.\n\nShake Shack Meatpacking District: Located right on Washington Street with a single ShackBurger or Cheeseburger around $10.39 and Chicken Bites around $7.49—easy to keep under $15 if you skip a shake. Open 10 AM–10 PM Sun–Thu and until midnight Fri–Sat.\n\nLa Bonbonniere: Just on the border in the West Village on 8th Ave, this old-school cash-only diner serves classic breakfast and lunch plates with many dishes around $10–$15 (and occasional soup deals around $6.50). Open 7 AM–4 PM daily.\n\nMamoun's Falafel: A bit further into Greenwich Village on MacDougal St, famous with students for filling falafel and shawarma wraps typically around $8–$13 and late-night hours.\n\nIf you tell me your target price per meal and time of day (lunch, dinner, or late night), I can narrow down specific budget spots and nearby options.\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://www.google.com/maps/dir//820+Washington+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259be2d461dc7:0xb668445cb228a55e?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://shakeshack.com/?utm_source=google&utm_medium=listing",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//28+8th+Ave,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259956566538f:0x4a57834c467abb67?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://www.instagram.com/labonbonnierenyc",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//119+MacDougal+St,+New+York,+NY+10012/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25991817682af:0xb8bb91865f939e8c?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.mamouns.com/location/mamouns-greenwich-village-nyc/",
+        "title": "Website"
+      }
+    ],
+    "places": [
+      {
+        "name": "Shake Shack Meatpacking District",
+        "address": "820 Washington St"
+      },
+      {
+        "name": "La Bonbonniere",
+        "address": "28 8th Ave"
+      },
+      {
+        "name": "Mamoun's Falafel",
+        "address": "119 MacDougal St"
+      }
+    ],
+    "fetched_at": "2026-12-12T05:39:11.492Z"
+  }
+}

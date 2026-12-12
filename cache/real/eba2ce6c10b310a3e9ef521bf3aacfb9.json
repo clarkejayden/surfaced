@@ -1,0 +1,74 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "date night restaurants in the Meatpacking District quiet enough to talk",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+      "latitude": 40.7406,
+      "longitude": -74.008,
+      "radius": 1000
+    },
+    "run": 2
+  },
+  "saved_at": "2026-12-12T05:40:27.333Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "date night restaurants in the Meatpacking District quiet enough to talk",
+    "run": 2,
+    "text": "The Meatpacking District leans loud and high-energy—spots like Pastis and Balthazar can turn into a roar at peak hours—so your best bet for easy conversation is an intimate room on the district's edge or just bordering the West Village.\n\nRH Rooftop Restaurant at RH New York (9 9th Ave): Tucked on the fifth floor of the design gallery, its glass-enclosed atrium, greenery, and fountains create a calmer, more spaced-out feel than street-level nightlife spots, with American classics like a lobster roll and roasted half chicken.\n\nThe Mary Lane (99 Bank St): Just steps away on a quieter cobblestone corner bordering the West Village, this cozy New American spot serves seasonal plates like braised chicken cacciatore ravioli and king trumpet mushroom tartare—aim for an earlier or off-peak seating, as a full dining room can get lively.\n\nPalma (28 Cornelia St): A short walk into the West Village, this warm, family-run Italian restaurant features a romantic courtyard garden and rustic dining room with homemade pastas like ravioli cacio e pepe and pappardelle alla bolognese.\n\nOne if by Land, Two if by Sea (17 Barrow St): An old-school, candlelit West Village classic with brick fireplaces, live piano, and a quiet, unhurried Gilded Age atmosphere suited for special occasions.\n\nTo narrow this down further, let me know:\n\n- Vibe & price range (cozy neighborhood bistro vs. formal special-occasion splurge)\n- Timing (earlier dinner vs. peak weekend rush)\n- Dietary preferences (vegetarian, gluten-free, seafood-heavy)\n\nI can help pinpoint the best fit and check timing details for your night.\n\nTo get more features, update your settings\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://www.google.com/maps/dir//9+9th+Ave,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259f337272b95:0x813d03ddbc95800f?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://www.rh.com/newyork/restaurant",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//99+Bank+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c2596adc65fabd:0xfcbb8a5e97323af4?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.themarylanenyc.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//28+Cornelia+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25993b75afcc3:0xfbb05d3ab4816fa5?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.palmanyc.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//17+Barrow+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259938fdac797:0x4e32d9fa927cb0b9?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://www.oneifbyland.com/",
+        "title": "Website"
+      }
+    ],
+    "places": [
+      {
+        "name": "RH Rooftop Restaurant at RH New York",
+        "address": "9 9th Ave"
+      },
+      {
+        "name": "The Mary Lane",
+        "address": "99 Bank St"
+      },
+      {
+        "name": "Palma",
+        "address": "28 Cornelia St"
+      },
+      {
+        "name": "One if by Land, Two if by Sea",
+        "address": "17 Barrow St"
+      }
+    ],
+    "fetched_at": "2026-12-12T05:40:20.572Z"
+  }
+}

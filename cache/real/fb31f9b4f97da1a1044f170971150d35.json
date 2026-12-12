@@ -1,0 +1,24 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "restaurants for a group of 8 in the Meatpacking District that take reservations",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+      "latitude": 40.7406,
+      "longitude": -74.008,
+      "radius": 1000
+    },
+    "run": 2
+  },
+  "saved_at": "2026-12-12T05:40:40.777Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "restaurants for a group of 8 in the Meatpacking District that take reservations",
+    "run": 2,
+    "text": "Here are a few Meatpacking District spots that take reservations and work well for a group of 8 (keep in mind that large parties often require booking ahead or checking direct group dining policies):\n\n- The Standard Grill (848 Washington St): A lively American bistro and steakhouse under The Standard hotel with a private Wine Room for up to 20 guests and semi-private options; a suggested 20% gratuity applies to parties of 8 or more.\n- Pastis (52 Gansevoort St): A classic, energetic French brasserie serving steak frites, moules frites, and all-day dining; large party and private event inquiries are generally handled starting at 9 guests, so it's worth calling ahead for a party of 8.\n- Mēdüzā Mediterrania New York (657 Hudson St): A high-energy Mediterranean spot with a glass atrium, mezzanine space, and live music; availability for groups over 6 guests is limited and may require advance planning or minimum spend rules.\n\nTo get more features, update your settings\n\nAI can make mistakes, so double-check responses",
+    "citations": [],
+    "places": [],
+    "fetched_at": "2026-12-12T05:40:35.952Z"
+  }
+}

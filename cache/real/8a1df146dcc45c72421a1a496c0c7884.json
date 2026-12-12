@@ -1,0 +1,62 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "I'm looking for a good date night restaurant in the Meatpacking District that's quiet enough to have a conversation. Where would you suggest?",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+      "latitude": 40.7406,
+      "longitude": -74.008,
+      "radius": 1000
+    },
+    "run": 2
+  },
+  "saved_at": "2026-12-12T05:40:36.054Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "I'm looking for a good date night restaurant in the Meatpacking District that's quiet enough to have a conversation. Where would you suggest?",
+    "run": 2,
+    "text": "For a conversation-friendly date night in or right around the Meatpacking District, Salinas Restaurant and Marsanne are standout choices. Both offer intimate settings without the booming nightclub energy that sometimes takes over the area.\n\nLocated just north of the Meatpacking District on 9th Avenue, this Spanish spot features low lighting, plush seating, a stone fireplace, and fresh roses. Diners highlight that the room feels romantic and intimate without being overly loud, making it easy to talk over tapas, rice dishes like arroz negro, and Spanish wines. Check out menu details or book a table on the Salinas Restaurant website. Typical price range is $50–$100 per person.\n\nSituated nearby on 8th Avenue in Chelsea, this modern Mediterranean restaurant offers a plant-filled, cozy dining room where guests frequently note it is quiet enough to easily hear your date. Highlights include house-made pastas, grilled branzino, small plates, and craft cocktails. You can explore the menu and reserve on the Marsanne website. Typical price range is $50–$100 per person.\n\nLocated on 8th Avenue near West 19th Street, this two-level French bistro balances a lively room with a cozy, candlelit feel for dinner. Menu standouts include steak frites, duck leg confit, and French onion soup, with a hidden speakeasy downstairs if you want a nightcap afterward. View offerings or book via the LOULOU website.\n\nTo narrow down the best spot for your night, let me know:\n\n- Budget or preferred cuisine\n- Day of the week and time you're aiming for\n- Vibe preference (tucked-away lounge, classic bistro, or tucked into a quieter side street)\n\nI can help find a spot that matches your exact plans and check reservation availability.\n\nTo get more features, update your settings\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://www.google.com/maps/dir//136+9th+Ave,+New+York,+NY+10011/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259b92fa3c71d:0xb8dbc9965cf2d536?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://www.salinasnyc.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//233+8th+Ave,+New+York,+NY+10011/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259bbc9cf4abd:0x1413f018fb46942e?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.marsannenyc.com/?utm_source=google&utm_medium=organic&utm_campaign=gbp&utm_content=main_button",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//176+8th+Ave,+New+York,+NY+10011/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259ca86d93f2d:0xe41155e89f119ee6?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.loulounyc.com/",
+        "title": "Website"
+      }
+    ],
+    "places": [
+      {
+        "name": "Salinas Restaurant",
+        "address": "136 9th Ave"
+      },
+      {
+        "name": "Marsanne",
+        "address": "233 8th Ave"
+      },
+      {
+        "name": "LOULOU",
+        "address": "176 8th Ave"
+      }
+    ],
+    "fetched_at": "2026-12-12T05:40:24.402Z"
+  }
+}

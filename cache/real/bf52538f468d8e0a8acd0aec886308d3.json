@@ -1,0 +1,66 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "restaurants for a group of 8 in the Meatpacking District with vegetarian options",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+      "latitude": 40.7406,
+      "longitude": -74.008,
+      "radius": 1000
+    },
+    "run": 0
+  },
+  "saved_at": "2026-12-12T05:38:39.473Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "restaurants for a group of 8 in the Meatpacking District with vegetarian options",
+    "run": 0,
+    "text": "[Highlight start] SAPPEISAN, Osteria Nonnino, and Wild [Highlight end] are great spots in and around the Meatpacking District for a group of 8 with strong vegetarian options.\n\nA high-energy Thai Isan restaurant great for sharing, with plant-forward plates like Laab Mushroom, Fried Enoki Mushroom, and vegetarian noodles alongside meat dishes. They have a private dining room that seats up to 10 (parties of 1–8 have a $500 minimum spend for a 2-hour slot) as well as a larger dining room. Check their site on SAPPEISAN for group details.\n\nAn Italian spot right where the Meatpacking District meets the West Village with house-made pasta, vegetarian dishes like Pasta Cacio e Pepe and Melanzane al Forno, and a private party room/chef's table. See menus and booking info on Osteria Nonnino.\n\nA dedicated gluten-free restaurant just south of the Meatpacking District offering plenty of vegetarian and vegan pizzas and pastas (like Butternut Squash Ravioli and Poached Truffle White Pizza) plus private event spaces for groups. Visit Wild for reservations and event options.\n\nYou can also browse additional vegetarian-friendly picks nearby on Yelp.\n\nTo narrow down the best fit for your group of 8, share:\n\n- Vibe & budget (casual and lively, upscale, or per-person price range)\n- Meal time & day (brunch, lunch, or dinner, and if you want a private room)\n- Extra dietary needs (vegan, gluten-free, or food allergies)\n\nTo get more features, update your settings\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://m.yelp.com/search?find_desc=vegetarian+restaurants+meatpacking&find_loc=Meatpacking+District%2C+Manhattan%2C+NY",
+        "title": "TOP 10 BEST Vegetarian Restaurants Meatpacking near ... - Yelp"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//240+W+14th+St,+New+York,+NY+10011/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c2597db0087787:0xe5ceecfa9801c9a6?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://sappeisan.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//637+Hudson+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c2593ffb8575bb:0x595f97d975458948?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://www.osterianonnino.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//535+Hudson+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25994b4f25379:0xfc3ba7dd257e3760?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.wildrestaurantnyc.com/",
+        "title": "Website"
+      }
+    ],
+    "places": [
+      {
+        "name": "SAPPEISAN",
+        "address": "240 W 14th St"
+      },
+      {
+        "name": "Osteria Nonnino",
+        "address": "637 Hudson St"
+      },
+      {
+        "name": "Wild",
+        "address": "535 Hudson St"
+      }
+    ],
+    "fetched_at": "2026-12-12T05:38:32.274Z"
+  }
+}

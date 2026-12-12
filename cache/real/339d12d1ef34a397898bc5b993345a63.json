@@ -1,0 +1,50 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "I want to go out for drinks with friends at a bar in the Meatpacking District. Which bars would you recommend?",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+      "latitude": 40.7406,
+      "longitude": -74.008,
+      "radius": 1000
+    },
+    "run": 0
+  },
+  "saved_at": "2026-12-12T05:39:53.132Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "I want to go out for drinks with friends at a bar in the Meatpacking District. Which bars would you recommend?",
+    "run": 0,
+    "text": " Brass Monkey and Rory's Rooftop Bar are strong picks in the Meatpacking District for a night out with friends, offering a laid-back pub vibe or a lively rooftop with group-friendly drinks and food.\n\nA casual, multi-level pub known for a wide beer selection, classic pub food, and a seasonal rooftop deck without strict club vibes. It is open late (until 4 AM on Fridays and Saturdays), making it easy to settle in with a group.\n\nPerched above Puttery NYC with signature cocktails, mocktails, and shareable plates, plus access to indoor mini golf and other spots in the building if your group wants something active. It is open until midnight on Fridays and Saturdays.\n\nIf you are open to stepping just over the border into the West Village, Art Bar (52 8th Ave) offers booths, a casual back room, and reasonably priced drinks open until 4 AM, while Serpentine (64 Greenwich Ave) is a good option for craft cocktails and shareable bites.\n\nTo help narrow this down, tell me your:\n\n- Vibe preference (casual pub, rooftop, craft cocktails, or activities)\n- Group size\n- Budget for drinks and food\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://www.google.com/maps/dir//55+Little+W+12th+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259c044713729:0x51cecff240c05a5f?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://brassmonkeynyc.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//446+W+14th+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259b36678c5f1:0x9852ddeaf6a67b99?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://rorysrooftop.com/",
+        "title": "Website"
+      }
+    ],
+    "places": [
+      {
+        "name": "Brass Monkey",
+        "address": "55 Little W 12th St"
+      },
+      {
+        "name": "Rory's Rooftop Bar",
+        "address": "446 W 14th St"
+      }
+    ],
+    "fetched_at": "2026-12-12T05:39:30.273Z"
+  }
+}

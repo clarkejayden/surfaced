@@ -51,6 +51,9 @@ export function discoverBusinesses(answers: AuditAnswer[], roster: Roster): void
   for (const a of answers) {
     if (!a.ok) continue;
     for (const p of a.places) roster.add(makeBusiness(p.name, { website: p.url }));
+    // AI Mode lists its places as cards; its headings are section labels
+    // ("Casual & Pubs"), so read names from the text only when there are no cards.
+    if (a.places.length) continue;
     for (const name of extractCandidateNames(a.text)) roster.add(makeBusiness(name));
   }
 }

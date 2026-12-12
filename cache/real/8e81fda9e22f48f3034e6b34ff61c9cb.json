@@ -1,0 +1,74 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "restaurants for a group of 8 in the Meatpacking District",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+      "latitude": 40.7406,
+      "longitude": -74.008,
+      "radius": 1000
+    },
+    "run": 2
+  },
+  "saved_at": "2026-12-12T05:40:41.352Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "restaurants for a group of 8 in the Meatpacking District",
+    "run": 2,
+    "text": "For a group of 8 in the Meatpacking District, Catch, Sirrah, Serafina Meatpacking, and Estelle's all accommodate parties that size well, offering a mix of shareable plates, multi-level spaces, and private dining options.\n\n#### Top Picks for a Group of 8\n\n| Restaurant | Vibe & Cuisine | Group Perks & Notes | Price Range |\n| --- | --- | --- | --- |\n| Catch | Trendy seafood, sushi & steaks in a multi-level space with a rooftop | Shareable plates, sushi rolls, and spacious dining room/rooftop seating for 8 | $100+ |\n| Sirrah | Moody, music-driven modern French steakhouse | Prix fixe dinner options ($75–$78) with unlimited beef-tallow fries; 20% gratuity on 6+ | $100+ |\n| Serafina Meatpacking | Lively Italian townhouse with thin-crust pizza & homemade pasta | Multi-floor seating and private rooms; easy crowd-pleaser for mixed tastes | $30–$90 |\n| Estelle's | Contemporary American comfort classics & craft cocktails on Gansevoort Plaza | Shareable small plates, seafood towers, and a large private dining room | Varies (check menu) |\n\n#### More Details by Spot\n\nGreat if your group wants a lively night out with shareable sushi rolls, crudo, and steaks across a redesigned dining room or rooftop terrace. Reservations are strongly recommended for 8.\n\nIdeal if you want a high-energy supper club atmosphere paired with steaks, burgers, and endless fries. Keep in mind that a 20% automatic gratuity applies to parties of six or more.\n\nA reliable, budget-friendlier pick compared to steakhouse spots, with plenty of pasta and pizza options to split around a big table. A 20% gratuity is recommended for groups of six or more.\n\nWorks well for groups looking for shareable starters (like veal meatballs and duck fat tots), classics, and cocktails right on Gansevoort Plaza.\n\n#### Quick Tips for Booking 8 in the Meatpacking District\n\n- Book ahead: Peak evenings (especially Thursday through Saturday) fill up fast for parties of 8—reserve directly through the restaurant or call ahead to confirm table layout.\n- Check group policies: Ask if a prix fixe menu or minimum spend kicks in for larger tables, as some spots apply special terms above certain party sizes.\n\nShare a few details so I can narrow this down to the best fit:\n\n- Occasion & vibe (casual hangout, birthday, upscale dinner, lively nightlife)\n- Target budget per person\n- Day of the week and meal time (brunch, dinner, late night)\n\nTo get more features, update your settings\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://www.google.com/maps/dir//21+9th+Ave,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259bf8beb1109:0xc0125ca4bb571bb5?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.catchrestaurants.com/location/catch-nyc/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//1+Little+W+12th+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259e78625555d:0xc21dc75b1665c154?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://sirrahny.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//7+9th+Ave,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259c0099e6e47:0xf411458d82f39bb5?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.serafinarestaurant.com/meatpacking",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//18+9th+Ave,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259c3717e62ab:0x4db6f5084aedd923?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://estellesnyc.com/",
+        "title": "Website"
+      }
+    ],
+    "places": [
+      {
+        "name": "Catch",
+        "address": "21 9th Ave"
+      },
+      {
+        "name": "Sirrah",
+        "address": "1 Little W 12th St"
+      },
+      {
+        "name": "Serafina Meatpacking",
+        "address": "7 9th Ave"
+      },
+      {
+        "name": "Estelle's",
+        "address": "18 9th Ave"
+      }
+    ],
+    "fetched_at": "2026-12-12T05:40:33.510Z"
+  }
+}

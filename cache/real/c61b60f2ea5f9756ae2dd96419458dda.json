@@ -1,0 +1,74 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "Where can I grab a quick lunch in the Meatpacking District that's quiet enough to have a conversation. Give me a few options.",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+      "latitude": 40.7406,
+      "longitude": -74.008,
+      "radius": 1000
+    },
+    "run": 0
+  },
+  "saved_at": "2026-12-12T05:39:32.657Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "Where can I grab a quick lunch in the Meatpacking District that's quiet enough to have a conversation. Give me a few options.",
+    "run": 0,
+    "text": "For a quick lunch in the Meatpacking District where you can actually hear each other talk, try these spots:\n\nGreat for a quick, casual bite with sandwiches like Jambon Beurre or Turkey, plus pastries and coffee. Check out the Frenchette Bakery at the Whitney website for hours and menu details.\n\nAn old-school neighborhood pub with a laid-back daytime vibe, burgers, sandwiches, and soups. Visit the Tavern On Jane website to check hours and menus.\n\nConvenient around the corner from the Whitney for a quick coffee and light lunch—easy to keep brisk or linger a bit.\n\nA weekday lunch option (Mon–Fri, 11:30 AM–3 PM) known for quick service, sandwiches, and salads.\n\nIf you share a bit more about what you're looking for, I can help narrow this down:\n\n- Day and time of your lunch (weekday vs. weekend, or a tight time window)\n- Food preferences or dietary needs\n- Seating vibe (counter/cafe vs. sit-down table)\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://www.google.com/maps/dir//99+Gansevoort+St+First+Floor,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c2593bb389af93:0x3d0791eb833ed8da?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.frenchettebakerywhitney.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//31+8th+Ave,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259957d5092bd:0x6e0cd41bbb63ea30?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://tavernonjane.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//800+Washington+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c2590381553405:0xf86ec2722e609909?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://mamannyc.com/locations/meatpacking",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//645+Hudson+St+%23+A,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259bfe5804bbf:0xc48e3f95f37a1e1a?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.feastonus.com/",
+        "title": "Website"
+      }
+    ],
+    "places": [
+      {
+        "name": "Frenchette Bakery at the Whitney",
+        "address": "99 Gansevoort St First Floor"
+      },
+      {
+        "name": "Tavern On Jane",
+        "address": "31 8th Ave"
+      },
+      {
+        "name": "maman",
+        "address": "800 Washington St"
+      },
+      {
+        "name": "Feast on Us",
+        "address": "645 Hudson St # A"
+      }
+    ],
+    "fetched_at": "2026-12-12T05:39:24.769Z"
+  }
+}

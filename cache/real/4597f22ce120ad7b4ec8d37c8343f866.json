@@ -1,0 +1,74 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "quick lunch spots in the Meatpacking District quiet enough to talk",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+      "latitude": 40.7406,
+      "longitude": -74.008,
+      "radius": 1000
+    },
+    "run": 2
+  },
+  "saved_at": "2026-12-12T05:40:50.300Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "quick lunch spots in the Meatpacking District quiet enough to talk",
+    "run": 2,
+    "text": "For a quick, conversational lunch around the Meatpacking District without shouting over a loud dining room, aim for smaller cafés and counter spots —ideally slightly off the busiest corners or right before/after the noon rush.\n\nA cozy, French-inspired café serving tartines, sandwiches, quiche, and pastries. It's usually not overly packed on weekday lunch breaks, making it easy to chat over coffee and a sandwich. Check maman Meatpacking for hours and menu details.\n\nLocated on the ground floor of the Whitney with sandwiches, pizz'ette, and pastries. It offers a calmer, sit-down café feel than street-level bar/club spots. More info is on Frenchette Bakery at the Whitney.\n\nA low-key spot just north of the core district with a rotating menu of sandwiches, wraps, salads, and hot mains. Great if you want straightforward, quick comfort food without a scene. Details are on Feast on Us.\n\nA snug West Village/Meatpacking-border deli and café known for freshly made salads, sandwiches, and baked goods. Better for a quick, intimate catch-up than a long linger since seating is limited. See updates via Bonsignour on Instagram.\n\nA couple of quick tips for keeping things quiet: skip Chelsea Market around lunch if you want easy conversation (it gets loud and crowded fast), and try to go around 11:30 AM or after 1:30 PM on weekdays.\n\nIf you let me know:\n\n- Your day of the week and rough budget\n- Any dietary preferences (vegetarian, gluten-free, hearty vs. light)\n\nI can narrow this down to the best fit and check timing for you.\n\nTo get more features, update your settings\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://www.google.com/maps/dir//800+Washington+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c2590381553405:0xf86ec2722e609909?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://mamannyc.com/locations/meatpacking",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//99+Gansevoort+St+First+Floor,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c2593bb389af93:0x3d0791eb833ed8da?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.frenchettebakerywhitney.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//645+Hudson+St+%23+A,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259bfe5804bbf:0xc48e3f95f37a1e1a?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.feastonus.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//35+Jane+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c2599562d4755d:0x3cfcc926a8aebb71?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.instagram.com/bonsignourcafe/",
+        "title": "Website"
+      }
+    ],
+    "places": [
+      {
+        "name": "maman",
+        "address": "800 Washington St"
+      },
+      {
+        "name": "Frenchette Bakery at the Whitney",
+        "address": "99 Gansevoort St First Floor"
+      },
+      {
+        "name": "Feast on Us",
+        "address": "645 Hudson St # A"
+      },
+      {
+        "name": "Bonsignour",
+        "address": "35 Jane St"
+      }
+    ],
+    "fetched_at": "2026-12-12T05:40:43.928Z"
+  }
+}

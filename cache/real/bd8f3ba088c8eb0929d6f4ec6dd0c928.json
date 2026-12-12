@@ -1,0 +1,62 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "I want to go out for drinks with friends at a bar in the Meatpacking District that's open late. Which bars would you recommend?",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+      "latitude": 40.7406,
+      "longitude": -74.008,
+      "radius": 1000
+    },
+    "run": 2
+  },
+  "saved_at": "2026-12-12T05:40:58.812Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "I want to go out for drinks with friends at a bar in the Meatpacking District that's open late. Which bars would you recommend?",
+    "run": 2,
+    "text": "For late-night drinks with friends in the Meatpacking District, Brass Monkey and Common Ground Bar stay open until 4:00 AM on Friday and Saturday nights.\n\nA multi-level, laid-back pub with three floors, a large beer selection, and a rooftop deck. It stays open until 4:00 AM on Fridays and Saturdays (until 3:00 AM Wed–Thu, 2:00 AM Mon–Tue and Sun) and is a solid choice for a casual group hangout without strict club dress codes. Check out the Brass Monkey website for more details.\n\nA lively spot serving cocktails, draft beers, and light bites that shifts into more of a party vibe later at night. It is open until 4:00 AM on Fridays and Saturdays (until 2:00 AM on Thursdays). You can check out Common Ground Bar for more info.\n\nSlightly north near the Meatpacking/Chelsea edge, this neighborhood bar offers craft cocktails, beer, and soft pretzels. It stays open until 2:00 AM on Fridays and Saturdays (midnight Tue–Thu). Visit the Gadfly Bar website to see what's happening.\n\nWeekend late nights in the Meatpacking District get packed quickly, so heading out a little earlier can help you beat long lines or cover charges.\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://www.google.com/maps/dir//55+Little+W+12th+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259c044713729:0x51cecff240c05a5f?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://brassmonkeynyc.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//63+Gansevoort+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259c011c808af:0xad6cc888adc3a816?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://commongroundnyc.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//258+W+15th+St,+New+York,+NY+10011/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259478010451b:0xf4429b79d841a334?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://gadflybar.com/",
+        "title": "Website"
+      }
+    ],
+    "places": [
+      {
+        "name": "Brass Monkey",
+        "address": "55 Little W 12th St"
+      },
+      {
+        "name": "Common Ground Bar",
+        "address": "63 Gansevoort St"
+      },
+      {
+        "name": "Gadfly Bar",
+        "address": "258 W 15th St"
+      }
+    ],
+    "fetched_at": "2026-12-12T05:40:52.954Z"
+  }
+}

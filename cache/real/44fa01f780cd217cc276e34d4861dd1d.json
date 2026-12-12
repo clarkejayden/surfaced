@@ -1,0 +1,62 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "I'm looking for a good date night restaurant in the Meatpacking District that's quiet enough to have a conversation. Where would you suggest?",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+      "latitude": 40.7406,
+      "longitude": -74.008,
+      "radius": 1000
+    },
+    "run": 0
+  },
+  "saved_at": "2026-12-12T05:39:11.151Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "I'm looking for a good date night restaurant in the Meatpacking District that's quiet enough to have a conversation. Where would you suggest?",
+    "run": 0,
+    "text": " Felice on Hudson is a standout choice for a quiet, conversation-friendly date night right on the edge of the Meatpacking District and West Village. Reviewers consistently highlight its calm ambient lighting, cozy brick-and-banquette layout, and unhurried pace.\n\nA cozy Tuscan-style wine bar and restaurant known for an intimate, dimly lit dining room where you can easily talk over fresh pasta like Felice Carbonara and Italian wines. Typical dinner prices run around $30–$90 per person, and reservations are recommended. See menu details and booking info on Felice on Hudson.\n\nLocated right in the Meatpacking District, this refined, candlelit space offers a quieter luxury feel compared to the area's louder nightlife spots, with dishes like wagyu steak, whole branzino, and caviar service. Expect upscale pricing ($100+) and note that peak evening hours can still pick up in volume. Check hours and reservations at The Dining Room at RH Guesthouse New York.\n\nJust north of the Meatpacking District in Chelsea, this candlelit French bistro offers a relaxed, cozy upstairs dining room for classic plates like steak frites, duck leg confit, and French onion soup. Meals generally average around $31–$50+ per person, though its downstairs speakeasy hosts live music and DJ sets on weekends. Browse the menu and hours on LOULOU.\n\nTo help narrow this down to the right fit, let me know your:\n\n- Approximate budget per person\n- Cuisine or vibe preferences (cozy neighborhood bistro vs. high-end splurge)\n- Target day and time for dinner\n\nTo get more features, update your settings\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://www.google.com/maps/dir//615+Hudson+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25932896b79cb:0x18de14309e1cd173?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.felicerestaurants.com/felice-hudson/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//55+Gansevoort+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259baaaa4d065:0x3732606948317214?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://rhguesthouse.com/diningroom",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//176+8th+Ave,+New+York,+NY+10011/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259ca86d93f2d:0xe41155e89f119ee6?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.loulounyc.com/",
+        "title": "Website"
+      }
+    ],
+    "places": [
+      {
+        "name": "Felice on Hudson",
+        "address": "615 Hudson St"
+      },
+      {
+        "name": "The Dining Room at RH Guesthouse New York",
+        "address": "55 Gansevoort St"
+      },
+      {
+        "name": "LOULOU",
+        "address": "176 8th Ave"
+      }
+    ],
+    "fetched_at": "2026-12-12T05:39:05.299Z"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "cheap eats in the Meatpacking District with vegetarian options",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+      "latitude": 40.7406,
+      "longitude": -74.008,
+      "radius": 1000
+    },
+    "run": 2
+  },
+  "saved_at": "2026-12-12T05:40:35.330Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "cheap eats in the Meatpacking District with vegetarian options",
+    "run": 2,
+    "text": "You can find budget-friendly vegetarian spots in and right around the Meatpacking District (including Chelsea Market) like Desi flavors Deli, Kimbap Lab, and LOS TACOS No.1 .\n\n#### Quick Comparison\n\n| Spot | Address | Typical Price Range | Vegetarian Highlights | Hours |\n| --- | --- | --- | --- | --- |\n| Desi flavors Deli | 165 9th Ave, New York, NY 10011 | ~$7–$12 combo / $1–$10 range | Daily veggie dishes (~$6.99), palak paneer (~$7.99), full combo (~$12.00), samosa chaat, dal | Open 24 hours daily |\n| Kimbap Lab | Lower Level, 75 9th Ave, New York, NY 10011 (Chelsea Market) | ~$10–$20 (in-store rolls/bowls ~$9–$15; higher on delivery apps) | Mushroom/avocado and yubu (tofu skin) kimbap rolls and bibimbap bowls; 100% gluten-free menu | Wed–Sun: 11 AM–7 PM |\n| LOS TACOS No.1 | 75 9th Ave, New York, NY 10011 (Chelsea Market) | ~$4.25–$10 per item ($10–$20 range) | Nopal (grilled cactus) tacos (~$4.25–$5.95), nopal quesadilla (~$5.25), nopal plate (~$10.00) | Mon–Sun: 11 AM–10 PM (Breakfast Mon–Fri 8–11 AM) |\n\n#### Top Picks & Why They Work\n\n##### Budget & Late-Night Indian\n\n- Desi flavors Deli (165 9th Ave) High value for veggies: Offers individual vegetarian dishes around $6.99, cheese-based dishes around $7.99, a half combo around $7.00, and a full combo around $12.00. Menu variety: Includes rotating daily vegetarian options, curried chickpeas, roasted eggplant (bhartha), aloo gobhi, palak paneer, and paneer parantha (~$4.50). Always open: Runs 24 hours a day, making it handy for late-night or early-morning meals.\n\n##### Chelsea Market Quick Stops\n\n- Kimbap Lab (Lower Level inside Pearl River Mart Foods at Chelsea Market, 75 9th Ave) Veggie & gluten-free friendly: The entire menu is gluten-free, with plant-forward choices like yubu (tofu skin) and mushroom/avocado kimbap rolls and rice bowls. Tucked-away spot: Located downstairs in the Pearl River Mart Foods section rather than the main ground-floor walkway.\n- LOS TACOS No.1 (Main Concourse at Chelsea Market, 75 9th Ave) Fast street-style bites: Known for quick, budget-friendly tacos, quesadillas, and plates made with hand-pressed tortillas. Vegetarian pick: Grilled nopal (cactus) in tacos, quesadillas, or a nopal plate with beans and cheese. Good to know: Lines can get long during peak hours, and seating is mostly standing-room counters or shared market space.\n\nBudget & Late-Night Indian\n\nChelsea Market Quick Stops\n\nTo narrow down the best spot for you, let me know:\n\n- Target budget per person (for example, under $12 vs. up to $20)\n- Dietary extras (such as vegan, dairy-free, or gluten-free)\n- Vibe or seating (quick counter/standing bite, casual sit-down, or late-night)\n\nTo get more features, update your settings\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "http://www.kimbaplab.com/",
+        "title": "Kimbap Lab"
+      },
+      {
+        "url": "https://www.lostacos1.com/location/los-tacos-chelsea-market/",
+        "title": "LOS TACOS No.1"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-12T05:40:27.336Z"
+  }
+}

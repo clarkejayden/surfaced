@@ -1,0 +1,62 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "I'm a student on a budget and want somewhere cheap to eat in the Meatpacking District that's quiet enough to have a conversation. Any recommendations?",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+      "latitude": 40.7406,
+      "longitude": -74.008,
+      "radius": 1000
+    },
+    "run": 0
+  },
+  "saved_at": "2026-12-12T05:39:47.466Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "I'm a student on a budget and want somewhere cheap to eat in the Meatpacking District that's quiet enough to have a conversation. Any recommendations?",
+    "run": 0,
+    "text": "Finding a cheap and quiet spot in the Meatpacking District can be tricky, since the neighborhood skews pricey and lively. A few budget-friendly options right in or next to the area offer a more laid-back vibe —especially if you go during off-peak hours.\n\nSom Bo (153 8th Ave, just north of the Meatpacking District) is a casual Asian fusion spot serving customizable rice and grain bowls with proteins like grilled steak or lemongrass chicken, typically around $10–$20. Reviewers describe the atmosphere as chill, quiet, and friendly, especially on weekends or outside of peak lunch hours. Check out Som Bo for menu options and hours.\n\nSIMÒ PIZZA - MEATPACKING (90-92 Gansevoort St) is a relaxed, modern-cozy spot with Neapolitan-style personal pizzas and salads generally in the $10–$20 range. It's a solid value for the neighborhood, though it's best for a quick-to-medium catch-up rather than a loud weekend scene. Visit SIMÒ PIZZA for details.\n\nFrenchette Bakery at the Whitney (99 Gansevoort St) sits right in the district and works well for coffee, pastries, or a lighter bite ($5–$7 for coffee drinks; light fare/pastries vary, with main lunch items running higher). Keep in mind that seating is limited and can get noisy near the prep area, so aim for an off-peak time. See Frenchette Bakery at the Whitney for hours.\n\nQuick tip for keeping it cheap and quiet: Places like Chelsea Market or nearby food halls are great for affordable bites, but they get loud fast—going on a weekday afternoon or early evening makes it much easier to actually hear each other talk.\n\nIf you share a bit more about what you're looking for, I can narrow this down to better matches:\n\n- Time of day and day of the week you plan to go (to avoid rush hours and loud crowds)\n- Target budget per person (for example, under $15 or under $20)\n- Food preferences or dietary needs\n\nTo get more features, update your settings\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://www.google.com/maps/dir//153+8th+Ave,+New+York,+NY+10011/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259bea30e087d:0x43a4ac7ddaf0af14?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://www.sombofood.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//90-92+Gansevoort+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25905b0f252f9:0x194beeb43d09013?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://simopizza.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//99+Gansevoort+St+First+Floor,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c2593bb389af93:0x3d0791eb833ed8da?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.frenchettebakerywhitney.com/",
+        "title": "Website"
+      }
+    ],
+    "places": [
+      {
+        "name": "Som Bo",
+        "address": "153 8th Ave"
+      },
+      {
+        "name": "SIMÒ PIZZA - MEATPACKING",
+        "address": "90-92 Gansevoort St"
+      },
+      {
+        "name": "Frenchette Bakery at the Whitney",
+        "address": "99 Gansevoort St First Floor"
+      }
+    ],
+    "fetched_at": "2026-12-12T05:39:12.243Z"
+  }
+}

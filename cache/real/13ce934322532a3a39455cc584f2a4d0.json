@@ -1,0 +1,74 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "I want to go out for drinks with friends at a bar in the Meatpacking District that takes reservations. Which bars would you recommend?",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+      "latitude": 40.7406,
+      "longitude": -74.008,
+      "radius": 1000
+    },
+    "run": 1
+  },
+  "saved_at": "2026-12-12T05:40:20.568Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "I want to go out for drinks with friends at a bar in the Meatpacking District that takes reservations. Which bars would you recommend?",
+    "run": 1,
+    "text": "Here are a few great spots in and right around the Meatpacking District that take reservations for drinks with friends:\n\nA cozy, candlelit duplex bar on the edge of the Meatpacking District/West Village with two bars, a back patio, and seating for groups. Check out the Entwine Cocktail Bar website to book ahead.\n\nA dimly lit American bistro and lounge right next to the Meatpacking District with big booths, cocktails, and shareable bites that works well for lingering with a group. You can check tables on the Chelsea Living Room website.\n\nA lively spot right in the heart of the Meatpacking District with group and table reservations, cocktails, draft beer, and casual bar bites—especially good if you want a late-night party vibe or group table. Book or inquire via the Common Ground Bar website.\n\nJust north in Chelsea within walking distance of the Meatpacking District, this two-story tropical bar offers group punch bowls, creative cocktails, and Southeast Asian small plates. Check reservations on the Jungle Bird website.\n\nIf you have a specific vibe in mind—like a quiet cocktail lounge, a lively late-night spot, or a group size—let me know and I can narrow it down!\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://www.google.com/maps/dir//765+Washington+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259eac1e0defb:0xbb97640ea8e00df6?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://www.entwinenyc.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//243+W+14th+St,+New+York,+NY+10011/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25900ef3d490f:0x3f64ec858a3d8440?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.chelsealivingroomnyc.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//63+Gansevoort+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259c011c808af:0xad6cc888adc3a816?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://commongroundnyc.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//174+8th+Ave,+New+York,+NY+10011/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259f01642ca01:0x8a303e633b540d74?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://junglebirdnyc.com/?utm_source=google&utm_medium=organic&utm_campaign=gbp",
+        "title": "Website"
+      }
+    ],
+    "places": [
+      {
+        "name": "Entwine Cocktail Bar",
+        "address": "765 Washington St"
+      },
+      {
+        "name": "Chelsea Living Room",
+        "address": "243 W 14th St"
+      },
+      {
+        "name": "Common Ground Bar",
+        "address": "63 Gansevoort St"
+      },
+      {
+        "name": "Jungle Bird",
+        "address": "174 8th Ave"
+      }
+    ],
+    "fetched_at": "2026-12-12T05:40:14.807Z"
+  }
+}

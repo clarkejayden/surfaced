@@ -1,0 +1,58 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "cheap eats in the Meatpacking District open late",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+      "latitude": 40.7406,
+      "longitude": -74.008,
+      "radius": 1000
+    },
+    "run": 2
+  },
+  "saved_at": "2026-12-12T05:40:32.006Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "cheap eats in the Meatpacking District open late",
+    "run": 2,
+    "text": "The Meatpacking District leans upscale after dark, so your best bet for late-night budget bites is a casual local pub right in the neighborhood or a 24-hour spot a few blocks north .\n\nA laid-back, multi-level pub at 55 Little W 12th St serving burgers, pub bites, and beers. It stays open until 4:00 AM on Friday and Saturday nights (and 2:00 AM–3:00 AM other nights). Check out Brass Monkey for details.\n\nA lively 24/7 pan-Latin luncheonette at 207 W 14th St (right by the Meatpacking/Chelsea border). Great late-night options include Cuban sandwiches, empanadas, tacos, and all-day breakfast. Visit Coppelia to view offerings.\n\nA no-frills, 24-hour counter spot a bit further north at 171 W 23rd St with hot dogs, burgers, fries, and combos usually running $10–$20.\n\nTo narrow down the best spot for tonight, let me know:\n\n- Sit-down vs. quick grab-and-go\n- Food preferences (burgers/pub food, Latin/diner, or anything goes)\n- How far you're willing to walk from the Meatpacking District\n\nTo get more features, update your settings\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://www.google.com/maps/dir//55+Little+W+12th+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259c044713729:0x51cecff240c05a5f?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://brassmonkeynyc.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//207+W+14th+St,+New+York,+NY+10011/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259bde7aeae67:0x208885887e95659c?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://ilovecoppelia.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//171+W+23rd+St+Frnt+1,+New+York,+NY+10011/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259bb2edf7537:0xfa67dd84ac84833c?entry=s",
+        "title": "Directions"
+      }
+    ],
+    "places": [
+      {
+        "name": "Brass Monkey",
+        "address": "55 Little W 12th St"
+      },
+      {
+        "name": "Coppelia",
+        "address": "207 W 14th St"
+      },
+      {
+        "name": "Chelsea Papaya",
+        "address": "171 W 23rd St Frnt 1"
+      }
+    ],
+    "fetched_at": "2026-12-12T05:40:26.464Z"
+  }
+}
