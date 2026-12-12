@@ -17,6 +17,8 @@ Hackathon build. Venue: Bilt NYC, 837 Washington Street (Meatpacking District).
 | `src/engines/` | String client (fetch, search, places, Google AI Mode with location, redirect-link resolution); ChatGPT (String endpoint opt-in, OpenAI web search fallback); cached `askEngine()` | Kian (1) |
 | `src/pipeline/` | Onboarding, roster and name discovery, audit, paragraph tracing, dashboard builder, live run | Kian (1, 3) |
 | `src/simulator/` | `simulate()` stub, paired-shuffle and edited-snapshot helpers | Kuljot (2a), Jayden (2b) |
+| `src/engines/` | String client (fetch, search, Google AI Mode with location); ChatGPT stub | Kian (1) |
+| `src/simulator/` | [2a design and 2b handoff](docs/2a-design.md) · [Simulator commands](docs/2a-simulator.md) | Kuljot (2a) |
 | `src/cache/` | File cache so the demo runs without live API calls (`CACHE_ONLY=1`) | Everyone |
 | `netlify/server/` | Netlify Server entry: run API and WebSocket progress feed; sample replay without keys | Kian (1) |
 | `web/` | Owner dashboard (Vite + TypeScript), see `web/README.md` | Kian (UI/UX) |
@@ -26,7 +28,7 @@ Hackathon build. Venue: Bilt NYC, 837 Washington Street (Meatpacking District).
 ## Getting started
 
 ```bash
-npm install
+npm ci
 npm run typecheck
 npm test
 npm run dev        # dashboard + API on http://localhost:8888 (sample data without keys)
@@ -43,8 +45,21 @@ local builds need Netlify CLI 27.17.0 or later (`netlify dev`).
 
 Copy `.env.example` to `.env` and fill in the keys. TypeScript by default; some Python
 is fine for isolated pieces as long as it reads and writes the shared JSON records.
+Run the synthetic demo once to populate the cache. Both commands run without credentials.
+
+```sh
+node --import tsx src/simulator/cli.ts demo
+CACHE_ONLY=1 node --import tsx src/simulator/cli.ts demo
+```
+
+Fresh 2a simulations default to Claude Haiku 5.5 for `google_ai_mode` and GPT-4.1 mini
+for `chatgpt`. Both generate recommendations from frozen pages. Set
+`SIMULATOR_GOOGLE_PROVIDER=gemini` to generate with Gemini or replay saved Gemini
+results. Copy `.env.example` to `.env` and fill in the keys for the fresh paths
+you use. See the [simulator commands](docs/2a-simulator.md) and
+[held-out calibration plan](docs/2a-provider-plan.md).
 
 ## Secrets
 
 Never commit API keys or the Bilt track guide PDF (it contains a client secret).
-Keys go in environment variables only (`STRING_API_KEY`, `OPENAI_API_KEY`).
+Keys go in environment variables only (`STRING_API_KEY`, `OPENAI_API_KEY`, `ANTHROPIC_API_KEY`, `GEMINI_API_KEY`).

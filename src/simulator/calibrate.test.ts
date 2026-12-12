@@ -1,0 +1,115 @@
+import { test } from "node:test";
+import assert from "node:assert/strict";
+import type { AnswerRecord, EngineId, Prompt, SimulateFn, SnapshotSet } from "../shared/types.js";
+import { calibrateSimulator, compareBaselines } from "./calibrate.js";
+
+function row(prompt: string, names: string[], options: Partial<AnswerRecord> = {}): AnswerRecord {
+  return {
+    prompt, businesses_mentioned_in_order: names, engine: "chatgpt", run: 0,
+    raw_text: "", cited_urls: [], created_at: "", status: "ok", source: "real", ...options,
+  };
+}
+
+const sim = (prompt: string, names: string[], engine: EngineId = "chatgpt") =>
+  row(prompt, names, { engine, source: "simulated" });
+
+test("calibration pools scored answers from shared prompt and engine cells", () => {
+  const real = [
+    row("p1", ["target", "target"]), row("p1", ["rival"], { run: 1 }),
+    row("p2", ["target"]), row("p2", ["excluded"], { run: 1, status: "error" }),
+    row("p3", ["outside"]), row("p4", ["outside"], { engine: "google_ai_mode" }),
+  ];
+  const predicted = [sim("p1", ["rival"]), sim("p2", ["target", "rival"]), sim("p4", ["outside"])];
+  const report = compareBaselines(real, predicted);
+  assert.equal(report.coverage.prompt_engines, 5);
+  assert.equal(report.coverage.matched_scored_prompt_engines, 2);
+  assert.equal(report.coverage.real.matched_scored, 3);
+  assert.equal(report.coverage.comparison.matched_scored, 2);
+  assert.deepEqual(report.businesses, [
+    { business_id: "rival", real_mention_count: 1, real_mention_denominator: 3, real_mention_rate: 1 / 3,
+      comparison_mention_count: 2, comparison_mention_denominator: 2, comparison_mention_rate: 1,
+      gap_percentage_points: 100 * (1 - 1 / 3) },
+    { business_id: "target", real_mention_count: 2, real_mention_denominator: 3, real_mention_rate: 2 / 3,
+      comparison_mention_count: 1, comparison_mention_denominator: 2, comparison_mention_rate: 0.5,
+      gap_percentage_points: 100 * (0.5 - 2 / 3) },
+  ]);
+  assert.equal(report.pearson_r, -1);
+});
+
+test("calibration exposes unscored statuses and one-sided mentions in matched cells", () => {
+  const report = compareBaselines([
+    row("p1", ["real-only"]),
+    row("p1", ["excluded"], { run: 1, status: "no_answer" }),
+    row("p1", ["excluded"], { run: 2, status: "error" }),
+    // The CLI reads saved JSON, which can contain statuses outside AnswerRecord.
+    row("p1", ["excluded"], { run: 3, status: "unknown" as AnswerRecord["status"] }),
+    row("p2", ["excluded"], { status: "no_answer" }),
+  ], [sim("p1", []), row("p1", ["sim-only"], { source: "simulated", run: 1 }), sim("p2", ["excluded"])]);
+
+  assert.deepEqual(report.coverage, {
+    prompt_engines: 2, matched_scored_prompt_engines: 1,
+    real: { total: 5, scored: 1, error: 1, no_answer: 2, unknown: 1, matched_scored: 1 },
+    comparison: { total: 3, scored: 3, error: 0, no_answer: 0, unknown: 0, matched_scored: 2 },
+  });
+  assert.deepEqual(report.cells[1], {
+    prompt: "p2", engine: "chatgpt", matched: false,
+    real: { total: 1, scored: 0, error: 0, no_answer: 1, unknown: 0 },
+    comparison: { total: 1, scored: 1, error: 0, no_answer: 0, unknown: 0 },
+  });
+  assert.deepEqual(report.businesses, [
+    { business_id: "real-only", real_mention_count: 1, real_mention_denominator: 1, real_mention_rate: 1,
+      comparison_mention_count: 0, comparison_mention_denominator: 2, comparison_mention_rate: 0, gap_percentage_points: -100 },
+    { business_id: "sim-only", real_mention_count: 0, real_mention_denominator: 1, real_mention_rate: 0,
+      comparison_mention_count: 1, comparison_mention_denominator: 2, comparison_mention_rate: 0.5, gap_percentage_points: 50 },
+  ]);
+});
+
+test("baseline-only calibration scores held-out prompts per engine and skips calls where the audit is missing", async () => {
+  const prompt: Prompt = { id: "p", text: "things to do", intent: "discovery", qualifier: "", phrasing: "short", split: "holdout", fast_mode: true };
+  const baseline: SnapshotSet = { id: "original", snapshots: {}, context: {} };
+  const inputs = {
+    prompts: [prompt, { ...prompt, id: "missing" }, { ...prompt, id: "train", split: "tuning" as const }],
+    baseline, split: prompt.split, targetId: "target", engines: ["google_ai_mode", "chatgpt"] as EngineId[],
+    real: [row("p", ["rival"]), row("train", ["target"]), row("missing", [], { status: "error" })],
+    repeat: [row("p", ["target"])], orders: 1, seed: 19,
+  };
+  let calls = 0;
+  const generate: SimulateFn = async (prompts, set, opts) => {
+    calls++;
+    assert.deepEqual(prompts, [prompt]);
+    assert.equal(set, baseline);
+    assert.deepEqual(opts, { engine: "chatgpt", orders: 1, seed: 19 });
+    return [sim("p", ["rival"])];
+  };
+  const result = await calibrateSimulator(generate, inputs);
+  assert.equal(calls, 1);
+  assert.deepEqual(result.prompt_ids, ["p", "missing"]);
+  const [google, chatgpt] = result.reports;
+  assert.equal(google!.target.gap_percentage_points, null);
+  assert.equal(chatgpt!.target.gap_percentage_points, 0);
+  assert.equal(chatgpt!.target.real_denominator, 1);
+  assert.equal(chatgpt!.target.real_count, 0);
+  assert.deepEqual(chatgpt!.no_scored_real_prompt_ids, ["missing"]);
+  assert.equal(chatgpt!.real_repeat_vs_real!.businesses.length, 2);
+  const changed = { id: "edited", context: { p: ["editedPage"] }, snapshots: {
+    editedPage: { id: "editedPage", kind: "other" as const, url: "https://example.test/", fetched_at: "", markdown: "", edited_from: "originalPage" },
+  } };
+  await assert.rejects(calibrateSimulator(generate, { ...inputs, baseline: changed }), /unchanged/);
+  await assert.rejects(calibrateSimulator(generate, { ...inputs, real: [...inputs.real, inputs.real[0]!] }), /Duplicate/);
+  assert.equal(calls, 1);
+});
+
+test("calibration reports why a correlation is unavailable", () => {
+  const unmatched = compareBaselines([row("p1", ["a"])], [sim("p2", ["a"])]);
+  assert.equal(unmatched.reason, "no_matched_scored_prompt_engines");
+  assert.deepEqual(unmatched.businesses, []);
+  const unnamed = compareBaselines([row("p1", [])], [sim("p1", [])]);
+  assert.equal(unnamed.coverage.real.matched_scored, 1);
+  assert.equal(unnamed.reason, "fewer_than_two_named_businesses");
+  assert.deepEqual(unnamed.businesses, []);
+  assert.equal(compareBaselines([row("p1", ["a"])], [sim("p1", ["a"])]).reason, "fewer_than_two_named_businesses");
+  const constant = compareBaselines([row("p1", ["a", "b"])], [row("p1", ["b"])]);
+  assert.equal(constant.reason, "constant_mention_rates");
+  assert.equal(constant.pearson_r, null);
+  assert.throws(() => compareBaselines([sim("p1", ["a"])], []), /real baseline/);
+});
