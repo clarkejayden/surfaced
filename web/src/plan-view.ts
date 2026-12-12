@@ -104,12 +104,12 @@ function proof(plan: Plan, me: string): string {
   </section>`;
 }
 
-function render(slot: HTMLElement, d: DashboardData, plan: Plan, icon: Icon) {
+/** What the dashboard changes once a plan is on screen (React owns those parts). */
+export type OnPlan = (v: PlanVerdict) => void;
+
+function render(slot: HTMLElement, d: DashboardData, plan: Plan, icon: Icon, onPlan: OnPlan) {
   const v = planVerdict(plan);
-  const hello = document.getElementById("hello-s");
-  if (hello) hello.innerHTML = v.headline;
-  document.querySelector(".next")?.remove();
-  document.getElementById("fixes")?.remove();
+  onPlan(v);
   slot.innerHTML = `<section class="block plan" id="plan">
       <header class="block-h"><div><h2>Your plan</h2><p>Changes to make this week, best first. Each was tested in our simulator before we suggested it.</p></div>
       <span class="pill ${v.tone === "proven" ? "yes" : ""}">${v.tone === "proven" ? "Tested" : v.tone === "promising" ? "Promising" : "Needs more data"}</span></header>
@@ -140,7 +140,7 @@ function render(slot: HTMLElement, d: DashboardData, plan: Plan, icon: Icon) {
 }
 
 /** Offer to run the simulator when a business has frozen sources but no saved plan. */
-function offer(slot: HTMLElement, d: DashboardData, icon: Icon) {
+function offer(slot: HTMLElement, d: DashboardData, icon: Icon, onPlan: OnPlan) {
   slot.innerHTML = `<section class="block plan" id="plan">
     <div class="plan-offer">
       <div><h2>Find your best fix</h2><p>We'll write changes for your website, check them against your facts, and test each one in our simulator. About three minutes.</p></div>
@@ -162,7 +162,7 @@ function offer(slot: HTMLElement, d: DashboardData, icon: Icon) {
         if (p?.total) progressTo(bar, (p.phase === "rewrite" ? 0 : 10) + (p.done / p.total) * (p.phase === "rewrite" ? 10 : 88));
         status.textContent = ev.message;
       });
-      render(slot, d, plan, icon);
+      render(slot, d, plan, icon, onPlan);
     } catch (err) {
       status.textContent = err instanceof Error ? err.message : String(err);
       go.disabled = false;
@@ -170,11 +170,14 @@ function offer(slot: HTMLElement, d: DashboardData, icon: Icon) {
   });
 }
 
-/** Fill #plan-slot once the dashboard is on screen. Sample data has no plan. */
-export async function mountPlan(d: DashboardData, icon: Icon): Promise<void> {
-  const slot = document.getElementById("plan-slot");
-  if (!slot || d.source === "sample") return;
+/**
+ * Fill the plan slot (an element React leaves to us) once the dashboard is on
+ * screen. Sample data has no plan. onPlan hands the verdict back so the
+ * dashboard can lead with it and drop the sections the plan replaces.
+ */
+export async function mountPlan(slot: HTMLElement, d: DashboardData, icon: Icon, onPlan: OnPlan): Promise<void> {
+  if (d.source === "sample") return;
   const { available, plan } = await getPlan(d.business.id).catch(() => ({ available: false, plan: undefined }));
-  if (plan) render(slot, d, plan, icon);
-  else if (available) offer(slot, d, icon);
+  if (plan) render(slot, d, plan, icon, onPlan);
+  else if (available) offer(slot, d, icon, onPlan);
 }
