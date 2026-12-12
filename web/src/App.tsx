@@ -48,6 +48,8 @@ export function App() {
     else if (params.has("sample")) getSample().then((data) => setScreen({ kind: "dashboard", data }), fail);
     else {
       setScreen({ kind: "start" });
+      // The logo reveal is an intro only: once per visit (sessionStorage), over
+      // the start page. Never shown again on "start over" or while checking.
       intro();
     }
   }, []);
