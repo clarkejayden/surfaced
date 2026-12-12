@@ -126,7 +126,7 @@ async function compareEdit(args: {
 const print = (value: unknown) => console.log(JSON.stringify(value, null, 2));
 
 async function main() {
-  const [command, first, second, third] = process.argv.slice(2);
+  const [command, first, second, ...rest] = process.argv.slice(2);
   if (command === "demo" && !first) {
     print(await compareEdit({
       run: createSimulator({
@@ -201,18 +201,24 @@ async function main() {
     print(report);
     if ([...report.before, ...report.after].some(({ status }) => status === "error")) process.exitCode = 1;
   } else if (command === "compare" && first && second) {
+    const repeatFile = rest[0] === "--target" ? undefined : rest[0];
+    const targetArgs = repeatFile === undefined ? rest : rest.slice(1);
+    const [flag, targetId] = targetArgs;
+    if (targetArgs.length && (targetArgs.length !== 2 || flag !== "--target" || !targetId?.trim())) {
+      throw new Error("Usage: compare <real.json> <simulated.json> [real-repeat.json] [--target <business-id>]");
+    }
     const [real, simulated, repeat] = await Promise.all([
-      json<AnswerRecord[]>(first), json<AnswerRecord[]>(second), third ? json<AnswerRecord[]>(third) : undefined,
+      json<AnswerRecord[]>(first), json<AnswerRecord[]>(second), repeatFile ? json<AnswerRecord[]>(repeatFile) : undefined,
     ]);
     if (simulated.some(({ source }) => source !== "simulated") || repeat?.some(({ source }) => source !== "real")) {
       throw new Error("Compare expects real records, simulated baseline records, and optionally another real baseline");
     }
     print({
-      simulated_vs_real: compareBaselines(real, simulated),
-      real_repeat_vs_real: repeat === undefined ? null : compareBaselines(real, repeat),
+      simulated_vs_real: compareBaselines(real, simulated, targetId),
+      real_repeat_vs_real: repeat === undefined ? null : compareBaselines(real, repeat, targetId),
     });
   } else {
-    console.error("Usage: node --import tsx src/simulator/cli.ts demo | capture-organic <manifest.json> | prepare-organic <manifest.json> | prepare <manifest.json> | calibrate <plan.json> | run <plan.json> | compare <real.json> <simulated.json> [real-repeat.json]");
+    console.error("Usage: node --import tsx src/simulator/cli.ts demo | capture-organic <manifest.json> | prepare-organic <manifest.json> | prepare <manifest.json> | calibrate <plan.json> | run <plan.json> | compare <real.json> <simulated.json> [real-repeat.json] [--target <business-id>]");
     process.exitCode = 1;
   }
 }
