@@ -24,13 +24,24 @@ export interface Where {
   coordinates?: Coordinates;
 }
 
-export const hasStringKey = () => !!process.env.STRING_API_KEY;
+/**
+ * Set STRING_KEY_VIA_PROXY=1 when the key is stored as a network secret: the
+ * cloud environment's proxy adds the Authorization header after the request
+ * leaves the container, so the key never appears in process.env. Only set it
+ * when that secret is configured for *.usestring.ai, or calls go out keyless.
+ */
+export const stringKeyViaProxy = () => process.env.STRING_KEY_VIA_PROXY === "1";
+
+export const hasStringKey = () => !!process.env.STRING_API_KEY?.trim() || stringKeyViaProxy();
+
+/** Authorization header from STRING_API_KEY; empty when the proxy adds it (or keyless). */
+export function stringAuth(): Record<string, string> {
+  const key = process.env.STRING_API_KEY?.trim();
+  return key ? { Authorization: `Bearer ${key}` } : {};
+}
 
 function headers(): Record<string, string> {
-  const h: Record<string, string> = { "Content-Type": "application/json" };
-  const key = process.env.STRING_API_KEY;
-  if (key) h.Authorization = `Bearer ${key}`; // keyless works for basic fetch/search only
-  return h;
+  return { "Content-Type": "application/json", ...stringAuth() }; // keyless works for basic fetch/search only
 }
 
 /** Location fields need a key; keyless calls take only the basic fields. */

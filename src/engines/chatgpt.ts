@@ -12,6 +12,7 @@
  */
 import { openAIModel } from "../shared/openai-model.js";
 import { fetchOk, withRetry } from "../util/async.js";
+import { hasStringKey, stringAuth } from "./string.js";
 import { providerUrl } from "../util/providers.js";
 
 export interface ChatGptCitation {
@@ -36,13 +37,13 @@ export interface ChatGptLocation {
 
 export const NYC: ChatGptLocation = { city: "New York", region: "New York", country: "US", timezone: "America/New_York" };
 
-export const hasChatGpt = () => !!process.env.OPENAI_API_KEY || (process.env.STRING_CHATGPT === "1" && !!process.env.STRING_API_KEY);
+export const hasChatGpt = () => !!process.env.OPENAI_API_KEY || (process.env.STRING_CHATGPT === "1" && hasStringKey());
 
 async function viaString(query: string, loc: ChatGptLocation): Promise<ChatGptAnswer> {
   const res = await withRetry(() =>
     fetchOk("https://request.usestring.ai/v1/integrations/chatgpt/answer", {
       method: "POST",
-      headers: { "Content-Type": "application/json", Authorization: `Bearer ${process.env.STRING_API_KEY}` },
+      headers: { "Content-Type": "application/json", ...stringAuth() },
       body: JSON.stringify({ query, location: `${loc.city}, ${loc.region}, ${loc.country}` }),
       timeoutMs: 120_000,
     }),
@@ -141,7 +142,7 @@ export function stripUtm(url: string): string {
 }
 
 export async function askChatGpt(query: string, loc: ChatGptLocation = NYC, attempts?: number): Promise<ChatGptAnswer> {
-  if (process.env.STRING_CHATGPT === "1" && process.env.STRING_API_KEY) {
+  if (process.env.STRING_CHATGPT === "1" && hasStringKey()) {
     try {
       return await viaString(query, loc);
     } catch (err) {
