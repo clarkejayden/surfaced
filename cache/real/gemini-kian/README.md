@@ -44,7 +44,26 @@ location. The model ID is the same as on AI Studio.
 | Late group | 1 | Buddakan, STK Steakhouse Downtown, Pastis | 0/3 | No |
 | Late group | 2 | Mēdüzā Mediterrania, Sirrah, Buddakan | 1/3 | No |
 
-The exported `named` field searches only names supplied by the Google reference or Maps metadata. It omits Pastis in both late-group runs even though Gemini explicitly recommends it. Across all six answers Gemini named Pastis four times. Google named it in one of the three distinct references. Use the full answers to score this pilot while `overlap()` remains unimplemented. The three questions and shared references support a descriptive ranking comparison. The separate Claude study measures mean mention-rate bias on a different set of prompts. [Google cheap-eats reference](grounding-vs-ai-mode/real_ai_mode_cheap_eats.json) · [Date-night reference](grounding-vs-ai-mode/real_ai_mode_date_night.json) · [Late-group reference](grounding-vs-ai-mode/real_ai_mode_late_group.json)
+Across all six answers Gemini recommended Pastis four times. Google named it in one of the three distinct references. The three questions and shared references support a descriptive ranking comparison. The separate Claude study measures mean mention-rate bias on a different set of prompts. [Google cheap-eats reference](grounding-vs-ai-mode/real_ai_mode_cheap_eats.json) · [Date-night reference](grounding-vs-ai-mode/real_ai_mode_date_night.json) · [Late-group reference](grounding-vs-ai-mode/real_ai_mode_late_group.json)
+
+#### Replay and review
+
+From the repository root, run the replay with Python 3.9 or newer. It uses the Python standard library and the captured answer text.
+
+```bash
+cd cache/real/gemini-kian/grounding-vs-ai-mode
+python3 -S compare_grounding.py --replay results.json
+python3 -S compare_grounding.py --replay results.json --out results.scored.json
+python3 -S -B -m unittest discover -v
+```
+
+Replay prints scored JSON to stdout by default and the aggregate counts to stderr. `--out` requires a new file. Live runs use the same evaluator and default to a new `results.scored.json`. The archived `results.json` keeps its original `named` values, which came from reference and Maps title matching and omit both late-group Pastis recommendations. Use `recommendations` for the corrected order and `extraction` for its status. In a fresh live export `named` mirrors `recommendations` for compatibility.
+
+Extraction uses only the answer text. The parser reads consecutive numbered headings with one bold venue name and a labeled street address, or category sections containing separate bold-name bullets with location context. It reads standalone alternatives in display order and skips tips and the quick recap. For scoring, case, accents and punctuation are normalized, including `No.1` and `No. 1`. The local aliases `RH Rooftop` and `RH Rooftop Restaurant` map to `RH Rooftop Restaurant at RH New York`. `Mēdüzā` and `Mēdüzā Mediterrania` map to `Mēdüzā Mediterrania New York`. The earliest occurrence of each venue supplies its display name and rank.
+
+Each scored row reports the intersection size of the first three distinct venues on each side, out of three slots, and whether the two first picks match, out of one. Short lists with at least one venue on each side still contribute three top-three slots. An empty list on either side yields null scores and zero slots. The summary reports scored runs out of all captured runs and the number flagged for review.
+
+For a `needs_review` row, read the captured `text` independently of the Google reference and the Maps metadata. If the answer gives a defensible order, record the recommended venues in that order along with a `source` identifying the capture and review. Add the entry under the row's `answer_sha256` in `reviewed_answers.json`, following the existing example, then replay into a new output file. If the ordering is ambiguous, leave the row flagged for review. Cheap eats run 1 has a human transcription because two numbered sections each group multiple venues. The review applies only to the exact UTF-8 answer text.
 
 ### `quad-events-page/`: pre-registered before/after on a real site (joinquad.ai)
 - `predict_quad.py`: the source pool comes from Search-grounded Gemini, fetched and cached in `pools.json`. The answer is
