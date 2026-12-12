@@ -165,17 +165,17 @@
     }
   },
   "unverified": [
-    "accessibility",
-    "menu"
+    "accessibility"
   ],
   "unverified_why": {
-    "accessibility": "Only the stale OpenTable page (old location) says wheelchair access. Call or check Google/Yelp before scoring.",
-    "menu": "The menu has meatless dishes (Eggplant Milanese, Gruyère Omelette) but labels none as vegetarian. Decide whether that counts."
+    "accessibility": "Only the stale OpenTable page (old location) says wheelchair access. pastisnyc.com/accessibility/ (checked 2026-12-12) holds only Starr's privacy policy text, with nothing on wheelchair access, so it does not confirm it. Call or check Google/Yelp before scoring."
   },
   "confirmed_by": "2b session from public pages, 2026-12-12 (not the owner)",
   "sources_seen": [
     "https://pastisnyc.com/ (hours by meal, Resy link, Group Dining up to 50 guests, menu prices)",
     "https://guide.michelin.com/us/en/new-york-state/new-york/restaurant/pastis67390 (hours, $$$)",
-    "https://www.opentable.com/pastis (stale: old address, 'closed for renovations beginning in February 2014')"
-  ]
+    "https://www.opentable.com/pastis (stale: old address, 'closed for renovations beginning in February 2014')",
+    "https://pastisnyc.com/gluten-vegan-vegetarian/ (Vegetarian, Vegan and Gluten-Free lists; onion and potato leek soups not vegetarian)"
+  ],
+  "menu_confirmed": "Vegetarian options confirmed 2026-12-12 against https://pastisnyc.com/gluten-vegan-vegetarian/ (dedicated Vegetarian section: Eggplant Milanese, Ricotta Ravioli, Crispy Artichokes and more), after the team checked the page."
 }

@@ -150,6 +150,10 @@ test("real-answer regressions from the Pastis eval", () => {
   );
   // "between $26 and $46" is the main range, not the steaks after it.
   assert.deepEqual(extractPriceRange("Mains cost between $26 and $46, with steaks running higher ($68 to $74)."), [26, 46]);
+  // ChatGPT round 2: range written without $, followed by a menu table with $68/$74 outliers.
+  assert.deepEqual(extractPriceRange("A main costs around 35–45 per person.\nMoules Frites | $29\nFilet Mignon | $68\nLobster Frites | $74"), [35, 45]);
+  assert.deepEqual(extractPriceRange("Open 8:00–11:00 AM. Call (212) 929-4844. Mains $29, $41, $46."), [29, 46]);
+  assert.deepEqual(extractPriceRange("Dinner 5-11pm, mains $29 to $46"), [29, 46]);
 });
 
 test("real-answer regressions from the ChatGPT Pastis answers", () => {
