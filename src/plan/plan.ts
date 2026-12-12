@@ -11,6 +11,7 @@ import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { confirmFactSheet, type FactSheet, type FactSheetDraft } from "../accuracy/factsheet.js";
+import { winningExamples } from "./honesty.js";
 import { PLAN_INPUTS } from "./inputs.js";
 
 export { PLAN_INPUTS } from "./inputs.js";

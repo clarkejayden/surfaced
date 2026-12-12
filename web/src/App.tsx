@@ -50,7 +50,7 @@ export function App() {
     case "start":
       return <Start error={screen.error} onCheck={check} />;
     case "dashboard":
-      return <Dashboard key={screen.data.generated_at} d={screen.data} onHome={() => home()} />;
+      return <Dashboard key={screen.data.generated_at} d={screen.data} onHome={() => home()} onOpen={(data) => setScreen({ kind: "dashboard", data })} />;
     case "checking":
       return (
         <>

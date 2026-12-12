@@ -13,6 +13,7 @@ import { countTo, growBars, reveal, sheetIn, tactile } from "./motion.js";
 import { mountPlan, type PlanVerdict } from "./plan-view.js";
 import { cap, ENGINE, fixIcon, greeting, host, icon, initials, INSIGHT_ICON, signed } from "./shared.js";
 import { type CitationItem, Citations } from "@/components/agents/citations";
+import { ApplyDialog } from "./ApplyDialog";
 import { Recheck } from "./Recheck";
 
 /** The app's line icons (shared.ts), as React. */
