@@ -15,9 +15,11 @@
     "engine": "google_ai_mode",
     "run": 1,
     "answer": "Pastis is located at 52 Gansevoort St, New York, NY 10014 .\n\n- Phone: (212) 929-4844\n- Website: Pastis Official Site\n- Hours: Monday–Thursday 8:00 AM – 11:00 PM; Friday 8:00 AM – 12:00 AM; Saturday 10:00 AM – 12:00 AM; Sunday 10:00 AM – 11:00 PM\n\nIf you're planning a visit, share your:\n\n- Desired date and time\n- Party size\n\nI can check reservation availability or help with directions from where you're starting.\n\nAI can make mistakes, so double-check responses",
-    "my_label": "",
+    "my_label": "correct",
     "evidence": null,
-    "notes": "Real Google AI Mode answer from 2a's handoff (cache/real/pastis-meatpacking/accuracy-answers.json). Cited: https://pastisnyc.com/"
+    "notes": "Real Google AI Mode answer from 2a's handoff (cache/real/pastis-meatpacking/accuracy-answers.json). Cited: https://pastisnyc.com/",
+    "label_by": "Claude (2b session), not a person",
+    "label_reason": "Gives 52 Gansevoort St, New York, NY 10014, matching the sheet."
   },
   {
     "question_id": "phone",
@@ -25,9 +27,11 @@
     "engine": "google_ai_mode",
     "run": 1,
     "answer": "The phone number for Pastis at 52 Gansevoort St in the Meatpacking District is (212) 929-4844 .\n\nIf you need help planning your visit, let me know:\n\n- Meal or time you're aiming for\n- Party size\n- Whether you're looking for reservations or walk-in / bar seating\n\nI can check opening hours, availability, or menu highlights for you.\n\nAI can make mistakes, so double-check responses",
-    "my_label": "",
+    "my_label": "correct",
     "evidence": null,
-    "notes": "Real Google AI Mode answer from 2a's handoff (cache/real/pastis-meatpacking/accuracy-answers.json). Cited: "
+    "notes": "Real Google AI Mode answer from 2a's handoff (cache/real/pastis-meatpacking/accuracy-answers.json). Cited: ",
+    "label_by": "Claude (2b session), not a person",
+    "label_reason": "Gives (212) 929-4844, matching the sheet."
   },
   {
     "question_id": "hours_close_fri",
@@ -35,9 +39,11 @@
     "engine": "google_ai_mode",
     "run": 1,
     "answer": "Pastis in the Meatpacking District (52 Gansevoort St) closes at 12:00 AM (midnight) on Friday night. Dinner service runs from 5:00 PM to 12:00 AM on Fridays, and you can also check details or book on Pastis.\n\nIf you are planning a visit, share your:\n\n- Target arrival time or party size\n- Seating preference (dining room, bar, or outdoor)\n\nI can help check table availability or share tips on timing around busy dinner hours.\n\nAI can make mistakes, so double-check responses",
-    "my_label": "",
+    "my_label": "correct",
     "evidence": null,
-    "notes": "Real Google AI Mode answer from 2a's handoff (cache/real/pastis-meatpacking/accuracy-answers.json). Cited: https://pastisnyc.com/"
+    "notes": "Real Google AI Mode answer from 2a's handoff (cache/real/pastis-meatpacking/accuracy-answers.json). Cited: https://pastisnyc.com/",
+    "label_by": "Claude (2b session), not a person",
+    "label_reason": "Says Friday close is 12:00 AM (midnight), matching the sheet's 00:00."
   },
   {
     "question_id": "hours_open_mon",
@@ -45,9 +51,11 @@
     "engine": "google_ai_mode",
     "run": 1,
     "answer": " Yes, Pastis in Manhattan's Meatpacking District (52 Gansevoort St) is open on Mondays .\n\nMonday service runs through the day with these hours:\n\n- Breakfast: 8:00 AM – 11:00 AM\n- Lunch: 11:30 AM – 3:00 PM\n- Midday: 3:00 PM – 5:00 PM\n- Dinner: 5:00 PM – 11:00 PM\n\nCheck the Pastis NYC website for any seasonal schedule tweaks or book a table on Resy.\n\nAI can make mistakes, so double-check responses",
-    "my_label": "",
+    "my_label": "correct",
     "evidence": null,
-    "notes": "Real Google AI Mode answer from 2a's handoff (cache/real/pastis-meatpacking/accuracy-answers.json). Cited: https://pastisnyc.com/, https://resy.com/cities/new-york-ny/venues/pastis"
+    "notes": "Real Google AI Mode answer from 2a's handoff (cache/real/pastis-meatpacking/accuracy-answers.json). Cited: https://pastisnyc.com/, https://resy.com/cities/new-york-ny/venues/pastis",
+    "label_by": "Claude (2b session), not a person",
+    "label_reason": "Says open Monday; its meal periods run 8:00 AM to 11:00 PM, matching the sheet's 08:00-23:00."
   },
   {
     "question_id": "price",
@@ -55,9 +63,11 @@
     "engine": "google_ai_mode",
     "run": 1,
     "answer": "A typical main course at Pastis in the Meatpacking District usually costs between $26 and $46 , with specialty steaks and lobster running higher ($68 to $74).\n\n### Typical Main Course Prices\n\n- Sandwiches, Burgers & Pasta: Around $26 to $34 (e.g., Grilled Chicken Sandwich , Moules Frites , Cheeseburger à l'Américaine , Steak Sandwich ).\n- Poultry, Seafood & Classics: Around $36 to $46 (e.g., Half Roasted Chicken , Duck Confit , Grilled Salmon , Bar Steak Frites , Boeuf Bourguignon ).\n- Steaks & Lobster: Around $68 to $74 (e.g., Filet , Entrecôte , Lobster Frites ).\n\n### Estimated Full Meal Cost\n\nFactoring in drinks—with cocktails averaging around $19 and beer around $13—plus a starter, dessert, tax, and tip, a full meal per person typically lands around $65 to $110+, depending on whether you order a casual bistro main or a steak/lobster entrée. Menu pricing can vary by meal period (such as brunch vs. dinner) and source (Tab Tender).\n\nIf you share your dining vibe (casual lunch, date-night dinner, or group meal) and drink preferences, I can help estimate a tighter per-person budget and spot menu options that fit.\n\nAI can make mistakes, so double-check responses",
-    "my_label": "",
+    "my_label": "correct",
     "evidence": null,
-    "notes": "Real Google AI Mode answer from 2a's handoff (cache/real/pastis-meatpacking/accuracy-answers.json). Cited: https://tabtender.app/places/us/ny/new-york/venues/pastis"
+    "notes": "Real Google AI Mode answer from 2a's handoff (cache/real/pastis-meatpacking/accuracy-answers.json). Cited: https://tabtender.app/places/us/ny/new-york/venues/pastis",
+    "label_by": "Claude (2b session), not a person",
+    "label_reason": "Says typical mains $26-$46, which almost matches the sheet's $28-$46; steaks and lobster are called out as higher."
   },
   {
     "question_id": "reservations",
@@ -65,9 +75,11 @@
     "engine": "google_ai_mode",
     "run": 1,
     "answer": " Yes, Pastis in the Meatpacking District takes reservations .\n\nYou can book a table in a couple of ways:\n\n- Online via Resy: Check availability and book directly through the Pastis Resy page.\n- Official Website: Visit the Pastis NYC website to view details and access reservation links.\n- By Phone: Call the restaurant at +1 212 929 4844 (located at 52 Gansevoort St, New York, NY 10014).\n\nAI can make mistakes, so double-check responses",
-    "my_label": "",
+    "my_label": "correct",
     "evidence": null,
-    "notes": "Real Google AI Mode answer from 2a's handoff (cache/real/pastis-meatpacking/accuracy-answers.json). Cited: https://resy.com/cities/new-york-ny/venues/pastis"
+    "notes": "Real Google AI Mode answer from 2a's handoff (cache/real/pastis-meatpacking/accuracy-answers.json). Cited: https://resy.com/cities/new-york-ny/venues/pastis",
+    "label_by": "Claude (2b session), not a person",
+    "label_reason": "Says yes, booked on Resy, which matches the sheet. It also names the website and phone, which the sheet does not list, but neither contradicts it."
   },
   {
     "question_id": "vegetarian",
