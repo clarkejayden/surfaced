@@ -80,9 +80,11 @@ export function claudeRewriter(
   let client = opts.client;
 
   const call = async (prompt: { system: string; user: string }): Promise<string> => {
-    // Loaded on first use: the SDK is large and only REWRITE_LLM=claude needs it,
-    // so the Netlify server doesn't bundle or start it for the default GPT path.
-    client ??= new (await import("@anthropic-ai/sdk")).default();
+    // Loaded on first use, through a variable so bundlers leave it out: the SDK is
+    // ~1.2 MB and only REWRITE_LLM=claude needs it. Bundling it into Netlify Server
+    // kept the server from starting within its 10 s limit.
+    const sdk: string = "@anthropic-ai/sdk";
+    client ??= new ((await import(sdk)) as typeof import("@anthropic-ai/sdk")).default();
     const res = await client.beta.messages.create({
       model,
       max_tokens: 16000,

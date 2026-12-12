@@ -1,6 +1,6 @@
 import { createHash } from "node:crypto";
 import type { Snapshot, SnapshotKind, SnapshotSet } from "../shared/types.js";
-import { isGoogleDirectionsUrl, listingKind } from "./browser.js";
+import { isGoogleDirectionsUrl, listingKind } from "./listing-urls.js";
 
 const ownerKinds = new Set<SnapshotKind>(["own_site", "yelp", "google_business_profile"]);
 const kinds = new Set<unknown>([...ownerKinds, "listicle", "forum", "publisher", "other"]);
