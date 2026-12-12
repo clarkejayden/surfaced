@@ -1,0 +1,231 @@
+[
+  {
+    "prompt": "meatpacking.date_night.none.short",
+    "engine": "google_ai_mode",
+    "run": 0,
+    "source": "real",
+    "businesses_mentioned_in_order": [
+      "the_dining_room_at_rh_guesthouse_new_york",
+      "pastis",
+      "felice_on_hudson",
+      "osteria_nonnino"
+    ],
+    "cited_urls": [
+      "https://www.google.com/maps/dir//55+Gansevoort+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259baaaa4d065:0x3732606948317214?entry=s",
+      "https://rhguesthouse.com/diningroom",
+      "https://www.google.com/maps/dir//52+Gansevoort+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259bff5c54ff1:0x283591a50cf2a14d?entry=s",
+      "https://pastisnyc.com/?utm_source=GoogleBusinessProfile&utm_medium=Website&utm_campaign=MapLabs",
+      "https://www.google.com/maps/dir//615+Hudson+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25932896b79cb:0x18de14309e1cd173?entry=s",
+      "https://www.felicerestaurants.com/felice-hudson/",
+      "https://www.google.com/maps/dir//637+Hudson+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c2593ffb8575bb:0x595f97d975458948?entry=s",
+      "http://www.osterianonnino.com/"
+    ],
+    "raw_text": "The Meatpacking District and its immediate West Village edge offer plenty of date night spots ranging from buzzy French brasseries to quiet, candlelit rooms.\n\nThe Dining Room at RH Guesthouse New York: An intimate, upscale spot at 55 Gansevoort St with a live-fire kitchen, wagyu steak, caviar service, and a downstairs champagne and caviar bar. Reservations are strongly recommended, and typical spend is $100+ per person.\n\nPastis: Located at 52 Gansevoort St, this lively French bistro brings high energy, classic steak frites, raw bar items, and vintage Parisian style. Great if you want a fun, buzzing scene rather than a hushed corner table ($30–$90 per person).\n\nFelice on Hudson: Tucked nearby at 615 Hudson St, this cozy Tuscan wine bar and restaurant features exposed brick, velvet banquettes, fresh handmade pasta, and a strong Italian wine list ($30–$90 per person).\n\nSituated at 637 Hudson St right where the Meatpacking District meets the West Village, known for warm, romantic lighting, homemade pasta, and tableside cacio e pepe and tiramisu ($40–$100 per person).\n\nTo narrow down the best fit for your night, let me know your:\n\n- Vibe preference (lively and buzzy vs. quiet and candlelit)\n- Budget range per person\n- Cuisine or dietary preferences\n\nI can also check reservation availability if you share a date, time, and party size.\n\nTo get more features, update your settings\n\nAI can make mistakes, so double-check responses",
+    "status": "ok",
+    "created_at": "2026-12-12T22:01:46.844Z"
+  },
+  {
+    "prompt": "meatpacking.date_night.vegetarian.conversational",
+    "engine": "google_ai_mode",
+    "run": 0,
+    "source": "real",
+    "businesses_mentioned_in_order": [
+      "salinas_restaurant",
+      "loulou",
+      "osteria_57"
+    ],
+    "cited_urls": [
+      "https://www.google.com/maps/dir//136+9th+Ave,+New+York,+NY+10011/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259b92fa3c71d:0xb8dbc9965cf2d536?entry=s",
+      "http://www.salinasnyc.com/",
+      "https://www.google.com/maps/dir//176+8th+Ave,+New+York,+NY+10011/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259ca86d93f2d:0xe41155e89f119ee6?entry=s",
+      "https://www.loulounyc.com/",
+      "https://www.google.com/maps/dir//453+6th+Ave,+New+York,+NY+10011/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25996fc4503e7:0x9760794f08ff7774?entry=s",
+      "http://www.osteria57.com/"
+    ],
+    "raw_text": " Salinas Restaurant and LOULOU are strong date night picks right around the Meatpacking District and West Chelsea with solid vegetarian options.\n\nSalinas Restaurant (136 9th Ave, near the Meatpacking District/Chelsea border): Serves Spanish coastal cuisine in a dimly lit, romantic space with a glass-roofed garden and fireplace. Vegetarian options include Pan Tumaca, Patatas Bravas, Coliflor (multicolor cauliflower), and Setas Al Mojo (shiitake mushrooms with goat cheese).\n\nLOULOU (176 8th Ave, a short walk north): Offers a cozy, candlelit French bistro vibe, craft cocktails, and a speakeasy downstairs. Vegetarian standouts include Ratatouille, Cavatelli with wild mushroom ragu, Truffle Mushroom flatbread, and Baked Camembert.\n\nOsteria 57 (453 6th Ave, nearby in Greenwich Village): Features a cozy, romantic Italian setting with a menu focused on seafood and vegetarian dishes, including Paccheri Pomodoro Burrata, Spaghetti Cacio e Pepe, and Grilled Maitake mushrooms.\n\nTo help narrow down the spot, tell me your:\n\n- Vibe preference (quiet and intimate, lively cocktail scene, or hidden speakeasy)\n- Budget range per person\n- Dietary needs (strict vegetarian, vegan, or pescatarian)\n\nTo get more features, update your settings\n\nAI can make mistakes, so double-check responses",
+    "status": "ok",
+    "created_at": "2026-12-12T22:01:46.846Z"
+  },
+  {
+    "prompt": "meatpacking.cheap_eats.open_late.short",
+    "engine": "google_ai_mode",
+    "run": 0,
+    "source": "real",
+    "businesses_mentioned_in_order": [
+      "coppelia",
+      "brass_monkey"
+    ],
+    "cited_urls": [
+      "https://www.google.com/maps/dir//207+W+14th+St,+New+York,+NY+10011/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259bde7aeae67:0x208885887e95659c?entry=s",
+      "http://ilovecoppelia.com/",
+      "https://www.google.com/maps/dir//55+Little+W+12th+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259c044713729:0x51cecff240c05a5f?entry=s",
+      "https://brassmonkeynyc.com/"
+    ],
+    "raw_text": "For affordable late-night food in and right around the Meatpacking District, Coppelia and Brass Monkey are two of the best bets.\n\nOpen 24 hours with a diner-style menu of Cuban and Latin comfort food like pressed Cubanos, oxtail empanadas, tacos, and all-day breakfast. Most entrees and sandwiches land in the budget-to-moderate range for the area, though lines can build on late weekend nights. Check details on the Coppelia website.\n\nA laid-back pub in the heart of the Meatpacking District open until 2 AM–4 AM depending on the night, serving burgers, wings, flatbreads, and bar fare. It gets packed late on weekends (and a cover can apply after midnight on busy nights), so going slightly earlier helps. See hours and menus on the Brass Monkey website.\n\nIf you tell me what time you plan to go and any food preferences or budget limits, I can narrow down spots that fit your night best.\n\nTo get more features, update your settings\n\nAI can make mistakes, so double-check responses",
+    "status": "ok",
+    "created_at": "2026-12-12T22:01:46.848Z"
+  },
+  {
+    "prompt": "meatpacking.cheap_eats.reservations.conversational",
+    "engine": "google_ai_mode",
+    "run": 0,
+    "source": "real",
+    "businesses_mentioned_in_order": [
+      "simo_pizza_meatpacking",
+      "los_mariscos",
+      "feast_on_us"
+    ],
+    "cited_urls": [
+      "https://www.google.com/maps/dir//90-92+Gansevoort+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25905b0f252f9:0x194beeb43d09013?entry=s",
+      "http://simopizza.com/",
+      "https://www.google.com/maps/dir//409+W+15th+St,+New+York,+NY+10011/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259bf68f0e5f9:0xfe6d36e788729964?entry=s",
+      "https://www.losmariscos1.com/",
+      "https://www.google.com/maps/dir//645+Hudson+St+%23+A,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259bfe5804bbf:0xc48e3f95f37a1e1a?entry=s",
+      "https://www.feastonus.com/"
+    ],
+    "raw_text": "SIMÒ PIZZA - MEATPACKING is your best bet—it's a casual Neapolitan pizzeria right by the High Line and Whitney Museum with pizzas around $17–$20 that accepts reservations.\n\nTrue budget spots ($10–$20) in the Meatpacking District and Chelsea Market—like Los Tacos No. 1, Los Mariscos, and Feast on Us—are mostly counter-service or walk-in only rather than reservation-based sit-down restaurants.\n\n### Top Reservation Option\n\nLocated at 90-92 Gansevoort St, this low-key spot serves personal Neapolitan pizzas (like Margherita for ~$17 and specialty pies under $20) with indoor and patio seating, vegan/gluten-free choices, and reservation support.\n\n### Walk-In Budget Alternatives Nearby\n\nCounter-serve Mexican seafood at 409 W 15th St with tacos and ceviches generally under $8, though it doesn't take reservations.\n\nA daytime lunch spot at 645 Hudson St (Mon–Fri, 11:30 AM–3 PM) with sandwiches and rotating plates under $20, best for a quick walk-in meal rather than a reserved table.\n\nIf you want to expand your search, share:\n\n- Your target budget per person\n- Whether you're open to walk-in spots or nearby West Village/Chelsea blocks\n- Your meal time (lunch, dinner, or weekend)\n\nI can narrow down more specific options that fit your plans.\n\nTo get more features, update your settings\n\nAI can make mistakes, so double-check responses",
+    "status": "ok",
+    "created_at": "2026-12-12T22:01:46.849Z"
+  },
+  {
+    "prompt": "meatpacking.group_dinner.vegetarian.short",
+    "engine": "google_ai_mode",
+    "run": 0,
+    "source": "real",
+    "businesses_mentioned_in_order": [
+      "serafina_meatpacking",
+      "the_standard_grill",
+      "pastis",
+      "sirrah"
+    ],
+    "cited_urls": [
+      "https://www.google.com/maps/dir//7+9th+Ave,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259c0099e6e47:0xf411458d82f39bb5?entry=s",
+      "https://www.serafinarestaurant.com/meatpacking",
+      "https://www.google.com/maps/dir//The+Standard,+High+Line,+848+Washington+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259c06677ef37:0x5707f22fe7137aa2?entry=s",
+      "https://www.thestandardgrill.com/?utm_source=google&utm_campaign=google_my_business&utm_medium=organic",
+      "https://www.google.com/maps/dir//52+Gansevoort+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259bff5c54ff1:0x283591a50cf2a14d?entry=s",
+      "https://pastisnyc.com/?utm_source=GoogleBusinessProfile&utm_medium=Website&utm_campaign=MapLabs",
+      "https://www.google.com/maps/dir//1+Little+W+12th+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259e78625555d:0xc21dc75b1665c154?entry=s",
+      "https://sirrahny.com/"
+    ],
+    "raw_text": "For a group of 8 in the Meatpacking District with vegetarian options, Serafina Meatpacking, The Standard Grill, Pastis, and Sirrah stand out for large-party seating and meat-free dishes.\n\n#### Top Picks at a Glance\n\n| Restaurant | Cuisine | Typical Price / Person | Rating | Group & Vegetarian Notes |\n| --- | --- | --- | --- | --- |\n| Serafina Meatpacking | Italian | $30–$90 | 4.2★ (1,688) | Multi-level townhouse with private room option; dedicated vegetarian & vegan dishes. |\n| The Standard Grill | New American / Steakhouse | $30–$90 | 4.2★ (1,743) | Handles groups of 8 (suggested 20% gratuity); vegetarian, vegan, and GF options available. |\n| Pastis | French Bistro | $30–$90 | 4.6★ (3,412) | Lively brasserie with vegetarian/vegan modification guides; check group policy for 8 vs. 9+. |\n| Sirrah | French Steakhouse | $100+ | 4.7★ (403) | Four-course prix fixe ($75–$78) includes mushroom entrée option and vegan fries on request. |\n\n#### Highlights & Details\n\nSet across four floors in a townhouse near the High Line, it offers generous crowd-pleasing pizzas (around $23–$31), pastas, eggplant parmigiana ($27), porcini risotto ($29), and vegan spaghetti squash ($27). Reviewers frequently praise it for accommodating vegetarian diners and larger parties (a 20% gratuity is recommended for 6 or more).\n\nLocated beneath the High Line inside The Standard hotel, this classic New American spot works well for a lively group of 8 (with a suggested 20% gratuity) and offers vegetarian and vegan dishes alongside its steakhouse and raw bar menu. Dinner entrees typically run $29–$52.\n\nA bustling Parisian-style brasserie that provides vegetarian and vegan modification guides and meat-free classics like French onion soup with melted cheese, ricotta ravioli ($17), and salads ($19). Note that Pastis lists private/large-party event minimums starting around 9 guests, so call ahead to confirm how a party of 8 is booked.\n\nA moody, supper-club-style steakhouse offering a four-course dinner prix fixe ($75–$78 per person) with a mushroom entrée option, vegetarian French onion soup noted by diners, and vegan fries available on request alongside unlimited fries.\n\nTo help narrow this down to the best fit, share:\n\n- Meal and vibe (e.g., lively dinner, weekend brunch, quiet or upscale)\n- Dietary needs (strictly vegetarian, vegan guests, or gluten-free)\n- Target budget per person (so I can calculate an estimated 8-person total with tax and tip)\n\nTo get more features, update your settings\n\nAI can make mistakes, so double-check responses",
+    "status": "ok",
+    "created_at": "2026-12-12T22:01:46.852Z"
+  },
+  {
+    "prompt": "meatpacking.group_dinner.quiet.conversational",
+    "engine": "google_ai_mode",
+    "run": 0,
+    "source": "real",
+    "businesses_mentioned_in_order": [
+      "valbella_at_the_park",
+      "buddakan"
+    ],
+    "cited_urls": [
+      "https://www.tripadvisor.com/Restaurant_Review-g60763-d594342-Reviews-or15-Valbella-New_York_City_New_York.html",
+      "https://www.tripadvisor.com/Restaurants-g60763-zfn7212958-zfp9-New_York_City_New_York.html",
+      "https://request.usestring.ai/v1/search/link/v1.eyJwIjoiL2dvdG8_dXJsPUNBRVNrUUVCeENKRjF6WHdNd2UwcjJGVVVCN1NtVkx4OGVmVGZtMklyOFhTNW84LXNiYjQtRnpyVURhWktYMThYRjNZdHdfMGVLTVgyYVhmNTZsdHhtMFZ0dG5lOHZjOWxtVnhQMHZ1MlFzLUN1a3NETnhoLVgySGtwM1pBNVQ5VmlEVTM1aEd6Uzk0dDdlSzM2eDlreFNheGhYLVNOYXlMZTBIaTByVU9kbFR4UzFvYW80a21DbWdaZksySDBSOXk0SnJpZnBRIiwiYyI6InVzIiwidCI6MTc5NzExMjkxM30.LLbAUkV2fL1ApbJgVYi3XQ",
+      "https://www.google.com/maps/dir//3+Bryant+Pk,+New+York,+NY+10036/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259aad0223603:0x7b9e905fb374d09d?entry=s",
+      "https://www.valbellaatthepark.com/",
+      "https://www.google.com/maps/dir//75+9th+Ave,+New+York,+NY+10011/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259bf3e57060b:0x4f1608274f5e6fe6?entry=s",
+      "https://www.buddakannyc.com/?utm_source=GoogleBusinessProfile&utm_medium=Website&utm_campaign=MapLabs"
+    ],
+    "raw_text": " Valbella At The Park is a top bet for a group of 8 in the Meatpacking District when you want to actually hear everyone at the table. The Meatpacking District leans loud and nightlife-heavy, so booking a quieter room or a restaurant with private dining spaces makes a big difference.\n\nA classic Italian steakhouse with private dining wine rooms and upstairs spaces that help separate your group from the main dining room buzz. Reviewers note that the noise level works well for hearing people across a table for eight. You can check tables on OpenTable's Meatpacking District group guide or book directly via Valbella At The Park reservations.\n\nFamous for a dramatic room and shareable modern Chinese plates that work well for eight people. It can feel lively and energetic later in the evening, so booking a side area or an earlier seating helps keep conversation easier. Browse group options on OpenTable's Meatpacking District group guide or check Buddakan reservations.\n\nNearby West Village / Chelsea options\n\nIf the Meatpacking spots feel too scene-y or loud for your crew, stepping just across the border into the West Village or Chelsea opens up more relaxed, conversation-friendly group spots listed on OpenTable's Meatpacking District group guide and Tripadvisor's Meatpacking District group dining list.\n\nIf you share a few details, I can help narrow down the best fit and check times:\n\n- Target date and time for dinner\n- Budget range and cuisine preferences\n- Whether you prefer a private/semi-private room or main dining room\n\nTo get more features, update your settings\n\nAI can make mistakes, so double-check responses",
+    "status": "ok",
+    "created_at": "2026-12-12T22:01:46.854Z"
+  },
+  {
+    "prompt": "meatpacking.quick_lunch.reservations.short",
+    "engine": "google_ai_mode",
+    "run": 0,
+    "source": "real",
+    "businesses_mentioned_in_order": [
+      "serafina_meatpacking",
+      "westville_chelsea",
+      "shake_shack_meatpacking_district"
+    ],
+    "cited_urls": [
+      "https://www.google.com/maps/dir//7+9th+Ave,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259c0099e6e47:0xf411458d82f39bb5?entry=s",
+      "https://www.serafinarestaurant.com/meatpacking",
+      "https://www.google.com/maps/dir//88+7th+Ave,+New+York,+NY+10011/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259bc1a6a517d:0x1b6d707be8b9f6aa?entry=s",
+      "https://westvillenyc.com/locations/westville-chelsea/",
+      "https://www.opentable.com/features/best-lunch-restaurants-meatpacking-district-ny"
+    ],
+    "raw_text": " Serafina Meatpacking and nearby Westville Chelsea are solid options for a quick lunch that accept reservations. Most fast-casual counters in the Meatpacking District (like Shake Shack, sweetgreen, and Locanut) operate walk-in or counter-serve only without reservations, so booking a table at a fast-paced casual spot is your best bet.\n\nLocated at 7 9th Ave, this casual Italian spot highlights fast service with thin-crust pizzas, pastas, and a wagyu burger. It opens at 11:30 AM on weekdays and 11:00 AM on weekends, and accepts reservations. See details on the Serafina Meatpacking website.\n\nLocated just north of the Meatpacking District at 88 7th Ave, this relaxed American spot offers market vegetables, salads, and lunch specials like chicken parm. It opens at 11:30 AM on weekdays and 10:00 AM on weekends, and takes reservations by phone or booking platforms. Check out the Westville Chelsea page.\n\nTo get more features, update your settings\n\nAI can make mistakes, so double-check responses",
+    "status": "ok",
+    "created_at": "2026-12-12T22:01:46.855Z"
+  },
+  {
+    "prompt": "meatpacking.quick_lunch.none.conversational",
+    "engine": "google_ai_mode",
+    "run": 0,
+    "source": "real",
+    "businesses_mentioned_in_order": [
+      "los_tacos_no_1",
+      "maman",
+      "shake_shack_meatpacking_district",
+      "bonsignour"
+    ],
+    "cited_urls": [
+      "https://www.google.com/maps/dir//75+9th+Ave,+New+York,+NY+10011/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25b5ac3fc353f:0xfe04b102174ebfc0?entry=s",
+      "https://www.lostacos1.com/location/los-tacos-chelsea-market/",
+      "https://www.google.com/maps/dir//800+Washington+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c2590381553405:0xf86ec2722e609909?entry=s",
+      "https://mamannyc.com/locations/meatpacking",
+      "https://www.google.com/maps/dir//820+Washington+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259be2d461dc7:0xb668445cb228a55e?entry=s",
+      "http://shakeshack.com/?utm_source=google&utm_medium=listing",
+      "https://www.google.com/maps/dir//35+Jane+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c2599562d4755d:0x3cfcc926a8aebb71?entry=s",
+      "https://www.instagram.com/bonsignourcafe/"
+    ],
+    "raw_text": "You can grab a fast, casual lunch in the Meatpacking District at counter-service spots like LOS TACOS No.1, maman, or Shake Shack Meatpacking District , all offering quick orders and budget-friendly prices ($10–$20).\n\nFast, informal taco counter known for quick turnaround and crowd-pleasing Mexican staples; open daily from 11 AM–10 PM ($10–$20).\n\nCozy cafe serving sandwiches, salads, and baked goods with a kitchen open daily until 4 PM ($10–$20).\n\nReliable spot for burgers, fries, and shakes when you want something fast; open daily starting at 10 AM ($10–$20).\n\nSnug deli-style counter right on the edge of the district with paninis, sandwiches, soups, and salads to go; open daily 8 AM–5 PM ($10–$20).\n\nTo help narrow down the best spot, let me know:\n\n- Dining style (grab-and-go takeout, quick counter seat, or patio)\n- Food preferences (tacos, sandwiches, salads, or burgers)\n- Budget (under $15 or around $20)\n\nAI can make mistakes, so double-check responses",
+    "status": "ok",
+    "created_at": "2026-12-12T22:01:46.856Z"
+  },
+  {
+    "prompt": "meatpacking.drinks.quiet.short",
+    "engine": "google_ai_mode",
+    "run": 0,
+    "source": "real",
+    "businesses_mentioned_in_order": [
+      "the_tippler",
+      "bathtub_gin",
+      "the_top_of_the_standard"
+    ],
+    "cited_urls": [
+      "https://m.yelp.com/search?find_desc=Quiet+Bar+Conversation&find_loc=Meatpacking+District%2C+Manhattan%2C+NY",
+      "https://www.google.com/maps/dir//425+W+15th+St,+New+York,+NY+10011/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259bf605766c3:0xe59082d159b965?entry=s",
+      "http://www.thetippler.com/",
+      "https://www.google.com/maps/dir//132+9th+Ave,+New+York,+NY+10011/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259b928d13971:0xc72bdd5b757c64f?entry=s",
+      "https://request.usestring.ai/v1/search/link/v1.eyJwIjoiL2dvdG8_dXJsPUNBRVNXQUhFSWtYWFhmNmd2Y25XVDZ2ZUJhWHNkZ0laMEdVSDVHU21TYzBwYUpQUkttT2NaS2tCVktWR0lkeXV3ZmpIejJxMUtKem41cGE5UVBGbDVzM1dfdE9yb1FxZjdSRHo4b1NxZ2wzdGZQbnNWcFJobWgwR3RxRSIsImMiOiJ1cyIsInQiOjE3OTcxMTI5MTN9.Hg8fCtB6a3HB25-js0o0og",
+      "https://www.google.com/maps/dir//The+Standard,+High+Line,+848+Washington+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259c067e6ab05:0x8da17043f7877003?entry=s",
+      "https://www.thestandardevents.com/high-line#boom"
+    ],
+    "raw_text": "The Meatpacking District in NYC leans heavily toward loud lounges and nightlife, so finding a spot for easy conversation takes a little strategy— going earlier in the evening or tucking into cozy hotel and speakeasy spaces helps a lot.\n\nTucked below Chelsea Market with warm, rustic-chic lighting. It gets livelier later on, but daytime and early evening are relatively low-key for chatting.\n\nHidden behind a coffee shop front, opening into a dark, intimate speakeasy space. Great for gin cocktails and catching up over a quieter drink.\n\nFeatures dim lighting and plenty of breathing room compared to cramped clubby spots. Aim for earlier hours before the late-night scene ramps up.\n\nTip for tonight (Saturday): Most spots in and around the Meatpacking District get noticeably louder after 8 or 9 PM on weekends. Heading out earlier in the evening—or slipping slightly south/west toward quieter West Village or Hudson Square spots like Foxtail in the Arlo SoHo (note that it can have live music on Saturdays)—can give you a calmer backdrop.\n\nIf you share what time you're heading out and what kind of vibe or drinks you like (wine, classic cocktails, beer, or zero-proof), I can narrow down the best low-key options for you.\n\nAI can make mistakes, so double-check responses",
+    "status": "ok",
+    "created_at": "2026-12-12T22:01:46.858Z"
+  },
+  {
+    "prompt": "meatpacking.drinks.open_late.conversational",
+    "engine": "google_ai_mode",
+    "run": 0,
+    "source": "real",
+    "businesses_mentioned_in_order": [
+      "brass_monkey",
+      "common_ground_bar",
+      "boom_at_the_standard",
+      "the_standard_biergarten"
+    ],
+    "cited_urls": [
+      "https://www.google.com/maps/dir//55+Little+W+12th+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259c044713729:0x51cecff240c05a5f?entry=s",
+      "https://brassmonkeynyc.com/",
+      "https://www.google.com/maps/dir//63+Gansevoort+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259c011c808af:0xad6cc888adc3a816?entry=s",
+      "http://commongroundnyc.com/",
+      "https://www.google.com/maps/dir//The+Standard,+High+Line,+848+Washington+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259c067e6ab05:0x8da17043f7877003?entry=s",
+      "https://request.usestring.ai/v1/search/link/v1.eyJwIjoiL2dvdG8_dXJsPUNBRVNhd0hFSWtYWDVNSFc0QjZqSWFVSVJYYzVWMEJ1b1YyRW9OWTlxeU9wRFVrLUtWQ1ZmUDZFSlBXZEtsdWFIUUY2ZDdoU3FqQldxTWQyS1A5TWNnTFhhc0VOYVh6VkF4VUI4anV2eTc3eWxPZ29tM0VJbkd1UGZoOHNPZm5ibHdhYmtVWlA2VGZRMEwtYlBYTmsiLCJjIjoidXMiLCJ0IjoxNzk3MTEyOTE0fQ.yVXAY5wplfemFAUaM2jwGQ",
+      "https://www.google.com/maps/dir//848+Washington+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259c06677ef37:0x89e03792aff2ef31?entry=s",
+      "https://www.standardhotels.com/new-york/features/biergarten-nyc/?utm_source=google&utm_campaign=google_my_business&utm_medium=organic"
+    ],
+    "raw_text": "For a late-night drink with friends in the Meatpacking District, Brass Monkey and Common Ground Bar stand out for group-friendly spaces and late hours.\n\nBrass Monkey (55 Little W 12th St): Multi-level pub with a casual vibe, plenty of beer and drink options, and a rooftop space. It stays open until 4 AM on Fridays and Saturdays (until 2 AM on Sun–Tue and 3 AM on Wed–Thu). Note that weekend nights get very crowded and a cover charge may apply after midnight. Check out the Brass Monkey website for more details.\n\nCommon Ground Bar (63 Gansevoort St): Lively café-bar that shifts into a late-night party spot with DJs, drinks, and group seating. Open until 4 AM on Fridays and Saturdays (2 AM on Thursdays). Visit Common Ground NYC to see more.\n\nBOOM at The Standard (848 Washington St): Penthouse lounge atop The Standard that turns into a late-night club scene, staying open until 2 AM on Saturdays and Sundays (midnight on Mondays and Fridays).\n\nThe Standard Biergarten (848 Washington St): Beer, pretzels, and ping-pong under the High Line, open until 2 AM on Fridays and Saturdays.\n\nTip: Arriving earlier in the evening on weekends helps beat lines and snag space for a group.\n\nAI can make mistakes, so double-check responses",
+    "status": "ok",
+    "created_at": "2026-12-12T22:01:46.859Z"
+  }
+]

@@ -1,0 +1,458 @@
+[
+  {
+    "id": "pastis",
+    "name": "Pastis",
+    "aliases": [],
+    "domains": [
+      "pastisnyc.com"
+    ]
+  },
+  {
+    "id": "tavern_on_jane",
+    "name": "Tavern On Jane",
+    "aliases": [],
+    "domains": [
+      "tavernonjane.com"
+    ]
+  },
+  {
+    "id": "verde_new_york_restaurant_and_bar",
+    "name": "Verde New York Restaurant & Bar",
+    "aliases": [],
+    "domains": [
+      "verde-nyc.com"
+    ]
+  },
+  {
+    "id": "hudson_hound",
+    "name": "Hudson Hound",
+    "aliases": [],
+    "domains": [
+      "hudsonhoundnyc.com"
+    ]
+  },
+  {
+    "id": "sirrah",
+    "name": "Sirrah",
+    "aliases": [],
+    "domains": [
+      "sirrahny.com"
+    ]
+  },
+  {
+    "id": "estelles",
+    "name": "Estelle's",
+    "aliases": [],
+    "domains": [
+      "estellesnyc.com"
+    ]
+  },
+  {
+    "id": "meduza_mediterrania_new_york",
+    "name": "Mēdüzā Mediterrania New York",
+    "aliases": [
+      "Mēdüzā Mediterrania"
+    ],
+    "domains": [
+      "restaurants.meduza33.com"
+    ]
+  },
+  {
+    "id": "osteria_nonnino",
+    "name": "Osteria Nonnino",
+    "aliases": [],
+    "domains": [
+      "osterianonnino.com"
+    ]
+  },
+  {
+    "id": "rh_rooftop_restaurant_at_rh_new_york",
+    "name": "RH Rooftop Restaurant at RH New York",
+    "aliases": [
+      "RH Rooftop Restaurant at RH"
+    ],
+    "domains": [
+      "rh.com"
+    ]
+  },
+  {
+    "id": "the_standard_plaza",
+    "name": "The Standard Plaza",
+    "aliases": [
+      "Standard Plaza"
+    ],
+    "domains": [
+      "standardhotels.com"
+    ]
+  },
+  {
+    "id": "chelsea_square_diner",
+    "name": "Chelsea Square Diner",
+    "aliases": [],
+    "domains": [
+      "chelseasquarediner.com"
+    ]
+  },
+  {
+    "id": "catch",
+    "name": "Catch",
+    "aliases": [],
+    "domains": [
+      "catchrestaurants.com"
+    ]
+  },
+  {
+    "id": "the_standard_grill",
+    "name": "The Standard Grill",
+    "aliases": [
+      "Standard Grill"
+    ],
+    "domains": [
+      "thestandardgrill.com"
+    ]
+  },
+  {
+    "id": "leitao",
+    "name": "Leitao",
+    "aliases": [],
+    "domains": [
+      "leitaonyc.com"
+    ]
+  },
+  {
+    "id": "foursome_restaurant_and_bar",
+    "name": "Foursome Restaurant and Bar",
+    "aliases": [],
+    "domains": [
+      "foursomenyc.com"
+    ]
+  },
+  {
+    "id": "serafina_meatpacking",
+    "name": "Serafina Meatpacking",
+    "aliases": [
+      "Serafina"
+    ],
+    "domains": [
+      "serafinarestaurant.com"
+    ]
+  },
+  {
+    "id": "buddakan",
+    "name": "Buddakan",
+    "aliases": [],
+    "domains": [
+      "buddakannyc.com"
+    ]
+  },
+  {
+    "id": "bangkok_supper_club",
+    "name": "Bangkok Supper Club",
+    "aliases": [],
+    "domains": [
+      "bangkoksupperclubnyc.com"
+    ]
+  },
+  {
+    "id": "the_mary_lane",
+    "name": "The Mary Lane",
+    "aliases": [
+      "Mary Lane"
+    ],
+    "domains": [
+      "themarylanenyc.com"
+    ]
+  },
+  {
+    "id": "genesis_house",
+    "name": "Genesis House",
+    "aliases": [],
+    "domains": [
+      "genesishouse.com"
+    ]
+  },
+  {
+    "id": "art_bar",
+    "name": "Art Bar",
+    "aliases": [],
+    "domains": [
+      "artbar.com"
+    ]
+  },
+  {
+    "id": "the_tippler",
+    "name": "The Tippler",
+    "aliases": [],
+    "domains": [
+      "thetippler.com"
+    ]
+  },
+  {
+    "id": "common_ground_bar",
+    "name": "Common Ground Bar",
+    "aliases": [],
+    "domains": [
+      "commongroundnyc.com"
+    ]
+  },
+  {
+    "id": "katana_kitten",
+    "name": "Katana Kitten",
+    "aliases": [],
+    "domains": [
+      "katanakitten.com"
+    ]
+  },
+  {
+    "id": "johnnys_bar",
+    "name": "Johnny's Bar",
+    "aliases": [],
+    "domains": []
+  },
+  {
+    "id": "gadfly_bar",
+    "name": "Gadfly Bar",
+    "aliases": [],
+    "domains": [
+      "gadflybar.com"
+    ]
+  },
+  {
+    "id": "brass_monkey",
+    "name": "Brass Monkey",
+    "aliases": [],
+    "domains": [
+      "brassmonkeynyc.com"
+    ]
+  },
+  {
+    "id": "the_otheroom",
+    "name": "The Otheroom",
+    "aliases": [],
+    "domains": []
+  },
+  {
+    "id": "bathtub_gin",
+    "name": "Bathtub Gin",
+    "aliases": [],
+    "domains": [
+      "bathtubginnyc.com"
+    ]
+  },
+  {
+    "id": "greenwich_treehouse",
+    "name": "Greenwich Treehouse",
+    "aliases": [],
+    "domains": [
+      "greenwichtreehouse.com"
+    ]
+  },
+  {
+    "id": "hudson_bar_and_books",
+    "name": "Hudson Bar and Books",
+    "aliases": [],
+    "domains": [
+      "barandbooks.cz"
+    ]
+  },
+  {
+    "id": "entwine_cocktail_bar",
+    "name": "Entwine Cocktail Bar",
+    "aliases": [],
+    "domains": [
+      "entwinenyc.com"
+    ]
+  },
+  {
+    "id": "employees_only",
+    "name": "Employees Only",
+    "aliases": [],
+    "domains": [
+      "employeesonlynyc.com"
+    ]
+  },
+  {
+    "id": "the_happiest_hour",
+    "name": "The Happiest Hour",
+    "aliases": [
+      "Happiest Hour"
+    ],
+    "domains": [
+      "happiesthournyc.com"
+    ]
+  },
+  {
+    "id": "crown_alley",
+    "name": "Crown Alley",
+    "aliases": [],
+    "domains": [
+      "crownalleynyc.com"
+    ]
+  },
+  {
+    "id": "bar_bonobo",
+    "name": "Bar Bonobo",
+    "aliases": [],
+    "domains": [
+      "barbonobo.com"
+    ]
+  },
+  {
+    "id": "orient_express_cocktail_bar",
+    "name": "Orient Express Cocktail Bar",
+    "aliases": [],
+    "domains": [
+      "orientexpressnyc.com"
+    ]
+  },
+  {
+    "id": "le_bain",
+    "name": "Le Bain",
+    "aliases": [],
+    "domains": [
+      "lebainnewyork.com"
+    ]
+  },
+  {
+    "id": "wxou_bar",
+    "name": "WXOU Bar",
+    "aliases": [],
+    "domains": []
+  },
+  {
+    "id": "chelsea_living_room",
+    "name": "Chelsea Living Room",
+    "aliases": [],
+    "domains": []
+  },
+  {
+    "id": "palma",
+    "name": "Palma",
+    "aliases": [],
+    "domains": []
+  },
+  {
+    "id": "osteria_57",
+    "name": "Osteria 57",
+    "aliases": [],
+    "domains": []
+  },
+  {
+    "id": "rosetta_pizza",
+    "name": "Rosetta Pizza",
+    "aliases": [],
+    "domains": []
+  },
+  {
+    "id": "bleecker_street_pizza",
+    "name": "Bleecker Street Pizza",
+    "aliases": [],
+    "domains": []
+  },
+  {
+    "id": "roma_pizza",
+    "name": "Roma Pizza",
+    "aliases": [],
+    "domains": []
+  },
+  {
+    "id": "simo_pizza_meatpacking",
+    "name": "SIMÒ PIZZA - MEATPACKING",
+    "aliases": [
+      "SIMÒ PIZZA"
+    ],
+    "domains": []
+  },
+  {
+    "id": "feast_on_us",
+    "name": "Feast on Us",
+    "aliases": [],
+    "domains": []
+  },
+  {
+    "id": "los_tacos_no_1",
+    "name": "LOS TACOS No.1",
+    "aliases": [],
+    "domains": []
+  },
+  {
+    "id": "takumi_taco",
+    "name": "Takumi Taco",
+    "aliases": [],
+    "domains": []
+  },
+  {
+    "id": "sappeisan",
+    "name": "SAPPEISAN",
+    "aliases": [],
+    "domains": []
+  },
+  {
+    "id": "wild",
+    "name": "Wild",
+    "aliases": [],
+    "domains": []
+  },
+  {
+    "id": "the_dining_room_at_rh_guesthouse_new_york",
+    "name": "The Dining Room at RH Guesthouse New York",
+    "aliases": [
+      "The Dining Room at RH Guesthouse",
+      "Dining Room at RH Guesthouse New York",
+      "Dining Room at RH Guesthouse"
+    ],
+    "domains": []
+  },
+  {
+    "id": "kimbap_lab",
+    "name": "Kimbap Lab",
+    "aliases": [],
+    "domains": []
+  },
+  {
+    "id": "yummy_stick",
+    "name": "Yummy Stick",
+    "aliases": [],
+    "domains": []
+  },
+  {
+    "id": "miznon",
+    "name": "Miznon",
+    "aliases": [],
+    "domains": []
+  },
+  {
+    "id": "ny_grill_and_deli",
+    "name": "NY Grill and Deli",
+    "aliases": [],
+    "domains": []
+  },
+  {
+    "id": "creamline",
+    "name": "Creamline",
+    "aliases": [],
+    "domains": []
+  },
+  {
+    "id": "do_not_disturb",
+    "name": "Do Not Disturb",
+    "aliases": [],
+    "domains": []
+  },
+  {
+    "id": "the_top_of_the_standard",
+    "name": "The Top of the Standard",
+    "aliases": [
+      "Top of the Standard"
+    ],
+    "domains": []
+  },
+  {
+    "id": "the_standard_biergarten",
+    "name": "The Standard Biergarten",
+    "aliases": [
+      "Standard Biergarten"
+    ],
+    "domains": []
+  }
+]
