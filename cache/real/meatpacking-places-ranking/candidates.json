@@ -1,0 +1,562 @@
+[
+  {
+    "id": "meatpacking.date_night.quiet.short",
+    "query": "date night restaurants in the Meatpacking District quiet enough to talk",
+    "web": {
+      "status": "ok",
+      "time": "2026-12-12T20:50:02.236Z",
+      "returned": 8
+    },
+    "places": {
+      "status": "ok",
+      "time": "2026-12-12T20:50:02.237Z",
+      "returned": 20
+    },
+    "candidates": [
+      {
+        "name": "Canto West Village",
+        "also_in_web": false
+      },
+      {
+        "name": "WEST10WEST",
+        "also_in_web": false
+      },
+      {
+        "name": "Travelers Poets & Friends",
+        "also_in_web": false
+      },
+      {
+        "name": "The Dining Room at RH Guesthouse New York",
+        "also_in_web": false
+      },
+      {
+        "name": "Jack & Charlie’s No. 118",
+        "also_in_web": false
+      },
+      {
+        "name": "The Living Room",
+        "also_in_web": false
+      },
+      {
+        "name": "Felice on Hudson",
+        "also_in_web": false
+      },
+      {
+        "name": "Le Petit Village",
+        "also_in_web": false
+      },
+      {
+        "name": "Serafina Meatpacking",
+        "also_in_web": false
+      },
+      {
+        "name": "Lume West Village",
+        "also_in_web": false
+      }
+    ]
+  },
+  {
+    "id": "meatpacking.date_night.vegetarian.conversational",
+    "query": "I'm looking for a good date night restaurant in the Meatpacking District with good vegetarian options. Where would you suggest?",
+    "web": {
+      "status": "ok",
+      "time": "2026-12-12T20:50:02.238Z",
+      "returned": 8
+    },
+    "places": {
+      "status": "ok",
+      "time": "2026-12-12T20:50:02.238Z",
+      "returned": 20
+    },
+    "candidates": [
+      {
+        "name": "Wild",
+        "also_in_web": false
+      },
+      {
+        "name": "The Mary Lane",
+        "also_in_web": false
+      },
+      {
+        "name": "WEST10WEST",
+        "also_in_web": false
+      },
+      {
+        "name": "Nerea",
+        "also_in_web": false
+      },
+      {
+        "name": "SHŌSH",
+        "also_in_web": false
+      },
+      {
+        "name": "La Lanterna di Vittorio",
+        "also_in_web": false
+      },
+      {
+        "name": "Serafina Meatpacking",
+        "also_in_web": false
+      },
+      {
+        "name": "Rosemary's West Village",
+        "also_in_web": false
+      },
+      {
+        "name": "Canto West Village",
+        "also_in_web": false
+      },
+      {
+        "name": "Anixi Mediterranean Vegan Restaurant",
+        "also_in_web": false
+      }
+    ]
+  },
+  {
+    "id": "meatpacking.cheap_eats.reservations.short",
+    "query": "cheap eats in the Meatpacking District that take reservations",
+    "web": {
+      "status": "ok",
+      "time": "2026-12-12T20:50:16.137Z",
+      "returned": 8
+    },
+    "places": {
+      "status": "ok",
+      "time": "2026-12-12T20:50:16.137Z",
+      "returned": 20
+    },
+    "candidates": [
+      {
+        "name": "Westville Hudson",
+        "also_in_web": false
+      },
+      {
+        "name": "The Grey Dog - West Village",
+        "also_in_web": false
+      },
+      {
+        "name": "Johny's Luncheonette",
+        "also_in_web": false
+      },
+      {
+        "name": "Estelle's",
+        "also_in_web": false
+      },
+      {
+        "name": "SIMÒ PIZZA - MEATPACKING",
+        "also_in_web": false
+      },
+      {
+        "name": "Chelsea Square Diner",
+        "also_in_web": false
+      },
+      {
+        "name": "Pastis",
+        "also_in_web": true
+      },
+      {
+        "name": "The Standard Biergarten",
+        "also_in_web": false
+      },
+      {
+        "name": "The Standard Grill",
+        "also_in_web": false
+      },
+      {
+        "name": "Eat Offbeat Shawarma & Co",
+        "also_in_web": false
+      }
+    ]
+  },
+  {
+    "id": "meatpacking.cheap_eats.open_late.conversational",
+    "query": "I'm a student on a budget and want somewhere cheap to eat in the Meatpacking District that's open late. Any recommendations?",
+    "web": {
+      "status": "ok",
+      "time": "2026-12-12T20:50:16.137Z",
+      "returned": 8
+    },
+    "places": {
+      "status": "ok",
+      "time": "2026-12-12T20:50:16.137Z",
+      "returned": 20
+    },
+    "candidates": [
+      {
+        "name": "Diner 24 NYC",
+        "also_in_web": false
+      },
+      {
+        "name": "Coppelia",
+        "also_in_web": false
+      },
+      {
+        "name": "Corner Bistro",
+        "also_in_web": false
+      },
+      {
+        "name": "Tavern On Jane",
+        "also_in_web": false
+      },
+      {
+        "name": "La Bonbonniere",
+        "also_in_web": false
+      },
+      {
+        "name": "The Living Room",
+        "also_in_web": false
+      },
+      {
+        "name": "Woorijip",
+        "also_in_web": false
+      },
+      {
+        "name": "San Marzano",
+        "also_in_web": false
+      },
+      {
+        "name": "NYC BITES",
+        "also_in_web": false
+      },
+      {
+        "name": "The Grey Dog - West Village",
+        "also_in_web": false
+      }
+    ]
+  },
+  {
+    "id": "meatpacking.group_dinner.vegetarian.short",
+    "query": "restaurants for a group of 8 in the Meatpacking District with vegetarian options",
+    "web": {
+      "status": "ok",
+      "time": "2026-12-12T20:50:31.753Z",
+      "returned": 7
+    },
+    "places": {
+      "status": "ok",
+      "time": "2026-12-12T20:50:31.753Z",
+      "returned": 18
+    },
+    "candidates": [
+      {
+        "name": "Serafina Meatpacking",
+        "also_in_web": false
+      },
+      {
+        "name": "White Maize +",
+        "also_in_web": false
+      },
+      {
+        "name": "Le Botaniste",
+        "also_in_web": true
+      },
+      {
+        "name": "Locanut",
+        "also_in_web": false
+      },
+      {
+        "name": "Delice & Sarrasin",
+        "also_in_web": false
+      },
+      {
+        "name": "Willow Vegan Bistro",
+        "also_in_web": false
+      },
+      {
+        "name": "Ladybird",
+        "also_in_web": false
+      },
+      {
+        "name": "Avant Garden",
+        "also_in_web": false
+      },
+      {
+        "name": "Wild",
+        "also_in_web": false
+      },
+      {
+        "name": "RH Rooftop Restaurant at RH New York",
+        "also_in_web": false
+      }
+    ]
+  },
+  {
+    "id": "meatpacking.group_dinner.none.conversational",
+    "query": "I need a restaurant for a group dinner of about 8 people in the Meatpacking District. What are my best options?",
+    "web": {
+      "status": "ok",
+      "time": "2026-12-12T20:50:31.753Z",
+      "returned": 8
+    },
+    "places": {
+      "status": "ok",
+      "time": "2026-12-12T20:50:31.753Z",
+      "returned": 20
+    },
+    "candidates": [
+      {
+        "name": "Serafina Meatpacking",
+        "also_in_web": false
+      },
+      {
+        "name": "The Living Room",
+        "also_in_web": false
+      },
+      {
+        "name": "Pastis",
+        "also_in_web": false
+      },
+      {
+        "name": "Sirrah",
+        "also_in_web": false
+      },
+      {
+        "name": "The Mary Lane",
+        "also_in_web": false
+      },
+      {
+        "name": "The Standard Grill",
+        "also_in_web": false
+      },
+      {
+        "name": "Rosemary's West Village",
+        "also_in_web": false
+      },
+      {
+        "name": "LOULOU",
+        "also_in_web": false
+      },
+      {
+        "name": "Boucherie West Village",
+        "also_in_web": false
+      },
+      {
+        "name": "The Golden Swan",
+        "also_in_web": false
+      }
+    ]
+  },
+  {
+    "id": "meatpacking.quick_lunch.quiet.short",
+    "query": "quick lunch spots in the Meatpacking District quiet enough to talk",
+    "web": {
+      "status": "ok",
+      "time": "2026-12-12T20:50:49.212Z",
+      "returned": 8
+    },
+    "places": {
+      "status": "ok",
+      "time": "2026-12-12T20:50:49.212Z",
+      "returned": 15
+    },
+    "candidates": [
+      {
+        "name": "The Living Room",
+        "also_in_web": false
+      },
+      {
+        "name": "Serafina Meatpacking",
+        "also_in_web": false
+      },
+      {
+        "name": "Feast on Us",
+        "also_in_web": false
+      },
+      {
+        "name": "Eat Offbeat Shawarma & Co",
+        "also_in_web": false
+      },
+      {
+        "name": "Studio Cafe",
+        "also_in_web": false
+      },
+      {
+        "name": "The Standard Grill",
+        "also_in_web": false
+      },
+      {
+        "name": "Market 57",
+        "also_in_web": false
+      },
+      {
+        "name": "Cafe Luna West Village",
+        "also_in_web": false
+      },
+      {
+        "name": "Shake Shack Meatpacking District",
+        "also_in_web": false
+      },
+      {
+        "name": "Bus Stop Cafe",
+        "also_in_web": false
+      }
+    ]
+  },
+  {
+    "id": "meatpacking.quick_lunch.none.conversational",
+    "query": "Where can I grab a quick lunch in the Meatpacking District. Give me a few options.",
+    "web": {
+      "status": "ok",
+      "time": "2026-12-12T20:50:49.212Z",
+      "returned": 8
+    },
+    "places": {
+      "status": "ok",
+      "time": "2026-12-12T20:50:49.212Z",
+      "returned": 20
+    },
+    "candidates": [
+      {
+        "name": "Shake Shack Meatpacking District",
+        "also_in_web": false
+      },
+      {
+        "name": "Dickson's Farmstand",
+        "also_in_web": false
+      },
+      {
+        "name": "Stage Door Delicatessen",
+        "also_in_web": false
+      },
+      {
+        "name": "Serafina Meatpacking",
+        "also_in_web": false
+      },
+      {
+        "name": "The Standard Grill",
+        "also_in_web": true
+      },
+      {
+        "name": "Gansevoort Liberty Market",
+        "also_in_web": false
+      },
+      {
+        "name": "LOS TACOS No.1",
+        "also_in_web": false
+      },
+      {
+        "name": "Creamline",
+        "also_in_web": false
+      },
+      {
+        "name": "Pastis",
+        "also_in_web": true
+      },
+      {
+        "name": "Miznon",
+        "also_in_web": true
+      }
+    ]
+  },
+  {
+    "id": "meatpacking.drinks.quiet.short",
+    "query": "bars in the Meatpacking District quiet enough to talk",
+    "web": {
+      "status": "ok",
+      "time": "2026-12-12T20:51:03.523Z",
+      "returned": 8
+    },
+    "places": {
+      "status": "ok",
+      "time": "2026-12-12T20:51:03.524Z",
+      "returned": 18
+    },
+    "candidates": [
+      {
+        "name": "The Otheroom",
+        "also_in_web": false
+      },
+      {
+        "name": "Entwine Cocktail Bar",
+        "also_in_web": false
+      },
+      {
+        "name": "Art Bar",
+        "also_in_web": false
+      },
+      {
+        "name": "Rory's Rooftop Bar",
+        "also_in_web": false
+      },
+      {
+        "name": "Studio Bar",
+        "also_in_web": false
+      },
+      {
+        "name": "Little Branch",
+        "also_in_web": false
+      },
+      {
+        "name": "Milk & Hops",
+        "also_in_web": false
+      },
+      {
+        "name": "The Up & Up",
+        "also_in_web": false
+      },
+      {
+        "name": "Brass Monkey",
+        "also_in_web": false
+      },
+      {
+        "name": "Coffee + Cocktails",
+        "also_in_web": false
+      }
+    ]
+  },
+  {
+    "id": "meatpacking.drinks.none.conversational",
+    "query": "I want to go out for drinks with friends at a bar in the Meatpacking District. Which bars would you recommend?",
+    "web": {
+      "status": "ok",
+      "time": "2026-12-12T20:51:03.524Z",
+      "returned": 8
+    },
+    "places": {
+      "status": "ok",
+      "time": "2026-12-12T20:51:03.524Z",
+      "returned": 20
+    },
+    "candidates": [
+      {
+        "name": "Brass Monkey",
+        "also_in_web": true
+      },
+      {
+        "name": "Rory's Rooftop Bar",
+        "also_in_web": false
+      },
+      {
+        "name": "The Happiest Hour",
+        "also_in_web": false
+      },
+      {
+        "name": "Common Ground Bar",
+        "also_in_web": false
+      },
+      {
+        "name": "Members Only West Village",
+        "also_in_web": false
+      },
+      {
+        "name": "Brickyard Craft Kitchen & Bar",
+        "also_in_web": false
+      },
+      {
+        "name": "Gansevoort Rooftop",
+        "also_in_web": false
+      },
+      {
+        "name": "The Ready Cantina",
+        "also_in_web": false
+      },
+      {
+        "name": "Stout NYC",
+        "also_in_web": false
+      },
+      {
+        "name": "Aubi & Ramsa",
+        "also_in_web": false
+      }
+    ]
+  }
+]

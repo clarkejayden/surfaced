@@ -1,0 +1,1097 @@
+[
+  {
+    "id": "pastis",
+    "name": "Pastis",
+    "aliases": [],
+    "domains": [
+      "pastisnyc.com"
+    ]
+  },
+  {
+    "id": "tavern_on_jane",
+    "name": "Tavern On Jane",
+    "aliases": [],
+    "domains": [
+      "tavernonjane.com"
+    ]
+  },
+  {
+    "id": "verde_new_york_restaurant_and_bar",
+    "name": "Verde New York Restaurant & Bar",
+    "aliases": [],
+    "domains": [
+      "verde-nyc.com"
+    ]
+  },
+  {
+    "id": "hudson_hound",
+    "name": "Hudson Hound",
+    "aliases": [],
+    "domains": [
+      "hudsonhoundnyc.com"
+    ]
+  },
+  {
+    "id": "sirrah",
+    "name": "Sirrah",
+    "aliases": [],
+    "domains": [
+      "sirrahny.com"
+    ]
+  },
+  {
+    "id": "estelles",
+    "name": "Estelle's",
+    "aliases": [],
+    "domains": [
+      "estellesnyc.com"
+    ]
+  },
+  {
+    "id": "meduza_mediterrania_new_york",
+    "name": "Mēdüzā Mediterrania New York",
+    "aliases": [
+      "Mēdüzā Mediterrania"
+    ],
+    "domains": [
+      "restaurants.meduza33.com"
+    ]
+  },
+  {
+    "id": "osteria_nonnino",
+    "name": "Osteria Nonnino",
+    "aliases": [],
+    "domains": [
+      "osterianonnino.com"
+    ]
+  },
+  {
+    "id": "rh_rooftop_restaurant_at_rh_new_york",
+    "name": "RH Rooftop Restaurant at RH New York",
+    "aliases": [
+      "RH Rooftop Restaurant at RH"
+    ],
+    "domains": [
+      "rh.com"
+    ]
+  },
+  {
+    "id": "the_standard_plaza",
+    "name": "The Standard Plaza",
+    "aliases": [
+      "Standard Plaza"
+    ],
+    "domains": [
+      "standardhotels.com"
+    ]
+  },
+  {
+    "id": "chelsea_square_diner",
+    "name": "Chelsea Square Diner",
+    "aliases": [],
+    "domains": [
+      "chelseasquarediner.com"
+    ]
+  },
+  {
+    "id": "catch",
+    "name": "Catch",
+    "aliases": [],
+    "domains": [
+      "catchrestaurants.com"
+    ]
+  },
+  {
+    "id": "the_standard_grill",
+    "name": "The Standard Grill",
+    "aliases": [
+      "Standard Grill"
+    ],
+    "domains": [
+      "thestandardgrill.com"
+    ]
+  },
+  {
+    "id": "leitao",
+    "name": "Leitao",
+    "aliases": [],
+    "domains": [
+      "leitaonyc.com"
+    ]
+  },
+  {
+    "id": "foursome_restaurant_and_bar",
+    "name": "Foursome Restaurant and Bar",
+    "aliases": [],
+    "domains": [
+      "foursomenyc.com"
+    ]
+  },
+  {
+    "id": "serafina_meatpacking",
+    "name": "Serafina Meatpacking",
+    "aliases": [
+      "Serafina"
+    ],
+    "domains": [
+      "serafinarestaurant.com"
+    ]
+  },
+  {
+    "id": "buddakan",
+    "name": "Buddakan",
+    "aliases": [],
+    "domains": [
+      "buddakannyc.com"
+    ]
+  },
+  {
+    "id": "bangkok_supper_club",
+    "name": "Bangkok Supper Club",
+    "aliases": [],
+    "domains": [
+      "bangkoksupperclubnyc.com"
+    ]
+  },
+  {
+    "id": "the_mary_lane",
+    "name": "The Mary Lane",
+    "aliases": [
+      "Mary Lane"
+    ],
+    "domains": [
+      "themarylanenyc.com"
+    ]
+  },
+  {
+    "id": "genesis_house",
+    "name": "Genesis House",
+    "aliases": [],
+    "domains": [
+      "genesishouse.com"
+    ]
+  },
+  {
+    "id": "art_bar",
+    "name": "Art Bar",
+    "aliases": [],
+    "domains": [
+      "artbar.com"
+    ]
+  },
+  {
+    "id": "the_tippler",
+    "name": "The Tippler",
+    "aliases": [],
+    "domains": [
+      "thetippler.com"
+    ]
+  },
+  {
+    "id": "common_ground_bar",
+    "name": "Common Ground Bar",
+    "aliases": [],
+    "domains": [
+      "commongroundnyc.com"
+    ]
+  },
+  {
+    "id": "katana_kitten",
+    "name": "Katana Kitten",
+    "aliases": [],
+    "domains": [
+      "katanakitten.com"
+    ]
+  },
+  {
+    "id": "johnnys_bar",
+    "name": "Johnny's Bar",
+    "aliases": [],
+    "domains": []
+  },
+  {
+    "id": "gadfly_bar",
+    "name": "Gadfly Bar",
+    "aliases": [],
+    "domains": [
+      "gadflybar.com"
+    ]
+  },
+  {
+    "id": "brass_monkey",
+    "name": "Brass Monkey",
+    "aliases": [],
+    "domains": [
+      "brassmonkeynyc.com"
+    ]
+  },
+  {
+    "id": "the_otheroom",
+    "name": "The Otheroom",
+    "aliases": [],
+    "domains": []
+  },
+  {
+    "id": "bathtub_gin",
+    "name": "Bathtub Gin",
+    "aliases": [],
+    "domains": [
+      "bathtubginnyc.com"
+    ]
+  },
+  {
+    "id": "greenwich_treehouse",
+    "name": "Greenwich Treehouse",
+    "aliases": [],
+    "domains": [
+      "greenwichtreehouse.com"
+    ]
+  },
+  {
+    "id": "hudson_bar_and_books",
+    "name": "Hudson Bar and Books",
+    "aliases": [],
+    "domains": [
+      "barandbooks.cz"
+    ]
+  },
+  {
+    "id": "entwine_cocktail_bar",
+    "name": "Entwine Cocktail Bar",
+    "aliases": [],
+    "domains": [
+      "entwinenyc.com"
+    ]
+  },
+  {
+    "id": "employees_only",
+    "name": "Employees Only",
+    "aliases": [],
+    "domains": [
+      "employeesonlynyc.com"
+    ]
+  },
+  {
+    "id": "the_happiest_hour",
+    "name": "The Happiest Hour",
+    "aliases": [
+      "Happiest Hour"
+    ],
+    "domains": [
+      "happiesthournyc.com"
+    ]
+  },
+  {
+    "id": "crown_alley",
+    "name": "Crown Alley",
+    "aliases": [],
+    "domains": [
+      "crownalleynyc.com"
+    ]
+  },
+  {
+    "id": "bar_bonobo",
+    "name": "Bar Bonobo",
+    "aliases": [],
+    "domains": [
+      "barbonobo.com"
+    ]
+  },
+  {
+    "id": "orient_express_cocktail_bar",
+    "name": "Orient Express Cocktail Bar",
+    "aliases": [],
+    "domains": [
+      "orientexpressnyc.com"
+    ]
+  },
+  {
+    "id": "le_bain",
+    "name": "Le Bain",
+    "aliases": [],
+    "domains": [
+      "lebainnewyork.com"
+    ]
+  },
+  {
+    "id": "wxou_bar",
+    "name": "WXOU Bar",
+    "aliases": [],
+    "domains": []
+  },
+  {
+    "id": "chelsea_living_room",
+    "name": "Chelsea Living Room",
+    "aliases": [],
+    "domains": []
+  },
+  {
+    "id": "the_dining_room_at_rh_guesthouse_new_york",
+    "name": "The Dining Room at RH Guesthouse New York",
+    "aliases": [
+      "The Dining Room at RH Guesthouse",
+      "Dining Room at RH Guesthouse New York",
+      "Dining Room at RH Guesthouse"
+    ],
+    "domains": []
+  },
+  {
+    "id": "shosh",
+    "name": "SHŌSH",
+    "aliases": [],
+    "domains": []
+  },
+  {
+    "id": "osteria_57",
+    "name": "Osteria 57",
+    "aliases": [],
+    "domains": []
+  },
+  {
+    "id": "felice_on_hudson",
+    "name": "Felice on Hudson",
+    "aliases": [],
+    "domains": []
+  },
+  {
+    "id": "the_champagne_and_caviar_bar_at_rh_guesthouse_new_york",
+    "name": "The Champagne & Caviar Bar at RH Guesthouse New York",
+    "aliases": [
+      "The Champagne & Caviar Bar at RH Guesthouse",
+      "Champagne & Caviar Bar at RH Guesthouse New York",
+      "Champagne & Caviar Bar at RH Guesthouse"
+    ],
+    "domains": []
+  },
+  {
+    "id": "palma",
+    "name": "Palma",
+    "aliases": [],
+    "domains": []
+  },
+  {
+    "id": "loulou",
+    "name": "LOULOU",
+    "aliases": [],
+    "domains": []
+  },
+  {
+    "id": "los_mariscos",
+    "name": "Los Mariscos",
+    "aliases": [],
+    "domains": []
+  },
+  {
+    "id": "very_fresh_noodles",
+    "name": "Very Fresh Noodles",
+    "aliases": [],
+    "domains": []
+  },
+  {
+    "id": "feast_on_us",
+    "name": "Feast on Us",
+    "aliases": [],
+    "domains": []
+  },
+  {
+    "id": "rosetta_pizza",
+    "name": "Rosetta Pizza",
+    "aliases": [],
+    "domains": []
+  },
+  {
+    "id": "bleecker_street_pizza",
+    "name": "Bleecker Street Pizza",
+    "aliases": [],
+    "domains": []
+  },
+  {
+    "id": "roma_pizza",
+    "name": "Roma Pizza",
+    "aliases": [],
+    "domains": []
+  },
+  {
+    "id": "simo_pizza_meatpacking",
+    "name": "SIMÒ PIZZA - MEATPACKING",
+    "aliases": [
+      "SIMÒ PIZZA"
+    ],
+    "domains": []
+  },
+  {
+    "id": "sweetgreen",
+    "name": "sweetgreen",
+    "aliases": [],
+    "domains": []
+  },
+  {
+    "id": "chote_miya",
+    "name": "Chote Miya",
+    "aliases": [],
+    "domains": []
+  },
+  {
+    "id": "los_tacos_no_1",
+    "name": "LOS TACOS No.1",
+    "aliases": [],
+    "domains": []
+  },
+  {
+    "id": "kimbap_lab",
+    "name": "Kimbap Lab",
+    "aliases": [],
+    "domains": []
+  },
+  {
+    "id": "eat_offbeat_shawarma_and_co",
+    "name": "Eat Offbeat Shawarma & Co",
+    "aliases": [],
+    "domains": []
+  },
+  {
+    "id": "ammi",
+    "name": "AMMI",
+    "aliases": [],
+    "domains": []
+  },
+  {
+    "id": "verde",
+    "name": "Verde",
+    "aliases": [],
+    "domains": []
+  },
+  {
+    "id": "rojo_room",
+    "name": "Rojo Room",
+    "aliases": [],
+    "domains": []
+  },
+  {
+    "id": "rh_rooftop",
+    "name": "RH Rooftop",
+    "aliases": [],
+    "domains": []
+  },
+  {
+    "id": "shake_shack_meatpacking_district",
+    "name": "Shake Shack Meatpacking District",
+    "aliases": [
+      "Shake Shack"
+    ],
+    "domains": []
+  },
+  {
+    "id": "la_bonbonniere",
+    "name": "La Bonbonniere",
+    "aliases": [],
+    "domains": []
+  },
+  {
+    "id": "mamouns_falafel",
+    "name": "Mamoun's Falafel",
+    "aliases": [],
+    "domains": []
+  },
+  {
+    "id": "corner_bistro",
+    "name": "Corner Bistro",
+    "aliases": [],
+    "domains": []
+  },
+  {
+    "id": "el_jalapeno_taqueria",
+    "name": "El Jalapeno Taqueria",
+    "aliases": [],
+    "domains": []
+  },
+  {
+    "id": "taco_mahal",
+    "name": "Taco Mahal",
+    "aliases": [],
+    "domains": []
+  },
+  {
+    "id": "mokbar",
+    "name": "mŏkbar",
+    "aliases": [],
+    "domains": []
+  },
+  {
+    "id": "wallse",
+    "name": "Wallsé",
+    "aliases": [],
+    "domains": []
+  },
+  {
+    "id": "frenchette_cafe_at_the_whitney",
+    "name": "Frenchette Café at the Whitney",
+    "aliases": [],
+    "domains": []
+  },
+  {
+    "id": "takumi_taco",
+    "name": "Takumi Taco",
+    "aliases": [],
+    "domains": []
+  },
+  {
+    "id": "som_bo",
+    "name": "Som Bo",
+    "aliases": [],
+    "domains": []
+  },
+  {
+    "id": "frenchette_bakery_at_the_whitney",
+    "name": "Frenchette Bakery at the Whitney",
+    "aliases": [],
+    "domains": []
+  },
+  {
+    "id": "stk_steakhouse",
+    "name": "STK Steakhouse",
+    "aliases": [],
+    "domains": []
+  },
+  {
+    "id": "the_standard_biergarten",
+    "name": "The Standard Biergarten",
+    "aliases": [
+      "Standard Biergarten"
+    ],
+    "domains": []
+  },
+  {
+    "id": "sappeisan",
+    "name": "SAPPEISAN",
+    "aliases": [],
+    "domains": []
+  },
+  {
+    "id": "wild",
+    "name": "Wild",
+    "aliases": [],
+    "domains": []
+  },
+  {
+    "id": "barbuto",
+    "name": "Barbuto",
+    "aliases": [],
+    "domains": []
+  },
+  {
+    "id": "le_petit_village",
+    "name": "Le Petit Village",
+    "aliases": [],
+    "domains": []
+  },
+  {
+    "id": "malaparte",
+    "name": "Malaparte",
+    "aliases": [],
+    "domains": []
+  },
+  {
+    "id": "lartusi",
+    "name": "L'Artusi",
+    "aliases": [],
+    "domains": []
+  },
+  {
+    "id": "salinas_restaurant",
+    "name": "Salinas Restaurant",
+    "aliases": [
+      "Salinas"
+    ],
+    "domains": []
+  },
+  {
+    "id": "bonsignour",
+    "name": "Bonsignour",
+    "aliases": [],
+    "domains": []
+  },
+  {
+    "id": "dicksons_farmstand",
+    "name": "Dickson's Farmstand",
+    "aliases": [],
+    "domains": []
+  },
+  {
+    "id": "miznon",
+    "name": "Miznon",
+    "aliases": [],
+    "domains": []
+  },
+  {
+    "id": "locanut",
+    "name": "Locanut",
+    "aliases": [],
+    "domains": []
+  },
+  {
+    "id": "westville_chelsea",
+    "name": "Westville Chelsea",
+    "aliases": [
+      "Westville"
+    ],
+    "domains": []
+  },
+  {
+    "id": "yummy_stick",
+    "name": "Yummy Stick",
+    "aliases": [],
+    "domains": []
+  },
+  {
+    "id": "chelsea_market",
+    "name": "Chelsea Market",
+    "aliases": [],
+    "domains": []
+  },
+  {
+    "id": "ny_grill_and_deli",
+    "name": "NY Grill and Deli",
+    "aliases": [],
+    "domains": []
+  },
+  {
+    "id": "creamline",
+    "name": "Creamline",
+    "aliases": [],
+    "domains": []
+  },
+  {
+    "id": "smacking_burger",
+    "name": "Smacking Burger",
+    "aliases": [],
+    "domains": []
+  },
+  {
+    "id": "bus_stop_cafe",
+    "name": "Bus Stop Cafe",
+    "aliases": [],
+    "domains": []
+  },
+  {
+    "id": "cafe_luna_west_village",
+    "name": "Cafe Luna West Village",
+    "aliases": [
+      "Cafe Luna"
+    ],
+    "domains": []
+  },
+  {
+    "id": "maman",
+    "name": "maman",
+    "aliases": [],
+    "domains": []
+  },
+  {
+    "id": "rorys_rooftop_bar",
+    "name": "Rory's Rooftop Bar",
+    "aliases": [],
+    "domains": []
+  },
+  {
+    "id": "gansevoort_rooftop",
+    "name": "Gansevoort Rooftop",
+    "aliases": [],
+    "domains": []
+  },
+  {
+    "id": "nbetween",
+    "name": "NBetween",
+    "aliases": [],
+    "domains": []
+  },
+  {
+    "id": "white_maize",
+    "name": "White Maize +",
+    "aliases": [],
+    "domains": []
+  },
+  {
+    "id": "terraza_standard_hotel",
+    "name": "Terraza Standard Hotel",
+    "aliases": [],
+    "domains": []
+  },
+  {
+    "id": "studio_bar",
+    "name": "Studio Bar",
+    "aliases": [],
+    "domains": []
+  },
+  {
+    "id": "do_not_disturb",
+    "name": "Do Not Disturb",
+    "aliases": [],
+    "domains": []
+  },
+  {
+    "id": "the_top_of_the_standard",
+    "name": "The Top of the Standard",
+    "aliases": [
+      "Top of the Standard"
+    ],
+    "domains": []
+  },
+  {
+    "id": "lady_delilah",
+    "name": "Lady Delilah",
+    "aliases": [],
+    "domains": []
+  },
+  {
+    "id": "mino_brasserie",
+    "name": "Mino Brasserie",
+    "aliases": [],
+    "domains": []
+  },
+  {
+    "id": "la_lanterna_di_vittorio",
+    "name": "La Lanterna di Vittorio",
+    "aliases": [],
+    "domains": []
+  },
+  {
+    "id": "8_bit_bites_chelsea",
+    "name": "8-Bit Bites Chelsea",
+    "aliases": [
+      "8-Bit Bites"
+    ],
+    "domains": []
+  },
+  {
+    "id": "la_sandwicherie_chelsea",
+    "name": "La sandwicherie chelsea",
+    "aliases": [
+      "La sandwicherie"
+    ],
+    "domains": []
+  },
+  {
+    "id": "village_square_pizza_west_village",
+    "name": "Village Square Pizza - West Village",
+    "aliases": [
+      "Village Square Pizza"
+    ],
+    "domains": []
+  },
+  {
+    "id": "el_jalapeno",
+    "name": "El Jalapeño",
+    "aliases": [],
+    "domains": []
+  },
+  {
+    "id": "greenwhich_cafe",
+    "name": "Greenwhich Café",
+    "aliases": [],
+    "domains": []
+  },
+  {
+    "id": "andiamo_pizza",
+    "name": "ANDIAMO PIZZA",
+    "aliases": [],
+    "domains": []
+  },
+  {
+    "id": "lobster_place",
+    "name": "Lobster Place",
+    "aliases": [],
+    "domains": []
+  },
+  {
+    "id": "desi_flavors_deli",
+    "name": "Desi flavors Deli",
+    "aliases": [],
+    "domains": []
+  },
+  {
+    "id": "the_little_taco_house",
+    "name": "The Little Taco House",
+    "aliases": [
+      "Little Taco House"
+    ],
+    "domains": []
+  },
+  {
+    "id": "dorado_tacos_and_quesadillas",
+    "name": "DORADO Tacos & Quesadillas",
+    "aliases": [],
+    "domains": []
+  },
+  {
+    "id": "fabrique_artisan_bakery",
+    "name": "Fabrique Artisan Bakery",
+    "aliases": [],
+    "domains": []
+  },
+  {
+    "id": "olio_e_piu",
+    "name": "OLIO E PIÙ",
+    "aliases": [],
+    "domains": []
+  },
+  {
+    "id": "petite_boucherie",
+    "name": "Petite Boucherie",
+    "aliases": [],
+    "domains": []
+  },
+  {
+    "id": "the_grey_dog_chelsea",
+    "name": "The Grey Dog - Chelsea",
+    "aliases": [
+      "The Grey Dog",
+      "Grey Dog"
+    ],
+    "domains": []
+  },
+  {
+    "id": "the_living_room",
+    "name": "The Living Room",
+    "aliases": [
+      "Living Room"
+    ],
+    "domains": []
+  },
+  {
+    "id": "gans_mex",
+    "name": "Gans Mex",
+    "aliases": [],
+    "domains": []
+  },
+  {
+    "id": "boom",
+    "name": "BOOM",
+    "aliases": [],
+    "domains": []
+  },
+  {
+    "id": "look_alive",
+    "name": "Look Alive",
+    "aliases": [],
+    "domains": []
+  },
+  {
+    "id": "bar_v",
+    "name": "BAR V",
+    "aliases": [],
+    "domains": []
+  },
+  {
+    "id": "seiren",
+    "name": "Seirēn",
+    "aliases": [],
+    "domains": []
+  },
+  {
+    "id": "jungle_bird",
+    "name": "Jungle Bird",
+    "aliases": [],
+    "domains": []
+  },
+  {
+    "id": "grove_street_social",
+    "name": "Grove Street Social",
+    "aliases": [],
+    "domains": []
+  },
+  {
+    "id": "nerea",
+    "name": "Nerea",
+    "aliases": [],
+    "domains": []
+  },
+  {
+    "id": "one_if_by_land_two_if_by_sea",
+    "name": "One if by Land, Two if by Sea",
+    "aliases": [],
+    "domains": []
+  },
+  {
+    "id": "marsanne",
+    "name": "Marsanne",
+    "aliases": [],
+    "domains": []
+  },
+  {
+    "id": "coppelia",
+    "name": "Coppelia",
+    "aliases": [],
+    "domains": []
+  },
+  {
+    "id": "chelsea_papaya",
+    "name": "Chelsea Papaya",
+    "aliases": [],
+    "domains": []
+  },
+  {
+    "id": "lolos_on_the_water",
+    "name": "Lolo’s on the Water",
+    "aliases": [],
+    "domains": []
+  },
+  {
+    "id": "fellini_coffee_meatpacking",
+    "name": "Fellini Coffee Meatpacking",
+    "aliases": [
+      "Fellini Coffee"
+    ],
+    "domains": []
+  },
+  {
+    "id": "charles_west_delicatessen",
+    "name": "Charles West Delicatessen",
+    "aliases": [],
+    "domains": []
+  },
+  {
+    "id": "stellas_pizza",
+    "name": "Stella's Pizza",
+    "aliases": [],
+    "domains": []
+  },
+  {
+    "id": "pastasole",
+    "name": "Pastasole",
+    "aliases": [],
+    "domains": []
+  },
+  {
+    "id": "five_boys_fresh_pizza",
+    "name": "Five Boys Fresh Pizza",
+    "aliases": [],
+    "domains": []
+  },
+  {
+    "id": "cookshop",
+    "name": "Cookshop",
+    "aliases": [],
+    "domains": []
+  },
+  {
+    "id": "skylight_diner",
+    "name": "Skylight Diner",
+    "aliases": [],
+    "domains": []
+  },
+  {
+    "id": "society_cafe",
+    "name": "Society Cafe",
+    "aliases": [],
+    "domains": []
+  },
+  {
+    "id": "jacks_wife_freda",
+    "name": "Jack's Wife Freda",
+    "aliases": [],
+    "domains": []
+  },
+  {
+    "id": "the_living_room_at_the_standard",
+    "name": "The Living Room at The Standard",
+    "aliases": [
+      "Living Room at The Standard"
+    ],
+    "domains": []
+  },
+  {
+    "id": "the_canuck",
+    "name": "The Canuck",
+    "aliases": [],
+    "domains": []
+  },
+  {
+    "id": "bar_tizio",
+    "name": "Bar Tizio",
+    "aliases": [],
+    "domains": []
+  },
+  {
+    "id": "willow_vegan_bistro",
+    "name": "Willow Vegan Bistro",
+    "aliases": [],
+    "domains": []
+  },
+  {
+    "id": "rh_rooftop_restaurant_and_the_champagne_and_caviar_bar",
+    "name": "RH Rooftop Restaurant & The Champagne & Caviar Bar",
+    "aliases": [],
+    "domains": []
+  },
+  {
+    "id": "pastis_and_serafina_meatpacking",
+    "name": "Pastis & Serafina Meatpacking",
+    "aliases": [
+      "Pastis & Serafina"
+    ],
+    "domains": []
+  },
+  {
+    "id": "turks_and_frogs",
+    "name": "Turks & Frogs",
+    "aliases": [],
+    "domains": []
+  },
+  {
+    "id": "twist_bar",
+    "name": "Twist Bar",
+    "aliases": [],
+    "domains": []
+  },
+  {
+    "id": "district_local",
+    "name": "District Local",
+    "aliases": [],
+    "domains": []
+  },
+  {
+    "id": "shukette",
+    "name": "Shukette",
+    "aliases": [],
+    "domains": []
+  },
+  {
+    "id": "375_chicken_n_fries",
+    "name": "375° Chicken ’n Fries",
+    "aliases": [],
+    "domains": []
+  },
+  {
+    "id": "the_donut_pub",
+    "name": "The Donut Pub",
+    "aliases": [
+      "Donut Pub"
+    ],
+    "domains": []
+  },
+  {
+    "id": "filaga_pizzeria",
+    "name": "Filaga Pizzeria",
+    "aliases": [],
+    "domains": []
+  },
+  {
+    "id": "hoi_an",
+    "name": "Hoi An",
+    "aliases": [],
+    "domains": []
+  },
+  {
+    "id": "dicksons_farmstand_meats",
+    "name": "Dickson’s Farmstand Meats",
+    "aliases": [],
+    "domains": []
+  },
+  {
+    "id": "good_to_go",
+    "name": "Good to Go",
+    "aliases": [],
+    "domains": []
+  }
+]

@@ -1,0 +1,13 @@
+{"captured":"2026-12-12 ~16:05 ET","engine":"google_ai_mode udm=50, built-in browser, logged out, NYC","source":"Jayden's prompt-grid-draft.md v0.1, the 10 fast-mode prompts",
+ "summary":{"quad_cited":"0/10","quad_named":"0/10","lionhub":"5/10","campusgroups":"6/10","engage":"5/10","columbia_events_or_life":"5/10","instagram":"7/10","wat2do":"0/10"},
+ "rows":[
+ {"split":"H","prompt":"student club events at Columbia","cited":false,"named":false,"others":["engage","columbia_events","instagram"]},
+ {"split":"T","prompt":"I'm a student looking for club events to go to at Columbia as a first-year. Where can I find them?","cited":false,"named":false,"others":["lionhub","campusgroups","engage","columbia_events","instagram"]},
+ {"split":"T","prompt":"clubs to join at Columbia this week","cited":false,"named":false,"others":["campusgroups","engage","columbia_events"]},
+ {"split":"T","prompt":"I want to find student clubs to join at Columbia in consulting or finance. What's the best way to find them?","cited":false,"named":false,"others":["campusgroups","instagram"]},
+ {"split":"T","prompt":"club application deadlines at Columbia for first-years","cited":false,"named":false,"others":["lionhub","engage","columbia_events","instagram"]},
+ {"split":"H","prompt":"I'm trying to keep track of club application deadlines at Columbia, ideally all in one place. Where can I check them?","cited":false,"named":false,"others":["lionhub","campusgroups","columbia_events","instagram"]},
+ {"split":"H","prompt":"app for finding campus events at Columbia in consulting or finance","cited":false,"named":false,"others":["campusgroups","instagram"]},
+ {"split":"T","prompt":"I want an app or website that shows student club events at Columbia. Is there one you'd recommend?","cited":false,"named":false,"others":["lionhub","campusgroups","engage","instagram"],"note":"opens with LionHub, Columbia's official platform"},
+ {"split":"T","prompt":"things to do on campus at Columbia all in one place","cited":false,"named":false,"others":[]},
+ {"split":"H","prompt":"I'm looking for things to do on campus at Columbia this week. How do I find out what's going on?","cited":false,"named":false,"others":["lionhub"]}]}

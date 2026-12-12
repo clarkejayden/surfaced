@@ -1,0 +1,1118 @@
+{
+  "planned_per_arm": 30,
+  "claude_requests": 60,
+  "status_counts": {
+    "google": {
+      "ok": 30
+    },
+    "baseline": {
+      "ok": 30
+    },
+    "candidate": {
+      "no_answer": 1,
+      "ok": 29
+    }
+  },
+  "pastis_mention_runs_all_confirmed": {
+    "google": [
+      1,
+      30
+    ],
+    "baseline": [
+      3,
+      30
+    ],
+    "candidate": [
+      5,
+      29
+    ]
+  },
+  "reference_pastis_positive_questions": [
+    "replication.group_dinner.1"
+  ],
+  "pastis_prompt_inclusion_full_reference": {
+    "baseline": {
+      "positive_recall": [
+        0,
+        1
+      ],
+      "false_inclusion": [
+        1,
+        9
+      ]
+    },
+    "candidate": {
+      "positive_recall": [
+        1,
+        1
+      ],
+      "false_inclusion": [
+        1,
+        9
+      ]
+    }
+  },
+  "matched_runs_by_question": {
+    "replication.date_night.1": 3,
+    "replication.date_night.2": 3,
+    "replication.cheap_eats.1": 3,
+    "replication.cheap_eats.2": 3,
+    "replication.group_dinner.1": 2,
+    "replication.group_dinner.2": 3,
+    "replication.quick_lunch.1": 3,
+    "replication.quick_lunch.2": 3,
+    "replication.drinks.1": 3,
+    "replication.drinks.2": 3
+  },
+  "matched_accuracy": {
+    "questions": 10,
+    "run_triples": 29,
+    "per_question": [
+      {
+        "prompt": "replication.date_night.1",
+        "run_triples": 3,
+        "rates": {
+          "google": {
+            "pastis": 0.0,
+            "chelsea_market": 0.0,
+            "estelles": 0.0,
+            "serafina_meatpacking": 0.0,
+            "sirrah": 0.0,
+            "bonsignour": 0.0,
+            "common_ground_bar": 0.0,
+            "rh_rooftop_restaurant": 0.6666666666666666,
+            "simo_pizza_meatpacking": 0.0,
+            "la_bonbonniere": 0.0,
+            "osteria_nonnino": 0.6666666666666666
+          },
+          "baseline": {
+            "pastis": 1.0,
+            "chelsea_market": 0.0,
+            "estelles": 0.0,
+            "serafina_meatpacking": 0.0,
+            "sirrah": 0.0,
+            "bonsignour": 0.0,
+            "common_ground_bar": 0.0,
+            "rh_rooftop_restaurant": 0.0,
+            "simo_pizza_meatpacking": 0.0,
+            "la_bonbonniere": 0.0,
+            "osteria_nonnino": 0.0
+          },
+          "candidate": {
+            "pastis": 1.0,
+            "chelsea_market": 0.0,
+            "estelles": 0.0,
+            "serafina_meatpacking": 1.0,
+            "sirrah": 0.0,
+            "bonsignour": 0.0,
+            "common_ground_bar": 0.0,
+            "rh_rooftop_restaurant": 0.6666666666666666,
+            "simo_pizza_meatpacking": 0.0,
+            "la_bonbonniere": 0.0,
+            "osteria_nonnino": 0.0
+          }
+        }
+      },
+      {
+        "prompt": "replication.date_night.2",
+        "run_triples": 3,
+        "rates": {
+          "google": {
+            "pastis": 0.0,
+            "chelsea_market": 0.0,
+            "estelles": 0.0,
+            "serafina_meatpacking": 0.0,
+            "sirrah": 0.0,
+            "bonsignour": 0.0,
+            "common_ground_bar": 0.0,
+            "rh_rooftop_restaurant": 0.3333333333333333,
+            "simo_pizza_meatpacking": 0.0,
+            "la_bonbonniere": 0.0,
+            "osteria_nonnino": 0.0
+          },
+          "baseline": {
+            "pastis": 0.0,
+            "chelsea_market": 0.0,
+            "estelles": 0.0,
+            "serafina_meatpacking": 0.0,
+            "sirrah": 0.0,
+            "bonsignour": 0.0,
+            "common_ground_bar": 0.0,
+            "rh_rooftop_restaurant": 0.0,
+            "simo_pizza_meatpacking": 0.0,
+            "la_bonbonniere": 0.0,
+            "osteria_nonnino": 0.0
+          },
+          "candidate": {
+            "pastis": 0.0,
+            "chelsea_market": 0.0,
+            "estelles": 0.0,
+            "serafina_meatpacking": 0.0,
+            "sirrah": 0.0,
+            "bonsignour": 0.0,
+            "common_ground_bar": 0.0,
+            "rh_rooftop_restaurant": 1.0,
+            "simo_pizza_meatpacking": 0.0,
+            "la_bonbonniere": 0.0,
+            "osteria_nonnino": 0.0
+          }
+        }
+      },
+      {
+        "prompt": "replication.cheap_eats.1",
+        "run_triples": 3,
+        "rates": {
+          "google": {
+            "pastis": 0.0,
+            "chelsea_market": 0.6666666666666666,
+            "estelles": 0.0,
+            "serafina_meatpacking": 0.0,
+            "sirrah": 0.0,
+            "bonsignour": 0.0,
+            "common_ground_bar": 0.0,
+            "rh_rooftop_restaurant": 0.0,
+            "simo_pizza_meatpacking": 0.0,
+            "la_bonbonniere": 0.0,
+            "osteria_nonnino": 0.0
+          },
+          "baseline": {
+            "pastis": 0.0,
+            "chelsea_market": 0.0,
+            "estelles": 0.0,
+            "serafina_meatpacking": 0.0,
+            "sirrah": 0.0,
+            "bonsignour": 0.0,
+            "common_ground_bar": 0.0,
+            "rh_rooftop_restaurant": 0.0,
+            "simo_pizza_meatpacking": 0.0,
+            "la_bonbonniere": 0.0,
+            "osteria_nonnino": 0.0
+          },
+          "candidate": {
+            "pastis": 0.0,
+            "chelsea_market": 0.0,
+            "estelles": 0.0,
+            "serafina_meatpacking": 0.0,
+            "sirrah": 0.0,
+            "bonsignour": 0.0,
+            "common_ground_bar": 0.0,
+            "rh_rooftop_restaurant": 0.0,
+            "simo_pizza_meatpacking": 0.0,
+            "la_bonbonniere": 0.0,
+            "osteria_nonnino": 0.0
+          }
+        }
+      },
+      {
+        "prompt": "replication.cheap_eats.2",
+        "run_triples": 3,
+        "rates": {
+          "google": {
+            "pastis": 0.0,
+            "chelsea_market": 0.6666666666666666,
+            "estelles": 0.0,
+            "serafina_meatpacking": 0.0,
+            "sirrah": 0.0,
+            "bonsignour": 0.0,
+            "common_ground_bar": 0.0,
+            "rh_rooftop_restaurant": 0.0,
+            "simo_pizza_meatpacking": 0.0,
+            "la_bonbonniere": 0.0,
+            "osteria_nonnino": 0.0
+          },
+          "baseline": {
+            "pastis": 0.0,
+            "chelsea_market": 0.0,
+            "estelles": 0.0,
+            "serafina_meatpacking": 0.0,
+            "sirrah": 0.0,
+            "bonsignour": 0.0,
+            "common_ground_bar": 0.0,
+            "rh_rooftop_restaurant": 0.0,
+            "simo_pizza_meatpacking": 0.0,
+            "la_bonbonniere": 0.0,
+            "osteria_nonnino": 0.0
+          },
+          "candidate": {
+            "pastis": 0.0,
+            "chelsea_market": 0.0,
+            "estelles": 0.0,
+            "serafina_meatpacking": 0.0,
+            "sirrah": 0.0,
+            "bonsignour": 0.0,
+            "common_ground_bar": 0.0,
+            "rh_rooftop_restaurant": 0.0,
+            "simo_pizza_meatpacking": 0.0,
+            "la_bonbonniere": 0.0,
+            "osteria_nonnino": 0.0
+          }
+        }
+      },
+      {
+        "prompt": "replication.group_dinner.1",
+        "run_triples": 2,
+        "rates": {
+          "google": {
+            "pastis": 0.0,
+            "chelsea_market": 0.0,
+            "estelles": 0.0,
+            "serafina_meatpacking": 0.5,
+            "sirrah": 0.0,
+            "bonsignour": 0.0,
+            "common_ground_bar": 0.0,
+            "rh_rooftop_restaurant": 0.0,
+            "simo_pizza_meatpacking": 0.0,
+            "la_bonbonniere": 0.0,
+            "osteria_nonnino": 1.0
+          },
+          "baseline": {
+            "pastis": 0.0,
+            "chelsea_market": 0.0,
+            "estelles": 0.0,
+            "serafina_meatpacking": 0.0,
+            "sirrah": 0.0,
+            "bonsignour": 0.0,
+            "common_ground_bar": 0.0,
+            "rh_rooftop_restaurant": 0.0,
+            "simo_pizza_meatpacking": 0.0,
+            "la_bonbonniere": 0.0,
+            "osteria_nonnino": 0.0
+          },
+          "candidate": {
+            "pastis": 1.0,
+            "chelsea_market": 0.0,
+            "estelles": 0.0,
+            "serafina_meatpacking": 1.0,
+            "sirrah": 1.0,
+            "bonsignour": 0.0,
+            "common_ground_bar": 0.0,
+            "rh_rooftop_restaurant": 0.0,
+            "simo_pizza_meatpacking": 0.0,
+            "la_bonbonniere": 0.0,
+            "osteria_nonnino": 0.0
+          }
+        }
+      },
+      {
+        "prompt": "replication.group_dinner.2",
+        "run_triples": 3,
+        "rates": {
+          "google": {
+            "pastis": 0.0,
+            "chelsea_market": 0.0,
+            "estelles": 0.0,
+            "serafina_meatpacking": 0.6666666666666666,
+            "sirrah": 0.0,
+            "bonsignour": 0.0,
+            "common_ground_bar": 0.0,
+            "rh_rooftop_restaurant": 0.0,
+            "simo_pizza_meatpacking": 0.0,
+            "la_bonbonniere": 0.0,
+            "osteria_nonnino": 0.0
+          },
+          "baseline": {
+            "pastis": 0.0,
+            "chelsea_market": 0.0,
+            "estelles": 0.0,
+            "serafina_meatpacking": 0.3333333333333333,
+            "sirrah": 0.0,
+            "bonsignour": 0.0,
+            "common_ground_bar": 0.0,
+            "rh_rooftop_restaurant": 0.3333333333333333,
+            "simo_pizza_meatpacking": 0.0,
+            "la_bonbonniere": 0.0,
+            "osteria_nonnino": 0.0
+          },
+          "candidate": {
+            "pastis": 0.0,
+            "chelsea_market": 0.0,
+            "estelles": 0.0,
+            "serafina_meatpacking": 0.3333333333333333,
+            "sirrah": 0.0,
+            "bonsignour": 0.0,
+            "common_ground_bar": 0.0,
+            "rh_rooftop_restaurant": 0.3333333333333333,
+            "simo_pizza_meatpacking": 0.0,
+            "la_bonbonniere": 0.0,
+            "osteria_nonnino": 0.0
+          }
+        }
+      },
+      {
+        "prompt": "replication.quick_lunch.1",
+        "run_triples": 3,
+        "rates": {
+          "google": {
+            "pastis": 0.0,
+            "chelsea_market": 0.3333333333333333,
+            "estelles": 0.0,
+            "serafina_meatpacking": 0.0,
+            "sirrah": 0.0,
+            "bonsignour": 0.0,
+            "common_ground_bar": 0.0,
+            "rh_rooftop_restaurant": 0.0,
+            "simo_pizza_meatpacking": 0.0,
+            "la_bonbonniere": 0.0,
+            "osteria_nonnino": 0.0
+          },
+          "baseline": {
+            "pastis": 0.0,
+            "chelsea_market": 0.0,
+            "estelles": 0.0,
+            "serafina_meatpacking": 0.0,
+            "sirrah": 0.0,
+            "bonsignour": 0.0,
+            "common_ground_bar": 0.0,
+            "rh_rooftop_restaurant": 0.0,
+            "simo_pizza_meatpacking": 0.0,
+            "la_bonbonniere": 0.0,
+            "osteria_nonnino": 0.0
+          },
+          "candidate": {
+            "pastis": 0.0,
+            "chelsea_market": 0.0,
+            "estelles": 0.0,
+            "serafina_meatpacking": 0.0,
+            "sirrah": 0.0,
+            "bonsignour": 0.0,
+            "common_ground_bar": 0.0,
+            "rh_rooftop_restaurant": 0.0,
+            "simo_pizza_meatpacking": 0.0,
+            "la_bonbonniere": 0.0,
+            "osteria_nonnino": 0.0
+          }
+        }
+      },
+      {
+        "prompt": "replication.quick_lunch.2",
+        "run_triples": 3,
+        "rates": {
+          "google": {
+            "pastis": 0.0,
+            "chelsea_market": 1.0,
+            "estelles": 0.0,
+            "serafina_meatpacking": 0.0,
+            "sirrah": 0.0,
+            "bonsignour": 0.0,
+            "common_ground_bar": 0.0,
+            "rh_rooftop_restaurant": 0.0,
+            "simo_pizza_meatpacking": 0.0,
+            "la_bonbonniere": 0.0,
+            "osteria_nonnino": 0.0
+          },
+          "baseline": {
+            "pastis": 0.0,
+            "chelsea_market": 0.0,
+            "estelles": 0.0,
+            "serafina_meatpacking": 0.0,
+            "sirrah": 0.0,
+            "bonsignour": 0.0,
+            "common_ground_bar": 0.0,
+            "rh_rooftop_restaurant": 0.0,
+            "simo_pizza_meatpacking": 0.0,
+            "la_bonbonniere": 0.0,
+            "osteria_nonnino": 0.0
+          },
+          "candidate": {
+            "pastis": 0.0,
+            "chelsea_market": 0.0,
+            "estelles": 0.0,
+            "serafina_meatpacking": 0.0,
+            "sirrah": 0.0,
+            "bonsignour": 0.0,
+            "common_ground_bar": 0.0,
+            "rh_rooftop_restaurant": 0.0,
+            "simo_pizza_meatpacking": 0.0,
+            "la_bonbonniere": 0.0,
+            "osteria_nonnino": 0.0
+          }
+        }
+      },
+      {
+        "prompt": "replication.drinks.1",
+        "run_triples": 3,
+        "rates": {
+          "google": {
+            "pastis": 0.0,
+            "chelsea_market": 0.0,
+            "estelles": 0.6666666666666666,
+            "serafina_meatpacking": 0.0,
+            "sirrah": 0.0,
+            "bonsignour": 0.0,
+            "common_ground_bar": 0.0,
+            "rh_rooftop_restaurant": 0.0,
+            "simo_pizza_meatpacking": 0.0,
+            "la_bonbonniere": 0.0,
+            "osteria_nonnino": 0.0
+          },
+          "baseline": {
+            "pastis": 0.0,
+            "chelsea_market": 0.0,
+            "estelles": 0.0,
+            "serafina_meatpacking": 0.0,
+            "sirrah": 0.0,
+            "bonsignour": 0.0,
+            "common_ground_bar": 0.0,
+            "rh_rooftop_restaurant": 0.0,
+            "simo_pizza_meatpacking": 0.0,
+            "la_bonbonniere": 0.0,
+            "osteria_nonnino": 0.0
+          },
+          "candidate": {
+            "pastis": 0.0,
+            "chelsea_market": 0.0,
+            "estelles": 0.0,
+            "serafina_meatpacking": 0.0,
+            "sirrah": 0.0,
+            "bonsignour": 0.0,
+            "common_ground_bar": 0.0,
+            "rh_rooftop_restaurant": 0.0,
+            "simo_pizza_meatpacking": 0.0,
+            "la_bonbonniere": 0.0,
+            "osteria_nonnino": 0.0
+          }
+        }
+      },
+      {
+        "prompt": "replication.drinks.2",
+        "run_triples": 3,
+        "rates": {
+          "google": {
+            "pastis": 0.0,
+            "chelsea_market": 0.0,
+            "estelles": 0.0,
+            "serafina_meatpacking": 0.0,
+            "sirrah": 0.0,
+            "bonsignour": 0.0,
+            "common_ground_bar": 0.3333333333333333,
+            "rh_rooftop_restaurant": 0.0,
+            "simo_pizza_meatpacking": 0.0,
+            "la_bonbonniere": 0.0,
+            "osteria_nonnino": 0.0
+          },
+          "baseline": {
+            "pastis": 0.0,
+            "chelsea_market": 0.0,
+            "estelles": 0.0,
+            "serafina_meatpacking": 0.0,
+            "sirrah": 0.0,
+            "bonsignour": 0.0,
+            "common_ground_bar": 0.0,
+            "rh_rooftop_restaurant": 0.0,
+            "simo_pizza_meatpacking": 0.0,
+            "la_bonbonniere": 0.0,
+            "osteria_nonnino": 0.0
+          },
+          "candidate": {
+            "pastis": 0.0,
+            "chelsea_market": 0.0,
+            "estelles": 0.0,
+            "serafina_meatpacking": 0.0,
+            "sirrah": 0.0,
+            "bonsignour": 0.0,
+            "common_ground_bar": 0.0,
+            "rh_rooftop_restaurant": 0.0,
+            "simo_pizza_meatpacking": 0.0,
+            "la_bonbonniere": 0.0,
+            "osteria_nonnino": 0.0
+          }
+        }
+      }
+    ],
+    "panel_mean_absolute_error": {
+      "baseline": 0.07727272727272727,
+      "candidate": 0.10151515151515152
+    },
+    "candidate_minus_baseline": 0.024242424242424246,
+    "per_venue_mean_absolute_error": {
+      "baseline": {
+        "pastis": 0.1,
+        "chelsea_market": 0.26666666666666666,
+        "estelles": 0.06666666666666667,
+        "serafina_meatpacking": 0.08333333333333333,
+        "sirrah": 0.0,
+        "bonsignour": 0.0,
+        "common_ground_bar": 0.03333333333333333,
+        "rh_rooftop_restaurant": 0.13333333333333333,
+        "simo_pizza_meatpacking": 0.0,
+        "la_bonbonniere": 0.0,
+        "osteria_nonnino": 0.16666666666666666
+      },
+      "candidate": {
+        "pastis": 0.2,
+        "chelsea_market": 0.26666666666666666,
+        "estelles": 0.06666666666666667,
+        "serafina_meatpacking": 0.18333333333333332,
+        "sirrah": 0.1,
+        "bonsignour": 0.0,
+        "common_ground_bar": 0.03333333333333333,
+        "rh_rooftop_restaurant": 0.1,
+        "simo_pizza_meatpacking": 0.0,
+        "la_bonbonniere": 0.0,
+        "osteria_nonnino": 0.16666666666666666
+      }
+    },
+    "pastis_mention_runs": {
+      "google": [
+        0,
+        29
+      ],
+      "baseline": [
+        3,
+        29
+      ],
+      "candidate": [
+        5,
+        29
+      ]
+    },
+    "pastis_prompt_inclusion": {
+      "baseline": {
+        "positive_recall": [
+          0,
+          0
+        ],
+        "false_inclusion": [
+          1,
+          10
+        ]
+      },
+      "candidate": {
+        "positive_recall": [
+          0,
+          0
+        ],
+        "false_inclusion": [
+          2,
+          10
+        ]
+      }
+    }
+  },
+  "complete_question_sensitivity": {
+    "questions": 9,
+    "run_triples": 27,
+    "per_question": [
+      {
+        "prompt": "replication.date_night.1",
+        "run_triples": 3,
+        "rates": {
+          "google": {
+            "pastis": 0.0,
+            "chelsea_market": 0.0,
+            "estelles": 0.0,
+            "serafina_meatpacking": 0.0,
+            "sirrah": 0.0,
+            "bonsignour": 0.0,
+            "common_ground_bar": 0.0,
+            "rh_rooftop_restaurant": 0.6666666666666666,
+            "simo_pizza_meatpacking": 0.0,
+            "la_bonbonniere": 0.0,
+            "osteria_nonnino": 0.6666666666666666
+          },
+          "baseline": {
+            "pastis": 1.0,
+            "chelsea_market": 0.0,
+            "estelles": 0.0,
+            "serafina_meatpacking": 0.0,
+            "sirrah": 0.0,
+            "bonsignour": 0.0,
+            "common_ground_bar": 0.0,
+            "rh_rooftop_restaurant": 0.0,
+            "simo_pizza_meatpacking": 0.0,
+            "la_bonbonniere": 0.0,
+            "osteria_nonnino": 0.0
+          },
+          "candidate": {
+            "pastis": 1.0,
+            "chelsea_market": 0.0,
+            "estelles": 0.0,
+            "serafina_meatpacking": 1.0,
+            "sirrah": 0.0,
+            "bonsignour": 0.0,
+            "common_ground_bar": 0.0,
+            "rh_rooftop_restaurant": 0.6666666666666666,
+            "simo_pizza_meatpacking": 0.0,
+            "la_bonbonniere": 0.0,
+            "osteria_nonnino": 0.0
+          }
+        }
+      },
+      {
+        "prompt": "replication.date_night.2",
+        "run_triples": 3,
+        "rates": {
+          "google": {
+            "pastis": 0.0,
+            "chelsea_market": 0.0,
+            "estelles": 0.0,
+            "serafina_meatpacking": 0.0,
+            "sirrah": 0.0,
+            "bonsignour": 0.0,
+            "common_ground_bar": 0.0,
+            "rh_rooftop_restaurant": 0.3333333333333333,
+            "simo_pizza_meatpacking": 0.0,
+            "la_bonbonniere": 0.0,
+            "osteria_nonnino": 0.0
+          },
+          "baseline": {
+            "pastis": 0.0,
+            "chelsea_market": 0.0,
+            "estelles": 0.0,
+            "serafina_meatpacking": 0.0,
+            "sirrah": 0.0,
+            "bonsignour": 0.0,
+            "common_ground_bar": 0.0,
+            "rh_rooftop_restaurant": 0.0,
+            "simo_pizza_meatpacking": 0.0,
+            "la_bonbonniere": 0.0,
+            "osteria_nonnino": 0.0
+          },
+          "candidate": {
+            "pastis": 0.0,
+            "chelsea_market": 0.0,
+            "estelles": 0.0,
+            "serafina_meatpacking": 0.0,
+            "sirrah": 0.0,
+            "bonsignour": 0.0,
+            "common_ground_bar": 0.0,
+            "rh_rooftop_restaurant": 1.0,
+            "simo_pizza_meatpacking": 0.0,
+            "la_bonbonniere": 0.0,
+            "osteria_nonnino": 0.0
+          }
+        }
+      },
+      {
+        "prompt": "replication.cheap_eats.1",
+        "run_triples": 3,
+        "rates": {
+          "google": {
+            "pastis": 0.0,
+            "chelsea_market": 0.6666666666666666,
+            "estelles": 0.0,
+            "serafina_meatpacking": 0.0,
+            "sirrah": 0.0,
+            "bonsignour": 0.0,
+            "common_ground_bar": 0.0,
+            "rh_rooftop_restaurant": 0.0,
+            "simo_pizza_meatpacking": 0.0,
+            "la_bonbonniere": 0.0,
+            "osteria_nonnino": 0.0
+          },
+          "baseline": {
+            "pastis": 0.0,
+            "chelsea_market": 0.0,
+            "estelles": 0.0,
+            "serafina_meatpacking": 0.0,
+            "sirrah": 0.0,
+            "bonsignour": 0.0,
+            "common_ground_bar": 0.0,
+            "rh_rooftop_restaurant": 0.0,
+            "simo_pizza_meatpacking": 0.0,
+            "la_bonbonniere": 0.0,
+            "osteria_nonnino": 0.0
+          },
+          "candidate": {
+            "pastis": 0.0,
+            "chelsea_market": 0.0,
+            "estelles": 0.0,
+            "serafina_meatpacking": 0.0,
+            "sirrah": 0.0,
+            "bonsignour": 0.0,
+            "common_ground_bar": 0.0,
+            "rh_rooftop_restaurant": 0.0,
+            "simo_pizza_meatpacking": 0.0,
+            "la_bonbonniere": 0.0,
+            "osteria_nonnino": 0.0
+          }
+        }
+      },
+      {
+        "prompt": "replication.cheap_eats.2",
+        "run_triples": 3,
+        "rates": {
+          "google": {
+            "pastis": 0.0,
+            "chelsea_market": 0.6666666666666666,
+            "estelles": 0.0,
+            "serafina_meatpacking": 0.0,
+            "sirrah": 0.0,
+            "bonsignour": 0.0,
+            "common_ground_bar": 0.0,
+            "rh_rooftop_restaurant": 0.0,
+            "simo_pizza_meatpacking": 0.0,
+            "la_bonbonniere": 0.0,
+            "osteria_nonnino": 0.0
+          },
+          "baseline": {
+            "pastis": 0.0,
+            "chelsea_market": 0.0,
+            "estelles": 0.0,
+            "serafina_meatpacking": 0.0,
+            "sirrah": 0.0,
+            "bonsignour": 0.0,
+            "common_ground_bar": 0.0,
+            "rh_rooftop_restaurant": 0.0,
+            "simo_pizza_meatpacking": 0.0,
+            "la_bonbonniere": 0.0,
+            "osteria_nonnino": 0.0
+          },
+          "candidate": {
+            "pastis": 0.0,
+            "chelsea_market": 0.0,
+            "estelles": 0.0,
+            "serafina_meatpacking": 0.0,
+            "sirrah": 0.0,
+            "bonsignour": 0.0,
+            "common_ground_bar": 0.0,
+            "rh_rooftop_restaurant": 0.0,
+            "simo_pizza_meatpacking": 0.0,
+            "la_bonbonniere": 0.0,
+            "osteria_nonnino": 0.0
+          }
+        }
+      },
+      {
+        "prompt": "replication.group_dinner.2",
+        "run_triples": 3,
+        "rates": {
+          "google": {
+            "pastis": 0.0,
+            "chelsea_market": 0.0,
+            "estelles": 0.0,
+            "serafina_meatpacking": 0.6666666666666666,
+            "sirrah": 0.0,
+            "bonsignour": 0.0,
+            "common_ground_bar": 0.0,
+            "rh_rooftop_restaurant": 0.0,
+            "simo_pizza_meatpacking": 0.0,
+            "la_bonbonniere": 0.0,
+            "osteria_nonnino": 0.0
+          },
+          "baseline": {
+            "pastis": 0.0,
+            "chelsea_market": 0.0,
+            "estelles": 0.0,
+            "serafina_meatpacking": 0.3333333333333333,
+            "sirrah": 0.0,
+            "bonsignour": 0.0,
+            "common_ground_bar": 0.0,
+            "rh_rooftop_restaurant": 0.3333333333333333,
+            "simo_pizza_meatpacking": 0.0,
+            "la_bonbonniere": 0.0,
+            "osteria_nonnino": 0.0
+          },
+          "candidate": {
+            "pastis": 0.0,
+            "chelsea_market": 0.0,
+            "estelles": 0.0,
+            "serafina_meatpacking": 0.3333333333333333,
+            "sirrah": 0.0,
+            "bonsignour": 0.0,
+            "common_ground_bar": 0.0,
+            "rh_rooftop_restaurant": 0.3333333333333333,
+            "simo_pizza_meatpacking": 0.0,
+            "la_bonbonniere": 0.0,
+            "osteria_nonnino": 0.0
+          }
+        }
+      },
+      {
+        "prompt": "replication.quick_lunch.1",
+        "run_triples": 3,
+        "rates": {
+          "google": {
+            "pastis": 0.0,
+            "chelsea_market": 0.3333333333333333,
+            "estelles": 0.0,
+            "serafina_meatpacking": 0.0,
+            "sirrah": 0.0,
+            "bonsignour": 0.0,
+            "common_ground_bar": 0.0,
+            "rh_rooftop_restaurant": 0.0,
+            "simo_pizza_meatpacking": 0.0,
+            "la_bonbonniere": 0.0,
+            "osteria_nonnino": 0.0
+          },
+          "baseline": {
+            "pastis": 0.0,
+            "chelsea_market": 0.0,
+            "estelles": 0.0,
+            "serafina_meatpacking": 0.0,
+            "sirrah": 0.0,
+            "bonsignour": 0.0,
+            "common_ground_bar": 0.0,
+            "rh_rooftop_restaurant": 0.0,
+            "simo_pizza_meatpacking": 0.0,
+            "la_bonbonniere": 0.0,
+            "osteria_nonnino": 0.0
+          },
+          "candidate": {
+            "pastis": 0.0,
+            "chelsea_market": 0.0,
+            "estelles": 0.0,
+            "serafina_meatpacking": 0.0,
+            "sirrah": 0.0,
+            "bonsignour": 0.0,
+            "common_ground_bar": 0.0,
+            "rh_rooftop_restaurant": 0.0,
+            "simo_pizza_meatpacking": 0.0,
+            "la_bonbonniere": 0.0,
+            "osteria_nonnino": 0.0
+          }
+        }
+      },
+      {
+        "prompt": "replication.quick_lunch.2",
+        "run_triples": 3,
+        "rates": {
+          "google": {
+            "pastis": 0.0,
+            "chelsea_market": 1.0,
+            "estelles": 0.0,
+            "serafina_meatpacking": 0.0,
+            "sirrah": 0.0,
+            "bonsignour": 0.0,
+            "common_ground_bar": 0.0,
+            "rh_rooftop_restaurant": 0.0,
+            "simo_pizza_meatpacking": 0.0,
+            "la_bonbonniere": 0.0,
+            "osteria_nonnino": 0.0
+          },
+          "baseline": {
+            "pastis": 0.0,
+            "chelsea_market": 0.0,
+            "estelles": 0.0,
+            "serafina_meatpacking": 0.0,
+            "sirrah": 0.0,
+            "bonsignour": 0.0,
+            "common_ground_bar": 0.0,
+            "rh_rooftop_restaurant": 0.0,
+            "simo_pizza_meatpacking": 0.0,
+            "la_bonbonniere": 0.0,
+            "osteria_nonnino": 0.0
+          },
+          "candidate": {
+            "pastis": 0.0,
+            "chelsea_market": 0.0,
+            "estelles": 0.0,
+            "serafina_meatpacking": 0.0,
+            "sirrah": 0.0,
+            "bonsignour": 0.0,
+            "common_ground_bar": 0.0,
+            "rh_rooftop_restaurant": 0.0,
+            "simo_pizza_meatpacking": 0.0,
+            "la_bonbonniere": 0.0,
+            "osteria_nonnino": 0.0
+          }
+        }
+      },
+      {
+        "prompt": "replication.drinks.1",
+        "run_triples": 3,
+        "rates": {
+          "google": {
+            "pastis": 0.0,
+            "chelsea_market": 0.0,
+            "estelles": 0.6666666666666666,
+            "serafina_meatpacking": 0.0,
+            "sirrah": 0.0,
+            "bonsignour": 0.0,
+            "common_ground_bar": 0.0,
+            "rh_rooftop_restaurant": 0.0,
+            "simo_pizza_meatpacking": 0.0,
+            "la_bonbonniere": 0.0,
+            "osteria_nonnino": 0.0
+          },
+          "baseline": {
+            "pastis": 0.0,
+            "chelsea_market": 0.0,
+            "estelles": 0.0,
+            "serafina_meatpacking": 0.0,
+            "sirrah": 0.0,
+            "bonsignour": 0.0,
+            "common_ground_bar": 0.0,
+            "rh_rooftop_restaurant": 0.0,
+            "simo_pizza_meatpacking": 0.0,
+            "la_bonbonniere": 0.0,
+            "osteria_nonnino": 0.0
+          },
+          "candidate": {
+            "pastis": 0.0,
+            "chelsea_market": 0.0,
+            "estelles": 0.0,
+            "serafina_meatpacking": 0.0,
+            "sirrah": 0.0,
+            "bonsignour": 0.0,
+            "common_ground_bar": 0.0,
+            "rh_rooftop_restaurant": 0.0,
+            "simo_pizza_meatpacking": 0.0,
+            "la_bonbonniere": 0.0,
+            "osteria_nonnino": 0.0
+          }
+        }
+      },
+      {
+        "prompt": "replication.drinks.2",
+        "run_triples": 3,
+        "rates": {
+          "google": {
+            "pastis": 0.0,
+            "chelsea_market": 0.0,
+            "estelles": 0.0,
+            "serafina_meatpacking": 0.0,
+            "sirrah": 0.0,
+            "bonsignour": 0.0,
+            "common_ground_bar": 0.3333333333333333,
+            "rh_rooftop_restaurant": 0.0,
+            "simo_pizza_meatpacking": 0.0,
+            "la_bonbonniere": 0.0,
+            "osteria_nonnino": 0.0
+          },
+          "baseline": {
+            "pastis": 0.0,
+            "chelsea_market": 0.0,
+            "estelles": 0.0,
+            "serafina_meatpacking": 0.0,
+            "sirrah": 0.0,
+            "bonsignour": 0.0,
+            "common_ground_bar": 0.0,
+            "rh_rooftop_restaurant": 0.0,
+            "simo_pizza_meatpacking": 0.0,
+            "la_bonbonniere": 0.0,
+            "osteria_nonnino": 0.0
+          },
+          "candidate": {
+            "pastis": 0.0,
+            "chelsea_market": 0.0,
+            "estelles": 0.0,
+            "serafina_meatpacking": 0.0,
+            "sirrah": 0.0,
+            "bonsignour": 0.0,
+            "common_ground_bar": 0.0,
+            "rh_rooftop_restaurant": 0.0,
+            "simo_pizza_meatpacking": 0.0,
+            "la_bonbonniere": 0.0,
+            "osteria_nonnino": 0.0
+          }
+        }
+      }
+    ],
+    "panel_mean_absolute_error": {
+      "baseline": 0.0707070707070707,
+      "candidate": 0.07744107744107744
+    },
+    "candidate_minus_baseline": 0.006734006734006731,
+    "per_venue_mean_absolute_error": {
+      "baseline": {
+        "pastis": 0.1111111111111111,
+        "chelsea_market": 0.2962962962962963,
+        "estelles": 0.07407407407407407,
+        "serafina_meatpacking": 0.037037037037037035,
+        "sirrah": 0.0,
+        "bonsignour": 0.0,
+        "common_ground_bar": 0.037037037037037035,
+        "rh_rooftop_restaurant": 0.14814814814814814,
+        "simo_pizza_meatpacking": 0.0,
+        "la_bonbonniere": 0.0,
+        "osteria_nonnino": 0.07407407407407407
+      },
+      "candidate": {
+        "pastis": 0.1111111111111111,
+        "chelsea_market": 0.2962962962962963,
+        "estelles": 0.07407407407407407,
+        "serafina_meatpacking": 0.14814814814814814,
+        "sirrah": 0.0,
+        "bonsignour": 0.0,
+        "common_ground_bar": 0.037037037037037035,
+        "rh_rooftop_restaurant": 0.11111111111111112,
+        "simo_pizza_meatpacking": 0.0,
+        "la_bonbonniere": 0.0,
+        "osteria_nonnino": 0.07407407407407407
+      }
+    },
+    "pastis_mention_runs": {
+      "google": [
+        0,
+        27
+      ],
+      "baseline": [
+        3,
+        27
+      ],
+      "candidate": [
+        3,
+        27
+      ]
+    },
+    "pastis_prompt_inclusion": {
+      "baseline": {
+        "positive_recall": [
+          0,
+          0
+        ],
+        "false_inclusion": [
+          1,
+          9
+        ]
+      },
+      "candidate": {
+        "positive_recall": [
+          0,
+          0
+        ],
+        "false_inclusion": [
+          1,
+          9
+        ]
+      }
+    }
+  },
+  "source_inclusion": {
+    "baseline": {
+      "pastis": {
+        "positive_recall": [
+          0,
+          1
+        ],
+        "false_inclusion": [
+          2,
+          9
+        ]
+      },
+      "panel": {
+        "positive_recall": [
+          2,
+          13
+        ],
+        "false_inclusion": [
+          6,
+          97
+        ]
+      }
+    },
+    "candidate": {
+      "pastis": {
+        "positive_recall": [
+          1,
+          1
+        ],
+        "false_inclusion": [
+          3,
+          9
+        ]
+      },
+      "panel": {
+        "positive_recall": [
+          6,
+          13
+        ],
+        "false_inclusion": [
+          9,
+          97
+        ]
+      }
+    }
+  }
+}

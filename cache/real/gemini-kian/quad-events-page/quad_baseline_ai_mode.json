@@ -1,0 +1,48 @@
+{
+  "site": "joinquad.com",
+  "engine": "google_ai_mode",
+  "captured": "2026-12-11 (late evening ET)",
+  "how": "Built-in browser, logged out, udm=50, one run per prompt. Searcher location not pinned.",
+  "summary": "Quad named in 1 of 5 answers; joinquad.com cited in 0 of 5. The one mention comes from a Columbia Spectator article (Aug 2026) and repeats its 'upcoming app' wording.",
+  "prompts": [
+    {
+      "prompt": "events at Columbia University this weekend",
+      "quad_named": false,
+      "joinquad_cited": false,
+      "sources_seen": ["Columbia University Athletics", "Lenfest Center for the Arts", "Arts Initiative at Columbia University", "Harlem One Stop", "Wallach Art Gallery", "Columbia University Life", "AllEvents"],
+      "sources_total": 22,
+      "note": "Lists specific events with times, places and prices (theater, Latenite, basketball, gallery, Toastmasters)."
+    },
+    {
+      "prompt": "Columbia University club events this week",
+      "quad_named": false,
+      "joinquad_cited": false,
+      "sources_seen": ["Teachers College", "Columbia University Life", "Columbia Club of New York", "Columbia University events list", "Columbia Club Fair / Activities Day"],
+      "note": "Says individual clubs post study breaks and socials 'internally' and points to official calendars: the gap Quad fills."
+    },
+    {
+      "prompt": "free things to do at Columbia University tonight for students",
+      "quad_named": false,
+      "joinquad_cited": false,
+      "sources_seen": ["Arts Initiative at Columbia University", "Columbia Libraries", "Columbia University Life", "Teachers College"],
+      "note": "Says formal events have ended; recommends libraries and lawns. Asks whether the user wants 'late-night student club/dorm events'."
+    },
+    {
+      "prompt": "app to find student club events at Columbia",
+      "quad_named": true,
+      "quad_position": 3,
+      "joinquad_cited": false,
+      "quad_source": "Columbia Daily Spectator, 2026-08-20: 'The network behind campus life'",
+      "quad_description": "Founded by Columbia students, Quad centralizes club directories, campus event feeds, and student networking across Columbia and several peer universities.",
+      "accuracy_flag": "Source text calls it 'website, upcoming app'; check whether that is still true.",
+      "others_named": ["Columbia LionHub", "Columbia SPS Engage", "Circles"]
+    },
+    {
+      "prompt": "list of student clubs at Columbia University",
+      "quad_named": false,
+      "joinquad_cited": false,
+      "sources_seen": ["Columbia Undergraduate Admissions", "Columbia University student organizations", "LionHub", "SIPA CampusGroups", "Ready Education"],
+      "note": "Points to LionHub and the admissions directory."
+    }
+  ]
+}
