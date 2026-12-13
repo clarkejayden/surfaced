@@ -2,6 +2,7 @@ import { readFile, realpath } from "node:fs/promises";
 import { dirname, resolve } from "node:path";
 import { scoreVisibility } from "../scoring/score.js";
 import type { AnswerRecord, Business, EngineId, Prompt, SimulateFn, SnapshotSet } from "../shared/types.js";
+import type { ChatGptLocation } from "../engines/chatgpt.js";
 import { calibrateSimulator, compareBaselines, nameAgreement } from "./calibrate.js";
 import { demoBaseline, demoBusinesses, demoEdit, demoGenerator, demoPage, demoPrompts, demoTarget } from "./demo.js";
 import { editOrganicPage, prepareOrganic, prepareOrganicSlots, searchGeography } from "./organic.js";
@@ -215,6 +216,11 @@ async function main() {
     } finally {
       connection?.close();
     }
+  } else if (command === "capture-chatgpt" && first && !second) {
+    const manifest = await json<{ prompts: string; where: PrepareOptions["where"]; orders: number; location?: ChatGptLocation; cache?: PrepareOptions["cache"] }>(first);
+    const prompts = await json<Prompt[]>(resolve(dirname(first), manifest.prompts));
+    const { captureChatGptSlots } = await import("./capture-chatgpt.js");
+    print(await captureChatGptSlots(prompts, manifest));
   } else if (command === "prepare-organic" && first && !second) {
     const { set, coverage } = await loadOrganicManifest(first);
     console.error(JSON.stringify({ coverage }, null, 2));
@@ -301,7 +307,7 @@ async function main() {
       names_real_repeat: repeat === undefined ? null : nameAgreement(real, repeat),
     });
   } else {
-    console.error("Usage: node --import tsx src/simulator/cli.ts demo | forecast-repeat <plan.json> | capture-organic <manifest.json> | prepare-organic <manifest.json> | prepare-forced <manifest.json> | calibrate <plan.json> | predict <plan.json> | run <plan.json> | compare <real.json> <simulated.json> [real-repeat.json] [--target <business-id>]");
+    console.error("Usage: node --import tsx src/simulator/cli.ts demo | forecast-repeat <plan.json> | capture-organic <manifest.json> | capture-chatgpt <manifest.json> | prepare-organic <manifest.json> | prepare-forced <manifest.json> | calibrate <plan.json> | predict <plan.json> | run <plan.json> | compare <real.json> <simulated.json> [real-repeat.json] [--target <business-id>]");
     process.exitCode = 1;
   }
 }

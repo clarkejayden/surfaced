@@ -31,7 +31,7 @@ async function publicDestination(raw: string | undefined, client: StringClients)
 }
 
 /** Bound page evidence uniformly. Search titles, snippets and place cards remain separate. */
-function readableExcerpt(markdown: string) {
+export function readableExcerpt(markdown: string) {
   const lines = markdown.split(/\r?\n/).map(s => s.trim())
     .filter(s => s && !/^(?:!\[|\{\s*"@context"|skip to|accept all|manage cookies|javascript is disabled)/i.test(s))
     .map(s => s.replace(/!\[[^\]]*\]\([^)]+\)/g, "").replace(/\[([^\]]+)\]\([^)]+\)/g, "$1").trim())
