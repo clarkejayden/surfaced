@@ -3,6 +3,7 @@
  *
  *   NODE_USE_ENV_PROXY=1 STRING_KEY_VIA_PROXY=1 npx tsx src/eval/mentions-list.ts <export-dir> [out-dir]
  *   NODE_USE_ENV_PROXY=1 OPENAI_API_KEY=... npx tsx src/eval/mentions-list.ts <export-dir> [out-dir] --chatgpt [--runs 3]
+ *   npx tsx src/eval/mentions-list.ts <export-dir> [out-dir] --from-audit
  *   npx tsx src/eval/mentions-list.ts <export-dir> [out-dir] --from-capture <captures.json>
  *
  * Reads <export-dir>/prompts.json and businesses.json (the target first, the rest
@@ -13,12 +14,17 @@
  * src/fixes/mentions.ts. Searches cache under cache/raw/. Writes <out-dir>/2b/mentions.json.
  *
  * ChatGPT: real ChatGPT runs its own searches, which can return very different pages
- * (for Quad: no Reddit or Quora, mostly the school's student pages). --chatgpt asks
- * OpenAI's web search each question `runs` times from New York (the audit's ChatGPT
- * location) and ranks the sources it consulted: pages it opened first, then results,
- * up to 8 per search. --from-capture reads the same sources from an existing
- * capture-chatgpt batch instead, with no calls. A page counts once per question, at its
- * best rank over the runs. Writes <out-dir>/2b/mentions-chatgpt.json.
+ * (for Quad: no Reddit or Quora, mostly the school's student pages). Three sources:
+ * - --chatgpt asks OpenAI's web search each question `runs` times from New York (the
+ *   audit's ChatGPT location) and ranks the pages the answer cited, in citation order.
+ *   Cited pages, not every source the search consulted: for Pastis the consulted list
+ *   led with the same news-partner pages (Axios stories from other cities, a travel
+ *   essay) whatever the question, while the cited pages were all on topic.
+ * - --from-audit reads the citations in raw.json's ChatGPT answers, with no calls.
+ * - --from-capture reads every source a capture-chatgpt batch consulted, with no calls.
+ *   Check it for unrelated news pages before acting on it.
+ * A page counts once per question, at its best rank over the runs. Up to 8 pages per
+ * answer. Writes <out-dir>/2b/mentions-chatgpt.json.
  *
  * out-dir defaults to the export dir; pass the business's folder when the export is one
  * live batch inside it. Prints the top of the list.
@@ -84,6 +90,17 @@ export function sourcesFromCapture(capture: { slots: Array<{ prompt?: string; qu
 }
 
 /** Ask ChatGPT's search each question `runs` times (cached per run), a few at a time. */
+/** Cited pages per question from raw.json's ChatGPT answers, every run. */
+export function citationsFromAudit(raw: Array<{ prompt_id: string; engine: string; status?: string; citations?: Array<{ url?: string }> }>, prompts: Prompt[]) {
+  const runs = new Map<string, string[][]>();
+  for (const r of raw) {
+    const p = prompts.find((x) => x.id === r.prompt_id);
+    if (r.engine !== "chatgpt" || r.status !== "ok" || !p) continue;
+    runs.set(p.text, [...(runs.get(p.text) ?? []), (r.citations ?? []).map((c) => c.url).filter((u): u is string => !!u)]);
+  }
+  return prompts.filter((p) => runs.has(p.text)).map((p) => mergeRuns(p.text, runs.get(p.text)!));
+}
+
 export async function chatGptSources(prompts: Prompt[], runs: number,
   { location = NYC, search = openAiSearch, concurrency = 4, cache = true }: { location?: ChatGptLocation; search?: typeof openAiSearch; concurrency?: number; cache?: boolean } = {}) {
   const jobs = prompts.flatMap((p) => Array.from({ length: runs }, (_, run) => ({ p, run })));
@@ -93,8 +110,8 @@ export async function chatGptSources(prompts: Prompt[], runs: number,
     for (let job = jobs.shift(); job; job = jobs.shift()) {
       try {
         const ask = () => search(job!.p.text, location);
-        const s = cache ? await cached<ChatGptSearch>("raw/mention-search-chatgpt", { q: job.p.text, location, model: openAIModel(), run: job.run }, ask) : await ask();
-        got.set(job.p.text, [...(got.get(job.p.text) ?? []), s.sources.slice(0, MAX_SOURCES)]);
+        const s = cache ? await cached<ChatGptSearch>("raw/mention-search-chatgpt-v2", { q: job.p.text, location, model: openAIModel(), run: job.run }, ask) : await ask();
+        got.set(job.p.text, [...(got.get(job.p.text) ?? []), (s.cited ?? []).slice(0, MAX_SOURCES)]);
       } catch {
         failed++;
       }
@@ -127,7 +144,7 @@ export async function mentionsList(dir: string, where?: Where, outDir = dir) {
 }
 
 /** The same list from ChatGPT's own searches: live (`runs` per question) or from a capture file. */
-export async function chatGptMentionsList(dir: string, outDir = dir, opts: { runs?: number; capture?: string; location?: ChatGptLocation } = {}) {
+export async function chatGptMentionsList(dir: string, outDir = dir, opts: { runs?: number; capture?: string; audit?: boolean; location?: ChatGptLocation } = {}) {
   const [prompts, businesses] = await Promise.all([
     read<Prompt[]>(path.join(dir, "prompts.json")),
     read<Business[]>(path.join(dir, "businesses.json")),
@@ -136,7 +153,13 @@ export async function chatGptMentionsList(dir: string, outDir = dir, opts: { run
   if (!target) throw new Error(`${dir}/businesses.json is empty`);
   const location = opts.location ?? NYC;
   let searches: QuestionSearch[], failed = 0, runs = opts.runs ?? 1;
-  if (opts.capture) {
+  if (opts.audit) {
+    const raw = await read<Parameters<typeof citationsFromAudit>[0]>(path.join(dir, "raw.json"));
+    searches = citationsFromAudit(raw, prompts);
+    runs = Math.max(0, ...raw.filter((r) => r.engine === "chatgpt").map((r) => ((r as { run?: number }).run ?? 0) + 1));
+    failed = prompts.length - searches.length;
+    if (!searches.length) throw new Error(`${dir}/raw.json has no ChatGPT answers; use --chatgpt`);
+  } else if (opts.capture) {
     const capture = await read<{ orders?: number; slots: Parameters<typeof sourcesFromCapture>[0]["slots"] }>(opts.capture);
     searches = sourcesFromCapture(capture, prompts);
     runs = capture.orders ?? runs;
@@ -147,7 +170,7 @@ export async function chatGptMentionsList(dir: string, outDir = dir, opts: { run
   const result = { ...rankMentionTargets(searches, target, rivals, DEPTH), failed };
   await mkdir(path.join(outDir, "2b"), { recursive: true });
   await writeFile(path.join(outDir, "2b", "mentions-chatgpt.json"), JSON.stringify({
-    source: opts.capture ? { capture: opts.capture } : { openai_web_search: openAIModel() },
+    source: opts.audit ? { audit_citations: path.join(dir, "raw.json") } : opts.capture ? { capture_sources: opts.capture } : { openai_web_search_citations: openAIModel() },
     location, runs, depth: DEPTH, ...result,
   }, null, 2) + "\n");
   print(target.name, `ChatGPT, ${runs} run${runs === 1 ? "" : "s"} per question`, result);
@@ -160,12 +183,13 @@ if (import.meta.url === `file://${process.argv[1]}`) {
   const positional = args.filter((a, i) => !a.startsWith("--") && !["--runs", "--from-capture"].includes(args[i - 1] ?? ""));
   const [dir, out] = positional;
   if (!dir) {
-    console.error("Usage: mentions-list.ts <export-dir> [out-dir] [--chatgpt [--runs N] | --from-capture <captures.json>]");
+    console.error("Usage: mentions-list.ts <export-dir> [out-dir] [--chatgpt [--runs N] | --from-audit | --from-capture <captures.json>]");
     process.exit(1);
   }
   const capture = flag("--from-capture");
-  const run = args.includes("--chatgpt") || capture
-    ? chatGptMentionsList(dir, out ?? dir, { runs: Number(flag("--runs") ?? 1), capture })
+  const audit = args.includes("--from-audit");
+  const run = args.includes("--chatgpt") || capture || audit
+    ? chatGptMentionsList(dir, out ?? dir, { runs: Number(flag("--runs") ?? 1), capture, audit })
     : mentionsList(dir, undefined, out ?? dir);
   run.catch((err) => {
     console.error(err instanceof Error ? err.message : err);

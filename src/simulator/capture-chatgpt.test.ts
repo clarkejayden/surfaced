@@ -13,9 +13,9 @@ test("search sources put opened pages first, then results, deduplicated and clea
       { type: "url", url: "https://a.example/x?utm_source=openai" }, { type: "url", url: "https://b.example/" }, { type: "url", url: "notaurl" },
     ] } },
     { type: "web_search_call", status: "completed", action: { type: "open_page", url: "https://b.example/" } },
-    { type: "message" },
+    { type: "message", content: [{ annotations: [{ type: "url_citation", url: "https://c.example/p?utm_source=openai" }, { type: "url_citation", url: "https://c.example/p" }] }] },
   ]);
-  assert.deepEqual(found, { queries: ["clubs columbia"], sources: ["https://b.example/", "https://a.example/x"] });
+  assert.deepEqual(found, { queries: ["clubs columbia"], sources: ["https://b.example/", "https://a.example/x"], cited: ["https://c.example/p"] });
 });
 
 test("a ChatGPT capture prepares into an ordinary snapshot set", async () => {

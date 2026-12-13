@@ -1,6 +1,6 @@
 {
   "source": {
-    "capture": "cache/raw/chatgpt-2b/captures.json"
+    "audit_citations": "cache/exports/quad/raw.json"
   },
   "location": {
     "city": "New York",
@@ -21,144 +21,25 @@
       "channel": "guide",
       "action": "Ask the site to add you to this page",
       "questions": [
-        "student club events at Columbia for first-years",
-        "I'm a student looking for club events to go to at Columbia as a first-year. Where can I find them?",
         "clubs to join at Columbia",
-        "clubs to join at Columbia for first-years",
-        "clubs to join at Columbia all in one place",
-        "I want to find student clubs to join at Columbia. What's the best way to find them?",
-        "I want to find student clubs to join at Columbia this week. What's the best way to find them?",
-        "I want to find student clubs to join at Columbia as a first-year. What's the best way to find them?",
-        "I want to find student clubs to join at Columbia, ideally all in one place. What's the best way to find them?",
-        "I'm trying to keep track of club application deadlines at Columbia. Where can I check them?",
-        "things to do on campus at Columbia all in one place",
-        "I'm looking for things to do on campus at Columbia as a first-year. How do I find out what's going on?",
-        "student club events at Columbia",
-        "student club events at Columbia all in one place",
-        "I'm a student looking for club events to go to at Columbia. Where can I find them?",
-        "I'm a student looking for club events to go to at Columbia this week. Where can I find them?",
-        "I'm a student looking for club events to go to at Columbia, ideally all in one place. Where can I find them?",
         "clubs to join at Columbia this week",
-        "I want to find student clubs to join at Columbia in consulting or finance. What's the best way to find them?",
-        "club application deadlines at Columbia",
-        "club application deadlines at Columbia for first-years",
-        "club application deadlines at Columbia all in one place",
-        "I'm trying to keep track of club application deadlines at Columbia this week. Where can I check them?",
-        "I'm trying to keep track of club application deadlines at Columbia as a first-year. Where can I check them?",
-        "I want an app or website that shows student club events at Columbia as a first-year. Is there one you'd recommend?",
-        "I'm looking for things to do on campus at Columbia. How do I find out what's going on?",
-        "clubs to join at Columbia in consulting or finance",
-        "I'm a student looking for club events to go to at Columbia in consulting or finance. Where can I find them?",
-        "club application deadlines at Columbia this week",
-        "I want an app or website that shows student club events at Columbia. Is there one you'd recommend?",
-        "I'm trying to keep track of club application deadlines at Columbia, ideally all in one place. Where can I check them?",
-        "student club events at Columbia this week",
-        "I want an app or website that shows student club events at Columbia this week. Is there one you'd recommend?",
-        "things to do on campus at Columbia in consulting or finance",
-        "I'm looking for things to do on campus at Columbia in consulting or finance. How do I find out what's going on?",
-        "app for finding campus events at Columbia in consulting or finance"
-      ],
-      "top3": 27,
-      "best_rank": 1
-    },
-    {
-      "url": "https://igb.studentgroups.columbia.edu/content/current-igb-student-groups",
-      "host": "igb.studentgroups.columbia.edu",
-      "title": "igb.studentgroups.columbia.edu",
-      "snippet": "",
-      "channel": "guide",
-      "action": "Ask the site to add you to this page",
-      "questions": [
-        "student club events at Columbia all in one place",
-        "I'm a student looking for club events to go to at Columbia as a first-year. Where can I find them?",
-        "clubs to join at Columbia in consulting or finance",
-        "I want to find student clubs to join at Columbia. What's the best way to find them?",
-        "I want to find student clubs to join at Columbia in consulting or finance. What's the best way to find them?",
-        "I'm looking for things to do on campus at Columbia in consulting or finance. How do I find out what's going on?",
-        "student club events at Columbia for first-years",
-        "I'm a student looking for club events to go to at Columbia in consulting or finance. Where can I find them?",
-        "clubs to join at Columbia",
         "clubs to join at Columbia for first-years",
-        "clubs to join at Columbia all in one place",
-        "I want to find student clubs to join at Columbia this week. What's the best way to find them?",
-        "I want to find student clubs to join at Columbia as a first-year. What's the best way to find them?",
-        "I want to find student clubs to join at Columbia, ideally all in one place. What's the best way to find them?",
-        "I'm trying to keep track of club application deadlines at Columbia, ideally all in one place. Where can I check them?",
-        "I'm a student looking for club events to go to at Columbia. Where can I find them?",
-        "clubs to join at Columbia this week",
-        "I'm trying to keep track of club application deadlines at Columbia. Where can I check them?",
-        "things to do on campus at Columbia in consulting or finance",
-        "club application deadlines at Columbia all in one place",
-        "I'm trying to keep track of club application deadlines at Columbia in consulting or finance. Where can I check them?",
-        "things to do on campus at Columbia all in one place",
-        "student club events at Columbia",
-        "I'm a student looking for club events to go to at Columbia this week. Where can I find them?",
-        "club application deadlines at Columbia for first-years",
-        "I'm trying to keep track of club application deadlines at Columbia this week. Where can I check them?",
-        "app for finding campus events at Columbia in consulting or finance",
-        "I want an app or website that shows student club events at Columbia as a first-year. Is there one you'd recommend?",
-        "club application deadlines at Columbia this week",
-        "I'm looking for things to do on campus at Columbia. How do I find out what's going on?",
-        "club application deadlines at Columbia in consulting or finance",
-        "I want an app or website that shows student club events at Columbia this week. Is there one you'd recommend?",
-        "I'm looking for things to do on campus at Columbia as a first-year. How do I find out what's going on?"
-      ],
-      "top3": 19,
-      "best_rank": 1
-    },
-    {
-      "url": "https://studentcouncil.college.columbia.edu/content/student-group-resources",
-      "host": "studentcouncil.college.columbia.edu",
-      "title": "studentcouncil.college.columbia.edu",
-      "snippet": "",
-      "channel": "guide",
-      "action": "Ask the site to add you to this page",
-      "questions": [
-        "I'm trying to keep track of club application deadlines at Columbia. Where can I check them?",
-        "I'm trying to keep track of club application deadlines at Columbia as a first-year. Where can I check them?",
-        "I'm trying to keep track of club application deadlines at Columbia, ideally all in one place. Where can I check them?",
-        "I want to find student clubs to join at Columbia as a first-year. What's the best way to find them?",
-        "I'm a student looking for club events to go to at Columbia as a first-year. Where can I find them?",
-        "I want to find student clubs to join at Columbia. What's the best way to find them?",
-        "club application deadlines at Columbia for first-years",
-        "I want to find student clubs to join at Columbia this week. What's the best way to find them?",
-        "I want to find student clubs to join at Columbia, ideally all in one place. What's the best way to find them?",
-        "club application deadlines at Columbia all in one place",
-        "I'm a student looking for club events to go to at Columbia. Where can I find them?",
-        "I'm a student looking for club events to go to at Columbia, ideally all in one place. Where can I find them?",
-        "club application deadlines at Columbia this week",
-        "I'm trying to keep track of club application deadlines at Columbia this week. Where can I check them?",
-        "clubs to join at Columbia for first-years",
+        "clubs to join at Columbia in consulting or finance",
         "I want to find student clubs to join at Columbia in consulting or finance. What's the best way to find them?",
-        "club application deadlines at Columbia",
-        "I want an app or website that shows student club events at Columbia as a first-year. Is there one you'd recommend?"
+        "I'm a student looking for club events to go to at Columbia in consulting or finance. Where can I find them?",
+        "I want to find student clubs to join at Columbia. What's the best way to find them?",
+        "I want to find student clubs to join at Columbia this week. What's the best way to find them?",
+        "I'm trying to keep track of club application deadlines at Columbia this week. Where can I check them?",
+        "things to do on campus at Columbia for first-years",
+        "I'm looking for things to do on campus at Columbia in consulting or finance. How do I find out what's going on?",
+        "I'm a student looking for club events to go to at Columbia as a first-year. Where can I find them?",
+        "I want to find student clubs to join at Columbia as a first-year. What's the best way to find them?",
+        "club application deadlines at Columbia for first-years",
+        "club application deadlines at Columbia all in one place",
+        "I'm trying to keep track of club application deadlines at Columbia as a first-year. Where can I check them?",
+        "things to do on campus at Columbia in consulting or finance"
       ],
-      "top3": 7,
-      "best_rank": 1
-    },
-    {
-      "url": "https://esc.studentgroups.columbia.edu/content/student-life-0",
-      "host": "esc.studentgroups.columbia.edu",
-      "title": "esc.studentgroups.columbia.edu",
-      "snippet": "",
-      "channel": "guide",
-      "action": "Ask the site to add you to this page",
-      "questions": [
-        "I'm looking for things to do on campus at Columbia. How do I find out what's going on?",
-        "student club events at Columbia all in one place",
-        "I'm a student looking for club events to go to at Columbia, ideally all in one place. Where can I find them?",
-        "I want an app or website that shows student club events at Columbia. Is there one you'd recommend?",
-        "I want an app or website that shows student club events at Columbia this week. Is there one you'd recommend?",
-        "things to do on campus at Columbia all in one place",
-        "I'm a student looking for club events to go to at Columbia this week. Where can I find them?",
-        "I'm looking for things to do on campus at Columbia, ideally all in one place. How do I find out what's going on?",
-        "I'm a student looking for club events to go to at Columbia. Where can I find them?",
-        "I want an app or website that shows student club events at Columbia as a first-year. Is there one you'd recommend?",
-        "I want an app or website that shows student club events at Columbia, ideally all in one place. Is there one you'd recommend?",
-        "I'm trying to keep track of club application deadlines at Columbia, ideally all in one place. Where can I check them?",
-        "I'm looking for things to do on campus at Columbia this week. How do I find out what's going on?"
-      ],
-      "top3": 6,
+      "top3": 15,
       "best_rank": 1
     },
     {
@@ -169,75 +50,67 @@
       "channel": "guide",
       "action": "Ask the site to add you to this page",
       "questions": [
-        "club application deadlines at Columbia in consulting or finance",
-        "I'm trying to keep track of club application deadlines at Columbia as a first-year. Where can I check them?",
-        "club application deadlines at Columbia this week",
         "club application deadlines at Columbia for first-years",
-        "I'm trying to keep track of club application deadlines at Columbia in consulting or finance. Where can I check them?",
-        "club application deadlines at Columbia",
+        "club application deadlines at Columbia in consulting or finance",
+        "I'm trying to keep track of club application deadlines at Columbia this week. Where can I check them?",
+        "I'm trying to keep track of club application deadlines at Columbia as a first-year. Where can I check them?",
         "I'm trying to keep track of club application deadlines at Columbia. Where can I check them?",
-        "student club events at Columbia in consulting or finance"
+        "I'm trying to keep track of club application deadlines at Columbia in consulting or finance. Where can I check them?",
+        "clubs to join at Columbia in consulting or finance"
       ],
       "top3": 5,
-      "best_rank": 1
+      "best_rank": 2
     },
     {
-      "url": "https://hercampus.com/school/columbia-barnard/how-to-find-clubs-events-on-campus",
-      "host": "hercampus.com",
-      "title": "hercampus.com",
+      "url": "https://esc.studentgroups.columbia.edu/content/student-life-0",
+      "host": "esc.studentgroups.columbia.edu",
+      "title": "esc.studentgroups.columbia.edu",
       "snippet": "",
       "channel": "guide",
       "action": "Ask the site to add you to this page",
       "questions": [
-        "I'm a student looking for club events to go to at Columbia, ideally all in one place. Where can I find them?",
+        "student club events at Columbia all in one place",
         "I'm a student looking for club events to go to at Columbia this week. Where can I find them?",
         "I want an app or website that shows student club events at Columbia this week. Is there one you'd recommend?",
-        "I want an app or website that shows student club events at Columbia. Is there one you'd recommend?",
-        "I'm looking for things to do on campus at Columbia, ideally all in one place. How do I find out what's going on?",
-        "I'm trying to keep track of club application deadlines at Columbia, ideally all in one place. Where can I check them?",
-        "app for finding campus events at Columbia for first-years",
-        "I want an app or website that shows student club events at Columbia, ideally all in one place. Is there one you'd recommend?"
+        "I'm a student looking for club events to go to at Columbia. Where can I find them?",
+        "things to do on campus at Columbia all in one place",
+        "I'm looking for things to do on campus at Columbia, ideally all in one place. How do I find out what's going on?"
       ],
-      "top3": 1,
-      "best_rank": 3
-    },
-    {
-      "url": "https://columbiawm.org/",
-      "host": "columbiawm.org",
-      "title": "columbiawm.org",
-      "snippet": "",
-      "channel": "guide",
-      "action": "Ask the site to add you to this page",
-      "questions": [
-        "I'm trying to keep track of club application deadlines at Columbia in consulting or finance. Where can I check them?",
-        "club application deadlines at Columbia",
-        "club application deadlines at Columbia in consulting or finance",
-        "club application deadlines at Columbia for first-years",
-        "things to do on campus at Columbia in consulting or finance",
-        "clubs to join at Columbia in consulting or finance",
-        "student club events at Columbia in consulting or finance"
-      ],
-      "top3": 3,
+      "top3": 6,
       "best_rank": 1
     },
     {
-      "url": "https://sgb.studentgroups.columbia.edu/groups",
-      "host": "sgb.studentgroups.columbia.edu",
-      "title": "sgb.studentgroups.columbia.edu",
+      "url": "https://igb.studentgroups.columbia.edu/content/current-igb-student-groups",
+      "host": "igb.studentgroups.columbia.edu",
+      "title": "igb.studentgroups.columbia.edu",
       "snippet": "",
       "channel": "guide",
       "action": "Ask the site to add you to this page",
       "questions": [
-        "clubs to join at Columbia for first-years",
-        "clubs to join at Columbia",
-        "I want to find student clubs to join at Columbia as a first-year. What's the best way to find them?",
-        "student club events at Columbia for first-years",
         "clubs to join at Columbia all in one place",
+        "I want to find student clubs to join at Columbia this week. What's the best way to find them?",
         "I want to find student clubs to join at Columbia. What's the best way to find them?",
-        "I want to find student clubs to join at Columbia this week. What's the best way to find them?"
+        "I'm looking for things to do on campus at Columbia in consulting or finance. How do I find out what's going on?",
+        "I want to find student clubs to join at Columbia in consulting or finance. What's the best way to find them?"
       ],
-      "top3": 1,
-      "best_rank": 3
+      "top3": 4,
+      "best_rank": 2
+    },
+    {
+      "url": "https://esc.studentgroups.columbia.edu/",
+      "host": "esc.studentgroups.columbia.edu",
+      "title": "esc.studentgroups.columbia.edu",
+      "snippet": "",
+      "channel": "guide",
+      "action": "Ask the site to add you to this page",
+      "questions": [
+        "I want to find student clubs to join at Columbia. What's the best way to find them?",
+        "I want to find student clubs to join at Columbia, ideally all in one place. What's the best way to find them?",
+        "I want an app or website that shows student club events at Columbia. Is there one you'd recommend?",
+        "I want an app or website that shows student club events at Columbia, ideally all in one place. Is there one you'd recommend?"
+      ],
+      "top3": 4,
+      "best_rank": 1
     },
     {
       "url": "https://consulting.studentgroups.columbia.edu/content/faqs",
@@ -248,184 +121,37 @@
       "action": "Ask the site to add you to this page",
       "questions": [
         "student club events at Columbia in consulting or finance",
-        "club application deadlines at Columbia",
-        "I'm trying to keep track of club application deadlines at Columbia in consulting or finance. Where can I check them?",
-        "app for finding campus events at Columbia in consulting or finance",
-        "club application deadlines at Columbia in consulting or finance",
-        "things to do on campus at Columbia in consulting or finance"
-      ],
-      "top3": 4,
-      "best_rank": 1
-    },
-    {
-      "url": "https://cfigcolumbia.com/",
-      "host": "cfigcolumbia.com",
-      "title": "cfigcolumbia.com",
-      "snippet": "",
-      "channel": "guide",
-      "action": "Ask the site to add you to this page",
-      "questions": [
         "I'm a student looking for club events to go to at Columbia in consulting or finance. Where can I find them?",
-        "club application deadlines at Columbia in consulting or finance",
-        "student club events at Columbia in consulting or finance",
-        "I'm trying to keep track of club application deadlines at Columbia in consulting or finance. Where can I check them?",
-        "I want an app or website that shows student club events at Columbia in consulting or finance. Is there one you'd recommend?",
-        "clubs to join at Columbia in consulting or finance"
-      ],
-      "top3": 3,
-      "best_rank": 1
-    },
-    {
-      "url": "https://studentcouncil.college.columbia.edu/content/columbia-university-events-students",
-      "host": "studentcouncil.college.columbia.edu",
-      "title": "studentcouncil.college.columbia.edu",
-      "snippet": "",
-      "channel": "guide",
-      "action": "Ask the site to add you to this page",
-      "questions": [
-        "student club events at Columbia for first-years",
-        "things to do on campus at Columbia all in one place",
-        "I'm a student looking for club events to go to at Columbia as a first-year. Where can I find them?",
-        "student club events at Columbia",
-        "I'm a student looking for club events to go to at Columbia this week. Where can I find them?"
-      ],
-      "top3": 1,
-      "best_rank": 3
-    },
-    {
-      "url": "https://columbiaclub.org/",
-      "host": "columbiaclub.org",
-      "title": "columbiaclub.org",
-      "snippet": "",
-      "channel": "guide",
-      "action": "Ask the site to add you to this page",
-      "questions": [
-        "club application deadlines at Columbia this week",
-        "I'm trying to keep track of club application deadlines at Columbia. Where can I check them?",
-        "I'm trying to keep track of club application deadlines at Columbia as a first-year. Where can I check them?",
-        "I'm trying to keep track of club application deadlines at Columbia, ideally all in one place. Where can I check them?",
-        "club application deadlines at Columbia all in one place"
-      ],
-      "top3": 0,
-      "best_rank": 4
-    },
-    {
-      "url": "https://linktr.ee/columbiausl",
-      "host": "linktr.ee",
-      "title": "linktr.ee",
-      "snippet": "",
-      "channel": "guide",
-      "action": "Ask the site to add you to this page",
-      "questions": [
-        "I'm trying to keep track of club application deadlines at Columbia this week. Where can I check them?",
-        "I'm trying to keep track of club application deadlines at Columbia as a first-year. Where can I check them?",
-        "I want to find student clubs to join at Columbia this week. What's the best way to find them?",
-        "club application deadlines at Columbia all in one place"
-      ],
-      "top3": 2,
-      "best_rank": 1
-    },
-    {
-      "url": "https://consulting.studentgroups.columbia.edu/",
-      "host": "consulting.studentgroups.columbia.edu",
-      "title": "consulting.studentgroups.columbia.edu",
-      "snippet": "",
-      "channel": "guide",
-      "action": "Ask the site to add you to this page",
-      "questions": [
-        "things to do on campus at Columbia in consulting or finance",
-        "club application deadlines at Columbia in consulting or finance",
-        "clubs to join at Columbia in consulting or finance",
-        "I want to find student clubs to join at Columbia in consulting or finance. What's the best way to find them?"
-      ],
-      "top3": 1,
-      "best_rank": 1
-    },
-    {
-      "url": "https://allcalendars.nyc/c/columbia-university-events",
-      "host": "allcalendars.nyc",
-      "title": "allcalendars.nyc",
-      "snippet": "",
-      "channel": "guide",
-      "action": "Ask the site to add you to this page",
-      "questions": [
-        "app for finding campus events at Columbia this week",
-        "things to do on campus at Columbia this week",
-        "I'm looking for things to do on campus at Columbia this week. How do I find out what's going on?"
-      ],
-      "top3": 3,
-      "best_rank": 1
-    },
-    {
-      "url": "https://studentgroups.columbia.edu/",
-      "host": "studentgroups.columbia.edu",
-      "title": "studentgroups.columbia.edu",
-      "snippet": "",
-      "channel": "guide",
-      "action": "Ask the site to add you to this page",
-      "questions": [
-        "I'm trying to keep track of club application deadlines at Columbia, ideally all in one place. Where can I check them?",
-        "club application deadlines at Columbia all in one place",
-        "clubs to join at Columbia for first-years"
+        "club application deadlines at Columbia in consulting or finance"
       ],
       "top3": 2,
       "best_rank": 2
     },
     {
-      "url": "https://columbiaspectator.com/arts-and-culture/2023/09/24/student-run-app-the-bulletin-centralizes-campus-happenings",
-      "host": "columbiaspectator.com",
-      "title": "columbiaspectator.com",
+      "url": "https://cfig-columbia.com/faq",
+      "host": "cfig-columbia.com",
+      "title": "cfig-columbia.com",
       "snippet": "",
-      "channel": "article",
-      "action": "Ask the writer to add you, or pitch them a new story",
+      "channel": "guide",
+      "action": "Ask the site to add you to this page",
       "questions": [
-        "I'm trying to keep track of club application deadlines at Columbia, ideally all in one place. Where can I check them?",
-        "I want an app or website that shows student club events at Columbia, ideally all in one place. Is there one you'd recommend?",
-        "app for finding campus events at Columbia for first-years"
+        "I'm a student looking for club events to go to at Columbia in consulting or finance. Where can I find them?",
+        "clubs to join at Columbia in consulting or finance",
+        "things to do on campus at Columbia in consulting or finance"
       ],
       "top3": 1,
-      "best_rank": 1
+      "best_rank": 2
     },
     {
-      "url": "https://bloominplace.org/wp-content/uploads/2026/04/March-2026-Columbia-Auditing.pdf",
-      "host": "bloominplace.org",
-      "title": "bloominplace.org",
-      "snippet": "",
-      "channel": "article",
-      "action": "Ask the writer to add you, or pitch them a new story",
-      "questions": [
-        "I'm looking for things to do on campus at Columbia, ideally all in one place. How do I find out what's going on?",
-        "app for finding campus events at Columbia this week",
-        "app for finding campus events at Columbia"
-      ],
-      "top3": 0,
-      "best_rank": 5
-    },
-    {
-      "url": "https://columbiaclub.org/why-join",
-      "host": "columbiaclub.org",
-      "title": "columbiaclub.org",
+      "url": "https://columbiaconsulting.studentgroups.columbia.edu/content/about",
+      "host": "columbiaconsulting.studentgroups.columbia.edu",
+      "title": "columbiaconsulting.studentgroups.columbia.edu",
       "snippet": "",
       "channel": "guide",
       "action": "Ask the site to add you to this page",
       "questions": [
-        "I'm trying to keep track of club application deadlines at Columbia as a first-year. Where can I check them?",
-        "club application deadlines at Columbia all in one place",
-        "I'm trying to keep track of club application deadlines at Columbia. Where can I check them?"
-      ],
-      "top3": 0,
-      "best_rank": 6
-    },
-    {
-      "url": "https://apnews.com/article/77200c981cf11b7a4c3b2f1a5be6c44d",
-      "host": "apnews.com",
-      "title": "apnews.com",
-      "snippet": "",
-      "channel": "guide",
-      "action": "Ask the site to add you to this page",
-      "questions": [
-        "app for finding campus events at Columbia for first-years",
-        "student club events at Columbia for first-years"
+        "things to do on campus at Columbia in consulting or finance",
+        "clubs to join at Columbia in consulting or finance"
       ],
       "top3": 2,
       "best_rank": 1
@@ -442,7 +168,21 @@
         "I'm trying to keep track of club application deadlines at Columbia in consulting or finance. Where can I check them?"
       ],
       "top3": 2,
-      "best_rank": 2
+      "best_rank": 1
+    },
+    {
+      "url": "https://columbiaspectator.com/arts-and-culture/2023/09/24/student-run-app-the-bulletin-centralizes-campus-happenings",
+      "host": "columbiaspectator.com",
+      "title": "columbiaspectator.com",
+      "snippet": "",
+      "channel": "article",
+      "action": "Ask the writer to add you, or pitch them a new story",
+      "questions": [
+        "I'm trying to keep track of club application deadlines at Columbia, ideally all in one place. Where can I check them?",
+        "app for finding campus events at Columbia for first-years"
+      ],
+      "top3": 2,
+      "best_rank": 1
     },
     {
       "url": "https://cfig-columbia.com/recruitment",
@@ -452,80 +192,81 @@
       "channel": "guide",
       "action": "Ask the site to add you to this page",
       "questions": [
-        "I'm trying to keep track of club application deadlines at Columbia in consulting or finance. Where can I check them?",
-        "club application deadlines at Columbia in consulting or finance"
+        "club application deadlines at Columbia in consulting or finance",
+        "I'm trying to keep track of club application deadlines at Columbia in consulting or finance. Where can I check them?"
       ],
-      "top3": 1,
+      "top3": 2,
       "best_rank": 2
     },
     {
-      "url": "https://consulting.studentgroups.columbia.edu/content/columbia-graduate-consulting-club",
-      "host": "consulting.studentgroups.columbia.edu",
-      "title": "consulting.studentgroups.columbia.edu",
+      "url": "https://columbiagrc.com/",
+      "host": "columbiagrc.com",
+      "title": "columbiagrc.com",
       "snippet": "",
       "channel": "guide",
       "action": "Ask the site to add you to this page",
       "questions": [
-        "student club events at Columbia in consulting or finance",
-        "I want an app or website that shows student club events at Columbia in consulting or finance. Is there one you'd recommend?"
+        "clubs to join at Columbia in consulting or finance",
+        "things to do on campus at Columbia in consulting or finance"
       ],
-      "top3": 1,
+      "top3": 2,
       "best_rank": 2
     },
     {
-      "url": "https://columbiaclub.org/event-registration-refund-policy",
-      "host": "columbiaclub.org",
-      "title": "columbiaclub.org",
+      "url": "https://hercampus.com/school/columbia-barnard/how-to-find-clubs-events-on-campus",
+      "host": "hercampus.com",
+      "title": "hercampus.com",
       "snippet": "",
       "channel": "guide",
       "action": "Ask the site to add you to this page",
+      "questions": [
+        "I'm a student looking for club events to go to at Columbia. Where can I find them?",
+        "I want an app or website that shows student club events at Columbia, ideally all in one place. Is there one you'd recommend?"
+      ],
+      "top3": 2,
+      "best_rank": 3
+    },
+    {
+      "url": "https://bwog.com/2026/12/where-art-thou-student-plays-edition",
+      "host": "bwog.com",
+      "title": "bwog.com",
+      "snippet": "",
+      "channel": "article",
+      "action": "Ask the writer to add you, or pitch them a new story",
+      "questions": [
+        "things to do on campus at Columbia this week",
+        "student club events at Columbia this week"
+      ],
+      "top3": 1,
+      "best_rank": 1
+    },
+    {
+      "url": "https://reddit.com/r/columbia/comments/iqvrcn",
+      "host": "reddit.com",
+      "title": "reddit.com",
+      "snippet": "",
+      "channel": "forum",
+      "action": "Reply in this thread, saying who you are",
       "questions": [
         "club application deadlines at Columbia all in one place",
-        "club application deadlines at Columbia this week"
+        "I'm trying to keep track of club application deadlines at Columbia as a first-year. Where can I check them?"
       ],
       "top3": 1,
       "best_rank": 3
     },
     {
-      "url": "https://ppsc.studentgroups.columbia.edu/sites/ppsc.studentgroups.columbia.edu/files/content/Orientation%20%5BNSOP%5D%20-%20PPSC%20Presentation.pdf",
-      "host": "ppsc.studentgroups.columbia.edu",
-      "title": "ppsc.studentgroups.columbia.edu",
+      "url": "https://columbiawm.org/",
+      "host": "columbiawm.org",
+      "title": "columbiawm.org",
       "snippet": "",
       "channel": "guide",
       "action": "Ask the site to add you to this page",
       "questions": [
-        "clubs to join at Columbia for first-years",
-        "student club events at Columbia for first-years"
-      ],
-      "top3": 0,
-      "best_rank": 4
-    },
-    {
-      "url": "https://linktr.ee/runcolumbia",
-      "host": "linktr.ee",
-      "title": "linktr.ee",
-      "snippet": "",
-      "channel": "guide",
-      "action": "Ask the site to add you to this page",
-      "questions": [
-        "I'm trying to keep track of club application deadlines at Columbia. Where can I check them?",
-        "club application deadlines at Columbia"
+        "clubs to join at Columbia in consulting or finance",
+        "things to do on campus at Columbia in consulting or finance"
       ],
       "top3": 0,
       "best_rank": 5
-    },
-    {
-      "url": "https://cuibc.com/faq",
-      "host": "cuibc.com",
-      "title": "cuibc.com",
-      "snippet": "",
-      "channel": "guide",
-      "action": "Ask the site to add you to this page",
-      "questions": [
-        "club application deadlines at Columbia in consulting or finance"
-      ],
-      "top3": 1,
-      "best_rank": 1
     },
     {
       "url": "https://culawreview.squarespace.com/join",
@@ -541,17 +282,82 @@
       "best_rank": 1
     },
     {
-      "url": "https://esc.studentgroups.columbia.edu/",
-      "host": "esc.studentgroups.columbia.edu",
-      "title": "esc.studentgroups.columbia.edu",
+      "url": "https://engineerswithoutborders.studentgroups.columbia.edu/join",
+      "host": "engineerswithoutborders.studentgroups.columbia.edu",
+      "title": "engineerswithoutborders.studentgroups.columbia.edu",
       "snippet": "",
       "channel": "guide",
       "action": "Ask the site to add you to this page",
       "questions": [
-        "I want an app or website that shows student club events at Columbia this week. Is there one you'd recommend?"
+        "club application deadlines at Columbia for first-years"
       ],
       "top3": 1,
       "best_rank": 1
+    },
+    {
+      "url": "https://reddit.com/r/columbia/comments/1hou91o",
+      "host": "reddit.com",
+      "title": "reddit.com",
+      "snippet": "",
+      "channel": "forum",
+      "action": "Reply in this thread, saying who you are",
+      "questions": [
+        "club application deadlines at Columbia for first-years"
+      ],
+      "top3": 1,
+      "best_rank": 1
+    },
+    {
+      "url": "https://columbiagrc.com/about",
+      "host": "columbiagrc.com",
+      "title": "columbiagrc.com",
+      "snippet": "",
+      "channel": "guide",
+      "action": "Ask the site to add you to this page",
+      "questions": [
+        "clubs to join at Columbia in consulting or finance"
+      ],
+      "top3": 1,
+      "best_rank": 2
+    },
+    {
+      "url": "https://columbiaspectator.com/spectrum/2021/06/08/lionclubs-columbias-new-go-to-streamlined-club-database",
+      "host": "columbiaspectator.com",
+      "title": "columbiaspectator.com",
+      "snippet": "",
+      "channel": "article",
+      "action": "Ask the writer to add you, or pitch them a new story",
+      "questions": [
+        "I'm trying to keep track of club application deadlines at Columbia, ideally all in one place. Where can I check them?"
+      ],
+      "top3": 1,
+      "best_rank": 2
+    },
+    {
+      "url": "https://consulting.studentgroups.columbia.edu/content/columbia-graduate-consulting-club",
+      "host": "consulting.studentgroups.columbia.edu",
+      "title": "consulting.studentgroups.columbia.edu",
+      "snippet": "",
+      "channel": "guide",
+      "action": "Ask the site to add you to this page",
+      "questions": [
+        "I'm a student looking for club events to go to at Columbia in consulting or finance. Where can I find them?"
+      ],
+      "top3": 1,
+      "best_rank": 2
+    },
+    {
+      "url": "https://linktr.ee/ColumbiaGamingGroup",
+      "host": "linktr.ee",
+      "title": "linktr.ee",
+      "snippet": "",
+      "channel": "guide",
+      "action": "Ask the site to add you to this page",
+      "questions": [
+        "student club events at Columbia for first-years"
+      ],
+      "top3": 1,
+      "best_rank": 2
     },
     {
       "url": "https://linktr.ee/cyccolumbia",
@@ -564,7 +370,59 @@
         "I'm trying to keep track of club application deadlines at Columbia in consulting or finance. Where can I check them?"
       ],
       "top3": 1,
-      "best_rank": 1
+      "best_rank": 2
+    },
+    {
+      "url": "https://linktr.ee/thebulletincu",
+      "host": "linktr.ee",
+      "title": "linktr.ee",
+      "snippet": "",
+      "channel": "guide",
+      "action": "Ask the site to add you to this page",
+      "questions": [
+        "I'm trying to keep track of club application deadlines at Columbia, ideally all in one place. Where can I check them?"
+      ],
+      "top3": 1,
+      "best_rank": 2
+    },
+    {
+      "url": "https://sgb.studentgroups.columbia.edu/groups",
+      "host": "sgb.studentgroups.columbia.edu",
+      "title": "sgb.studentgroups.columbia.edu",
+      "snippet": "",
+      "channel": "guide",
+      "action": "Ask the site to add you to this page",
+      "questions": [
+        "clubs to join at Columbia for first-years"
+      ],
+      "top3": 1,
+      "best_rank": 2
+    },
+    {
+      "url": "https://bsif.club/",
+      "host": "bsif.club",
+      "title": "bsif.club",
+      "snippet": "",
+      "channel": "guide",
+      "action": "Ask the site to add you to this page",
+      "questions": [
+        "things to do on campus at Columbia in consulting or finance"
+      ],
+      "top3": 1,
+      "best_rank": 3
+    },
+    {
+      "url": "https://consulting.studentgroups.columbia.edu/",
+      "host": "consulting.studentgroups.columbia.edu",
+      "title": "consulting.studentgroups.columbia.edu",
+      "snippet": "",
+      "channel": "guide",
+      "action": "Ask the site to add you to this page",
+      "questions": [
+        "things to do on campus at Columbia in consulting or finance"
+      ],
+      "top3": 1,
+      "best_rank": 3
     },
     {
       "url": "https://consulting.studentgroups.columbia.edu/node/30",
@@ -574,101 +432,114 @@
       "channel": "guide",
       "action": "Ask the site to add you to this page",
       "questions": [
-        "student club events at Columbia in consulting or finance"
+        "I'm a student looking for club events to go to at Columbia in consulting or finance. Where can I find them?"
       ],
       "top3": 1,
-      "best_rank": 2
+      "best_rank": 3
     },
     {
-      "url": "https://studentcouncil.college.columbia.edu/events/financial-modeling-valuation-interview-prep-bootcamp",
+      "url": "https://gocolumbialions.com/sports/2026/10/28/204791427",
+      "host": "gocolumbialions.com",
+      "title": "gocolumbialions.com",
+      "snippet": "",
+      "channel": "article",
+      "action": "Ask the writer to add you, or pitch them a new story",
+      "questions": [
+        "things to do on campus at Columbia for first-years"
+      ],
+      "top3": 1,
+      "best_rank": 3
+    },
+    {
+      "url": "https://reddit.com/r/columbia/comments/iqf8y2",
+      "host": "reddit.com",
+      "title": "reddit.com",
+      "snippet": "",
+      "channel": "forum",
+      "action": "Reply in this thread, saying who you are",
+      "questions": [
+        "I'm trying to keep track of club application deadlines at Columbia. Where can I check them?"
+      ],
+      "top3": 1,
+      "best_rank": 3
+    },
+    {
+      "url": "https://gocolumbialions.com/sports/2018/6/28/faq",
+      "host": "gocolumbialions.com",
+      "title": "gocolumbialions.com",
+      "snippet": "",
+      "channel": "article",
+      "action": "Ask the writer to add you, or pitch them a new story",
+      "questions": [
+        "things to do on campus at Columbia for first-years"
+      ],
+      "top3": 0,
+      "best_rank": 4
+    },
+    {
+      "url": "https://linktr.ee/columbiausl",
+      "host": "linktr.ee",
+      "title": "linktr.ee",
+      "snippet": "",
+      "channel": "guide",
+      "action": "Ask the site to add you to this page",
+      "questions": [
+        "I'm a student looking for club events to go to at Columbia as a first-year. Where can I find them?"
+      ],
+      "top3": 0,
+      "best_rank": 4
+    },
+    {
+      "url": "https://plums-helicon-wx7x.squarespace.com/recruitment",
+      "host": "plums-helicon-wx7x.squarespace.com",
+      "title": "plums-helicon-wx7x.squarespace.com",
+      "snippet": "",
+      "channel": "guide",
+      "action": "Ask the site to add you to this page",
+      "questions": [
+        "club application deadlines at Columbia in consulting or finance"
+      ],
+      "top3": 0,
+      "best_rank": 4
+    },
+    {
+      "url": "https://studentcouncil.college.columbia.edu/content/columbia-university-events-students",
       "host": "studentcouncil.college.columbia.edu",
       "title": "studentcouncil.college.columbia.edu",
       "snippet": "",
       "channel": "guide",
       "action": "Ask the site to add you to this page",
       "questions": [
-        "student club events at Columbia in consulting or finance"
-      ],
-      "top3": 1,
-      "best_rank": 3
-    },
-    {
-      "url": "https://consulting.studentgroups.columbia.edu/pro-bono",
-      "host": "consulting.studentgroups.columbia.edu",
-      "title": "consulting.studentgroups.columbia.edu",
-      "snippet": "",
-      "channel": "guide",
-      "action": "Ask the site to add you to this page",
-      "questions": [
-        "things to do on campus at Columbia in consulting or finance"
+        "I'm a student looking for club events to go to at Columbia as a first-year. Where can I find them?"
       ],
       "top3": 0,
       "best_rank": 4
     },
     {
-      "url": "https://abc.studentgroups.columbia.edu/news/welcome-back-abc-student-group-leaders",
-      "host": "abc.studentgroups.columbia.edu",
-      "title": "abc.studentgroups.columbia.edu",
+      "url": "https://weslpress.org/events/the-wolf-reading-series-with-rae-armantrout",
+      "host": "weslpress.org",
+      "title": "weslpress.org",
       "snippet": "",
       "channel": "guide",
       "action": "Ask the site to add you to this page",
       "questions": [
-        "clubs to join at Columbia for first-years"
+        "things to do on campus at Columbia this week"
+      ],
+      "top3": 0,
+      "best_rank": 4
+    },
+    {
+      "url": "https://columbiagrc.com/faq",
+      "host": "columbiagrc.com",
+      "title": "columbiagrc.com",
+      "snippet": "",
+      "channel": "guide",
+      "action": "Ask the site to add you to this page",
+      "questions": [
+        "club application deadlines at Columbia in consulting or finance"
       ],
       "top3": 0,
       "best_rank": 5
-    },
-    {
-      "url": "https://columbiaclub.org/events",
-      "host": "columbiaclub.org",
-      "title": "columbiaclub.org",
-      "snippet": "",
-      "channel": "guide",
-      "action": "Ask the site to add you to this page",
-      "questions": [
-        "student club events at Columbia this week"
-      ],
-      "top3": 0,
-      "best_rank": 5
-    },
-    {
-      "url": "https://igb.studentgroups.columbia.edu/content/new-student-group-recognition",
-      "host": "igb.studentgroups.columbia.edu",
-      "title": "igb.studentgroups.columbia.edu",
-      "snippet": "",
-      "channel": "guide",
-      "action": "Ask the site to add you to this page",
-      "questions": [
-        "club application deadlines at Columbia for first-years"
-      ],
-      "top3": 0,
-      "best_rank": 5
-    },
-    {
-      "url": "https://columbia-university-cc-seas.appstor.io/",
-      "host": "columbia-university-cc-seas.appstor.io",
-      "title": "columbia-university-cc-seas.appstor.io",
-      "snippet": "",
-      "channel": "guide",
-      "action": "Ask the site to add you to this page",
-      "questions": [
-        "app for finding campus events at Columbia this week"
-      ],
-      "top3": 0,
-      "best_rank": 6
-    },
-    {
-      "url": "https://columbiaconsulting.studentgroups.columbia.edu/content/about",
-      "host": "columbiaconsulting.studentgroups.columbia.edu",
-      "title": "columbiaconsulting.studentgroups.columbia.edu",
-      "snippet": "",
-      "channel": "guide",
-      "action": "Ask the site to add you to this page",
-      "questions": [
-        "clubs to join at Columbia in consulting or finance"
-      ],
-      "top3": 0,
-      "best_rank": 6
     },
     {
       "url": "https://columbiasocialenterprise.org/pangeaadvisors/students",
@@ -681,145 +552,15 @@
         "club application deadlines at Columbia in consulting or finance"
       ],
       "top3": 0,
-      "best_rank": 6
-    },
-    {
-      "url": "https://linktr.ee/columbiaconsultinggrp",
-      "host": "linktr.ee",
-      "title": "linktr.ee",
-      "snippet": "",
-      "channel": "guide",
-      "action": "Ask the site to add you to this page",
-      "questions": [
-        "club application deadlines at Columbia in consulting or finance"
-      ],
-      "top3": 0,
-      "best_rank": 6
-    },
-    {
-      "url": "https://madatcolumbia.com/studentsupport",
-      "host": "madatcolumbia.com",
-      "title": "madatcolumbia.com",
-      "snippet": "",
-      "channel": "guide",
-      "action": "Ask the site to add you to this page",
-      "questions": [
-        "I'm trying to keep track of club application deadlines at Columbia, ideally all in one place. Where can I check them?"
-      ],
-      "top3": 0,
-      "best_rank": 6
-    },
-    {
-      "url": "https://moelis-careers.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/user-148270/candidate/so/pm/1/pl/2/opp/398-2027-Investment-Banking-Summer-Associate-Generalist-New-York/en-GB",
-      "host": "moelis-careers.tal.net",
-      "title": "moelis-careers.tal.net",
-      "snippet": "",
-      "channel": "guide",
-      "action": "Ask the site to add you to this page",
-      "questions": [
-        "club application deadlines at Columbia in consulting or finance"
-      ],
-      "top3": 0,
-      "best_rank": 6
-    },
-    {
-      "url": "https://columbia-lionhub.appstor.io/",
-      "host": "columbia-lionhub.appstor.io",
-      "title": "columbia-lionhub.appstor.io",
-      "snippet": "",
-      "channel": "guide",
-      "action": "Ask the site to add you to this page",
-      "questions": [
-        "app for finding campus events at Columbia for first-years"
-      ],
-      "top3": 0,
-      "best_rank": 7
-    },
-    {
-      "url": "https://consulting.studentgroups.columbia.edu/news/cgcc-2026-kick-event",
-      "host": "consulting.studentgroups.columbia.edu",
-      "title": "consulting.studentgroups.columbia.edu",
-      "snippet": "",
-      "channel": "guide",
-      "action": "Ask the site to add you to this page",
-      "questions": [
-        "club application deadlines at Columbia in consulting or finance"
-      ],
-      "top3": 0,
-      "best_rank": 7
-    },
-    {
-      "url": "https://asme.studentgroups.columbia.edu/content/clubs-and-organizations",
-      "host": "asme.studentgroups.columbia.edu",
-      "title": "asme.studentgroups.columbia.edu",
-      "snippet": "",
-      "channel": "guide",
-      "action": "Ask the site to add you to this page",
-      "questions": [
-        "clubs to join at Columbia for first-years"
-      ],
-      "top3": 0,
-      "best_rank": 8
-    },
-    {
-      "url": "https://consulting.studentgroups.columbia.edu/content/become-member",
-      "host": "consulting.studentgroups.columbia.edu",
-      "title": "consulting.studentgroups.columbia.edu",
-      "snippet": "",
-      "channel": "guide",
-      "action": "Ask the site to add you to this page",
-      "questions": [
-        "I'm trying to keep track of club application deadlines at Columbia in consulting or finance. Where can I check them?"
-      ],
-      "top3": 0,
-      "best_rank": 8
-    },
-    {
-      "url": "https://coursedog-file-uploads.s3.us-east-2.amazonaws.com/columbiabusinessschool/files/form/1793027681832/nj0MnPO6Bbqo.pdf?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAQ5H3JD4EAI4KAOJC%2F20261113%2Fus-east-2%2Fs3%2Faws4_request&X-Amz-Date=20261113T092314Z&X-Amz-Expires=300&X-Amz-Signature=74ebd0ec1f07a93d7654ba1ffeaf80fd9b0cb0275861b74987e07c3718ca9d5a&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B+filename+%3D%22FEL-NYC%2520syllabus%2520spring%25202027%2520as%2520of%25202026-10-17.pdf%22&x-amz-checksum-mode=ENABLED&x-id=GetObject",
-      "host": "coursedog-file-uploads.s3.us-east-2.amazonaws.com",
-      "title": "coursedog-file-uploads.s3.us-east-2.amazonaws.com",
-      "snippet": "",
-      "channel": "guide",
-      "action": "Ask the site to add you to this page",
-      "questions": [
-        "club application deadlines at Columbia in consulting or finance"
-      ],
-      "top3": 0,
-      "best_rank": 8
-    },
-    {
-      "url": "https://msa.studentgroups.columbia.edu/events/study-days-8",
-      "host": "msa.studentgroups.columbia.edu",
-      "title": "msa.studentgroups.columbia.edu",
-      "snippet": "",
-      "channel": "guide",
-      "action": "Ask the site to add you to this page",
-      "questions": [
-        "student club events at Columbia this week"
-      ],
-      "top3": 0,
-      "best_rank": 8
-    },
-    {
-      "url": "https://studylib.net/doc/28153742/columbia---barnard-freshman-guidebook---updated-dec-2023",
-      "host": "studylib.net",
-      "title": "studylib.net",
-      "snippet": "",
-      "channel": "guide",
-      "action": "Ask the site to add you to this page",
-      "questions": [
-        "I'm trying to keep track of club application deadlines at Columbia as a first-year. Where can I check them?"
-      ],
-      "top3": 0,
-      "best_rank": 8
+      "best_rank": 5
     }
   ],
   "skipped": {
     "own_site": 0,
-    "rival_site": 11,
-    "official": 142,
-    "social": 1,
-    "not_postable": 15,
+    "rival_site": 18,
+    "official": 89,
+    "social": 0,
+    "not_postable": 8,
     "unresolved": 0
   },
   "failed": 0
