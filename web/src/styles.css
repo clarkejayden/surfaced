@@ -819,6 +819,7 @@ img { max-width: 100%; }
 .why-text h4 { margin: 8px 0 0; font-size: 14px; font-weight: 600; }
 .why-text .why-li { position: relative; padding-left: 18px; color: var(--ink-2, #444); }
 .why-text .why-li::before { content: ""; position: absolute; left: 4px; top: .7em; width: 5px; height: 5px; border-radius: 50%; background: var(--you, #6d5cff); }
+.why-where { display: inline-block; margin-right: 6px; padding: 0 7px; border-radius: 6px; background: var(--paper-2, #f2f1ee); color: var(--ink-2, #444); font-size: 12px; font-weight: 500; line-height: 1.7; vertical-align: 1px; }
 .why-caret { display: inline-block; width: 2px; height: 1em; margin-left: 2px; vertical-align: -2px; background: var(--you, #6d5cff); animation: why-blink 1s steps(2) infinite; }
 @keyframes why-blink { to { opacity: 0; } }
 @media (prefers-reduced-motion: reduce) { .why-caret { animation: none; } }

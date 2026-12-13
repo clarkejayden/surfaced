@@ -142,13 +142,13 @@ You get the questions AI still leaves them out of, the places it names instead, 
 - out_of_reach: competitors' own sites, news and editorial pieces, forums. Nothing to change there.
 Sources marked "?" need your judgement: decide which of the three they are.
 
-Read the few pages that matter most (at most 6): the ones cited most often, and the guides or lists where the business could appear. Note whether each mentions the business. After each page you read, write one short sentence saying what it shows, e.g. "Tripadvisor's late-night list has 9 places; Pastis isn't one." The owner watches these appear as you work.
+Read the few pages that matter most (at most 6): the ones cited most often, and the guides or lists where the business could appear. Note whether each mentions the business. With each read, say in looking_for what you want to learn from the page, e.g. "whether Pastis is on Tripadvisor's late-night list": the owner sees it as you work, and we tell them whether the page mentions the business once it's read.
 
 Then call report once with:
 - summary: two sentences for the owner, plain and specific: what's holding them back and the most useful thing to do.
 - every source with its kind, whether it mentions the business (null if you didn't read it), and a short note on what it says or why it matters.
 - cant_fix: what can't be fixed and why, plainly. Don't soften it.
-- actions: 3 to 6 concrete steps, best first, each saying where (a site or page) and why, tied to the sources above. Prefer the owner's own pages and reachable guides.
+- actions: 3 to 6 concrete steps, best first, each saying where (a site or page, in a few words, no brackets) and why, tied to the sources above. Prefer the owner's own pages and reachable guides.
 - closest: the questions where they're closest to being named, worth working on first.
 Keep any text between tool calls to one short sentence: the owner sees it as a step.`;
 
@@ -157,7 +157,12 @@ const tools: Anthropic.Beta.BetaTool[] = [
     name: "read_webpage",
     description: "Read a cited page as text (the first ~6,000 characters): what it recommends, and whether it mentions the business.",
     strict: true,
-    input_schema: { type: "object", properties: { url: { type: "string" } }, required: ["url"], additionalProperties: false },
+    input_schema: {
+      type: "object",
+      properties: { url: { type: "string" }, looking_for: { type: "string", description: "What you want to learn from this page, in a few words. The owner sees it." } },
+      required: ["url", "looking_for"],
+      additionalProperties: false,
+    },
   },
   {
     name: "report",
@@ -205,6 +210,13 @@ const tools: Anthropic.Beta.BetaTool[] = [
 ];
 
 const MAX_READS = 6;
+
+/** Does this text mention the business? Case, punctuation and curly quotes ignored ("Joe's Pizza" matches "JOE’S PIZZA"). */
+export function mentionsName(text: string, name: string): boolean {
+  const norm = (t: string) => ` ${t.toLowerCase().replace(/[’']/g, "").replace(/[^a-z0-9]+/g, " ").trim()} `;
+  const n = norm(name).trim();
+  return !!n && norm(text).includes(` ${n} `);
+}
 type Note = (message: string, activity?: Activity) => void;
 
 /** The facts the agent starts from, as text. */
@@ -276,9 +288,18 @@ export async function diagnoseWithAgent(input: DiagnoseInput, note: Note, client
           continue;
         }
         reads++;
-        note(`Reading ${hostOf(url)}`, { kind: "agent", action: "read", text: url });
+        const why = String(args.looking_for ?? "").trim();
+        note(`Reading ${hostOf(url)}${why ? `: ${why}` : ""}`, { kind: "agent", action: "read", text: url });
         const page = await fetchMarkdown(url, { readable: true }).catch(() => undefined);
-        results.push({ type: "tool_result", tool_use_id: c.id, content: page && page.status < 400 && page.markdown.trim() ? page.markdown.slice(0, 6000) : "The page didn't load." });
+        const text = page && page.status < 400 ? page.markdown.trim() : "";
+        // Every read ends in a line the owner can see, written from the page itself rather than left to the agent.
+        const said = !text
+          ? `${hostOf(url)} didn't load, so the agent works from what AI said about it.`
+          : mentionsName(text, input.business.name)
+            ? `${hostOf(url)} mentions ${input.business.name}.`
+            : `${hostOf(url)} doesn't mention ${input.business.name}.`;
+        note(said, { kind: "agent", action: "note", text: said });
+        results.push({ type: "tool_result", tool_use_id: c.id, content: text ? text.slice(0, 6000) : "The page didn't load." });
       } else results.push({ type: "tool_result", tool_use_id: c.id, content: `Unknown tool ${c.name}` });
     }
     messages.push({ role: "user", content: results });
