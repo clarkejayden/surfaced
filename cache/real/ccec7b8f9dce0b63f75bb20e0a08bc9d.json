@@ -1,0 +1,42 @@
+{
+  "key": {
+    "v": 2,
+    "engine": "chatgpt",
+    "query": "I want an app or website that shows student club events at Columbia in consulting or finance. Is there one you'd recommend?",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 1,
+    "model": "gpt-6.1-terra",
+    "stringChatGpt": false
+  },
+  "saved_at": "2026-12-12T23:41:58.628Z",
+  "value": {
+    "engine": "chatgpt",
+    "query": "I want an app or website that shows student club events at Columbia in consulting or finance. Is there one you'd recommend?",
+    "run": 1,
+    "text": "Yes—I’d start with **Columbia LionHub**, especially if you’re an undergraduate. It has both a website and an app for finding student organizations and events. ([lionhub.columbia.edu](https://lionhub.columbia.edu/club_signup?category_tags=&group_type=86689&view=all&utm_source=openai))\n\nSearch for “consulting,” “finance,” or “investment.” Two groups to look up are the **Columbia Financial Investment Group** and **Columbia Global Research and Consulting Group**. Then check their event listings. ([lionhub.columbia.edu](https://lionhub.columbia.edu/club_signup?category_tags=&group_type=86689&view=all&utm_source=openai))\n\nIf you’re at **Columbia Business School**, its separate **CampusGroups** platform is a better starting point for CBS student events. ([groups.gsb.columbia.edu](https://groups.gsb.columbia.edu/home_login?utm_source=openai))",
+    "citations": [
+      {
+        "url": "https://lionhub.columbia.edu/club_signup?category_tags=&group_type=86689&view=all",
+        "title": "Columbia",
+        "snippet": "([lionhub.columbia.edu](https://lionhub.columbia.edu/club_signup?category_tags=&group_type=86689&view=all&utm_source=openai))"
+      },
+      {
+        "url": "https://lionhub.columbia.edu/club_signup?category_tags=&group_type=86689&view=all",
+        "title": "Columbia",
+        "snippet": "([lionhub.columbia.edu](https://lionhub.columbia.edu/club_signup?category_tags=&group_type=86689&view=all&utm_source=openai))"
+      },
+      {
+        "url": "https://groups.gsb.columbia.edu/home_login",
+        "title": "Columbia Business School",
+        "snippet": "([groups.gsb.columbia.edu](https://groups.gsb.columbia.edu/home_login?utm_source=openai))"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-12T23:41:45.923Z"
+  }
+}

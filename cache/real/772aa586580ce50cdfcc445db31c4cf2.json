@@ -1,0 +1,37 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "club application deadlines at Columbia this week",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 0
+  },
+  "saved_at": "2026-12-12T23:39:53.463Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "club application deadlines at Columbia this week",
+    "run": 0,
+    "text": " There is no central university-wide list of club application deadlines for this week at Columbia University (December 6–12, 2026 in New York, NY), since individual clubs set their own recruitment schedules. Also, Columbia is right at the end of the fall semester—with study days and final exams running in mid-to-late December—so major club recruitment is mostly paused until January.\n\nA few practical ways to check specific clubs right now:\n\n- Individual club pages: Check the Instagram accounts, websites, or newsletters of the specific clubs you want to join, as recruiting timelines vary widely by group.\n- New club applications (CBS): For starting a new club at Columbia Business School, the fall window already closed on October 30, 2026, and the next application window opens January 29, 2027 (detailed on the Columbia Business School New Club Application Process page).\n- Academic calendar context: Keep an eye on exams and end-of-term deadlines via the Columbia University Registrar Academic Calendar if you are pacing out applications around finals.\n\nIf you tell me the specific clubs you're eyeing (or your field of interest, like finance, pre-med, journalism, or performing arts) and whether you're undergrad, grad, or CBS, I can help track down their exact recruitment timelines or next application windows.\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://registrar.columbia.edu/content/academic-calendar",
+        "title": "Academic Calendar - Columbia University Registrar"
+      },
+      {
+        "url": "https://www.columbiasc.edu/koala-community/current-students/registrar/academic-calendar",
+        "title": "Academic Calendar | Columbia College"
+      },
+      {
+        "url": "https://students.business.columbia.edu/osa/sle/student-clubs/new-club-process",
+        "title": "New Club Application Process - CBS Students - Columbia University"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-12T23:39:50.210Z"
+  }
+}

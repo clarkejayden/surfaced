@@ -1,0 +1,47 @@
+{
+  "key": {
+    "v": 2,
+    "engine": "chatgpt",
+    "query": "club application deadlines at Columbia for first-years",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 1,
+    "model": "gpt-6.1-terra",
+    "stringChatGpt": false
+  },
+  "saved_at": "2026-12-12T23:41:33.886Z",
+  "value": {
+    "engine": "chatgpt",
+    "query": "club application deadlines at Columbia for first-years",
+    "run": 1,
+    "text": "Assuming you mean **Columbia University undergraduate clubs**, there isn’t one application deadline for first-years. Each club sets its own process, and some don’t require an application. For example, Engineers Without Borders says its membership form is **not** an application. ([engineerswithoutborders.studentgroups.columbia.edu](https://engineerswithoutborders.studentgroups.columbia.edu/join?utm_source=openai))\n\nFor the upcoming **spring 2027** semester:\n\n- **Columbia University EMS:** Its next sponsorship recruitment cycle is for spring, with information sessions in December. Its page doesn’t list an application deadline. ([cuems.columbia.edu](https://cuems.columbia.edu/content/joining-cuems?utm_source=openai))\n- **Club leadership roles:** A student opportunities listing shows deadlines of **December 16, 2026** for the King’s Crown Shakespeare Troupe executive board and **December 18** for a Human Rights Working Group treasurer role. These are specific positions—not general membership deadlines—and first-year eligibility isn’t stated in the listing. ([columbia.wat2do.io](https://columbia.wat2do.io/positions?utm_source=openai))\n\nTo check a particular group, look it up in Columbia’s **LionHub student-group directory** and contact its officers or check its social media for recruitment announcements. ([lionhub.columbia.edu](https://lionhub.columbia.edu/club_signup?view=all&utm_source=openai))\n\nWhich clubs or interests are you looking at—and are you asking about **spring 2027** or your first fall at Columbia? I can look for the relevant deadlines.",
+    "citations": [
+      {
+        "url": "https://engineerswithoutborders.studentgroups.columbia.edu/join",
+        "title": "Join CU-EWB | Engineers Without Borders",
+        "snippet": "([engineerswithoutborders.studentgroups.columbia.edu](https://engineerswithoutborders.studentgroups.columbia.edu/join?utm_source=openai))"
+      },
+      {
+        "url": "https://cuems.columbia.edu/content/joining-cuems",
+        "title": "Joining CUEMS | CUEMS",
+        "snippet": "([cuems.columbia.edu](https://cuems.columbia.edu/content/joining-cuems?utm_source=openai))"
+      },
+      {
+        "url": "https://columbia.wat2do.io/positions",
+        "title": "Columbia University Club Positions & Exec Roles | Wat2Do",
+        "snippet": "([columbia.wat2do.io](https://columbia.wat2do.io/positions?utm_source=openai))"
+      },
+      {
+        "url": "https://lionhub.columbia.edu/club_signup?view=all",
+        "title": "Columbia",
+        "snippet": "([lionhub.columbia.edu](https://lionhub.columbia.edu/club_signup?view=all&utm_source=openai))"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-12T23:41:18.496Z"
+  }
+}

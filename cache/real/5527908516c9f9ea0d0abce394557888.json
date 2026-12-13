@@ -1,0 +1,37 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "club application deadlines at Columbia all in one place",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 0
+  },
+  "saved_at": "2026-12-12T23:40:03.354Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "club application deadlines at Columbia all in one place",
+    "run": 0,
+    "text": " There is no single master deadline for joining individual student clubs at Columbia University in New York, NY . Most clubs set their own member recruitment windows in early fall or spring, while formal new-club recognition follows set university timelines.\n\n#### Joining Existing Clubs\n\n- Individual Club Timelines: Each club runs its own applications, tryouts, or info sessions—typically in the first few weeks of the fall and spring semesters.\n- Where to Browse & Apply: Check the Columbia Undergraduate Admissions Student Groups Directory to see active organizations and follow each group's specific instructions.\n\n#### Starting a New Club (Columbia College & SEAS)\n\n- Application Opens: Monday, February 2 (2026 cycle).\n- Application Closes: Sunday, March 8 (2026 cycle).\n- Governing Board Interviews: Wednesday, April 1 – Sunday, April 12.\n- Final Decisions & Onboarding: Final decisions by Friday, April 24; official recognition and LionHub/EMS access begin in September.\n- Official Portal: Submit proposals through the Columbia Undergraduate Student Life Create a New Student Group Page.\n\n#### Starting a New Club (Columbia Business School)\n\n- Fall Window (Second-Year Applicants): Opens Tuesday, September 8, 2026; meetings/endorsements due Friday, October 9, 2026; closes Friday, October 30, 2026.\n- Spring Window (First-Year Applicants): Opens Friday, January 29, 2027; meetings/endorsements due Friday, February 26, 2027; closes Friday, March 26, 2027.\n- Official Portal: Review requirements on the Columbia Business School New Club Application Process Page.\n\nIf you share your:\n\n- School or program (Columbia College, SEAS, CBS, or another graduate school)\n- Goal (joining an existing club vs. founding a new one)\n- Club focus area (finance, journalism, cultural, service, etc.)\n\nI can help you narrow down the exact schedules and steps you need.\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://undergrad.admissions.columbia.edu/life/here/clubs/listings",
+        "title": "Student Groups - Columbia Undergraduate Admissions"
+      },
+      {
+        "url": "https://students.business.columbia.edu/osa/sle/student-clubs/new-club-process",
+        "title": "New Club Application Process - CBS Students"
+      },
+      {
+        "url": "https://request.usestring.ai/v1/search/link/v1.eyJwIjoiL2dvdG8_dXJsPUNBRVNkZ0hFSWtYWHlUWlhVbmEyaFJOei1WNk9JTUpQVk5wbmJzS3VVejB3aUxGeDFILS0tZlZwZjNXeldRRm5yajhqVlpkU09PV0NNaEZ2eUJUQ2E5dHE3dEF0R0dTb0dNYThBbVJmbVJ4U0FUbTZENEtTRFVQcHlqUklzTnV0MW81bkYtdnlHZ1B3OFU1aGFyMGpmNm1xVmVYdU1CY1U1R0UiLCJjIjoidXMiLCJ0IjoxNzk3MTE4Nzk4fQ.tR5-uroJX9YtvPgLniaDfg",
+        "title": "Create a New Student Group"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-12T23:39:53.495Z"
+  }
+}

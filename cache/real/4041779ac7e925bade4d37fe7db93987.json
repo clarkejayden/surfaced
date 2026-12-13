@@ -1,0 +1,37 @@
+{
+  "key": {
+    "v": 2,
+    "engine": "chatgpt",
+    "query": "I want an app or website that shows student club events at Columbia in consulting or finance. Is there one you'd recommend?",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 2,
+    "model": "gpt-6.1-terra",
+    "stringChatGpt": false
+  },
+  "saved_at": "2026-12-12T23:43:25.534Z",
+  "value": {
+    "engine": "chatgpt",
+    "query": "I want an app or website that shows student club events at Columbia in consulting or finance. Is there one you'd recommend?",
+    "run": 2,
+    "text": "Yes—if you’re an **undergraduate, I’d start with Columbia LionHub**. It’s Columbia’s app and website for finding student organizations and their events. Search for **consulting**, **finance**, or **investment**; its directory includes the Columbia Financial Investment Group and Columbia Global Research and Consulting Group. ([play.google.com](https://play.google.com/store/apps/details?hl=en_US&id=com.novalsys.columbia&utm_source=openai))\n\nIf you’re at a different Columbia school, the better starting point may be **CampusGroups** for Columbia Business School or **SPS Engage** for the School of Professional Studies. ([students.business.columbia.edu](https://students.business.columbia.edu/?utm_source=openai))",
+    "citations": [
+      {
+        "url": "https://play.google.com/store/apps/details?hl=en_US&id=com.novalsys.columbia",
+        "title": "Columbia LionHub - Apps on Google Play",
+        "snippet": "([play.google.com](https://play.google.com/store/apps/details?hl=en_US&id=com.novalsys.columbia&utm_source=openai))"
+      },
+      {
+        "url": "https://students.business.columbia.edu/",
+        "title": "Columbia Business School Student Resources and Support",
+        "snippet": "([students.business.columbia.edu](https://students.business.columbia.edu/?utm_source=openai))"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-12T23:43:15.284Z"
+  }
+}

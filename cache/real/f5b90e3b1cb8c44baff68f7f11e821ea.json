@@ -1,0 +1,54 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "things to do on campus at Columbia for first-years",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 0
+  },
+  "saved_at": "2026-12-12T23:40:26.721Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "things to do on campus at Columbia for first-years",
+    "run": 0,
+    "text": "First-years at Columbia University can dive into campus life by joining student clubs at Alfred Lerner Hall, snagging free or discounted tickets through Columbia University arts programs, and finding go-to study spots in Butler Library .\n\n### Campus Hangouts & Study Spots\n\nThe hub for student clubs, events, lounges, and casual meetups between classes.\n\nGreat for late-night study sessions, big reading rooms, and checking out Rare Book & Manuscript Library exhibitions.\n\nSouth Lawn & College Walk\n\nIdeal for hanging out on the grass, catching up with hallmates, and taking in classic campus views.\n\n### Arts, Talks & Student Perks\n\n- Free & Discounted Culture: Use your student ID for free admission to over 30 NYC museums via Passport to NYC, free entry to the Lenfest Center for the Arts, and discounted or free performance tickets through Columbia's Arts Initiative and Urban New York lotteries.\n- Campus Speakers & Concerts: Watch for talks through the World Leaders Forum or Heyman Center, and music or arts events at Miller Theatre and the Wallach Art Gallery.\n- Community & Support Spaces: Check out Undergraduate Student Life for campus engagement programs and resources like FLI@Columbia for first-generation and/or low-income students.\n\n### Getting Around Easily\n\n- Campus Shuttles: Ride university shuttles (operating from 5:45 AM to 3:45 AM) to connect between Morningside, Manhattanville, and nearby stops with your CUID.\n\nIf you share what you're into most, I can tailor this further:\n\n- Interests or hobbies (arts, sports, club scene, quiet study spots)\n- Semester timing (settling in now vs. planning ahead for spring)\n- Specific goals (meeting people, exploring NYC, finding study routines)\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://www.google.com/maps/dir//2920+Broadway,+New+York,+NY+10027/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c2f63ea1bb7e83:0x1bc00fa069284ecb?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://lernerhall.columbia.edu/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//535+W+114th+St,+New+York,+NY+10027/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c2f63c31da1355:0xf11ddb8a69ec829b?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://library.columbia.edu/libraries/butler.html",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.cc-seas.columbia.edu/studentlife",
+        "title": "Undergraduate Student Life"
+      }
+    ],
+    "places": [
+      {
+        "name": "Alfred Lerner Hall",
+        "address": "2920 Broadway"
+      },
+      {
+        "name": "Butler Library",
+        "address": "535 W 114th St"
+      }
+    ],
+    "fetched_at": "2026-12-12T23:40:20.807Z"
+  }
+}

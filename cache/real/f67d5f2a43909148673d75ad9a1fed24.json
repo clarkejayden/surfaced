@@ -1,0 +1,41 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "I want to find student clubs to join at Columbia this week. What's the best way to find them?",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 1
+  },
+  "saved_at": "2026-12-12T23:41:11.422Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "I want to find student clubs to join at Columbia this week. What's the best way to find them?",
+    "run": 1,
+    "text": "The best way to find student clubs at Columbia University in New York City right now is to browse the Columbia Undergraduate Admissions Student Groups Directory to filter by interest and reach out to groups directly , while keeping in mind that December 14 is the last day of classes before study days and final exams. Because it is the end of the fall semester, most clubs are winding down regular meetings for finals, so sending an email or DM now to get on spring mailing lists is often more productive than expecting weekly sessions.\n\n#### Ways to Find & Connect This Week\n\n- Filter by category: Use the Columbia Undergraduate Admissions Student Groups Directory to sort organizations across Academic, Athletics, Cultural, Pre-Professional, Performing Arts, Media, Service, and Special Interest categories.\n- Check end-of-semester performances: Look through the Columbia Arts Initiative Events Calendar for student showcases and concerts happening around mid-December (such as Dogfight or The Play of Herod) to spot active performance and arts groups.\n- Scan campus-wide calendars: Check the Columbia University Life Events Page for student forums, workshops, and community gatherings.\n- Ask for spring onboarding: Message club leaders before finals begin on December 17 so you are already on their list for early-semester meetings and involvement fairs in January.\n\nIf you share your:\n\n- Main interests (such as pre-professional, cultural, arts, sports, or activism)\n- Student level (undergraduate, graduate, or incoming)\n\nI can narrow down specific Columbia clubs to look up and help you plan spring outreach.\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://undergrad.admissions.columbia.edu/life/here/clubs/listings",
+        "title": "Student Groups - Columbia Undergraduate Admissions"
+      },
+      {
+        "url": "https://registrar.columbia.edu/content/academic-calendar",
+        "title": "Academic Calendar - Columbia University Registrar"
+      },
+      {
+        "url": "https://universitylife.columbia.edu/events",
+        "title": "Events - Columbia University Life"
+      },
+      {
+        "url": "https://artsinitiative.columbia.edu/events/",
+        "title": "Columbia Arts Initiative Events Calendar"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-12T23:41:06.722Z"
+  }
+}

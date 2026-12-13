@@ -1,0 +1,67 @@
+{
+  "key": {
+    "v": 2,
+    "engine": "chatgpt",
+    "query": "clubs to join at Columbia in consulting or finance",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 2,
+    "model": "gpt-6.1-terra",
+    "stringChatGpt": false
+  },
+  "saved_at": "2026-12-12T23:42:53.482Z",
+  "value": {
+    "engine": "chatgpt",
+    "query": "clubs to join at Columbia in consulting or finance",
+    "run": 2,
+    "text": "Assuming you mean **Columbia University in New York** and are an undergraduate, these are good places to start:\n\n### Consulting\n\n- **Columbia Undergraduate Consulting Club** — A starting point for exploring consulting; it’s listed among Columbia’s current undergraduate pre-professional groups. ([abc.studentgroups.columbia.edu](https://abc.studentgroups.columbia.edu/content/current-groups?utm_source=openai))\n- **Columbia Global Research and Consulting Group (GRC)** — Best if you’re interested in **social-impact consulting**. Teams work on strategy, fundraising, branding, and impact evaluation for mission-driven organizations. ([columbiagrc.com](https://columbiagrc.com/?utm_source=openai))\n- **Columbia Consulting Group (CCG)** — Its website describes client projects, case practice, and consulting career preparation. Check its current recruitment status before applying. ([columbiaconsulting.studentgroups.columbia.edu](https://columbiaconsulting.studentgroups.columbia.edu/content/about?utm_source=openai))\n\n### Finance\n\n- **Columbia Financial Investment Group (CFIG)** — A broad starting point for learning finance fundamentals and meeting professionals. ([lionhub.columbia.edu](https://lionhub.columbia.edu/club_signup?view=all&utm_source=openai))\n- **Columbia Alpha Partners (CAP)** — Worth exploring for **investment banking, capital markets, and real estate**. ([lionhub.columbia.edu](https://lionhub.columbia.edu/club_signup?view=all&utm_source=openai))\n- **Columbia Undergraduate Wealth Management Club** — Focuses on investment management, financial planning, and private banking. It recruits analysts for its divisions. ([columbiawm.org](https://columbiawm.org/recruitment?utm_source=openai))\n- **Columbia Venture Partners** — An option if you’re interested in **venture capital and startups**. ([lionhub.columbia.edu](https://lionhub.columbia.edu/club_signup?group_type=9999&view=all&utm_source=openai))\n\n**My suggested first move:** Explore CFIG if you’re still figuring out finance, CAP if you’re interested in banking, and GRC if you want project-based consulting with a social-impact focus. Search the clubs on Columbia’s ([lionhub.columbia.edu](https://lionhub.columbia.edu/club_signup?view=all&utm_source=openai)) LionHub directory and check their current application requirements and deadlines.\n\nAre you an undergrad or a graduate student—and are you leaning more toward consulting, banking, or investing?",
+    "citations": [
+      {
+        "url": "https://abc.studentgroups.columbia.edu/content/current-groups",
+        "title": "Current Groups | ABC",
+        "snippet": "([abc.studentgroups.columbia.edu](https://abc.studentgroups.columbia.edu/content/current-groups?utm_source=openai))"
+      },
+      {
+        "url": "https://columbiagrc.com/",
+        "title": "Columbia Global Research & Consulting Group",
+        "snippet": "([columbiagrc.com](https://columbiagrc.com/?utm_source=openai))"
+      },
+      {
+        "url": "https://columbiaconsulting.studentgroups.columbia.edu/content/about",
+        "title": "About | Columbia Consulting Group",
+        "snippet": "([columbiaconsulting.studentgroups.columbia.edu](https://columbiaconsulting.studentgroups.columbia.edu/content/about?utm_source=openai))"
+      },
+      {
+        "url": "https://lionhub.columbia.edu/club_signup?view=all",
+        "title": "Columbia",
+        "snippet": "([lionhub.columbia.edu](https://lionhub.columbia.edu/club_signup?view=all&utm_source=openai))"
+      },
+      {
+        "url": "https://lionhub.columbia.edu/club_signup?view=all",
+        "title": "Columbia",
+        "snippet": "([lionhub.columbia.edu](https://lionhub.columbia.edu/club_signup?view=all&utm_source=openai))"
+      },
+      {
+        "url": "https://columbiawm.org/recruitment",
+        "title": "Columbia Undergraduate Wealth Management Club",
+        "snippet": "([columbiawm.org](https://columbiawm.org/recruitment?utm_source=openai))"
+      },
+      {
+        "url": "https://lionhub.columbia.edu/club_signup?group_type=9999&view=all",
+        "title": "Columbia",
+        "snippet": "([lionhub.columbia.edu](https://lionhub.columbia.edu/club_signup?group_type=9999&view=all&utm_source=openai))"
+      },
+      {
+        "url": "https://lionhub.columbia.edu/club_signup?view=all",
+        "title": "Columbia",
+        "snippet": "Search the clubs on Columbia’s ([lionhub.columbia.edu](https://lionhub.columbia.edu/club_signup?view=all&utm_source=openai)) LionHub directory and check their current application requirements and deadlines."
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-12T23:42:34.747Z"
+  }
+}

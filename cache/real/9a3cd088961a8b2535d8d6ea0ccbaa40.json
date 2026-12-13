@@ -1,0 +1,41 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "app for finding campus events at Columbia in consulting or finance",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 0
+  },
+  "saved_at": "2026-12-12T23:24:25.411Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "app for finding campus events at Columbia in consulting or finance",
+    "run": 0,
+    "text": "To track consulting and finance events at Columbia University (New York, NY), use a combination of the official student organization app, the career services platform, and club feeds :\n\nIf you share a bit more detail, I can help you narrow this down:\n\n- Student status (undergraduate, GS, SEAS, or grad/CBS) to filter eligible events\n- Focus area (investment banking, private equity, quant, management consulting, etc.)\n- Device or platform (iOS, Android, or web browser)\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://apps.apple.com/us/app/columbia-lionhub/id6789559102",
+        "title": "Columbia LionHub - App Store"
+      },
+      {
+        "url": "https://www.instagram.com/p/DdEqtZQGyzK/",
+        "title": "Come to the Finance & Consulting Career Fair to connect with 45+ ..."
+      },
+      {
+        "url": "https://www.careereducation.columbia.edu/events",
+        "title": "Events | Columbia Career Education"
+      },
+      {
+        "url": "https://lionhub.columbia.edu/events",
+        "title": "LionHub Events"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-12T23:24:18.369Z"
+  }
+}

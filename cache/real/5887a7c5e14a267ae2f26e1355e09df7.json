@@ -1,0 +1,33 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "I'm trying to keep track of club application deadlines at Columbia, ideally all in one place. Where can I check them?",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 1
+  },
+  "saved_at": "2026-12-12T23:41:33.741Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "I'm trying to keep track of club application deadlines at Columbia, ideally all in one place. Where can I check them?",
+    "run": 1,
+    "text": "There isn’t a single university-wide tracker that lists every club’s individual application deadline in one place. Each student organization at Columbia sets its own recruitment timeline, though there are a few central hubs you can use to browse clubs, check official portals, and track dates yourself :\n\n- Columbia Undergraduate Admissions Student Groups directory: Browse categorized lists of undergraduate organizations on the Columbia Undergraduate Admissions Student Groups page to find clubs you want to follow and check their individual websites or social media for application dates.\n- CampusGroups: Several Columbia programs use CampusGroups to host organization pages, memberships, and events—for example, Columbia Business School references its CBS Students New Club Application Process alongside its CampusGroups portal. You can log in with your Columbia credentials to look up specific groups and see posted events or recruitment announcements.\n- Club fairs and info sessions: Many clubs recruit heavily right at the start of the fall and spring semesters during activities fairs and info sessions, so keeping a personal spreadsheet or calendar of the clubs on your shortlist is usually the easiest way to track rolling or club-specific deadlines.\n\nIf you're looking for a specific school (like Columbia College, SEAS, or CBS) or a particular type of club, let me know and I can help narrow it down!\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://undergrad.admissions.columbia.edu/life/here/clubs/listings",
+        "title": "Student Groups"
+      },
+      {
+        "url": "https://students.business.columbia.edu/osa/sle/student-clubs/new-club-process",
+        "title": "New Club Application Process - CBS Students - Columbia University"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-12T23:41:29.459Z"
+  }
+}

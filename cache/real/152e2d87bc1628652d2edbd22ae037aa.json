@@ -1,0 +1,57 @@
+{
+  "key": {
+    "v": 2,
+    "engine": "chatgpt",
+    "query": "things to do on campus at Columbia for first-years",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 2,
+    "model": "gpt-6.1-terra",
+    "stringChatGpt": false
+  },
+  "saved_at": "2026-12-12T23:43:39.530Z",
+  "value": {
+    "engine": "chatgpt",
+    "query": "things to do on campus at Columbia for first-years",
+    "run": 2,
+    "text": "Assuming you mean **Columbia University in New York**, here are some good on-campus options for first-years—especially if you want to meet people without committing to a packed schedule:\n\n- **Try a club meeting.** Explore something familiar and something new: Columbia has groups for everything from dance and chess to engineering and community service. An introductory meeting is a low-pressure way to see whether you like the people and activities. ([undergrad.admissions.columbia.edu](https://undergrad.admissions.columbia.edu/sites/default/files/2023-08/Columbia%20Undergraduate%20Admissions%20Viewbook%202023_Web.pdf?utm_source=openai#page=67))\n- **Go to a social event.** Look for University Life events such as speed friending, dinners with strangers, craft gatherings and silent discos. They’re useful if you don’t already have a group to go with. ([universitylife.columbia.edu](https://universitylife.columbia.edu/events-council?utm_source=openai))\n- **See a student performance.** Try a play, comedy show, dance performance or a cappella concert. The Arts Initiative calendar and the Ticket and Information Center in Lerner Hall are places to look. ([artsinitiative.columbia.edu](https://artsinitiative.columbia.edu/events/?utm_source=openai))\n- **Cheer at a home game.** Basketball is an easy on-campus outing; bring your student ID. Columbia says full-time students get free admission to regular-season home games. Football games, though, are at the athletics complex north of Morningside. ([gocolumbialions.com](https://gocolumbialions.com/sports/2018/6/28/faq?utm_source=openai))\n- **Make a campus tradition of it.** Keep an eye out for events like the Varsity Show, Holi and the first-snow snowball fight on Low Plaza. ([undergrad.admissions.columbia.edu](https://undergrad.admissions.columbia.edu/sites/default/files/2023-08/Columbia%20Undergraduate%20Admissions%20Viewbook%202023_Web.pdf?utm_source=openai#page=78))\n- **Explore the arts.** Check out a concert at Miller Theatre or visit the Wallach Art Gallery at Columbia’s Manhattanville campus. ([artsinitiative.columbia.edu](https://artsinitiative.columbia.edu/museums/?utm_source=openai))\n- **Keep it casual.** Invite someone from your residence hall to grab a dining-hall meal, study at Butler, or hang out on Low Steps. You don’t need an organized event to get to know people.\n\n**Easy first-week plan:** ask someone to get a meal, attend one club meeting and go to one social or performance. Then repeat whatever was fun.\n\nAre you looking more for **making friends**, **things to do this weekend**, or **clubs to join**?",
+    "citations": [
+      {
+        "url": "https://undergrad.admissions.columbia.edu/sites/default/files/2023-08/Columbia%20Undergraduate%20Admissions%20Viewbook%202023_Web.pdf#page=67",
+        "title": "Columbia\nUniversityIN THE CITY OF NEW YORK",
+        "snippet": "([undergrad.admissions.columbia.edu](https://undergrad.admissions.columbia.edu/sites/default/files/2023-08/Columbia%20Undergraduate%20Admissions%20Viewbook%202023_Web.pdf?utm_source=openai#page=67))"
+      },
+      {
+        "url": "https://universitylife.columbia.edu/events-council",
+        "title": "University Life Events Council | University Life",
+        "snippet": "([universitylife.columbia.edu](https://universitylife.columbia.edu/events-council?utm_source=openai))"
+      },
+      {
+        "url": "https://artsinitiative.columbia.edu/events/",
+        "title": "Events Calendar - Arts Initiative at Columbia University",
+        "snippet": "([artsinitiative.columbia.edu](https://artsinitiative.columbia.edu/events/?utm_source=openai))"
+      },
+      {
+        "url": "https://gocolumbialions.com/sports/2018/6/28/faq",
+        "title": "FAQ - Columbia University Athletics",
+        "snippet": "([gocolumbialions.com](https://gocolumbialions.com/sports/2018/6/28/faq?utm_source=openai))"
+      },
+      {
+        "url": "https://undergrad.admissions.columbia.edu/sites/default/files/2023-08/Columbia%20Undergraduate%20Admissions%20Viewbook%202023_Web.pdf#page=78",
+        "title": "Columbia\nUniversityIN THE CITY OF NEW YORK",
+        "snippet": "([undergrad.admissions.columbia.edu](https://undergrad.admissions.columbia.edu/sites/default/files/2023-08/Columbia%20Undergraduate%20Admissions%20Viewbook%202023_Web.pdf?utm_source=openai#page=78))"
+      },
+      {
+        "url": "https://artsinitiative.columbia.edu/museums/",
+        "title": "Museums - Arts Initiative at Columbia University",
+        "snippet": "([artsinitiative.columbia.edu](https://artsinitiative.columbia.edu/museums/?utm_source=openai))"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-12T23:43:22.544Z"
+  }
+}

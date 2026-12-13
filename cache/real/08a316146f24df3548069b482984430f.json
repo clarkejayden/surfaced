@@ -1,0 +1,37 @@
+{
+  "key": {
+    "v": 2,
+    "engine": "chatgpt",
+    "query": "student club events at Columbia",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 0,
+    "model": "gpt-6.1-terra",
+    "stringChatGpt": false
+  },
+  "saved_at": "2026-12-12T23:39:26.872Z",
+  "value": {
+    "engine": "chatgpt",
+    "query": "student club events at Columbia",
+    "run": 0,
+    "text": "Assuming you mean **Columbia University in New York**, here are a few student-group events listed for the coming days:\n\n- **Uptown Vocal Final Concert** — Saturday, December 12, 6:30 p.m., Lerner 555.\n- **Posada Navideña** — hosted by the Mexican Students Association and ChicanX Caucus; Saturday, December 12, 7:30–9:30 p.m., Lerner 477.\n- **Holiday Treat Sale** — Columbia Undergraduate Moot Court Team; Monday, December 14, noon–7 p.m., Lerner Table Ramps.\n- **Hot Choco Night** — Columbia Queer and Asian; Monday, December 14, 8:30 p.m., Schapiro Hall SDL lounge.\n- **Clothing Swap** — Columbia/Barnard Hillel and Adamah; Tuesday, December 15, noon–4 p.m., Bishop Library at the Kraft Center. ([columbia.wat2do.io](https://columbia.wat2do.io/events))\n\nCheck the listings for RSVP and eligibility details before going. Columbia also recommends **LionLink** for its student-group event calendar. ([gs.columbia.edu](https://www.gs.columbia.edu/content/student-organizations))\n\nAre you looking for events on a particular date, or for a specific interest?",
+    "citations": [
+      {
+        "url": "https://columbia.wat2do.io/events",
+        "title": "Columbia University Networking and Social Opportunities",
+        "snippet": "([columbia.wat2do.io](https://columbia.wat2do.io/events))"
+      },
+      {
+        "url": "https://www.gs.columbia.edu/content/student-organizations",
+        "title": "Student Organizations | School of General Studies",
+        "snippet": "([gs.columbia.edu](https://www.gs.columbia.edu/content/student-organizations))"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-12T23:39:16.341Z"
+  }
+}

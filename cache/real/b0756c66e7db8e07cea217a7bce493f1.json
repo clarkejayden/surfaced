@@ -1,0 +1,57 @@
+{
+  "key": {
+    "v": 2,
+    "engine": "chatgpt",
+    "query": "things to do on campus at Columbia this week",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 2,
+    "model": "gpt-6.1-terra",
+    "stringChatGpt": false
+  },
+  "saved_at": "2026-12-12T23:43:37.279Z",
+  "value": {
+    "engine": "chatgpt",
+    "query": "things to do on campus at Columbia this week",
+    "run": 2,
+    "text": "Here are some Columbia events for **Saturday, December 12 through Friday, December 18**. I’ve included both Morningside Heights and the Manhattanville campus.\n\n- **Jazz and contemporary music festival** — **Sat, Dec. 12, starting at 3 p.m.** Student ensembles perform at Wang Pavilion in Lerner Hall. Free; non-Columbia ID holders need to register. ([alumni.columbia.edu](https://www.alumni.columbia.edu/events/fall-jazz-and-world-music-festival-free-concerts?utm_source=openai))\n- **Holiday choral concert** — **Sat, Dec. 12, 6–8 p.m.** Hear the Barnard-Columbia Chorus and Chamber Singers at St. Paul’s Chapel. Free and open to the public. ([barnard.edu](https://barnard.edu/events/holiday-choral-concert?utm_source=openai))\n- ***John Proctor Is the Villain*** — **Sat, Dec. 12 at 2 or 8 p.m.; Sun, Dec. 13 at 2 p.m.** Columbia MFA actors perform at the Lenfest Center for the Arts in Manhattanville. Check the event listing for tickets and content notes. ([lenfest.arts.columbia.edu](https://www.lenfest.arts.columbia.edu/fall-2026-events/acting-thesis-john-proctor-is-the-villain))\n- **Poetry reading with Rae Armantrout** — **Mon, Dec. 14, 7–8:30 p.m.** The Pulitzer-winning poet reads from *Safe Rooms* at the Lenfest Center. The listing has ticket information. ([lenfest.arts.columbia.edu](https://www.lenfest.arts.columbia.edu/fall-2026-events/the-wolf-reading-series-with-rae-armantrout))\n- **Holiday market** — **Thu–Fri, Dec. 17–18, 1–6 p.m.** Browse gifts and treats from local vendors at the Forum, 601 W. 125th St., in Manhattanville. ([visit.columbia.edu](https://visit.columbia.edu/events/holiday-market-lee-c-bollinger-forum?utm_source=openai))\n- **Art exhibition: *We be the luminous blues…*** — **Daily, 10 a.m.–6 p.m.** See Adama Delphine Fawundu’s banners celebrating Columbia ancestors and alumni in the Lenfest Center lobby. Open to the public. ([arts.columbia.edu](https://arts.columbia.edu/we-be-luminous-blues))\n\nAre you looking for **student social events**, or things open to visitors too?",
+    "citations": [
+      {
+        "url": "https://www.alumni.columbia.edu/events/fall-jazz-and-world-music-festival-free-concerts",
+        "title": "Fall Jazz and World Music Festival (Free Concerts) | Columbia Alumni Association",
+        "snippet": "([alumni.columbia.edu](https://www.alumni.columbia.edu/events/fall-jazz-and-world-music-festival-free-concerts?utm_source=openai))"
+      },
+      {
+        "url": "https://barnard.edu/events/holiday-choral-concert",
+        "title": "Holiday Choral Concert | Barnard College",
+        "snippet": "([barnard.edu](https://barnard.edu/events/holiday-choral-concert?utm_source=openai))"
+      },
+      {
+        "url": "https://www.lenfest.arts.columbia.edu/fall-2026-events/acting-thesis-john-proctor-is-the-villain",
+        "title": "Acting Thesis: 'John Proctor is the Villain' — Lenfest Center for the Arts",
+        "snippet": "([lenfest.arts.columbia.edu](https://www.lenfest.arts.columbia.edu/fall-2026-events/acting-thesis-john-proctor-is-the-villain))"
+      },
+      {
+        "url": "https://www.lenfest.arts.columbia.edu/fall-2026-events/the-wolf-reading-series-with-rae-armantrout",
+        "title": "The Wolf Reading Series with Rae Armantrout — Lenfest Center for the Arts",
+        "snippet": "([lenfest.arts.columbia.edu](https://www.lenfest.arts.columbia.edu/fall-2026-events/the-wolf-reading-series-with-rae-armantrout))"
+      },
+      {
+        "url": "https://visit.columbia.edu/events/holiday-market-lee-c-bollinger-forum",
+        "title": "Holiday Market at The Lee C. Bollinger Forum | Visitors Center",
+        "snippet": "([visit.columbia.edu](https://visit.columbia.edu/events/holiday-market-lee-c-bollinger-forum?utm_source=openai))"
+      },
+      {
+        "url": "https://arts.columbia.edu/we-be-luminous-blues",
+        "title": "We be the luminous blues… | School of the Arts",
+        "snippet": "([arts.columbia.edu](https://arts.columbia.edu/we-be-luminous-blues))"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-12T23:43:19.277Z"
+  }
+}

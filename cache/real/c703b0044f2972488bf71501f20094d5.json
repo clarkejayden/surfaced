@@ -1,0 +1,29 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "student club events at Columbia in consulting or finance",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 2
+  },
+  "saved_at": "2026-12-12T23:42:17.968Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "student club events at Columbia in consulting or finance",
+    "run": 2,
+    "text": " Columbia hosts consulting and finance events primarily through graduate clubs at Columbia Business School (CBS) and undergraduate student organizations . Because it is mid-December and campus is in the exam/winter break window, most live sessions are paused until the spring semester, though club directories and event calendars remain active.\n\n### Key Clubs & Event Hubs\n\n- Columbia Business School Student Clubs: Offers professional and interest groups—such as the Columbia Student Investment Management Association (CSIMA) and the Small Business Consulting Program (SBCP)—that run recruiting workshops, speaker panels, and hands-on client projects throughout the academic year.\n- Silfen Leadership Series: A recurring student-run series at CBS that hosts industry and market leaders for talks and discussions across the academic year.\n- Undergraduate Organizations: Undergraduate finance and consulting groups on Morningside Heights typically post case competitions, info sessions, and recruiting workshops on their individual sites and campus student portals as spring semesters kick off.\n\nTo help narrow this down, let me know:\n\n- Undergraduate or MBA/grad student status\n- Consulting or finance focus (or specific tracks like investment management, VC, or strategy)\n- Spring semester planning or open-to-public events\n\nI can point you to the most relevant clubs and event calendars for your track.\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://students.business.columbia.edu/office-of-student-affairs/student-life-and-engagement/student-clubs",
+        "title": "Student Clubs - CBS Students - Columbia University"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-12T23:42:13.135Z"
+  }
+}

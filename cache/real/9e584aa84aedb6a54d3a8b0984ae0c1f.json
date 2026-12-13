@@ -1,0 +1,37 @@
+{
+  "key": {
+    "v": 2,
+    "engine": "chatgpt",
+    "query": "club application deadlines at Columbia",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 1,
+    "model": "gpt-6.1-terra",
+    "stringChatGpt": false
+  },
+  "saved_at": "2026-12-12T23:41:24.379Z",
+  "value": {
+    "engine": "chatgpt",
+    "query": "club application deadlines at Columbia",
+    "run": 1,
+    "text": "Assuming you mean **student clubs at Columbia University**, there isn’t one application deadline for every club; it depends on the group and the role.\n\nFor example, these upcoming deadlines are for **positions**, not necessarily general membership:\n\n- **The Varsity Show:** orchestrator and assistant orchestrator — **December 14, 2026**\n- **King’s Crown Shakespeare Troupe:** spring executive board — **December 16, 2026**\n- **Human Rights Working Group:** spring executive board — **December 18, 2026, at 11:59 p.m.** ([columbia.wat2do.io](https://columbia.wat2do.io/positions?utm_source=openai))\n\nYou can also browse Columbia’s student-group directory on LionHub and check with individual clubs. ([lionhub.columbia.edu](https://lionhub.columbia.edu/club_signup?utm_source=openai))\n\nAre you looking for **general membership or leadership positions**, and are there particular clubs or a semester you have in mind?",
+    "citations": [
+      {
+        "url": "https://columbia.wat2do.io/positions",
+        "title": "Columbia University Club Positions & Exec Roles | Wat2Do",
+        "snippet": "- **Human Rights Working Group:** spring executive board — **December 18, 2026, at 11:59 p.m.** ([columbia.wat2do.io](https://columbia.wat2do.io/positions?utm_source=openai))"
+      },
+      {
+        "url": "https://lionhub.columbia.edu/club_signup",
+        "title": "Columbia",
+        "snippet": "([lionhub.columbia.edu](https://lionhub.columbia.edu/club_signup?utm_source=openai))"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-12T23:41:15.395Z"
+  }
+}

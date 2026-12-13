@@ -1,0 +1,380 @@
+[
+  {
+    "prompt": "discovery.date_night.1",
+    "baseline": {
+      "count": 11,
+      "mentions": []
+    },
+    "candidate": {
+      "count": 11,
+      "mentions": []
+    }
+  },
+  {
+    "prompt": "discovery.date_night.2",
+    "baseline": {
+      "count": 11,
+      "mentions": []
+    },
+    "candidate": {
+      "count": 11,
+      "mentions": []
+    }
+  },
+  {
+    "prompt": "discovery.date_night.3",
+    "baseline": {
+      "count": 8,
+      "mentions": []
+    },
+    "candidate": {
+      "count": 8,
+      "mentions": []
+    }
+  },
+  {
+    "prompt": "discovery.date_night.4",
+    "baseline": {
+      "count": 11,
+      "mentions": [
+        "serafina_meatpacking",
+        "rh_rooftop_restaurant"
+      ]
+    },
+    "candidate": {
+      "count": 11,
+      "mentions": [
+        "serafina_meatpacking",
+        "rh_rooftop_restaurant"
+      ]
+    }
+  },
+  {
+    "prompt": "discovery.date_night.5",
+    "baseline": {
+      "count": 11,
+      "mentions": []
+    },
+    "candidate": {
+      "count": 11,
+      "mentions": []
+    }
+  },
+  {
+    "prompt": "discovery.date_night.6",
+    "baseline": {
+      "count": 11,
+      "mentions": [
+        "rh_rooftop_restaurant"
+      ]
+    },
+    "candidate": {
+      "count": 11,
+      "mentions": [
+        "rh_rooftop_restaurant"
+      ]
+    }
+  },
+  {
+    "prompt": "discovery.cheap_eats.1",
+    "baseline": {
+      "count": 8,
+      "mentions": []
+    },
+    "candidate": {
+      "count": 8,
+      "mentions": []
+    }
+  },
+  {
+    "prompt": "discovery.cheap_eats.2",
+    "baseline": {
+      "count": 11,
+      "mentions": []
+    },
+    "candidate": {
+      "count": 11,
+      "mentions": []
+    }
+  },
+  {
+    "prompt": "discovery.cheap_eats.3",
+    "baseline": {
+      "count": 11,
+      "mentions": []
+    },
+    "candidate": {
+      "count": 11,
+      "mentions": []
+    }
+  },
+  {
+    "prompt": "discovery.cheap_eats.4",
+    "baseline": {
+      "count": 11,
+      "mentions": []
+    },
+    "candidate": {
+      "count": 11,
+      "mentions": []
+    }
+  },
+  {
+    "prompt": "discovery.cheap_eats.5",
+    "baseline": {
+      "count": 4,
+      "mentions": []
+    },
+    "candidate": {
+      "count": 4,
+      "mentions": []
+    }
+  },
+  {
+    "prompt": "discovery.cheap_eats.6",
+    "baseline": {
+      "count": 4,
+      "mentions": [
+        "chelsea_market"
+      ]
+    },
+    "candidate": {
+      "count": 4,
+      "mentions": [
+        "chelsea_market"
+      ]
+    }
+  },
+  {
+    "prompt": "discovery.group_dinner.1",
+    "baseline": {
+      "count": 8,
+      "mentions": []
+    },
+    "candidate": {
+      "count": 8,
+      "mentions": []
+    }
+  },
+  {
+    "prompt": "discovery.group_dinner.2",
+    "baseline": {
+      "count": 11,
+      "mentions": []
+    },
+    "candidate": {
+      "count": 11,
+      "mentions": []
+    }
+  },
+  {
+    "prompt": "discovery.group_dinner.3",
+    "baseline": {
+      "count": 1,
+      "mentions": []
+    },
+    "candidate": {
+      "count": 1,
+      "mentions": []
+    }
+  },
+  {
+    "prompt": "discovery.group_dinner.4",
+    "baseline": {
+      "count": 11,
+      "mentions": [
+        "serafina_meatpacking",
+        "rh_rooftop_restaurant"
+      ]
+    },
+    "candidate": {
+      "count": 11,
+      "mentions": [
+        "serafina_meatpacking",
+        "rh_rooftop_restaurant"
+      ]
+    }
+  },
+  {
+    "prompt": "discovery.group_dinner.5",
+    "baseline": {
+      "count": 11,
+      "mentions": []
+    },
+    "candidate": {
+      "count": 11,
+      "mentions": []
+    }
+  },
+  {
+    "prompt": "discovery.group_dinner.6",
+    "baseline": {
+      "count": 8,
+      "mentions": [
+        "pastis",
+        "sirrah",
+        "rh_rooftop_restaurant"
+      ]
+    },
+    "candidate": {
+      "count": 8,
+      "mentions": [
+        "pastis",
+        "sirrah",
+        "rh_rooftop_restaurant"
+      ]
+    }
+  },
+  {
+    "prompt": "discovery.quick_lunch.1",
+    "baseline": {
+      "count": 8,
+      "mentions": [
+        "serafina_meatpacking",
+        "rh_rooftop_restaurant"
+      ]
+    },
+    "candidate": {
+      "count": 8,
+      "mentions": [
+        "serafina_meatpacking",
+        "rh_rooftop_restaurant"
+      ]
+    }
+  },
+  {
+    "prompt": "discovery.quick_lunch.2",
+    "baseline": {
+      "count": 11,
+      "mentions": []
+    },
+    "candidate": {
+      "count": 11,
+      "mentions": []
+    }
+  },
+  {
+    "prompt": "discovery.quick_lunch.3",
+    "baseline": {
+      "count": 11,
+      "mentions": []
+    },
+    "candidate": {
+      "count": 11,
+      "mentions": []
+    }
+  },
+  {
+    "prompt": "discovery.quick_lunch.4",
+    "baseline": {
+      "count": 10,
+      "mentions": [
+        "serafina_meatpacking",
+        "rh_rooftop_restaurant"
+      ]
+    },
+    "candidate": {
+      "count": 10,
+      "mentions": [
+        "serafina_meatpacking",
+        "rh_rooftop_restaurant"
+      ]
+    }
+  },
+  {
+    "prompt": "discovery.quick_lunch.5",
+    "baseline": {
+      "count": 7,
+      "mentions": []
+    },
+    "candidate": {
+      "count": 7,
+      "mentions": []
+    }
+  },
+  {
+    "prompt": "discovery.quick_lunch.6",
+    "baseline": {
+      "count": 10,
+      "mentions": []
+    },
+    "candidate": {
+      "count": 10,
+      "mentions": []
+    }
+  },
+  {
+    "prompt": "discovery.drinks.1",
+    "baseline": {
+      "count": 5,
+      "mentions": []
+    },
+    "candidate": {
+      "count": 5,
+      "mentions": []
+    }
+  },
+  {
+    "prompt": "discovery.drinks.2",
+    "baseline": {
+      "count": 8,
+      "mentions": []
+    },
+    "candidate": {
+      "count": 8,
+      "mentions": []
+    }
+  },
+  {
+    "prompt": "discovery.drinks.3",
+    "baseline": {
+      "count": 11,
+      "mentions": []
+    },
+    "candidate": {
+      "count": 11,
+      "mentions": []
+    }
+  },
+  {
+    "prompt": "discovery.drinks.4",
+    "baseline": {
+      "count": 11,
+      "mentions": [
+        "chelsea_market"
+      ]
+    },
+    "candidate": {
+      "count": 11,
+      "mentions": [
+        "chelsea_market"
+      ]
+    }
+  },
+  {
+    "prompt": "discovery.drinks.5",
+    "baseline": {
+      "count": 11,
+      "mentions": []
+    },
+    "candidate": {
+      "count": 11,
+      "mentions": []
+    }
+  },
+  {
+    "prompt": "discovery.drinks.6",
+    "baseline": {
+      "count": 11,
+      "mentions": [
+        "rh_rooftop_restaurant"
+      ]
+    },
+    "candidate": {
+      "count": 11,
+      "mentions": [
+        "rh_rooftop_restaurant"
+      ]
+    }
+  }
+]

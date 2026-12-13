@@ -1,0 +1,24 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "I'm looking for things to do on campus at Columbia, ideally all in one place. How do I find out what's going on?",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 2
+  },
+  "saved_at": "2026-12-12T23:43:40.615Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "I'm looking for things to do on campus at Columbia, ideally all in one place. How do I find out what's going on?",
+    "run": 2,
+    "text": "To find Columbia University campus events in one spot, check out the university's main hub (universitylife.columbia.edu/events) for campus-wide happenings or visit the Columbia University Ticket and Information Center (TIC) on the ground floor of Lerner Hall (2920 Broadway) for curated arts events.\n\n#### Key Venues & Hubs to Check\n\n- The Forum at Columbia University (601 W 125th St): Hosts academic lectures, performances, cultural events, and family-oriented Community Days on the Manhattanville campus.\n- Miller Theatre (2960 Broadway): Features concerts, films, and performances in the Dodge building.\n- Lenfest Center for the Arts & Wallach Art Gallery (615 W 129th St): Offers art exhibitions, film screenings, and festivals.\n- Levien Gymnasium (3030 Broadway): Home court for Columbia Lions basketball and volleyball games.\n- Columbia University Visitors Center (2960 Broadway): Helps prospective students, visitors, and community members find campus tours and general visitor info.\n\nNote: Public access and event rules on campus can vary by building, event, and current university policies.\n\nAre you looking for student-only activities, public/community events, or specific types of happenings (like sports, concerts, art exhibits, or lectures) so I can help narrow down the best places to look?",
+    "citations": [],
+    "places": [],
+    "fetched_at": "2026-12-12T23:43:34.902Z"
+  }
+}

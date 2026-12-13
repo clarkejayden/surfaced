@@ -1,0 +1,62 @@
+{
+  "key": {
+    "v": 2,
+    "engine": "chatgpt",
+    "query": "things to do on campus at Columbia",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 1,
+    "model": "gpt-6.1-terra",
+    "stringChatGpt": false
+  },
+  "saved_at": "2026-12-12T23:42:02.884Z",
+  "value": {
+    "engine": "chatgpt",
+    "query": "things to do on campus at Columbia",
+    "run": 1,
+    "text": "Assuming you mean **Columbia University in Manhattan**, here are some ideas for the Morningside campus and nearby Manhattanville campus:\n\n- **Hang out on Low Steps.** Grab a coffee, people-watch, and look for the hidden owl on the Alma Mater statue. ([news.columbia.edu](https://news.columbia.edu/content/welcome-columbia-your-2026-guide-life-campus-and-new-york-city?utm_source=openai))\n- **Explore the campus architecture.** Walk along College Walk, see Low Library and Butler Library, and peek into St. Paul’s Chapel if it’s open. ([visit.columbia.edu](https://visit.columbia.edu/content/explore-highlights?utm_source=openai))\n- **Catch live music at Postcrypt Coffeehouse.** The student-run venue in the basement of St. Paul’s hosts acoustic performances. Check its schedule and access requirements before going. ([lionhub.columbia.edu](https://lionhub.columbia.edu/club_signup?view=all&utm_source=openai))\n- **Relax in Lerner Hall.** Lerner Central has space to hang out, play games, and watch TV; there are cafés and other lounges too. ([lernerhall.columbia.edu](https://lernerhall.columbia.edu/content/space?utm_source=openai))\n- **Find a talk or performance.** Columbia’s University Life events calendar is a good place to look for lectures, films, concerts, and social events. ([universitylife.columbia.edu](https://universitylife.columbia.edu/events?utm_source=openai))\n- **See an exhibition at the Wallach Art Gallery.** It’s on Columbia’s Manhattanville campus, not the main Morningside campus, and is free and open to the public; check exhibition hours before going. ([wallach.columbia.edu](https://wallach.columbia.edu/content/plan-your-visit?utm_source=openai))\n\n**Visiting from off campus?** Columbia currently restricts Morningside campus access to ID holders, registered alumni, and approved guests, so check the access policy before heading over. Individual buildings may have additional restrictions. ([publicsafety.columbia.edu](https://publicsafety.columbia.edu/content/morningside-campus-access-levels?utm_source=openai))\n\nAre you a **student looking for things to do with friends**, or a **visitor sightseeing**?",
+    "citations": [
+      {
+        "url": "https://news.columbia.edu/content/welcome-columbia-your-2026-guide-life-campus-and-new-york-city",
+        "title": "Welcome to Columbia: Your 2026 Guide to Life on Campus and in New York City | Columbia News",
+        "snippet": "([news.columbia.edu](https://news.columbia.edu/content/welcome-columbia-your-2026-guide-life-campus-and-new-york-city?utm_source=openai))"
+      },
+      {
+        "url": "https://visit.columbia.edu/content/explore-highlights",
+        "title": "Explore the Highlights | Visitors Center",
+        "snippet": "([visit.columbia.edu](https://visit.columbia.edu/content/explore-highlights?utm_source=openai))"
+      },
+      {
+        "url": "https://lionhub.columbia.edu/club_signup?view=all",
+        "title": "Columbia",
+        "snippet": "([lionhub.columbia.edu](https://lionhub.columbia.edu/club_signup?view=all&utm_source=openai))"
+      },
+      {
+        "url": "https://lernerhall.columbia.edu/content/space",
+        "title": "Space | Alfred J. Lerner Hall",
+        "snippet": "([lernerhall.columbia.edu](https://lernerhall.columbia.edu/content/space?utm_source=openai))"
+      },
+      {
+        "url": "https://universitylife.columbia.edu/events",
+        "title": "Events | University Life",
+        "snippet": "([universitylife.columbia.edu](https://universitylife.columbia.edu/events?utm_source=openai))"
+      },
+      {
+        "url": "https://wallach.columbia.edu/content/plan-your-visit",
+        "title": "PLAN YOUR VISIT | Wallach Art Gallery",
+        "snippet": "([wallach.columbia.edu](https://wallach.columbia.edu/content/plan-your-visit?utm_source=openai))"
+      },
+      {
+        "url": "https://publicsafety.columbia.edu/content/morningside-campus-access-levels",
+        "title": "Morningside Campus Access Levels and Guest Information | Public Safety",
+        "snippet": "([publicsafety.columbia.edu](https://publicsafety.columbia.edu/content/morningside-campus-access-levels?utm_source=openai))"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-12T23:41:47.637Z"
+  }
+}

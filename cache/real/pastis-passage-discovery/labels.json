@@ -1,0 +1,1089 @@
+{
+  "slots": [
+    {
+      "changed": false,
+      "status": "ok",
+      "reason": "visible_prose",
+      "mentions": [],
+      "disposition": "reuse",
+      "attempts": 0
+    },
+    {
+      "changed": false,
+      "status": "ok",
+      "reason": "visible_prose",
+      "mentions": [],
+      "disposition": "reuse",
+      "attempts": 0
+    },
+    {
+      "changed": false,
+      "status": "ok",
+      "reason": "visible_prose",
+      "mentions": [],
+      "disposition": "reuse",
+      "attempts": 0
+    },
+    {
+      "changed": false,
+      "status": "ok",
+      "reason": "visible_prose",
+      "mentions": [],
+      "disposition": "reuse",
+      "attempts": 0
+    },
+    {
+      "changed": false,
+      "status": "ok",
+      "reason": "visible_prose",
+      "mentions": [],
+      "disposition": "reuse",
+      "attempts": 0
+    },
+    {
+      "changed": false,
+      "status": "ok",
+      "reason": "visible_prose",
+      "mentions": [],
+      "disposition": "reuse",
+      "attempts": 0
+    },
+    {
+      "changed": true,
+      "status": "no_answer",
+      "reason": "abstention",
+      "mentions": [],
+      "disposition": "new",
+      "attempts": 1
+    },
+    {
+      "changed": true,
+      "status": "ok",
+      "reason": "visible_prose",
+      "mentions": [],
+      "disposition": "new",
+      "attempts": 1
+    },
+    {
+      "changed": true,
+      "status": "ok",
+      "reason": "visible_prose",
+      "mentions": [],
+      "disposition": "new",
+      "attempts": 1
+    },
+    {
+      "changed": false,
+      "status": "ok",
+      "reason": "visible_prose",
+      "mentions": [
+        "rh_rooftop_restaurant",
+        "serafina_meatpacking"
+      ],
+      "disposition": "reuse",
+      "attempts": 0
+    },
+    {
+      "changed": false,
+      "status": "ok",
+      "reason": "visible_prose",
+      "mentions": [
+        "serafina_meatpacking",
+        "rh_rooftop_restaurant"
+      ],
+      "disposition": "reuse",
+      "attempts": 0
+    },
+    {
+      "changed": false,
+      "status": "no_answer",
+      "reason": "abstention",
+      "mentions": [],
+      "disposition": "reuse",
+      "attempts": 0
+    },
+    {
+      "changed": false,
+      "status": "ok",
+      "reason": "visible_prose",
+      "mentions": [],
+      "disposition": "reuse",
+      "attempts": 0
+    },
+    {
+      "changed": false,
+      "status": "ok",
+      "reason": "visible_prose",
+      "mentions": [],
+      "disposition": "reuse",
+      "attempts": 0
+    },
+    {
+      "changed": false,
+      "status": "ok",
+      "reason": "visible_prose",
+      "mentions": [],
+      "disposition": "reuse",
+      "attempts": 0
+    },
+    {
+      "changed": true,
+      "status": "ok",
+      "reason": "visible_prose",
+      "mentions": [],
+      "disposition": "new",
+      "attempts": 1
+    },
+    {
+      "changed": true,
+      "status": "ok",
+      "reason": "visible_prose",
+      "mentions": [],
+      "disposition": "new",
+      "attempts": 1
+    },
+    {
+      "changed": true,
+      "status": "ok",
+      "reason": "visible_prose",
+      "mentions": [],
+      "disposition": "new",
+      "attempts": 1
+    },
+    {
+      "changed": false,
+      "status": "no_answer",
+      "reason": "abstention",
+      "mentions": [],
+      "disposition": "reuse",
+      "attempts": 0
+    },
+    {
+      "changed": false,
+      "status": "ok",
+      "reason": "visible_prose",
+      "mentions": [],
+      "disposition": "reuse",
+      "attempts": 0
+    },
+    {
+      "changed": false,
+      "status": "no_answer",
+      "reason": "abstention",
+      "mentions": [],
+      "disposition": "reuse",
+      "attempts": 0
+    },
+    {
+      "changed": false,
+      "status": "ok",
+      "reason": "visible_prose",
+      "mentions": [],
+      "disposition": "reuse",
+      "attempts": 0
+    },
+    {
+      "changed": false,
+      "status": "no_answer",
+      "reason": "abstention",
+      "mentions": [],
+      "disposition": "reuse",
+      "attempts": 0
+    },
+    {
+      "changed": false,
+      "status": "no_answer",
+      "reason": "abstention",
+      "mentions": [],
+      "disposition": "reuse",
+      "attempts": 0
+    },
+    {
+      "changed": false,
+      "status": "ok",
+      "reason": "visible_prose",
+      "mentions": [],
+      "disposition": "reuse",
+      "attempts": 0
+    },
+    {
+      "changed": false,
+      "status": "no_answer",
+      "reason": "abstention",
+      "mentions": [],
+      "disposition": "reuse",
+      "attempts": 0
+    },
+    {
+      "changed": false,
+      "status": "ok",
+      "reason": "visible_prose",
+      "mentions": [],
+      "disposition": "reuse",
+      "attempts": 0
+    },
+    {
+      "changed": false,
+      "status": "ok",
+      "reason": "visible_prose",
+      "mentions": [],
+      "disposition": "reuse",
+      "attempts": 0
+    },
+    {
+      "changed": false,
+      "status": "ok",
+      "reason": "visible_prose",
+      "mentions": [],
+      "disposition": "reuse",
+      "attempts": 0
+    },
+    {
+      "changed": false,
+      "status": "ok",
+      "reason": "visible_prose",
+      "mentions": [],
+      "disposition": "reuse",
+      "attempts": 0
+    },
+    {
+      "changed": true,
+      "status": "ok",
+      "reason": "visible_prose",
+      "mentions": [],
+      "disposition": "new",
+      "attempts": 1
+    },
+    {
+      "changed": true,
+      "status": "ok",
+      "reason": "visible_prose",
+      "mentions": [],
+      "disposition": "new",
+      "attempts": 1
+    },
+    {
+      "changed": true,
+      "status": "ok",
+      "reason": "visible_prose",
+      "mentions": [],
+      "disposition": "new",
+      "attempts": 1
+    },
+    {
+      "changed": false,
+      "status": "ok",
+      "reason": "visible_prose",
+      "mentions": [],
+      "disposition": "reuse",
+      "attempts": 0
+    },
+    {
+      "changed": false,
+      "status": "ok",
+      "reason": "visible_prose",
+      "mentions": [],
+      "disposition": "reuse",
+      "attempts": 0
+    },
+    {
+      "changed": false,
+      "status": "ok",
+      "reason": "visible_prose",
+      "mentions": [],
+      "disposition": "reuse",
+      "attempts": 0
+    },
+    {
+      "changed": false,
+      "status": "ok",
+      "reason": "visible_prose",
+      "mentions": [],
+      "disposition": "reuse",
+      "attempts": 0
+    },
+    {
+      "changed": false,
+      "status": "ok",
+      "reason": "visible_prose",
+      "mentions": [],
+      "disposition": "reuse",
+      "attempts": 0
+    },
+    {
+      "changed": false,
+      "status": "no_answer",
+      "reason": "abstention",
+      "mentions": [],
+      "disposition": "reuse",
+      "attempts": 0
+    },
+    {
+      "changed": false,
+      "status": "no_answer",
+      "reason": "abstention",
+      "mentions": [],
+      "disposition": "reuse",
+      "attempts": 0
+    },
+    {
+      "changed": false,
+      "status": "no_answer",
+      "reason": "abstention",
+      "mentions": [],
+      "disposition": "reuse",
+      "attempts": 0
+    },
+    {
+      "changed": false,
+      "status": "no_answer",
+      "reason": "abstention",
+      "mentions": [],
+      "disposition": "reuse",
+      "attempts": 0
+    },
+    {
+      "changed": false,
+      "status": "ok",
+      "reason": "visible_prose",
+      "mentions": [],
+      "disposition": "reuse",
+      "attempts": 0
+    },
+    {
+      "changed": false,
+      "status": "ok",
+      "reason": "visible_prose",
+      "mentions": [],
+      "disposition": "reuse",
+      "attempts": 0
+    },
+    {
+      "changed": false,
+      "status": "ok",
+      "reason": "visible_prose",
+      "mentions": [],
+      "disposition": "reuse",
+      "attempts": 0
+    },
+    {
+      "changed": false,
+      "status": "no_answer",
+      "reason": "abstention",
+      "mentions": [],
+      "disposition": "reuse",
+      "attempts": 0
+    },
+    {
+      "changed": false,
+      "status": "no_answer",
+      "reason": "abstention",
+      "mentions": [],
+      "disposition": "reuse",
+      "attempts": 0
+    },
+    {
+      "changed": false,
+      "status": "no_answer",
+      "reason": "abstention",
+      "mentions": [],
+      "disposition": "reuse",
+      "attempts": 0
+    },
+    {
+      "changed": false,
+      "status": "ok",
+      "reason": "visible_prose",
+      "mentions": [],
+      "disposition": "reuse",
+      "attempts": 0
+    },
+    {
+      "changed": false,
+      "status": "ok",
+      "reason": "visible_prose",
+      "mentions": [],
+      "disposition": "reuse",
+      "attempts": 0
+    },
+    {
+      "changed": false,
+      "status": "ok",
+      "reason": "visible_prose",
+      "mentions": [],
+      "disposition": "reuse",
+      "attempts": 0
+    },
+    {
+      "changed": false,
+      "status": "no_answer",
+      "reason": "abstention",
+      "mentions": [],
+      "disposition": "reuse",
+      "attempts": 0
+    },
+    {
+      "changed": false,
+      "status": "no_answer",
+      "reason": "abstention",
+      "mentions": [],
+      "disposition": "reuse",
+      "attempts": 0
+    },
+    {
+      "changed": false,
+      "status": "no_answer",
+      "reason": "abstention",
+      "mentions": [],
+      "disposition": "reuse",
+      "attempts": 0
+    },
+    {
+      "changed": false,
+      "status": "ok",
+      "reason": "visible_prose",
+      "mentions": [
+        "rh_rooftop_restaurant",
+        "serafina_meatpacking"
+      ],
+      "disposition": "reuse",
+      "attempts": 0
+    },
+    {
+      "changed": false,
+      "status": "ok",
+      "reason": "visible_prose",
+      "mentions": [
+        "rh_rooftop_restaurant",
+        "serafina_meatpacking"
+      ],
+      "disposition": "reuse",
+      "attempts": 0
+    },
+    {
+      "changed": false,
+      "status": "ok",
+      "reason": "visible_prose",
+      "mentions": [
+        "rh_rooftop_restaurant",
+        "serafina_meatpacking"
+      ],
+      "disposition": "reuse",
+      "attempts": 0
+    },
+    {
+      "changed": false,
+      "status": "ok",
+      "reason": "visible_prose",
+      "mentions": [],
+      "disposition": "reuse",
+      "attempts": 0
+    },
+    {
+      "changed": false,
+      "status": "ok",
+      "reason": "visible_prose",
+      "mentions": [],
+      "disposition": "reuse",
+      "attempts": 0
+    },
+    {
+      "changed": false,
+      "status": "ok",
+      "reason": "visible_prose",
+      "mentions": [],
+      "disposition": "reuse",
+      "attempts": 0
+    },
+    {
+      "changed": true,
+      "status": "ok",
+      "reason": "visible_prose",
+      "mentions": [],
+      "disposition": "new",
+      "attempts": 1
+    },
+    {
+      "changed": true,
+      "status": "ok",
+      "reason": "visible_prose",
+      "mentions": [],
+      "disposition": "new",
+      "attempts": 1
+    },
+    {
+      "changed": true,
+      "status": "ok",
+      "reason": "visible_prose",
+      "mentions": [],
+      "disposition": "new",
+      "attempts": 1
+    },
+    {
+      "changed": false,
+      "status": "no_answer",
+      "reason": "abstention",
+      "mentions": [],
+      "disposition": "reuse",
+      "attempts": 0
+    },
+    {
+      "changed": false,
+      "status": "no_answer",
+      "reason": "abstention",
+      "mentions": [],
+      "disposition": "reuse",
+      "attempts": 0
+    },
+    {
+      "changed": false,
+      "status": "no_answer",
+      "reason": "abstention",
+      "mentions": [],
+      "disposition": "reuse",
+      "attempts": 0
+    },
+    {
+      "changed": false,
+      "status": "ok",
+      "reason": "visible_prose",
+      "mentions": [],
+      "disposition": "reuse",
+      "attempts": 0
+    },
+    {
+      "changed": false,
+      "status": "ok",
+      "reason": "visible_prose",
+      "mentions": [],
+      "disposition": "reuse",
+      "attempts": 0
+    },
+    {
+      "changed": false,
+      "status": "ok",
+      "reason": "visible_prose",
+      "mentions": [],
+      "disposition": "reuse",
+      "attempts": 0
+    },
+    {
+      "changed": false,
+      "status": "no_answer",
+      "reason": "abstention",
+      "mentions": [],
+      "disposition": "reuse",
+      "attempts": 0
+    },
+    {
+      "changed": false,
+      "status": "no_answer",
+      "reason": "abstention",
+      "mentions": [],
+      "disposition": "reuse",
+      "attempts": 0
+    },
+    {
+      "changed": false,
+      "status": "ok",
+      "reason": "visible_prose",
+      "mentions": [],
+      "disposition": "reuse",
+      "attempts": 0
+    },
+    {
+      "changed": false,
+      "status": "no_answer",
+      "reason": "abstention",
+      "mentions": [],
+      "disposition": "reuse",
+      "attempts": 0
+    },
+    {
+      "changed": false,
+      "status": "no_answer",
+      "reason": "abstention",
+      "mentions": [],
+      "disposition": "reuse",
+      "attempts": 0
+    },
+    {
+      "changed": false,
+      "status": "no_answer",
+      "reason": "abstention",
+      "mentions": [],
+      "disposition": "reuse",
+      "attempts": 0
+    },
+    {
+      "changed": false,
+      "status": "error",
+      "reason": "invalid_output",
+      "mentions": [],
+      "disposition": "reuse",
+      "attempts": 0
+    },
+    {
+      "changed": false,
+      "status": "no_answer",
+      "reason": "abstention",
+      "mentions": [],
+      "disposition": "reuse",
+      "attempts": 0
+    },
+    {
+      "changed": false,
+      "status": "ok",
+      "reason": "visible_prose",
+      "mentions": [],
+      "disposition": "reuse",
+      "attempts": 0
+    },
+    {
+      "changed": false,
+      "status": "no_answer",
+      "reason": "abstention",
+      "mentions": [],
+      "disposition": "reuse",
+      "attempts": 0
+    },
+    {
+      "changed": false,
+      "status": "no_answer",
+      "reason": "abstention",
+      "mentions": [],
+      "disposition": "reuse",
+      "attempts": 0
+    },
+    {
+      "changed": false,
+      "status": "no_answer",
+      "reason": "abstention",
+      "mentions": [],
+      "disposition": "reuse",
+      "attempts": 0
+    },
+    {
+      "changed": false,
+      "status": "no_answer",
+      "reason": "abstention",
+      "mentions": [],
+      "disposition": "reuse",
+      "attempts": 0
+    },
+    {
+      "changed": false,
+      "status": "no_answer",
+      "reason": "abstention",
+      "mentions": [],
+      "disposition": "reuse",
+      "attempts": 0
+    },
+    {
+      "changed": false,
+      "status": "no_answer",
+      "reason": "abstention",
+      "mentions": [],
+      "disposition": "reuse",
+      "attempts": 0
+    },
+    {
+      "changed": true,
+      "status": "no_answer",
+      "reason": "abstention",
+      "mentions": [],
+      "disposition": "new",
+      "attempts": 1
+    },
+    {
+      "changed": true,
+      "status": "ok",
+      "reason": "visible_prose",
+      "mentions": [],
+      "disposition": "new",
+      "attempts": 1
+    },
+    {
+      "changed": true,
+      "status": "ok",
+      "reason": "visible_prose",
+      "mentions": [],
+      "disposition": "new",
+      "attempts": 1
+    },
+    {
+      "changed": false,
+      "status": "ok",
+      "reason": "visible_prose",
+      "mentions": [],
+      "disposition": "reuse",
+      "attempts": 0
+    },
+    {
+      "changed": false,
+      "status": "ok",
+      "reason": "visible_prose",
+      "mentions": [],
+      "disposition": "reuse",
+      "attempts": 0
+    },
+    {
+      "changed": false,
+      "status": "ok",
+      "reason": "visible_prose",
+      "mentions": [],
+      "disposition": "reuse",
+      "attempts": 0
+    }
+  ],
+  "sources": [
+    [
+      {
+        "count": 11,
+        "mentions": []
+      },
+      {
+        "count": 11,
+        "mentions": []
+      }
+    ],
+    [
+      {
+        "count": 11,
+        "mentions": []
+      },
+      {
+        "count": 11,
+        "mentions": []
+      }
+    ],
+    [
+      {
+        "count": 8,
+        "mentions": []
+      },
+      {
+        "count": 9,
+        "mentions": []
+      }
+    ],
+    [
+      {
+        "count": 11,
+        "mentions": [
+          "serafina_meatpacking",
+          "rh_rooftop_restaurant"
+        ]
+      },
+      {
+        "count": 11,
+        "mentions": [
+          "serafina_meatpacking",
+          "rh_rooftop_restaurant"
+        ]
+      }
+    ],
+    [
+      {
+        "count": 11,
+        "mentions": []
+      },
+      {
+        "count": 11,
+        "mentions": []
+      }
+    ],
+    [
+      {
+        "count": 11,
+        "mentions": [
+          "rh_rooftop_restaurant"
+        ]
+      },
+      {
+        "count": 12,
+        "mentions": [
+          "rh_rooftop_restaurant"
+        ]
+      }
+    ],
+    [
+      {
+        "count": 8,
+        "mentions": []
+      },
+      {
+        "count": 8,
+        "mentions": []
+      }
+    ],
+    [
+      {
+        "count": 11,
+        "mentions": []
+      },
+      {
+        "count": 11,
+        "mentions": []
+      }
+    ],
+    [
+      {
+        "count": 11,
+        "mentions": []
+      },
+      {
+        "count": 11,
+        "mentions": []
+      }
+    ],
+    [
+      {
+        "count": 11,
+        "mentions": []
+      },
+      {
+        "count": 11,
+        "mentions": []
+      }
+    ],
+    [
+      {
+        "count": 4,
+        "mentions": []
+      },
+      {
+        "count": 5,
+        "mentions": []
+      }
+    ],
+    [
+      {
+        "count": 4,
+        "mentions": [
+          "chelsea_market"
+        ]
+      },
+      {
+        "count": 4,
+        "mentions": [
+          "chelsea_market"
+        ]
+      }
+    ],
+    [
+      {
+        "count": 8,
+        "mentions": []
+      },
+      {
+        "count": 8,
+        "mentions": []
+      }
+    ],
+    [
+      {
+        "count": 11,
+        "mentions": []
+      },
+      {
+        "count": 11,
+        "mentions": []
+      }
+    ],
+    [
+      {
+        "count": 1,
+        "mentions": []
+      },
+      {
+        "count": 1,
+        "mentions": []
+      }
+    ],
+    [
+      {
+        "count": 11,
+        "mentions": [
+          "serafina_meatpacking",
+          "rh_rooftop_restaurant"
+        ]
+      },
+      {
+        "count": 11,
+        "mentions": [
+          "serafina_meatpacking",
+          "rh_rooftop_restaurant"
+        ]
+      }
+    ],
+    [
+      {
+        "count": 11,
+        "mentions": []
+      },
+      {
+        "count": 11,
+        "mentions": []
+      }
+    ],
+    [
+      {
+        "count": 8,
+        "mentions": [
+          "pastis",
+          "sirrah",
+          "rh_rooftop_restaurant"
+        ]
+      },
+      {
+        "count": 8,
+        "mentions": [
+          "pastis",
+          "sirrah",
+          "rh_rooftop_restaurant"
+        ]
+      }
+    ],
+    [
+      {
+        "count": 8,
+        "mentions": [
+          "serafina_meatpacking",
+          "rh_rooftop_restaurant"
+        ]
+      },
+      {
+        "count": 8,
+        "mentions": [
+          "serafina_meatpacking",
+          "rh_rooftop_restaurant"
+        ]
+      }
+    ],
+    [
+      {
+        "count": 11,
+        "mentions": []
+      },
+      {
+        "count": 11,
+        "mentions": []
+      }
+    ],
+    [
+      {
+        "count": 11,
+        "mentions": []
+      },
+      {
+        "count": 12,
+        "mentions": []
+      }
+    ],
+    [
+      {
+        "count": 10,
+        "mentions": [
+          "serafina_meatpacking",
+          "rh_rooftop_restaurant"
+        ]
+      },
+      {
+        "count": 10,
+        "mentions": [
+          "serafina_meatpacking",
+          "rh_rooftop_restaurant"
+        ]
+      }
+    ],
+    [
+      {
+        "count": 7,
+        "mentions": []
+      },
+      {
+        "count": 7,
+        "mentions": []
+      }
+    ],
+    [
+      {
+        "count": 10,
+        "mentions": []
+      },
+      {
+        "count": 10,
+        "mentions": []
+      }
+    ],
+    [
+      {
+        "count": 5,
+        "mentions": []
+      },
+      {
+        "count": 5,
+        "mentions": []
+      }
+    ],
+    [
+      {
+        "count": 8,
+        "mentions": []
+      },
+      {
+        "count": 8,
+        "mentions": []
+      }
+    ],
+    [
+      {
+        "count": 11,
+        "mentions": []
+      },
+      {
+        "count": 11,
+        "mentions": []
+      }
+    ],
+    [
+      {
+        "count": 11,
+        "mentions": [
+          "chelsea_market"
+        ]
+      },
+      {
+        "count": 11,
+        "mentions": [
+          "chelsea_market"
+        ]
+      }
+    ],
+    [
+      {
+        "count": 11,
+        "mentions": []
+      },
+      {
+        "count": 12,
+        "mentions": []
+      }
+    ],
+    [
+      {
+        "count": 11,
+        "mentions": [
+          "rh_rooftop_restaurant"
+        ]
+      },
+      {
+        "count": 11,
+        "mentions": [
+          "rh_rooftop_restaurant"
+        ]
+      }
+    ]
+  ]
+}

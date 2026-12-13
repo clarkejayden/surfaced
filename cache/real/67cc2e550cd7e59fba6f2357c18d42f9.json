@@ -1,0 +1,52 @@
+{
+  "key": {
+    "v": 2,
+    "engine": "chatgpt",
+    "query": "things to do on campus at Columbia",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 2,
+    "model": "gpt-6.1-terra",
+    "stringChatGpt": false
+  },
+  "saved_at": "2026-12-12T23:43:29.176Z",
+  "value": {
+    "engine": "chatgpt",
+    "query": "things to do on campus at Columbia",
+    "run": 2,
+    "text": "Assuming you mean **Columbia University in NYC**, here are some good options:\n\n- **Explore the main campus:** See Alma Mater, Low Library and St. Paul’s Chapel. Look for the hidden owl on the Alma Mater sculpture. ([news.columbia.edu](https://news.columbia.edu/content/welcome-columbia-your-2026-guide-life-campus-and-new-york-city?utm_source=openai))\n- **Catch a performance or talk:** Check Columbia’s events listings for concerts, films, lectures and student productions. Some require registration or tickets. ([universitylife.columbia.edu](https://universitylife.columbia.edu/content/arts-recreation?utm_source=openai))\n- **Visit the Wallach Art Gallery:** See exhibitions at the Lenfest Center for the Arts on Columbia’s Manhattanville campus. Check its current exhibitions and hours before going. ([news.columbia.edu](https://news.columbia.edu/content/welcome-columbia-your-2026-guide-life-campus-and-new-york-city?utm_source=openai))\n- **Take a student-led tour:** If you’re interested in applying, Columbia offers general campus and engineering tours. Advance registration is required. ([apply.college.columbia.edu](https://apply.college.columbia.edu/portal/campus_visit?utm_source=openai))\n- **Make it a study or hangout date:** If you have building access, settle in at a library or meet friends around campus.\n\n**Visitor heads-up:** The Morningside campus is currently restricted to Columbia ID holders, registered alumni and approved guests. A Columbia student or employee can register guests; check the access status before you go, since it can change. ([publicsafety.columbia.edu](https://publicsafety.columbia.edu/content/morningside-campus-access-levels?utm_source=openai))\n\nAre you a student looking for social activities, or a visitor planning a campus trip?",
+    "citations": [
+      {
+        "url": "https://news.columbia.edu/content/welcome-columbia-your-2026-guide-life-campus-and-new-york-city",
+        "title": "Welcome to Columbia: Your 2026 Guide to Life on Campus and in New York City | Columbia News",
+        "snippet": "([news.columbia.edu](https://news.columbia.edu/content/welcome-columbia-your-2026-guide-life-campus-and-new-york-city?utm_source=openai))"
+      },
+      {
+        "url": "https://universitylife.columbia.edu/content/arts-recreation",
+        "title": "Arts & Recreation | University Life",
+        "snippet": "([universitylife.columbia.edu](https://universitylife.columbia.edu/content/arts-recreation?utm_source=openai))"
+      },
+      {
+        "url": "https://news.columbia.edu/content/welcome-columbia-your-2026-guide-life-campus-and-new-york-city",
+        "title": "Welcome to Columbia: Your 2026 Guide to Life on Campus and in New York City | Columbia News",
+        "snippet": "([news.columbia.edu](https://news.columbia.edu/content/welcome-columbia-your-2026-guide-life-campus-and-new-york-city?utm_source=openai))"
+      },
+      {
+        "url": "https://apply.college.columbia.edu/portal/campus_visit",
+        "title": "Columbia University - Campus Visit Opportunities",
+        "snippet": "([apply.college.columbia.edu](https://apply.college.columbia.edu/portal/campus_visit?utm_source=openai))"
+      },
+      {
+        "url": "https://publicsafety.columbia.edu/content/morningside-campus-access-levels",
+        "title": "Morningside Campus Access Levels and Guest Information | Public Safety",
+        "snippet": "([publicsafety.columbia.edu](https://publicsafety.columbia.edu/content/morningside-campus-access-levels?utm_source=openai))"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-12T23:43:17.794Z"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "prompt": "restaurant open late for a group of 8 in the Meatpacking District",
+  "engine": "google_ai_mode",
+  "captured": "2026-12-11",
+  "how": "Built-in browser, logged out, udm=50, one run. Searcher location not pinned.",
+  "businesses_in_order": ["Lady Delilah", "Coppelia", "Mēdüzā Mediterrania New York", "Sirrah", "Verde New York Restaurant & Bar", "Brass Monkey", "The Standard Biergarten"],
+  "top_pick": "Lady Delilah",
+  "sources_visible": [
+    {"type": "third_party_list", "name": "Tripadvisor: Late Night Restaurants in Meatpacking District"},
+    {"type": "google_business_profile", "name": "Lady Delilah"},
+    {"type": "google_business_profile", "name": "Coppelia"}
+  ],
+  "sources_total": 8
+}

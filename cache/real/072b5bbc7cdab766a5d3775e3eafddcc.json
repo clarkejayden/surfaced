@@ -1,0 +1,33 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "clubs to join at Columbia for first-years",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 1
+  },
+  "saved_at": "2026-12-12T23:41:04.610Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "clubs to join at Columbia for first-years",
+    "run": 1,
+    "text": "Columbia has over 500 student clubs and organizations across arts, service, athletics, identity, and career exploration . First-years typically get the most value from low-pressure spaces to meet people, mentorship groups, and hands-on activities rather than overcommitting right away.\n\nBrowse the full directory on the Columbia Undergraduate Admissions Student Groups page, or start with categories that work well in your first year:\n\n- Service and community action: Groups like Columbia Community Impact (including its food pantry) or advocacy chapters let you plug into campus and New York City service without heavy time demands.\n- Mentorship and affinity spaces: Organizations such as the Society of Women Engineers, Native American Council, and cultural or pre-professional societies offer upperclassman mentorship and community.\n- Arts, media, and performance: Campus publications, philosophy and literary journals, music/theater groups, and visual arts collectives give you creative outlets outside classes.\n- Intramural and recreational sports: Intramural athletics and club sports offer an easy, social way to stay active and build a friend group.\n- Pre-professional and research clubs: Finance, consulting, engineering, and policy groups (like Columbia Financial Investment Group, CORE, or Engineers Without Borders) help you explore career paths early.\n\nTell me what you want out of club life (making friends, exploring a major/career, creative outlets, or volunteering) so I can narrow down specific groups that fit your schedule.\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://undergrad.admissions.columbia.edu/life/here/clubs",
+        "title": "Clubs & Organizations | Columbia Undergraduate Admissions"
+      },
+      {
+        "url": "https://undergrad.admissions.columbia.edu/life/here/clubs/listings",
+        "title": "Student Groups - Columbia Undergraduate Admissions"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-12T23:40:59.857Z"
+  }
+}

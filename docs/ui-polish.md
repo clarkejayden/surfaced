@@ -13,7 +13,7 @@ Prompted by a reel on design polish tips to give Claude before you publish (@cha
 | 7 | Brand-coloured text selection and input caret | Done | `::selection`, `caret-color` |
 | 8 | Anchor links land below the sticky bar | Done | `scroll-margin-top` |
 | 9 | Correct cursors; disabled buttons look and act disabled | Done | Polish pass |
-| 10 | Images never overflow; hero image loads first (`fetchpriority="high"`), others lazily | Done | `main.ts` `ill()` |
+| 10 | Images never overflow; hero image loads first (`fetchpriority="high"`), others lazily | Done | `Start.tsx` `Ill` |
 | 11 | `color-scheme: light` so native controls match | Done | Polish pass |
 | 12 | Reduced motion respected everywhere (no smooth scroll, transitions or marquee) | Done | Polish pass + `motion.ts` |
 | 13 | Mobile inputs at 16px, so iPhones don't zoom on tap | Done | `@media (max-width: 860px)` |

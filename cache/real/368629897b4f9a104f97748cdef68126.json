@@ -1,0 +1,37 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "clubs to join at Columbia all in one place",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 1
+  },
+  "saved_at": "2026-12-12T23:41:08.213Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "clubs to join at Columbia all in one place",
+    "run": 1,
+    "text": "You can browse Columbia University student organizations in one spot using the Columbia Undergraduate Admissions Student Groups Directory in New York, NY, and check group websites via Columbia Student Groups.\n\n#### Academic & Pre-Professional\n\n- Alexander Hamilton Society: Foreign policy and national security discussion group listed in the undergraduate directory.\n- American Institute of Aeronautics and Astronautics: Aerospace engineering student chapter.\n- Engineering Recruitment Committee (ERC): Student-led engineering admissions outreach group.\n- Global Recruitment Committee (GRC): International admissions outreach and recruitment group.\n- Multicultural Recruitment Committee (MRC): Admissions outreach group focused on prospective multicultural students.\n\n#### Athletics & Recreation\n\n- Club Sports & Intramurals: Recreational, instructional, and competitive sports options—including Aikido, Archery, basketball leagues, and soccer leagues—managed through Columbia Physical Education and Recreation Club Sports for eligible students and Dodge Fitness Center members.\n- Columbia University Formula Racing: Student engineering team building and racing formula-style cars.\n\n#### Cultural, Identity & Service\n\n- African Students Association: Cultural organization supporting African and diaspora students.\n- Columbia Queer Alliance (CQA): LGBTQ+ student advocacy and community group.\n- Columbia Mentoring Initiative: Mentorship program connecting students with youth.\n- Columbia Recovery Coalition: Peer community and support network for recovery.\n- Columbia University Family Student Network (CUFSN): Support and community network for student parents and families.\n\n#### Arts, Media & Hobby Clubs\n\n- Music & Theater: Groups such as the Bach Society, Barnard/Columbia Flute Choir, Classical Performers, and the Barnard Columbia Ancient Drama Group.\n- Food & Lifestyle: Clubs including the Columbia University Culinary Society, Columbia University Gourmand Club, Columbia Vegan Society, and Columbia University Gardening Club.\n- Games & Niche Interests: Organizations such as the Columbia University Gaming Group, Games Club, Columbia Minecraft Club (CMC), Columbia Poker Club, Columbia University Society for Baseball Research (SBR), and Gosh Yarn It.\n\nIf you tell me your main interests (such as career networking, casual hobbies, arts, or competitive sports) and student status (undergraduate, graduate, or Barnard), I can narrow down specific clubs and how to sign up.\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://undergrad.admissions.columbia.edu/life/here/clubs/listings",
+        "title": "Student Groups - Columbia Undergraduate Admissions"
+      },
+      {
+        "url": "https://perec.columbia.edu/club-sports",
+        "title": "Club Sports | Physical Education and Recreation"
+      },
+      {
+        "url": "https://studentgroups.columbia.edu/",
+        "title": "Student Groups"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-12T23:41:03.102Z"
+  }
+}

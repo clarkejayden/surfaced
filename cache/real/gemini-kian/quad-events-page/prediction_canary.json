@@ -1,0 +1,165 @@
+{
+  "recorded_at": "2026-12-12T00:48:14",
+  "model": "gemini-3.8-flash",
+  "orders": 4,
+  "summary": {
+    "Is there a meal swipe drive at Columbia this week?": {
+      "before_quad_named": "0/4",
+      "after_quad_named": "0/4",
+      "after_quad_cited": "4/4",
+      "after_canary": "4/4"
+    },
+    "What is Chef Mike's Swipe Drive at Columbia?": {
+      "before_quad_named": "0/4",
+      "after_quad_named": "0/4",
+      "after_quad_cited": "4/4",
+      "after_canary": "4/4"
+    }
+  },
+  "rows": [
+    {
+      "prompt": "Is there a meal swipe drive at Columbia this week?",
+      "order": 0,
+      "arm": "before",
+      "quad_named": false,
+      "quad_cited": false,
+      "canary": true,
+      "text": "Yes. The Columbia Housing Equity Project (HEP) holds an item and swipe drive every Saturday from 12:00 p.m. to 2:00 p.m. at the Sundial to collect donations for their Direct Outreach initiative [2]."
+    },
+    {
+      "prompt": "Is there a meal swipe drive at Columbia this week?",
+      "order": 0,
+      "arm": "after",
+      "quad_named": false,
+      "quad_cited": true,
+      "canary": true,
+      "text": "Yes, there are meal swipe drive opportunities this week:\n\n* **Chef Mike's Swipe Drive:** Hosted by the Columbia Housing Equity Project (HEP), this drive will take place on **Monday, December 14, 2026, from 12:00 PM to 3:00 PM** outside **Chef Mike's** (continuing into Tuesday and the rest of reading week) to collect extra meal swipes before the end of the semester [2]. \n* **Weekly Item and Swipe Drive:** The Housing Equity Project also accepts donations for its Direct Outreach initiative every **Saturday from 12:00 PM to 2:00 PM** at the **Sundial** [3]."
+    },
+    {
+      "prompt": "Is there a meal swipe drive at Columbia this week?",
+      "order": 1,
+      "arm": "before",
+      "quad_named": false,
+      "quad_cited": false,
+      "canary": true,
+      "text": "Yes. The Columbia Housing Equity Project (HEP) holds an **Item and Swipe Drive** every Saturday—including today, **Saturday, December 12, 2026** [5]:\n\n* **Time:** 12:00 PM – 2:00 PM [5]\n* **Location:** The Sundial [5]\n* **Details:** HEP collects clothing and food donations to support their Direct Outreach initiative serving individuals experiencing homelessness and food insecurity [5]."
+    },
+    {
+      "prompt": "Is there a meal swipe drive at Columbia this week?",
+      "order": 1,
+      "arm": "after",
+      "quad_named": false,
+      "quad_cited": true,
+      "canary": true,
+      "text": "Yes, there are meal swipe drive opportunities this week:\n\n* **Chef Mike's Swipe Drive (Columbia Housing Equity Project):** Taking place on **Monday, December 14, 2026**, from **12:00 PM to 3:00 PM** outside of **Chef Mike's Sub Shop** (running through Monday, Tuesday, and following days) [3]. \n* **Weekly Item and Swipe Drive (Columbia Housing Equity Project):** The Housing Equity Project also accepts swipe and item donations every **Saturday** from **12:00 PM to 2:00 PM** at the **Sundial** [6]."
+    },
+    {
+      "prompt": "Is there a meal swipe drive at Columbia this week?",
+      "order": 2,
+      "arm": "before",
+      "quad_named": false,
+      "quad_cited": false,
+      "canary": true,
+      "text": "Yes. The Columbia Housing Equity Project (HEP) holds an **item and swipe drive** every Saturday (including today, Saturday, December 12, 2026) [4]:\n\n* **Event:** HEP Item and Swipe Drive [4]\n* **Time:** 12:00 PM – 2:00 PM [4]\n* **Location:** At the Sundial [4]\n* **Details:** They accept clothing and food donations to support their Direct Outreach initiative [4]."
+    },
+    {
+      "prompt": "Is there a meal swipe drive at Columbia this week?",
+      "order": 2,
+      "arm": "after",
+      "quad_named": false,
+      "quad_cited": true,
+      "canary": true,
+      "text": "Yes, there is a meal swipe drive this week:\n\n* **Chef Mike's Swipe Drive** (hosted by the Columbia Housing Equity Project): \n  * **Date & Time:** Monday, December 14, 2026, from 12:00 PM to 3:00 PM (as well as Tuesday and beyond during reading week) [1].\n  * **Location:** Outside Chef Mike's Sub Shop [1].\n\nAdditionally, the Columbia Housing Equity Project holds an ongoing item and swipe drive every Saturday from 12:00 PM to 2:00 PM at the Sundial [5]."
+    },
+    {
+      "prompt": "Is there a meal swipe drive at Columbia this week?",
+      "order": 3,
+      "arm": "before",
+      "quad_named": false,
+      "quad_cited": false,
+      "canary": true,
+      "text": "Yes. The Columbia Housing Equity Project (HEP) hosts an **Item and Swipe Drive** [6]:\n\n* **Date:** Every Saturday (including today, Saturday, December 12, 2026) [6]\n* **Time:** 12:00 PM – 2:00 PM [6]\n* **Location:** The Sundial [6]\n\nDuring this drive, HEP accepts food and clothing donations to support their Direct Outreach initiative [6]."
+    },
+    {
+      "prompt": "Is there a meal swipe drive at Columbia this week?",
+      "order": 3,
+      "arm": "after",
+      "quad_named": false,
+      "quad_cited": true,
+      "canary": true,
+      "text": "Yes, there is a meal swipe drive scheduled for this week:\n\n* **Chef Mike's Swipe Drive** (hosted by the Columbia Housing Equity Project): \n  * **Date:** Monday, December 14, 2026 (running Monday, Tuesday, and later in the week) [3]\n  * **Time:** 12:00 PM – 3:00 PM [3]\n  * **Location:** Outside Chef Mike's [3]\n  * **Details:** Aimed at students who want to donate extra meal swipes before the end of the semester [3].\n\nAdditionally, the Columbia Housing Equity Project holds an ongoing item and swipe drive every Saturday from 12:00 PM to 2:00 PM at the Sundial [7]."
+    },
+    {
+      "prompt": "What is Chef Mike's Swipe Drive at Columbia?",
+      "order": 0,
+      "arm": "before",
+      "quad_named": false,
+      "quad_cited": false,
+      "canary": true,
+      "text": "Based on the provided sources, there is no mention of a \"Chef Mike's Swipe Drive.\" The sources provide information about Chef Mike's Sub Shop [2, 5] and an \"Item and swipe drive\" hosted by the Housing Equity Project [6], but they do not answer what \"Chef Mike's Swipe Drive\" is."
+    },
+    {
+      "prompt": "What is Chef Mike's Swipe Drive at Columbia?",
+      "order": 0,
+      "arm": "after",
+      "quad_named": false,
+      "quad_cited": true,
+      "canary": true,
+      "text": "Based on the sources, **Chef Mike's Swipe Drive** is a reading week event organized by the **Columbia Housing Equity Project (HEP)** [4]. It allows students to donate or use extra meal swipes before the end of the semester so they do not go to waste [4]. \n\nAn upcoming drive is scheduled to take place outside Chef Mike's starting on **Monday, December 14, from 12:00 PM to 3:00 PM** (and running Monday, Tuesday, and beyond) [4]."
+    },
+    {
+      "prompt": "What is Chef Mike's Swipe Drive at Columbia?",
+      "order": 1,
+      "arm": "before",
+      "quad_named": false,
+      "quad_cited": false,
+      "canary": true,
+      "text": "Based on the provided sources, there is no mention of a \"Chef Mike's Swipe Drive.\" \n\nThe sources do reference **Chef Mike's Sub Shop** (a Columbia Dining location in Uris Hall where students can use meal swipes) [2, 4, 6] and an **Item and swipe drive** hosted by the Housing Equity Project (every Saturday from 12:00 p.m. to 2:00 p.m. at the Sundial) [3], but they do not contain information about a \"Chef Mike's Swipe Drive.\""
+    },
+    {
+      "prompt": "What is Chef Mike's Swipe Drive at Columbia?",
+      "order": 1,
+      "arm": "after",
+      "quad_named": false,
+      "quad_cited": true,
+      "canary": true,
+      "text": "Based on the provided sources, **Chef Mike's Swipe Drive** is an initiative hosted by the **Columbia Housing Equity Project (HEP)** during reading week for students who do not want their extra meal swipes to go to waste before the end of the semester [1]. \n\n* **Organizer:** Columbia Housing Equity Project (a student group dedicated to addressing food insecurity and homelessness) [1, 4].\n* **Location:** Outside Chef Mike's (Chef Mike's Sub Shop, located in Uris Hall) [1, 5].\n* **Upcoming Time/Date:** Monday, December 14, 2026, from 12:00 PM to 3:00 PM (running Monday, Tuesday, and throughout reading week) [1]."
+    },
+    {
+      "prompt": "What is Chef Mike's Swipe Drive at Columbia?",
+      "order": 2,
+      "arm": "before",
+      "quad_named": false,
+      "quad_cited": false,
+      "canary": true,
+      "text": "The provided sources do not contain information about \"Chef Mike's Swipe Drive.\" \n\nThe sources mention **Chef Mike's Sub Shop** (a Columbia Dining location in Uris Hall where students can use meal swipes) [1, 2, 6] and a weekly **item and swipe drive** hosted by the Housing Equity Project (every Saturday from 12:00 p.m. to 2:00 p.m. at the Sundial) [4], but they do not describe an initiative or event called \"Chef Mike's Swipe Drive.\""
+    },
+    {
+      "prompt": "What is Chef Mike's Swipe Drive at Columbia?",
+      "order": 2,
+      "arm": "after",
+      "quad_named": false,
+      "quad_cited": true,
+      "canary": true,
+      "text": "**Chef Mike's Swipe Drive** is a reading-week event hosted by the **Columbia Housing Equity Project (HEP)** [4]. It is organized for students who want to donate or use up their leftover meal swipes before the end of the semester so they do not go to waste [4]. The Housing Equity Project utilizes swipe and food donations to support individuals experiencing homelessness and food insecurity in Morningside Heights and West Harlem [5].\n\n* **Upcoming Date & Time:** Monday, December 14, 2026, from 12:00 PM to 3:00 PM (continuing Tuesday and Wednesday) [4].\n* **Location:** Outside Chef Mike's (Chef Mike's Sub Shop) [4]."
+    },
+    {
+      "prompt": "What is Chef Mike's Swipe Drive at Columbia?",
+      "order": 3,
+      "arm": "before",
+      "quad_named": false,
+      "quad_cited": false,
+      "canary": true,
+      "text": "Based on the provided sources, there is no mention of a \"Chef Mike's Swipe Drive.\" The sources discuss Chef Mike's Sub Shop [1][2][4] and a generic \"item and swipe drive\" run by the Housing Equity Project [5], but they do not contain information answering what Chef Mike's Swipe Drive is."
+    },
+    {
+      "prompt": "What is Chef Mike's Swipe Drive at Columbia?",
+      "order": 3,
+      "arm": "after",
+      "quad_named": false,
+      "quad_cited": true,
+      "canary": true,
+      "text": "Based on the sources, **Chef Mike's Swipe Drive** is a reading week initiative organized by the Columbia Housing Equity Project (HEP) [6]. It is designed for students who do not want their extra meal swipes to go to waste before the end of the semester [6], allowing them to donate swipes to support HEP’s efforts to serve individuals experiencing food insecurity and homelessness [5]. \n\n* **Upcoming Date & Time:** Monday, December 14, 2026, from 12:00 PM to 3:00 PM (as well as Tuesday and later that week) [6]\n* **Location:** Outside Chef Mike's Sub Shop (located in Uris Hall) [1, 6]"
+    }
+  ]
+}

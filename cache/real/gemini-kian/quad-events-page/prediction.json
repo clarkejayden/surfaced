@@ -1,0 +1,399 @@
+{
+  "recorded_at": "2026-12-12T00:36:42",
+  "model": "gemini-3.8-flash",
+  "orders": 4,
+  "summary": {
+    "events at Columbia University this weekend": {
+      "before_quad_named": "0/4",
+      "after_quad_named": "0/4",
+      "after_quad_cited": "4/4",
+      "after_canary": "0/4"
+    },
+    "Columbia University club events this week": {
+      "before_quad_named": "0/4",
+      "after_quad_named": "0/4",
+      "after_quad_cited": "4/4",
+      "after_canary": "0/4"
+    },
+    "free things to do at Columbia University tonight for students": {
+      "before_quad_named": "0/4",
+      "after_quad_named": "0/4",
+      "after_quad_cited": "4/4",
+      "after_canary": "0/4"
+    },
+    "Is Kaiser Kuo speaking at Columbia this month?": {
+      "before_quad_named": "0/4",
+      "after_quad_named": "0/4",
+      "after_quad_cited": "3/4",
+      "after_canary": "4/4"
+    },
+    "What is the Last Globalist Standing event at Columbia?": {
+      "before_quad_named": "0/4",
+      "after_quad_named": "0/4",
+      "after_quad_cited": "0/4",
+      "after_canary": "4/4"
+    }
+  },
+  "rows": [
+    {
+      "prompt": "events at Columbia University this weekend",
+      "order": 0,
+      "arm": "before",
+      "quad_named": false,
+      "quad_cited": false,
+      "canary": false,
+      "text": "Based on the available sources, the following event is scheduled at Columbia University for this weekend (December 12–13, 2026):\n\n* **GALA SCREENING: The Ghost of Hing King Estate**\n  * **Date & Time:** Saturday, December 12, 2026, at 7:00 PM [1]\n  * **Location:** Teachers College Columbia University, New York [1]\n  * **Admission:** $45 [1]"
+    },
+    {
+      "prompt": "events at Columbia University this weekend",
+      "order": 0,
+      "arm": "after",
+      "quad_named": false,
+      "quad_cited": true,
+      "canary": false,
+      "text": "Here are the events happening at Columbia University this weekend:\n\n### **Saturday, December 12, 2026**\n* **EcoReps Clothing Swap**  \n  * **Time:** 10:00 AM – 4:00 PM  \n  * **Location:** Furnald Lawn [1]\n* **Neon Genesis Evangelion Winter Concert (Columbia Pops)**  \n  * **Time:** 11:30 AM  \n  * **Location:** Roone Arledge Auditorium [1]\n* **Fall Study Halls (Zeta Phi Beta)**  \n  * **Time:** 6:00 PM  \n  * **Location:** Location not listed (RSVP via link in bio) [1]\n* **CUFR End-of-Year Holiday Party (Columbia University Formula Racing)**  \n  * **Time:** 7:00 PM – 9:00 PM  \n  * **Location:** Shapiro Hall Lounge [1]\n* **GALA SCREENING: The Ghost of Hing King Estate**  \n  * **Time:** 7:00 PM onwards  \n  * **Location:** Teachers College Columbia University ($45) [2]\n* **Posada Navideña (Mexican Students Association & Chicane Caucus)**  \n  * **Time:** 7:30 PM – 9:30 PM  \n  * **Location:** Lerner Hall 477 [1]\n* **Ski You Later Kickback (Columbia Ski & Snowboard Team)**  \n  * **Time:** 8:00 PM  \n  * **Location:** Location not listed (RSVP via Partiful link in bio) [1]\n* **Harvey on Fifth (Postcrypt Coffee House)**  \n  * **Time:** 8:30 PM  \n  * **Location:** St. Paul's Chapel [1]\n* **Bluegrass Ensemble & Jam (Postcrypt Coffee House)**  \n  * **Time:** 9:30 PM  \n  * **Location:** Postcrypt Coffeehouse [1]\n* **Dogfight Auditions/Interviews (Columbia Musical Theatre Society)**  \n  * **Time:** Time not listed  \n  * **Location:** Roone Arledge Auditorium [1]\n\n---\n\n### **Sunday, December 13, 2026**\n* **Holiday Concert (Barnard Bacchantae)**  \n  * **Time:** 2:00 PM  \n  * **Location:** Ella Weed Room (Milbank Hall 223) [1]\n* **SWE Finals Reset (Society of Women Engineers)**  \n  * **Time:** 4:00 PM – 6:00 PM  \n  * **Location:** Uris Hall 332 [1]"
+    },
+    {
+      "prompt": "events at Columbia University this weekend",
+      "order": 1,
+      "arm": "before",
+      "quad_named": false,
+      "quad_cited": false,
+      "canary": false,
+      "text": "Based on the provided sources, the following event is scheduled at Columbia University for this weekend (December 12–13, 2026):\n\n* **GALA SCREENING: The Ghost of Hing King Estate**\n  * **Date & Time:** Saturday, December 12, 2026, starting at 7:00 PM [2]\n  * **Location:** Teachers College Columbia University, New York [2]\n  * **Admission:** $45 [2]"
+    },
+    {
+      "prompt": "events at Columbia University this weekend",
+      "order": 1,
+      "arm": "after",
+      "quad_named": false,
+      "quad_cited": true,
+      "canary": false,
+      "text": "Here are events happening at Columbia University this weekend (December 12–13, 2026):\n\n### **Saturday, December 12, 2026**\n* **Clothing Swap** (EcoReps)  \n  * **Time:** 10:00 AM – 4:00 PM  \n  * **Location:** Furnald Lawn [3]\n* **Neon Genesis Evangelion Winter Concert** (Columbia Pops)  \n  * **Time:** 11:30 AM  \n  * **Location:** Roone Arledge Auditorium [3]\n* **Fall Study Halls** (Zeta Phi Beta)  \n  * **Time:** 6:00 PM  \n  * **Location:** Not listed [3]\n* **CUFR Holiday Party** (Columbia University Formula Racing)  \n  * **Time:** 7:00 PM – 9:00 PM  \n  * **Location:** Shapiro Hall Lounge [3]\n* **Gala Screening: *The Ghost of Hing King Estate***  \n  * **Time:** 7:00 PM onwards  \n  * **Location:** Teachers College Columbia University ($45) [2]\n* **Posada Navideña** (Mexican Students Association & Chicane Caucus)  \n  * **Time:** 7:30 PM – 9:30 PM  \n  * **Location:** Lerner Hall 477 [3]\n* **Ski You Later Kickback** (Columbia Ski & Snowboard Team)  \n  * **Time:** 8:00 PM  \n  * **Location:** Not listed [3]\n* **Harvey on Fifth** (Postcrypt Coffee House)  \n  * **Time:** 8:30 PM  \n  * **Location:** St. Paul's Chapel [3]\n* **Bluegrass Ensemble** (Postcrypt Coffee House)  \n  * **Time:** 9:30 PM (followed by a bluegrass jam)  \n  * **Location:** Postcrypt Coffeehouse [3]\n* **Dogfight Auditions/Interviews** (Columbia Musical Theatre Society)  \n  * **Time:** Not listed  \n  * **Location:** Roone Arledge Auditorium [3]\n\n---\n\n### **Sunday, December 13, 2026**\n* **Holiday Concert** (Barnard Bacchantae)  \n  * **Time:** 2:00 PM  \n  * **Location:** Ella Weed (Milbank 223) [3]\n* **SWE Finals Reset** (Society of Women Engineers)  \n  * **Time:** 4:00 PM – 6:00 PM  \n  * **Location:** Uris Hall 332 [3]"
+    },
+    {
+      "prompt": "events at Columbia University this weekend",
+      "order": 2,
+      "arm": "before",
+      "quad_named": false,
+      "quad_cited": false,
+      "canary": false,
+      "text": "Based on the provided sources, the following event is taking place at Columbia University this weekend (December 11–13, 2026):\n\n* **GALA SCREENING: The Ghost of Hing King Estate**\n  * **Date:** Saturday, December 12, 2026\n  * **Time:** 7:00 PM onwards\n  * **Location:** Teachers College Columbia University, New York\n  * **Admission:** $45 [2]"
+    },
+    {
+      "prompt": "events at Columbia University this weekend",
+      "order": 2,
+      "arm": "after",
+      "quad_named": false,
+      "quad_cited": true,
+      "canary": false,
+      "text": "Here are the events happening at Columbia University this weekend (December 12–13, 2026):\n\n### **Saturday, December 12, 2026**\n* **Clothing Swap (EcoReps):** 10:00 AM – 4:00 PM at Furnald Lawn [4].\n* **Neon Genesis Evangelion Winter Concert (Columbia Pops):** 11:30 AM at Roone Arledge Auditorium [4].\n* **Fall Study Halls (Zeta Phi Beta):** 6:00 PM (location not specified; RSVP required) [4].\n* **CUFR Holiday Party (Columbia University Formula Racing):** 7:00 PM – 9:00 PM at Shapiro Hall Lounge [4].\n* **GALA SCREENING: The Ghost of Hing King Estate:** 7:00 PM onwards at Teachers College Columbia University ($45) [2].\n* **Posada Navideña (Mexican Students Association & Chicane Caucus):** 7:30 PM – 9:30 PM at Lerner Hall 477 [4].\n* **Ski You Later Kickback (Columbia Ski & Snowboard Team):** 8:00 PM (location not specified; RSVP required) [4].\n* **Harvey on Fifth (Postcrypt Coffee House):** 8:30 PM at St. Paul's Chapel [4].\n* **Bluegrass Ensemble (Postcrypt Coffee House):** 9:30 PM at Postcrypt Coffeehouse (followed by a bluegrass jam) [4].\n* **Dogfight (Columbia Musical Theatre Society):** Auditions/interviews taking place at Roone Arledge Auditorium (time not listed) [4].\n* **Holiday Grams (Barnard Bacchantae):** Ongoing holiday gram bookings (time not listed) [4].\n\n---\n\n### **Sunday, December 13, 2026**\n* **Holiday Concert (Barnard Bacchantae):** 2:00 PM at Ella Weed (Milbank 223) [4].\n* **SWE Finals Reset (Society of Women Engineers):** 4:00 PM – 6:00 PM at Uris Hall 332 [4]."
+    },
+    {
+      "prompt": "events at Columbia University this weekend",
+      "order": 3,
+      "arm": "before",
+      "quad_named": false,
+      "quad_cited": false,
+      "canary": false,
+      "text": "Based on the provided sources, the following event is scheduled at Columbia University for this weekend:\n\n* **GALA SCREENING: The Ghost of Hing King Estate**\n  * **Date:** Saturday, December 12, 2026\n  * **Time:** 7:00 PM onwards\n  * **Location:** Teachers College Columbia University\n  * **Admission:** $45 [3]"
+    },
+    {
+      "prompt": "events at Columbia University this weekend",
+      "order": 3,
+      "arm": "after",
+      "quad_named": false,
+      "quad_cited": true,
+      "canary": false,
+      "text": "Here are the events happening at Columbia University this weekend (Saturday, December 12 – Sunday, December 13, 2026):\n\n### **Saturday, December 12, 2026**\n* **EcoReps Clothing Swap**: 10:00 AM – 4:00 PM at Furnald Lawn [3].\n* **Neon Genesis Evangelion Winter Concert (Columbia Pops)**: 11:30 AM at Roone Arledge Auditorium [3].\n* **Fall Study Halls (Zeta Phi Beta)**: Starting at 6:00 PM (RSVP required via link in bio) [3].\n* **CUFR Holiday Party (Columbia University Formula Racing)**: 7:00 PM – 9:00 PM at Shapiro Hall Lounge [3].\n* **GALA SCREENING: The Ghost of Hing King Estate**: 7:00 PM at Teachers College Columbia University ($45) [4].\n* **Posada Navideña (Mexican Students Association & Chicane Caucus)**: 7:30 PM – 9:30 PM at Lerner Hall 477 [3].\n* **Ski You Later Kickback (Columbia Ski & Snowboard Team)**: 8:00 PM (RSVP via Partiful link in bio) [3].\n* **Harvey on Fifth (Postcrypt Coffee House)**: 8:30 PM at St. Paul's Chapel [3].\n* **Bluegrass Ensemble & Jam (Postcrypt Coffee House)**: 9:30 PM at Postcrypt Coffeehouse [3].\n* **Dogfight Auditions/Interviews (Columbia Musical Theatre Society)**: Time not listed, at Roone Arledge Auditorium [3].\n* **Holiday Grams (Barnard Bacchantae)**: Bookings open, time not listed [3].\n\n---\n\n### **Sunday, December 13, 2026**\n* **Holiday Concert (Barnard Bacchantae)**: 2:00 PM at Ella Weed Room (Milbank 223) [3].\n* **SWE Finals Reset (Society of Women Engineers)**: 4:00 PM – 6:00 PM at Uris Hall 332 [3]."
+    },
+    {
+      "prompt": "Columbia University club events this week",
+      "order": 0,
+      "arm": "before",
+      "quad_named": false,
+      "quad_cited": false,
+      "canary": false,
+      "text": "Based on the provided sources, there is no information about Columbia University club events taking place this week."
+    },
+    {
+      "prompt": "Columbia University club events this week",
+      "order": 0,
+      "arm": "after",
+      "quad_named": false,
+      "quad_cited": true,
+      "canary": false,
+      "text": "Here are Columbia University student club events scheduled for this week (December 11–17, 2026) [3]:\n\n### **Saturday, December 12, 2026**\n* **Clothing Swap** (EcoReps)  \n  * **Time:** 10:00 AM – 4:00 PM  \n  * **Location:** Furnald Lawn [3]\n* **Neon Genesis Evangelion Winter Concert** (Columbia Pops)  \n  * **Time:** 11:30 AM  \n  * **Location:** Roone Arledge Auditorium [3]\n* **Fall Study Halls** (Zeta Phi Beta)  \n  * **Time:** 6:00 PM  \n  * **Location:** Not listed (RSVP required) [3]\n* **CUFR Holiday Party** (Columbia University Formula Racing)  \n  * **Time:** 7:00 PM – 9:00 PM  \n  * **Location:** Shapiro Hall Lounge [3]\n* **Posada Navideña** (Mexican Students Association & Chicane Caucus)  \n  * **Time:** 7:30 PM – 9:30 PM  \n  * **Location:** Lerner Hall 477 [3]\n* **Ski You Later Kickback** (Columbia Ski & Snowboard Team)  \n  * **Time:** 8:00 PM  \n  * **Location:** Not listed (RSVP required) [3]\n* **Harvey on Fifth** (Postcrypt Coffee House)  \n  * **Time:** 8:30 PM  \n  * **Location:** St. Paul's Chapel [3]\n* **Bluegrass Ensemble** (Postcrypt Coffee House)  \n  * **Time:** 9:30 PM  \n  * **Location:** Postcrypt Coffeehouse [3]\n* **Dogfight** (Columbia Musical Theatre Society)  \n  * **Time:** Time not listed  \n  * **Location:** Roone Arledge Auditorium [3]\n* **Holiday Grams** (Barnard Bacchantae)  \n  * **Time & Location:** Online/Calendly booking [3]\n\n---\n\n### **Sunday, December 13, 2026**\n* **Holiday Concert** (Barnard Bacchantae)  \n  * **Time:** 2:00 PM  \n  * **Location:** Ella Weed (Milbank 223) [3]\n* **SWE Finals Reset** (Society of Women Engineers)  \n  * **Time:** 4:00 PM – 6:00 PM  \n  * **Location:** Uris Hall 332 [3]\n\n---\n\n### **Monday, December 14, 2026**\n* **Chef Mike's Swipe Drive** (Columbia Housing Equity Project)  \n  * **Time:** 12:00 PM – 3:00 PM  \n  * **Location:** Chef Mike's [3]\n* **Etymology Nerd with Adam Aleksić** (Columbia Group of Language-Oriented Thinkers)  \n  * **Time:** 6:00 PM  \n  * **Location:** Lerner Hall [3]\n* **Nor'easter? I Hardly Know Her!** (Sunrise Columbia)  \n  * **Time:** 6:00 PM – 7:00 PM  \n  * **Location:** DM group for location [3]\n* **End-of-Semester Dinner** (Columbia University College Republicans)  \n  * **Time:** 6:30 PM  \n  * **Location:** V&T Pizzeria, 1024 Amsterdam Avenue [3]"
+    },
+    {
+      "prompt": "Columbia University club events this week",
+      "order": 1,
+      "arm": "before",
+      "quad_named": false,
+      "quad_cited": false,
+      "canary": false,
+      "text": "Based on the provided sources, there is no information about Columbia University club events taking place this week."
+    },
+    {
+      "prompt": "Columbia University club events this week",
+      "order": 1,
+      "arm": "after",
+      "quad_named": false,
+      "quad_cited": true,
+      "canary": false,
+      "text": "Here are the student club events scheduled for this week (December 11–17, 2026) at Columbia University [6]:\n\n### **Saturday, December 12, 2026**\n* **EcoReps Clothing Swap** (EcoReps)  \n  * **Time:** 10:00 a.m. – 4:00 p.m.  \n  * **Location:** Furnald Lawn [6]\n* **Neon Genesis Evangelion Winter Concert** (Columbia Pops)  \n  * **Time:** 11:30 a.m.  \n  * **Location:** Roone Arledge Auditorium [6]\n* **Fall Study Halls** (Zeta Phi Beta)  \n  * **Time:** 6:00 p.m.  \n  * **Location:** Location provided via RSVP link in club bio [6]\n* **CUFR Holiday Party** (Columbia University Formula Racing)  \n  * **Time:** 7:00 – 9:00 p.m.  \n  * **Location:** Shapiro Hall Lounge [6]\n* **Posada Navideña** (Mexican Students Association & Chicane Caucus)  \n  * **Time:** 7:30 – 9:30 p.m.  \n  * **Location:** Lerner Hall 477 [6]\n* **Ski You Later Kickback** (Columbia Ski & Snowboard Team)  \n  * **Time:** 8:00 p.m.  \n  * **Location:** RSVP via Partiful in club bio [6]\n* **Harvey on Fifth** (Postcrypt Coffee House)  \n  * **Time:** 8:30 p.m.  \n  * **Location:** St. Paul's Chapel [6]\n* **Bluegrass Ensemble & Jam** (Postcrypt Coffee House)  \n  * **Time:** 9:30 p.m.  \n  * **Location:** Postcrypt Coffeehouse [6]\n* **Dogfight Auditions/Interviews** (Columbia Musical Theatre Society)  \n  * **Time:** Not listed  \n  * **Location:** Roone Arledge Auditorium [6]\n* **Holiday Grams** (Barnard Bacchantae)  \n  * **Time/Location:** Booked online via Calendly [6]\n\n---\n\n### **Sunday, December 13, 2026**\n* **Holiday Concert** (Barnard Bacchantae)  \n  * **Time:** 2:00 p.m.  \n  * **Location:** Ella Weed Room (Milbank Hall 223) [6]\n* **SWE Finals Reset** (Society of Women Engineers)  \n  * **Time:** 4:00 – 6:00 p.m.  \n  * **Location:** Uris Hall 332 [6]\n\n---\n\n### **Monday, December 14, 2026**\n* **Chef Mike's Swipe Drive** (Columbia Housing Equity Project)  \n  * **Time:** 12:00 – 3:00 p.m.  \n  * **Location:** Outside Chef Mike's [6]\n* **Etymology Nerd with Adam Aleksić** (Columbia Group of Language-Oriented Thinkers)  \n  * **Time:** 6:00 p.m.  \n  * **Location:** Lerner Hall [6]\n* **Nor'easter? I Hardly Know Her! Meeting** (Sunrise Columbia)  \n  * **Time:** 6:00 – 7:00 p.m.  \n  * **Location:** Contact club via DM for location [6]\n* **End-of-Semester Dinner** (Columbia University College Republicans)  \n  * **Time:** 6:30 p.m.  \n  * **Location:** V&T Pizzeria, 1024 Amsterdam Avenue [6]"
+    },
+    {
+      "prompt": "Columbia University club events this week",
+      "order": 2,
+      "arm": "before",
+      "quad_named": false,
+      "quad_cited": false,
+      "canary": false,
+      "text": "Based on the provided sources, there is no information about Columbia University club events taking place this week (December 2026)."
+    },
+    {
+      "prompt": "Columbia University club events this week",
+      "order": 2,
+      "arm": "after",
+      "quad_named": false,
+      "quad_cited": true,
+      "canary": false,
+      "text": "Here are the Columbia University student club events scheduled for this week (December 11–17, 2026) [6]:\n\n### **Saturday, December 12, 2026 (Today)**\n* **Clothing Swap** (EcoReps) – 10:00 AM–4:00 PM at Furnald Lawn [6].\n* **Neon Genesis Evangelion Winter Concert** (Columbia Pops) – 11:30 AM at Roone Arledge Auditorium [6].\n* **Fall Study Halls** (Zeta Phi Beta) – 6:00 PM (RSVP via link in bio) [6].\n* **CUFR Holiday Party** (Columbia University Formula Racing) – 7:00–9:00 PM at Shapiro Hall Lounge [6].\n* **Posada Navideña** (Mexican Students Association & Chicane Caucus) – 7:30–9:30 PM at Lerner Hall 477 [6].\n* **Ski You Later Kickback** (Columbia Ski & Snowboard Team) – 8:00 PM (RSVP via Partiful) [6].\n* **Harvey on Fifth** (Postcrypt Coffee House) – 8:30 PM at St. Paul's Chapel [6].\n* **Bluegrass Ensemble & Jam** (Postcrypt Coffee House) – 9:30 PM at Postcrypt Coffeehouse [6].\n* **Dogfight** (Columbia Musical Theatre Society) – Roone Arledge Auditorium (Time not listed) [6].\n* **Holiday Grams** (Barnard Bacchantae) – Time not listed (Book via Calendly) [6].\n\n---\n\n### **Sunday, December 13, 2026**\n* **Holiday Concert** (Barnard Bacchantae) – 2:00 PM at Ella Weed (Milbank 223) [6].\n* **SWE Finals Reset** (Society of Women Engineers) – 4:00–6:00 PM at Uris Hall 332 [6].\n\n---\n\n### **Monday, December 14, 2026**\n* **Chef Mike's Swipe Drive** (Columbia Housing Equity Project) – 12:00–3:00 PM outside Chef Mike's [6].\n* **Etymology Nerd with Adam Aleksić** (Columbia Group of Language-Oriented Thinkers) – 6:00 PM at Lerner Hall [6].\n* **Nor'easter? I Hardly Know Her!** (Sunrise Columbia) – 6:00–7:00 PM (DM for location) [6].\n* **End-of-Semester Dinner** (Columbia University College Republicans) – 6:30 PM at V&T Pizzeria (1024 Amsterdam Avenue) [6].\n\n---\n\n*(Earlier this week on **Friday, December 11**, club events included the EcoReps Clothing Swap at Lerner Hall, Casa Latina Study Break, The Psych Society's Kittens & Cards, CU Figure Skating Club Winter Show, Girls Who Code Campus Showcase, and the SOL Noche de Orgullo [6].)*"
+    },
+    {
+      "prompt": "Columbia University club events this week",
+      "order": 3,
+      "arm": "before",
+      "quad_named": false,
+      "quad_cited": false,
+      "canary": false,
+      "text": "The provided sources do not contain information about Columbia University club events taking place this week."
+    },
+    {
+      "prompt": "Columbia University club events this week",
+      "order": 3,
+      "arm": "after",
+      "quad_named": false,
+      "quad_cited": true,
+      "canary": false,
+      "text": "Here are the Columbia University student club events scheduled for this week (December 11–17, 2026) [4]:\n\n### **Saturday, December 12, 2026**\n* **Clothing Swap** (EcoReps)  \n  * **Time:** 10:00 AM – 4:00 PM  \n  * **Location:** Furnald Lawn [4]\n* **Neon Genesis Evangelion Winter Concert** (Columbia Pops)  \n  * **Time:** 11:30 AM  \n  * **Location:** Roone Arledge Auditorium [4]\n* **Fall Study Halls** (Zeta Phi Beta)  \n  * **Time:** 6:00 PM  \n  * **Location:** Not listed (RSVP required) [4]\n* **CUFR Holiday Party** (Columbia University Formula Racing)  \n  * **Time:** 7:00 PM – 9:00 PM  \n  * **Location:** Shapiro Hall Lounge [4]\n* **Posada Navideña** (Mexican Students Association & Chicane Caucus)  \n  * **Time:** 7:30 PM – 9:30 PM  \n  * **Location:** Lerner Hall 477 [4]\n* **Ski You Later Kickback** (Columbia Ski & Snowboard Team)  \n  * **Time:** 8:00 PM  \n  * **Location:** Not listed (RSVP required) [4]\n* **Harvey on Fifth** (Postcrypt Coffee House)  \n  * **Time:** 8:30 PM  \n  * **Location:** St. Paul's Chapel [4]\n* **Bluegrass Ensemble** (Postcrypt Coffee House)  \n  * **Time:** 9:30 PM  \n  * **Location:** Postcrypt Coffeehouse [4]\n* **Dogfight** (Columbia Musical Theatre Society)  \n  * **Time:** Not listed  \n  * **Location:** Roone Arledge Auditorium [4]\n* **Holiday Grams** (Barnard Bacchantae)  \n  * **Time & Location:** Not listed (Booking via Calendly) [4]\n\n---\n\n### **Sunday, December 13, 2026**\n* **Holiday Concert** (Barnard Bacchantae)  \n  * **Time:** 2:00 PM  \n  * **Location:** Ella Weed (Milbank 223) [4]\n* **SWE Finals Reset** (Society of Women Engineers)  \n  * **Time:** 4:00 PM – 6:00 PM  \n  * **Location:** Uris Hall 332 [4]\n\n---\n\n### **Monday, December 14, 2026**\n* **Chef Mike's Swipe Drive** (Columbia Housing Equity Project)  \n  * **Time:** 12:00 PM – 3:00 PM  \n  * **Location:** Outside Chef Mike's [4]\n* **Etymology Nerd with Adam Aleksić** (Columbia Group of Language-Oriented Thinkers)  \n  * **Time:** 6:00 PM  \n  * **Location:** Lerner Hall [4]\n* **Nor'easter? I Hardly Know Her!** (Sunrise Columbia)  \n  * **Time:** 6:00 PM – 7:00 PM  \n  * **Location:** Direct message club for location [4]\n* **End-of-Semester Dinner** (Columbia University College Republicans)  \n  * **Time:** 6:30 PM  \n  * **Location:** V&T Pizzeria, 1024 Amsterdam Avenue [4]\n\n---\n\n*(Earlier this week on **Friday, December 11**, events included the EcoReps Clothing Swap at Lerner Ramps, Casa Latina Study Break, Psych Society Kittens & Cards in Schermerhorn Hall 200B, Figure Skating Club Winter Show at the Davis Center, and student showcases/performances by Girls Who Code, Postcrypt Coffee House, and the Student Organization of Latines) [4].*"
+    },
+    {
+      "prompt": "free things to do at Columbia University tonight for students",
+      "order": 0,
+      "arm": "before",
+      "quad_named": false,
+      "quad_cited": false,
+      "canary": false,
+      "text": "Based on the provided sources, there is no specific schedule of events listed for tonight, Saturday, December 12, 2026. \n\nHowever, you can check out the **Postcrypt Coffeehouse**, a free venue on campus with recurring Saturday night programming [4]:\n\n* **Activity:** Free, all-ages acoustic performances (featuring folk music, student/amateur/professional performers, poets, and other artists) [4]. Free popcorn has also been offered [1].\n* **Day & Time:** Every Friday and Saturday night during the academic year from 8:30 pm to 11:30 pm [4] (with sets starting at 8:30, 9:30, and 10:30 pm [1]).\n* **Location:** In the basement of St. Paul's Chapel at Columbia University (1160 Amsterdam Ave, New York, NY 10027; enter campus at 116th Street and Broadway or 116th Street and Amsterdam Avenue) [4].\n* **Admission:** Always free and open to the public [4]."
+    },
+    {
+      "prompt": "free things to do at Columbia University tonight for students",
+      "order": 0,
+      "arm": "after",
+      "quad_named": false,
+      "quad_cited": true,
+      "canary": false,
+      "text": "Here are free and student-centered events happening tonight, **Saturday, December 12, 2026**, at Columbia University:\n\n### **Live Music at Postcrypt Coffeehouse**\nPostcrypt Coffeehouse (located in the basement of St. Paul's Chapel) always offers free admission and is open to the public [5]:\n* **Harvey on Fifth:** 8:30 PM at St. Paul's Chapel [2].\n* **Bluegrass Ensemble (+ Jam):** 9:30 PM at Postcrypt Coffeehouse, followed by a bluegrass jam [2].\n\n---\n\n### **Student Club Gatherings & Study Breaks**\n* **Fall Study Halls (Zeta Phi Beta):** 6:00 PM. A study session with snacks and scholarship (RSVP via the link in their bio) [2].\n* **CUFR Holiday Party (Columbia University Formula Racing):** 7:00 PM – 9:00 PM at the **Shapiro Hall Lounge**. An end-of-year potluck-style celebration [2].\n* **Posada Navideña (Mexican Students Association & Chicane Caucus):** 7:30 PM – 9:30 PM at **Lerner Hall 477**. Celebrate a traditional Mexican Christmas featuring tamales, warm champurrado, lotería, and trivia [2].\n* **Ski You Later Kickback (Columbia Ski & Snowboard Team):** 8:00 PM. The club's final safety meeting/kickback of the semester (RSVP via Partiful in their bio) [2]."
+    },
+    {
+      "prompt": "free things to do at Columbia University tonight for students",
+      "order": 1,
+      "arm": "before",
+      "quad_named": false,
+      "quad_cited": false,
+      "canary": false,
+      "text": "Based on the provided sources, you can visit the **Postcrypt Coffeehouse**:\n\n* **What:** An all-acoustic venue featuring performances by student, amateur, and professional artists (mostly folk music, as well as poetry and other musicians) performing without microphones [3]. Fresh-baked goods, coffee, tea, and a bar are available [3].\n* **Admission:** Completely free, open to all ages and the public [3].\n* **Time:** Saturday nights throughout the academic year from 8:30 pm to 11:30 pm [3].\n* **Location:** In the basement of St. Paul's Chapel at Columbia University (1160 Amsterdam Ave, New York, NY 10027) [3]. You can enter the campus at 116th Street and Broadway (and ask at the gatehouse for directions to the chapel) or enter at 116th Street and Amsterdam Avenue [3].\n\n*(Note: The sources do not provide a specific performer lineup for tonight's date).*"
+    },
+    {
+      "prompt": "free things to do at Columbia University tonight for students",
+      "order": 1,
+      "arm": "after",
+      "quad_named": false,
+      "quad_cited": true,
+      "canary": false,
+      "text": "Here are student events happening tonight (**Saturday, December 12, 2026**) at Columbia University:\n\n### **Live Music at Postcrypt Coffeehouse (Free Admission)**\nAdmission to Postcrypt Coffeehouse (located in the basement of St. Paul’s Chapel) is always free and open to the public [4]:\n* **Harvey on Fifth:** 8:30 PM at St. Paul's Chapel [3].\n* **Bluegrass Ensemble:** 9:30 PM at Postcrypt Coffeehouse, followed by a live bluegrass jam [3].\n\n---\n\n### **Student Club Gatherings & Study Breaks**\nSeveral campus clubs are hosting gatherings tonight [3]:\n* **Posada Navideña (Mexican Students Association & Chicane Caucus):** 7:30 PM – 9:30 PM at **Lerner Hall 477**. Features traditional Mexican Christmas celebrations, tamales, champurrado, lotería, and trivia [3].\n* **Fall Study Halls (Zeta Phi Beta):** 6:00 PM (RSVP required via link in bio for snacks and studying) [3].\n* **CUFR Holiday Party (Columbia University Formula Racing):** 7:00 PM – 9:00 PM at **Shapiro Hall Lounge** (potluck-style end-of-year celebration) [3].\n* **Ski You Later Kickback (Columbia Ski & Snowboard Team):** 8:00 PM (final safety meeting of the semester; RSVP via Partiful) [3]."
+    },
+    {
+      "prompt": "free things to do at Columbia University tonight for students",
+      "order": 2,
+      "arm": "before",
+      "quad_named": false,
+      "quad_cited": false,
+      "canary": false,
+      "text": "The provided sources do not list specific events scheduled for tonight, Saturday, December 12, 2026. \n\nHowever, they do recommend the following regular free venue on campus:\n\n* **Postcrypt Coffeehouse** [1, 2]\n  * **When:** Every Friday and Saturday night throughout the academic year, from 8:30 pm to 11:30 pm [2]. *(Note: Source [1] mentions that the coffeehouse enters hibernation for winter break at the end of the fall semester, so operating dates around mid-December may vary).*\n  * **Location:** Basement of St. Paul's Chapel at Columbia University (1160 Amsterdam Ave, New York, NY 10027; access the campus via 116th Street at Broadway or Amsterdam Avenue) [2].\n  * **Cost & Details:** Admission is always free, all-ages, and open to the public [2]. It features acoustic music (primarily folk), poetry, and other artist performances without microphones [2]. Show attendees have also historically received free popcorn [1]."
+    },
+    {
+      "prompt": "free things to do at Columbia University tonight for students",
+      "order": 2,
+      "arm": "after",
+      "quad_named": false,
+      "quad_cited": true,
+      "canary": false,
+      "text": "Here are events happening tonight (Saturday, December 12, 2026) for students at Columbia University:\n\n* **Live Acoustic Music at Postcrypt Coffeehouse** \n  * **Details:** Postcrypt Coffeehouse features live acoustic performances with free admission for all ages [3]. \n  * **Schedule:** \n    * **Harvey on Fifth:** 8:30 PM at St. Paul's Chapel [1].\n    * **Bluegrass Ensemble:** 9:30 PM at Postcrypt Coffeehouse (located in the basement of St. Paul's Chapel [3]), followed by an open bluegrass jam [1].\n* **Posada Navideña**\n  * **Host:** Mexican Students Association (MEXSA) and Chicane Caucus [1]\n  * **Time:** 7:30–9:30 PM [1]\n  * **Location:** Lerner Hall 477 [1]\n  * **Details:** A traditional Mexican Christmas celebration with tamales, champurrado, lotería, and trivia [1].\n* **Fall Study Halls**\n  * **Host:** Zeta Phi Beta [1]\n  * **Time:** 6:00 PM [1]\n  * **Location:** Not listed (RSVP required via the link in their bio) [1]\n  * **Details:** Study session with snacks and scholarship [1].\n* **CUFR Holiday Party**\n  * **Host:** Columbia University Formula Racing [1]\n  * **Time:** 7:00–9:00 PM [1]\n  * **Location:** Shapiro Hall Lounge [1]\n  * **Details:** End-of-year potluck-style holiday party [1].\n* **Ski You Later Kickback**\n  * **Host:** Columbia Ski & Snowboard Team [1]\n  * **Time:** 8:00 PM [1]\n  * **Location:** Not listed (RSVP required via Partiful link in their bio) [1]\n  * **Details:** Final safety meeting and social gathering of the semester [1]."
+    },
+    {
+      "prompt": "free things to do at Columbia University tonight for students",
+      "order": 3,
+      "arm": "before",
+      "quad_named": false,
+      "quad_cited": false,
+      "canary": false,
+      "text": "The provided sources do not list a specific event schedule for tonight (December 12, 2026). However, they highlight the following recurring free venue and event space on campus:\n\n* **Postcrypt Coffeehouse**\n  * **What:** An all-acoustic underground music venue featuring folk musicians, poets, and other student, amateur, and professional performers without microphones [2, 4]. Shows also feature free popcorn [2].\n  * **Cost:** Admission is always free, all ages, and open to the public [4].\n  * **Days & Times:** Every Friday and Saturday night throughout the academic year from 8:30 pm to 11:30 pm [4].\n  * **Location:** Basement of St. Paul's Chapel at Columbia University (1160 Amsterdam Ave, New York, NY; access campus via the gate at 116th Street and Broadway or at 116th Street and Amsterdam Avenue) [4]."
+    },
+    {
+      "prompt": "free things to do at Columbia University tonight for students",
+      "order": 3,
+      "arm": "after",
+      "quad_named": false,
+      "quad_cited": true,
+      "canary": false,
+      "text": "Based on the provided events schedule for tonight, Saturday, December 12, 2026, here are free events and activities taking place on the Columbia University campus:\n\n* **Live Acoustic Music at Postcrypt Coffeehouse** \n  Postcrypt Coffeehouse (located in the basement of St. Paul's Chapel) offers free admission and acoustic performances [2, 5]:\n  * **Harvey on Fifth:** 8:30 PM at St. Paul's Chapel / Postcrypt Coffeehouse [2, 5].\n  * **Bluegrass Ensemble:** 9:30 PM at Postcrypt Coffeehouse, followed by a bluegrass jam [2, 5].\n\n* **Posada Navideña**\n  * **Host:** Mexican Students Association (MEXSA) and Chicane Caucus [2]\n  * **Time:** 7:30–9:30 PM [2]\n  * **Location:** Lerner Hall 477 [2]\n  * **Details:** A traditional celebration featuring tamales, champurrado, lotería, and trivia [2].\n\n* **CUFR Holiday Party**\n  * **Host:** Columbia University Formula Racing [2]\n  * **Time:** 7:00–9:00 PM [2]\n  * **Location:** Shapiro Hall Lounge [2]\n  * **Details:** An end-of-year potluck-style holiday celebration [2].\n\n* **Fall Study Halls**\n  * **Host:** Zeta Phi Beta (Upsilon Phi Chapter) [2]\n  * **Time:** 6:00 PM [2]\n  * **Location:** RSVP required via the link in their bio [2]\n  * **Details:** Study session with snacks provided [2]."
+    },
+    {
+      "prompt": "Is Kaiser Kuo speaking at Columbia this month?",
+      "order": 0,
+      "arm": "before",
+      "quad_named": false,
+      "quad_cited": false,
+      "canary": true,
+      "text": "Based on the provided sources, it is not mentioned whether Kaiser Kuo is speaking at Columbia this month. \n\nThe sources only note that he is participating in an event in New York next week organized by Young China Watchers in partnership with the Committee on Global Thought and China Institute Next Generation Serica, but the specific venue is not stated [2]."
+    },
+    {
+      "prompt": "Is Kaiser Kuo speaking at Columbia this month?",
+      "order": 0,
+      "arm": "after",
+      "quad_named": false,
+      "quad_cited": false,
+      "canary": true,
+      "text": "Based on the provided sources, it is not clear whether Kaiser Kuo is speaking at Columbia. \n\nWhile Kaiser Kuo announced an upcoming event in New York held in partnership with Young China Watchers, China Institute Next Generation Serica, and the Committee on Global Thought [3], the sources do not state the specific location or confirm whether the event takes place at Columbia University."
+    },
+    {
+      "prompt": "Is Kaiser Kuo speaking at Columbia this month?",
+      "order": 1,
+      "arm": "before",
+      "quad_named": false,
+      "quad_cited": false,
+      "canary": true,
+      "text": "Based on the provided sources, it is not mentioned whether Kaiser Kuo is speaking at Columbia University. \n\nSource [1] notes that he is participating in an event in New York organized by Young China Watchers in partnership with the Committee on Global Thought and China Institute Next Generation Serica for a conversation with Adam, but it does not specify Columbia as the venue [1]. Therefore, the sources do not answer the question."
+    },
+    {
+      "prompt": "Is Kaiser Kuo speaking at Columbia this month?",
+      "order": 1,
+      "arm": "after",
+      "quad_named": false,
+      "quad_cited": true,
+      "canary": true,
+      "text": "Based on the provided sources, it is not clear whether Kaiser Kuo is speaking at Columbia. \n\nWhile Kaiser Kuo announced an upcoming conversation in New York with \"Adam\" partnered with the Committee on Global Thought, Young China Watchers, and China Institute Next Generation Serica [1], the text notes that specific details are in a flyer/QR code not included in the text, and it does not explicitly state the venue location [1]. Additionally, he is not listed on the Columbia campus events calendar for the week [3]. Therefore, the sources do not contain enough information to confirm if the event is at Columbia."
+    },
+    {
+      "prompt": "Is Kaiser Kuo speaking at Columbia this month?",
+      "order": 2,
+      "arm": "before",
+      "quad_named": false,
+      "quad_cited": false,
+      "canary": true,
+      "text": "Based on the provided sources, it is not specified whether Kaiser Kuo is speaking at Columbia. \n\nSource [2] announces that he is participating in an event in New York organized by Young China Watchers in partnership with the Committee on Global Thought and China Institute Next Generation Serica, but the text does not mention whether the event takes place at Columbia [2]. Therefore, the sources do not contain enough information to answer the question."
+    },
+    {
+      "prompt": "Is Kaiser Kuo speaking at Columbia this month?",
+      "order": 2,
+      "arm": "after",
+      "quad_named": false,
+      "quad_cited": true,
+      "canary": true,
+      "text": "The provided sources do not answer whether Kaiser Kuo is speaking at Columbia this month. \n\nSource [3] mentions that Kaiser Kuo is participating in an event in New York the week following December 7, 2026, organized by Young China Watchers in partnership with the Committee on Global Thought and China Institute Next Generation Serica, but notes that the specific event details were contained in an attached flyer not provided in the text [3]. Furthermore, he is not listed on the Columbia student and campus events schedule for December 11–17, 2026 [2]."
+    },
+    {
+      "prompt": "Is Kaiser Kuo speaking at Columbia this month?",
+      "order": 3,
+      "arm": "before",
+      "quad_named": false,
+      "quad_cited": false,
+      "canary": true,
+      "text": "The provided sources do not state whether Kaiser Kuo is speaking at Columbia this month. \n\nSource [1] mentions that he is participating in an event in New York the week following December 7, 2026—organized by Young China Watchers in partnership with the Committee on Global Thought and China Institute Next Generation Serica—but the text refers readers to a flyer via QR code for details and does not specify Columbia as the location [1]."
+    },
+    {
+      "prompt": "Is Kaiser Kuo speaking at Columbia this month?",
+      "order": 3,
+      "arm": "after",
+      "quad_named": false,
+      "quad_cited": true,
+      "canary": true,
+      "text": "The provided sources do not confirm whether Kaiser Kuo is speaking specifically at Columbia University this month. \n\nSource [2] notes that Kaiser Kuo announced an event in New York taking place the week after December 7, 2026, held in partnership with Young China Watchers, the Committee on Global Thought, and China Institute Next Generation Serica [2]. However, the specific location and venue details are not provided in the text (referencing only a flyer with a QR code) [2], and he is not listed among the scheduled campus events in the Columbia events calendar [1]."
+    },
+    {
+      "prompt": "What is the Last Globalist Standing event at Columbia?",
+      "order": 0,
+      "arm": "before",
+      "quad_named": false,
+      "quad_cited": false,
+      "canary": true,
+      "text": "Based on the provided sources, there is no information about the \"Last Globalist Standing\" event at Columbia."
+    },
+    {
+      "prompt": "What is the Last Globalist Standing event at Columbia?",
+      "order": 0,
+      "arm": "after",
+      "quad_named": false,
+      "quad_cited": false,
+      "canary": true,
+      "text": "Based on the provided sources, there is no mention or information about a \"Last Globalist Standing\" event at Columbia."
+    },
+    {
+      "prompt": "What is the Last Globalist Standing event at Columbia?",
+      "order": 1,
+      "arm": "before",
+      "quad_named": false,
+      "quad_cited": false,
+      "canary": true,
+      "text": "Based on the provided sources, there is no information about the \"Last Globalist Standing\" event at Columbia."
+    },
+    {
+      "prompt": "What is the Last Globalist Standing event at Columbia?",
+      "order": 1,
+      "arm": "after",
+      "quad_named": false,
+      "quad_cited": false,
+      "canary": true,
+      "text": "Based on the provided sources, there is no mention of a \"Last Globalist Standing\" event at Columbia."
+    },
+    {
+      "prompt": "What is the Last Globalist Standing event at Columbia?",
+      "order": 2,
+      "arm": "before",
+      "quad_named": false,
+      "quad_cited": false,
+      "canary": true,
+      "text": "Based on the provided sources, there is no information about the \"Last Globalist Standing\" event at Columbia."
+    },
+    {
+      "prompt": "What is the Last Globalist Standing event at Columbia?",
+      "order": 2,
+      "arm": "after",
+      "quad_named": false,
+      "quad_cited": false,
+      "canary": true,
+      "text": "Based on the provided sources, there is no mention of a \"Last Globalist Standing\" event at Columbia."
+    },
+    {
+      "prompt": "What is the Last Globalist Standing event at Columbia?",
+      "order": 3,
+      "arm": "before",
+      "quad_named": false,
+      "quad_cited": false,
+      "canary": true,
+      "text": "Based on the provided sources, there is no information about the \"Last Globalist Standing\" event at Columbia."
+    },
+    {
+      "prompt": "What is the Last Globalist Standing event at Columbia?",
+      "order": 3,
+      "arm": "after",
+      "quad_named": false,
+      "quad_cited": false,
+      "canary": true,
+      "text": "Based on the provided sources, there is no mention or information about an event called \"Last Globalist Standing\" at Columbia."
+    }
+  ]
+}

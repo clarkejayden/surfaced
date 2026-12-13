@@ -1,0 +1,37 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "things to do on campus at Columbia in consulting or finance",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 0
+  },
+  "saved_at": "2026-12-12T23:40:29.353Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "things to do on campus at Columbia in consulting or finance",
+    "run": 0,
+    "text": "You can jump into consulting and finance on Columbia's campus through student clubs, pro-bono client work, case competitions, and career center workshops .\n\n### Undergraduate Clubs & Hands-On Work\n\n- Columbia Financial Investment Group (CFIG): Join Columbia's largest undergraduate finance club to learn about financial markets, pitch stocks or ideas, and network with peers. Check out the Columbia Financial Investment Group (CFIG) page for details.\n- Columbia Undergraduate Consulting Club: Attend info sessions, practice case studies, and work on active consulting projects to build problem-solving skills. Learn more on the Columbia Undergraduate Consulting Club page.\n\n### Graduate & Business School Activities\n\n- CBS Student Clubs & Centers: Browse student-run groups, research centers, and public events—such as Columbia CaseWorks, the FinTech and Blockchain Club, and the Heilbrunn Center for Graham and Dodd Investing—on the Columbia Business School Events List.\n\n### Career & Networking Events\n\n- Employer Info Sessions & Panels: Keep an eye out for consulting firms and financial institutions hosting recruiting talks, alumni panels, and skill workshops across campus.\n\nTo narrow down the best options for you, share your:\n\n- Current status (prospective student, undergrad, grad/MBA, or alumni)\n- Specific interest (investment banking, asset management, strategy consulting, fintech, or general exploration)\n- Goal (building hands-on experience, prepping for interviews, or networking)\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://undergrad.admissions.columbia.edu/studentgroup/columbia-undergraduate-consulting-club",
+        "title": "Columbia Undergraduate Consulting Club"
+      },
+      {
+        "url": "https://groups.gsb.columbia.edu/events",
+        "title": "Events List"
+      },
+      {
+        "url": "https://undergrad.admissions.columbia.edu/studentgroup/columbia-financial-investment-group-cfig",
+        "title": "Columbia Financial Investment Group (CFIG)"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-12T23:40:24.608Z"
+  }
+}

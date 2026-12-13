@@ -1,0 +1,41 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "I'm a student looking for club events to go to at Columbia as a first-year. Where can I find them?",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 0
+  },
+  "saved_at": "2026-12-12T23:24:24.884Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "I'm a student looking for club events to go to at Columbia as a first-year. Where can I find them?",
+    "run": 0,
+    "text": "You can find club events and student organizations through Columbia’s campus portals, event calendars, and student directories:\n\n- CampusGroups event feeds: Check Columbia University CampusGroups to browse public events across student organizations, subscribe to group calendars, or sync feeds with Google Calendar, Outlook, or Apple iCal.\n- University Life calendar: Browse Columbia University Life Events for campus-wide events, workshops, and student-focused programs.\n- Student group directory: Search Columbia Undergraduate Admissions Student Groups by category—such as academic, athletics, cultural, identity-based, media, musical, or performing arts—to see active clubs and find out what they do.\n- Activities board: Visit Activities Board at Columbia for information on student group programming, resources, and mailing lists.\n\nIf you share what types of clubs or activities you like (such as cultural groups, performing arts, sports, or academic clubs), I can narrow down specific groups to check out.\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://undergrad.admissions.columbia.edu/life/here/clubs/listings",
+        "title": "Student Groups - Columbia Undergraduate Admissions"
+      },
+      {
+        "url": "https://universitylife.columbia.edu/events",
+        "title": "Events - Columbia University Life"
+      },
+      {
+        "url": "https://columbiaigb.campusgroups.com/ics_helper?modal=true&embed=1&mode=set&width=850&height=550&TB_iframe=true",
+        "title": "UL - Student Clubs - Columbia University - CampusGroups"
+      },
+      {
+        "url": "https://abc.studentgroups.columbia.edu/",
+        "title": "Activities Board at Columbia"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-12T23:24:18.366Z"
+  }
+}

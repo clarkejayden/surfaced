@@ -1,0 +1,24 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "I want to find student clubs to join at Columbia. What's the best way to find them?",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 2
+  },
+  "saved_at": "2026-12-12T23:42:38.921Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "I want to find student clubs to join at Columbia. What's the best way to find them?",
+    "run": 2,
+    "text": "Start with Columbia's official student organization directory and campus activities fairs , then narrow things down by attending open meetings.\n\n- Student organization directory: Browse active clubs by category, interest, or school affiliation through Columbia's official student engagement portal to see descriptions, leadership contacts, and application timelines.\n- Activities fairs: Walk the tables at beginning-of-semester fairs (like the Club Fair or Lerner/Low Plaza showcases) to talk directly to members and grab sign-up links.\n- Open general interest meetings (GIMs): Check club social media or bulletin boards for open GIMs during the first few weeks of a semester so you can feel out the vibe before committing.\n- Departmental and school groups: Look into clubs tied to your specific school (such as Columbia College, SEAS, or General Studies) or academic major if you want career panels, study groups, or specialized projects.\n\nIf you share your interests or major and whether you're an undergrad or grad student, I can suggest specific types of clubs to look into.\n\nAI can make mistakes, so double-check responses",
+    "citations": [],
+    "places": [],
+    "fetched_at": "2026-12-12T23:42:36.167Z"
+  }
+}

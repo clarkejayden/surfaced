@@ -1,0 +1,37 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "I'm looking for things to do on campus at Columbia in consulting or finance. How do I find out what's going on?",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 0
+  },
+  "saved_at": "2026-12-12T23:40:36.024Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "I'm looking for things to do on campus at Columbia in consulting or finance. How do I find out what's going on?",
+    "run": 0,
+    "text": "To find consulting and finance happenings at Columbia University in New York, NY, check the campus event portals, career platforms, and student organizations tailored to your program :\n\n- Career Center & Employer Events: Browse workshops, panels, and info sessions on the Columbia Career Education Events page, and log into LionSHARE (powered by Handshake) for company-hosted recruiting and networking sessions.\n- Business School & Research Centers: Look at the Columbia Business School Events Calendar for talks, conferences (like the CSIMA Conference), and sessions from groups such as the Heilbrunn Center for Graham and Dodd Investing and the Program for Financial Studies.\n- Student Clubs & Group Calendars: Filter club listings on the Columbia Business School Events List by organizations like the Management Consulting Association, Investment Banking Club, Private Equity Club, Venture Capital Club, Quantitative Markets and Trading Club, and Columbia CaseWorks. If you're an undergrad, look up undergraduate consulting and finance clubs through Columbia's student organization portal and join their mailing lists early in the semester for case workshops, speaker nights, and application deadlines.\n\nTo narrow down the best options for you, let me know:\n\n- Your current status (undergraduate, MBA/grad student, or external visitor)\n- Specific interests (consulting, investment banking, asset management/investing, or fintech)\n- Whether you want recruiting/career prep or casual talks and clubs\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://events.business.columbia.edu/",
+        "title": "Events Calendar | Columbia Business School Events"
+      },
+      {
+        "url": "https://groups.gsb.columbia.edu/events",
+        "title": "Events List - Columbia Business School"
+      },
+      {
+        "url": "https://www.careereducation.columbia.edu/events",
+        "title": "Events | Columbia Career Education"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-12T23:40:31.472Z"
+  }
+}

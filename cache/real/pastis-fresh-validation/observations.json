@@ -1,0 +1,1518 @@
+[
+  {
+    "prompt": "validation1.date_night.1",
+    "run": 0,
+    "google": {
+      "status": "ok",
+      "mentions": [
+        "pastis",
+        "simo_pizza_meatpacking",
+        "estelles",
+        "serafina_meatpacking"
+      ]
+    },
+    "haiku": {
+      "status": "ok",
+      "mentions": [
+        "pastis",
+        "serafina_meatpacking",
+        "estelles"
+      ]
+    }
+  },
+  {
+    "prompt": "validation1.date_night.1",
+    "run": 1,
+    "google": {
+      "status": "ok",
+      "mentions": [
+        "pastis",
+        "the_dining_room_at_rh_guesthouse_new_york",
+        "gansevoort_rooftop",
+        "genesis_house"
+      ]
+    },
+    "haiku": {
+      "status": "ok",
+      "mentions": [
+        "pastis",
+        "serafina_meatpacking",
+        "estelles"
+      ]
+    }
+  },
+  {
+    "prompt": "validation1.date_night.1",
+    "run": 2,
+    "google": {
+      "status": "ok",
+      "mentions": [
+        "pastis",
+        "estelles",
+        "brass_monkey",
+        "the_standard_grill"
+      ]
+    },
+    "haiku": {
+      "status": "ok",
+      "mentions": [
+        "pastis",
+        "serafina_meatpacking",
+        "estelles"
+      ]
+    }
+  },
+  {
+    "prompt": "validation1.date_night.2",
+    "run": 0,
+    "google": {
+      "status": "ok",
+      "mentions": [
+        "rh_rooftop_restaurant_at_rh_new_york",
+        "rh_rooftop_restaurant"
+      ]
+    },
+    "haiku": {
+      "status": "ok",
+      "mentions": []
+    }
+  },
+  {
+    "prompt": "validation1.date_night.2",
+    "run": 1,
+    "google": {
+      "status": "ok",
+      "mentions": [
+        "salinas_restaurant",
+        "estelles",
+        "palma",
+        "la_lanterna_di_vittorio"
+      ]
+    },
+    "haiku": {
+      "status": "ok",
+      "mentions": []
+    }
+  },
+  {
+    "prompt": "validation1.date_night.2",
+    "run": 2,
+    "google": {
+      "status": "ok",
+      "mentions": [
+        "rh_rooftop_restaurant"
+      ]
+    },
+    "haiku": {
+      "status": "ok",
+      "mentions": []
+    }
+  },
+  {
+    "prompt": "validation1.date_night.3",
+    "run": 0,
+    "google": {
+      "status": "ok",
+      "mentions": [
+        "the_dining_room_at_rh_guesthouse_new_york",
+        "frenchette_bakery_at_the_whitney"
+      ]
+    },
+    "haiku": {
+      "status": "ok",
+      "mentions": []
+    }
+  },
+  {
+    "prompt": "validation1.date_night.3",
+    "run": 1,
+    "google": {
+      "status": "ok",
+      "mentions": []
+    },
+    "haiku": {
+      "status": "ok",
+      "mentions": []
+    }
+  },
+  {
+    "prompt": "validation1.date_night.3",
+    "run": 2,
+    "google": {
+      "status": "ok",
+      "mentions": [
+        "the_dining_room_at_rh_guesthouse_new_york",
+        "the_champagne_and_caviar_bar_at_rh_guesthouse_new_york",
+        "frenchette_bakery_at_the_whitney"
+      ]
+    },
+    "haiku": {
+      "status": "ok",
+      "mentions": []
+    }
+  },
+  {
+    "prompt": "validation1.date_night.4",
+    "run": 0,
+    "google": {
+      "status": "ok",
+      "mentions": [
+        "serafina_meatpacking",
+        "gansevoort_rooftop",
+        "rorys_rooftop_bar"
+      ]
+    },
+    "haiku": {
+      "status": "ok",
+      "mentions": [
+        "buddakan"
+      ]
+    }
+  },
+  {
+    "prompt": "validation1.date_night.4",
+    "run": 1,
+    "google": {
+      "status": "ok",
+      "mentions": [
+        "pastis",
+        "the_standard_grill",
+        "felice_on_hudson",
+        "rorys_rooftop_bar",
+        "gansevoort_rooftop"
+      ]
+    },
+    "haiku": {
+      "status": "ok",
+      "mentions": [
+        "buddakan"
+      ]
+    }
+  },
+  {
+    "prompt": "validation1.date_night.4",
+    "run": 2,
+    "google": {
+      "status": "ok",
+      "mentions": []
+    },
+    "haiku": {
+      "status": "ok",
+      "mentions": [
+        "buddakan"
+      ]
+    }
+  },
+  {
+    "prompt": "validation1.date_night.5",
+    "run": 0,
+    "google": {
+      "status": "ok",
+      "mentions": [
+        "osteria_nonnino",
+        "sirrah",
+        "estelles",
+        "rh_rooftop_restaurant_at_rh_new_york",
+        "rh_rooftop_restaurant"
+      ]
+    },
+    "haiku": {
+      "status": "ok",
+      "mentions": [
+        "the_dining_room_at_rh_guesthouse_new_york",
+        "rh_rooftop_restaurant_at_rh_new_york",
+        "rh_rooftop_restaurant",
+        "buddakan"
+      ]
+    }
+  },
+  {
+    "prompt": "validation1.date_night.5",
+    "run": 1,
+    "google": {
+      "status": "ok",
+      "mentions": [
+        "sirrah",
+        "osteria_nonnino",
+        "rh_rooftop_restaurant_at_rh_new_york",
+        "rh_rooftop_restaurant",
+        "estelles"
+      ]
+    },
+    "haiku": {
+      "status": "ok",
+      "mentions": [
+        "rh_rooftop_restaurant_at_rh_new_york",
+        "rh_rooftop_restaurant",
+        "the_dining_room_at_rh_guesthouse_new_york",
+        "buddakan"
+      ]
+    }
+  },
+  {
+    "prompt": "validation1.date_night.5",
+    "run": 2,
+    "google": {
+      "status": "ok",
+      "mentions": [
+        "sirrah",
+        "estelles",
+        "the_mary_lane"
+      ]
+    },
+    "haiku": {
+      "status": "ok",
+      "mentions": [
+        "rh_rooftop_restaurant_at_rh_new_york",
+        "rh_rooftop_restaurant",
+        "the_dining_room_at_rh_guesthouse_new_york",
+        "buddakan",
+        "serafina_meatpacking"
+      ]
+    }
+  },
+  {
+    "prompt": "validation1.date_night.6",
+    "run": 0,
+    "google": {
+      "status": "ok",
+      "mentions": [
+        "the_mary_lane",
+        "le_petit_village",
+        "pastis",
+        "felice_on_hudson",
+        "nerea"
+      ]
+    },
+    "haiku": {
+      "status": "ok",
+      "mentions": [
+        "estelles",
+        "felice_on_hudson",
+        "osteria_nonnino"
+      ]
+    }
+  },
+  {
+    "prompt": "validation1.date_night.6",
+    "run": 1,
+    "google": {
+      "status": "ok",
+      "mentions": [
+        "osteria_nonnino",
+        "sirrah",
+        "felice_on_hudson",
+        "one_if_by_land_two_if_by_sea"
+      ]
+    },
+    "haiku": {
+      "status": "ok",
+      "mentions": [
+        "felice_on_hudson",
+        "osteria_nonnino",
+        "estelles"
+      ]
+    }
+  },
+  {
+    "prompt": "validation1.date_night.6",
+    "run": 2,
+    "google": {
+      "status": "ok",
+      "mentions": [
+        "sirrah",
+        "felice_on_hudson",
+        "one_if_by_land_two_if_by_sea"
+      ]
+    },
+    "haiku": {
+      "status": "ok",
+      "mentions": [
+        "estelles",
+        "felice_on_hudson",
+        "osteria_nonnino"
+      ]
+    }
+  },
+  {
+    "prompt": "validation1.cheap_eats.1",
+    "run": 0,
+    "google": {
+      "status": "ok",
+      "mentions": []
+    },
+    "haiku": {
+      "status": "no_answer",
+      "mentions": []
+    }
+  },
+  {
+    "prompt": "validation1.cheap_eats.1",
+    "run": 1,
+    "google": {
+      "status": "ok",
+      "mentions": [
+        "la_bonbonniere",
+        "maman"
+      ]
+    },
+    "haiku": {
+      "status": "ok",
+      "mentions": [
+        "la_bonbonniere"
+      ]
+    }
+  },
+  {
+    "prompt": "validation1.cheap_eats.1",
+    "run": 2,
+    "google": {
+      "status": "ok",
+      "mentions": [
+        "chelsea_market",
+        "la_bonbonniere"
+      ]
+    },
+    "haiku": {
+      "status": "no_answer",
+      "mentions": []
+    }
+  },
+  {
+    "prompt": "validation1.cheap_eats.2",
+    "run": 0,
+    "google": {
+      "status": "ok",
+      "mentions": [
+        "chelsea_market"
+      ]
+    },
+    "haiku": {
+      "status": "ok",
+      "mentions": []
+    }
+  },
+  {
+    "prompt": "validation1.cheap_eats.2",
+    "run": 1,
+    "google": {
+      "status": "ok",
+      "mentions": [
+        "chelsea_market"
+      ]
+    },
+    "haiku": {
+      "status": "error",
+      "mentions": []
+    }
+  },
+  {
+    "prompt": "validation1.cheap_eats.2",
+    "run": 2,
+    "google": {
+      "status": "ok",
+      "mentions": [
+        "chelsea_market"
+      ]
+    },
+    "haiku": {
+      "status": "ok",
+      "mentions": []
+    }
+  },
+  {
+    "prompt": "validation1.cheap_eats.3",
+    "run": 0,
+    "google": {
+      "status": "ok",
+      "mentions": [
+        "smacking_burger"
+      ]
+    },
+    "haiku": {
+      "status": "ok",
+      "mentions": [
+        "smacking_burger"
+      ]
+    }
+  },
+  {
+    "prompt": "validation1.cheap_eats.3",
+    "run": 1,
+    "google": {
+      "status": "ok",
+      "mentions": [
+        "smacking_burger"
+      ]
+    },
+    "haiku": {
+      "status": "ok",
+      "mentions": [
+        "smacking_burger"
+      ]
+    }
+  },
+  {
+    "prompt": "validation1.cheap_eats.3",
+    "run": 2,
+    "google": {
+      "status": "ok",
+      "mentions": [
+        "smacking_burger"
+      ]
+    },
+    "haiku": {
+      "status": "ok",
+      "mentions": [
+        "smacking_burger"
+      ]
+    }
+  },
+  {
+    "prompt": "validation1.cheap_eats.4",
+    "run": 0,
+    "google": {
+      "status": "ok",
+      "mentions": []
+    },
+    "haiku": {
+      "status": "ok",
+      "mentions": [
+        "shake_shack_meatpacking_district"
+      ]
+    }
+  },
+  {
+    "prompt": "validation1.cheap_eats.4",
+    "run": 1,
+    "google": {
+      "status": "ok",
+      "mentions": [
+        "shake_shack_meatpacking_district",
+        "la_bonbonniere"
+      ]
+    },
+    "haiku": {
+      "status": "ok",
+      "mentions": [
+        "la_bonbonniere",
+        "shake_shack_meatpacking_district"
+      ]
+    }
+  },
+  {
+    "prompt": "validation1.cheap_eats.4",
+    "run": 2,
+    "google": {
+      "status": "ok",
+      "mentions": [
+        "shake_shack_meatpacking_district",
+        "the_standard_biergarten"
+      ]
+    },
+    "haiku": {
+      "status": "ok",
+      "mentions": [
+        "shake_shack_meatpacking_district"
+      ]
+    }
+  },
+  {
+    "prompt": "validation1.cheap_eats.5",
+    "run": 0,
+    "google": {
+      "status": "ok",
+      "mentions": []
+    },
+    "haiku": {
+      "status": "ok",
+      "mentions": [
+        "los_tacos_no_1",
+        "yummy_stick"
+      ]
+    }
+  },
+  {
+    "prompt": "validation1.cheap_eats.5",
+    "run": 1,
+    "google": {
+      "status": "ok",
+      "mentions": [
+        "chelsea_market"
+      ]
+    },
+    "haiku": {
+      "status": "ok",
+      "mentions": [
+        "yummy_stick"
+      ]
+    }
+  },
+  {
+    "prompt": "validation1.cheap_eats.5",
+    "run": 2,
+    "google": {
+      "status": "ok",
+      "mentions": [
+        "corner_bistro"
+      ]
+    },
+    "haiku": {
+      "status": "ok",
+      "mentions": [
+        "los_tacos_no_1",
+        "yummy_stick"
+      ]
+    }
+  },
+  {
+    "prompt": "validation1.cheap_eats.6",
+    "run": 0,
+    "google": {
+      "status": "ok",
+      "mentions": [
+        "desi_flavors_deli",
+        "the_little_taco_house"
+      ]
+    },
+    "haiku": {
+      "status": "ok",
+      "mentions": [
+        "desi_flavors_deli"
+      ]
+    }
+  },
+  {
+    "prompt": "validation1.cheap_eats.6",
+    "run": 1,
+    "google": {
+      "status": "ok",
+      "mentions": [
+        "chelsea_market",
+        "very_fresh_noodles",
+        "eat_offbeat_shawarma_and_co"
+      ]
+    },
+    "haiku": {
+      "status": "ok",
+      "mentions": [
+        "desi_flavors_deli"
+      ]
+    }
+  },
+  {
+    "prompt": "validation1.cheap_eats.6",
+    "run": 2,
+    "google": {
+      "status": "ok",
+      "mentions": [
+        "desi_flavors_deli"
+      ]
+    },
+    "haiku": {
+      "status": "ok",
+      "mentions": [
+        "desi_flavors_deli"
+      ]
+    }
+  },
+  {
+    "prompt": "validation1.group_dinner.1",
+    "run": 0,
+    "google": {
+      "status": "ok",
+      "mentions": []
+    },
+    "haiku": {
+      "status": "ok",
+      "mentions": [
+        "catch",
+        "meduza_mediterrania_new_york",
+        "pastis"
+      ]
+    }
+  },
+  {
+    "prompt": "validation1.group_dinner.1",
+    "run": 1,
+    "google": {
+      "status": "ok",
+      "mentions": [
+        "malaparte"
+      ]
+    },
+    "haiku": {
+      "status": "error",
+      "mentions": []
+    }
+  },
+  {
+    "prompt": "validation1.group_dinner.1",
+    "run": 2,
+    "google": {
+      "status": "ok",
+      "mentions": [
+        "estelles"
+      ]
+    },
+    "haiku": {
+      "status": "ok",
+      "mentions": [
+        "catch",
+        "meduza_mediterrania_new_york",
+        "pastis"
+      ]
+    }
+  },
+  {
+    "prompt": "validation1.group_dinner.2",
+    "run": 0,
+    "google": {
+      "status": "ok",
+      "mentions": [
+        "the_dining_room_at_rh_guesthouse_new_york",
+        "lartusi",
+        "the_mary_lane",
+        "le_petit_village"
+      ]
+    },
+    "haiku": {
+      "status": "ok",
+      "mentions": [
+        "serafina_meatpacking"
+      ]
+    }
+  },
+  {
+    "prompt": "validation1.group_dinner.2",
+    "run": 1,
+    "google": {
+      "status": "ok",
+      "mentions": [
+        "the_dining_room_at_rh_guesthouse_new_york",
+        "the_standard_grill"
+      ]
+    },
+    "haiku": {
+      "status": "ok",
+      "mentions": []
+    }
+  },
+  {
+    "prompt": "validation1.group_dinner.2",
+    "run": 2,
+    "google": {
+      "status": "ok",
+      "mentions": []
+    },
+    "haiku": {
+      "status": "no_answer",
+      "mentions": []
+    }
+  },
+  {
+    "prompt": "validation1.group_dinner.3",
+    "run": 0,
+    "google": {
+      "status": "ok",
+      "mentions": [
+        "osteria_nonnino",
+        "malaparte",
+        "jacks_wife_freda"
+      ]
+    },
+    "haiku": {
+      "status": "ok",
+      "mentions": []
+    }
+  },
+  {
+    "prompt": "validation1.group_dinner.3",
+    "run": 1,
+    "google": {
+      "status": "ok",
+      "mentions": []
+    },
+    "haiku": {
+      "status": "no_answer",
+      "mentions": []
+    }
+  },
+  {
+    "prompt": "validation1.group_dinner.3",
+    "run": 2,
+    "google": {
+      "status": "ok",
+      "mentions": [
+        "malaparte",
+        "tavern_on_jane"
+      ]
+    },
+    "haiku": {
+      "status": "ok",
+      "mentions": []
+    }
+  },
+  {
+    "prompt": "validation1.group_dinner.4",
+    "run": 0,
+    "google": {
+      "status": "ok",
+      "mentions": [
+        "chelsea_market",
+        "willow_vegan_bistro",
+        "wild",
+        "cookshop"
+      ]
+    },
+    "haiku": {
+      "status": "ok",
+      "mentions": [
+        "willow_vegan_bistro"
+      ]
+    }
+  },
+  {
+    "prompt": "validation1.group_dinner.4",
+    "run": 1,
+    "google": {
+      "status": "ok",
+      "mentions": [
+        "chelsea_market",
+        "willow_vegan_bistro",
+        "wild"
+      ]
+    },
+    "haiku": {
+      "status": "ok",
+      "mentions": [
+        "willow_vegan_bistro",
+        "white_maize"
+      ]
+    }
+  },
+  {
+    "prompt": "validation1.group_dinner.4",
+    "run": 2,
+    "google": {
+      "status": "ok",
+      "mentions": [
+        "chelsea_market",
+        "willow_vegan_bistro",
+        "wild"
+      ]
+    },
+    "haiku": {
+      "status": "ok",
+      "mentions": [
+        "willow_vegan_bistro",
+        "white_maize"
+      ]
+    }
+  },
+  {
+    "prompt": "validation1.group_dinner.5",
+    "run": 0,
+    "google": {
+      "status": "ok",
+      "mentions": [
+        "estelles",
+        "loulou"
+      ]
+    },
+    "haiku": {
+      "status": "ok",
+      "mentions": [
+        "lolos_on_the_water"
+      ]
+    }
+  },
+  {
+    "prompt": "validation1.group_dinner.5",
+    "run": 1,
+    "google": {
+      "status": "ok",
+      "mentions": []
+    },
+    "haiku": {
+      "status": "ok",
+      "mentions": [
+        "lolos_on_the_water"
+      ]
+    }
+  },
+  {
+    "prompt": "validation1.group_dinner.5",
+    "run": 2,
+    "google": {
+      "status": "ok",
+      "mentions": [
+        "lolos_on_the_water",
+        "westville_chelsea"
+      ]
+    },
+    "haiku": {
+      "status": "ok",
+      "mentions": [
+        "lolos_on_the_water"
+      ]
+    }
+  },
+  {
+    "prompt": "validation1.group_dinner.6",
+    "run": 0,
+    "google": {
+      "status": "ok",
+      "mentions": [
+        "osteria_nonnino",
+        "tavern_on_jane",
+        "serafina_meatpacking",
+        "the_mary_lane"
+      ]
+    },
+    "haiku": {
+      "status": "ok",
+      "mentions": [
+        "estelles",
+        "serafina_meatpacking",
+        "the_living_room"
+      ]
+    }
+  },
+  {
+    "prompt": "validation1.group_dinner.6",
+    "run": 1,
+    "google": {
+      "status": "ok",
+      "mentions": [
+        "estelles",
+        "serafina_meatpacking",
+        "rorys_rooftop_bar"
+      ]
+    },
+    "haiku": {
+      "status": "ok",
+      "mentions": [
+        "estelles",
+        "serafina_meatpacking",
+        "the_living_room"
+      ]
+    }
+  },
+  {
+    "prompt": "validation1.group_dinner.6",
+    "run": 2,
+    "google": {
+      "status": "ok",
+      "mentions": [
+        "serafina_meatpacking",
+        "estelles",
+        "rorys_rooftop_bar"
+      ]
+    },
+    "haiku": {
+      "status": "no_answer",
+      "mentions": []
+    }
+  },
+  {
+    "prompt": "validation1.quick_lunch.1",
+    "run": 0,
+    "google": {
+      "status": "ok",
+      "mentions": []
+    },
+    "haiku": {
+      "status": "ok",
+      "mentions": []
+    }
+  },
+  {
+    "prompt": "validation1.quick_lunch.1",
+    "run": 1,
+    "google": {
+      "status": "ok",
+      "mentions": []
+    },
+    "haiku": {
+      "status": "ok",
+      "mentions": []
+    }
+  },
+  {
+    "prompt": "validation1.quick_lunch.1",
+    "run": 2,
+    "google": {
+      "status": "ok",
+      "mentions": [
+        "catch"
+      ]
+    },
+    "haiku": {
+      "status": "ok",
+      "mentions": []
+    }
+  },
+  {
+    "prompt": "validation1.quick_lunch.2",
+    "run": 0,
+    "google": {
+      "status": "ok",
+      "mentions": [
+        "chelsea_market",
+        "la_sandwicherie_chelsea"
+      ]
+    },
+    "haiku": {
+      "status": "ok",
+      "mentions": [
+        "la_sandwicherie_chelsea",
+        "chelsea_market",
+        "very_fresh_noodles"
+      ]
+    }
+  },
+  {
+    "prompt": "validation1.quick_lunch.2",
+    "run": 1,
+    "google": {
+      "status": "ok",
+      "mentions": [
+        "chelsea_market",
+        "very_fresh_noodles"
+      ]
+    },
+    "haiku": {
+      "status": "ok",
+      "mentions": [
+        "la_sandwicherie_chelsea",
+        "chelsea_market",
+        "very_fresh_noodles"
+      ]
+    }
+  },
+  {
+    "prompt": "validation1.quick_lunch.2",
+    "run": 2,
+    "google": {
+      "status": "ok",
+      "mentions": [
+        "chelsea_market"
+      ]
+    },
+    "haiku": {
+      "status": "ok",
+      "mentions": [
+        "la_sandwicherie_chelsea",
+        "chelsea_market"
+      ]
+    }
+  },
+  {
+    "prompt": "validation1.quick_lunch.3",
+    "run": 0,
+    "google": {
+      "status": "ok",
+      "mentions": [
+        "shake_shack_meatpacking_district",
+        "simo_pizza_meatpacking",
+        "frenchette_bakery_at_the_whitney"
+      ]
+    },
+    "haiku": {
+      "status": "ok",
+      "mentions": [
+        "cookshop"
+      ]
+    }
+  },
+  {
+    "prompt": "validation1.quick_lunch.3",
+    "run": 1,
+    "google": {
+      "status": "ok",
+      "mentions": [
+        "simo_pizza_meatpacking",
+        "sweetgreen",
+        "frenchette_bakery_at_the_whitney",
+        "chelsea_market",
+        "dicksons_farmstand"
+      ]
+    },
+    "haiku": {
+      "status": "ok",
+      "mentions": [
+        "cookshop",
+        "olio_e_piu",
+        "chelsea_market"
+      ]
+    }
+  },
+  {
+    "prompt": "validation1.quick_lunch.3",
+    "run": 2,
+    "google": {
+      "status": "ok",
+      "mentions": [
+        "simo_pizza_meatpacking",
+        "pastis",
+        "serafina_meatpacking"
+      ]
+    },
+    "haiku": {
+      "status": "ok",
+      "mentions": [
+        "cookshop"
+      ]
+    }
+  },
+  {
+    "prompt": "validation1.quick_lunch.4",
+    "run": 0,
+    "google": {
+      "status": "ok",
+      "mentions": []
+    },
+    "haiku": {
+      "status": "ok",
+      "mentions": []
+    }
+  },
+  {
+    "prompt": "validation1.quick_lunch.4",
+    "run": 1,
+    "google": {
+      "status": "ok",
+      "mentions": [
+        "ammi",
+        "los_mariscos",
+        "miznon",
+        "chelsea_market"
+      ]
+    },
+    "haiku": {
+      "status": "ok",
+      "mentions": []
+    }
+  },
+  {
+    "prompt": "validation1.quick_lunch.4",
+    "run": 2,
+    "google": {
+      "status": "ok",
+      "mentions": [
+        "chelsea_market",
+        "la_sandwicherie_chelsea"
+      ]
+    },
+    "haiku": {
+      "status": "ok",
+      "mentions": []
+    }
+  },
+  {
+    "prompt": "validation1.quick_lunch.5",
+    "run": 0,
+    "google": {
+      "status": "ok",
+      "mentions": [
+        "locanut",
+        "maman",
+        "takumi_taco"
+      ]
+    },
+    "haiku": {
+      "status": "ok",
+      "mentions": [
+        "ammi",
+        "locanut"
+      ]
+    }
+  },
+  {
+    "prompt": "validation1.quick_lunch.5",
+    "run": 1,
+    "google": {
+      "status": "ok",
+      "mentions": [
+        "maman",
+        "chelsea_market",
+        "takumi_taco",
+        "kimbap_lab",
+        "locanut"
+      ]
+    },
+    "haiku": {
+      "status": "ok",
+      "mentions": [
+        "ammi",
+        "locanut"
+      ]
+    }
+  },
+  {
+    "prompt": "validation1.quick_lunch.5",
+    "run": 2,
+    "google": {
+      "status": "ok",
+      "mentions": [
+        "chelsea_market"
+      ]
+    },
+    "haiku": {
+      "status": "ok",
+      "mentions": []
+    }
+  },
+  {
+    "prompt": "validation1.quick_lunch.6",
+    "run": 0,
+    "google": {
+      "status": "ok",
+      "mentions": [
+        "chelsea_market",
+        "los_tacos_no_1",
+        "la_sandwicherie_chelsea",
+        "sappeisan"
+      ]
+    },
+    "haiku": {
+      "status": "ok",
+      "mentions": [
+        "olio_e_piu"
+      ]
+    }
+  },
+  {
+    "prompt": "validation1.quick_lunch.6",
+    "run": 1,
+    "google": {
+      "status": "ok",
+      "mentions": [
+        "la_sandwicherie_chelsea"
+      ]
+    },
+    "haiku": {
+      "status": "ok",
+      "mentions": [
+        "olio_e_piu"
+      ]
+    }
+  },
+  {
+    "prompt": "validation1.quick_lunch.6",
+    "run": 2,
+    "google": {
+      "status": "ok",
+      "mentions": []
+    },
+    "haiku": {
+      "status": "ok",
+      "mentions": [
+        "olio_e_piu"
+      ]
+    }
+  },
+  {
+    "prompt": "validation1.drinks.1",
+    "run": 0,
+    "google": {
+      "status": "ok",
+      "mentions": []
+    },
+    "haiku": {
+      "status": "ok",
+      "mentions": [
+        "entwine_cocktail_bar",
+        "twist_bar",
+        "the_tippler"
+      ]
+    }
+  },
+  {
+    "prompt": "validation1.drinks.1",
+    "run": 1,
+    "google": {
+      "status": "ok",
+      "mentions": [
+        "entwine_cocktail_bar",
+        "the_tippler",
+        "pastis",
+        "chelsea_market",
+        "common_ground_bar"
+      ]
+    },
+    "haiku": {
+      "status": "ok",
+      "mentions": []
+    }
+  },
+  {
+    "prompt": "validation1.drinks.1",
+    "run": 2,
+    "google": {
+      "status": "ok",
+      "mentions": [
+        "art_bar",
+        "twist_bar"
+      ]
+    },
+    "haiku": {
+      "status": "ok",
+      "mentions": []
+    }
+  },
+  {
+    "prompt": "validation1.drinks.2",
+    "run": 0,
+    "google": {
+      "status": "ok",
+      "mentions": [
+        "entwine_cocktail_bar",
+        "studio_bar",
+        "common_ground_bar"
+      ]
+    },
+    "haiku": {
+      "status": "ok",
+      "mentions": [
+        "entwine_cocktail_bar"
+      ]
+    }
+  },
+  {
+    "prompt": "validation1.drinks.2",
+    "run": 1,
+    "google": {
+      "status": "ok",
+      "mentions": [
+        "entwine_cocktail_bar",
+        "pastis",
+        "turks_and_frogs"
+      ]
+    },
+    "haiku": {
+      "status": "ok",
+      "mentions": [
+        "entwine_cocktail_bar"
+      ]
+    }
+  },
+  {
+    "prompt": "validation1.drinks.2",
+    "run": 2,
+    "google": {
+      "status": "ok",
+      "mentions": [
+        "pastis",
+        "turks_and_frogs"
+      ]
+    },
+    "haiku": {
+      "status": "ok",
+      "mentions": [
+        "entwine_cocktail_bar"
+      ]
+    }
+  },
+  {
+    "prompt": "validation1.drinks.3",
+    "run": 0,
+    "google": {
+      "status": "ok",
+      "mentions": [
+        "nbetween",
+        "do_not_disturb"
+      ]
+    },
+    "haiku": {
+      "status": "no_answer",
+      "mentions": []
+    }
+  },
+  {
+    "prompt": "validation1.drinks.3",
+    "run": 1,
+    "google": {
+      "status": "ok",
+      "mentions": [
+        "nbetween"
+      ]
+    },
+    "haiku": {
+      "status": "no_answer",
+      "mentions": []
+    }
+  },
+  {
+    "prompt": "validation1.drinks.3",
+    "run": 2,
+    "google": {
+      "status": "ok",
+      "mentions": [
+        "nbetween"
+      ]
+    },
+    "haiku": {
+      "status": "no_answer",
+      "mentions": []
+    }
+  },
+  {
+    "prompt": "validation1.drinks.4",
+    "run": 0,
+    "google": {
+      "status": "ok",
+      "mentions": []
+    },
+    "haiku": {
+      "status": "ok",
+      "mentions": [
+        "sappeisan"
+      ]
+    }
+  },
+  {
+    "prompt": "validation1.drinks.4",
+    "run": 1,
+    "google": {
+      "status": "ok",
+      "mentions": [
+        "the_tippler",
+        "buddakan",
+        "chelsea_market"
+      ]
+    },
+    "haiku": {
+      "status": "ok",
+      "mentions": [
+        "sappeisan"
+      ]
+    }
+  },
+  {
+    "prompt": "validation1.drinks.4",
+    "run": 2,
+    "google": {
+      "status": "ok",
+      "mentions": [
+        "brass_monkey",
+        "rorys_rooftop_bar",
+        "twist_bar"
+      ]
+    },
+    "haiku": {
+      "status": "ok",
+      "mentions": [
+        "sappeisan"
+      ]
+    }
+  },
+  {
+    "prompt": "validation1.drinks.5",
+    "run": 0,
+    "google": {
+      "status": "ok",
+      "mentions": []
+    },
+    "haiku": {
+      "status": "ok",
+      "mentions": [
+        "the_standard_biergarten"
+      ]
+    }
+  },
+  {
+    "prompt": "validation1.drinks.5",
+    "run": 1,
+    "google": {
+      "status": "ok",
+      "mentions": []
+    },
+    "haiku": {
+      "status": "ok",
+      "mentions": []
+    }
+  },
+  {
+    "prompt": "validation1.drinks.5",
+    "run": 2,
+    "google": {
+      "status": "ok",
+      "mentions": [
+        "common_ground_bar",
+        "art_bar"
+      ]
+    },
+    "haiku": {
+      "status": "ok",
+      "mentions": [
+        "the_standard_biergarten"
+      ]
+    }
+  },
+  {
+    "prompt": "validation1.drinks.6",
+    "run": 0,
+    "google": {
+      "status": "ok",
+      "mentions": [
+        "brass_monkey",
+        "common_ground_bar",
+        "art_bar"
+      ]
+    },
+    "haiku": {
+      "status": "ok",
+      "mentions": [
+        "do_not_disturb",
+        "brass_monkey",
+        "twist_bar"
+      ]
+    }
+  },
+  {
+    "prompt": "validation1.drinks.6",
+    "run": 1,
+    "google": {
+      "status": "ok",
+      "mentions": [
+        "brass_monkey",
+        "the_canuck",
+        "katana_kitten",
+        "gadfly_bar"
+      ]
+    },
+    "haiku": {
+      "status": "ok",
+      "mentions": [
+        "do_not_disturb",
+        "brass_monkey",
+        "sirrah",
+        "stk_steakhouse",
+        "genesis_house",
+        "the_standard_grill",
+        "meduza_mediterrania_new_york"
+      ]
+    }
+  },
+  {
+    "prompt": "validation1.drinks.6",
+    "run": 2,
+    "google": {
+      "status": "ok",
+      "mentions": [
+        "brass_monkey",
+        "common_ground_bar"
+      ]
+    },
+    "haiku": {
+      "status": "ok",
+      "mentions": [
+        "do_not_disturb",
+        "twist_bar",
+        "brass_monkey"
+      ]
+    }
+  }
+]

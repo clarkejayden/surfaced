@@ -1,0 +1,37 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "club application deadlines at Columbia all in one place",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 2
+  },
+  "saved_at": "2026-12-12T23:42:58.534Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "club application deadlines at Columbia all in one place",
+    "run": 2,
+    "text": " Columbia University does not run a single master deadline for joining existing student clubs —each organization sets its own recruitment and application calendar every semester, typically opening right after the Fall and Spring activities fairs. There are, however, official university deadlines if you are starting a new club at Columbia Business School (CBS).\n\n#### Joining Existing Clubs (Columbia / Barnard)\n\n- No single university-wide deadline: Individual clubs set their own application, audition, and interview windows.\n- Typical timing: Recruitment usually peaks in the first few weeks of each semester (early-to-mid September in the fall and late January to February in the spring), with some clubs recruiting year-round or in specific cohorts.\n- Where to check: Browse active organizations and contact leads directly through Columbia’s student organization portal (CampusGroups) or watch campus coverage from Columbia Spectator for seasonal club updates.\n\n#### Starting a New Club (Columbia Business School — 2026–2027)\n\nFor new CBS club proposals managed through the Office of Student Affairs (OSA), the official submission windows are:\n\n- Fall Application Window (Second-Year Applicants): Opens: Tuesday, September 8, 2026 Meetings & endorsements due: Friday, October 9, 2026 Application closes: Friday, October 30, 2026\n- Spring Application Window (First-Year Applicants): Opens: Friday, January 29, 2027 Meetings & endorsements due: Friday, February 26, 2027 Application closes: Friday, March 26, 2027\n\nSee the full requirements and advisor steps on the CBS New Club Application Process page.\n\nIf you share your:\n\n- School or program (Columbia College, SEAS, GS, CBS, Barnard, or grad school)\n- Club category or specific club names (consulting, finance, media, arts, culture, etc.)\n- Goal (joining an existing club or starting a new one)\n\nI can help you track down the specific club pages, contacts, or registration rules that apply to you.\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://students.business.columbia.edu/osa/sle/student-clubs/new-club-process",
+        "title": "New Club Application Process - CBS Students - Columbia University"
+      },
+      {
+        "url": "https://www.columbia.edu/",
+        "title": "Columbia University"
+      },
+      {
+        "url": "https://www.columbiaspectator.com/",
+        "title": "Columbia Spectator"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-12T23:42:53.393Z"
+  }
+}

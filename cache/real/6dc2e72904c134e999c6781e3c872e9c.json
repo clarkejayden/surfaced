@@ -1,0 +1,37 @@
+{
+  "key": {
+    "v": 2,
+    "engine": "chatgpt",
+    "query": "I want an app or website that shows student club events at Columbia. Is there one you'd recommend?",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 2,
+    "model": "gpt-6.1-terra",
+    "stringChatGpt": false
+  },
+  "saved_at": "2026-12-12T23:43:23.541Z",
+  "value": {
+    "engine": "chatgpt",
+    "query": "I want an app or website that shows student club events at Columbia. Is there one you'd recommend?",
+    "run": 2,
+    "text": "Yes—assuming you mean Columbia University in New York, I’d start with **LionHub**. It’s Columbia’s student-organization platform, where you can find events and browse clubs by interest. It’s geared primarily toward undergraduates. ([esc.studentgroups.columbia.edu](https://esc.studentgroups.columbia.edu/?utm_source=openai))\n\nYou can use the **LionHub website** or download the **Columbia LionHub** app for iPhone or Android. ([lionhub.columbia.edu](https://lionhub.columbia.edu/club_signup?order=name_asc&view=all&utm_source=openai))",
+    "citations": [
+      {
+        "url": "https://esc.studentgroups.columbia.edu/",
+        "title": "Engineering Student Council",
+        "snippet": "([esc.studentgroups.columbia.edu](https://esc.studentgroups.columbia.edu/?utm_source=openai))"
+      },
+      {
+        "url": "https://lionhub.columbia.edu/club_signup?order=name_asc&view=all",
+        "title": "Columbia",
+        "snippet": "([lionhub.columbia.edu](https://lionhub.columbia.edu/club_signup?order=name_asc&view=all&utm_source=openai))"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-12T23:43:11.889Z"
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "app for finding campus events at Columbia in consulting or finance",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 2
+  },
+  "saved_at": "2026-12-12T23:43:11.885Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "app for finding campus events at Columbia in consulting or finance",
+    "run": 2,
+    "text": "Columbia University doesn't use a single standalone mobile app exclusively for consulting and finance events—instead, students rely on CampusGroups for broad campus clubs and school-specific calendars for business, finance, and consulting programming.\n\n- CampusGroups (Columbia University - University Life): The university's main student organization and event hub where you can browse upcoming campus events and log in with your UNI. Check out the Columbia University CampusGroups Portal to see what's listed across student groups.\n- Columbia Business School (CBS) Group Calendars & Clubs: Many finance, consulting, and business events are hosted through CBS clubs or dedicated school portals. You can explore club options via Columbia Business School Student Clubs and sync group or school feeds using Columbia Business School CampusGroups Calendar Feeds (some feeds or members-only events require login or club membership).\n- Center & Lab Event Pages: Specialized centers—like the Center for Digital Finance and Technologies Events—post workshops, summits, and fintech/finance events directly on their sites.\n\nIf you share your student status (undergrad, MBA/grad, or external) and preferred focus (consulting, finance/fintech, or both), I can point you toward the most relevant portals and clubs.\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://students.business.columbia.edu/office-of-student-affairs/student-life-and-engagement/student-clubs",
+        "title": "Student Clubs | Students"
+      },
+      {
+        "url": "https://columbiaigb.campusgroups.com/home_login",
+        "title": "Login"
+      },
+      {
+        "url": "https://cdft.engineering.columbia.edu/content/center-events",
+        "title": "Events - Center for Digital Finance and Technologies"
+      },
+      {
+        "url": "https://groups.gsb.columbia.edu/ics_helper?modal=true&embed=1&mode=set&width=850&height=550&TB_iframe=true&TB_context=Subscribe_To_Calendars",
+        "title": "Columbia Business School CampusGroups Calendar Feeds"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-12T23:43:06.825Z"
+  }
+}

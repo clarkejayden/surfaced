@@ -6,7 +6,7 @@
  * Every field is evidence from the run itself: names come from the answer,
  * sources from its citations, `quote` is a sentence the engine wrote.
  */
-import type { EngineId } from "../shared/types.js";
+import type { AccuracyLabel, EngineId } from "../shared/types.js";
 
 export interface ActivitySource {
   domain: string;
@@ -35,7 +35,22 @@ export type Activity =
       done: number;
       of: number;
     }
-  | { kind: "missed"; engine: EngineId; query: string; done: number; of: number };
+  | { kind: "missed"; engine: EngineId; query: string; done: number; of: number }
+  | {
+      /** A fact AI was asked about the business, scored against the owner's confirmed facts. */
+      kind: "fact";
+      question_id: string;
+      /** In the owner's words, e.g. "Friday closing time". */
+      fact: string;
+      question: string;
+      engine: EngineId;
+      label: AccuracyLabel;
+      label_text: string;
+      /** What AI said, when a value could be read from the answer. */
+      said: string | null;
+      /** The confirmed fact. */
+      truth: string;
+    };
 
 const NAMES_SHOWN = 5;
 const SOURCES_SHOWN = 4;

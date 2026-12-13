@@ -1,0 +1,37 @@
+{
+  "key": {
+    "v": 2,
+    "engine": "chatgpt",
+    "query": "clubs to join at Columbia",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 1,
+    "model": "gpt-6.1-terra",
+    "stringChatGpt": false
+  },
+  "saved_at": "2026-12-12T23:41:08.219Z",
+  "value": {
+    "engine": "chatgpt",
+    "query": "clubs to join at Columbia",
+    "run": 1,
+    "text": "Assuming you mean **Columbia University in New York**, here are some clubs worth exploring, depending on what you enjoy:\n\n- **Meeting people over hobbies:** Chess Club, Columbia University Culinary Society, Columbia Gaming Group, or Gosh Yarn It.\n- **Writing and discussion:** Philolexian Society, Columbia Debate Society, or *The Blue and White*.\n- **Tech and science:** Society of Women Engineers, Women and Gender Diverse in Computer Science, Columbia Neuroscience Society, or the Society of Physics Students.\n- **Business and careers:** Columbia Women’s Business Society, Columbia Marketing Club, or Columbia Venture Partners.\n- **Culture and community:** Club Bangla, Liga Filipina, Pakistani Student Association, or the Student Organization of Latines.\n- **Arts:** Columbia University Performing Arts League, Columbia University Fashion Society, or Columbia Art Market Society. ([abc.studentgroups.columbia.edu](https://abc.studentgroups.columbia.edu/content/current-groups?utm_source=openai))\n\nA good approach is to try **one club related to your academic interests and one just for fun**. Browse the current groups through Columbia’s student-group listings, then check their events or contact them about joining. Eligibility and application requirements can vary; Columbia also has groups specifically for graduate students. ([abc.studentgroups.columbia.edu](https://abc.studentgroups.columbia.edu/content/current-groups?utm_source=openai))\n\nAre you an undergraduate or graduate student, and what are your interests? I can narrow this down to a more personal shortlist.",
+    "citations": [
+      {
+        "url": "https://abc.studentgroups.columbia.edu/content/current-groups",
+        "title": "Current Groups | ABC",
+        "snippet": "([abc.studentgroups.columbia.edu](https://abc.studentgroups.columbia.edu/content/current-groups?utm_source=openai))"
+      },
+      {
+        "url": "https://abc.studentgroups.columbia.edu/content/current-groups",
+        "title": "Current Groups | ABC",
+        "snippet": "([abc.studentgroups.columbia.edu](https://abc.studentgroups.columbia.edu/content/current-groups?utm_source=openai))"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-12T23:40:57.043Z"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "key": {
+    "v": 2,
+    "engine": "chatgpt",
+    "query": "I want to find student clubs to join at Columbia this week. What's the best way to find them?",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 0,
+    "model": "gpt-6.1-terra",
+    "stringChatGpt": false
+  },
+  "saved_at": "2026-12-12T23:39:56.574Z",
+  "value": {
+    "engine": "chatgpt",
+    "query": "I want to find student clubs to join at Columbia this week. What's the best way to find them?",
+    "run": 0,
+    "text": "Assuming you mean **Columbia University in New York**, the best place to start is its **LionHub groups directory**. You can browse clubs by category, read their descriptions and select groups to join. Columbia also points students to **LionLink** for student-group listings and upcoming events. ([lionhub.columbia.edu](https://lionhub.columbia.edu/club_signup?utm_source=openai))\n\nFor this week, I’d do three things:\n\n1. **Shortlist a few clubs** in LionHub and check whether they’re open to students in your school.\n2. **Check LionLink’s events calendar** for meetings you can attend over the next few days. Confirm the time and eligibility on the event listing. ([gs.columbia.edu](https://www.gs.columbia.edu/content/student-organizations?utm_source=openai))\n3. **Contact the clubs directly** or use their Join option. Ask when they’re next meeting and whether they accept new members now.\n\nOne timing note: it’s the end of the fall term, so meetings may be limited. Columbia Business School, for example, says its fall student-group programming ended **December 11**; that rule shouldn’t be assumed to apply university-wide. ([students.business.columbia.edu](https://students.business.columbia.edu/osa/sle/student-clubs/student-leader-resources?utm_source=openai))\n\nAre you an undergraduate or graduate student, and what kinds of clubs interest you? I can help narrow the search.",
+    "citations": [
+      {
+        "url": "https://lionhub.columbia.edu/club_signup",
+        "title": "Columbia",
+        "snippet": "([lionhub.columbia.edu](https://lionhub.columbia.edu/club_signup?utm_source=openai))"
+      },
+      {
+        "url": "https://www.gs.columbia.edu/content/student-organizations",
+        "title": "Student Organizations | School of General Studies",
+        "snippet": "([gs.columbia.edu](https://www.gs.columbia.edu/content/student-organizations?utm_source=openai))"
+      },
+      {
+        "url": "https://students.business.columbia.edu/osa/sle/student-clubs/student-leader-resources",
+        "title": "Student Leader Resources | Students",
+        "snippet": "([students.business.columbia.edu](https://students.business.columbia.edu/osa/sle/student-clubs/student-leader-resources?utm_source=openai))"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-12T23:39:42.246Z"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "things to do on campus at Columbia this week",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 1
+  },
+  "saved_at": "2026-12-12T23:41:52.497Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "things to do on campus at Columbia this week",
+    "run": 1,
+    "text": "This week on Columbia University’s campus in New York City—which wraps up classes on Monday, December 14, and moves into study days and finals—you can catch a musical, a Renaissance choral concert, or a campus walk .\n\n- CMTS Presents: Dogfight is running through Sunday, December 13, at Roone Arledge Auditorium, with student-produced performances priced around $8.50 to $18.50.\n- Collegium Musicum Winter Concert takes place Monday, December 14, at St. Hilda’s and Hugh’s School, offering a free evening of Renaissance choral music.\n- Campus Strolls & Study Breaks are great low-key options around Morningside Heights once finals ramp up on December 17, though campus access and event availability can vary depending on your affiliation.\n\nCheck the Arts Initiative at Columbia University Events Calendar for exact showtimes and tickets, and verify semester dates on the Columbia University Registrar Academic Calendar.\n\nIf you share whether you're looking for free vs. paid events, student-only vs. open-to-the-public activities, or music/theater vs. quiet study spots, I can narrow down options that fit your plans.\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://registrar.columbia.edu/content/academic-calendar",
+        "title": "Academic Calendar - Columbia University Registrar"
+      },
+      {
+        "url": "https://artsinitiative.columbia.edu/events/",
+        "title": "Events Calendar - Arts Initiative at Columbia University"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-12T23:41:47.638Z"
+  }
+}

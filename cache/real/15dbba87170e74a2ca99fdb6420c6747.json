@@ -1,0 +1,62 @@
+{
+  "key": {
+    "v": 2,
+    "engine": "chatgpt",
+    "query": "I'm trying to keep track of club application deadlines at Columbia in consulting or finance. Where can I check them?",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 2,
+    "model": "gpt-6.1-terra",
+    "stringChatGpt": false
+  },
+  "saved_at": "2026-12-12T23:43:12.110Z",
+  "value": {
+    "engine": "chatgpt",
+    "query": "I'm trying to keep track of club application deadlines at Columbia in consulting or finance. Where can I check them?",
+    "run": 2,
+    "text": "If you’re looking for **undergraduate clubs**, I’d use these together:\n\n- **LionLink:** Columbia’s student-organization directory lets you search for clubs and see upcoming student-group events. Search terms like “consulting,” “investment,” and “finance,” then contact clubs you’re interested in. ([gs.columbia.edu](https://www.gs.columbia.edu/content/student-organizations?utm_source=openai))\n- **Club recruitment pages:** These are the best places to confirm a deadline. For example, check the recruitment pages for **Columbia Global Research & Consulting** ([columbiagrc.com](https://columbiagrc.com/recruitment?utm_source=openai)), **Columbia Financial Investment Group** ([cfig-columbia.com](https://www.cfig-columbia.com/recruitment?utm_source=openai)), and **Columbia Undergraduate Wealth Management Club** ([columbiawm.org](https://columbiawm.org/recruitment?utm_source=openai)).\n- **Wat2Do:** Its Columbia club directory and positions page can help you discover groups and posted application deadlines. Double-check anything you find against the club’s own announcement. ([columbia.wat2do.io](https://columbia.wat2do.io/clubs?utm_source=openai))\n- **Club newsletters and social media:** Subscribe or follow the clubs on your shortlist; for example, CFIG recommends its newsletter and socials for application updates. ([cfig-columbia.com](https://www.cfig-columbia.com/recruitment?utm_source=openai))\n\nFor context, the **fall 2026 applications are already closed** for CFIG and the Wealth Management Club. The latter says it recruits each semester, while CFIG says its operating-committee applications are in the fall. ([cfig-columbia.com](https://www.cfig-columbia.com/recruitment?utm_source=openai))\n\nAre you an undergraduate, a Business School student, or another graduate student? I can narrow the list to clubs relevant to your school.",
+    "citations": [
+      {
+        "url": "https://www.gs.columbia.edu/content/student-organizations",
+        "title": "Student Organizations | School of General Studies",
+        "snippet": "([gs.columbia.edu](https://www.gs.columbia.edu/content/student-organizations?utm_source=openai))"
+      },
+      {
+        "url": "https://columbiagrc.com/recruitment",
+        "title": "Recruitment — Columbia Global Research & Consulting Group",
+        "snippet": "For example, check the recruitment pages for **Columbia Global Research & Consulting** ([columbiagrc.com](https://columbiagrc.com/recruitment?utm_source=openai)), **Columbia Financial Investment Group** ([cfig-columbia.com](https://www.cfig-columbia.com/recruitment?utm_source=openai)), and **Columbia Undergraduate Wealth Management Club** ([columbiawm.org](https://columbiawm.org/recruitment?utm_source=openai))."
+      },
+      {
+        "url": "https://www.cfig-columbia.com/recruitment",
+        "title": "Recruitment — Columbia Financial Investment Group",
+        "snippet": "- **Club recruitment pages:** These are the best places to confirm a deadline. For example, check the recruitment pages for **Columbia Global Research & Consulting** ([columbiagrc.com](https://columbiagrc.com/recruitment?utm_source=openai)), **Columbia Financial Investment Group** ([cfig-columbia.com](https://www.cfig-columbia.com/recruitment?utm_source=openai)), and **Columbia Undergraduate Wealth Management Club** ([columbiawm.org](https://columbiawm.org/recruitment?utm_source=openai))."
+      },
+      {
+        "url": "https://columbiawm.org/recruitment",
+        "title": "Columbia Undergraduate Wealth Management Club",
+        "snippet": "- **Club recruitment pages:** These are the best places to confirm a deadline. For example, check the recruitment pages for **Columbia Global Research & Consulting** ([columbiagrc.com](https://columbiagrc.com/recruitment?utm_source=openai)), **Columbia Financial Investment Group** ([cfig-columbia.com](https://www.cfig-columbia.com/recruitment?utm_source=openai)), and **Columbia Undergraduate Wealth Management Club** ([columbiawm.org](https://columbiawm.org/recruitment?utm_source=openai))."
+      },
+      {
+        "url": "https://columbia.wat2do.io/clubs",
+        "title": "Columbia University Clubs & Student Groups | Wat2Do",
+        "snippet": "([columbia.wat2do.io](https://columbia.wat2do.io/clubs?utm_source=openai))"
+      },
+      {
+        "url": "https://www.cfig-columbia.com/recruitment",
+        "title": "Recruitment — Columbia Financial Investment Group",
+        "snippet": "([cfig-columbia.com](https://www.cfig-columbia.com/recruitment?utm_source=openai))"
+      },
+      {
+        "url": "https://www.cfig-columbia.com/recruitment",
+        "title": "Recruitment — Columbia Financial Investment Group",
+        "snippet": "([cfig-columbia.com](https://www.cfig-columbia.com/recruitment?utm_source=openai))"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-12T23:42:59.822Z"
+  }
+}

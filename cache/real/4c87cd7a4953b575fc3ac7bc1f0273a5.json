@@ -1,0 +1,37 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "things to do on campus at Columbia this week",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 0
+  },
+  "saved_at": "2026-12-12T23:40:26.333Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "things to do on campus at Columbia this week",
+    "run": 0,
+    "text": "Campus events at Columbia University in New York City this week include student theater, Renaissance and medieval music performances, and arts programming .\n\n#### Theater & Performance\n\n- CMTS Presents: Dogfight: A student production following three young Marines on a final night out before deploying to Vietnam. Runs December 12–13, 2026, at Roone Arledge Auditorium; tickets are $8.50–$18.50 via the Arts Initiative at Columbia University.\n- Collegium Musicum Winter Concert: A free evening of Renaissance choral music on December 14, 2026, at 4:30 PM at St. Hilda's and St. Hugh's School, listed on the Arts Initiative at Columbia University Events Calendar.\n- The Play of Herod: A free, semi-staged 12th-century medieval musical drama for solo voices, chorus, and instrumental ensemble on December 15, 2026, at 3:00 PM at St. Paul's Chapel, listed on the Arts Initiative at Columbia University Events Calendar.\n\n#### More Listings & Info\n\n- Check the Arts Initiative at Columbia University Events Calendar for additional campus arts listings, ticket details, and any venue updates as finals week approaches.\n- Browse the Columbia University Music Performance Program for seasonal concerts and ensemble schedules.\n\nIf you share whether you're looking for free vs. ticketed events, specific days or times, or student vs. public access, I can narrow down options that fit your schedule and entry status.\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://artsinitiative.columbia.edu/event/cmts-presents-dogfight/",
+        "title": "CMTS Presents: Dogfight - Arts Initiative at Columbia University"
+      },
+      {
+        "url": "https://artsinitiative.columbia.edu/events/",
+        "title": "Events Calendar - Arts Initiative at Columbia University"
+      },
+      {
+        "url": "https://mpp.music.columbia.edu/events/world-and-jazz-music-fest",
+        "title": "World and Jazz Music Fest"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-12T23:40:20.199Z"
+  }
+}

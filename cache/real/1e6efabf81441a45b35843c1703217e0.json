@@ -1,0 +1,29 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "things to do on campus at Columbia all in one place",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 2
+  },
+  "saved_at": "2026-12-12T23:43:31.481Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "things to do on campus at Columbia all in one place",
+    "run": 2,
+    "text": "Depending on whether you have Columbia ID access, are registered as a guest/tour visitor, or are exploring around the edges of campus, here is a quick rundown of the main things to see and do across Columbia's Morningside Heights and Manhattanville campuses. (Note: Campus access is restricted to CUID holders, registered alumni, and pre-registered guests or tour attendees, so plan ahead before heading over.)\n\n### Landmarks & Outdoor Spaces\n\n- Low Memorial Library & Alma Mater: Walk down College Walk to see the grand granite rotunda inspired by Rome’s Pantheon and the bronze Alma Mater statue overlooking the central lawns.\n- Butler Library: Admire the classical facade and, if you have access or a reader's pass, check out the main reading room, lobby Athena mural, and rare book collections.\n- South Lawn & Green Spaces: Relax on the main lawns or cut across campus between Beaux-Arts buildings designed by McKim, Mead & White.\n\n### Art, Culture & Events\n\n- Wallach Art Gallery (Lenfest Center for the Arts): Located up on the Manhattanville campus (615 W 129th St), offering free contemporary and historical exhibitions Wednesday through Sunday from 12:00 PM to 6:00 PM.\n- Miller Theatre & Lenfest Center: Catch live music, jazz, early/new music, film screenings, or student and visiting arts programming when events are scheduled.\n- Lectures & Talks: Look into public talks, humanities discussions, and guest speakers hosted through university centers and forums.\n\n### Tours, Shopping & Quick Stops\n\n- Guided Campus Tours: Book a student-led walking tour in advance through the Columbia University Visitors Center (temporarily operating out of Hepburn Lounge in Uris Hall on weekdays, 9:00 AM–5:00 PM).\n- Columbia University Bookstore: Browse apparel, books, and campus gear along Broadway (open Monday–Friday 9:00 AM–6:00 PM, Saturday–Sunday 11:00 AM–5:00 PM).\n- Campus Cafes & Nearby Spots: Grab a coffee or quick bite around Uris Hall or along Broadway and 116th Street, with Riverside Park and Morningside Park just steps away on either side.\n\nTo help narrow this down, let me know:\n\n- Your visitor status (student/staff, registered guest, prospective student, or general visitor)\n- Day and time you plan to go\n- What you enjoy most (architecture, art galleries, events, or casual hanging out)\n\nI can tailor a simple itinerary and check what's open for your visit.\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://wallach.columbia.edu/content/plan-your-visit",
+        "title": "PLAN YOUR VISIT | Wallach Art Gallery"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-12T23:43:24.185Z"
+  }
+}

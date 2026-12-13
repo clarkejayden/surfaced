@@ -1,0 +1,37 @@
+{
+  "key": {
+    "v": 2,
+    "engine": "chatgpt",
+    "query": "clubs to join at Columbia all in one place",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 0,
+    "model": "gpt-6.1-terra",
+    "stringChatGpt": false
+  },
+  "saved_at": "2026-12-12T23:39:46.603Z",
+  "value": {
+    "engine": "chatgpt",
+    "query": "clubs to join at Columbia all in one place",
+    "run": 0,
+    "text": "Assuming you mean **Columbia University in New York**, start with the **LionHub student group directory**. It brings clubs and organizations together in one place, with descriptions and options to join. ([lionhub.columbia.edu](https://lionhub.columbia.edu/club_signup?utm_source=openai))\n\nSelect a group to see its details; joining requirements can vary. If you’re a graduate student, the **Interschool Governing Board’s group list** is also worth checking. ([igb.studentgroups.columbia.edu](https://igb.studentgroups.columbia.edu/content/current-igb-student-groups?utm_source=openai))",
+    "citations": [
+      {
+        "url": "https://lionhub.columbia.edu/club_signup",
+        "title": "Columbia",
+        "snippet": "([lionhub.columbia.edu](https://lionhub.columbia.edu/club_signup?utm_source=openai))"
+      },
+      {
+        "url": "https://igb.studentgroups.columbia.edu/content/current-igb-student-groups",
+        "title": "Current IGB Student Groups | Interschool Governing Board (IGB)",
+        "snippet": "([igb.studentgroups.columbia.edu](https://igb.studentgroups.columbia.edu/content/current-igb-student-groups?utm_source=openai))"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-12T23:39:38.513Z"
+  }
+}

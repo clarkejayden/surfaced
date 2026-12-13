@@ -1,0 +1,32 @@
+{
+  "scope": {
+    "area": "Meatpacking District, New York, NY (40.7406, -74.008, 1 km, English)",
+    "training_pool": "Pastis restaurant audit, 50 prompt grid",
+    "mention_definition": "exported_mentions",
+    "venue_ids": [
+      "pastis"
+    ]
+  },
+  "exact": {
+    "prompts": "../../exports/pastis/prompts.json",
+    "records": "../../exports/pastis/real.json"
+  },
+  "history": [
+    {
+      "prompts": "../../exports/pastis/prompts.json",
+      "records": "../../exports/pastis/real.json"
+    }
+  ],
+  "question_ids": [
+    "meatpacking.date_night.none.short",
+    "meatpacking.date_night.vegetarian.conversational",
+    "meatpacking.cheap_eats.open_late.short",
+    "meatpacking.cheap_eats.reservations.conversational",
+    "meatpacking.group_dinner.vegetarian.short",
+    "meatpacking.group_dinner.quiet.conversational",
+    "meatpacking.quick_lunch.reservations.short",
+    "meatpacking.quick_lunch.none.conversational",
+    "meatpacking.drinks.quiet.short",
+    "meatpacking.drinks.open_late.conversational"
+  ]
+}

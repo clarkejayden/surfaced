@@ -1,0 +1,42 @@
+{
+  "key": {
+    "v": 2,
+    "engine": "chatgpt",
+    "query": "I want to find student clubs to join at Columbia, ideally all in one place. What's the best way to find them?",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 2,
+    "model": "gpt-6.1-terra",
+    "stringChatGpt": false
+  },
+  "saved_at": "2026-12-12T23:42:54.401Z",
+  "value": {
+    "engine": "chatgpt",
+    "query": "I want to find student clubs to join at Columbia, ideally all in one place. What's the best way to find them?",
+    "run": 2,
+    "text": "Start with **LionHub’s Groups directory**—it’s Columbia’s central hub for student organizations. You can search by name or interest, browse group types, and open club pages for more information. ([esc.studentgroups.columbia.edu](https://esc.studentgroups.columbia.edu/?utm_source=openai))\n\nWhen you find a club you like, check its page for contact details or a **Join** option. It’s also worth asking the group about eligibility and how to get involved. Some Columbia pages still refer to the student-group portal as **LionLink**. ([lionhub.columbia.edu](https://lionhub.columbia.edu/club_signup))\n\nFor an in-person option, Columbia’s fall **Activities Day** lets you meet student leaders from a wide range of clubs. ([gs.columbia.edu](https://www.gs.columbia.edu/content/student-organizations))",
+    "citations": [
+      {
+        "url": "https://esc.studentgroups.columbia.edu/",
+        "title": "Engineering Student Council",
+        "snippet": "([esc.studentgroups.columbia.edu](https://esc.studentgroups.columbia.edu/?utm_source=openai))"
+      },
+      {
+        "url": "https://lionhub.columbia.edu/club_signup",
+        "title": "List of Groups",
+        "snippet": "([lionhub.columbia.edu](https://lionhub.columbia.edu/club_signup))"
+      },
+      {
+        "url": "https://www.gs.columbia.edu/content/student-organizations",
+        "title": "Student Organizations | School of General Studies",
+        "snippet": "([gs.columbia.edu](https://www.gs.columbia.edu/content/student-organizations))"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-12T23:42:43.545Z"
+  }
+}

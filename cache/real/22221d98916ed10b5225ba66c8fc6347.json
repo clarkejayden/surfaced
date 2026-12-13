@@ -1,0 +1,70 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "things to do on campus at Columbia",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 2
+  },
+  "saved_at": "2026-12-12T23:43:24.266Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "things to do on campus at Columbia",
+    "run": 2,
+    "text": "At Columbia University in New York City, you can check out art exhibitions, attend live performances, or explore surrounding spots —though campus gate access varies depending on current security status and whether you have an ID or approved guest status.\n\n#### On-Campus & Nearby Spots\n\nLocated in the Lenfest Center for the Arts (615 West 129th Street), offering free exhibitions Wednesday through Saturday from 12:00 PM to 6:00 PM (closed Mondays, Tuesdays, and major holidays). Bags larger than 11 x 14 inches need to be stored in lockers, and no food or drinks are allowed inside. Check Wallach Art Gallery for current exhibitions and details.\n\nSituated on the Morningside Campus near 116th Street and Broadway, hosting contemporary music, jazz, early music, and free pop-up concerts throughout the season. Browse upcoming shows on Miller Theatre.\n\nCampus Grounds & Architecture\n\nStroll through the historic Morningside Heights campus and admire landmarks like Butler Library, subject to current campus access rules.\n\n#### Before You Go\n\n- Check Campus Access: Morningside campus access levels (Open, ID only, or Restricted) can change on short notice. General campus entry is typically limited to active CUID holders, registered alumni, and approved guests, while libraries, dorms, and specialized spaces require a CUID. Check Columbia Public Safety before heading over.\n\nTo help you plan your visit, let me know:\n\n- Your visitor status (general visitor, prospective student, alumni, or CUID holder)\n- What you're into (art galleries, live music, architecture, or nearby food/coffee)\n- When you plan to go (specific date or time of day)\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://publicsafety.columbia.edu/content/morningside-campus-access-levels",
+        "title": "Morningside Campus Access Levels | Public Safety"
+      },
+      {
+        "url": "https://www.millertheatre.com/events",
+        "title": "Upcoming Events | Miller Theatre at Columbia University"
+      },
+      {
+        "url": "https://www.millertheatre.com/about/on-columbias-campus",
+        "title": "On Columbia's Campus"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//615+W+129th+St,+New+York,+NY+10027/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c2f669e5c529db:0x9e1f1165c253bcfa?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://wallach.columbia.edu/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//2960+Broadway,+New+York,+NY+10027/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25a1f0f2bbad1:0xeb921aa9e2017afa?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://www.millertheatre.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.columbia.edu/",
+        "title": "Columbia University"
+      },
+      {
+        "url": "https://wallach.columbia.edu/content/plan-your-visit",
+        "title": "Wallach Art Gallery"
+      }
+    ],
+    "places": [
+      {
+        "name": "Wallach Art Gallery",
+        "address": "615 W 129th St"
+      },
+      {
+        "name": "Miller Theatre",
+        "address": "2960 Broadway"
+      }
+    ],
+    "fetched_at": "2026-12-12T23:43:16.931Z"
+  }
+}

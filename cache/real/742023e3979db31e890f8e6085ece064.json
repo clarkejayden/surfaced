@@ -1,0 +1,47 @@
+{
+  "key": {
+    "v": 2,
+    "engine": "chatgpt",
+    "query": "I'm trying to keep track of club application deadlines at Columbia as a first-year. Where can I check them?",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 0,
+    "model": "gpt-6.1-terra",
+    "stringChatGpt": false
+  },
+  "saved_at": "2026-12-12T23:40:12.433Z",
+  "value": {
+    "engine": "chatgpt",
+    "query": "I'm trying to keep track of club application deadlines at Columbia as a first-year. Where can I check them?",
+    "run": 0,
+    "text": "Start with **LionHub’s student-group directory** to find clubs and their websites, then check each club’s own recruitment page, Instagram, or mailing list for its current deadline. LionHub is useful for discovery, but you shouldn’t assume every deadline will appear there. ([lionhub.columbia.edu](https://lionhub.columbia.edu/club_signup?utm_source=openai))\n\nA few other places to check:\n\n- **Wat2Do’s club positions page** lists some opportunities and deadlines, particularly for officer and executive-board roles. It’s not a complete list of general membership applications, so confirm details with the club. ([columbia.wat2do.io](https://columbia.wat2do.io/positions?utm_source=openai))\n- **Activities Day:** Talk to club members and join mailing lists; it’s held at the start of the fall semester. ([gs.columbia.edu](https://www.gs.columbia.edu/content/student-organizations?utm_source=openai))\n- **Club websites and social accounts:** If you can’t find a deadline, message the club directly and ask when applications open and close.\n\nA simple spreadsheet with the club name, deadline, application link, and info-session date can help you keep track. Some clubs have applications or auditions; others have more open membership. ([reddit.com](https://www.reddit.com/r/columbia/comments/iqvrcn?utm_source=openai))",
+    "citations": [
+      {
+        "url": "https://lionhub.columbia.edu/club_signup",
+        "title": "Columbia",
+        "snippet": "([lionhub.columbia.edu](https://lionhub.columbia.edu/club_signup?utm_source=openai))"
+      },
+      {
+        "url": "https://columbia.wat2do.io/positions",
+        "title": "Columbia University Club Positions & Exec Roles | Wat2Do",
+        "snippet": "([columbia.wat2do.io](https://columbia.wat2do.io/positions?utm_source=openai))"
+      },
+      {
+        "url": "https://www.gs.columbia.edu/content/student-organizations",
+        "title": "Student Organizations | School of General Studies",
+        "snippet": "([gs.columbia.edu](https://www.gs.columbia.edu/content/student-organizations?utm_source=openai))"
+      },
+      {
+        "url": "https://www.reddit.com/r/columbia/comments/iqvrcn",
+        "title": "How do you join clubs as a grad student?",
+        "snippet": "([reddit.com](https://www.reddit.com/r/columbia/comments/iqvrcn?utm_source=openai))"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-12T23:39:59.698Z"
+  }
+}

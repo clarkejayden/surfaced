@@ -1,0 +1,47 @@
+{
+  "key": {
+    "v": 2,
+    "engine": "chatgpt",
+    "query": "I'm a student looking for club events to go to at Columbia this week. Where can I find them?",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 1,
+    "model": "gpt-6.1-terra",
+    "stringChatGpt": false
+  },
+  "saved_at": "2026-12-12T23:40:58.192Z",
+  "value": {
+    "engine": "chatgpt",
+    "query": "I'm a student looking for club events to go to at Columbia this week. Where can I find them?",
+    "run": 1,
+    "text": "Start with **LionHub’s Events calendar** for Columbia student-group listings. You can also browse its group directory to find clubs that match your interests. ([lionhub.columbia.edu](https://lionhub.columbia.edu/events))\n\nA couple of other useful places:\n\n- **Wat2Do’s Columbia events page** lists club events and lets you filter by day, interest, free food and more. ([columbia.wat2do.io](https://columbia.wat2do.io/events))\n- **Columbia’s University Events Calendar** covers a broader mix of campus events, including cultural and academic events—not just clubs. ([events.columbia.edu](https://events.columbia.edu/cal/main/showEventList.rdo;jsessionid=8GSJKZ3srKfGdGRaQKPjPfj9cavw69T-KrHbnfr9.calprdapp06))\n\nFor example, Wat2Do lists the **Columbia Gospel Choir Final Concert** today, Saturday, December 12, from 5–8:30 p.m. in Earl Hall Auditorium. Check the listing for attendance details before heading over. ([columbia.wat2do.io](https://columbia.wat2do.io/events))",
+    "citations": [
+      {
+        "url": "https://lionhub.columbia.edu/events",
+        "title": "Events List",
+        "snippet": "([lionhub.columbia.edu](https://lionhub.columbia.edu/events))"
+      },
+      {
+        "url": "https://columbia.wat2do.io/events",
+        "title": "Columbia University Networking and Social Opportunities",
+        "snippet": "([columbia.wat2do.io](https://columbia.wat2do.io/events))"
+      },
+      {
+        "url": "https://events.columbia.edu/cal/main/showEventList.rdo;jsessionid=8GSJKZ3srKfGdGRaQKPjPfj9cavw69T-KrHbnfr9.calprdapp06",
+        "title": "Columbia University Events Calendar",
+        "snippet": "([events.columbia.edu](https://events.columbia.edu/cal/main/showEventList.rdo;jsessionid=8GSJKZ3srKfGdGRaQKPjPfj9cavw69T-KrHbnfr9.calprdapp06))"
+      },
+      {
+        "url": "https://columbia.wat2do.io/events",
+        "title": "Columbia University Networking and Social Opportunities",
+        "snippet": "([columbia.wat2do.io](https://columbia.wat2do.io/events))"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-12T23:40:47.685Z"
+  }
+}

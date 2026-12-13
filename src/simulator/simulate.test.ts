@@ -4,7 +4,7 @@ import { randomUUID } from "node:crypto";
 import { mkdtemp, readdir, readFile, rm, writeFile } from "node:fs/promises";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
-import { modelGenerator } from "./generate.js";
+import { modelGenerator, type GeneratorRequest } from "./generate.js";
 import { createSimulator, seededShuffle, simulate, withEditedSnapshot } from "./simulate.js";
 import type { Prompt, SnapshotSet } from "../shared/types.js";
 
@@ -103,6 +103,35 @@ test("registered SimulateFn pairs page positions, preserves Markdown, and emits 
     assert.deepEqual(orders[`before:${r.run}`], orders[`after:${r.run}`]);
   }
   assert.ok(after.every((r) => r.snapshot_set_id === "after"));
+});
+
+test("appended evidence keeps every original source in the same position per run", async () => {
+  const requests = new Map<string, { urls: string[]; seed: number }>();
+  const config = {
+    cacheDir,
+    businesses: [business],
+    generators: { google_ai_mode: {
+      id: version(),
+      async generate({ sources, run, seed }: GeneratorRequest) {
+        const urls = sources.map(({ url }) => url);
+        requests.set(`${urls.length}:${run}`, { urls, seed });
+        return blank;
+      },
+    } },
+  };
+  const supplements = ["a", "b"];
+  const extended: SnapshotSet = {
+    id: "extended",
+    context: { fixture: [...frozen.context.fixture!, ...supplements] },
+    snapshots: { ...frozen.snapshots },
+  };
+  for (const id of supplements) extended.snapshots[id] = { ...page, id, url: `https://${id}.example/` };
+  await createSimulator(config)([prompt], frozen, options);
+  await createSimulator({ ...config, appendedSourceIds: new Set(supplements) })([prompt], extended, options);
+  for (let run = 0; run < options.orders; run++) {
+    const { urls, seed } = requests.get(`3:${run}`)!;
+    assert.deepEqual(requests.get(`5:${run}`), { seed, urls: [...urls, "https://a.example/", "https://b.example/"] });
+  }
 });
 
 test("empty input, broken references, and invalid or failed generations stay distinct", async () => {

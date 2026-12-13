@@ -1,0 +1,1632 @@
+{
+  "seal": {
+    "commit": "46112ea22ab46f0ffe432601d50ae2fc566aa998",
+    "sealed_at": "2026-12-12T22:48:00.647368+00:00",
+    "locked_sha256": "e934f646b96ab6b0cd4c5f3960a3f801cb307fafd4623d7db5e719c9f5d0aa2e"
+  },
+  "committed_at": "2026-12-12T17:47:58-05:00",
+  "settings": {
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+      "latitude": 40.7406,
+      "longitude": -74.008,
+      "radius": 1000
+    },
+    "language": "en"
+  },
+  "prior_capture_utc": {
+    "organic": [
+      "2026-12-12T05:58:01.776Z",
+      "2026-12-12T05:59:17.341Z"
+    ],
+    "replication": [
+      "2026-12-12T06:28:50.161Z",
+      "2026-12-12T06:30:33.009Z"
+    ],
+    "fresh-validation": [
+      "2026-12-12T21:37:33.166Z",
+      "2026-12-12T21:39:52.842Z"
+    ]
+  },
+  "reference_started_utc": [
+    "2026-12-12T22:49:02.473210+00:00",
+    "2026-12-12T22:52:11.702822+00:00"
+  ],
+  "reference_captured_utc": [
+    "2026-12-12T22:49:08.737193+00:00",
+    "2026-12-12T22:52:18.486383+00:00"
+  ],
+  "summary": {
+    "planned": 78,
+    "attempts": 78,
+    "retries": 0,
+    "stop": null,
+    "balance_reads": 5,
+    "account_spend_delta_usd": 0.0936
+  },
+  "balances": [
+    {
+      "sha256": "402d1f2b186ce71f48c94d3f6641b1312d639d7ff3f2572e2af4018a132b24d9",
+      "as_of": "2026-12-12T22:49:02.000Z"
+    },
+    {
+      "sha256": "d7435c06aa944d6f94823cff2a9f2088b9354ef5b88f091534375e070233585b",
+      "as_of": "2026-12-12T22:50:03.000Z"
+    },
+    {
+      "sha256": "dbcda32165033ef2b77c2b655c0093e2dd90a786d3654190b16f9ed5a6d1f652",
+      "as_of": "2026-12-12T22:51:04.000Z"
+    },
+    {
+      "sha256": "6a9d40fcd4a8d37f21421abbec81e70e5d33b94e4cb63fd6dba72ed943b2d0ac",
+      "as_of": "2026-12-12T22:52:04.000Z"
+    },
+    {
+      "sha256": "8afe2243ef0822321edcdd93968af84613f0be7a690c7f19531b314f348a69ea",
+      "as_of": "2026-12-12T22:53:06.000Z"
+    }
+  ],
+  "unique_transport_ids": 78,
+  "scorable_google": 78,
+  "visible_text_duplicates": [],
+  "full_text_duplicates": [],
+  "matching_historical_text_hashes": [],
+  "slots": [
+    {
+      "prompt": "fresh.date_night.1",
+      "run": 0,
+      "status": "ok",
+      "reason": "visible_prose",
+      "mentions": [
+        "pastis",
+        "osteria_nonnino",
+        "rh_rooftop_restaurant"
+      ],
+      "visible_text_sha256": "857946459e791ade3196c98062a7954196fbe006227fa5d9f12635b6ad9bd961",
+      "full_text_sha256": "edbd70af8900d09857d4769eb11181b8df0074c6081f2607888678e8b476243e",
+      "attempts": [
+        {
+          "receipt_sha256": "c4c10ce582868e6acea9b5de84484665565b766cef3626e7534c5cb7df79befc",
+          "transport_identity_sha256": "c08660a66c0c4cd2e88eea87ac7c7146ecf057a9462597f79daddeadbe76ad65",
+          "transport_status": "ok",
+          "started_at": "2026-12-12T22:49:02.473210+00:00",
+          "captured_at": "2026-12-12T22:49:09.107909+00:00"
+        }
+      ]
+    },
+    {
+      "prompt": "fresh.date_night.1",
+      "run": 1,
+      "status": "ok",
+      "reason": "visible_prose",
+      "mentions": [],
+      "visible_text_sha256": "2b46da477aafedc065763e091750ce036ec9ea2c91fd794df1935bd783bb3d54",
+      "full_text_sha256": "4e4fda28ca948860d2fa32046b0659e815012f9f8823d1070a05b931493f1fb4",
+      "attempts": [
+        {
+          "receipt_sha256": "c8c544b442e07181767c423fea048a7bdc4b684063127710ebcefad3dcbe4a77",
+          "transport_identity_sha256": "bcba0cffaaca42db2c777712033e70cca0cf5cef7caecc0d6ca352610005c2af",
+          "transport_status": "ok",
+          "started_at": "2026-12-12T22:50:10.247361+00:00",
+          "captured_at": "2026-12-12T22:50:17.344474+00:00"
+        }
+      ]
+    },
+    {
+      "prompt": "fresh.date_night.1",
+      "run": 2,
+      "status": "ok",
+      "reason": "visible_prose",
+      "mentions": [
+        "osteria_nonnino"
+      ],
+      "visible_text_sha256": "9371a229e022921081880d97a012a04daa20b069ac9b0b055155659254c029dc",
+      "full_text_sha256": "0ef37ada590e45058dc7f9249f1a06d5091fd5508ab6c24710548e470add1e7a",
+      "attempts": [
+        {
+          "receipt_sha256": "05f433fa34f1ec13f18df732449fbab8be67f3624f8d97b2a5497321ec9f5985",
+          "transport_identity_sha256": "f084b1b47bdfbf22ada492b49d6109c98440b12760ed59094f6120c82dbbdf95",
+          "transport_status": "ok",
+          "started_at": "2026-12-12T22:51:11.310364+00:00",
+          "captured_at": "2026-12-12T22:51:18.700032+00:00"
+        }
+      ]
+    },
+    {
+      "prompt": "fresh.date_night.3",
+      "run": 0,
+      "status": "ok",
+      "reason": "visible_prose",
+      "mentions": [],
+      "visible_text_sha256": "3497a77ea995efa1c164f899cb040d89e7f233be209ba39d307bf1f8852f214b",
+      "full_text_sha256": "79c779033750e4ecf42f083838935f7976e831652b2b2d387f4e5ac94c1d779f",
+      "attempts": [
+        {
+          "receipt_sha256": "505780e281c045b041d45e369a1f3dcd63ce1737095f54857fed3fb5315f7c37",
+          "transport_identity_sha256": "ff49e52b56a2ca2fbef505c4a55ca94fb038c6088cce0a7b13fbde84d186eaa7",
+          "transport_status": "ok",
+          "started_at": "2026-12-12T22:49:02.473401+00:00",
+          "captured_at": "2026-12-12T22:49:08.737193+00:00"
+        }
+      ]
+    },
+    {
+      "prompt": "fresh.date_night.3",
+      "run": 1,
+      "status": "ok",
+      "reason": "visible_prose",
+      "mentions": [],
+      "visible_text_sha256": "2537672f0721f2aa93d6daaff1afc65ceeedf2b1b4f1a27f1238a5407f2c8fc8",
+      "full_text_sha256": "7bf81067a3bb0c043d13d570346a0b639af61b8d263c05934f868e89c37d0c38",
+      "attempts": [
+        {
+          "receipt_sha256": "ad14268f0c894dd562d321eddc5e7d97277360f666a830739162c63d0d5fd9fb",
+          "transport_identity_sha256": "e2562f4371e1b0304fbfdec2ba0eb243687cb01a96108b0dc53d9eb3848316f4",
+          "transport_status": "ok",
+          "started_at": "2026-12-12T22:50:10.473717+00:00",
+          "captured_at": "2026-12-12T22:50:15.703650+00:00"
+        }
+      ]
+    },
+    {
+      "prompt": "fresh.date_night.3",
+      "run": 2,
+      "status": "ok",
+      "reason": "visible_prose",
+      "mentions": [
+        "pastis"
+      ],
+      "visible_text_sha256": "e89807022d101fcfd6edd941361d9f40541a133e8a64dd323a0b1454dea0de7a",
+      "full_text_sha256": "64b9776bc63da85d1d637ac1c2ef88e1cff5cc09cceca400ef70e628e270e4ab",
+      "attempts": [
+        {
+          "receipt_sha256": "76bd3ef6b9db5d6cbdc2d42e4bda68c8d54f8a214d3184e8077868d7ae5bb391",
+          "transport_identity_sha256": "cb5626df1728a8ec1090f9f89fe318e68e7605880aa9638146ef791bcf508ea0",
+          "transport_status": "ok",
+          "started_at": "2026-12-12T22:51:11.602845+00:00",
+          "captured_at": "2026-12-12T22:51:18.661340+00:00"
+        }
+      ]
+    },
+    {
+      "prompt": "fresh.date_night.2",
+      "run": 0,
+      "status": "ok",
+      "reason": "visible_prose",
+      "mentions": [
+        "pastis"
+      ],
+      "visible_text_sha256": "7a355d3b3dc7b2cebeccb0ff366afe609ca0ddd08177d17940b44638bb0f3431",
+      "full_text_sha256": "949e14bed9da8fe99a1a6574f6e3066e2760c93fc0720f446435b60b3d51a156",
+      "attempts": [
+        {
+          "receipt_sha256": "ee0209fc3bc835f2b5c54e9f1a2d924e15382382a1623f61207803b332195654",
+          "transport_identity_sha256": "9c01c67e168e00f71b7a0ec17d95c13ce2d7072bfcc351090703211846318123",
+          "transport_status": "ok",
+          "started_at": "2026-12-12T22:49:02.473459+00:00",
+          "captured_at": "2026-12-12T22:49:09.210899+00:00"
+        }
+      ]
+    },
+    {
+      "prompt": "fresh.date_night.2",
+      "run": 1,
+      "status": "ok",
+      "reason": "visible_prose",
+      "mentions": [
+        "pastis",
+        "osteria_nonnino",
+        "rh_rooftop_restaurant"
+      ],
+      "visible_text_sha256": "5ebb4a6039a6741e541a485c769b12d2f14cfdb0867237159888c40b3196b5eb",
+      "full_text_sha256": "726f9ea2f583c1add6464690afb9852b9a43601333bdff7e568d2ae1ec1f9b8f",
+      "attempts": [
+        {
+          "receipt_sha256": "135e33ac0ef412b234dbb941ccfde6bacb5db24868218af44b47895b5c621b24",
+          "transport_identity_sha256": "cd2b05f9abc72f41c3799e178cded1611c3a5130a1b0d3752fa005407de723e2",
+          "transport_status": "ok",
+          "started_at": "2026-12-12T22:50:11.022751+00:00",
+          "captured_at": "2026-12-12T22:50:17.653339+00:00"
+        }
+      ]
+    },
+    {
+      "prompt": "fresh.date_night.2",
+      "run": 2,
+      "status": "ok",
+      "reason": "visible_prose",
+      "mentions": [
+        "pastis"
+      ],
+      "visible_text_sha256": "358689a58b53bf530b4b4e3af9748d15f33fad62b6bb2144f5fc1485f4bf04a0",
+      "full_text_sha256": "d767a980f4f4e9622a2966bda3e7f5c5b0ac3b79daebf8f7dd0bd661a4fabf1f",
+      "attempts": [
+        {
+          "receipt_sha256": "68ca27090ebc91ea70638668d23d1d40b529e70229b7ddc89f74a7ca32990f9b",
+          "transport_identity_sha256": "5760f2db4636bd6e99e2139a62fa7e7c92061ca17d0e314b1afc95d1d6e72938",
+          "transport_status": "ok",
+          "started_at": "2026-12-12T22:51:14.280433+00:00",
+          "captured_at": "2026-12-12T22:51:20.115666+00:00"
+        }
+      ]
+    },
+    {
+      "prompt": "validation1.date_night.3",
+      "run": 0,
+      "status": "ok",
+      "reason": "visible_prose",
+      "mentions": [],
+      "visible_text_sha256": "32d2a431652e6ed20e09fc311aeea498df9a95af3bf1bb965fef42aaf75cf0e4",
+      "full_text_sha256": "2a57d3123bcba7f04e5ad44fc73edc56656361e609ade8c43b9b9fd95ccfb644",
+      "attempts": [
+        {
+          "receipt_sha256": "7213872af56baf911d63b51daa181f267529734ade1f17a8800ab72b9df6537d",
+          "transport_identity_sha256": "c9ccf9f515a5fb45da114d36ec4838c721d14cb1c670984a8009ea0a44825c70",
+          "transport_status": "ok",
+          "started_at": "2026-12-12T22:49:02.473505+00:00",
+          "captured_at": "2026-12-12T22:49:12.629356+00:00"
+        }
+      ]
+    },
+    {
+      "prompt": "validation1.date_night.3",
+      "run": 1,
+      "status": "ok",
+      "reason": "visible_prose",
+      "mentions": [],
+      "visible_text_sha256": "0e889e9acd985ad41a3aa669ad6b787383a6a7cc1593cb1ebfd40b6b2bdbd62a",
+      "full_text_sha256": "be31505b12975c176e64e3d836246dadb7468d5b0948fe73768d1c55dc5e2c69",
+      "attempts": [
+        {
+          "receipt_sha256": "2a43115bc55d0125c27550f662c60b561f53d50636617071b7728e0b3d6632b1",
+          "transport_identity_sha256": "553dfbb8d02e75e478867be94d1741f4b98e8320eb1c57a874c187eb5bd72c3a",
+          "transport_status": "ok",
+          "started_at": "2026-12-12T22:50:13.450369+00:00",
+          "captured_at": "2026-12-12T22:50:20.351665+00:00"
+        }
+      ]
+    },
+    {
+      "prompt": "validation1.date_night.3",
+      "run": 2,
+      "status": "ok",
+      "reason": "visible_prose",
+      "mentions": [
+        "pastis",
+        "chelsea_market"
+      ],
+      "visible_text_sha256": "c61e53d3dce4fbdd40188477287a7bdeb81f7f918593d834d70ca760cbb28aa7",
+      "full_text_sha256": "e8529db2e43df5fe3356f6f0e114e3fd7339465bae0d4c872e120faddb12325c",
+      "attempts": [
+        {
+          "receipt_sha256": "26d93de24b9353584879cdaffd885a36f873da68cd44e6e5814dec56e7a5728a",
+          "transport_identity_sha256": "1f0ec1a3c85c55df066f8d0204c58fede78e767f4ac64f93235372e0855dae93",
+          "transport_status": "ok",
+          "started_at": "2026-12-12T22:51:16.105542+00:00",
+          "captured_at": "2026-12-12T22:51:25.325526+00:00"
+        }
+      ]
+    },
+    {
+      "prompt": "fresh.group_dinner.2",
+      "run": 0,
+      "status": "ok",
+      "reason": "visible_prose",
+      "mentions": [
+        "sirrah",
+        "osteria_nonnino",
+        "rh_rooftop_restaurant",
+        "estelles"
+      ],
+      "visible_text_sha256": "be5a282b38e1d872e2ad64bd35bb0c6937cd104b07201e4c8ced200e0f8b5105",
+      "full_text_sha256": "2a9670e481323eba0ed399fa01b730fee95424dd1bc8de32fd51adb827d27712",
+      "attempts": [
+        {
+          "receipt_sha256": "036e2a36d255d906432f0ae093d08c7e7fe673e877ae8d116e1dbbcb96694db7",
+          "transport_identity_sha256": "ee7e1adaedd2bb5ef1256905101bbb83705e1dabd7feac9a7665f210080f2b20",
+          "transport_status": "ok",
+          "started_at": "2026-12-12T22:49:02.473551+00:00",
+          "captured_at": "2026-12-12T22:49:09.229830+00:00"
+        }
+      ]
+    },
+    {
+      "prompt": "fresh.group_dinner.2",
+      "run": 1,
+      "status": "ok",
+      "reason": "visible_prose",
+      "mentions": [
+        "sirrah",
+        "osteria_nonnino"
+      ],
+      "visible_text_sha256": "e501c97b6aad72411c38cb1b16ad8b9afd7f18498ad3aed8d310bcf1101e6ab2",
+      "full_text_sha256": "73675020f079ab7f80b5906d02a6ffdbb63bb72502ebe86a878c45eb87153b70",
+      "attempts": [
+        {
+          "receipt_sha256": "ef1e4d7aa07aee73124c9a8b92aeaa799173e8f0bd5c67f354e474ffa2c91261",
+          "transport_identity_sha256": "5c6f8a55bf21302d5de29b3487c6fe84d9e8038e6047b172dfd51261e9df5f9a",
+          "transport_status": "ok",
+          "started_at": "2026-12-12T22:50:14.990509+00:00",
+          "captured_at": "2026-12-12T22:50:21.268834+00:00"
+        }
+      ]
+    },
+    {
+      "prompt": "fresh.group_dinner.2",
+      "run": 2,
+      "status": "ok",
+      "reason": "visible_prose",
+      "mentions": [
+        "sirrah",
+        "osteria_nonnino"
+      ],
+      "visible_text_sha256": "4c69172c63a04b3140db744559d138226fd552fdbea1fe2f15d0b4d1f5da9151",
+      "full_text_sha256": "04eb3c97453dbbf4b4f24b73d1036d7761c9ff55f2c254e5a705178cec524057",
+      "attempts": [
+        {
+          "receipt_sha256": "4abd76a0ef8b4f087c4a7b729014242a7a5d006872ccf5e1217388b2f8bd990f",
+          "transport_identity_sha256": "592d57e2f7de87fb79aadf5a29de00b723c30f944fc36a80830d41cea1474db7",
+          "transport_status": "ok",
+          "started_at": "2026-12-12T22:51:16.925568+00:00",
+          "captured_at": "2026-12-12T22:51:23.392099+00:00"
+        }
+      ]
+    },
+    {
+      "prompt": "fresh.group_dinner.1",
+      "run": 0,
+      "status": "ok",
+      "reason": "visible_prose",
+      "mentions": [],
+      "visible_text_sha256": "3c1a34b694f3137f9feca7605c201bac4deec93c0b4a1569d7ec0ccb9e4b5a73",
+      "full_text_sha256": "3c1a34b694f3137f9feca7605c201bac4deec93c0b4a1569d7ec0ccb9e4b5a73",
+      "attempts": [
+        {
+          "receipt_sha256": "f38ff75a4a7918cf4f564d71d90a847dbeafa6db40efc88f58afb1f7b1cb9828",
+          "transport_identity_sha256": "9d5c8a77858d5177838caedf8fa27573592fdf20b525dce5a94421a42f09042c",
+          "transport_status": "ok",
+          "started_at": "2026-12-12T22:49:02.473591+00:00",
+          "captured_at": "2026-12-12T22:49:08.957279+00:00"
+        }
+      ]
+    },
+    {
+      "prompt": "fresh.group_dinner.1",
+      "run": 1,
+      "status": "ok",
+      "reason": "visible_prose",
+      "mentions": [],
+      "visible_text_sha256": "5e24ab876bc1e462bfb96df7c5bc524be1ca41990410766d2a990a7b2895eeb8",
+      "full_text_sha256": "5e24ab876bc1e462bfb96df7c5bc524be1ca41990410766d2a990a7b2895eeb8",
+      "attempts": [
+        {
+          "receipt_sha256": "3464a139eec8c1aadd4be7e1997d9a74423101af1b625c201952d4b6765c4b91",
+          "transport_identity_sha256": "ef66be3339f391b6def1c487400b3e7418a187900f8562fd475ddb595eeda9fc",
+          "transport_status": "ok",
+          "started_at": "2026-12-12T22:50:15.690898+00:00",
+          "captured_at": "2026-12-12T22:50:21.379403+00:00"
+        }
+      ]
+    },
+    {
+      "prompt": "fresh.group_dinner.1",
+      "run": 2,
+      "status": "ok",
+      "reason": "visible_prose",
+      "mentions": [],
+      "visible_text_sha256": "5cefe7afe3224a5abc7ae7069c2e08a4013a9fc1c6611974fe6f0849ac06c3cf",
+      "full_text_sha256": "f8058a72ddd9cd053f28cd5752da87625bc5250402fef6d9f73f8ce7c55b8a5a",
+      "attempts": [
+        {
+          "receipt_sha256": "3bc9479d429e8370fe131fad1ec2e0d56c305e5d7522c97fe7a12bcef17fd23d",
+          "transport_identity_sha256": "950db414ce22693b1920ae81e079f8a8f82d9b1db2a60f9898e4cc0fd8c3d550",
+          "transport_status": "ok",
+          "started_at": "2026-12-12T22:51:17.234273+00:00",
+          "captured_at": "2026-12-12T22:51:23.387691+00:00"
+        }
+      ]
+    },
+    {
+      "prompt": "replication.date_night.3",
+      "run": 0,
+      "status": "ok",
+      "reason": "visible_prose",
+      "mentions": [
+        "pastis",
+        "serafina_meatpacking"
+      ],
+      "visible_text_sha256": "54b2e160cc48497f0940f25f217d8dbf3b221b56cee60c78b2efb6743e82357f",
+      "full_text_sha256": "9ffaeb77dca87f88a3406c36c42b68fc88c1e2dd7bd59be265c9ad412b3a8635",
+      "attempts": [
+        {
+          "receipt_sha256": "f5eecd3b157681a52537572021e693cc4ec49220fc87096f24c60f634943da6f",
+          "transport_identity_sha256": "ba97bf5ec2e23a0c0feea3d46168bb3cdab63c50e9eeef45e3c012e166930921",
+          "transport_status": "ok",
+          "started_at": "2026-12-12T22:49:02.473632+00:00",
+          "captured_at": "2026-12-12T22:49:09.745018+00:00"
+        }
+      ]
+    },
+    {
+      "prompt": "replication.date_night.3",
+      "run": 1,
+      "status": "ok",
+      "reason": "visible_prose",
+      "mentions": [
+        "pastis"
+      ],
+      "visible_text_sha256": "ad311dfda786ea7f124db4c5e6946cff6691cef2e9b950e50e00c146d16c4aec",
+      "full_text_sha256": "e5ac1e60b45a51856ff04b57702642550e16386353b8e1f80b6b7692b750637d",
+      "attempts": [
+        {
+          "receipt_sha256": "35f6b1f1f404d0011a38d9ff6fc615a174e41ed807087f7870ea182884818a77",
+          "transport_identity_sha256": "11b2ed15c9af355492152d3bc03b9105f85bea58c92fb97e401ffdb6a5ef10ed",
+          "transport_status": "ok",
+          "started_at": "2026-12-12T22:50:15.705041+00:00",
+          "captured_at": "2026-12-12T22:50:22.656865+00:00"
+        }
+      ]
+    },
+    {
+      "prompt": "replication.date_night.3",
+      "run": 2,
+      "status": "ok",
+      "reason": "visible_prose",
+      "mentions": [
+        "pastis",
+        "estelles",
+        "osteria_nonnino"
+      ],
+      "visible_text_sha256": "5d6359476a9fc6fea17e312400483a80170af267490870b0da28d7c8f926dcfe",
+      "full_text_sha256": "6a26b2466083df64dc40795da6dcc440bb530dc79ba9757e1cd7e9acab74d66d",
+      "attempts": [
+        {
+          "receipt_sha256": "28831a764a87d6a8733e6dedcf860ac591185a95b56f015ea30cf2ee33dee061",
+          "transport_identity_sha256": "16bc57c47d85121105134080d4b5d905679ecede63325fd4c8226084edf1f853",
+          "transport_status": "ok",
+          "started_at": "2026-12-12T22:51:17.644020+00:00",
+          "captured_at": "2026-12-12T22:51:25.552371+00:00"
+        }
+      ]
+    },
+    {
+      "prompt": "replication.date_night.1",
+      "run": 0,
+      "status": "ok",
+      "reason": "visible_prose",
+      "mentions": [
+        "osteria_nonnino",
+        "rh_rooftop_restaurant"
+      ],
+      "visible_text_sha256": "0d06500a4e9c7952e5170afe80aeb9e3f5d63a9ebd8c010e8771adf599159ee3",
+      "full_text_sha256": "d6b120f5ef47d8cc77f5f9886dab52a176779ed25fd269a8d9a511cee63ec4c3",
+      "attempts": [
+        {
+          "receipt_sha256": "714a03d23c1866c03b123b6a5d5f07bb222c70e7de3ecb39c753b7362dbc11bf",
+          "transport_identity_sha256": "3fdecadfdb9058626371f4657efd5a372ad22b0508cf27c3d9140fa8dc4c237f",
+          "transport_status": "ok",
+          "started_at": "2026-12-12T22:49:02.473674+00:00",
+          "captured_at": "2026-12-12T22:49:10.401867+00:00"
+        }
+      ]
+    },
+    {
+      "prompt": "replication.date_night.1",
+      "run": 1,
+      "status": "ok",
+      "reason": "visible_prose",
+      "mentions": [
+        "osteria_nonnino",
+        "rh_rooftop_restaurant"
+      ],
+      "visible_text_sha256": "55f76561d1401a00fa3a50469433e18bac179c94f23bfaab7b94a624227959fd",
+      "full_text_sha256": "55f76561d1401a00fa3a50469433e18bac179c94f23bfaab7b94a624227959fd",
+      "attempts": [
+        {
+          "receipt_sha256": "47bed44927c1bd80e577821dd3e9f703c2263a38d7a076675cdd8d24b90b8d73",
+          "transport_identity_sha256": "3b036de02fcfa5985071f79947b99f2c226290d68e9a5b040f75e8bfe093de1c",
+          "transport_status": "ok",
+          "started_at": "2026-12-12T22:50:15.904079+00:00",
+          "captured_at": "2026-12-12T22:50:22.975463+00:00"
+        }
+      ]
+    },
+    {
+      "prompt": "replication.date_night.1",
+      "run": 2,
+      "status": "ok",
+      "reason": "visible_prose",
+      "mentions": [
+        "osteria_nonnino",
+        "rh_rooftop_restaurant",
+        "sirrah"
+      ],
+      "visible_text_sha256": "679ff66131a2b3371cd4513c8749c500af6bc057fbd0f79b65f4d44884968144",
+      "full_text_sha256": "df652872d21a7b693e90982fb3c95f1e11fbf320a3d30aad87541333107aa3f7",
+      "attempts": [
+        {
+          "receipt_sha256": "7ded63bd56a1bab5a793931905e40c7c5338b6561296baba3457275bb977412b",
+          "transport_identity_sha256": "c75e8fc3c6044106281019c4f8cbbc6eb30b8cd0179e72463b82b20928563a4b",
+          "transport_status": "ok",
+          "started_at": "2026-12-12T22:51:18.582873+00:00",
+          "captured_at": "2026-12-12T22:51:23.585675+00:00"
+        }
+      ]
+    },
+    {
+      "prompt": "replication.date_night.4",
+      "run": 0,
+      "status": "ok",
+      "reason": "visible_prose",
+      "mentions": [
+        "osteria_nonnino",
+        "pastis"
+      ],
+      "visible_text_sha256": "c296f804d7a96b3bc8109aa88c78b4ed0a7812c54ebaaba87f55e2b9c89cc88d",
+      "full_text_sha256": "66781d52819acef4c22768c2604403fc18b2f13fb13149deb9a6bd9ab426cb69",
+      "attempts": [
+        {
+          "receipt_sha256": "6dcef122d9045790c5b1a303fb9f175e0f3c6545aa00c7dd3b50b88df6f4de82",
+          "transport_identity_sha256": "85793e028ab007018dd5b273cfcbb7e7a5241c227f9542142a24678aa3780dea",
+          "transport_status": "ok",
+          "started_at": "2026-12-12T22:49:08.738730+00:00",
+          "captured_at": "2026-12-12T22:49:15.184543+00:00"
+        }
+      ]
+    },
+    {
+      "prompt": "replication.date_night.4",
+      "run": 1,
+      "status": "ok",
+      "reason": "visible_prose",
+      "mentions": [],
+      "visible_text_sha256": "eb8bb2bc5759e0c99d96ec2ca45342ad776121c8f98f3f723977f03893b566d4",
+      "full_text_sha256": "db9c65a7873f8a743e8a3c7d93b239b535a14bbe537646306356763038ac09a5",
+      "attempts": [
+        {
+          "receipt_sha256": "6b66a644798519551bac2ff9b94a76111399e7e1e65308c168d92fc7cacc2ff7",
+          "transport_identity_sha256": "7b0569cf78837f2962422190cd4bfa70bae8973c040bd24a8e5b0fc51bf874a3",
+          "transport_status": "ok",
+          "started_at": "2026-12-12T22:50:15.948972+00:00",
+          "captured_at": "2026-12-12T22:50:22.307153+00:00"
+        }
+      ]
+    },
+    {
+      "prompt": "replication.date_night.4",
+      "run": 2,
+      "status": "ok",
+      "reason": "visible_prose",
+      "mentions": [],
+      "visible_text_sha256": "6e203da4cd237cd7561389148ce115d1120a08123cfd81bb6693074c819367ec",
+      "full_text_sha256": "cacf66d7985be677f4c1b1be44f6409acc3ea881d36c0b78048581e8f21ad0a4",
+      "attempts": [
+        {
+          "receipt_sha256": "a730fbd47100a82eb92af10724ff061a18bbaaf85da51c7f0579d497a9bfb0fc",
+          "transport_identity_sha256": "0474ea4786bea6e1f176f9974a9511abb02df74577ff0f6efb0c0c7adcfe183f",
+          "transport_status": "ok",
+          "started_at": "2026-12-12T22:51:18.662563+00:00",
+          "captured_at": "2026-12-12T22:51:25.131113+00:00"
+        }
+      ]
+    },
+    {
+      "prompt": "replication.date_night.2",
+      "run": 0,
+      "status": "ok",
+      "reason": "visible_prose",
+      "mentions": [
+        "rh_rooftop_restaurant"
+      ],
+      "visible_text_sha256": "6168868d5d13189729ccacb1f3ea781846e055a75bf1a069eb89d83976129df8",
+      "full_text_sha256": "09e8d0cfca8b88e99822808ff59d42bde164ecf7801ec4063521b98b74345d49",
+      "attempts": [
+        {
+          "receipt_sha256": "432f6105e79b1affd642a53880756ad0de947e969d20c2a2b0bc963a152ccffa",
+          "transport_identity_sha256": "4dd824cf23e7249c1f8fdbf8890052c145f345dcf54ae2c6a60b2221662201e9",
+          "transport_status": "ok",
+          "started_at": "2026-12-12T22:49:08.958959+00:00",
+          "captured_at": "2026-12-12T22:49:15.560556+00:00"
+        }
+      ]
+    },
+    {
+      "prompt": "replication.date_night.2",
+      "run": 1,
+      "status": "ok",
+      "reason": "visible_prose",
+      "mentions": [],
+      "visible_text_sha256": "3ce76c70ef8c3287b1ea4164b83b1c1a9792f8cf6213af14d28a802257203ca9",
+      "full_text_sha256": "59963301951e61c6e9cc6d889595199f5965fae963734e59582c2ca60f61f20b",
+      "attempts": [
+        {
+          "receipt_sha256": "86cf0719d5035751873b461e7f3c68896f3555203556d8b78c9a677a649a6165",
+          "transport_identity_sha256": "55805fc2a87121d5aaba83833f01e4f1502f1ff234e55cf79a41350a19257bfa",
+          "transport_status": "ok",
+          "started_at": "2026-12-12T22:50:17.346103+00:00",
+          "captured_at": "2026-12-12T22:50:23.049693+00:00"
+        }
+      ]
+    },
+    {
+      "prompt": "replication.date_night.2",
+      "run": 2,
+      "status": "ok",
+      "reason": "visible_prose",
+      "mentions": [
+        "pastis"
+      ],
+      "visible_text_sha256": "e2d8f6253674b919b6daf51b4682fd3303d0fb29ed799012034a01dbb77cd9da",
+      "full_text_sha256": "6e4e8901a34bcbe0ee5fee6df38be47747340a89fbdf4bf3045e36307e0390ef",
+      "attempts": [
+        {
+          "receipt_sha256": "2c3d5674e7db955a8343e94e4255d61c2b1c3ca8b5d0c2a7f47fa7bd9557654f",
+          "transport_identity_sha256": "2df1298409ad5068351483699c6ba7ddbf89fdd76f9f46c9a2c1e1cc3e4541e1",
+          "transport_status": "ok",
+          "started_at": "2026-12-12T22:51:18.701715+00:00",
+          "captured_at": "2026-12-12T22:51:29.703576+00:00"
+        }
+      ]
+    },
+    {
+      "prompt": "replication.group_dinner.1",
+      "run": 0,
+      "status": "ok",
+      "reason": "visible_prose",
+      "mentions": [],
+      "visible_text_sha256": "0b2030ec3a33cc20f6a2c2e426737c8fcd0023ce34998e34726c577640a66e22",
+      "full_text_sha256": "ef5e5d5514556b31ffd2e51190b9d57bb871492a4108efb7d966db939e1254f1",
+      "attempts": [
+        {
+          "receipt_sha256": "5e6368ac84cc3d803b3574dcfd6ba8c54ab20dd4c9372ff4a26080264b6adb56",
+          "transport_identity_sha256": "bcb890d93a7e2f9c5a91f0b8902f5e5bc3d39d185fb352230e1fbdbc50aacc98",
+          "transport_status": "ok",
+          "started_at": "2026-12-12T22:49:09.109857+00:00",
+          "captured_at": "2026-12-12T22:49:14.739124+00:00"
+        }
+      ]
+    },
+    {
+      "prompt": "replication.group_dinner.1",
+      "run": 1,
+      "status": "ok",
+      "reason": "visible_prose",
+      "mentions": [
+        "pastis",
+        "osteria_nonnino"
+      ],
+      "visible_text_sha256": "1e87b488253b6fe6174e63147b154fd661d05bddee57339a5c8fe0bdbb367cf8",
+      "full_text_sha256": "92271f70d47eef8b18cefc52970f70a56ddbf486c7fba299554f1f9010f3e695",
+      "attempts": [
+        {
+          "receipt_sha256": "bb9ca5dc1de4a2abfe3ee81adc74b595a601f7f3cfef7102b1b8f422a1ed485a",
+          "transport_identity_sha256": "98762cff98a23fb4c7e71794ba99a63e6654e370847439bb85cadaaaf4a11502",
+          "transport_status": "ok",
+          "started_at": "2026-12-12T22:50:17.654798+00:00",
+          "captured_at": "2026-12-12T22:50:23.489901+00:00"
+        }
+      ]
+    },
+    {
+      "prompt": "replication.group_dinner.1",
+      "run": 2,
+      "status": "ok",
+      "reason": "visible_prose",
+      "mentions": [
+        "osteria_nonnino",
+        "serafina_meatpacking"
+      ],
+      "visible_text_sha256": "d3510807e2e0d5db5da5c48f7774446e97d42ded5e0f8ce90f96bdf059dc7e60",
+      "full_text_sha256": "bc5e1e3651a40ab8c04afc55fdc556e8db306f946dd89a4447c06fd32171c8f7",
+      "attempts": [
+        {
+          "receipt_sha256": "d3b4410fa064d442a62bbd5df3d6c9209b7910e939a7ff6acb9e0fecc4a0db3d",
+          "transport_identity_sha256": "283276a562e8987fc954016a5b8558de738030041de151aa09565d980ed217b4",
+          "transport_status": "ok",
+          "started_at": "2026-12-12T22:51:20.117565+00:00",
+          "captured_at": "2026-12-12T22:51:25.631098+00:00"
+        }
+      ]
+    },
+    {
+      "prompt": "replication.group_dinner.5",
+      "run": 0,
+      "status": "ok",
+      "reason": "visible_prose",
+      "mentions": [
+        "estelles",
+        "osteria_nonnino",
+        "serafina_meatpacking"
+      ],
+      "visible_text_sha256": "b8f0712af906b5235ef3211f0d3f323cdc6698af9e658d787cadc4e15b861d79",
+      "full_text_sha256": "128790aeef1baa186580c2f7c9c98c3e40ec380d18e560761f69c6d95b483967",
+      "attempts": [
+        {
+          "receipt_sha256": "7f3266cf6ac7f3ac52ff99e1d8ba08ac4f5ec3a7b2f34ee56e87c486d21e9ac7",
+          "transport_identity_sha256": "3da4d8bf00fb50bed815f825470df98c0aefd6a552340057a8e29d2e5fba836b",
+          "transport_status": "ok",
+          "started_at": "2026-12-12T22:49:09.212526+00:00",
+          "captured_at": "2026-12-12T22:49:15.496299+00:00"
+        }
+      ]
+    },
+    {
+      "prompt": "replication.group_dinner.5",
+      "run": 1,
+      "status": "ok",
+      "reason": "visible_prose",
+      "mentions": [
+        "osteria_nonnino",
+        "serafina_meatpacking"
+      ],
+      "visible_text_sha256": "ec4697da8951a3d98852a5aea9af18ea6b27bfdd7690a122f3319c237ac689a9",
+      "full_text_sha256": "d1da4fedebd0f3eecf625c004500cd2e0561bfac75bfe5e4a4a18a035b53356c",
+      "attempts": [
+        {
+          "receipt_sha256": "7a80083589e0cd4ce8c34b474b7fb700eadb35509163de811991465c996a8da9",
+          "transport_identity_sha256": "cf6f462a2a0974fe6f3855752d6849a5d1d1d3980ee40d20061dd57c6aa01fa2",
+          "transport_status": "ok",
+          "started_at": "2026-12-12T22:50:20.353665+00:00",
+          "captured_at": "2026-12-12T22:50:26.151073+00:00"
+        }
+      ]
+    },
+    {
+      "prompt": "replication.group_dinner.5",
+      "run": 2,
+      "status": "ok",
+      "reason": "visible_prose",
+      "mentions": [
+        "estelles",
+        "serafina_meatpacking"
+      ],
+      "visible_text_sha256": "a54b4e8586f6781e4c1e5d8767f28c1f74f10ac805fc888af8a66d4e9a24fd00",
+      "full_text_sha256": "5c44eaab7ec8a0fd73725819fb512c83ef70cdc18fbc5413762ddc3b9f16e4fa",
+      "attempts": [
+        {
+          "receipt_sha256": "bdec3de28abdf1d0ea2ed63d506277bda690ab1f57e87d6dc7205dcbdd80a99e",
+          "transport_identity_sha256": "7a30b9ac09d78cbc7890dfa3c22730f893bfc97503cd103fa63f77e240896493",
+          "transport_status": "ok",
+          "started_at": "2026-12-12T22:51:23.389215+00:00",
+          "captured_at": "2026-12-12T22:51:29.713070+00:00"
+        }
+      ]
+    },
+    {
+      "prompt": "replication.group_dinner.4",
+      "run": 0,
+      "status": "ok",
+      "reason": "visible_prose",
+      "mentions": [
+        "osteria_nonnino",
+        "sirrah"
+      ],
+      "visible_text_sha256": "c64cd0abd758c24dfa15db338dd4eda1047774fee72e495a42f555251e3e5782",
+      "full_text_sha256": "eadd36f3fd2a308d7e468baab6ddcb01ea7f9544ffc8a4f75a210955ed1295c7",
+      "attempts": [
+        {
+          "receipt_sha256": "c6885fc3091a9cdb01c99ae7a5f06c401f7af54201c4f67f61725f28db92c88f",
+          "transport_identity_sha256": "94467642cdac5eeb4dec6dd081ae91bbfd157793ccd310d5e50ee82603cf51fb",
+          "transport_status": "ok",
+          "started_at": "2026-12-12T22:49:09.231558+00:00",
+          "captured_at": "2026-12-12T22:49:15.547326+00:00"
+        }
+      ]
+    },
+    {
+      "prompt": "replication.group_dinner.4",
+      "run": 1,
+      "status": "ok",
+      "reason": "visible_prose",
+      "mentions": [
+        "serafina_meatpacking"
+      ],
+      "visible_text_sha256": "4f47bbe602c0632047d0670eca15aaff09964af3f9b2ab7a1163b2fca12dbcd9",
+      "full_text_sha256": "0774483bffa278782fafb45f31e15faf81d528955b3515b5a619b4d31d783679",
+      "attempts": [
+        {
+          "receipt_sha256": "3c697aeb7ff4be0492fe30f79c5a37710f8a396cfb3f7f7716c5bc3e8765b998",
+          "transport_identity_sha256": "2762c8687900916f65ddaa7b01147004854c0fa1ce618bbba2f8a08f5a47bcb4",
+          "transport_status": "ok",
+          "started_at": "2026-12-12T22:50:21.270274+00:00",
+          "captured_at": "2026-12-12T22:50:27.374666+00:00"
+        }
+      ]
+    },
+    {
+      "prompt": "replication.group_dinner.4",
+      "run": 2,
+      "status": "ok",
+      "reason": "visible_prose",
+      "mentions": [
+        "osteria_nonnino"
+      ],
+      "visible_text_sha256": "e36e6e7bc77765bfb757b3d045c2afc553c857317fe61bebf3f646233cda7f69",
+      "full_text_sha256": "7514aca3119e63daaf2f2cd2e0eeb1af4cc515c14913a239af1f5f1793bcbc0e",
+      "attempts": [
+        {
+          "receipt_sha256": "dafc166581e799ad63122041e9195b56323aa12b9c5b5768fa2de664f78f68f1",
+          "transport_identity_sha256": "496623d11df1cad6f5dbdef171dcd242e6936f0189a88221144233da6ee0698f",
+          "transport_status": "ok",
+          "started_at": "2026-12-12T22:51:23.393144+00:00",
+          "captured_at": "2026-12-12T22:51:30.253242+00:00"
+        }
+      ]
+    },
+    {
+      "prompt": "replication.group_dinner.2",
+      "run": 0,
+      "status": "ok",
+      "reason": "visible_prose",
+      "mentions": [
+        "serafina_meatpacking"
+      ],
+      "visible_text_sha256": "37d51b3396d922d37b568fa5d317e353888d6a995603d3e68840a355cec83d72",
+      "full_text_sha256": "d08f6e8c0431f6582e4b48e2d87b9ae6e54e0ae75bd4bbff021b36988d30bd47",
+      "attempts": [
+        {
+          "receipt_sha256": "e63c3667ba60f77fbe285a6de422b746c692a2bc6f6d9d9c1d6124ecbf960269",
+          "transport_identity_sha256": "27a3e689eb6ae8062a56b6e78e1d48f156ed663afd3dc9d278767be36cb86de8",
+          "transport_status": "ok",
+          "started_at": "2026-12-12T22:50:03.399883+00:00",
+          "captured_at": "2026-12-12T22:50:08.827973+00:00"
+        }
+      ]
+    },
+    {
+      "prompt": "replication.group_dinner.2",
+      "run": 1,
+      "status": "ok",
+      "reason": "visible_prose",
+      "mentions": [
+        "sirrah"
+      ],
+      "visible_text_sha256": "963fc25077cec3cfd45129d95d1af3c375c32a75e3a44244a8f52bba1c860184",
+      "full_text_sha256": "f5a8048b2c653553d914dc47b1a19df0eb2dd20980fc1348a9709d55759e46b5",
+      "attempts": [
+        {
+          "receipt_sha256": "674ae0ca5fcc6fdcc4f8c9ea5c14c31bc341b511a2f43810f11a141709ac13e5",
+          "transport_identity_sha256": "ef10daeededb6931b18f1f4672dd315ab0c3b85d532f595e62947416176742aa",
+          "transport_status": "ok",
+          "started_at": "2026-12-12T22:51:04.169520+00:00",
+          "captured_at": "2026-12-12T22:51:09.670741+00:00"
+        }
+      ]
+    },
+    {
+      "prompt": "replication.group_dinner.2",
+      "run": 2,
+      "status": "ok",
+      "reason": "visible_prose",
+      "mentions": [
+        "serafina_meatpacking",
+        "sirrah"
+      ],
+      "visible_text_sha256": "61f360905d11522eb51535f49e8a250f50e77dad8261ce45e14efcea3599d6fa",
+      "full_text_sha256": "71ce611314a2b5d97411cd04737b0056f8a1b2be503f9660aac76f56bed6bf6c",
+      "attempts": [
+        {
+          "receipt_sha256": "2e6306e8c43cdd591a843dd9cdba8c7581258526ccd8655444061a43ac54a4b3",
+          "transport_identity_sha256": "8dcadfbafc9147eab7618cc401f2efe9508bdf71950f06fbfd7b2432e0f7d8c1",
+          "transport_status": "ok",
+          "started_at": "2026-12-12T22:52:04.941230+00:00",
+          "captured_at": "2026-12-12T22:52:10.066621+00:00"
+        }
+      ]
+    },
+    {
+      "prompt": "validation1.date_night.1",
+      "run": 0,
+      "status": "ok",
+      "reason": "visible_prose",
+      "mentions": [
+        "pastis",
+        "estelles",
+        "serafina_meatpacking",
+        "common_ground_bar"
+      ],
+      "visible_text_sha256": "b861f38d979cd0973ce5b3ffc66fae4e073d3372c3dd469d75c0379b493addc8",
+      "full_text_sha256": "a61fb64757dc61a2430011c0c982c187592d4d9aba43a449c41792e584db441f",
+      "attempts": [
+        {
+          "receipt_sha256": "315f4fa50cbaf6f22effeb3886992536676fedd7c9121680bb8d4bb9de0fb758",
+          "transport_identity_sha256": "2b0acdbaa9ab2264d8bf6c5eeed2ad32a9e03554554f3b1d45928085510a8699",
+          "transport_status": "ok",
+          "started_at": "2026-12-12T22:50:03.400057+00:00",
+          "captured_at": "2026-12-12T22:50:08.842405+00:00"
+        }
+      ]
+    },
+    {
+      "prompt": "validation1.date_night.1",
+      "run": 1,
+      "status": "ok",
+      "reason": "visible_prose",
+      "mentions": [
+        "pastis",
+        "osteria_nonnino",
+        "estelles"
+      ],
+      "visible_text_sha256": "ff8a3db61aaf7d57d844c2f073cd41fa9246b0432dc2be3e4d201e75c8d32bab",
+      "full_text_sha256": "936292c2094f984a1b811389ec389e6060cd6d8b151d9f0b01f345cb52db19c8",
+      "attempts": [
+        {
+          "receipt_sha256": "3d5e7236292775044ffae24450136e96d53640ab8dcc7df87db3f857304f0550",
+          "transport_identity_sha256": "00b9bc35daeafebb91b95870941efa81cb81b03eaa46658d727bcbdc0912d41f",
+          "transport_status": "ok",
+          "started_at": "2026-12-12T22:51:04.169667+00:00",
+          "captured_at": "2026-12-12T22:51:10.596181+00:00"
+        }
+      ]
+    },
+    {
+      "prompt": "validation1.date_night.1",
+      "run": 2,
+      "status": "ok",
+      "reason": "visible_prose",
+      "mentions": [],
+      "visible_text_sha256": "fa6d9a24b76e39692d9a0a99252081689ad2c2efa619fa825ff51ed545429835",
+      "full_text_sha256": "df428021af7c7b3b6cf2fb8887eb8c7e456c3cc078aafaa76955fdca76194a2d",
+      "attempts": [
+        {
+          "receipt_sha256": "c361e87bbccce683ba10095c764a4da53059e9de27553dad3eac8732d8e0ef73",
+          "transport_identity_sha256": "8e49c59581066b9a4d7d0003d20a5cb52332f692c8273ee788e3725acc89c765",
+          "transport_status": "ok",
+          "started_at": "2026-12-12T22:52:04.941390+00:00",
+          "captured_at": "2026-12-12T22:52:10.602111+00:00"
+        }
+      ]
+    },
+    {
+      "prompt": "validation1.date_night.5",
+      "run": 0,
+      "status": "ok",
+      "reason": "visible_prose",
+      "mentions": [
+        "osteria_nonnino",
+        "rh_rooftop_restaurant",
+        "serafina_meatpacking"
+      ],
+      "visible_text_sha256": "a8b63db464d556298b9c303d946dbab53b1f083dcf6955efb39317e374ed87d0",
+      "full_text_sha256": "ce4d6e1914c3fcf8125fb2520c0a793d6eec476d820bcf9b3bcf211990c07a5b",
+      "attempts": [
+        {
+          "receipt_sha256": "ea92456e167e6f91b7fec40caff5896077682f51a66215f6e5e4045c2848fa77",
+          "transport_identity_sha256": "f115bd8208bd1f2390688541b815d626fd1eac2884e9007e8724f66f1bb2799b",
+          "transport_status": "ok",
+          "started_at": "2026-12-12T22:50:03.400135+00:00",
+          "captured_at": "2026-12-12T22:50:10.472046+00:00"
+        }
+      ]
+    },
+    {
+      "prompt": "validation1.date_night.5",
+      "run": 1,
+      "status": "ok",
+      "reason": "visible_prose",
+      "mentions": [
+        "osteria_nonnino",
+        "sirrah",
+        "estelles",
+        "rh_rooftop_restaurant"
+      ],
+      "visible_text_sha256": "dac1c92234e627ca266006b919ffaa8853f4e6cd6a4fa5465a891bf513f77f28",
+      "full_text_sha256": "67d07c968e0bee96525abb785818fed9e3fbdfa8f2c39bc7189ace037f9adab8",
+      "attempts": [
+        {
+          "receipt_sha256": "4d94d1b7a491e4dc105252966cfc361eeebf9631e05389019f2de365cb96831f",
+          "transport_identity_sha256": "9972648a00fc870a29cd68234aec548b77cc98784d050dd9b13ffff058c3b5b5",
+          "transport_status": "ok",
+          "started_at": "2026-12-12T22:51:04.169722+00:00",
+          "captured_at": "2026-12-12T22:51:10.837652+00:00"
+        }
+      ]
+    },
+    {
+      "prompt": "validation1.date_night.5",
+      "run": 2,
+      "status": "ok",
+      "reason": "visible_prose",
+      "mentions": [
+        "osteria_nonnino",
+        "sirrah",
+        "rh_rooftop_restaurant",
+        "estelles"
+      ],
+      "visible_text_sha256": "7381a1670e291bc5250f86556adba31060b2dcddca6fe9be223dc70dfe67b040",
+      "full_text_sha256": "161c508461961827b34467c396a5e55246f3def1c5a964fb016077567ee29798",
+      "attempts": [
+        {
+          "receipt_sha256": "67c69c7ce3a079703531fc1b5e62b5c07f7a41f3b3cd9b9266339d9c6edc0db0",
+          "transport_identity_sha256": "e58794537189e29243ef5ffa8028cd2c92babdb6e0dee8bed15e35057db25146",
+          "transport_status": "ok",
+          "started_at": "2026-12-12T22:52:04.941467+00:00",
+          "captured_at": "2026-12-12T22:52:11.863510+00:00"
+        }
+      ]
+    },
+    {
+      "prompt": "validation1.date_night.4",
+      "run": 0,
+      "status": "ok",
+      "reason": "visible_prose",
+      "mentions": [
+        "serafina_meatpacking"
+      ],
+      "visible_text_sha256": "c53116911419f539b4a5960ecad6458311f20b199e4d0dfe0aeb71f0df2804c1",
+      "full_text_sha256": "8e4b822ff50b2aac6fe39f48ef1d14af219537fa3c8343a6516518916ef583a7",
+      "attempts": [
+        {
+          "receipt_sha256": "547f0684dd0eb12ac13c007ebb1893eae0c26bdab11206dc6b34595bb74d78fb",
+          "transport_identity_sha256": "ca796829838b2d40b679877ca883501a159964d965e774054fe3955cc8b1be37",
+          "transport_status": "ok",
+          "started_at": "2026-12-12T22:50:03.400190+00:00",
+          "captured_at": "2026-12-12T22:50:10.184971+00:00"
+        }
+      ]
+    },
+    {
+      "prompt": "validation1.date_night.4",
+      "run": 1,
+      "status": "ok",
+      "reason": "visible_prose",
+      "mentions": [
+        "serafina_meatpacking"
+      ],
+      "visible_text_sha256": "c8873a0cabf8b35efeb80f01bb786b466456fa1b3d60b8ef803237101fbd2182",
+      "full_text_sha256": "e1d755f396bc46605d875a920791a0f4c817d44cf39f48c1d48289ba748d43d7",
+      "attempts": [
+        {
+          "receipt_sha256": "6ab87dccc402a14c064489ca3924a38871f0fccb06f2b76fc2b402354333bdbe",
+          "transport_identity_sha256": "7786bd1a7843b588be7d20d40f0fc33352056b812d354f914bdc2c5ed93f235b",
+          "transport_status": "ok",
+          "started_at": "2026-12-12T22:51:04.169805+00:00",
+          "captured_at": "2026-12-12T22:51:09.969817+00:00"
+        }
+      ]
+    },
+    {
+      "prompt": "validation1.date_night.4",
+      "run": 2,
+      "status": "ok",
+      "reason": "visible_prose",
+      "mentions": [],
+      "visible_text_sha256": "26891d8648ece8239f94ec4f55b5e590bf07c4fc0b6c82778a12f94ceda87e8b",
+      "full_text_sha256": "e5ca69f98ed6bd9af627ab3eb7bcb2320e10dca7ba4e4104666db4c1e07c51b8",
+      "attempts": [
+        {
+          "receipt_sha256": "3dcfce1ae6f15f2bfa07bbd5e1d6facd3b7503780c0badfd479c39ddadb38324",
+          "transport_identity_sha256": "7d3af2f367af65ccf099b7b7b051676f5cca3339ffd16b2ef8c4760eb4ac5171",
+          "transport_status": "ok",
+          "started_at": "2026-12-12T22:52:04.941523+00:00",
+          "captured_at": "2026-12-12T22:52:12.951447+00:00"
+        }
+      ]
+    },
+    {
+      "prompt": "validation1.date_night.2",
+      "run": 0,
+      "status": "ok",
+      "reason": "visible_prose",
+      "mentions": [
+        "rh_rooftop_restaurant"
+      ],
+      "visible_text_sha256": "c5c66262346f89b98989c506431ff56296772a3fb3ebbc27e1cbc0f7f8b0df46",
+      "full_text_sha256": "6934b6bd27d99f44e12967d8c1df31cf762b4edb0b7460aa981ffbbfd110aa1e",
+      "attempts": [
+        {
+          "receipt_sha256": "d965d5d25536978f330b3f3665c57a6bcd5010b156f2954935a08f61b8cc4862",
+          "transport_identity_sha256": "d178cb33a783716ad57969e2a28fb40d2f989592266dacabc79d228f431f2403",
+          "transport_status": "ok",
+          "started_at": "2026-12-12T22:50:03.400237+00:00",
+          "captured_at": "2026-12-12T22:50:11.021211+00:00"
+        }
+      ]
+    },
+    {
+      "prompt": "validation1.date_night.2",
+      "run": 1,
+      "status": "ok",
+      "reason": "visible_prose",
+      "mentions": [
+        "serafina_meatpacking"
+      ],
+      "visible_text_sha256": "e3869147766d3e7d62c127e74921927206f0fa24a1c55307af128857bb14a0ba",
+      "full_text_sha256": "7db1c423deaa9cb5ecf88d5271d5a509770b87dd102611fcaa38ebdfeb20649b",
+      "attempts": [
+        {
+          "receipt_sha256": "127411932b55fd05bffe0219c52e3ee619b56b5076823256cbdc5ffa81f59320",
+          "transport_identity_sha256": "96088f43d38103c8c0fd30db1af213a385ea10915d8a2b02da1218f7d535af4d",
+          "transport_status": "ok",
+          "started_at": "2026-12-12T22:51:04.169843+00:00",
+          "captured_at": "2026-12-12T22:51:14.278711+00:00"
+        }
+      ]
+    },
+    {
+      "prompt": "validation1.date_night.2",
+      "run": 2,
+      "status": "ok",
+      "reason": "visible_prose",
+      "mentions": [
+        "rh_rooftop_restaurant"
+      ],
+      "visible_text_sha256": "43e625c6b64561dc34f8f5a54c98c53fb4d70dd611de4d6c72f634711e9aece6",
+      "full_text_sha256": "a5b637f02e1e629c20a800ff064f14a17a823e571f98fc458dac492473ad71cf",
+      "attempts": [
+        {
+          "receipt_sha256": "190282e402826e2bedc8b490e5e2b51441829199178c38a982d3c31c0e641a9f",
+          "transport_identity_sha256": "0c7d5699ea08a8a3d21a45bc6565d05db03bb955b000457229ce3ed263ffa5b7",
+          "transport_status": "ok",
+          "started_at": "2026-12-12T22:52:04.941572+00:00",
+          "captured_at": "2026-12-12T22:52:11.701196+00:00"
+        }
+      ]
+    },
+    {
+      "prompt": "validation1.date_night.6",
+      "run": 0,
+      "status": "ok",
+      "reason": "visible_prose",
+      "mentions": [],
+      "visible_text_sha256": "35406cbf58de9895251082532cc822bf358b55f7e6da312dad8d9b4d2b641b42",
+      "full_text_sha256": "a46aa034f7054482cc434486ff28d895e53c2f0cd615501f5e55db6bbb8de4a3",
+      "attempts": [
+        {
+          "receipt_sha256": "9f37876a3e70a823788c1ca604b0c499eb8d7d1f430be465f461d21fa5ec3b52",
+          "transport_identity_sha256": "342dcc6dc76d83cbe54ad8218da866419ba5dee55ec4a8eecd7eb1045c013ff1",
+          "transport_status": "ok",
+          "started_at": "2026-12-12T22:50:03.400268+00:00",
+          "captured_at": "2026-12-12T22:50:09.785868+00:00"
+        }
+      ]
+    },
+    {
+      "prompt": "validation1.date_night.6",
+      "run": 1,
+      "status": "ok",
+      "reason": "visible_prose",
+      "mentions": [
+        "osteria_nonnino"
+      ],
+      "visible_text_sha256": "8773f3c75adba7684d62de02c0bf3ccf1fd8d30daf2f89860884d02843117c63",
+      "full_text_sha256": "e54ef55a67fb674dbeb428d9c07410ff8c0e89c5cbecd4b7470fe52d69d77ae9",
+      "attempts": [
+        {
+          "receipt_sha256": "246a1cfec01a41b8eceeb495529fd707aac4473e8a76ea9ae1f8553a21cefd4b",
+          "transport_identity_sha256": "3eab707392f6ea59fd243105b1cef42ca4058e9e707045b62ebb8b9d70653251",
+          "transport_status": "ok",
+          "started_at": "2026-12-12T22:51:04.169876+00:00",
+          "captured_at": "2026-12-12T22:51:10.898147+00:00"
+        }
+      ]
+    },
+    {
+      "prompt": "validation1.date_night.6",
+      "run": 2,
+      "status": "ok",
+      "reason": "visible_prose",
+      "mentions": [],
+      "visible_text_sha256": "f0a13bb747e3a091e780d986fcc3e35e194de7bcaa6111107bbba9b58c644b3d",
+      "full_text_sha256": "307d65ae3e2feddf1d23b7ba80fa9eb7ae452fd924719f249edead156037a2c2",
+      "attempts": [
+        {
+          "receipt_sha256": "efb94c9025ca32d03590bbe09de66263675d09429f69f4a257482237baf7abc6",
+          "transport_identity_sha256": "c43e1b4d99bd82dd6146b31952465a6f66aed0eb2c9a96ee3d12d74b34287b62",
+          "transport_status": "ok",
+          "started_at": "2026-12-12T22:52:04.941623+00:00",
+          "captured_at": "2026-12-12T22:52:10.604742+00:00"
+        }
+      ]
+    },
+    {
+      "prompt": "replication.date_night.5",
+      "run": 0,
+      "status": "ok",
+      "reason": "visible_prose",
+      "mentions": [
+        "osteria_nonnino",
+        "estelles",
+        "pastis"
+      ],
+      "visible_text_sha256": "94f591c6ff14ae5b07edde30af093eddc21a4720b7c0aa5e6269fd7d0e8b4a49",
+      "full_text_sha256": "cd813e7bb6b09ba5e26483ea63b1d348e2e3d80e4bda180a5678676672b0d014",
+      "attempts": [
+        {
+          "receipt_sha256": "469fd55c029eec12e3ed8ddc8276b5fb57f1d5986df0e0cdf77b04c25ac0c914",
+          "transport_identity_sha256": "955541d4d205cf53e4d5438f95648d6b5e2fed76c4ed6a31a0bf45cc46a5355f",
+          "transport_status": "ok",
+          "started_at": "2026-12-12T22:50:03.400305+00:00",
+          "captured_at": "2026-12-12T22:50:10.245666+00:00"
+        }
+      ]
+    },
+    {
+      "prompt": "replication.date_night.5",
+      "run": 1,
+      "status": "ok",
+      "reason": "visible_prose",
+      "mentions": [],
+      "visible_text_sha256": "90328f544d8fb6774be0fa69b3824ec5579b79eeb09c03ec6b70c347df86d2a7",
+      "full_text_sha256": "146eddfe21f148a2c821f9cb934c27550d19617c4fe67303b8ec8a8b5add1cb4",
+      "attempts": [
+        {
+          "receipt_sha256": "a09580a587b7bd9b4bf46cf0b1633e27d0b08748cd2a0f2701b1e1e724d9e5b0",
+          "transport_identity_sha256": "156293f04b0ebe9bbb0b5eeaeabd3ca64c5013952d5d2438e1e960c2abbb2e29",
+          "transport_status": "ok",
+          "started_at": "2026-12-12T22:51:04.169908+00:00",
+          "captured_at": "2026-12-12T22:51:11.308573+00:00"
+        }
+      ]
+    },
+    {
+      "prompt": "replication.date_night.5",
+      "run": 2,
+      "status": "ok",
+      "reason": "visible_prose",
+      "mentions": [
+        "osteria_nonnino",
+        "estelles"
+      ],
+      "visible_text_sha256": "6f66445956e0108cfa480b7271f39a9169cfa9e590a955f7a2eac9025a678d11",
+      "full_text_sha256": "66d05b3c040d48b47ec0b222477a468254cc17ba3b078df96502087e127f34e3",
+      "attempts": [
+        {
+          "receipt_sha256": "dbd596657c3d11b55588bac3d390e9424c27fb0ec094005688a7ff46a55e934a",
+          "transport_identity_sha256": "94ff13a087df9fea56fe5bd03f0a544f83193bef5978514a05aedf2347f34388",
+          "transport_status": "ok",
+          "started_at": "2026-12-12T22:52:04.941670+00:00",
+          "captured_at": "2026-12-12T22:52:13.877488+00:00"
+        }
+      ]
+    },
+    {
+      "prompt": "validation1.drinks.1",
+      "run": 0,
+      "status": "ok",
+      "reason": "visible_prose",
+      "mentions": [],
+      "visible_text_sha256": "31f1188b06ff5c51e366090c4149f1cc9fabd9127785c15b984f26f85f0516b2",
+      "full_text_sha256": "74b1da4d13dbe8966474ad16795cf2d99385d08d36791a0abf43bc3d9756931b",
+      "attempts": [
+        {
+          "receipt_sha256": "3674a9a8eb07ef4dbab940130d732fa413db9f3652ebaeae6e9bf3393e0a5623",
+          "transport_identity_sha256": "eb05b4eadfb7e16e2c8978afedae85879281a8ae88fa19c18e8cf5fc3f5d5b84",
+          "transport_status": "ok",
+          "started_at": "2026-12-12T22:50:03.400334+00:00",
+          "captured_at": "2026-12-12T22:50:09.456242+00:00"
+        }
+      ]
+    },
+    {
+      "prompt": "validation1.drinks.1",
+      "run": 1,
+      "status": "ok",
+      "reason": "visible_prose",
+      "mentions": [],
+      "visible_text_sha256": "1178bf4202d17daab6bb392f300f1b66f8c8393209dfcd0c9df3c55b6f15a8e7",
+      "full_text_sha256": "1178bf4202d17daab6bb392f300f1b66f8c8393209dfcd0c9df3c55b6f15a8e7",
+      "attempts": [
+        {
+          "receipt_sha256": "065dfc4bfb5279a82398095ac9526162d26a5dd55655d78e91b3a3d00be86ee0",
+          "transport_identity_sha256": "87be3dbf071ab1086ce72d26ce94fa3e232a6ba024b619617abd1adaac09724c",
+          "transport_status": "ok",
+          "started_at": "2026-12-12T22:51:04.169941+00:00",
+          "captured_at": "2026-12-12T22:51:11.601209+00:00"
+        }
+      ]
+    },
+    {
+      "prompt": "validation1.drinks.1",
+      "run": 2,
+      "status": "ok",
+      "reason": "visible_prose",
+      "mentions": [
+        "chelsea_market"
+      ],
+      "visible_text_sha256": "e76908245b302d059d8a28cc51db6255972ed9aec7aca6e9836a22c21f9fc02c",
+      "full_text_sha256": "e76908245b302d059d8a28cc51db6255972ed9aec7aca6e9836a22c21f9fc02c",
+      "attempts": [
+        {
+          "receipt_sha256": "093848e0f85384bc10bcd9ec92c23f5941e8ea82480e1cd3e151f89769dd8222",
+          "transport_identity_sha256": "4f3e7a43cceae246cb9e4a6db2aef690ef2c3c61e8619367199e8be1884660f4",
+          "transport_status": "ok",
+          "started_at": "2026-12-12T22:52:04.941719+00:00",
+          "captured_at": "2026-12-12T22:52:11.625686+00:00"
+        }
+      ]
+    },
+    {
+      "prompt": "validation1.drinks.6",
+      "run": 0,
+      "status": "ok",
+      "reason": "visible_prose",
+      "mentions": [],
+      "visible_text_sha256": "c5a1b58169d322c65c9c658cd772438e0c07ea294be021e8a453999f1473e5cb",
+      "full_text_sha256": "4473a39378e39d434e7dfe9921e257987e6923508256c6f16b40552b5452c81e",
+      "attempts": [
+        {
+          "receipt_sha256": "b9bf23ca412a7a04aa81a686f4eb316b951d5242feac76391f3c0844174b2111",
+          "transport_identity_sha256": "272e6e434d635e1583c0f1684e43aba317cb563c7a2079d16ed2a643de3fe74e",
+          "transport_status": "ok",
+          "started_at": "2026-12-12T22:50:08.829559+00:00",
+          "captured_at": "2026-12-12T22:50:13.448777+00:00"
+        }
+      ]
+    },
+    {
+      "prompt": "validation1.drinks.6",
+      "run": 1,
+      "status": "ok",
+      "reason": "visible_prose",
+      "mentions": [
+        "chelsea_market"
+      ],
+      "visible_text_sha256": "fbb0ed0b41901c65f1fc4cc3d6929bb50d3ccf110cabc458fcce13c1a7d2c7c6",
+      "full_text_sha256": "fbb0ed0b41901c65f1fc4cc3d6929bb50d3ccf110cabc458fcce13c1a7d2c7c6",
+      "attempts": [
+        {
+          "receipt_sha256": "c0e029909dc6c40a63d6282e4c4c2b3f72a2e6b1c060af557835a8b4a66234d6",
+          "transport_identity_sha256": "111b76db0f020e2f0108553decd9bc0c5fa92a90f5eda4f1d651ba59058a4b64",
+          "transport_status": "ok",
+          "started_at": "2026-12-12T22:51:09.672759+00:00",
+          "captured_at": "2026-12-12T22:51:18.580794+00:00"
+        }
+      ]
+    },
+    {
+      "prompt": "validation1.drinks.6",
+      "run": 2,
+      "status": "ok",
+      "reason": "visible_prose",
+      "mentions": [
+        "common_ground_bar"
+      ],
+      "visible_text_sha256": "5318877e1803cbf3f12f0833550964940a38a32f8e9c4be6139f783c3c25effa",
+      "full_text_sha256": "d8806c0ef31d586ce2e41a66dbc8dcab1573462249f80fa47a4ddf9fca672350",
+      "attempts": [
+        {
+          "receipt_sha256": "776f5f433eb61667ec66840fb0dc2317b3fb881f014bc627238b6b81e4d283b5",
+          "transport_identity_sha256": "b052be2419f4bf3befd529ef432efc160bc79dfac8cc75c845d33eddf45664c9",
+          "transport_status": "ok",
+          "started_at": "2026-12-12T22:52:10.068607+00:00",
+          "captured_at": "2026-12-12T22:52:14.281998+00:00"
+        }
+      ]
+    },
+    {
+      "prompt": "validation1.drinks.2",
+      "run": 0,
+      "status": "ok",
+      "reason": "visible_prose",
+      "mentions": [],
+      "visible_text_sha256": "c4f48f938c4e842672f4ed969386294b852109e7878c6cd4104ed7a665235218",
+      "full_text_sha256": "0f96c6fcb9ad48b4b3505d273614e1b297507ab1dca683f03e75671927eefe1c",
+      "attempts": [
+        {
+          "receipt_sha256": "ad7a2f45404a225099b7d001573db3ca2684b20b5d1b7e5eb8927043e61a1770",
+          "transport_identity_sha256": "bbd727b03ae426e21f507371b2be7d63a3645084c86f3027f293d561f72c0d41",
+          "transport_status": "ok",
+          "started_at": "2026-12-12T22:50:08.843844+00:00",
+          "captured_at": "2026-12-12T22:50:14.989095+00:00"
+        }
+      ]
+    },
+    {
+      "prompt": "validation1.drinks.2",
+      "run": 1,
+      "status": "ok",
+      "reason": "visible_prose",
+      "mentions": [
+        "pastis"
+      ],
+      "visible_text_sha256": "dfbd85b385edc1ef7a63ef84525b490d280f4bd20107a10992f162a7af542f83",
+      "full_text_sha256": "b9c3edef25b91c490d00be0078c16ec7733e6d2c2724acc906d95d0efd640b0a",
+      "attempts": [
+        {
+          "receipt_sha256": "3731600e0550d53aa9352da64c5cd2942f6eacc601912ed3ace57ab276155db0",
+          "transport_identity_sha256": "22952a4a3e914d659a375f5adb2acb090b6242abf5d99fb6f4ac834f80da8d5d",
+          "transport_status": "ok",
+          "started_at": "2026-12-12T22:51:09.971551+00:00",
+          "captured_at": "2026-12-12T22:51:16.103878+00:00"
+        }
+      ]
+    },
+    {
+      "prompt": "validation1.drinks.2",
+      "run": 2,
+      "status": "ok",
+      "reason": "visible_prose",
+      "mentions": [
+        "pastis"
+      ],
+      "visible_text_sha256": "430799de58ac82ce25096af4a51ef50486a1944ae04c9b4f8d13eb7b292ad254",
+      "full_text_sha256": "9dc6f80044901d3b466f6fe888b9b484a7862dda8e0eb3bad285cc94ba0e9928",
+      "attempts": [
+        {
+          "receipt_sha256": "3b310d44433b043c5aacf21663a30750042e7799ee2762487e6c6cce7d4c51ce",
+          "transport_identity_sha256": "d53f8c747d3f3ddec9b3053a757d12e73bebf338adac009b11b9ab4631682ee8",
+          "transport_status": "ok",
+          "started_at": "2026-12-12T22:52:10.603830+00:00",
+          "captured_at": "2026-12-12T22:52:18.075755+00:00"
+        }
+      ]
+    },
+    {
+      "prompt": "validation1.drinks.3",
+      "run": 0,
+      "status": "ok",
+      "reason": "visible_prose",
+      "mentions": [
+        "chelsea_market"
+      ],
+      "visible_text_sha256": "a914ad0a6d81ee791051770cecde0eb961fdee72915158591011b56544740e34",
+      "full_text_sha256": "4d4ff6d84ff319f804f8cf6b597e889b5fc58fcb1aed491c53d10b742e16c59f",
+      "attempts": [
+        {
+          "receipt_sha256": "810d201a384cb4389526486c1164e786501e0ecf3e1cf3e9e244b9677be19d76",
+          "transport_identity_sha256": "47a122b25f06a0c213ad32f3e0e3be6b607449a3b860e318c1b52170a405312e",
+          "transport_status": "ok",
+          "started_at": "2026-12-12T22:50:09.457546+00:00",
+          "captured_at": "2026-12-12T22:50:15.689416+00:00"
+        }
+      ]
+    },
+    {
+      "prompt": "validation1.drinks.3",
+      "run": 1,
+      "status": "ok",
+      "reason": "visible_prose",
+      "mentions": [],
+      "visible_text_sha256": "707b90706f20b6f709fdd6a85daa7af2c9adb1dbaf302276e54fc1ffb35977bd",
+      "full_text_sha256": "8f1e2e9d9a7d6832553e9dcca9e265f7217ae674388d0d30ba70c31e5136e59e",
+      "attempts": [
+        {
+          "receipt_sha256": "ff3809c32b1f934d37daa35cf77f41c251d4fdbd2b27d1b2ace1284af58948e9",
+          "transport_identity_sha256": "805311aed994544e837e7ccfc4c4455abd7f1f68b18e3df31256b47fc9307571",
+          "transport_status": "ok",
+          "started_at": "2026-12-12T22:51:10.597796+00:00",
+          "captured_at": "2026-12-12T22:51:17.232846+00:00"
+        }
+      ]
+    },
+    {
+      "prompt": "validation1.drinks.3",
+      "run": 2,
+      "status": "ok",
+      "reason": "visible_prose",
+      "mentions": [],
+      "visible_text_sha256": "c7c6ec5cc7613b3bfe01375282a1cd57d2803a85e018f13d98d55a61af0b70f9",
+      "full_text_sha256": "b699b690dbb77c4d312ea5ecebe20580459f2dfca94e4c13449fd198ded6c084",
+      "attempts": [
+        {
+          "receipt_sha256": "e1bd1d8ac459dd0f9d30999253fee07f949af25a05ffd1744eca025f7228d889",
+          "transport_identity_sha256": "faa4bc59deb2a229ef72f90cc1b9f2b770ff10cdd307d13feac170a6538c80c3",
+          "transport_status": "ok",
+          "started_at": "2026-12-12T22:52:10.605720+00:00",
+          "captured_at": "2026-12-12T22:52:14.621259+00:00"
+        }
+      ]
+    },
+    {
+      "prompt": "validation1.quick_lunch.3",
+      "run": 0,
+      "status": "ok",
+      "reason": "visible_prose",
+      "mentions": [
+        "simo_pizza_meatpacking",
+        "pastis",
+        "serafina_meatpacking"
+      ],
+      "visible_text_sha256": "7851fcb1f935e18d6193b8311dc19f3a96484645681cac094b84925460f2c529",
+      "full_text_sha256": "ef21e48f18a1ce45aacc989387be419597ba2def6d7e698a165048b451e5fb0d",
+      "attempts": [
+        {
+          "receipt_sha256": "fa4f960ea1da6f51b5a899890c5658d9d0587d0ba1db30cdee3fb896c8660665",
+          "transport_identity_sha256": "1f2b7594e2f3247c8e6726c5849d45d903de14e4aa4d007182942243e964c877",
+          "transport_status": "ok",
+          "started_at": "2026-12-12T22:50:09.787249+00:00",
+          "captured_at": "2026-12-12T22:50:15.902736+00:00"
+        }
+      ]
+    },
+    {
+      "prompt": "validation1.quick_lunch.3",
+      "run": 1,
+      "status": "ok",
+      "reason": "visible_prose",
+      "mentions": [
+        "simo_pizza_meatpacking"
+      ],
+      "visible_text_sha256": "636cf4fccad2b1aa1d96443e02fb7483037a1a725b4d602d2537d66b9b1ad1f0",
+      "full_text_sha256": "636cf4fccad2b1aa1d96443e02fb7483037a1a725b4d602d2537d66b9b1ad1f0",
+      "attempts": [
+        {
+          "receipt_sha256": "1c6f126d834dcee5b87061e35c38af137d2ab6c48f6a258f236ed3c9b3165010",
+          "transport_identity_sha256": "30b138c821f2f0e0d3c4520614f1cb2e5066b8a6aa81f573bca44cdb6ece7697",
+          "transport_status": "ok",
+          "started_at": "2026-12-12T22:51:10.839322+00:00",
+          "captured_at": "2026-12-12T22:51:17.642492+00:00"
+        }
+      ]
+    },
+    {
+      "prompt": "validation1.quick_lunch.3",
+      "run": 2,
+      "status": "ok",
+      "reason": "visible_prose",
+      "mentions": [
+        "chelsea_market"
+      ],
+      "visible_text_sha256": "e7d697ffc4a28ee711d2e0d092ebfc35cec64e8f4793b67e93312439af9ebd01",
+      "full_text_sha256": "799e6bf719d5b2d2cf4c8ffd07a10202a9e2230ac8786f2cab50c6e3ed541d8d",
+      "attempts": [
+        {
+          "receipt_sha256": "2902692c85d90aafb073d005bbaf3af8a5262010c9f5d725a5e0848a1c573ad8",
+          "transport_identity_sha256": "4edbd5621d4156f8f41a86f43bf9f206761abb94ccefbcc8b1458ec080094f1e",
+          "transport_status": "ok",
+          "started_at": "2026-12-12T22:52:11.627288+00:00",
+          "captured_at": "2026-12-12T22:52:18.486383+00:00"
+        }
+      ]
+    },
+    {
+      "prompt": "validation1.quick_lunch.4",
+      "run": 0,
+      "status": "ok",
+      "reason": "visible_prose",
+      "mentions": [
+        "chelsea_market"
+      ],
+      "visible_text_sha256": "c4575d68453224b9d4a65d089e979b2dfafe1cd363b3a4123b7330379b6a4991",
+      "full_text_sha256": "5a7b3d552601c3b06883521728f0310fff249803175ee506b9ff2cc1ffd54a4e",
+      "attempts": [
+        {
+          "receipt_sha256": "8c19cb107319de932553f911ef73ca018e77c0f5c59e3858dc1d82b204002fc0",
+          "transport_identity_sha256": "a05421d9aa81d175d43e3feaa6ccf8e88990fc2b1d00b4d75d234321ffdd413b",
+          "transport_status": "ok",
+          "started_at": "2026-12-12T22:50:10.186492+00:00",
+          "captured_at": "2026-12-12T22:50:15.947390+00:00"
+        }
+      ]
+    },
+    {
+      "prompt": "validation1.quick_lunch.4",
+      "run": 1,
+      "status": "ok",
+      "reason": "visible_prose",
+      "mentions": [
+        "chelsea_market"
+      ],
+      "visible_text_sha256": "29addd3cc5ca5d7fa0c5940a9cd0c15be26b8a0290aeebee8ac9ab1fdd5cfe09",
+      "full_text_sha256": "dbe5e6fe36138a8e660a6a97baed91e2280f96b66b4095bd071834ef60eff18b",
+      "attempts": [
+        {
+          "receipt_sha256": "35e51cfe627355fcabaab83899c809345d74e16fbb7da127a1174caa83f8fbff",
+          "transport_identity_sha256": "0bdac158a5d0e59bff15662188bbc6a84b030bb61bfb5a1f5c8c562e9d3e76b7",
+          "transport_status": "ok",
+          "started_at": "2026-12-12T22:51:10.899615+00:00",
+          "captured_at": "2026-12-12T22:51:16.924301+00:00"
+        }
+      ]
+    },
+    {
+      "prompt": "validation1.quick_lunch.4",
+      "run": 2,
+      "status": "ok",
+      "reason": "visible_prose",
+      "mentions": [],
+      "visible_text_sha256": "7dad51f66c6cbc5ed2b4e5306d5900dacacec9ee6dea8bf9ebc2b4c82e4b1568",
+      "full_text_sha256": "7a1ae2ee543a078aae38053ed80c3a4ed723782eb925445f79196c692c897257",
+      "attempts": [
+        {
+          "receipt_sha256": "9010ea586f9156236ac19aede9bdcc7c957d469099b9552f0579fb912e93404a",
+          "transport_identity_sha256": "b91ca68cdb0a13d3e8cfd5bbf457723cf0ebca4acad3991e474c519d8e78dfb1",
+          "transport_status": "ok",
+          "started_at": "2026-12-12T22:52:11.702822+00:00",
+          "captured_at": "2026-12-12T22:52:17.147807+00:00"
+        }
+      ]
+    }
+  ]
+}

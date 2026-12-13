@@ -12,6 +12,7 @@
  */
 import { openAIModel } from "../shared/openai-model.js";
 import { fetchOk, withRetry } from "../util/async.js";
+import { hasStringKey, stringAuth } from "./string.js";
 import { providerUrl } from "../util/providers.js";
 
 export interface ChatGptCitation {
@@ -36,13 +37,13 @@ export interface ChatGptLocation {
 
 export const NYC: ChatGptLocation = { city: "New York", region: "New York", country: "US", timezone: "America/New_York" };
 
-export const hasChatGpt = () => !!process.env.OPENAI_API_KEY || (process.env.STRING_CHATGPT === "1" && !!process.env.STRING_API_KEY);
+export const hasChatGpt = () => !!process.env.OPENAI_API_KEY || (process.env.STRING_CHATGPT === "1" && hasStringKey());
 
 async function viaString(query: string, loc: ChatGptLocation): Promise<ChatGptAnswer> {
   const res = await withRetry(() =>
     fetchOk("https://request.usestring.ai/v1/integrations/chatgpt/answer", {
       method: "POST",
-      headers: { "Content-Type": "application/json", Authorization: `Bearer ${process.env.STRING_API_KEY}` },
+      headers: { "Content-Type": "application/json", ...stringAuth() },
       body: JSON.stringify({ query, location: `${loc.city}, ${loc.region}, ${loc.country}` }),
       timeoutMs: 120_000,
     }),
@@ -74,12 +75,13 @@ interface OpenAiResponse {
   }>;
 }
 
-async function viaOpenAi(query: string, loc: ChatGptLocation): Promise<ChatGptAnswer> {
+async function viaOpenAi(query: string, loc: ChatGptLocation, attempts?: number): Promise<ChatGptAnswer> {
   const key = process.env.OPENAI_API_KEY;
   if (!key) throw new Error("ChatGPT: set OPENAI_API_KEY (or STRING_CHATGPT=1 with a String key)");
   const res = await withRetry(() =>
     fetchOk(providerUrl("openai", "/responses"), {
       method: "POST",
+      ...(attempts === 1 && { redirect: "error" }),
       headers: { "Content-Type": "application/json", Authorization: `Bearer ${key}` },
       body: JSON.stringify({
         model: openAIModel(),
@@ -88,7 +90,7 @@ async function viaOpenAi(query: string, loc: ChatGptLocation): Promise<ChatGptAn
         input: query,
       }),
       timeoutMs: 120_000,
-    }),
+    }), attempts,
   );
   const raw = (await res.json()) as OpenAiResponse;
   if (raw.status !== "completed") throw new Error("OpenAI did not complete the ChatGPT audit answer");
@@ -139,13 +141,13 @@ export function stripUtm(url: string): string {
   }
 }
 
-export async function askChatGpt(query: string, loc: ChatGptLocation = NYC): Promise<ChatGptAnswer> {
-  if (process.env.STRING_CHATGPT === "1" && process.env.STRING_API_KEY) {
+export async function askChatGpt(query: string, loc: ChatGptLocation = NYC, attempts?: number): Promise<ChatGptAnswer> {
+  if (process.env.STRING_CHATGPT === "1" && hasStringKey()) {
     try {
       return await viaString(query, loc);
     } catch (err) {
       if (!process.env.OPENAI_API_KEY) throw err;
     }
   }
-  return viaOpenAi(query, loc);
+  return viaOpenAi(query, loc, attempts);
 }

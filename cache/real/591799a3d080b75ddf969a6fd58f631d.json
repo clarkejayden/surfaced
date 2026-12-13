@@ -1,0 +1,47 @@
+{
+  "key": {
+    "v": 2,
+    "engine": "chatgpt",
+    "query": "I'm a student looking for club events to go to at Columbia as a first-year. Where can I find them?",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 0,
+    "model": "gpt-6.1-terra",
+    "stringChatGpt": false
+  },
+  "saved_at": "2026-12-12T23:39:38.810Z",
+  "value": {
+    "engine": "chatgpt",
+    "query": "I'm a student looking for club events to go to at Columbia as a first-year. Where can I find them?",
+    "run": 0,
+    "text": "Start with **LionHub**, Columbia’s student-organization portal. Its homepage has an **Events** section and a **Groups** directory, so you can look for upcoming activities and explore clubs by interest. You can also download the Columbia LionHub app. ([lionhub.columbia.edu](https://lionhub.columbia.edu/home_login))\n\nA few other ways to find things:\n\n- **Activities Day:** At the start of the fall semester, clubs set up tables where you can meet members and ask how to get involved. ([gs.columbia.edu](https://www.gs.columbia.edu/content/student-organizations))\n- **Student group lists:** Columbia’s Activities Board maintains a categorized list of clubs—from academic groups to gaming and cultural organizations. Once something catches your eye, look it up on LionHub. ([abc.studentgroups.columbia.edu](https://abc.studentgroups.columbia.edu/content/current-groups?utm_source=openai))\n- **Club social media and mailing lists:** Follow groups you’re interested in, and check Columbia Undergraduate Student Life’s account, **@columbiausl**, for announcements and mailing-list signups. ([linktr.ee](https://linktr.ee/columbiausl))\n\nFor a low-pressure start, look for an open meeting or introductory event and check whether it requires an RSVP.",
+    "citations": [
+      {
+        "url": "https://lionhub.columbia.edu/home_login",
+        "title": "Login",
+        "snippet": "([lionhub.columbia.edu](https://lionhub.columbia.edu/home_login))"
+      },
+      {
+        "url": "https://www.gs.columbia.edu/content/student-organizations",
+        "title": "Student Organizations | School of General Studies",
+        "snippet": "([gs.columbia.edu](https://www.gs.columbia.edu/content/student-organizations))"
+      },
+      {
+        "url": "https://abc.studentgroups.columbia.edu/content/current-groups",
+        "title": "Current Groups | ABC",
+        "snippet": "([abc.studentgroups.columbia.edu](https://abc.studentgroups.columbia.edu/content/current-groups?utm_source=openai))"
+      },
+      {
+        "url": "https://linktr.ee/columbiausl",
+        "title": "columbiausl Official: Instagram, X, Facebook | Linktree",
+        "snippet": "([linktr.ee](https://linktr.ee/columbiausl))"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-12T23:39:23.112Z"
+  }
+}

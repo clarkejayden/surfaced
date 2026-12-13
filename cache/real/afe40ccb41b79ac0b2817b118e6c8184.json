@@ -1,0 +1,37 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "I'm looking for things to do on campus at Columbia in consulting or finance. How do I find out what's going on?",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 2
+  },
+  "saved_at": "2026-12-12T23:43:37.829Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "I'm looking for things to do on campus at Columbia in consulting or finance. How do I find out what's going on?",
+    "run": 2,
+    "text": "The best way to find consulting and finance happenings at Columbia University in New York City is to check your school's career portal, club directories, and event calendars regularly . Because many events and club memberships are split between undergraduate and graduate programs, start with the groups and hubs that match your status.\n\n#### Where to Check for Events & Opportunities\n\n- Columbia Undergraduate Consulting Club: Look into the Columbia Undergraduate Consulting Club for case study workshops, info sessions, networking, and project teams.\n- Columbia Business School (CBS) Clubs: Browse CBS Student Clubs to see graduate-focused groups like the Investment Banking Club, Columbia Student Investment Management Association, Small Business Consulting Program, and the Silfen Leadership Series. (Check whether specific talks or workshops are open to non-CBS students.)\n- Undergraduate Engagement & Campus Life: Visit Columbia University Undergraduate Student Engagement to find student life resources, organizations, and campus programming for Columbia College, Columbia Engineering, Barnard, and General Studies students.\n\n#### Quick Ways to Stay in the Loop\n\n- Join club email lists and socials: Student consulting, banking, investment, and business clubs post application deadlines, panels, and workshops first on their mailing lists and Instagram/CampusGroups pages.\n- Watch career calendars early in the semester: Many info sessions, coffee chats, and case prep events cluster at the start of the fall and spring terms, while winter break is quieter.\n- Look for cross-campus talks: Public speaker series and business panels sometimes open seats to broader Columbia affiliates even when club membership is restricted to a specific school.\n\nTo narrow down what you can join and find the best schedules, let me know:\n\n- Your current status (undergraduate, master's/MBA, or prospective student)\n- Whether you lean more toward consulting, finance (like investment banking, asset management, or VC), or both\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://students.business.columbia.edu/office-of-student-affairs/student-life-and-engagement/student-clubs",
+        "title": "Student Clubs - CBS Students"
+      },
+      {
+        "url": "https://undergrad.admissions.columbia.edu/studentgroup/columbia-undergraduate-consulting-club",
+        "title": "Columbia Undergraduate Consulting Club"
+      },
+      {
+        "url": "https://www.cc-seas.columbia.edu/engagement",
+        "title": "Columbia University Undergraduate Student Engagement"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-12T23:43:32.708Z"
+  }
+}

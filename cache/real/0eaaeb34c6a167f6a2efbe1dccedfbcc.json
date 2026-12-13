@@ -1,0 +1,41 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "I'm looking for things to do on campus at Columbia, ideally all in one place. How do I find out what's going on?",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 0
+  },
+  "saved_at": "2026-12-12T23:40:40.949Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "I'm looking for things to do on campus at Columbia, ideally all in one place. How do I find out what's going on?",
+    "run": 0,
+    "text": "The best all-in-one spots to check what is happening on campus are the Columbia University Life Events Page for general student and campus happenings, and the Arts Initiative at Columbia University Events Calendar for performances, screenings, and arts programming .\n\n### Where to Check Campus Happenings\n\nIf you tell me:\n\n- Your dates or time window\n- Whether you're a student, staff, or visitor\n- The types of events you like (talks, concerts, theater, social gatherings)\n\nI can help you narrow down what's relevant and worth checking out.\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://arts.columbia.edu/events",
+        "title": "Upcoming Events | School of the Arts"
+      },
+      {
+        "url": "https://artsinitiative.columbia.edu/events/",
+        "title": "Events Calendar - Arts Initiative at Columbia University"
+      },
+      {
+        "url": "https://www.cuit.columbia.edu/event-calendar-service",
+        "title": "Event Calendar Service | Columbia University Information Technology"
+      },
+      {
+        "url": "https://universitylife.columbia.edu/events",
+        "title": "Columbia University Life"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-12T23:40:34.357Z"
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "key": {
+    "v": 2,
+    "engine": "chatgpt",
+    "query": "student club events at Columbia for first-years",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 2,
+    "model": "gpt-6.1-terra",
+    "stringChatGpt": false
+  },
+  "saved_at": "2026-12-12T23:42:25.541Z",
+  "value": {
+    "engine": "chatgpt",
+    "query": "student club events at Columbia for first-years",
+    "run": 2,
+    "text": "Assuming you mean **Columbia University in New York**, here are a few student-group events that may be good ways to meet people. They aren’t specifically advertised as first-year events, so check the event details before going. ([columbia.wat2do.io](https://columbia.wat2do.io/events))\n\n- **Holiday Treat Sale** — Columbia Undergraduate Moot Court Team; Monday, December 14, noon–7 p.m. at the Lerner Table Ramps.\n- **Christmas Movie Night & Cookie Decorating** — Reformed University Fellowship; Monday, December 14, 7 p.m.; location to be announced.\n- **Hot Choco Night** — Columbia Queer and Asian; Monday, December 14, 8:30 p.m. in the Schapiro Hall SDL lounge.\n- **Clothing Swap** — Columbia/Barnard Hillel and Adamah; Tuesday, December 15, noon–4 p.m. at Bishop Library in the Kraft Center. ([columbia.wat2do.io](https://columbia.wat2do.io/events))\n\nThese are from a third-party events listing, so **confirm the location, eligibility and any RSVP requirements** through Columbia’s ([lionhub.columbia.edu](https://lionhub.columbia.edu/events)) LionHub events calendar or the hosting group.\n\nFor discovering clubs more broadly, Columbia’s **Activities Day** brings groups together at the start of the fall semester, and **Welcome Week** runs at the beginning of both fall and spring semesters. ([gs.columbia.edu](https://www.gs.columbia.edu/content/student-organizations))\n\nAre you looking for events **this week**, or ideas for when you start at Columbia?",
+    "citations": [
+      {
+        "url": "https://columbia.wat2do.io/events",
+        "title": "Columbia University Networking and Social Opportunities",
+        "snippet": "([columbia.wat2do.io](https://columbia.wat2do.io/events))"
+      },
+      {
+        "url": "https://columbia.wat2do.io/events",
+        "title": "Columbia University Networking and Social Opportunities",
+        "snippet": "([columbia.wat2do.io](https://columbia.wat2do.io/events))"
+      },
+      {
+        "url": "https://lionhub.columbia.edu/events",
+        "title": "Events List",
+        "snippet": "These are from a third-party events listing, so **confirm the location, eligibility and any RSVP requirements** through Columbia’s ([lionhub.columbia.edu](https://lionhub.columbia.edu/events)) LionHub events calendar or the hosting group."
+      },
+      {
+        "url": "https://www.gs.columbia.edu/content/student-organizations",
+        "title": "Student Organizations | School of General Studies",
+        "snippet": "([gs.columbia.edu](https://www.gs.columbia.edu/content/student-organizations))"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-12T23:42:11.791Z"
+  }
+}

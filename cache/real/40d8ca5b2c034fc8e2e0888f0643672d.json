@@ -1,0 +1,33 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "I'm a student looking for club events to go to at Columbia as a first-year. Where can I find them?",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 1
+  },
+  "saved_at": "2026-12-12T23:40:53.405Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "I'm a student looking for club events to go to at Columbia as a first-year. Where can I find them?",
+    "run": 1,
+    "text": "You can find Columbia club events through the university's student organization platform, campus calendars, and student life offices .\n\n- CampusGroups: Browse student clubs, join groups, and view upcoming gatherings using Columbia CampusGroups, which also lets you sync public or starred group calendars to Google Calendar, Outlook, or Apple iCal.\n- Columbia Event Management: Check campus activity info and space/event resources via Columbia Event Management.\n- Club Instagram & Mailing Lists: Many student organizations post last-minute open houses, general body meetings, and social events on Instagram or send updates once you join their email lists.\n- Activity Fairs & First-Year Programming: Watch for semester club/activity fairs and first-year student life emails at the start of the term to discover groups in person.\n\nKeep in mind that December is around finals/winter break, so event listings may be quieter until spring classes kick off.\n\nIf you share a bit more about what you're looking for, I can help narrow down options:\n\n- Interests or club types (arts, cultural, career/pre-professional, sports, activism, service)\n- Schedule preferences (weeknights, weekends, low-commitment drop-ins)\n- Columbia school or program (Columbia College, SEAS, General Studies, etc.)\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://eventmanagement.columbia.edu/content/student-events",
+        "title": "Student Events - Columbia Event Management"
+      },
+      {
+        "url": "https://columbiaigb.campusgroups.com/ics_helper?modal=true&embed=1&mode=set&width=850&height=550&TB_iframe=true",
+        "title": "UL - Student Clubs - Columbia University - CampusGroups"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-12T23:40:50.104Z"
+  }
+}

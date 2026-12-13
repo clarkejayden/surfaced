@@ -1,0 +1,37 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "club application deadlines at Columbia in consulting or finance",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 2
+  },
+  "saved_at": "2026-12-12T23:42:55.224Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "club application deadlines at Columbia in consulting or finance",
+    "run": 2,
+    "text": "At Columbia University, individual consulting and finance clubs set their own application deadlines each semester (typically early in the Fall and Spring semesters) rather than following a single university-wide deadline. Because Columbia spans undergraduate colleges (like Columbia College and SEAS), graduate programs, and Columbia Business School, exact dates vary by organization and whether you are applying as a general member or for a project/leadership team.\n\n### How Deadlines & Recruiting Typically Work\n\n- Semester recruiting cycles: Most selective undergraduate consulting and finance clubs recruit at the start of the Fall semester (September) and again at the start of the Spring semester (January or February), often around the Columbia Activities Fair or club info sessions.\n- Open vs. application-based membership: Some groups have rolling or open membership without a strict cutoff—for instance, the Columbia Graduate Consulting Club notes there is no deadline to become a member, whereas selective project teams, investment funds, and leadership boards (such as the Columbia Investment & Finance Society) post specific semester application deadlines on their social channels and websites.\n- Starting a new club: If you are looking to start a new student club at Columbia Business School rather than join an existing one, the Columbia Business School New Club Application Process lists a Spring application window opening January 29, 2027 and closing March 26, 2027 (with endorsements due February 26, 2027).\n\n### Next Steps to Catch Exact Dates\n\n1. Check the main hub: Browse active student organizations and upcoming events through Columbia University Student Engagement or the Columbia Activities Fair.\n2. Follow target clubs directly: Because Spring 2027 recruitment dates for individual clubs are announced right around the start of the semester, check the Instagram/LinkedIn pages or websites of specific clubs you want to join in early January.\n\nTo help you narrow down exact clubs and upcoming dates, tell me:\n\n- Your level of study (undergraduate, master's/PhD, or MBA)\n- Specific focus areas (management consulting, investment banking, quantitative finance, venture capital, etc.)\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://students.business.columbia.edu/osa/sle/student-clubs/new-club-process",
+        "title": "New Club Application Process - CBS Students - Columbia University"
+      },
+      {
+        "url": "https://consulting.studentgroups.columbia.edu/content/faqs",
+        "title": "FAQs | Columbia Graduate Consulting Club"
+      },
+      {
+        "url": "https://www.linkedin.com/company/columbiauniversitycifs",
+        "title": "Columbia Investment & Finance Society | LinkedIn"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-12T23:42:50.295Z"
+  }
+}

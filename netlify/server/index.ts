@@ -4,12 +4,23 @@
  *
  *   GET  /api/health                     -> { ok, engines }
  *   GET  /api/sample                     -> sample DashboardData (made-up business)
- *   POST /api/runs { business, website?, mode? } -> { run_id, sample }
+ *   POST /api/runs { business, website?, mode?, fresh? } -> { run_id, sample } (fresh: re-check, no cached answers)
  *   GET  /api/runs/:id                   -> { status, result?, error? }
  *   GET  /api/runs/:id/events (WS)       -> ProgressEvent stream, replaying past events first
  *   GET  /api/runs/:id/events (no WS)    -> ProgressEvent[] so far (polling fallback)
  *   GET  /api/audits                     -> saved live audit batches (summaries), for `npm run sync-audits`
  *   GET  /api/audits/:business/:stamp    -> one batch with its four export files
+ *   POST /api/sites { business_id, business_name } -> install: { site_key, owner_token, snippet_src }
+ *   GET  /api/sites/:key                 -> where it's installed and what's published
+ *   POST /api/sites/:key/publish         -> publish a fix (x-surfaced-token: the owner's token)
+ *   DELETE /api/sites/:key/publish[/:fix] -> undo
+ *   GET  /s/:key.js                      -> the snippet the owner pastes once; GET /s/:key/seen: install check
+ *   POST /api/preview { url, fixes }     -> the real page, rendered via String, with the fixes applied
+ *   GET  /demo/:business                 -> the demo restaurant's homepage, running the snippet
+ *   GET  /api/monitor/:business          -> { points (history), alerts (latest vs previous check), watching, next_check }
+ *   POST /api/monitor/:business/watch    -> { weekly?, day?, hour?, business_name?, website? } weekly schedule
+ *   POST /api/monitor/run-due            -> start the weekly checks that are due (hourly scheduled function)
+ *   POST /api/facts/:business { draft, facts } -> confirm the owner's facts, save them, check AI against them now
  *   POST /api/simulate { report, text }  -> predicted before/after for an owner's change (2a simulator)
  *
  * Without engine keys, a run replays the sample dashboard with a paced feed,
@@ -20,8 +31,10 @@
 import { getWebSockets, onShutdown, upgradeWebSocket, type Config, type WebSocket } from "@netlify/server";
 import { sampleDashboard } from "../../src/fixtures/sample-dashboard.js";
 import { answerActivity, type Activity } from "../../src/pipeline/activity.js";
+import type { FactSheetDraft } from "../../src/accuracy/factsheet.js";
 import type { DashboardData } from "../../src/pipeline/dashboard.js";
 import { pickEngines, runOnboarding } from "../../src/pipeline/run.js";
+import { isProfileId, type ProfileId } from "../../src/pipeline/profiles.js";
 import { loadPrompts } from "../../src/shared/prompts.js";
 import { testChange, TestChangeError } from "../../src/pipeline/test-change.js";
 import type { ProgressEvent } from "../../src/shared/types.js";
@@ -58,6 +71,18 @@ function emit(runId: string, step: ProgressEvent["step"], message: string, data?
 
 const sleep = (ms: number) => new Promise((r) => setTimeout(r, ms));
 
+/** The sample report's fact question ids, in the owner's words. */
+const SAMPLE_FACTS: Record<string, string> = {
+  friday_close: "Friday closing time",
+  vegetarian: "Vegetarian options",
+  address: "Address",
+  phone: "Phone number",
+  monday: "Monday hours",
+  price: "Typical main course price",
+  reservations: "Reservations",
+  wheelchair: "Wheelchair access",
+};
+
 /** The sample run: the same steps a live run streams, paced for the screen. */
 async function replaySample(runId: string): Promise<DashboardData> {
   const data = sampleDashboard(await loadPrompts());
@@ -82,19 +107,32 @@ async function replaySample(runId: string): Promise<DashboardData> {
     total: shown.length,
     engines: ["google_ai_mode", "chatgpt"],
   } satisfies Activity);
+  // The sample's fact checks, interleaved with the answers as a live run would: one after every two answers.
+  const facts = (data.accuracy?.items ?? []).map((f): Activity => ({
+    kind: "fact",
+    question_id: f.question_id,
+    fact: SAMPLE_FACTS[f.question_id] ?? f.question_id,
+    question: `${SAMPLE_FACTS[f.question_id] ?? f.question_id} at ${me}?`,
+    engine: "google_ai_mode",
+    label: f.label,
+    label_text: f.label_text,
+    said: f.said ?? null,
+    truth: f.truth,
+  }));
   for (const [i, a] of shown.entries()) {
     const others = a.named.filter((n) => n !== me).length;
     const activity = answerActivity({ engine: a.engine, query: a.prompt, text: a.text, citations: a.citations, named: a.named, target: me, done: i + 1, of: shown.length });
     await say("audit", `${a.engine === "chatgpt" ? "ChatGPT" : "Google AI Mode"}: “${a.prompt}” → ${a.named_target ? "named you" : `named ${others} other places, not you`}`, 900, activity);
+    for (const f of i % 2 === 1 ? facts.splice(0, 2) : []) await say("accuracy", `Checked your ${f.kind === "fact" ? f.fact.toLowerCase() : "facts"}`, 500, f);
   }
+  for (const f of facts) await say("accuracy", `Checked your ${f.kind === "fact" ? f.fact.toLowerCase() : "facts"}`, 400, f);
   await say("audit", data.visibility.headline_text);
-  await say("accuracy", `Checking ${data.accuracy?.measured ?? 8} facts AI tells customers about you…`);
   await say("simulate", `Testing ${data.fixes?.length ?? 3} fixes in the simulator…`, 900);
   emit(runId, "done", "Your results are ready");
   return data;
 }
 
-async function startRun(runId: string, body: { business: string; website?: string; mode?: "fast" | "full" }) {
+async function startRun(runId: string, body: { business: string; website?: string; mode?: "fast" | "full"; fresh?: boolean; profile?: ProfileId }) {
   const run = runs.get(runId)!;
   try {
     run.result = run.sample
@@ -105,6 +143,12 @@ async function startRun(runId: string, body: { business: string; website?: strin
           onBatch: async (batch) => (await import("../../src/pipeline/audit-store.js")).saveBatch(batch),
         });
     run.status = "done";
+    // Every business with a live check is watched weekly by default (the owner can change or stop it).
+    const d = run.result as DashboardData;
+    if (!run.sample && d?.business?.id) {
+      const { ensureWatch } = await import("../../src/pipeline/watch.js");
+      await ensureWatch(d.business.id, d.business.name, d.business.website).catch(() => undefined);
+    }
   } catch (err) {
     run.status = "error";
     run.error = err instanceof Error ? err.message : String(err);
@@ -122,13 +166,14 @@ export default async (req: Request) => {
   if (url.pathname === "/api/sample") return json(sampleDashboard(await loadPrompts()));
 
   if (url.pathname === "/api/runs" && req.method === "POST") {
-    const body = (await req.json().catch(() => ({}))) as { business?: string; website?: string; mode?: "fast" | "full"; sample?: boolean };
+    const body = (await req.json().catch(() => ({}))) as { business?: string; website?: string; mode?: "fast" | "full"; sample?: boolean; fresh?: boolean; profile?: unknown };
+    if (body.profile !== undefined && !isProfileId(body.profile)) return json({ error: "profile must be restaurant or quad" }, 400);
     const business = body.business?.trim();
     if (!business) return json({ error: "business is required" }, 400);
     const runId = crypto.randomUUID();
     const sample = body.sample === true || pickEngines("fast").length === 0;
     runs.set(runId, { status: "running", sample, events: [], sockets: new Set() });
-    void startRun(runId, { business, website: body.website, mode: body.mode === "full" ? "full" : "fast" });
+    void startRun(runId, { business, website: body.website, mode: body.mode === "full" ? "full" : "fast", fresh: body.fresh === true, profile: isProfileId(body.profile) ? body.profile : undefined });
     return json({ run_id: runId, sample }, 202);
   }
 
@@ -173,6 +218,169 @@ export default async (req: Request) => {
     const { getBatch } = await import("../../src/pipeline/audit-store.js");
     const batch = await getBatch(auditKey[1]!).catch(() => undefined);
     return batch ? json(batch) : json({ error: "not found" }, 404);
+  }
+
+  // The Surfaced snippet (src/sites): install, publish, the script itself, and exact previews.
+  if (url.pathname === "/api/sites" && req.method === "POST") {
+    const sites = await import("../../src/sites/sites.js");
+    const body = (await req.json().catch(() => ({}))) as { business_id?: string; business_name?: string };
+    if (!body.business_id || !/^[a-z0-9_-]+$/.test(body.business_id)) return json({ error: "Missing business" }, 400);
+    const { site, owner_token } = await sites.createSite(body.business_id, body.business_name?.slice(0, 120) ?? body.business_id);
+    return json({ ...sites.publicSite(site), owner_token, snippet_src: `${url.origin}/s/${site.site_key}.js` }, 201);
+  }
+
+  const siteRoute = url.pathname.match(/^\/api\/sites\/([\w-]+)(?:\/publish(?:\/([\w-]+))?)?$/);
+  if (siteRoute) {
+    const sites = await import("../../src/sites/sites.js");
+    const site = await sites.getSite(siteRoute[1]!);
+    if (!site) return json({ error: "not found" }, 404);
+    if (req.method === "GET" && !url.pathname.includes("/publish")) return json({ ...sites.publicSite(site), snippet_src: `${url.origin}/s/${site.site_key}.js` });
+    if (!sites.mayPublish(site, req.headers.get("x-surfaced-token") ?? undefined)) return json({ error: "Only the site's owner can change it." }, 403);
+    if (req.method === "DELETE") return json(sites.publicSite(await sites.unpublish(site, siteRoute[2])));
+    if (req.method === "POST") {
+      const { ApplyError, checkFix } = await import("../../src/apply/apply.js");
+      try {
+        const fix = checkFix(site.business_id, (await req.json().catch(() => ({}))) as Record<string, never>);
+        return json(sites.publicSite(await sites.publish(site, fix)), 201);
+      } catch (err) {
+        if (err instanceof ApplyError) return json({ error: err.message }, err.status);
+        throw err;
+      }
+    }
+  }
+
+  const snippet = url.pathname.match(/^\/s\/([\w-]+)(\.js|\/seen)$/);
+  if (snippet && req.method === "GET") {
+    const sites = await import("../../src/sites/sites.js");
+    const site = await sites.getSite(snippet[1]!);
+    const cors = { "access-control-allow-origin": "*" };
+    if (snippet[2] === "/seen") {
+      if (site) await sites.markSeen(site, url.searchParams.get("o"));
+      return new Response(null, { status: 204, headers: cors });
+    }
+    if (!site) return new Response("/* Surfaced: unknown site key */", { status: 404, headers: { ...cors, "content-type": "application/javascript" } });
+    const { snippetScript } = await import("../../src/sites/inject.js");
+    return new Response(snippetScript(site.published, `${url.origin}/s/${site.site_key}/seen`), {
+      headers: { ...cors, "content-type": "application/javascript; charset=utf-8", "cache-control": "public, max-age=30" },
+    });
+  }
+
+  if (url.pathname === "/api/preview" && req.method === "POST") {
+    const body = (await req.json().catch(() => ({}))) as { url?: string; fixes?: Array<{ id: string; title: string; text: string }> };
+    let page: URL;
+    try {
+      page = new URL(body.url ?? "", url.origin);
+    } catch {
+      return json({ error: "That isn't a web address." }, 400);
+    }
+    if (!/^https?:$/.test(page.protocol)) return json({ error: "That isn't a web address." }, 400);
+    const { previewHtml } = await import("../../src/sites/inject.js");
+    let html: string;
+    const demo = page.origin === url.origin && page.pathname.match(/^\/demo\/([a-z0-9_-]+)\/?$/);
+    if (demo) {
+      const { renderDemoSite } = await import("../../src/apply/apply.js");
+      html = renderDemoSite(demo[1]!, "") ?? "";
+    } else {
+      const { fetchRenderedHtml } = await import("../../src/engines/string.js");
+      const got = await fetchRenderedHtml(page.toString()).catch(() => ({ status: 0, html: "" }));
+      if (!got.html || got.status >= 400) return json({ error: `We couldn't load ${page.host} to preview it.` }, 502);
+      html = got.html;
+    }
+    return new Response(previewHtml(html, page.toString(), (body.fixes ?? []).slice(0, 10)), { headers: { "content-type": "text/html; charset=utf-8" } });
+  }
+
+  const demo = url.pathname.match(/^\/demo\/([a-z0-9_-]+)\/?$/);
+  if (demo && req.method === "GET") {
+    const [{ renderDemoSite }, { DEMO_SITE_KEY }] = await Promise.all([import("../../src/apply/apply.js"), import("../../src/sites/sites.js")]);
+    const html = renderDemoSite(demo[1]!, `/s/${DEMO_SITE_KEY}.js`);
+    return html ? new Response(html, { headers: { "content-type": "text/html; charset=utf-8", "cache-control": "no-store" } }) : json({ error: "not found" }, 404);
+  }
+
+  // Weekly checks: the hourly scheduled function (netlify/functions/weekly-checks.mts) calls this.
+  // Only watches that are due start, at most a few per call, so calling it again does nothing extra.
+  if (url.pathname === "/api/monitor/run-due" && req.method === "POST") {
+    const [{ claimDue }, store] = await Promise.all([import("../../src/pipeline/watch.js"), import("../../src/pipeline/audit-store.js")]);
+    const due = await claimDue();
+    for (const w of due) {
+      void runOnboarding({ business: w.business_name, website: w.website, mode: "fast", fresh: true, onBatch: (b) => store.saveBatch(b) }).catch((err) =>
+        console.error(`[weekly] ${w.business_id} failed:`, err instanceof Error ? err.message : err),
+      );
+    }
+    return json({ started: due.map((w) => w.business_id) });
+  }
+
+  // Monitoring: history and alerts from a business's saved checks, and the weekly schedule.
+  const monitor = url.pathname.match(/^\/api\/monitor\/([a-z0-9_-]+)(\/watch)?$/);
+  if (monitor) {
+    const id = monitor[1]!;
+    const watch = await import("../../src/pipeline/watch.js");
+    if (monitor[2] && req.method === "POST") {
+      const body = (await req.json().catch(() => ({}))) as { weekly?: boolean; day?: number; hour?: number; business_name?: string; website?: string };
+      const w = await watch.setWatch(id, {
+        weekly: typeof body.weekly === "boolean" ? body.weekly : undefined,
+        day: body.day,
+        hour: body.hour,
+        business_name: body.business_name?.slice(0, 120),
+        website: typeof body.website === "string" && /^https?:\/\//.test(body.website) ? body.website : undefined,
+      });
+      return w ? json(w) : json({ error: "Run a check for this business first." }, 400);
+    }
+    if (!monitor[2] && req.method === "GET") {
+      const [store, m] = await Promise.all([import("../../src/pipeline/audit-store.js"), import("../../src/pipeline/monitor.js")]);
+      let summaries: Awaited<ReturnType<typeof store.listBatches>> = [];
+      try {
+        summaries = (await store.listBatches()).filter((b) => b.business_id === id).slice(-12);
+      } catch {
+        // No audit store (local dev): no history yet.
+      }
+      const batches = (await Promise.all(summaries.map((b) => store.getBatch(b.key)))).filter((b): b is NonNullable<typeof b> => !!b);
+      // Alerts compare the two latest checks that asked AI fresh (replays of the cache aren't news).
+      const pair = m.latestPair(batches);
+      const [prev, last] = pair ?? [undefined, undefined];
+      const w = await watch.getWatch(id);
+      return json({
+        points: batches.map(m.historyPoint),
+        alerts: last && prev ? m.alertsBetween(prev, last, last.business_name) : [],
+        compared: last && prev ? { from: prev.created_at, to: last.created_at } : null,
+        watching: w?.weekly ?? false,
+        schedule: { day: w?.day ?? watch.DEFAULT_DAY, hour: w?.hour ?? watch.DEFAULT_HOUR, last_run: w?.last_run ?? null },
+        next_check: w?.weekly ? w.next_run : watch.nextRunAt(w?.day ?? watch.DEFAULT_DAY, w?.hour ?? watch.DEFAULT_HOUR).toISOString(),
+      });
+    }
+  }
+
+  // Confirm your facts: the owner confirms (or corrects) the pre-filled facts, we
+  // save them and ask AI the fact questions right away.
+  const factsRoute = url.pathname.match(/^\/api\/facts\/([a-z0-9_-]+)$/);
+  if (factsRoute && req.method === "POST") {
+    const id = factsRoute[1]!;
+    const body = (await req.json().catch(() => ({}))) as { draft?: FactSheetDraft; facts?: Record<string, unknown> };
+    if (!body.draft || body.draft.business_id !== id || body.draft.type !== "restaurant_bar") return json({ error: "Missing the facts to confirm." }, 400);
+    const [{ confirmFactSheet }, store, live, twob, { summarizeAccuracy }, { loadArea }] = await Promise.all([
+      import("../../src/accuracy/factsheet.js"),
+      import("../../src/accuracy/facts-store.js"),
+      import("../../src/pipeline/facts-live.js"),
+      import("../../src/pipeline/twob.js"),
+      import("../../src/accuracy/score.js"),
+      import("../../src/pipeline/run.js"),
+    ]);
+    let sheet;
+    try {
+      sheet = confirmFactSheet(body.draft, (body.facts ?? {}) as never);
+    } catch (err) {
+      return json({ error: err instanceof Error ? err.message.replace("Fact sheet incomplete; owner must fill:", "Please fill in:") : String(err) }, 400);
+    }
+    await store.saveConfirmedFacts(id, { draft: body.draft, sheet });
+    const engine = pickEngines("fast")[0];
+    const results = engine
+      ? await live.checkFacts({ facts: { draft: body.draft, sheet, unverified: new Set() }, engine, area: await loadArea(), onResult: () => undefined }).catch(() => [])
+      : [];
+    const report = summarizeAccuracy(results);
+    return json({
+      facts: twob.factViews(body.draft, sheet),
+      accuracy: report.measured > 0 ? twob.accuracyView(report) : undefined,
+      checked: results.filter((r) => !r.skipped).length,
+    });
   }
 
   if (url.pathname === "/api/simulate" && req.method === "POST") {

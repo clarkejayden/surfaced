@@ -1,0 +1,52 @@
+{
+  "key": {
+    "v": 2,
+    "engine": "chatgpt",
+    "query": "I'm a student looking for club events to go to at Columbia in consulting or finance. Where can I find them?",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 2,
+    "model": "gpt-6.1-terra",
+    "stringChatGpt": false
+  },
+  "saved_at": "2026-12-12T23:42:39.998Z",
+  "value": {
+    "engine": "chatgpt",
+    "query": "I'm a student looking for club events to go to at Columbia in consulting or finance. Where can I find them?",
+    "run": 2,
+    "text": "Assuming you mean **Columbia University in New York**, I’d start with **LionHub**:\n\n- **For club events:** Browse the LionHub Events page and search for “consulting,” “finance,” or “investment.” Then check the club directory for groups such as Columbia Undergraduate Consulting Club, Columbia Financial Investment Group, and Columbia Alpha Partners. ([lionhub.columbia.edu](https://lionhub.columbia.edu/events?event_type=16694&utm_source=openai))\n- **For graduate consulting:** The Columbia Graduate Consulting Club has an events page for case practice, workshops, panels, and recruiting events. Its site also explains membership eligibility. ([consulting.studentgroups.columbia.edu](https://consulting.studentgroups.columbia.edu/content/columbia-graduate-consulting-club?utm_source=openai))\n- **For Business School students:** CBS’s CampusGroups platform and events calendar are listed on its student quick-links page. Look for the Management Consulting Association and finance-related clubs in the club directory. ([students.business.columbia.edu](https://students.business.columbia.edu/quick-links?utm_source=openai))\n- **For SPS students:** SPS Engage is the place to find organizations and RSVP for SPS events. Its directory includes the Columbia Consulting Association and Columbia Investment & Finance Society. ([sps.columbia.edu](https://sps.columbia.edu/students/student-life/student-organizations?utm_source=openai))\n\nFor events beyond clubs, check **LionSHARE’s Events tab** for employer information sessions, coffee chats, and career events. ([careereducation.columbia.edu](https://www.careereducation.columbia.edu/sites/default/files/DYNS%20Single%20Page%20PDF%20Form.pdf?utm_source=openai#page=90))\n\nCheck each event’s eligibility and RSVP requirements—some may be limited to a school or club members. Are you an undergraduate, graduate, or Business School student? I can narrow the list down.",
+    "citations": [
+      {
+        "url": "https://lionhub.columbia.edu/events?event_type=16694",
+        "title": "Columbia",
+        "snippet": "([lionhub.columbia.edu](https://lionhub.columbia.edu/events?event_type=16694&utm_source=openai))"
+      },
+      {
+        "url": "https://consulting.studentgroups.columbia.edu/content/columbia-graduate-consulting-club",
+        "title": "Columbia Graduate Consulting Club | Columbia Graduate Consulting Club",
+        "snippet": "([consulting.studentgroups.columbia.edu](https://consulting.studentgroups.columbia.edu/content/columbia-graduate-consulting-club?utm_source=openai))"
+      },
+      {
+        "url": "https://students.business.columbia.edu/quick-links",
+        "title": "Quick Links for Students | Students",
+        "snippet": "([students.business.columbia.edu](https://students.business.columbia.edu/quick-links?utm_source=openai))"
+      },
+      {
+        "url": "https://sps.columbia.edu/students/student-life/student-organizations",
+        "title": "Students | Student Life Student Organizations | Columbia University School of Professional Studies",
+        "snippet": "([sps.columbia.edu](https://sps.columbia.edu/students/student-life/student-organizations?utm_source=openai))"
+      },
+      {
+        "url": "https://www.careereducation.columbia.edu/sites/default/files/DYNS%20Single%20Page%20PDF%20Form.pdf#page=90",
+        "title": "COLUMBIA UNIVERSITY CENTER FOR",
+        "snippet": "([careereducation.columbia.edu](https://www.careereducation.columbia.edu/sites/default/files/DYNS%20Single%20Page%20PDF%20Form.pdf?utm_source=openai#page=90))"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-12T23:42:24.878Z"
+  }
+}

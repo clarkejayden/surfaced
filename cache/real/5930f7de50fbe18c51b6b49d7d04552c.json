@@ -1,0 +1,37 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "I want an app or website that shows student club events at Columbia as a first-year. Is there one you'd recommend?",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 0
+  },
+  "saved_at": "2026-12-12T23:40:19.108Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "I want an app or website that shows student club events at Columbia as a first-year. Is there one you'd recommend?",
+    "run": 0,
+    "text": "For an incoming or current first-year student looking to discover campus happenings, start with Columbia University Life Events for university-wide listings and check Columbia College and Columbia Engineering Student Clubs and Organizations for resources across more than 350 recognized undergraduate student groups.\n\nHow to track club events as a first-year:\n\n- University-wide calendar: Browse Columbia University Life Events for broader campus programming and student-facing events.\n- Undergraduate club resources: Use Columbia College and Columbia Engineering Student Clubs and Organizations to explore recognized groups, Activities Day info, and undergraduate engagement contacts (engagement@columbia.edu).\n- School-specific portals: Depending on your specific school or program, look for dedicated CampusGroups-based portals—such as Columbia School of Professional Studies SPS Engage (which offers a mobile app, event RSVPs, and calendar syncing for SPS students) or Columbia Business School Groups Events.\n- Club-level channels: Once you spot clubs you like at Activities Day or through student life listings, follow their individual Instagram accounts, newsletters, or mailing lists, since many Columbia clubs post weekly meetings, auditions, and social events directly there.\n\nIf you share your specific school or program (such as Columbia College, SEAS, or General Studies) and types of clubs you're into, I can help narrow down the right campus channels and first-year opportunities to look for.\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://universitylife.columbia.edu/events",
+        "title": "Columbia University Life Events"
+      },
+      {
+        "url": "https://www.cc-seas.columbia.edu/studentlife/resources",
+        "title": "Columbia College and Columbia Engineering Student Clubs and Organizations"
+      },
+      {
+        "url": "https://sps.columbia.edu/about-sps-engage",
+        "title": "Columbia School of Professional Studies SPS Engage"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-12T23:40:14.266Z"
+  }
+}

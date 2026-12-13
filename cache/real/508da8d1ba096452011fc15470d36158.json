@@ -1,0 +1,47 @@
+{
+  "key": {
+    "v": 2,
+    "engine": "chatgpt",
+    "query": "I want to find student clubs to join at Columbia in consulting or finance. What's the best way to find them?",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 1,
+    "model": "gpt-6.1-terra",
+    "stringChatGpt": false
+  },
+  "saved_at": "2026-12-12T23:41:27.488Z",
+  "value": {
+    "engine": "chatgpt",
+    "query": "I want to find student clubs to join at Columbia in consulting or finance. What's the best way to find them?",
+    "run": 1,
+    "text": "The best starting point is Columbia’s **student-group directory**, then the clubs’ own pages for current events and application details.\n\n1. **If you’re an undergraduate**, browse the Activities Board at Columbia’s *pre-professional* list or search the student-group directory for “consulting,” “investment,” “finance,” and “wealth management.” ([abc.studentgroups.columbia.edu](https://abc.studentgroups.columbia.edu/content/current-groups?utm_source=openai))\n\n   A few groups to look up:\n   - **Consulting:** Columbia Undergraduate Consulting Club; Columbia Global Research and Consulting Group\n   - **Finance:** Columbia Financial Investment Group; Columbia Quant Group; Columbia Undergraduate Wealth Management Club ([abc.studentgroups.columbia.edu](https://abc.studentgroups.columbia.edu/content/current-groups?utm_source=openai))\n\n2. **Check how each club recruits.** Look for its website or social media through the directory, join its mailing list, and attend an information session. Ask about eligibility, application deadlines, interviews, time commitments, and whether events are open to nonmembers.\n\n3. **Meet people at an activities fair.** It’s a quick way to compare clubs and hear what members actually do. Columbia says Activities Day is held at the start of the fall semester. ([gs.columbia.edu](https://www.gs.columbia.edu/content/student-organizations?utm_source=openai))\n\nIf you’re a **graduate student**, start with your school’s listings instead: Columbia Business School and the School of Professional Studies each have their own directories, and the interschool directory lists a Graduate Consulting Club. Check eligibility before applying. ([students.business.columbia.edu](https://students.business.columbia.edu/office-of-student-affairs/student-life-and-engagement/student-clubs))\n\nAre you an undergraduate or graduate student? I can narrow this down to clubs you’re eligible to join.",
+    "citations": [
+      {
+        "url": "https://abc.studentgroups.columbia.edu/content/current-groups",
+        "title": "Current Groups | ABC",
+        "snippet": "1. **If you’re an undergraduate**, browse the Activities Board at Columbia’s *pre-professional* list or search the student-group directory for “consulting,” “investment,” “finance,” and “wealth management.” ([abc.studentgroups.columbia.edu](https://abc.studentgroups.columbia.edu/content/current-groups?utm_source=openai))"
+      },
+      {
+        "url": "https://abc.studentgroups.columbia.edu/content/current-groups",
+        "title": "Current Groups | ABC",
+        "snippet": "- **Finance:** Columbia Financial Investment Group; Columbia Quant Group; Columbia Undergraduate Wealth Management Club ([abc.studentgroups.columbia.edu](https://abc.studentgroups.columbia.edu/content/current-groups?utm_source=openai))"
+      },
+      {
+        "url": "https://www.gs.columbia.edu/content/student-organizations",
+        "title": "Student Organizations | School of General Studies",
+        "snippet": "([gs.columbia.edu](https://www.gs.columbia.edu/content/student-organizations?utm_source=openai))"
+      },
+      {
+        "url": "https://students.business.columbia.edu/office-of-student-affairs/student-life-and-engagement/student-clubs",
+        "title": "Student Clubs | Students",
+        "snippet": "([students.business.columbia.edu](https://students.business.columbia.edu/office-of-student-affairs/student-life-and-engagement/student-clubs))"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-12T23:41:13.207Z"
+  }
+}

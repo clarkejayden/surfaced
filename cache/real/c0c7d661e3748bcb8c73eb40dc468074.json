@@ -1,0 +1,47 @@
+{
+  "key": {
+    "v": 2,
+    "engine": "chatgpt",
+    "query": "I'm a student looking for club events to go to at Columbia. Where can I find them?",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 2,
+    "model": "gpt-6.1-terra",
+    "stringChatGpt": false
+  },
+  "saved_at": "2026-12-12T23:42:32.022Z",
+  "value": {
+    "engine": "chatgpt",
+    "query": "I'm a student looking for club events to go to at Columbia. Where can I find them?",
+    "run": 2,
+    "text": "Start with **LionHub**, Columbia’s student-organization portal. Choose **Events** to browse upcoming activities, or **Groups** to find clubs by interest. You may also see it called LionLink on some Columbia pages. ([lionhub.columbia.edu](https://lionhub.columbia.edu/home_login))\n\nA few other useful places:\n\n- **Columbia’s university events calendar** has campus-wide events beyond clubs. ([esc.studentgroups.columbia.edu](https://esc.studentgroups.columbia.edu/content/student-life-0))\n- **Club Instagram accounts and mailing lists** are worth checking once you find groups you like; not every event necessarily appears in one place. ([hercampus.com](https://www.hercampus.com/school/columbia-barnard/how-to-find-clubs-events-on-campus/?utm_source=openai))\n- **Activities Day**, held at the start of the fall semester, is a chance to meet club members in person. ([gs.columbia.edu](https://www.gs.columbia.edu/content/student-organizations))\n\nWhat kinds of events are you interested in? I can help narrow down where to look.",
+    "citations": [
+      {
+        "url": "https://lionhub.columbia.edu/home_login",
+        "title": "Login",
+        "snippet": "([lionhub.columbia.edu](https://lionhub.columbia.edu/home_login))"
+      },
+      {
+        "url": "https://esc.studentgroups.columbia.edu/content/student-life-0",
+        "title": "Student Life | Engineering Student Council",
+        "snippet": "([esc.studentgroups.columbia.edu](https://esc.studentgroups.columbia.edu/content/student-life-0))"
+      },
+      {
+        "url": "https://www.hercampus.com/school/columbia-barnard/how-to-find-clubs-events-on-campus/",
+        "title": "How to Find Clubs & Events on Campus",
+        "snippet": "([hercampus.com](https://www.hercampus.com/school/columbia-barnard/how-to-find-clubs-events-on-campus/?utm_source=openai))"
+      },
+      {
+        "url": "https://www.gs.columbia.edu/content/student-organizations",
+        "title": "Student Organizations | School of General Studies",
+        "snippet": "([gs.columbia.edu](https://www.gs.columbia.edu/content/student-organizations))"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-12T23:42:17.266Z"
+  }
+}

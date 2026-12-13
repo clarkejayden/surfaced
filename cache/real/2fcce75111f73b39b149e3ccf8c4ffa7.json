@@ -1,0 +1,37 @@
+{
+  "key": {
+    "v": 2,
+    "engine": "chatgpt",
+    "query": "I want to find student clubs to join at Columbia, ideally all in one place. What's the best way to find them?",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 1,
+    "model": "gpt-6.1-terra",
+    "stringChatGpt": false
+  },
+  "saved_at": "2026-12-12T23:41:26.802Z",
+  "value": {
+    "engine": "chatgpt",
+    "query": "I want to find student clubs to join at Columbia, ideally all in one place. What's the best way to find them?",
+    "run": 1,
+    "text": "Assuming you mean **Columbia University**, start with the **LionHub Groups directory**. It brings together student organizations across several governing boards, with descriptions and links to many groups’ websites. You can browse by category, find groups that interest you, and contact their officers or follow the joining instructions. ([lionhub.columbia.edu](https://lionhub.columbia.edu/club_signup?order=name_asc&view=all&utm_source=openai))\n\nIt’s a good central starting point, though not necessarily every club is listed there. If you’re a graduate student, also check your school’s own listings; Columbia notes that individual graduate programs have their own groups. Campus activities fairs are another way to meet club members and ask about joining. ([news.columbia.edu](https://news.columbia.edu/news/guide-columbia-student-clubs-and-how-get-involved))",
+    "citations": [
+      {
+        "url": "https://lionhub.columbia.edu/club_signup?order=name_asc&view=all",
+        "title": "Columbia",
+        "snippet": "([lionhub.columbia.edu](https://lionhub.columbia.edu/club_signup?order=name_asc&view=all&utm_source=openai))"
+      },
+      {
+        "url": "https://news.columbia.edu/news/guide-columbia-student-clubs-and-how-get-involved",
+        "title": "A Guide to Columbia Student Clubs and How to Get Involved | Columbia News",
+        "snippet": "([news.columbia.edu](https://news.columbia.edu/news/guide-columbia-student-clubs-and-how-get-involved))"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-12T23:41:14.162Z"
+  }
+}

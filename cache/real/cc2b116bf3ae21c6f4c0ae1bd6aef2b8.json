@@ -1,0 +1,42 @@
+{
+  "key": {
+    "v": 2,
+    "engine": "chatgpt",
+    "query": "I'm looking for things to do on campus at Columbia, ideally all in one place. How do I find out what's going on?",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 1,
+    "model": "gpt-6.1-terra",
+    "stringChatGpt": false
+  },
+  "saved_at": "2026-12-12T23:42:19.590Z",
+  "value": {
+    "engine": "chatgpt",
+    "query": "I'm looking for things to do on campus at Columbia, ideally all in one place. How do I find out what's going on?",
+    "run": 1,
+    "text": "Start with **Columbia’s University Events Calendar**—it’s the closest thing to a one-stop listing for lectures, concerts, performances, sports and more. You can filter by date, campus, event type and audience; choose **Morningside** if that’s the campus you mean. ([events.columbia.edu](https://events.columbia.edu/cal/main/showEventList.rdo;jsessionid=aypS9C8ChQpsaRN3bP7mASrVKnFsI8s2aepygOQn.calprdapp05))\n\nFor student-run activities, also check **LionHub**, Columbia’s student-organization hub. It’s useful for discovering clubs that match your interests. The university calendar also links to other school-specific calendars, so no single list necessarily catches everything. ([esc.studentgroups.columbia.edu](https://esc.studentgroups.columbia.edu/content/student-life-0))\n\nBefore going, check the event listing for registration and access requirements. The university calendar currently displays a maintenance notice saying registrations aren’t being recorded, so you may want to confirm directly with the organizer. ([events.columbia.edu](https://events.columbia.edu/cal/main/showEventList.rdo;jsessionid=aypS9C8ChQpsaRN3bP7mASrVKnFsI8s2aepygOQn.calprdapp05))",
+    "citations": [
+      {
+        "url": "https://events.columbia.edu/cal/main/showEventList.rdo;jsessionid=aypS9C8ChQpsaRN3bP7mASrVKnFsI8s2aepygOQn.calprdapp05",
+        "title": "Columbia University Events Calendar",
+        "snippet": "([events.columbia.edu](https://events.columbia.edu/cal/main/showEventList.rdo;jsessionid=aypS9C8ChQpsaRN3bP7mASrVKnFsI8s2aepygOQn.calprdapp05))"
+      },
+      {
+        "url": "https://esc.studentgroups.columbia.edu/content/student-life-0",
+        "title": "Student Life | Engineering Student Council",
+        "snippet": "([esc.studentgroups.columbia.edu](https://esc.studentgroups.columbia.edu/content/student-life-0))"
+      },
+      {
+        "url": "https://events.columbia.edu/cal/main/showEventList.rdo;jsessionid=aypS9C8ChQpsaRN3bP7mASrVKnFsI8s2aepygOQn.calprdapp05",
+        "title": "Columbia University Events Calendar",
+        "snippet": "([events.columbia.edu](https://events.columbia.edu/cal/main/showEventList.rdo;jsessionid=aypS9C8ChQpsaRN3bP7mASrVKnFsI8s2aepygOQn.calprdapp05))"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-12T23:42:06.952Z"
+  }
+}

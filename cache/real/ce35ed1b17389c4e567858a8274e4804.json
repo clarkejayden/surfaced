@@ -1,0 +1,37 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "I'm trying to keep track of club application deadlines at Columbia. Where can I check them?",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 0
+  },
+  "saved_at": "2026-12-12T23:40:00.450Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "I'm trying to keep track of club application deadlines at Columbia. Where can I check them?",
+    "run": 0,
+    "text": " There is no single master calendar for individual club applications at Columbia because each student organization runs its own recruitment timeline—some recruit at the start of the fall and spring semesters, while others have rolling admissions or year-round open membership.\n\nTo track down specific deadlines, check these resources depending on whether you are joining or starting a club:\n\n- Club Directories & Social Media: Browse the Columbia Undergraduate Admissions Student Groups directory to find organization names, then check each club's Instagram page, website, or email list for exact application release and due dates.\n- Campus Fairs & Student Life: Keep an eye on Activities Day announcements and resources through Columbia College and SEAS Student Life (or email engagement@columbia.edu) for major recruitment pushes at the start of each term.\n- Starting a New Club at CBS: If you are looking to launch a new student club at Columbia Business School, check the CBS New Club Application Process page for exact window dates (for instance, the spring window opens January 29, 2027, with meetings/endorsements due February 26, 2027, and applications closing March 26, 2027).\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://undergrad.admissions.columbia.edu/life/here/clubs/listings",
+        "title": "Student Groups - Columbia Undergraduate Admissions"
+      },
+      {
+        "url": "https://students.business.columbia.edu/osa/sle/student-clubs/new-club-process",
+        "title": "New Club Application Process - CBS Students - Columbia University"
+      },
+      {
+        "url": "https://www.cc-seas.columbia.edu/studentlife/resources",
+        "title": "Student Clubs and Organizations"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-12T23:39:55.965Z"
+  }
+}

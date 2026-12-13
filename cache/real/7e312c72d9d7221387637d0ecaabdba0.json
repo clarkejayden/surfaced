@@ -1,0 +1,37 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "I'm looking for things to do on campus at Columbia this week. How do I find out what's going on?",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 0
+  },
+  "saved_at": "2026-12-12T23:24:25.454Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "I'm looking for things to do on campus at Columbia this week. How do I find out what's going on?",
+    "run": 0,
+    "text": "To see what's happening on Columbia University's campus in New York City this week, check the central university listings and specific campus venue schedules :\n\n- Columbia University Events Calendar (UEC): This is the main university-wide listing (powered by Bedework) where departments, schools, and organizations post public and ticketed events. You can find details about it through the Columbia IT Event Calendar Service.\n- University Life Events Council (ULEC): If you're looking for student-focused community programming, mixers, and campus traditions, browse the Columbia University Life Events Council.\n- Wallach Art Gallery: Located in the Lenfest Center for the Arts (615 W 129th St), this free gallery hosts rotating exhibitions and performances. Check current shows and hours on the Columbia Wallach Art Gallery Exhibitions page (typically open Wednesday–Sunday, 12:00 PM – 6:00 PM).\n- Columbia-Affiliated Talks & Performances: Keep an eye out for talks and events tied to Columbia faculty and campus organizations in New York, such as The New AI with Columbia robotics professor Hod Lipson on Tuesday, December 15, 2026.\n\nKeep in mind that mid-December falls around finals and end-of-semester wrapping up, so campus event volume can be lighter than during the regular class weeks, and certain buildings or events may require registration or campus affiliation.\n\nIf you share a bit more about what you're looking for, I can point you toward the best options:\n\n- Your connection to campus (current student, alum, or general visitor)\n- Types of activities you enjoy (lectures, art exhibitions, live performances, social mixers)\n- Specific days you're free this week\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://www.cuit.columbia.edu/event-calendar-service",
+        "title": "Event Calendar Service | Columbia University Information Technology"
+      },
+      {
+        "url": "https://wallach.columbia.edu/exhibitions",
+        "title": "EXHIBITIONS - Wallach Art Gallery - Columbia University"
+      },
+      {
+        "url": "https://universitylife.columbia.edu/events-council",
+        "title": "University Life Events Council"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-12T23:24:18.370Z"
+  }
+}

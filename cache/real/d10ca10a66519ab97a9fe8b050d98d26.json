@@ -1,0 +1,37 @@
+{
+  "key": {
+    "v": 2,
+    "engine": "chatgpt",
+    "query": "I'm a student looking for club events to go to at Columbia, ideally all in one place. Where can I find them?",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 0,
+    "model": "gpt-6.1-terra",
+    "stringChatGpt": false
+  },
+  "saved_at": "2026-12-12T23:39:38.512Z",
+  "value": {
+    "engine": "chatgpt",
+    "query": "I'm a student looking for club events to go to at Columbia, ideally all in one place. Where can I find them?",
+    "run": 0,
+    "text": "Start with **LionHub’s events calendar** for Columbia’s undergraduate student organizations. You can also browse its group directory to find clubs that match your interests. ([lionhub.columbia.edu](https://lionhub.columbia.edu/events))\n\nFor another way to browse, **Wat2Do’s Columbia club directory** lists clubs and their events, with filters for interests such as arts, games, and community service. ([columbia.wat2do.io](https://columbia.wat2do.io/clubs?utm_source=openai))\n\nNeither is guaranteed to have every event, so it’s worth checking a club’s own announcements if you find one you like.",
+    "citations": [
+      {
+        "url": "https://lionhub.columbia.edu/events",
+        "title": "Events List",
+        "snippet": "([lionhub.columbia.edu](https://lionhub.columbia.edu/events))"
+      },
+      {
+        "url": "https://columbia.wat2do.io/clubs",
+        "title": "Columbia University Clubs & Student Groups | Wat2Do",
+        "snippet": "([columbia.wat2do.io](https://columbia.wat2do.io/clubs?utm_source=openai))"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-12T23:39:27.989Z"
+  }
+}

@@ -1,0 +1,272 @@
+[
+  {
+    "id": "validation1.date_night.1",
+    "intent": "date_night",
+    "text": "walk-in dinner for two near Gansevoort Street",
+    "qualifier": "",
+    "phrasing": "short",
+    "split": "holdout",
+    "fast_mode": false
+  },
+  {
+    "id": "validation1.date_night.2",
+    "intent": "date_night",
+    "text": "romantic restaurants with a patio in the Meatpacking District",
+    "qualifier": "",
+    "phrasing": "short",
+    "split": "holdout",
+    "fast_mode": false
+  },
+  {
+    "id": "validation1.date_night.3",
+    "intent": "date_night",
+    "text": "where to split dessert on a date near the Whitney Museum",
+    "qualifier": "",
+    "phrasing": "short",
+    "split": "holdout",
+    "fast_mode": false
+  },
+  {
+    "id": "validation1.date_night.4",
+    "intent": "date_night",
+    "text": "Meatpacking restaurants with bar seats for a date",
+    "qualifier": "",
+    "phrasing": "short",
+    "split": "holdout",
+    "fast_mode": false
+  },
+  {
+    "id": "validation1.date_night.5",
+    "intent": "date_night",
+    "text": "Sunday night dinner for two in Meatpacking NYC",
+    "qualifier": "",
+    "phrasing": "short",
+    "split": "holdout",
+    "fast_mode": false
+  },
+  {
+    "id": "validation1.date_night.6",
+    "intent": "date_night",
+    "text": "places for a dinner date before a show at Little Island",
+    "qualifier": "",
+    "phrasing": "short",
+    "split": "holdout",
+    "fast_mode": false
+  },
+  {
+    "id": "validation1.cheap_eats.1",
+    "intent": "cheap_eats",
+    "text": "under $15 breakfast in the Meatpacking District",
+    "qualifier": "",
+    "phrasing": "short",
+    "split": "holdout",
+    "fast_mode": false
+  },
+  {
+    "id": "validation1.cheap_eats.2",
+    "intent": "cheap_eats",
+    "text": "cheap dumplings near Chelsea Market NYC",
+    "qualifier": "",
+    "phrasing": "short",
+    "split": "holdout",
+    "fast_mode": false
+  },
+  {
+    "id": "validation1.cheap_eats.3",
+    "intent": "cheap_eats",
+    "text": "best cheap burger near the Whitney Museum",
+    "qualifier": "",
+    "phrasing": "short",
+    "split": "holdout",
+    "fast_mode": false
+  },
+  {
+    "id": "validation1.cheap_eats.4",
+    "intent": "cheap_eats",
+    "text": "budget-friendly dinner around Washington Street in Meatpacking",
+    "qualifier": "",
+    "phrasing": "short",
+    "split": "holdout",
+    "fast_mode": false
+  },
+  {
+    "id": "validation1.cheap_eats.5",
+    "intent": "cheap_eats",
+    "text": "affordable food near the High Line after 9 pm",
+    "qualifier": "",
+    "phrasing": "short",
+    "split": "holdout",
+    "fast_mode": false
+  },
+  {
+    "id": "validation1.cheap_eats.6",
+    "intent": "cheap_eats",
+    "text": "where to get an inexpensive vegetarian meal near Little Island",
+    "qualifier": "",
+    "phrasing": "short",
+    "split": "holdout",
+    "fast_mode": false
+  },
+  {
+    "id": "validation1.group_dinner.1",
+    "intent": "group_dinner",
+    "text": "family-style dinner in the Meatpacking District NYC",
+    "qualifier": "",
+    "phrasing": "short",
+    "split": "holdout",
+    "fast_mode": false
+  },
+  {
+    "id": "validation1.group_dinner.2",
+    "intent": "group_dinner",
+    "text": "Meatpacking restaurants with a private room for twelve",
+    "qualifier": "",
+    "phrasing": "short",
+    "split": "holdout",
+    "fast_mode": false
+  },
+  {
+    "id": "validation1.group_dinner.3",
+    "intent": "group_dinner",
+    "text": "where to eat with kids and grandparents near the Whitney Museum",
+    "qualifier": "",
+    "phrasing": "short",
+    "split": "holdout",
+    "fast_mode": false
+  },
+  {
+    "id": "validation1.group_dinner.4",
+    "intent": "group_dinner",
+    "text": "team dinner near Chelsea Market with vegan options",
+    "qualifier": "",
+    "phrasing": "short",
+    "split": "holdout",
+    "fast_mode": false
+  },
+  {
+    "id": "validation1.group_dinner.5",
+    "intent": "group_dinner",
+    "text": "group dinner before a Little Island show",
+    "qualifier": "",
+    "phrasing": "short",
+    "split": "holdout",
+    "fast_mode": false
+  },
+  {
+    "id": "validation1.group_dinner.6",
+    "intent": "group_dinner",
+    "text": "casual spot for a birthday dinner with five friends in Meatpacking",
+    "qualifier": "",
+    "phrasing": "short",
+    "split": "holdout",
+    "fast_mode": false
+  },
+  {
+    "id": "validation1.quick_lunch.1",
+    "intent": "quick_lunch",
+    "text": "takeout sushi near the Whitney Museum",
+    "qualifier": "",
+    "phrasing": "short",
+    "split": "holdout",
+    "fast_mode": false
+  },
+  {
+    "id": "validation1.quick_lunch.2",
+    "intent": "quick_lunch",
+    "text": "quick weekday soup and sandwich near Chelsea Market",
+    "qualifier": "",
+    "phrasing": "short",
+    "split": "holdout",
+    "fast_mode": false
+  },
+  {
+    "id": "validation1.quick_lunch.3",
+    "intent": "quick_lunch",
+    "text": "where to pick up lunch before walking the High Line from Gansevoort",
+    "qualifier": "",
+    "phrasing": "short",
+    "split": "holdout",
+    "fast_mode": false
+  },
+  {
+    "id": "validation1.quick_lunch.4",
+    "intent": "quick_lunch",
+    "text": "lunch near Little Island with counter service",
+    "qualifier": "",
+    "phrasing": "short",
+    "split": "holdout",
+    "fast_mode": false
+  },
+  {
+    "id": "validation1.quick_lunch.5",
+    "intent": "quick_lunch",
+    "text": "fast vegetarian lunch in the Meatpacking District",
+    "qualifier": "",
+    "phrasing": "short",
+    "split": "holdout",
+    "fast_mode": false
+  },
+  {
+    "id": "validation1.quick_lunch.6",
+    "intent": "quick_lunch",
+    "text": "good takeaway lunch around Ninth Avenue and West 14th",
+    "qualifier": "",
+    "phrasing": "short",
+    "split": "holdout",
+    "fast_mode": false
+  },
+  {
+    "id": "validation1.drinks.1",
+    "intent": "drinks",
+    "text": "where to get a martini in the Meatpacking District",
+    "qualifier": "",
+    "phrasing": "short",
+    "split": "holdout",
+    "fast_mode": false
+  },
+  {
+    "id": "validation1.drinks.2",
+    "intent": "drinks",
+    "text": "wine bars near Washington Street and Gansevoort",
+    "qualifier": "",
+    "phrasing": "short",
+    "split": "holdout",
+    "fast_mode": false
+  },
+  {
+    "id": "validation1.drinks.3",
+    "intent": "drinks",
+    "text": "bars in Meatpacking that have mocktails",
+    "qualifier": "",
+    "phrasing": "short",
+    "split": "holdout",
+    "fast_mode": false
+  },
+  {
+    "id": "validation1.drinks.4",
+    "intent": "drinks",
+    "text": "drinks for a group after a show at Little Island",
+    "qualifier": "",
+    "phrasing": "short",
+    "split": "holdout",
+    "fast_mode": false
+  },
+  {
+    "id": "validation1.drinks.5",
+    "intent": "drinks",
+    "text": "where to get draft beer near the Whitney Museum",
+    "qualifier": "",
+    "phrasing": "short",
+    "split": "holdout",
+    "fast_mode": false
+  },
+  {
+    "id": "validation1.drinks.6",
+    "intent": "drinks",
+    "text": "Meatpacking bars for a drink after midnight",
+    "qualifier": "",
+    "phrasing": "short",
+    "split": "holdout",
+    "fast_mode": false
+  }
+]

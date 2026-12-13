@@ -1,0 +1,42 @@
+{
+  "key": {
+    "v": 2,
+    "engine": "chatgpt",
+    "query": "I want an app or website that shows student club events at Columbia as a first-year. Is there one you'd recommend?",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 2,
+    "model": "gpt-6.1-terra",
+    "stringChatGpt": false
+  },
+  "saved_at": "2026-12-12T23:43:24.178Z",
+  "value": {
+    "engine": "chatgpt",
+    "query": "I want an app or website that shows student club events at Columbia as a first-year. Is there one you'd recommend?",
+    "run": 2,
+    "text": "Yes—I’d start with **Columbia LionHub**. It’s Columbia’s platform for undergraduates to discover student organizations and find campus events, so it’s a good fit for exploring clubs as a first-year. ([play.google.com](https://play.google.com/store/apps/details?hl=en_US&id=com.novalsys.columbia))\n\n- **Website:** Open LionHub to browse upcoming events and sign in. ([lionhub.columbia.edu](https://lionhub.columbia.edu/home_login))\n- **App:** Search for *Columbia LionHub* on the App Store or Google Play. ([apps.apple.com](https://apps.apple.com/us/app/columbia-lionhub/id6789559102?platform=ipad&utm_source=openai))\n\nI’d browse a few clubs that sound interesting, then look for their introductory meetings or upcoming events.",
+    "citations": [
+      {
+        "url": "https://play.google.com/store/apps/details?hl=en_US&id=com.novalsys.columbia",
+        "title": "Columbia LionHub - Apps on Google Play",
+        "snippet": "([play.google.com](https://play.google.com/store/apps/details?hl=en_US&id=com.novalsys.columbia))"
+      },
+      {
+        "url": "https://lionhub.columbia.edu/home_login",
+        "title": "Login",
+        "snippet": "([lionhub.columbia.edu](https://lionhub.columbia.edu/home_login))"
+      },
+      {
+        "url": "https://apps.apple.com/us/app/columbia-lionhub/id6789559102?platform=ipad",
+        "title": "‎Columbia LionHub App - App Store",
+        "snippet": "([apps.apple.com](https://apps.apple.com/us/app/columbia-lionhub/id6789559102?platform=ipad&utm_source=openai))"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-12T23:43:12.795Z"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "student club events at Columbia this week",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 2
+  },
+  "saved_at": "2026-12-12T23:42:14.755Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "student club events at Columbia this week",
+    "run": 2,
+    "text": "Here are the scheduled student club and campus arts events at Columbia University in New York City for this week (December 12–19, 2026):\n\n- CMTS Presents: Dogfight: Student musical theater production running December 12–13, 2026, at Roone Arledge Auditorium (tickets $8.50–$18.50). Check the Columbia Arts Initiative Events Calendar for showtimes and details.\n- Collegium Musicum Winter Concert: Renaissance choral music performance on Monday, December 14, 2026, at 4:30 PM at St. Hilda's and Hugh's School (free admission). More info is listed on the Columbia Arts Initiative Events Calendar.\n\n(Note: Because mid-December typically falls right around finals and winter break at Columbia, club schedules are lighter than usual, and some student organization meetings are private or listed only on internal student portals.)\n\nIf you tell me your student status (current Columbia student, guest, alumni) and interests (theater, music, debate, cultural clubs, etc.), I can help you spot more relevant campus listings or check for additional public events.\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://artsinitiative.columbia.edu/events/",
+        "title": "Events Calendar"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-12T23:42:10.519Z"
+  }
+}

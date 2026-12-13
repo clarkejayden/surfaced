@@ -1,0 +1,41 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "I'm looking for things to do on campus at Columbia this week. How do I find out what's going on?",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 2
+  },
+  "saved_at": "2026-12-12T23:43:32.704Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "I'm looking for things to do on campus at Columbia this week. How do I find out what's going on?",
+    "run": 2,
+    "text": "To find out what's happening on Columbia University's campuses in New York City this week, check the university's event listings and individual department calendars directly , as campus activity often slows down around mid-December final exams and winter break.\n\n#### Where to Check for Events\n\n- School of the Arts Events: Browse upcoming theatre, film, and arts performances hosted through Columbia School of the Arts Theatre Events.\n- Departmental & Campus Seminars: Check specific school calendars—like Columbia Mailman School of Public Health Upcoming Events—for lectures, seminars, and community talks.\n- Campus Visitor Info & Access: Because Columbia updates visitor access policies and campus gates periodically, check official campus visitor guidance before heading over if you aren't a current student, faculty, or staff member.\n\n#### A Few Columbia-Connected Listings Around NYC This Week\n\n- The New AI: A talk on artificial intelligence and robotics featuring Columbia Creative Machines Lab director Hod Lipson on Tuesday, December 15, 2026, starting at 7:00 PM at Bohemian National Hall (321 E 73rd St, Upper East Side).\n- Environmental Health Sciences Seminar: A guest seminar with Arnab Ghosh on Thursday, December 17, 2026, from 11:30 AM to 12:30 PM at the Allan Rosenfield Building (722 W 168th St, Washington Heights).\n\nIf you tell me what kind of events you enjoy (lectures, arts/performances, sports, or general campus visits) and which campus area you prefer (Morningside Heights, Manhattanville, or the Medical Center), I can help narrow down relevant options and check current schedules.\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://arts.columbia.edu/programs-study/theatre/events",
+        "title": "Theatre Events - Columbia School of the Arts"
+      },
+      {
+        "url": "https://www.publichealth.columbia.edu/about-us/events/upcoming-events",
+        "title": "Upcoming Events | Columbia University Mailman School of Public ..."
+      },
+      {
+        "url": "https://www.bohemianbenevolent.org/upcoming-events/the-new-ai",
+        "title": "The New AI"
+      },
+      {
+        "url": "https://universitylife.columbia.edu/events",
+        "title": "event listings"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-12T23:43:28.592Z"
+  }
+}

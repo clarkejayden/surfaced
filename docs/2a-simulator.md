@@ -365,11 +365,99 @@ sides has a measured zero rate only when matched answers exist. Check
 Use `CACHE_ONLY=1` to replay saved generations.
 
 If both baseline arrays already exist, compare them directly without model calls.
-Pass one engine and the same evaluation split per file for an engine-specific result.
+Pass the same evaluation split in both files. A third file, `[real-repeat.json]`,
+is optional and contains an independent reference repeat. Append
+`--target <business-id>` to include target detection for each comparison.
 
 ```sh
-node --import tsx src/simulator/cli.ts compare cache/raw/audit/real.json cache/raw/audit/simulated-before.json
+node --import tsx src/simulator/cli.ts compare real.json simulated-before.json --target pastis
+node --import tsx src/simulator/cli.ts compare real.json simulated-before.json real-repeat.json --target pastis
 ```
+
+`target_detection` appears under `simulated_vs_real` and under
+`real_repeat_vs_real` when a repeat is supplied. `calibrate` includes it
+automatically per engine using the plan’s `target_business_id`. Saved
+comparisons count each distinct question and engine once, even across repeats.
+A side is positive if any `ok` answer names the target. A scorable reference
+gives a positive or negative label. `no_scorable_real` counts cells with
+reference rows and no `ok` answer. `comparison_only` counts cells without
+reference rows. For planned questions with no rows on either side of
+`calibrate`, see `no_scored_real_prompt_ids`.
+
+On a real-positive question, a scorable comparison that omits the target is a
+miss. An absent, abstaining, errored or unknown-status comparison with no
+`ok` answer is `unscorable_comparison`. For real negatives, a scorable
+comparison yields a false positive or a correct negative, with a separate count
+for unscorable comparisons. Recall divides catches by paired scorable positives.
+Recovery divides catches by all observed reference positives. Both show their
+numerator (`count`) and denominator (`of`), with a null rate when `of` is zero.
+
+In the 30-question Pastis discovery validation, Google named Pastis on two
+questions. Haiku missed one and had only abstentions on the other. The report
+shows recall of 0/1 and recovery of 0/2. Of the 28 reference negatives, 22 were
+correct negatives and six had no scorable comparison. [Public run labels](https://github.com/clarkejayden/surfaced/blob/8101d83/cache/real/pastis-discovery-validation/observations.json)
+
+## Forecast a repeated merchant question
+
+`forecast-repeat` is an opt-in, offline research baseline for one future
+scorable Google AI Mode answer under unchanged conditions. Run the included
+example from the repository root:
+
+```sh
+node --import tsx src/simulator/cli.ts forecast-repeat cache/real/pastis-repeat-forecast/example-plan.json
+```
+
+To replay the deployed app’s ten fast-mode Pastis questions, use the [merchant audit example](../cache/real/pastis-repeat-forecast/example-merchant-recheck.json) in place of `example-plan.json`. Its output uses the app’s saved labels, which can include place cards. The [evaluation](../cache/real/pastis-repeat-forecast/README.md#check-against-the-deployed-apps-audit-exports) compares that forecast with the later captured recheck.
+
+Copy the example plan and set these fields. Paths are relative to the plan.
+
+- `exact` points to the audit supplying the latest exact observations. Each
+  audit entry has a `prompts` file (an array with `id`, `text` and `intent`)
+  and a `records` file (shared real `AnswerRecord[]`). The command uses this
+  batch for the exact counts, even when its rows are partial or missing.
+- `history` lists the batches supplying the prior, collected as of the
+  forecast. Include `exact` once in `history` if its other questions belong
+  in the prior. Keep each collection in its own entry so its run indices can
+  start at zero. Repeated collections pool by identical question text. Each
+  resulting question rate gets equal weight regardless of the number of runs.
+  The forecast question's text is excluded across every historical batch,
+  including under alternate IDs. Keep the original run indices and capture
+  times. Duplicate slots in a batch, repeated history files, and historical
+  copies with the same question, run and capture time are rejected. IDs must
+  keep the same text. Text aliases must agree on intent, and ambiguous
+  case/whitespace variants or duplicate text within a batch are rejected.
+- `scope` declares one common audit area (location, coordinates/radius and
+  language as applicable), `training_pool` (merchant/profile and question
+  cohort), `venue_ids` (canonical IDs scored in every batch), and
+  `mention_definition`. Verify the scope against existing batch metadata and
+  the scoring registry before combining files. Shared records alone cannot
+  establish geography, profile, roster coverage, session settings, label
+  rules, or whether a re-export was relabeled or retimestamped. Use separate
+  plans for different scopes. Real ChatGPT rows in a mixed export are ignored.
+- Use `text_only` for uniformly text-scored labels, as in the research
+  example. For standard audit exports that count a name in prose or on a
+  place card, use `exported_mentions` consistently for every input. The
+  command reads saved labels and identifies the resulting event as an exported
+  mention that may include cards. Keep the same label rule across all batches.
+- Optionally select `question_ids` from the exact prompt file and `venue_ids`
+  from the scope. Omitting either selection includes all IDs in that list.
+  Selections limit the output and leave the historical pool intact.
+
+The JSON report includes `exact.recorded`, `exact.scorable`, `exact.mentions`,
+and the prior probability and contributing question counts. Only `ok` answers
+enter the scorable denominator. A scorable answer with no mention contributes
+a genuine zero. The prior averages the per-question rates for matching intents
+plus one vote from the all-intent mean, following the [sealed method and
+evaluation](../cache/real/pastis-repeat-forecast/README.md). With one other
+scorable question, its rate is the prior, even at 0 or 1. `repeat_forecast`
+weights the prior as two pseudo-answers. `history_only` returns the prior
+when the exact audit has no scorable answer. `insufficient_data` returns a
+null probability when there are no other scorable historical questions.
+
+The benchmark enriched a same-day Meatpacking sample with previously positive
+questions. Both Pastis-only Brier comparison intervals included zero. Use this
+baseline for unchanged merchant reruns. Website-edit lift requires separate
+evidence, and performance on new questions remains unmeasured.
 
 ## Replays and live reference collection
 

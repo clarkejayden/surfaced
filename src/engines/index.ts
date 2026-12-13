@@ -37,13 +37,27 @@ export function engineAvailable(engine: EngineId): boolean {
   return engine === "google_ai_mode" ? hasStringKey() : hasChatGpt();
 }
 
-/** Ask one engine once. `run` is part of the cache key, so repeats are separate answers. */
-export async function askEngine(engine: EngineId, query: string, area: AreaSpec, run: number): Promise<EngineAnswer> {
-  const key = { v: 1, engine, query, location: area.location, coordinates: area.coordinates, run };
+export interface AskOptions {
+  /** How many times to try a ChatGPT answer that comes back without a web search. */
+  chatGptAttempts?: number;
+  /**
+   * Marks a re-check: joins the cache key, so the engine is asked again instead
+   * of replaying an earlier answer. Without it a re-check could never show a change.
+   */
+  asOf?: string;
+}
+
+/** The cache key for one answer. `run` and `asOf` keep repeats and re-checks separate. */
+export function answerCacheKey(engine: EngineId, query: string, area: AreaSpec, run: number, asOf?: string) {
+  const key = { v: 1, engine, query, location: area.location, coordinates: area.coordinates, run, ...(asOf ? { asOf } : {}) };
   // Older ChatGPT answers may predate the required search or use a different model.
-  const cacheKey = engine === "chatgpt"
-    ? { ...key, v: 2, model: openAIModel(), stringChatGpt: process.env.STRING_CHATGPT === "1" }
-    : key;
+  return engine === "chatgpt" ? { ...key, v: 2, model: openAIModel(), stringChatGpt: process.env.STRING_CHATGPT === "1" } : key;
+}
+
+/** Ask one engine once. `run` is part of the cache key, so repeats are separate answers. */
+export async function askEngine(engine: EngineId, query: string, area: AreaSpec, run: number, opts: AskOptions = {}): Promise<EngineAnswer> {
+  const { chatGptAttempts } = opts;
+  const cacheKey = answerCacheKey(engine, query, area, run, opts.asOf);
   const answer = await cached("real", cacheKey, async (): Promise<EngineAnswer> => {
     const fetched_at = new Date().toISOString();
     if (engine === "google_ai_mode") {
@@ -60,7 +74,7 @@ export async function askEngine(engine: EngineId, query: string, area: AreaSpec,
         fetched_at,
       };
     }
-    const a = await askChatGpt(query, NYC);
+    const a = await askChatGpt(query, NYC, chatGptAttempts);
     return {
       engine,
       query,

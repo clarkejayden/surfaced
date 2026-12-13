@@ -1,0 +1,37 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "I'm looking for things to do on campus at Columbia as a first-year. How do I find out what's going on?",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 1
+  },
+  "saved_at": "2026-12-12T23:42:03.805Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "I'm looking for things to do on campus at Columbia as a first-year. How do I find out what's going on?",
+    "run": 1,
+    "text": "As a first-year at Columbia in Morningside Heights, the easiest way to find what’s happening is to check campus event calendars, explore student club directories, and follow your residence hall and student council feeds .\n\n- Arts & Performances: Browse the Arts Initiative at Columbia University Events Calendar for student theater, concerts, and discounted or free tickets to campus and NYC shows.\n- Clubs & Organizations: Look through the Columbia Undergraduate Admissions Clubs & Organizations page to get a feel for the 500+ groups—ranging from intramural sports and culinary societies to service projects and performance groups.\n- Orientation & Cohort Programs: Check Columbia New Student Orientation for cohort updates, campus traditions, and student life social handles.\n- Dorm & Peer Networks: Pay attention to emails and group chats from your Orientation Leaders, RAs, and first-year class councils—they usually post the most low-key, last-minute study breaks, mixers, and campus hangouts.\n\nTell me a little about what you're into (like theater, sports, volunteering, casual hangouts, or studying off-dorm) so I can point you toward specific campus spots or groups.\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://www.cc-seas.columbia.edu/orientation",
+        "title": "New Student Orientation"
+      },
+      {
+        "url": "https://artsinitiative.columbia.edu/events/",
+        "title": "Events Calendar - Arts Initiative at Columbia University"
+      },
+      {
+        "url": "https://undergrad.admissions.columbia.edu/life/here/clubs",
+        "title": "Clubs & Organizations | Columbia Undergraduate Admissions"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-12T23:41:59.832Z"
+  }
+}

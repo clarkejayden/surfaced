@@ -1,0 +1,37 @@
+{
+  "key": {
+    "v": 2,
+    "engine": "chatgpt",
+    "query": "student club events at Columbia all in one place",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 0,
+    "model": "gpt-6.1-terra",
+    "stringChatGpt": false
+  },
+  "saved_at": "2026-12-12T23:39:27.987Z",
+  "value": {
+    "engine": "chatgpt",
+    "query": "student club events at Columbia all in one place",
+    "run": 0,
+    "text": "For Columbia University, try **LionHub**—Columbia’s student-organization hub, where undergraduates can find club events and search for groups. ([esc.studentgroups.columbia.edu](https://esc.studentgroups.columbia.edu/content/student-life-0))\n\nFor another event feed, **Wat2Do’s Columbia events page** lists club events alongside workshops, free food, parties, and career events. ([columbia.wat2do.io](https://columbia.wat2do.io/events?utm_source=openai))\n\nNeither is guaranteed to have every event, so check individual clubs’ channels too.",
+    "citations": [
+      {
+        "url": "https://esc.studentgroups.columbia.edu/content/student-life-0",
+        "title": "Student Life | Engineering Student Council",
+        "snippet": "([esc.studentgroups.columbia.edu](https://esc.studentgroups.columbia.edu/content/student-life-0))"
+      },
+      {
+        "url": "https://columbia.wat2do.io/events",
+        "title": "Columbia University Networking and Social Opportunities",
+        "snippet": "([columbia.wat2do.io](https://columbia.wat2do.io/events?utm_source=openai))"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-12T23:39:16.339Z"
+  }
+}

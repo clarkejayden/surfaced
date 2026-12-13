@@ -12,11 +12,12 @@ export async function getSample(): Promise<DashboardData> {
 export async function getReport(id: string): Promise<DashboardData> {
   if (!/^[a-z0-9_-]+$/.test(id)) throw new Error("Unknown report");
   const r = await fetch(`/reports/${id}.json`);
-  if (!r.ok) throw new Error(`Couldn't open that report (HTTP ${r.status}).`);
+  // A missing file can come back as the app's own page with a 200, so check it's JSON.
+  if (!r.ok || !r.headers.get("content-type")?.includes("json")) throw new Error(`There's no saved report called “${id}”.`);
   return r.json();
 }
 
-export async function startRun(business: string, opts: { website?: string; sample?: boolean; mode?: "fast" | "full" } = {}) {
+export async function startRun(business: string, opts: { website?: string; sample?: boolean; mode?: "fast" | "full"; fresh?: boolean } = {}) {
   const r = await fetch("/api/runs", {
     method: "POST",
     headers: { "content-type": "application/json" },
@@ -132,4 +133,91 @@ export async function startPlan(businessId: string): Promise<{ run_id: string }>
   const body = await r.json();
   if (!r.ok) throw new Error(body.error ?? `HTTP ${r.status}`);
   return body;
+}
+
+/** A site with the Surfaced snippet (src/sites/sites.ts), as the dashboard sees it. */
+export interface SiteInfo {
+  site_key: string;
+  business_id: string;
+  installed_on?: string;
+  last_seen?: string;
+  published: Array<{ id: string; title: string; text: string; published_at: string }>;
+  snippet_src: string;
+}
+
+/** Our demo restaurant's site: open, and already installed on /demo/harbor_test_kitchen. */
+export const DEMO_SITE = { business_id: "harbor_test_kitchen", site_key: "demo-harbor-test-kitchen", page: "/demo/harbor_test_kitchen" };
+
+/** The owner's install for this business in this browser: the public site key and the secret owner token. */
+export function savedSite(businessId: string): { site_key: string; owner_token?: string } | null {
+  if (businessId === DEMO_SITE.business_id) return { site_key: DEMO_SITE.site_key };
+  try {
+    return JSON.parse(localStorage.getItem(`surfaced:site:${businessId}`) ?? "null");
+  } catch {
+    return null;
+  }
+}
+
+export async function installSite(businessId: string, businessName: string): Promise<SiteInfo> {
+  const r = await fetch("/api/sites", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ business_id: businessId, business_name: businessName }) });
+  const body = await r.json();
+  if (!r.ok) throw new Error(body.error ?? `HTTP ${r.status}`);
+  localStorage.setItem(`surfaced:site:${businessId}`, JSON.stringify({ site_key: body.site_key, owner_token: body.owner_token }));
+  return body;
+}
+
+export async function getSite(siteKey: string): Promise<SiteInfo | null> {
+  const r = await fetch(`/api/sites/${encodeURIComponent(siteKey)}`);
+  return r.ok ? r.json() : null;
+}
+
+export async function publishToSite(
+  site: { site_key: string; owner_token?: string },
+  fix: { fix_id: string; title: string; text: string; confirmed: boolean },
+): Promise<{ ok: true; site: SiteInfo } | { ok: false; error: string }> {
+  const r = await fetch(`/api/sites/${encodeURIComponent(site.site_key)}/publish`, {
+    method: "POST",
+    headers: { "content-type": "application/json", ...(site.owner_token ? { "x-surfaced-token": site.owner_token } : {}) },
+    body: JSON.stringify(fix),
+  });
+  const body = await r.json().catch(() => ({}));
+  return r.ok ? { ok: true, site: body } : { ok: false, error: body.error ?? `HTTP ${r.status}` };
+}
+
+export async function unpublishFromSite(site: { site_key: string; owner_token?: string }, fixId: string): Promise<void> {
+  await fetch(`/api/sites/${encodeURIComponent(site.site_key)}/publish/${encodeURIComponent(fixId)}`, {
+    method: "DELETE",
+    headers: site.owner_token ? { "x-surfaced-token": site.owner_token } : {},
+  });
+}
+
+/** The real page, rendered via String, with these fixes applied by the snippet's own code. */
+export async function previewPage(url: string, fixes: Array<{ id: string; title: string; text: string }>): Promise<{ ok: true; html: string } | { ok: false; error: string }> {
+  const r = await fetch("/api/preview", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ url, fixes }) });
+  if (!r.ok) return { ok: false, error: ((await r.json().catch(() => ({}))) as { error?: string }).error ?? `HTTP ${r.status}` };
+  return { ok: true, html: await r.text() };
+}
+
+/** History and alerts from a business's saved checks (src/pipeline/monitor.ts). */
+export interface MonitorInfo {
+  points: Array<{ key: string; created_at: string; mode: "fast" | "full"; questions: number; named: number; rate: number | null; replayed?: boolean }>;
+  alerts: Array<{ kind: string; good: boolean; text: string; at: string }>;
+  compared: { from: string; to: string } | null;
+  watching: boolean;
+  /** New York time: 0 = Sunday … 6 = Saturday, and the hour. */
+  schedule: { day: number; hour: number; last_run: string | null };
+  next_check: string;
+}
+
+export async function getMonitor(businessId: string): Promise<MonitorInfo | null> {
+  const r = await fetch(`/api/monitor/${encodeURIComponent(businessId)}`);
+  return r.ok ? r.json() : null;
+}
+
+/** Change the weekly schedule (on/off, day, hour New York time). */
+export async function setWatching(
+  businessId: string,
+  change: { weekly?: boolean; day?: number; hour?: number; business_name?: string; website?: string },
+): Promise<void> {
+  await fetch(`/api/monitor/${encodeURIComponent(businessId)}/watch`, { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify(change) });
 }

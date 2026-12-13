@@ -1,0 +1,52 @@
+{
+  "key": {
+    "v": 2,
+    "engine": "chatgpt",
+    "query": "clubs to join at Columbia this week",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 2,
+    "model": "gpt-6.1-terra",
+    "stringChatGpt": false
+  },
+  "saved_at": "2026-12-12T23:42:44.796Z",
+  "value": {
+    "engine": "chatgpt",
+    "query": "clubs to join at Columbia this week",
+    "run": 2,
+    "text": "Assuming you mean **Columbia University in New York**, here are a few groups you can meet or explore this weekend, December 12–13:\n\n### Events to check out\n\n- **Mexican Students Association & ChicanX Caucus:** Posada Navideña, with food, games and music, **Saturday, 7:30–9:30 p.m. in Lerner 477**. ([columbia.wat2do.io](https://columbia.wat2do.io/events/66295))\n- **Postcrypt Coffeehouse:** Bluegrass night **Saturday, 7:30–11:30 p.m. at St. Paul’s Chapel**; the ensemble plays at 9:30, followed by a jam. ([columbia.wat2do.io](https://columbia.wat2do.io/events/63324))\n- **Columbia University Formula Racing:** End-of-year potluck **Saturday, 7–9 p.m. in Shapiro Hall Lounge**. Check with the group before attending—the listing doesn’t specify whether newcomers are invited. ([columbia.wat2do.io](https://columbia.wat2do.io/events/61479))\n- **Chess:** A tournament hosted by **The Chinsta** starts with check-in **Sunday at 11:15 a.m. on the third floor of Uris Hall**. Registration is required; there’s an unrated section. ([columbia.wat2do.io](https://columbia.wat2do.io/events/66720))\n\nThese are chances to meet people, not necessarily club recruitment events. To actually sign up, search the **LionHub club directory** and use the Join button; check each group’s eligibility and application requirements. ([lionhub.columbia.edu](https://lionhub.columbia.edu/club_signup?view=all&utm_source=openai))\n\nAre you an undergraduate or graduate student, and what are you interested in—social clubs, sports, arts, career groups, or something else?",
+    "citations": [
+      {
+        "url": "https://columbia.wat2do.io/events/66295",
+        "title": "Posada Navideña at Columbia University | Wat2Do",
+        "snippet": "([columbia.wat2do.io](https://columbia.wat2do.io/events/66295))"
+      },
+      {
+        "url": "https://columbia.wat2do.io/events/63324",
+        "title": "Postcrypt Coffeehouse: Bluegrass Ensemble | Wat2Do",
+        "snippet": "([columbia.wat2do.io](https://columbia.wat2do.io/events/63324))"
+      },
+      {
+        "url": "https://columbia.wat2do.io/events/61479",
+        "title": "CUFR Holiday Party at Columbia University | Wat2Do",
+        "snippet": "([columbia.wat2do.io](https://columbia.wat2do.io/events/61479))"
+      },
+      {
+        "url": "https://columbia.wat2do.io/events/66720",
+        "title": "Chess Tournament at Columbia University | Wat2Do",
+        "snippet": "([columbia.wat2do.io](https://columbia.wat2do.io/events/66720))"
+      },
+      {
+        "url": "https://lionhub.columbia.edu/club_signup?view=all",
+        "title": "Columbia",
+        "snippet": "([lionhub.columbia.edu](https://lionhub.columbia.edu/club_signup?view=all&utm_source=openai))"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-12T23:42:29.616Z"
+  }
+}

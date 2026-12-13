@@ -1,0 +1,41 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "app for finding campus events at Columbia this week",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 0
+  },
+  "saved_at": "2026-12-12T23:40:11.146Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "app for finding campus events at Columbia this week",
+    "run": 0,
+    "text": " There isn't a single official mobile app for all campus events across Columbia University , so the best option depends on which school or group you're part of:\n\n- Columbia SPS Engage: Best if you're in the School of Professional Studies; available via the Columbia SPS Engage App Store listing for iOS/iPadOS to browse student orgs, activities, and upcoming SPS events.\n- CBS CampusGroups: Best if you're affiliated with Columbia Business School; available on the CBS CampusGroups App Store page (requires a UNI and password) to register for and manage business school events.\n- University Events Calendar (UEC / Bedework): Best for university-wide listings and registration; check details on the Columbia IT Event Calendar Service page.\n- LionMail Calendar: Best for tracking invites and schedules on mobile; set it up on iOS or Android using Columbia IT's LionMail Calendar guide.\n\nTell me your specific school or affiliation at Columbia (undergrad, SPS, CBS, staff, or visitor) and device type (iOS or Android) so I can point you to the most relevant calendar or portal for this week.\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://www.cuit.columbia.edu/event-calendar-service",
+        "title": "Event Calendar Service | Columbia University Information Technology"
+      },
+      {
+        "url": "https://apps.apple.com/us/app/cbs-campusgroups/id1547204712",
+        "title": "CBS CampusGroups - App Store - Apple"
+      },
+      {
+        "url": "https://apps.apple.com/us/app/columbia-sps-engage/id1624616558",
+        "title": "Columbia SPS Engage - App Store"
+      },
+      {
+        "url": "https://www.cuit.columbia.edu/email/lionmail/calendar",
+        "title": "Columbia IT's LionMail Calendar guide"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-12T23:40:05.184Z"
+  }
+}

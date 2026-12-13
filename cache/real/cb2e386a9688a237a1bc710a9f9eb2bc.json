@@ -1,0 +1,41 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "I want an app or website that shows student club events at Columbia this week. Is there one you'd recommend?",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 2
+  },
+  "saved_at": "2026-12-12T23:43:16.927Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "I want an app or website that shows student club events at Columbia this week. Is there one you'd recommend?",
+    "run": 2,
+    "text": "For tracking student club events at Columbia, CampusGroups is the best starting point because many student organizations use it to post their calendars and manage RSVPs—for example, you can browse SIPA student group listings on the Columbia University SIPA CampusGroups Events List.\n\nA few helpful places to check for campus and club happenings include:\n\n- CampusGroups Portals: School-specific portals (like SIPA's) list student clubs and upcoming gatherings in one spot, though individual undergraduate and graduate clubs often run their own pages or social accounts.\n- Columbia University Life Events: Check the Columbia University Life Events page for broader student community programming and campus-wide gatherings.\n- Columbia Event Management: Visit Columbia Event Management Student Events for information on student productions, meetings, and campus spaces like Lerner Hall.\n\nKeep in mind that mid-December often falls around finals and winter break, so weekly club meetings and events may be lighter than during regular weeks.\n\nIf you share a bit more about what you're looking for, I can point you toward more relevant options:\n\n- Undergraduate, graduate, or specific school (such as Columbia College, SEAS, or SIPA)\n- Types of clubs or events (career/networking, cultural groups, arts, activism, socials)\n- Whether you have Columbia UNI access or are looking for open/public events\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://universitylife.columbia.edu/events",
+        "title": "Events - Columbia University Life"
+      },
+      {
+        "url": "https://sipa.campusgroups.com/events",
+        "title": "Events List - Columbia University"
+      },
+      {
+        "url": "https://universitylife.columbia.edu/events-council",
+        "title": "University Life Events Council"
+      },
+      {
+        "url": "https://eventmanagement.columbia.edu/content/student-events",
+        "title": "Columbia Event Management Student Events"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-12T23:43:12.024Z"
+  }
+}

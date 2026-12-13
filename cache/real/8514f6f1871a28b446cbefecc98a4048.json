@@ -1,0 +1,33 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "club application deadlines at Columbia for first-years",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 1
+  },
+  "saved_at": "2026-12-12T23:41:22.537Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "club application deadlines at Columbia for first-years",
+    "run": 1,
+    "text": " There isn’t a single university-wide deadline to join clubs at Columbia because individual student organizations set their own recruitment timelines each semester. Most undergraduate clubs recruit right after Activities Day at the start of the fall and spring semesters, often within the first two to four weeks of classes.\n\n### How Club Deadlines Work by Category\n\n- Most undergraduate clubs (CC, SEAS, GS): Individual clubs set their own application, tryout, or interview deadlines shortly after the fall and spring activities fairs. Some open-membership clubs let you join anytime without an application.\n- Pre-professional, consulting, and finance groups: These often have tighter, multi-round application and interview windows during the first few weeks of each semester.\n- Columbia Business School (CBS) new clubs: For first-year CBS students looking to start a new club in Spring 2027, the application opens January 29, 2027, meetings and endorsements are due February 26, 2027, and applications close March 26, 2027.\n- Starting a new recognized group: Recognition processes vary by governing board—for example, new group recognition through Columbia's Student Governing Board is scheduled for the spring semester.\n\n### What to Do Next\n\n1. Check the spring recruitment rush: If you’re looking to join for the upcoming spring term, watch for the spring activities fair and club listservs/Instagram pages right when classes start in January.\n2. Track specific clubs directly: Since selective clubs and performing arts groups set their own cutoffs, check each group’s website or social media for exact application, audition, or info-session dates.\n3. Verify school-specific rules: If you’re in a specific school or graduate program (like CBS), check your program’s student life portal for school-specific windows and eligibility rules.\n\nTo point you toward the most relevant dates and groups, let me know:\n\n- Your school or program (Columbia College, SEAS, GS, CBS, or another program)\n- The type of clubs you're aiming for (pre-professional, arts/media, cultural, service, etc.)\n- Whether you want to join an existing club or start a new one\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://students.business.columbia.edu/osa/sle/student-clubs/new-club-process",
+        "title": "New Club Application Process - CBS Students - Columbia University"
+      },
+      {
+        "url": "https://sgb.studentgroups.columbia.edu/",
+        "title": "Student Governing Board"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-12T23:41:17.898Z"
+  }
+}

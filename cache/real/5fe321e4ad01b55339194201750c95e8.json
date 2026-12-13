@@ -1,0 +1,33 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "app for finding campus events at Columbia all in one place",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 2
+  },
+  "saved_at": "2026-12-12T23:43:12.789Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "app for finding campus events at Columbia all in one place",
+    "run": 2,
+    "text": " Columbia LionHub is Columbia University's primary mobile app for finding campus events, browsing student organizations, and connecting with peers.\n\nBecause different schools at Columbia run their own hubs, you may also want to look into these options depending on your program:\n\n- Columbia LionHub: Built for Columbia undergraduates to discover campus events, explore student groups, and manage club activities.\n- Columbia University Life Calendar (CampusGroups): Syncs public events across student groups directly into Google Calendar, Outlook, or Apple iCal.\n- School-specific apps: Programs like School of Professional Studies (Columbia SPS Engage) or Columbia Business School (MyCBS / CBS CampusGroups) often host separate event feeds.\n\nIf you share your school or program (like undergrad, SPS, or CBS) and device type (iOS or Android), I can help point you to the exact app or calendar feed that fits best.\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://apps.apple.com/us/app/columbia-lionhub/id6789559102?l=zh-Hans-CN",
+        "title": "Columbia LionHub - App Store"
+      },
+      {
+        "url": "https://columbiaigb.campusgroups.com/ics_helper?modal=true&embed=1&mode=set&width=850&height=550&TB_iframe=true",
+        "title": "UL - Student Clubs - Columbia University - CampusGroups"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-12T23:43:09.819Z"
+  }
+}

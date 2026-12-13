@@ -1,0 +1,33 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "I want to find student clubs to join at Columbia this week. What's the best way to find them?",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 2
+  },
+  "saved_at": "2026-12-12T23:42:41.506Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "I want to find student clubs to join at Columbia this week. What's the best way to find them?",
+    "run": 2,
+    "text": "The best way to find clubs at Columbia University in New York City is to browse the Columbia Undergraduate Admissions Student Groups Directory to filter by interest, and check individual club websites hosted on Columbia Student Groups for meeting times and contact info .\n\nKeep in mind that since it's mid-December, many clubs are wrapping up for the semester or pausing for finals and winter break—so reaching out directly via email or social media is the fastest way to see if anything is meeting this week.\n\n#### Steps to find a club this week\n\n1. Filter by category: Use the directory on the Columbia Undergraduate Admissions Student Groups Directory to search by keyword or category (like Academic, Athletics, Cultural, Pre-Professional, or Special Interest).\n2. Check club sites and socials: Look up the club's page on Columbia Student Groups or search for its Instagram/social handle to see recent posts and upcoming meetings.\n3. Email the club leads: Send a quick note asking if they're holding any final end-of-semester sessions this week or when spring recruitment kicks off.\n4. Ask around campus: Check flyers in Lerner Hall or ask friends and classmates what groups they're part of.\n\nIf you share:\n\n- Your main interests or academic/career focus\n- Whether you're looking for casual/social or pre-professional/academic groups\n\nI can point you toward specific Columbia clubs that match what you're looking for.\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://undergrad.admissions.columbia.edu/life/here/clubs/listings",
+        "title": "Student Groups - Columbia Undergraduate Admissions"
+      },
+      {
+        "url": "https://studentgroups.columbia.edu/",
+        "title": "Student Groups"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-12T23:42:37.842Z"
+  }
+}

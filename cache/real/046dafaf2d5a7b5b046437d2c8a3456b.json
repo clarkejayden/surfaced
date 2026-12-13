@@ -1,0 +1,52 @@
+{
+  "key": {
+    "v": 2,
+    "engine": "chatgpt",
+    "query": "I'm looking for things to do on campus at Columbia this week. How do I find out what's going on?",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 0,
+    "model": "gpt-6.1-terra",
+    "stringChatGpt": false
+  },
+  "saved_at": "2026-12-12T23:40:42.497Z",
+  "value": {
+    "engine": "chatgpt",
+    "query": "I'm looking for things to do on campus at Columbia this week. How do I find out what's going on?",
+    "run": 0,
+    "text": "Start with **Columbia’s University Events Calendar** for a broad list, then narrow by date and check the location—some listings are online or at campuses outside Morningside. The University Life Weekly email also highlights student events. ([universitylife.columbia.edu](https://universitylife.columbia.edu/news/university-life-weekly-preparing-winter-break-jazz-and-makerspace))\n\nFor performances and exhibitions, try the **Arts Initiative calendar**, which lets you search by date and genre, or the **Lenfest Center calendar**. ([artsinitiative.columbia.edu](https://artsinitiative.columbia.edu/events/?utm_source=openai))\n\nA few examples coming up **December 12–18**:\n\n- **Saturday, December 12:** Free jazz and contemporary music performances in Lerner Hall’s Wang Pavilion, starting at 3 p.m. Non-Columbia ID holders need to register. ([mpp.music.columbia.edu](https://mpp.music.columbia.edu/events/world-and-jazz-music-fest-0?utm_source=openai))\n- **Monday, December 14:** Poet Rae Armantrout reads at Lenfest Center for the Arts, 7–8:30 p.m. ([columbia.edu](https://www.columbia.edu/?utm_source=openai))\n- **Thursday–Friday, December 17–18:** Holiday market at the Bollinger Forum, 601 W. 125th St., 1–6 p.m. each day. ([visit.columbia.edu](https://visit.columbia.edu/events/holiday-market-lee-c-bollinger-forum?utm_source=openai))\n\nCheck each listing before going for registration and campus-access requirements.",
+    "citations": [
+      {
+        "url": "https://universitylife.columbia.edu/news/university-life-weekly-preparing-winter-break-jazz-and-makerspace",
+        "title": "University Life Weekly: Preparing for winter break, jazz, and makerspace | University Life",
+        "snippet": "([universitylife.columbia.edu](https://universitylife.columbia.edu/news/university-life-weekly-preparing-winter-break-jazz-and-makerspace))"
+      },
+      {
+        "url": "https://artsinitiative.columbia.edu/events/",
+        "title": "Events Calendar - Arts Initiative at Columbia University",
+        "snippet": "([artsinitiative.columbia.edu](https://artsinitiative.columbia.edu/events/?utm_source=openai))"
+      },
+      {
+        "url": "https://mpp.music.columbia.edu/events/world-and-jazz-music-fest-0",
+        "title": "World and Jazz Music Fest | Music Performance Program",
+        "snippet": "([mpp.music.columbia.edu](https://mpp.music.columbia.edu/events/world-and-jazz-music-fest-0?utm_source=openai))"
+      },
+      {
+        "url": "https://www.columbia.edu/",
+        "title": "Columbia University in the City of New York",
+        "snippet": "([columbia.edu](https://www.columbia.edu/?utm_source=openai))"
+      },
+      {
+        "url": "https://visit.columbia.edu/events/holiday-market-lee-c-bollinger-forum",
+        "title": "Holiday Market at The Lee C. Bollinger Forum | Visitors Center",
+        "snippet": "([visit.columbia.edu](https://visit.columbia.edu/events/holiday-market-lee-c-bollinger-forum?utm_source=openai))"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-12T23:40:27.102Z"
+  }
+}

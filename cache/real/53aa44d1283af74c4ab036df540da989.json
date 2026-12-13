@@ -1,0 +1,41 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "I want an app or website that shows student club events at Columbia. Is there one you'd recommend?",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 0
+  },
+  "saved_at": "2026-12-12T23:24:24.843Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "I want an app or website that shows student club events at Columbia. Is there one you'd recommend?",
+    "run": 0,
+    "text": "The best place to browse student club events at Columbia University in New York City is the Columbia University CampusGroups Portal , which serves as the hub for University Life student organizations and event calendars.\n\nIf you share a bit more about what you're looking for, I can point you toward the best fit:\n\n- Specific interests or club types (e.g., cultural, career, arts, tech, recreational)\n- Affiliated school or campus (e.g., Columbia College, SEAS, Barnard, Morningside vs. Manhattanville)\n- Whether you're browsing or running events for a student group\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://eventmanagement.columbia.edu/content/our-event-management-system-ems",
+        "title": "Our Event Management System (EMS) - Columbia University"
+      },
+      {
+        "url": "https://columbiaigb.campusgroups.com/ics_helper?modal=true&embed=1&mode=set&width=850&height=550&TB_iframe=true",
+        "title": "UL - Student Clubs - Columbia University - CampusGroups"
+      },
+      {
+        "url": "https://columbiaigb.campusgroups.com/home_login",
+        "title": "CampusGroups"
+      },
+      {
+        "url": "https://eventmanagement.columbia.edu/",
+        "title": "Columbia Event Management System"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-12T23:24:18.369Z"
+  }
+}

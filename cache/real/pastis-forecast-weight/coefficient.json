@@ -1,0 +1,79 @@
+{
+  "fitted_at_utc": "2026-12-12T22:18:22Z",
+  "input_manifest_sha256": "f0ded80067d5f288e8e17721967c6f4e47060c61d9ae67a543348a0886839e88",
+  "weight_fraction": "36241317/162282073",
+  "weight": 0.22332298528131322,
+  "numerator": "1342271/292032",
+  "denominator": "162282073/7884864",
+  "zero_denominator": false,
+  "questions": 40,
+  "venue_count": 11,
+  "scorable_haiku_slots": 112,
+  "priors_fraction": {
+    "date_night": {
+      "pastis": "37/120",
+      "chelsea_market": "23/1080",
+      "estelles": "67/540",
+      "serafina_meatpacking": "13/270",
+      "sirrah": "209/1080",
+      "bonsignour": "1/180",
+      "common_ground_bar": "1/135",
+      "rh_rooftop_restaurant": "31/135",
+      "simo_pizza_meatpacking": "7/1080",
+      "la_bonbonniere": "7/1080",
+      "osteria_nonnino": "37/135"
+    },
+    "cheap_eats": {
+      "pastis": "13/1080",
+      "chelsea_market": "623/1080",
+      "estelles": "7/540",
+      "serafina_meatpacking": "1/90",
+      "sirrah": "1/120",
+      "bonsignour": "7/60",
+      "common_ground_bar": "1/135",
+      "rh_rooftop_restaurant": "1/135",
+      "simo_pizza_meatpacking": "247/1080",
+      "la_bonbonniere": "23/120",
+      "osteria_nonnino": "2/135"
+    },
+    "group_dinner": {
+      "pastis": "71/360",
+      "chelsea_market": "23/1080",
+      "estelles": "167/540",
+      "serafina_meatpacking": "103/270",
+      "sirrah": "169/1080",
+      "bonsignour": "1/180",
+      "common_ground_bar": "1/135",
+      "rh_rooftop_restaurant": "11/135",
+      "simo_pizza_meatpacking": "7/1080",
+      "la_bonbonniere": "7/1080",
+      "osteria_nonnino": "47/135"
+    },
+    "quick_lunch": {
+      "pastis": "13/1080",
+      "chelsea_market": "343/1080",
+      "estelles": "1/20",
+      "serafina_meatpacking": "1/90",
+      "sirrah": "1/120",
+      "bonsignour": "7/60",
+      "common_ground_bar": "1/135",
+      "rh_rooftop_restaurant": "1/135",
+      "simo_pizza_meatpacking": "47/1080",
+      "la_bonbonniere": "29/360",
+      "osteria_nonnino": "2/135"
+    },
+    "drinks": {
+      "pastis": "13/1080",
+      "chelsea_market": "23/1080",
+      "estelles": "47/540",
+      "serafina_meatpacking": "13/270",
+      "sirrah": "1/120",
+      "bonsignour": "1/180",
+      "common_ground_bar": "41/135",
+      "rh_rooftop_restaurant": "1/135",
+      "simo_pizza_meatpacking": "7/1080",
+      "la_bonbonniere": "7/1080",
+      "osteria_nonnino": "2/135"
+    }
+  }
+}

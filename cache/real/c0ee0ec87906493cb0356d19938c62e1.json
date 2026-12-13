@@ -1,0 +1,42 @@
+{
+  "key": {
+    "v": 2,
+    "engine": "chatgpt",
+    "query": "I want to find student clubs to join at Columbia this week. What's the best way to find them?",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 1,
+    "model": "gpt-6.1-terra",
+    "stringChatGpt": false
+  },
+  "saved_at": "2026-12-12T23:41:22.210Z",
+  "value": {
+    "engine": "chatgpt",
+    "query": "I want to find student clubs to join at Columbia this week. What's the best way to find them?",
+    "run": 1,
+    "text": "Assuming you mean **Columbia University in New York**, the best starting point is **LionHub**, especially if you’re an undergraduate.\n\n1. Browse the **LionHub Groups directory** by interest. Club profiles include descriptions, and many have a Join option or officer contact. ([lionhub.columbia.edu](https://lionhub.columbia.edu/club_signup?utm_source=openai))\n2. Check LionHub for events over the next several days, then contact two or three clubs that interest you. Ask whether they’re meeting this week and whether newcomers can attend; also check their latest social posts.\n3. If you’re a graduate student, look at the **Interschool Governing Board’s active-groups list** and your own school’s student-organization directory. ([igb.studentgroups.columbia.edu](https://igb.studentgroups.columbia.edu/content/current-igb-student-groups?utm_source=openai))\n\n**Timing note:** Columbia’s general academic calendar lists study days on December 15–16 and finals beginning December 17, so some clubs may have fewer meetings. I couldn’t confirm a specific open club event for this week from the public listings. ([registrar.columbia.edu](https://registrar.columbia.edu/content/academic-calendar?utm_source=openai))\n\nAre you an undergraduate or graduate student, and what kinds of clubs interest you? I can help narrow the list.",
+    "citations": [
+      {
+        "url": "https://lionhub.columbia.edu/club_signup",
+        "title": "Columbia",
+        "snippet": "([lionhub.columbia.edu](https://lionhub.columbia.edu/club_signup?utm_source=openai))"
+      },
+      {
+        "url": "https://igb.studentgroups.columbia.edu/content/current-igb-student-groups",
+        "title": "Current IGB Student Groups | Interschool Governing Board (IGB)",
+        "snippet": "([igb.studentgroups.columbia.edu](https://igb.studentgroups.columbia.edu/content/current-igb-student-groups?utm_source=openai))"
+      },
+      {
+        "url": "https://registrar.columbia.edu/content/academic-calendar",
+        "title": "Academic Calendar | University Registrar",
+        "snippet": "([registrar.columbia.edu](https://registrar.columbia.edu/content/academic-calendar?utm_source=openai))"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-12T23:41:08.218Z"
+  }
+}

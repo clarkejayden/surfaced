@@ -1,0 +1,41 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "I want an app or website that shows student club events at Columbia this week. Is there one you'd recommend?",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 0
+  },
+  "saved_at": "2026-12-12T23:40:17.747Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "I want an app or website that shows student club events at Columbia this week. Is there one you'd recommend?",
+    "run": 0,
+    "text": "The best starting point is Columbia University's CampusGroups portal , which serves as the official campus community platform for student groups and upcoming events.\n\nDepending on which part of Columbia you're looking at, a few specific portals and directories help track student club happenings:\n\n- University-wide student life & events: Columbia University's CampusGroups portal lists upcoming campus group events and lets affiliates sign in to manage memberships and schedules.\n- Broad campus events & programs: Columbia University Life Events highlights campus gatherings, workshops, and student-focused programming across the university.\n- Columbia Business School clubs: Columbia Business School's CampusGroups calendar lets you view public events or sync group ICS calendar feeds for individual clubs with Google Calendar, Outlook, or Apple iCal.\n- Finding specific clubs: The Columbia Undergraduate Admissions Student Groups directory breaks down student organizations by category (such as cultural, performing arts, service, and pre-professional) if you want to look up specific groups directly.\n\nKeep in mind that mid-December often overlaps with reading week and final exams, so the volume of active club meetings and events can dip compared to earlier in the semester.\n\nIf you tell me your:\n\n- Affiliation (undergraduate, Columbia Business School, another graduate school, or visitor)\n- Club interests (cultural, performing arts, pre-professional, service, etc.)\n\nI can point you toward the most relevant event feeds and student organizations to check.\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://undergrad.admissions.columbia.edu/life/here/clubs/listings",
+        "title": "Student Groups - Columbia Undergraduate Admissions"
+      },
+      {
+        "url": "https://universitylife.columbia.edu/events",
+        "title": "Events - Columbia University Life"
+      },
+      {
+        "url": "https://groups.gsb.columbia.edu/ics_helper?modal=true&embed=1&mode=set&width=850&height=550&TB_iframe=true&TB_context=Subscribe_To_Calendars",
+        "title": "Subscribe to Calendars - CampusGroups - Columbia University"
+      },
+      {
+        "url": "https://columbiaigb.campusgroups.com/home_login",
+        "title": "Columbia University's CampusGroups portal"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-12T23:40:12.436Z"
+  }
+}

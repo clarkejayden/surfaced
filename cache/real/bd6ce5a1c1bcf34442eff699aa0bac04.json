@@ -1,0 +1,37 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "I'm trying to keep track of club application deadlines at Columbia as a first-year. Where can I check them?",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 2
+  },
+  "saved_at": "2026-12-12T23:43:03.322Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "I'm trying to keep track of club application deadlines at Columbia as a first-year. Where can I check them?",
+    "run": 2,
+    "text": "At Columbia University, individual student clubs set their own recruitment and application calendars rather than running on a single university-wide deadline. The best way to track deadlines is to check club directories for organization websites , follow specific clubs on social media or email lists, and attend campus involvement fairs.\n\n#### Where to Check for Clubs & Deadlines\n\n- Undergraduate Student Groups Directory: Browse categories like academic, religious/spiritual, and special interest groups on Columbia Undergraduate Admissions Student Groups to find club names and look up their individual recruitment pages or social accounts.\n- Columbia Student Groups Sites: Many recognized student organizations host their own sites through Columbia Student Groups, where groups often post info sessions, tryouts, or application forms.\n- Columbia Business School (CBS) New Club Deadlines: If you're looking at CBS's new-club process rather than joining an existing club, the CBS New Club Application Process lists the spring first-year window opening January 29, 2027, meetings/endorsements due February 26, 2027, and applications closing March 26, 2027 (note that first-semester CBS students aren't eligible to apply for or serve on a founding board).\n\n#### Practical Tips for Tracking Deadlines\n\n- Sign up at activities fairs and info sessions: Clubs often share QR codes, mailing lists, and application links right at the start of the semester.\n- Watch club-specific channels: Competitive or selective groups (such as consulting, finance, publication, debate, or performance groups) typically announce exact application dates on their Instagram accounts, newsletters, or club websites.\n- Build a personal tracker: Since deadlines vary by club and can shift each semester, log each club's info session, application due date, and interview/tryout date in a single spreadsheet or calendar as soon as you spot it.\n\nIf you share your school or program (such as Columbia College, Columbia Engineering, or Columbia Business School) and the types of clubs you're interested in, I can help you narrow down specific groups to look up and organize a deadline tracking checklist.\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://undergrad.admissions.columbia.edu/life/here/clubs/listings",
+        "title": "Student Groups"
+      },
+      {
+        "url": "https://students.business.columbia.edu/osa/sle/student-clubs/new-club-process",
+        "title": "New Club Application Process - CBS Students - Columbia University"
+      },
+      {
+        "url": "https://studentgroups.columbia.edu/",
+        "title": "Student Groups - Columbia University"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-12T23:42:56.700Z"
+  }
+}

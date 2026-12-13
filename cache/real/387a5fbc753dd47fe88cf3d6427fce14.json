@@ -1,0 +1,41 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "clubs to join at Columbia in consulting or finance",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 0
+  },
+  "saved_at": "2026-12-12T23:39:42.468Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "clubs to join at Columbia in consulting or finance",
+    "run": 0,
+    "text": "Undergraduate students interested in consulting and finance at Columbia University can explore several established campus organizations:\n\n### Consulting Clubs\n\n- Columbia Undergraduate Consulting Club (CUCC): Focuses on educating members about consulting through case study workshops, networking events, and client projects. Details are available on the Columbia Undergraduate Admissions Student Group Directory.\n- Columbia Global Research and Consulting Group (GRC / CRCG): Offers pro bono work in management consulting, policy research, data analytics, and finance for nonprofits and public sector organizations. You can find more on the Columbia Undergraduate Admissions CRCG Page.\n\n### Finance Clubs\n\n- Columbia Financial Investment Group (CFIG): Columbia's largest undergraduate finance organization, focused on financial markets and careers in finance. More information is listed on the Columbia Undergraduate Admissions CFIG Page.\n\nTo browse additional pre-professional groups and current listings, check the Columbia Activities Board Current Groups Directory.\n\nIf you share your class year or preferred focus (such as traditional consulting, social impact, or specific finance tracks), I can help narrow down which groups fit your timeline and goals best.\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://undergrad.admissions.columbia.edu/studentgroup/columbia-global-research-and-consulting-group",
+        "title": "Columbia Global Research and Consulting Group"
+      },
+      {
+        "url": "https://undergrad.admissions.columbia.edu/studentgroup/columbia-undergraduate-consulting-club",
+        "title": "Columbia Undergraduate Consulting Club"
+      },
+      {
+        "url": "https://undergrad.admissions.columbia.edu/studentgroup/columbia-financial-investment-group-cfig",
+        "title": "Columbia Financial Investment Group (CFIG)"
+      },
+      {
+        "url": "https://abc.studentgroups.columbia.edu/content/current-groups",
+        "title": "Columbia Activities Board Current Groups Directory"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-12T23:39:36.727Z"
+  }
+}

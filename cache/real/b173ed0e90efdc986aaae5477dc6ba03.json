@@ -1,0 +1,47 @@
+{
+  "key": {
+    "v": 2,
+    "engine": "chatgpt",
+    "query": "student club events at Columbia for first-years",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 1,
+    "model": "gpt-6.1-terra",
+    "stringChatGpt": false
+  },
+  "saved_at": "2026-12-12T23:40:52.992Z",
+  "value": {
+    "engine": "chatgpt",
+    "query": "student club events at Columbia for first-years",
+    "run": 1,
+    "text": "Assuming you mean **Columbia University in New York**, here are a few first-year-friendly ways to get involved:\n\n- **CU Sign:** Try an ASL lesson, game night or movie night. Columbia says beginners are welcome; the club generally meets twice a month on Mondays from 7–8 p.m. in Lerner Hall. Check its LionHub page or Instagram **@cusign** for the next meeting. ([news.columbia.edu](https://news.columbia.edu/news/learn-new-language-and-culture-cu-sign?utm_source=openai))\n- **Columbia University Gaming Group:** A starting point for gaming and game development. The group has a Discord, mailing list and events calendar. ([linktr.ee](https://linktr.ee/ColumbiaGamingGroup?utm_source=openai))\n- **Activities Day:** At the start of the fall semester, you can meet student leaders from clubs across campus—from cultural and service groups to sports and performing arts. ([gs.columbia.edu](https://www.gs.columbia.edu/content/student-organizations?utm_source=openai))\n\nFor **upcoming dates**, search the **Columbia LionHub** app for events and organizations. I couldn’t verify a specific upcoming club event open to first-years from the public listings, so check the event details there before going. ([play.google.com](https://play.google.com/store/apps/details?id=com.novalsys.columbia&utm_source=openai))\n\nAre you looking for events **this month or next semester**, and are you more interested in social events, cultural groups, sports or something else?",
+    "citations": [
+      {
+        "url": "https://news.columbia.edu/news/learn-new-language-and-culture-cu-sign",
+        "title": "Learn a New Language and Culture With CU Sign | Columbia News",
+        "snippet": "([news.columbia.edu](https://news.columbia.edu/news/learn-new-language-and-culture-cu-sign?utm_source=openai))"
+      },
+      {
+        "url": "https://linktr.ee/ColumbiaGamingGroup",
+        "title": "ColumbiaGamingGroup Official: Instagram, Twitch | Linktree",
+        "snippet": "([linktr.ee](https://linktr.ee/ColumbiaGamingGroup?utm_source=openai))"
+      },
+      {
+        "url": "https://www.gs.columbia.edu/content/student-organizations",
+        "title": "Student Organizations | School of General Studies",
+        "snippet": "([gs.columbia.edu](https://www.gs.columbia.edu/content/student-organizations?utm_source=openai))"
+      },
+      {
+        "url": "https://play.google.com/store/apps/details?id=com.novalsys.columbia",
+        "title": "Columbia LionHub - Apps on Google Play",
+        "snippet": "([play.google.com](https://play.google.com/store/apps/details?id=com.novalsys.columbia&utm_source=openai))"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-12T23:40:40.980Z"
+  }
+}

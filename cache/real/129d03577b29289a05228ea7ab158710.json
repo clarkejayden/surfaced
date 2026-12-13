@@ -1,0 +1,41 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "I'm trying to keep track of club application deadlines at Columbia in consulting or finance. Where can I check them?",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 2
+  },
+  "saved_at": "2026-12-12T23:43:03.236Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "I'm trying to keep track of club application deadlines at Columbia in consulting or finance. Where can I check them?",
+    "run": 2,
+    "text": "To track consulting and finance club application deadlines at Columbia University in New York, check the platforms and directories where individual clubs post their recruitment calendars and application forms :\n\n- Columbia Business School CampusGroups: Use the Columbia Business School CampusGroups portal and the Columbia Business School Student Clubs directory to view graduate-level organizations—such as the Management Consulting Association and Columbia Student Investment Management Association—along with their event listings and announcements.\n- Undergraduate Student Group Directory: Browse the Columbia Undergraduate Admissions Student Groups page and the Columbia Student Groups platform to locate undergraduate organizations like the Columbia Undergraduate Consulting Club and link out to their individual sites.\n- Individual Club Pages and Social Channels: Because application windows vary by semester and organization, follow each club's own website, newsletter, or Instagram/LinkedIn account directly for exact submission dates, info session schedules, and application links.\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://undergrad.admissions.columbia.edu/studentgroup/columbia-undergraduate-consulting-club",
+        "title": "Columbia Undergraduate Consulting Club"
+      },
+      {
+        "url": "https://groups.gsb.columbia.edu/home_login",
+        "title": "Columbia Business School"
+      },
+      {
+        "url": "https://students.business.columbia.edu/office-of-student-affairs/student-life-and-engagement/student-clubs",
+        "title": "Student Clubs - CBS Students"
+      },
+      {
+        "url": "https://studentgroups.columbia.edu/",
+        "title": "Columbia Student Groups platform"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-12T23:42:58.538Z"
+  }
+}

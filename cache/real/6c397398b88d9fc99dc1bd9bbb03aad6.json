@@ -1,0 +1,41 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "I want to find student clubs to join at Columbia in consulting or finance. What's the best way to find them?",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 2
+  },
+  "saved_at": "2026-12-12T23:42:45.316Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "I want to find student clubs to join at Columbia in consulting or finance. What's the best way to find them?",
+    "run": 2,
+    "text": "Start with Columbia’s official directories and club fairs to see active organizations, then follow their individual recruitment timelines.\n\n#### Best Ways to Find Clubs\n\n1. Check official directories: Browse the Columbia Undergraduate Admissions Student Groups directory for undergrad options, or check Columbia Business School Student Clubs if you’re in an MBA or graduate program.\n2. Attend campus club fairs: Go to the fall and spring activities fairs on campus to talk directly to e-board members, join mailing lists, and pick up application dates.\n3. Follow club social media and listservs: Many consulting and finance clubs have competitive application cycles early each semester, so following their Instagram accounts or joining their general lists early helps you catch info sessions.\n4. Ask upperclassmen and career advisors: Reach out to older students or your academic/career advisor to find out which groups match your experience level and time commitment.\n\n#### Examples to Look Into\n\n- Columbia Undergraduate Consulting Club: An undergraduate organization focused on consulting cases, workshops, and projects.\n- Columbia Global Research and Consulting Group: A student consulting group working on research and advisory projects.\n- Columbia Financial Investment Group (CFIG): An undergraduate finance and investing group.\n- Columbia Quant Group: Focuses on quantitative finance and related technical skills.\n- Columbia Venture Partners: Centered around venture capital and startups.\n\nIf you share your program level (undergrad, grad, or MBA) and specific focus (like management consulting, investment banking, VC, or quant), I can narrow down specific clubs and what to expect from joining.\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://undergrad.admissions.columbia.edu/life/here/clubs/listings",
+        "title": "Student Groups - Columbia Undergraduate Admissions"
+      },
+      {
+        "url": "https://business.columbia.edu/socialenterprise/experiential-learning/student-clubs",
+        "title": "Student Clubs | Columbia Business School"
+      },
+      {
+        "url": "http://www.columbia.edu/cu/business/career/recruitersguide/11.htm",
+        "title": "Columbia Business School - Student Clubs"
+      },
+      {
+        "url": "https://directory.columbia.edu/",
+        "title": "Columbia’s official directories"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-12T23:42:40.005Z"
+  }
+}

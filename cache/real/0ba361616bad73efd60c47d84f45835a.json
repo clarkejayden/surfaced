@@ -1,0 +1,29 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "I want to find student clubs to join at Columbia in consulting or finance. What's the best way to find them?",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 0
+  },
+  "saved_at": "2026-12-12T23:24:23.523Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "I want to find student clubs to join at Columbia in consulting or finance. What's the best way to find them?",
+    "run": 0,
+    "text": "The best way to find consulting and finance clubs at Columbia University is to browse the Pre-Professional category in the Columbia Undergraduate Admissions Student Groups directory and attend campus activities fairs at the start of the semester .\n\n#### Notable Clubs to Look For\n\n- Finance & Investing: Columbia Financial Investment Group (CFIG), Columbia Alpha Partners, Columbia Quant Group, Columbia Venture Partners, and Columbia Economics Review.\n- Consulting: Columbia Undergraduate Consulting Club and Columbia Global Research and Consulting Group.\n- Broader Business: Columbia Organization of Rising Entrepreneurs (CORE), Columbia Corporate Law and Business Association, and Womens Business Society.\n\n#### Smart Ways to Explore and Join\n\n- Filter by category: Look under Pre-Professional (and occasionally Academic) in the directory to spot active groups.\n- Hit fall and spring fairs: Many pre-professional clubs host info sessions, coffee chats, and application deadlines right at the beginning of the semester.\n- Check application timelines: Several finance and consulting organizations have competitive recruitment cycles, so watch their social channels and websites early.\n\nIf you share a little more detail, I can help you narrow down your options:\n\n- Consulting, finance, or both\n- Undergraduate or graduate level\n- Competitive recruitment vs. open membership\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://undergrad.admissions.columbia.edu/life/here/clubs/listings",
+        "title": "Student Groups - Columbia Undergraduate Admissions"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-12T23:24:18.368Z"
+  }
+}

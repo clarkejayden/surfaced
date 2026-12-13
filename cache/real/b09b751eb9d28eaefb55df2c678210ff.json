@@ -1,0 +1,37 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "I want an app or website that shows student club events at Columbia this week. Is there one you'd recommend?",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 1
+  },
+  "saved_at": "2026-12-12T23:41:45.920Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "I want an app or website that shows student club events at Columbia this week. Is there one you'd recommend?",
+    "run": 1,
+    "text": "The main hub to check for Columbia student club events is LionHub , which lists upcoming and past events across student organizations and campus groups.\n\nA few other helpful spots to check depending on what you're looking for include:\n\n- LionHub: Browse upcoming club events, filter by organization, and sync or subscribe to the events calendar.\n- SPS Engage: Check SPS Engage (hosted via CampusGroups, with mobile app access) if you're looking for School of Professional Studies organizations, RSVP links, and virtual or in-person events.\n- Columbia University Life: Browse Columbia University Life Events for broader university-wide programs and campus happenings.\n\nKeep in mind that because it's mid-December, club schedules may be light or winding down around finals and winter break.\n\nIf you let me know:\n\n- Your school or program at Columbia (undergrad, GS, SPS, grad)\n- Specific types of clubs or topics you enjoy\n\nI can help you narrow down the best organizations and calendars to follow.\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://universitylife.columbia.edu/events",
+        "title": "Events - Columbia University Life"
+      },
+      {
+        "url": "https://sps.columbia.edu/about-sps-engage",
+        "title": "Student Life SPS Engage"
+      },
+      {
+        "url": "https://lionhub.columbia.edu/events",
+        "title": "Events List - LionHub"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-12T23:41:41.996Z"
+  }
+}

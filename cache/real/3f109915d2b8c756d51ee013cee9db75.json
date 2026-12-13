@@ -1,0 +1,33 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "I'm trying to keep track of club application deadlines at Columbia, ideally all in one place. Where can I check them?",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 2
+  },
+  "saved_at": "2026-12-12T23:43:06.280Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "I'm trying to keep track of club application deadlines at Columbia, ideally all in one place. Where can I check them?",
+    "run": 2,
+    "text": "Columbia doesn't have a single master calendar that tracks every club's individual recruitment or application deadline. Individual clubs set their own schedules, so you'll need to check a few central hubs to find and track them:\n\n- LionHub: Use the Columbia LionHub Directory to browse student organizations by category (like pre-professional, cultural, academic, or performing arts) and check each group's profile, contact info, or external links for application details.\n- Governing boards & student councils: Many undergraduate groups fall under governing boards such as the Activities Board at Columbia (ABC) or the Student Governing Board (SGB). Checking governing board announcements and student life portals is a good way to spot recruitment timelines and fairs.\n- Columbia Business School (CBS): If you're looking at CBS clubs, the CBS New Club Application Process page lists official club formation windows (for example, its Spring window opens January 29, 2027, and closes March 26, 2027).\n\n### Quick ways to keep everything in one place\n\n- Make your own tracker: Put your top clubs into a simple spreadsheet or Notion board with columns for Club Name, Info Session Date, Application Due, Interview/Tryout, and Status.\n- Follow club socials & newsletters: Most clubs post exact application links and deadline reminders on Instagram, email lists, or group pages right before recruitment opens each semester.\n- Attend activities fairs: Early-semester fairs are usually the easiest way to grab QR codes or forms for multiple clubs at once.\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://lionhub.columbia.edu/home/groups/",
+        "title": "List Of Groups - LionHub - Columbia University"
+      },
+      {
+        "url": "https://students.business.columbia.edu/osa/sle/student-clubs/new-club-process",
+        "title": "New Club Application Process - CBS Students - Columbia University"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-12T23:43:01.841Z"
+  }
+}

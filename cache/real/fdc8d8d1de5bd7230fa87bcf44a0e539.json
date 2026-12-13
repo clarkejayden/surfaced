@@ -1,0 +1,41 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "I want an app or website that shows student club events at Columbia as a first-year. Is there one you'd recommend?",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 2
+  },
+  "saved_at": "2026-12-12T23:43:17.790Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "I want an app or website that shows student club events at Columbia as a first-year. Is there one you'd recommend?",
+    "run": 2,
+    "text": "Start by browsing the Columbia Undergraduate Admissions Student Groups Directory to explore categories and find clubs that match your interests. For campus-wide happenings and community gatherings, check the Columbia University Life Events Calendar.\n\n### Best Ways to Find Club Events as a First-Year\n\n- Columbia Undergraduate Admissions Student Groups Directory: Filter over 350 recognized student organizations by category—including academic, cultural, performing arts, media, athletics, and identity-based groups—to see what exists on campus.\n- Columbia University Life Events Calendar: Browse broader university and student-led events across campus spaces like Lerner Hall and cultural houses.\n- Club social media and email lists: Many Columbia clubs post weekly meeting times, auditions, and open events directly on Instagram or through club listservs once you reach out or attend an early interest meeting.\n- Columbia Event Management: Use Columbia Event Management if you ever want to see how student events and space bookings are organized on campus, though it is geared toward event planners rather than event discovery.\n\nIf you share a few details, I can help you narrow down where to look or what to check out first:\n\n- Types of clubs you're drawn to (academic, cultural, arts, sports, service)\n- Format preference (campus-wide event boards vs. specific club pages)\n- Timing (upcoming semester vs. right now)\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://universitylife.columbia.edu/events",
+        "title": "Events - Columbia University Life"
+      },
+      {
+        "url": "https://undergrad.admissions.columbia.edu/life/here/clubs/listings",
+        "title": "Student Groups - Columbia Undergraduate Admissions"
+      },
+      {
+        "url": "https://www.cc-seas.columbia.edu/studentlife/resources",
+        "title": "Student Clubs and Organizations"
+      },
+      {
+        "url": "https://eventmanagement.columbia.edu/content/student-events",
+        "title": "Columbia Event Management"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-12T23:43:12.292Z"
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "key": {
+    "v": 2,
+    "engine": "chatgpt",
+    "query": "student club events at Columbia this week",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 0,
+    "model": "gpt-6.1-terra",
+    "stringChatGpt": false
+  },
+  "saved_at": "2026-12-12T23:39:38.566Z",
+  "value": {
+    "engine": "chatgpt",
+    "query": "student club events at Columbia this week",
+    "run": 0,
+    "text": "Here are some Columbia student-group events for the rest of **this week, December 7–13**. Times are Eastern.\n\n### Saturday, December 12\n\n- **Gospel Choir Final Concert** — 5–8:30 p.m., Earl Hall Auditorium. ([columbia.wat2do.io](https://columbia.wat2do.io/events/51606))\n- **Frida screening** — 6:30 p.m., Roone Arledge Cinema, Lerner Hall. Hosted by the Columbia Student Disability Network; doors open at 6 p.m. ([columbia.wat2do.io](https://columbia.wat2do.io/events/66219))\n- **Posada Navideña** — 7:30–9:30 p.m., Lerner 477. Hosted by the Mexican Students Association and ChicanX Caucus. ([columbia.wat2do.io](https://columbia.wat2do.io/events))\n- **Postcrypt Bluegrass Ensemble** — The coffeehouse listing runs 7:30–11:30 p.m. at St. Paul’s Chapel; the ensemble is advertised for **9:30 p.m.**, followed by a jam. ([columbia.wat2do.io](https://columbia.wat2do.io/events/63324))\n\n### Sunday, December 13\n\n- **Chess Tournament** — 11:15 a.m., Uris third floor, hosted by The Chinsta. ([columbia.wat2do.io](https://columbia.wat2do.io/events))\n- **Bacchantae Holiday Concert** — Barnard Hall 304; the listing doesn’t give a time. ([columbia.wat2do.io](https://columbia.wat2do.io/events))\n- **Dogfight** — Columbia Musical Theatre Society’s production is listed for 7 p.m. at Roone Arledge Auditorium. **Check the organizer’s listing before going:** sources disagree on the Saturday showtime, though the event description says 7 p.m. both nights. ([bwog.com](https://bwog.com/2026/12/where-art-thou-student-plays-edition/?utm_source=openai))\n\nCheck each listing for admission, RSVP and campus-access requirements.",
+    "citations": [
+      {
+        "url": "https://columbia.wat2do.io/events/51606",
+        "title": "Gospel Choir Final Concert at Columbia University | Wat2Do",
+        "snippet": "([columbia.wat2do.io](https://columbia.wat2do.io/events/51606))"
+      },
+      {
+        "url": "https://columbia.wat2do.io/events/66219",
+        "title": "Frida Screening at Columbia University | Wat2Do",
+        "snippet": "([columbia.wat2do.io](https://columbia.wat2do.io/events/66219))"
+      },
+      {
+        "url": "https://columbia.wat2do.io/events",
+        "title": "Columbia University Networking and Social Opportunities",
+        "snippet": "([columbia.wat2do.io](https://columbia.wat2do.io/events))"
+      },
+      {
+        "url": "https://columbia.wat2do.io/events/63324",
+        "title": "Postcrypt Coffeehouse: Bluegrass Ensemble | Wat2Do",
+        "snippet": "([columbia.wat2do.io](https://columbia.wat2do.io/events/63324))"
+      },
+      {
+        "url": "https://columbia.wat2do.io/events",
+        "title": "Columbia University Networking and Social Opportunities",
+        "snippet": "([columbia.wat2do.io](https://columbia.wat2do.io/events))"
+      },
+      {
+        "url": "https://columbia.wat2do.io/events",
+        "title": "Columbia University Networking and Social Opportunities",
+        "snippet": "([columbia.wat2do.io](https://columbia.wat2do.io/events))"
+      },
+      {
+        "url": "https://bwog.com/2026/12/where-art-thou-student-plays-edition/",
+        "title": "Where Art Thou: Student Plays Edition – Bwog",
+        "snippet": "([bwog.com](https://bwog.com/2026/12/where-art-thou-student-plays-edition/?utm_source=openai))"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-12T23:39:16.333Z"
+  }
+}

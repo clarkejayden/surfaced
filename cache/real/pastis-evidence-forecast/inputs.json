@@ -1,0 +1,33 @@
+{
+  "training": {
+    "public": "cache/real/pastis-fresh-validation",
+    "raw": "cache/raw/pastis-fresh-validation",
+    "public_sha256": {
+      "prompts.json": "41e68bb9d931ed95591ccf273e8b60ab2c3fb820c9ddc49fbe23fd6023e06a41",
+      "observations.json": "33eeded269773e551c8bb10759779a83122903524f109bdd1ab709337fd8a21d",
+      "collection-manifest.json": "1cf1b921f61be6deca24a0d6767f1e0ea9c43afa2ddc4c1f4ab107d3994bd775",
+      "score.py": "23e9e7f01319b356ffb9b4beddf229534eb23657157432041d748dacac0bdf3a"
+    },
+    "raw_sha256": {
+      "businesses.json": "b1eaff9bec33fa15091db453042c2227e8c01d51beea095c4832a889af0acec0",
+      "frozen.json": "559f2f2d3fbb1b464b2c436846fec32320b6728d06271d00628bbc211026ba11",
+      "ranked-evidence.json": "ff3aaec6f3322a2682143ea5d21bfa66f507ef803cd285a4a0f7ccfcd20a94f7",
+      "evidence-seal.json": "e14259f4e2e18592786e051658eb2a3997511cb49f585d1c73797bbeebbfbbbf"
+    }
+  },
+  "holdout": {
+    "public": "cache/real/pastis-discovery-validation",
+    "raw": "cache/raw/pastis-discovery-validation",
+    "public_sha256": {
+      "prompts.json": "0afc5f8ac7b2e6803b00f0ae62cf6f27a988b99e9e2cf422cb3a36ca3bd6ad41"
+    },
+    "raw_sha256": {
+      "businesses.json": "b1eaff9bec33fa15091db453042c2227e8c01d51beea095c4832a889af0acec0",
+      "frozen.json": "2e7e71e3d31bf95aba3460bdb87f8b4b7559ea5dff8d849011271be40268dee9",
+      "ranked-evidence.json": "70e460f42cb586c42a18ba7d352aa9df0ad11e81cff067aa5e4c0aa15f41b238",
+      "evidence-seal.json": "a9a5c565451cd1d8303259f625c9988038b594fb6b4eee8a1ecc1418985e3921",
+      "forecast-seal.json": "2b32123f9b446092288dd6fe1848b83ea2250ddb53238681bfa9d055700b18a6",
+      "model-labels.json": "2a5fc2c7b799890769996f4c25d5760b43399c15bac2522e9c642b7da1dfc39e"
+    }
+  }
+}

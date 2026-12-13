@@ -1,0 +1,82 @@
+{
+  "archive_distinct_texts": 174,
+  "checked_questions": 30,
+  "normalized_overlaps": [],
+  "files": [
+    {
+      "path": "cache/exports/pastis/2026-12-12T20-34-02-646Z/prompts.json",
+      "sha256": "e9e22aa688d957464f3a959dcea89581de93ef4aed79417737c4487197db3853",
+      "distinct_texts": 10
+    },
+    {
+      "path": "cache/exports/pastis/2026-12-12T20-47-37-760Z/prompts.json",
+      "sha256": "def0921461b6dcd255f7822be83b133a5ffc2120d3d3ad5842f2267ad4001fe4",
+      "distinct_texts": 50
+    },
+    {
+      "path": "cache/exports/pastis/2026-12-12T21-56-41-647Z/prompts.json",
+      "sha256": "e9e22aa688d957464f3a959dcea89581de93ef4aed79417737c4487197db3853",
+      "distinct_texts": 10
+    },
+    {
+      "path": "cache/exports/pastis/2026-12-12T22-02-00-045Z/prompts.json",
+      "sha256": "e9e22aa688d957464f3a959dcea89581de93ef4aed79417737c4487197db3853",
+      "distinct_texts": 10
+    },
+    {
+      "path": "cache/exports/pastis/prompts.json",
+      "sha256": "def0921461b6dcd255f7822be83b133a5ffc2120d3d3ad5842f2267ad4001fe4",
+      "distinct_texts": 50
+    },
+    {
+      "path": "cache/real/pastis-fresh-validation/prompts.json",
+      "sha256": "41e68bb9d931ed95591ccf273e8b60ab2c3fb820c9ddc49fbe23fd6023e06a41",
+      "distinct_texts": 30
+    },
+    {
+      "path": "cache/real/pastis-meatpacking/prompts.json",
+      "sha256": "8846e898ee8fb244c3738bb61460405042715bf1885e0307f9c018fc41875e49",
+      "distinct_texts": 10
+    },
+    {
+      "path": "cache/real/pastis-organic/fresh-prompts.json",
+      "sha256": "ed750ba7fcba2950f78d6959b7b3eab0b78d163fa91579770fe65d3e49fb642d",
+      "distinct_texts": 15
+    },
+    {
+      "path": "cache/real/pastis-replication/cited-source-check/queries.json",
+      "sha256": "9c6740b3ed9a67e2e5f5eac74f7d638624920e448fdb5c7000e1feada4202fbf",
+      "distinct_texts": 0
+    },
+    {
+      "path": "cache/real/pastis-replication/prompts.json",
+      "sha256": "1bb6744680c715ee5d2373db55b5cbeb9b658af97d3dd3612ec37cc88c68a316",
+      "distinct_texts": 25
+    },
+    {
+      "path": "cache/real/pastis-terra-pilot/prompts.json",
+      "sha256": "368ae224e44c8269dbfbffedaf9ac5915f82160271008df5fe3cf9a282afa4b3",
+      "distinct_texts": 4
+    },
+    {
+      "path": "prompts/accuracy_questions.json",
+      "sha256": "e0de4927d15627c243c3414b3babda6f3b3b267038f267f3a0ed1deff6ad68ff",
+      "distinct_texts": 0
+    },
+    {
+      "path": "prompts/prompts.json",
+      "sha256": "336ed8f084adc3b849f2e4b6b731efe3f8e9ed42c163c78d3b1f9910ff3adb6a",
+      "distinct_texts": 50
+    },
+    {
+      "path": "prompts/prompts_quad.json",
+      "sha256": "38f6ce1cf4dd73e4e562d7e76365b4c70d11f30de0a4ec202e8ad903d7241c8f",
+      "distinct_texts": 50
+    },
+    {
+      "path": "src/plan/data/pastis/prompts.json",
+      "sha256": "8846e898ee8fb244c3738bb61460405042715bf1885e0307f9c018fc41875e49",
+      "distinct_texts": 10
+    }
+  ]
+}

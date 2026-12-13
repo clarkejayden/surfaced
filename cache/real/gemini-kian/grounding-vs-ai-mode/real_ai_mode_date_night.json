@@ -1,0 +1,33 @@
+{
+  "prompt": "best date night restaurant in the Meatpacking District NYC",
+  "engine": "google_ai_mode",
+  "captured": "2026-12-11",
+  "how": "Built-in browser, logged out, udm=50, one run. Searcher location not pinned (whatever this machine reports).",
+  "businesses_in_order": [
+    "Sirrah",
+    "Pastis",
+    "RH Rooftop Restaurant at RH New York",
+    "Estelle's",
+    "Mēdüzā Mediterrania New York",
+    "Do Not Disturb",
+    "Salinas Restaurant",
+    "Felice on Hudson",
+    "WEST10WEST",
+    "LOULOU"
+  ],
+  "top_pick": "Sirrah",
+  "sources": [
+    {"type": "google_business_profile", "name": "Sirrah"},
+    {"type": "google_business_profile", "name": "LOULOU"},
+    {"type": "google_business_profile", "name": "Pastis"},
+    {"type": "third_party_list", "name": "OpenTable: Best Romantic Restaurants in Meatpacking District"},
+    {"type": "google_business_profile", "name": "RH Rooftop Restaurant at RH New York"},
+    {"type": "google_business_profile", "name": "Estelle's"},
+    {"type": "google_business_profile", "name": "Mēdüzā Mediterrania New York"},
+    {"type": "google_business_profile", "name": "Do Not Disturb"},
+    {"type": "google_business_profile", "name": "Salinas Restaurant"},
+    {"type": "google_business_profile", "name": "Felice on Hudson"},
+    {"type": "google_business_profile", "name": "WEST10WEST"}
+  ],
+  "per_place_fields_shown": ["rating", "review_count", "price_range", "category", "open_now", "address", "reserve_a_table", "website_link", "why_it_fits", "what_to_order", "trade_off"]
+}

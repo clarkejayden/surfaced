@@ -1,0 +1,29 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "I want to find student clubs to join at Columbia as a first-year. What's the best way to find them?",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 2
+  },
+  "saved_at": "2026-12-12T23:42:46.282Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "I want to find student clubs to join at Columbia as a first-year. What's the best way to find them?",
+    "run": 2,
+    "text": "The best way to find clubs at Columbia as a first-year is to browse the official Columbia Undergraduate Admissions Student Groups Directory to filter by interest, and then sign up for email lists or attend open meetings at the start of the semester .\n\nHere is a quick game plan for exploring what is out there:\n\n- Filter by category using the directory to narrow down options across academic, pre-professional, cultural, athletic, performing arts, service, and special interest groups.\n- Go to semester activities fairs at the start of fall and spring to walk tables, chat with current members, and join mailing lists in person.\n- Mix hobby and career groups so you have a balance of low-pressure fun and professional or academic exploration during your first year.\n- Start with a few open meetings in the first couple of weeks before committing to ones with heavy time demands or application processes.\n\nIf you share two or three things you enjoy (like a major, hobby, sport, or cause) and how much weekly time you want to spend, I can point you toward specific types of clubs to check out first.\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://undergrad.admissions.columbia.edu/life/here/clubs/listings",
+        "title": "Student Groups - Columbia Undergraduate Admissions"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-12T23:42:39.011Z"
+  }
+}
