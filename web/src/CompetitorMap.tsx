@@ -39,15 +39,26 @@ export function CompetitorMap({ map, height = 360, labels = 6, highlight }: { ma
   // never to everyone, as a single far pin would shrink everything.
   const you = map.you;
   const aiPicks = map.rivals.filter((r) => r.ai);
-  const pool = aiPicks.length >= 2 ? aiPicks : map.rivals;
-  const nearest = you ? [...pool].sort((a, b) => dist(a, you) - dist(b, you)).slice(0, FIT_NEAREST) : pool;
+  // Where a place stands in "Who AI picks" (the highlight list is in that order); AI's picks not in it next; nearby last.
+  const rank = (r: MapPlace) => {
+    const i = highlight?.indexOf(r.name) ?? -1;
+    return i >= 0 ? i : r.ai ? 500 : 1000;
+  };
+  // AI's picks fit in the list's order (the top ones must be on the map); otherwise the nearest rivals.
+  const nearest =
+    aiPicks.length >= 2
+      ? [...aiPicks].sort((a, b) => rank(a) - rank(b)).slice(0, FIT_NEAREST)
+      : you
+        ? [...map.rivals].sort((a, b) => dist(a, you) - dist(b, you)).slice(0, FIT_NEAREST)
+        : map.rivals;
   const fit = [...(you ? [you] : []), ...nearest];
   const zoom = fitZoom(fit, width, height, 56, 14, 17);
   const center = you && nearest.length < 2 ? you : middle(fit);
   const at = (p: LatLng) => placeIn(p, center, zoom, width, height);
-  // Names: yours first, then AI's picks, then the best-rated; each on whichever side of its pin has room.
-  const score = (r: MapPlace) => (r.ai || highlight?.includes(r.name) ? 1e6 : 0) + (r.rating ?? 0) * Math.log1p(r.reviews ?? 0);
-  const order = [...map.rivals].sort((a, b) => score(b) - score(a));
+  // Names: yours first, then AI's picks in the list's order (most named first), then nearby places by rating;
+  // each on whichever side of its pin has room.
+  const popular = (r: MapPlace) => (r.rating ?? 0) * Math.log1p(r.reviews ?? 0);
+  const order = [...map.rivals].sort((a, b) => rank(a) - rank(b) || popular(b) - popular(a));
   const anyAi = aiPicks.length > 0;
   const text = (p: MapPlace) => `${p.name}${p.rating ? ` ${p.rating}★` : ""}`;
   const sides = placeLabels(
