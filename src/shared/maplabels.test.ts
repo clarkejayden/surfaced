@@ -32,3 +32,15 @@ test("priority order and the cap decide who's named; space to avoid is avoided",
   const key = { x: 0, y: 0, w: 200, h: 40 };
   assert.notEqual(placeLabels([pin("k", 30, 20)], 600, 300, Infinity, [key]).get("k"), "right");
 });
+
+test("an important pin's name may cover a nearby-only pin; nearby-only names may not", () => {
+  // A nearby-only pin sits where the AI pick's name would go on the right.
+  const ai = pin("Boucherie West Village", 300, 150);
+  const nearby = { ...pin("Nearby", 330, 150), soft: true };
+  assert.equal(placeLabels([ai, nearby], 600, 300).get("Boucherie West Village"), "right");
+  // Without the soft flag it has to move.
+  assert.notEqual(placeLabels([ai, { ...nearby, soft: false }], 600, 300).get("Boucherie West Village"), "right");
+  // A soft pin's own name still keeps off other pins.
+  const sides = placeLabels([{ ...pin("a", 300, 150), soft: true }, { ...pin("b", 330, 150), soft: true }], 600, 300);
+  assert.notEqual(sides.get("a"), "right");
+});
