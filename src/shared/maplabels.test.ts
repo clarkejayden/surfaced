@@ -44,3 +44,13 @@ test("an important pin's name may cover a nearby-only pin; nearby-only names may
   const sides = placeLabels([{ ...pin("a", 300, 150), soft: true }, { ...pin("b", 330, 150), soft: true }], 600, 300);
   assert.notEqual(sides.get("a"), "right");
 });
+
+test("the place AI picks most is always named, on the side that covers least", () => {
+  // Boxed in by four important pins: an ordinary pin gets no name...
+  const around = [pin("n", 300, 120), pin("s", 300, 180), pin("e", 360, 150), pin("w", 240, 150)];
+  const boxed = pin("Boucherie West Village", 300, 150);
+  assert.equal(placeLabels([...around, boxed], 600, 300).has("Boucherie West Village"), false);
+  // ...but the top pick always gets one, even past the cap.
+  const sides = placeLabels([...around, { ...boxed, must: true }], 600, 300, 4);
+  assert.ok(sides.has("Boucherie West Village"));
+});
