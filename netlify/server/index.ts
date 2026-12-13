@@ -167,7 +167,7 @@ export default async (req: Request) => {
 
   if (url.pathname === "/api/runs" && req.method === "POST") {
     const body = (await req.json().catch(() => ({}))) as { business?: string; website?: string; mode?: "fast" | "full"; sample?: boolean; fresh?: boolean; profile?: unknown };
-    if (body.profile !== undefined && !isProfileId(body.profile)) return json({ error: "profile must be restaurant or quad" }, 400);
+    if (body.profile !== undefined && !isProfileId(body.profile)) return json({ error: "profile must be restaurant, quad or experience" }, 400);
     const business = body.business?.trim();
     if (!business) return json({ error: "business is required" }, 400);
     const runId = crypto.randomUUID();
