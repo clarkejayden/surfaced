@@ -1,0 +1,302 @@
+{
+  "default": {
+    "simulated": {
+      "answers": 150,
+      "status": {
+        "ok": 122,
+        "no_answer": 27,
+        "error": 1
+      },
+      "target_named": 0
+    },
+    "names": {
+      "cells": 48,
+      "same_names": 0.236,
+      "comparison_names_real_also_named": 0.598,
+      "real_names_comparison_also_named": 0.272,
+      "real_vs_real": {
+        "cells": 48,
+        "same_names": 0.452,
+        "named_again": 0.604
+      },
+      "names_per_answer": {
+        "real": 4.75,
+        "comparison": 1.389
+      },
+      "added": [
+        {
+          "business_id": "morningside_investment_club",
+          "questions": 1.333
+        },
+        {
+          "business_id": "columbia_undergraduate_wealth_management_club",
+          "questions": 1.167
+        },
+        {
+          "business_id": "the_forum_at_columbia_university",
+          "questions": 1
+        },
+        {
+          "business_id": "columbia_graduate_consulting_club",
+          "questions": 0.667
+        },
+        {
+          "business_id": "university_life",
+          "questions": 0.667
+        },
+        {
+          "business_id": "wallach_art_gallery",
+          "questions": 0.667
+        },
+        {
+          "business_id": "arts_initiative",
+          "questions": 0.333
+        },
+        {
+          "business_id": "miller_theatre",
+          "questions": 0.333
+        },
+        {
+          "business_id": "columbia_undergraduate_law_review",
+          "questions": 0.167
+        }
+      ],
+      "dropped": [
+        {
+          "business_id": "lionhub",
+          "questions": -13.333
+        },
+        {
+          "business_id": "lionlink",
+          "questions": -7.667
+        },
+        {
+          "business_id": "columbia_financial_investment_group_cfig",
+          "questions": -6
+        },
+        {
+          "business_id": "global_research_and_consulting_group",
+          "questions": -5.667
+        },
+        {
+          "business_id": "activities_day",
+          "questions": -5
+        },
+        {
+          "business_id": "university_events_calendar",
+          "questions": -5
+        },
+        {
+          "business_id": "columbia_business_school",
+          "questions": -5
+        },
+        {
+          "business_id": "columbia_undergraduate_consulting_club",
+          "questions": -4.667
+        },
+        {
+          "business_id": "columbia_global_research_and_consulting_grc",
+          "questions": -4.667
+        },
+        {
+          "business_id": "columbia_global_research_and_consulting_group",
+          "questions": -4
+        }
+      ]
+    }
+  },
+  "broad": {
+    "simulated": {
+      "answers": 150,
+      "status": {
+        "ok": 150
+      },
+      "target_named": 0
+    },
+    "names": {
+      "cells": 50,
+      "same_names": 0.215,
+      "comparison_names_real_also_named": 0.53,
+      "real_names_comparison_also_named": 0.252,
+      "real_vs_real": {
+        "cells": 50,
+        "same_names": 0.45,
+        "named_again": 0.6
+      },
+      "names_per_answer": {
+        "real": 4.76,
+        "comparison": 1.393
+      },
+      "added": [
+        {
+          "business_id": "university_life",
+          "questions": 6.333
+        },
+        {
+          "business_id": "morningside_investment_club",
+          "questions": 1.333
+        },
+        {
+          "business_id": "university_life_weekly",
+          "questions": 1
+        },
+        {
+          "business_id": "arts_initiative",
+          "questions": 0.333
+        }
+      ],
+      "dropped": [
+        {
+          "business_id": "lionhub",
+          "questions": -11.333
+        },
+        {
+          "business_id": "lionlink",
+          "questions": -8.667
+        },
+        {
+          "business_id": "activities_day",
+          "questions": -6.667
+        },
+        {
+          "business_id": "columbia_financial_investment_group_cfig",
+          "questions": -6
+        },
+        {
+          "business_id": "global_research_and_consulting_group",
+          "questions": -6
+        },
+        {
+          "business_id": "columbia_business_school",
+          "questions": -6
+        },
+        {
+          "business_id": "university_events_calendar",
+          "questions": -5
+        },
+        {
+          "business_id": "columbia_global_research_and_consulting_grc",
+          "questions": -5
+        },
+        {
+          "business_id": "columbia_undergraduate_consulting_club",
+          "questions": -4.667
+        },
+        {
+          "business_id": "columbia_global_research_and_consulting_group",
+          "questions": -4.333
+        }
+      ]
+    }
+  },
+  "google_pages_broad": {
+    "simulated": {
+      "answers": 150,
+      "status": {
+        "ok": 143,
+        "no_answer": 7
+      },
+      "target_named": 2
+    },
+    "names": {
+      "cells": 49,
+      "same_names": 0.05,
+      "comparison_names_real_also_named": 0.369,
+      "real_names_comparison_also_named": 0.052,
+      "names_per_answer": {
+        "real": 4.796,
+        "comparison": 0.575
+      }
+    }
+  },
+  "sites_in_chatgpt_sources": {
+    "students.business.columbia.edu": 133,
+    "abc.studentgroups.columbia.edu": 86,
+    "columbia.wat2do.io": 76,
+    "igb.studentgroups.columbia.edu": 72,
+    "lionhub.columbia.edu": 71,
+    "sps.columbia.edu": 67,
+    "news.columbia.edu": 59,
+    "gs.columbia.edu": 58,
+    "universitylife.columbia.edu": 48,
+    "studentcouncil.college.columbia.edu": 48,
+    "columbia.edu": 42,
+    "play.google.com": 42,
+    "apps.apple.com": 41,
+    "esc.studentgroups.columbia.edu": 31,
+    "business.columbia.edu": 26,
+    "consulting.studentgroups.columbia.edu": 25,
+    "columbiawm.org": 24,
+    "artsinitiative.columbia.edu": 20,
+    "columbiaigb.campusgroups.com": 19,
+    "columbiaclub.org": 12,
+    "sgb.studentgroups.columbia.edu": 12,
+    "hercampus.com": 12,
+    "visit.columbia.edu": 11,
+    "linktr.ee": 10,
+    "engage.tc.columbia.edu": 9,
+    "publicsafety.columbia.edu": 9,
+    "cfigcolumbia.com": 8,
+    "allcalendars.nyc": 7,
+    "morningsideinvestmentclub.org": 6,
+    "cucny.alumni.columbia.edu": 6,
+    "neighbors.columbia.edu": 6,
+    "students.colum.edu": 4,
+    "registrar.columbia.edu": 4,
+    "undergrad.admissions.columbia.edu": 4,
+    "publichealth.columbia.edu": 4,
+    "ppsc.studentgroups.columbia.edu": 3,
+    "entrepreneurship.columbia.edu": 3,
+    "studentgroups.columbia.edu": 3,
+    "uci.columbia.edu": 3,
+    "cfig-columbia.com": 3,
+    "columbiagrc.com": 3,
+    "columbiaspectator.com": 3,
+    "cuit.columbia.edu": 3,
+    "bloominplace.org": 3,
+    "wallach.columbia.edu": 3,
+    "lenfest.arts.columbia.edu": 3,
+    "admissions.business.columbia.edu": 2,
+    "apnews.com": 2,
+    "events.business.columbia.edu": 2,
+    "veterans.columbia.edu": 2,
+    "gsas.columbia.edu": 2,
+    "linkedin.com": 2,
+    "tc.columbia.edu": 2,
+    "lifelonglearning.columbia.edu": 2,
+    "mycbs.gsb.columbia.edu": 2,
+    "apply.college.columbia.edu": 2,
+    "ieor.columbia.edu": 2,
+    "universityseminars.columbia.edu": 2,
+    "events.columbia.edu": 2,
+    "msa.studentgroups.columbia.edu": 1,
+    "sipa.columbia.edu": 1,
+    "sfs.columbia.edu": 1,
+    "www1.columbia.edu": 1,
+    "asme.studentgroups.columbia.edu": 1,
+    "columbiaconsulting.studentgroups.columbia.edu": 1,
+    "egsc.engineering.columbia.edu": 1,
+    "communityimpact.columbia.edu": 1,
+    "gocolumbia.edu": 1,
+    "culawreview.squarespace.com": 1,
+    "cuibc.com": 1,
+    "moelis-careers.tal.net": 1,
+    "coursedog-file-uploads.s3.us-east-2.amazonaws.com": 1,
+    "columbiasocialenterprise.org": 1,
+    "studylib.net": 1,
+    "madatcolumbia.com": 1,
+    "columbia-university-cc-seas.appstor.io": 1,
+    "columbia-lionhub.appstor.io": 1,
+    "groups.gsb.columbia.edu": 1,
+    "cc-seas.columbia.edu": 1,
+    "econ.columbia.edu": 1,
+    "csi.cuny.edu": 1,
+    "spscolumbia.campusgroups.com": 1,
+    "humanresources.columbia.edu": 1,
+    "bulletin.columbia.edu": 1,
+    "music.columbia.edu": 1,
+    "religiouslife.columbia.edu": 1,
+    "careereducation.columbia.edu": 1,
+    "eventmanagement.columbia.edu": 1
+  }
+}
