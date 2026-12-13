@@ -268,7 +268,9 @@ export async function editWithClaude(
 ): Promise<{ title: string; summary: string; files: Record<string, string> } | undefined> {
   if (!client) {
     const sdk: string = "@anthropic-ai/sdk";
-    client = new ((await import(sdk)) as typeof import("@anthropic-ai/sdk")).default();
+    // An explicit timeout: without one the SDK refuses a non-streaming call with max_tokens this high
+    // ("Streaming is required for operations that may take longer than 10 minutes").
+    client = new ((await import(sdk)) as typeof import("@anthropic-ai/sdk")).default({ timeout: 10 * 60_000 });
   }
   const files: Record<string, string> = {};
   const original: Record<string, string | undefined> = {};
