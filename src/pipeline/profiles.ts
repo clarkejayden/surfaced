@@ -4,14 +4,18 @@
  * restaurants and bars as rivals. "quad" is the partner business, an online
  * service: its own prompt grid at Columbia, Quad as a fixed business with the
  * stricter "quad" name rule, and rivals only from what the answers name.
+ * "experience" is for group experiences and attractions (escape rooms, game
+ * venues, immersive shows): its own grid searched from DUMBO, Brooklyn, the
+ * business found on Google Maps, nearby attractions as rivals.
  */
 import restaurantGrid from "../../prompts/prompts.json" with { type: "json" };
 import quadGrid from "../../prompts/prompts_quad.json" with { type: "json" };
+import experienceGrid from "../../prompts/prompts_experience.json" with { type: "json" };
 import { normalize } from "../scoring/match.js";
 import { QUAD } from "../shared/quad.js";
 import type { Business, Prompt } from "../shared/types.js";
 
-export type ProfileId = "restaurant" | "quad";
+export type ProfileId = "restaurant" | "quad" | "experience";
 
 export interface GridArea {
   short: string;
@@ -44,6 +48,12 @@ export const PROFILES: Record<ProfileId, Profile> = {
     area: (quadGrid as unknown as Grid).area,
     business: QUAD,
     competitorQueries: [],
+  },
+  experience: {
+    id: "experience",
+    prompts: (experienceGrid as unknown as Grid).prompts,
+    area: (experienceGrid as unknown as Grid).area,
+    competitorQueries: ["things to do", "escape rooms", "activities"],
   },
 };
 

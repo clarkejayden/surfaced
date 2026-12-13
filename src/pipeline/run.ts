@@ -229,7 +229,8 @@ export async function runOnboarding(opts: RunOptions): Promise<DashboardData> {
   if (facts) data = attach2b(data, { draft: facts.draft, sheet: facts.sheet, unverified: facts.unverified, accuracy: summarizeAccuracy(factResults) });
   if (facts?.by_owner) data.facts_by_owner = true;
   // No confirmed facts yet: pre-fill them from the listing and website for the owner to confirm.
-  else data.fact_draft = draftForBusiness({ id: business.id, name: business.name, website: site }, area.label, { place, site: siteText });
+  // The fact sheet (hours, price, reservations, menu…) is a restaurant's; other kinds don't get one yet.
+  else if (profile.id === "restaurant") data.fact_draft = draftForBusiness({ id: business.id, name: business.name, website: site }, area.label, { place, site: siteText });
   await Promise.race([shot, new Promise((r) => setTimeout(r, 1500))]);
   emit("audit", data.visibility.headline_text);
   emit("done", "Your results are ready", { business_id: business.id });
