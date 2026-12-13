@@ -91,6 +91,18 @@ export function makeBusiness(name: string, opts: { website?: string; aliases?: s
   };
 }
 
+/**
+ * `name` is `base` with where it is added on: "Joe's Pizza on Carmine Street",
+ * "Bleecker Street Pizza - West Village", "Joe's Pizza (Carmine St)". The base
+ * needs two words or more, so "Pizza on Bleecker" doesn't become a place called "Pizza".
+ */
+export function isLocatedName(name: string, base: string): boolean {
+  const n = normalize(name).trim();
+  const b = normalize(base).trim();
+  if (b.split(/\s+/).length < 2 || n.length <= b.length || !n.startsWith(b)) return false;
+  return /^\s*(?:on|at|in|near|[-–—|,(])\s*\S/.test(n.slice(b.length));
+}
+
 export class Roster {
   private byId = new Map<string, Business>();
   readonly targetId: string;
@@ -108,8 +120,11 @@ export class Roster {
     const names = [b.name, ...b.aliases].map(key);
     for (const existing of this.byId.values()) {
       const theirs = [existing.name, ...existing.aliases].map(key);
-      if (names.some((n) => theirs.includes(n))) {
+      const located = [existing.name, ...existing.aliases].some((n) => isLocatedName(b.name, n));
+      if (names.some((n) => theirs.includes(n)) || located) {
         for (const d of b.domains) if (!existing.domains.includes(d)) existing.domains.push(d);
+        // "Joe's Pizza on Carmine Street" is Joe's Pizza: keep the longer name so answers using it count.
+        if (located && !existing.aliases.includes(b.name)) existing.aliases.push(b.name);
         return existing.id;
       }
     }

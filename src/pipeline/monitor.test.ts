@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
-import { alertsBetween, historyPoint, isReplay, latestPair, nextWeeklyCheck, type BatchLike } from "./monitor.js";
+import { alertsBetween, comparableChecks, historyPoint, isReplay, latestPair, nextWeeklyCheck, sameQuestions, type BatchLike } from "./monitor.js";
 
 const rec = (prompt: string, named: string[]) => ({ prompt, engine: "google_ai_mode", run: 0, source: "live", businesses_mentioned_in_order: named, cited_urls: [], raw_text: "", status: "ok", created_at: "" });
 const batch = (created_at: string, records: ReturnType<typeof rec>[], facts?: BatchLike["facts"]): BatchLike => ({
@@ -73,4 +73,25 @@ test("checks that replayed cached answers aren't compared", () => {
   assert.equal(historyPoint(replay).replayed, true);
   assert.deepEqual(latestPair([fresh1, fresh2, replay])!.map((b) => b.created_at), [fresh1.created_at, fresh2.created_at]);
   assert.equal(latestPair([fresh1, replay]), null);
+});
+
+test("a check that asked different questions isn't compared with the latest", () => {
+  const asked = (created_at: string, texts: string[]): BatchLike => ({
+    key: created_at,
+    created_at,
+    mode: "fast",
+    business_id: "joes",
+    files: { "prompts.json": texts.map((text, i) => ({ id: `q${i}`, text })) },
+  });
+  const meatpacking = asked("2026-12-12T19:00:00Z", ["date night restaurants in the Meatpacking District", "late night food Meatpacking", "brunch Meatpacking"]);
+  const village = asked("2026-12-12T21:00:00Z", ["best pizza slice in Greenwich Village", "late night pizza West Village", "Classic New York pizza  Greenwich Village"]);
+  const again = asked("2026-12-19T14:00:00Z", ["best pizza slice in Greenwich Village", "late night pizza West Village", "classic new york pizza greenwich village"]);
+  assert.equal(sameQuestions(meatpacking, village), false);
+  assert.equal(sameQuestions(village, again), true, "same questions, wording case and spacing aside");
+  assert.deepEqual(comparableChecks([meatpacking, village, again]).map((b) => b.key), [village.key, again.key]);
+  assert.deepEqual(comparableChecks([meatpacking, village]).map((b) => b.key), [village.key], "a first check with new questions stands alone");
+
+  // A quick check's questions are part of a full check's.
+  const full = asked("2026-12-01T00:00:00Z", [...meatpacking.files["prompts.json"] as Array<{ text: string }>].map((p) => p.text).concat(["a", "b", "c", "d"]));
+  assert.equal(sameQuestions(full, meatpacking), true);
 });
