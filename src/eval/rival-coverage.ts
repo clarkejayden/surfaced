@@ -4,8 +4,9 @@
  *   NODE_USE_ENV_PROXY=1 STRING_KEY_VIA_PROXY=1 npx tsx src/eval/rival-coverage.ts <export-dir>
  *
  * Reads <export-dir>/2b/mentions.json (from mentions-list.ts), reads each page through
- * String (cached under cache/raw/), and checks it with the shared name matcher against
- * the export's roster. "Regular" rivals are those real AI names in at least 5% of the
+ * String (cached under cache/raw/), and checks its visible text with the shared name
+ * matcher against the export's roster, counting a name only where it's written as one
+ * (capitalised: "catch your attention" isn't Catch). "Regular" rivals are those real AI names in at least 5% of the
  * audit's scored answers (real.json). A page that names regular rivals but not the
  * target is a gap: AI reads it, and it already recommends someone else.
  * Writes <export-dir>/2b/rival-coverage.json and prints the gaps.
@@ -45,9 +46,31 @@ export interface PageCoverage {
 /** The words a reader sees: Markdown link targets and bare URLs dropped ("quad%20education" in an image URL is no mention). */
 export const visibleText = (markdown: string) => markdown.replace(/\]\([^)]*\)/g, "]").replace(/https?:\/\/\S+/g, " ");
 
+const plain = (s: string) => s.normalize("NFKD").replace(/[\u0300-\u036f]/g, "").replace(/[‘’ʼ`]/g, "'").replace(/&/g, " and ").replace(/\s+/g, " ");
+const esc = (s: string) => s.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+
+/**
+ * Whether the page writes the business's name as a name: some occurrence starts with a
+ * capital or a digit. Prose isn't a list of names, so "catch your attention" isn't Catch
+ * and "the living room of our dreams" isn't The Living Room. A business with its own
+ * ambiguity rule (Quad) is already matched strictly and passes.
+ */
+export function writtenAsName(text: string, b: Business): boolean {
+  if (b.ambiguous) return true;
+  const hay = plain(text);
+  return [b.name, ...b.aliases].some((n) => {
+    const needle = plain(n).trim();
+    if (!needle) return false;
+    const re = new RegExp(`(^|[^A-Za-z0-9])(${esc(needle)})(?=$|[^A-Za-z0-9])`, "gi");
+    return [...hay.matchAll(re)].some((m) => /^[A-Z0-9]/.test(m[2]!));
+  });
+}
+
 /** One page's coverage from its text. An unread page (blocked, error, empty) names no one. */
 export function coverage(page: MentionPage, text: string | undefined, roster: Business[], target: string, regulars: Set<string>): PageCoverage {
-  const named = text ? findMentions(visibleText(text), roster) : [];
+  const seen = text ? visibleText(text) : "";
+  const byId = new Map(roster.map((b) => [b.id, b]));
+  const named = seen ? findMentions(seen, roster).filter((id) => writtenAsName(seen, byId.get(id)!)) : [];
   return {
     url: page.url, channel: page.channel, questions: page.questions.length, top3: page.top3,
     read: !!text, names_target: named.includes(target), rivals: named.filter((id) => regulars.has(id)),
