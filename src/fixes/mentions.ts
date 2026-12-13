@@ -40,6 +40,8 @@ const LISTINGS = new Set(["yelp.com", "tripadvisor.com", "opentable.com", "resy.
   "doordash.com", "ubereats.com", "grubhub.com", "seamless.com", "thumbtack.com", "angi.com", "zocdoc.com",
   "postmates.com", "menupages.com", "zomato.com", "thefork.com", "happycow.net", "tableagent.com", "autoreserve.com"]);
 
+const STUDENT_RUN = /(^|\.)(studentgroups|studentcouncil|studentgovernment|studentgov)\./;
+
 const host = (url: string) => new URL(url).hostname.toLowerCase().replace(/^www\./, "");
 const under = (h: string, set: Set<string>) => [...set].some((d) => h === d || h.endsWith(`.${d}`));
 /** The same brand on any country domain: yelp.ca, eventbrite.co.uk, threads.com. */
@@ -120,6 +122,9 @@ export function classifyPage(url: string, target: Business, rivals: Business[] =
   if (rivals.some((r) => belongs(url, r))) return { skip: "rival_site" };
   const h = host(url);
   const path = new URL(url).pathname.toLowerCase();
+  // Student-run pages on a school's site (council resource pages, student groups' own sites)
+  // list services when asked; the school's own offices stay official.
+  if (/\.edu$/.test(h) && STUDENT_RUN.test(h)) return { channel: "guide" };
   if (/\.(edu|gov|mil)$/.test(h) || /\.gov\.[a-z]{2}$/.test(h) || /\.ac\.[a-z]{2}$/.test(h)) return { skip: "official" };
   if (under(h, OFFICIAL_PLATFORMS)) return { skip: "official" };
   if (brand(h, SOCIAL)) return { skip: "social" };

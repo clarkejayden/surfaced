@@ -70,7 +70,7 @@ export function searchSources(output: Array<{ type?: string; status?: string; ac
   return { queries, sources };
 }
 
-async function openAiSearch(query: string, location: ChatGptLocation): Promise<ChatGptSearch> {
+export async function openAiSearch(query: string, location: ChatGptLocation): Promise<ChatGptSearch> {
   const key = process.env.OPENAI_API_KEY?.trim();
   if (!key) throw new Error("ChatGPT capture needs OPENAI_API_KEY");
   let last: unknown;
