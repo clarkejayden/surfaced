@@ -66,7 +66,57 @@ test("questions flipping by normal run-to-run variation get one calm line, not p
 test("a drop beyond normal variation lists the questions lost, not the stray ones gained", () => {
   const alerts = alertsBetween(weekly("t1", [0, 1, 2, 3, 4, 5, 6]), weekly("t2", [7]), "Pastis").filter((a) => a.kind !== "overtaken");
   assert.deepEqual(alerts.map((a) => a.kind), Array(7).fill("dropped"));
+  assert.equal(alerts[0]!.text, "Google AI Mode stopped naming you for “question 0”; it picks Serafina now.");
+});
+
+// Ten questions asked on both engines: each engine's answer names Pastis or another place.
+const both = (created_at: string, gam: number[], gpt: number[], gptOther = "serafina") => {
+  const records = tenQs.flatMap((q, i) => [
+    { ...rec(q.id, gam.includes(i) ? ["pastis"] : ["serafina"]), engine: "google_ai_mode" },
+    { ...rec(q.id, gpt.includes(i) ? ["pastis"] : [gptOther]), engine: "chatgpt" },
+  ]);
+  const b = batch(created_at, records);
+  b.files["prompts.json"] = tenQs;
+  (b.files["businesses.json"] as unknown[]).push({ id: "balthazar", name: "Balthazar", aliases: [], domains: [] });
+  return b;
+};
+const all = [0, 1, 2, 3, 4, 5, 6, 7, 8, 9];
+
+test("a dropped question names the engine that stopped naming you, and whom that engine picks", () => {
+  // ChatGPT drops Pastis from 7 questions and picks Balthazar; AI Mode keeps naming it.
+  const alerts = alertsBetween(both("t1", all, all), both("t2", all, [7, 8, 9], "balthazar"), "Pastis").filter((a) => a.kind === "dropped");
+  assert.equal(alerts.length, 7);
+  assert.equal(alerts[0]!.text, "ChatGPT stopped naming you for “question 0”; it picks Balthazar now.");
+});
+
+test("a question both engines dropped names both", () => {
+  const alerts = alertsBetween(both("t1", all, all), both("t2", [7, 8, 9], [7, 8, 9]), "Pastis").filter((a) => a.kind === "dropped");
+  assert.equal(alerts[0]!.text, "ChatGPT and Google AI Mode stopped naming you for “question 0”; it picks Serafina now.");
+});
+
+test("a question that only flips pooled across engines stays 'AI'", () => {
+  // Before: AI Mode names Pastis, ChatGPT is split 1 of 2 (pooled 2 of 3, named).
+  // After: ChatGPT names it in neither answer (pooled 1 of 3, not named). Neither engine flipped on its own.
+  const make = (created_at: string, gptYes: number) => {
+    const records = tenQs.flatMap((q) => [
+      { ...rec(q.id, ["pastis"]), engine: "google_ai_mode" },
+      { ...rec(q.id, gptYes > 0 ? ["pastis"] : ["serafina"]), engine: "chatgpt" },
+      { ...rec(q.id, ["serafina"]), engine: "chatgpt", run: 1 },
+    ]);
+    const b = batch(created_at, records);
+    b.files["prompts.json"] = tenQs;
+    return b;
+  };
+  const alerts = alertsBetween(make("t1", 1), make("t2", 0), "Pastis").filter((a) => a.kind === "dropped");
+  assert.ok(alerts.length > 0, "the pooled drop is beyond normal variation");
   assert.equal(alerts[0]!.text, "AI stopped naming you for “question 0”; it picks Serafina now.");
+});
+
+test("a gained question names the engine that started naming you", () => {
+  // ChatGPT already named Pastis everywhere; AI Mode starts to, so each question becomes named overall.
+  const alerts = alertsBetween(both("t1", [], all), both("t2", all, all), "Pastis").filter((a) => a.kind === "gained");
+  assert.ok(alerts.length > 0);
+  assert.equal(alerts[0]!.text, "Google AI Mode now names you for “question 0” (it picked Serafina before).");
 });
 
 test("a rise beyond normal variation lists the questions gained", () => {

@@ -10,7 +10,8 @@
  *    variation (smaller flips get one calm "within normal variation" line), AI
  *    states a new wrong fact, or fixes one it had wrong.
  */
-import type { AccuracyLabel, AnswerRecord, Business, Prompt } from "../shared/types.js";
+import type { AccuracyLabel, AnswerRecord, Business, EngineId, Prompt } from "../shared/types.js";
+import { ENGINE_LABELS } from "./build.js";
 import { compareChecks, type AnswerLike } from "./recheck.js";
 
 export interface BatchLike {
@@ -136,6 +137,64 @@ function mentionRates(b: BatchLike): Map<string, number> {
   return out;
 }
 
+interface EngineSide {
+  /** Answers naming the business. */
+  yes: number;
+  all: number;
+  /** Other businesses named, by id, with how many answers named each. */
+  others: Map<string, number>;
+}
+
+/** Per engine, per question: how many answers named the business and whom else they named. */
+function perEngine(b: BatchLike): Map<EngineId, Map<string, EngineSide>> {
+  const out = new Map<EngineId, Map<string, EngineSide>>();
+  for (const r of parts(b).records) {
+    const qs = out.get(r.engine) ?? new Map<string, EngineSide>();
+    const q = qs.get(r.prompt) ?? { yes: 0, all: 0, others: new Map() };
+    q.all++;
+    if (r.businesses_mentioned_in_order.includes(b.business_id)) q.yes++;
+    for (const id of new Set(r.businesses_mentioned_in_order)) if (id !== b.business_id) q.others.set(id, (q.others.get(id) ?? 0) + 1);
+    qs.set(r.prompt, q);
+    out.set(r.engine, qs);
+  }
+  return out;
+}
+
+/**
+ * Which engine moved a question that flipped overall, for the alert's subject
+ * ("ChatGPT stopped naming you…"): each engine that asked it in both checks and
+ * flipped the same way on its own (most of its answers naming you, then not, or
+ * the reverse). Whom it picks instead comes from those engines' answers on the
+ * side where you weren't named. When no single engine flipped on its own (the
+ * move only shows pooled), the subject stays "AI" and the pooled picks are kept.
+ */
+function byEngine(
+  prev: Map<EngineId, Map<string, EngineSide>>,
+  curr: Map<EngineId, Map<string, EngineSide>>,
+  promptId: string,
+  dir: "lost" | "gained",
+  names: Map<string, string>,
+  pooled: string[],
+): { who: string; picked: string[] } {
+  const engines: EngineId[] = [];
+  const others = new Map<string, number>();
+  for (const [engine, qs] of curr) {
+    const after = qs.get(promptId);
+    const before = prev.get(engine)?.get(promptId);
+    if (!after || !before) continue;
+    const was = before.yes * 2 > before.all;
+    const now = after.yes * 2 > after.all;
+    if (dir === "lost" ? was && !now : !was && now) {
+      engines.push(engine);
+      for (const [id, n] of (dir === "lost" ? after : before).others) others.set(id, (others.get(id) ?? 0) + n);
+    }
+  }
+  if (!engines.length) return { who: "AI", picked: pooled };
+  engines.sort();
+  const picked = [...others].sort((x, y) => y[1] - x[1]).slice(0, 2).map(([id]) => names.get(id) ?? id);
+  return { who: engines.map((e) => ENGINE_LABELS[e]).join(" and "), picked: picked.length ? picked : pooled };
+}
+
 /** What changed from `prev` to `curr`, worst news first. */
 export function alertsBetween(prev: BatchLike, curr: BatchLike, me: string): Alert[] {
   const at = curr.created_at;
@@ -164,8 +223,16 @@ export function alertsBetween(prev: BatchLike, curr: BatchLike, me: string): Ale
   const real = diff.verdict === "likely_real";
   const lost = real && diff.after < diff.before ? diff.lost : [];
   const gained = real && diff.after > diff.before ? diff.gained : [];
-  for (const q of lost) alerts.push({ kind: "dropped", good: false, at, text: `AI stopped naming you for “${q.prompt}”${q.picked.length ? `; it picks ${q.picked.join(" and ")} now` : ""}.` });
-  for (const q of gained) alerts.push({ kind: "gained", good: true, at, text: `AI now names you for “${q.prompt}”${q.picked.length ? ` (it picked ${q.picked.join(" and ")} before)` : ""}.` });
+  const pb = perEngine(prev);
+  const pc = perEngine(curr);
+  for (const q of lost) {
+    const { who, picked } = byEngine(pb, pc, q.prompt_id, "lost", names, q.picked);
+    alerts.push({ kind: "dropped", good: false, at, text: `${who} stopped naming you for “${q.prompt}”${picked.length ? `; it picks ${picked.join(" and ")} now` : ""}.` });
+  }
+  for (const q of gained) {
+    const { who, picked } = byEngine(pb, pc, q.prompt_id, "gained", names, q.picked);
+    alerts.push({ kind: "gained", good: true, at, text: `${who} now names you for “${q.prompt}”${picked.length ? ` (it picked ${picked.join(" and ")} before)` : ""}.` });
+  }
   if (!real && (diff.gained.length || diff.lost.length)) {
     const flipped = diff.gained.length + diff.lost.length;
     const where =
