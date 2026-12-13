@@ -867,3 +867,6 @@ html.rp-snap { scroll-snap-type: y proximity; scroll-padding-top: 64px; }
 .aa-pr small { color: var(--ink-3, #666); font-size: 12px; }
 .aa-done { margin-top: 14px; font-size: 14px; }
 .aa-done p { margin: 0 0 6px; }
+.aa-connect { display: flex; align-items: center; gap: 12px; margin-top: 14px; padding: 14px 16px; border: 1px solid var(--line, #eee); border-radius: 12px; background: #fafafa; }
+.aa-connect > div { flex: 1; display: grid; gap: 2px; }
+.aa-connect small { color: var(--ink-3, #666); font-size: 12px; }

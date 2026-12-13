@@ -2,8 +2,7 @@
  * GitHub, for the Apply agent: read a repo, then commit the agent's changes to
  * a new branch and open a pull request. Never pushes to the default branch.
  *
- * Auth: GITHUB_TOKEN, a fine-grained token scoped to the owner's repo with
- * Contents and Pull requests read/write. (A GitHub App install replaces it later.)
+ * Auth: the owner's own token, from "Connect your GitHub" (src/apply/connections.ts).
  */
 
 export interface RepoInfo {
@@ -25,9 +24,7 @@ export interface GitHub {
   previewUrl(fullName: string, sha: string): Promise<string | undefined>;
 }
 
-export const hasGitHubToken = () => !!process.env.GITHUB_TOKEN?.trim();
-
-export function gitHub(token = process.env.GITHUB_TOKEN?.trim() ?? ""): GitHub {
+export function gitHub(token: string): GitHub {
   const api = async <T>(path: string, init: RequestInit = {}): Promise<T> => {
     const res = await fetch(`https://api.github.com${path}`, {
       ...init,
