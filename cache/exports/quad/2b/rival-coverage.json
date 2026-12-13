@@ -1,0 +1,1183 @@
+{
+  "target": "quad",
+  "pages": 98,
+  "read": 85,
+  "name_target": 0,
+  "name_a_rival": 14,
+  "gaps": 14,
+  "regular_rivals": [
+    {
+      "id": "lionhub",
+      "answers": 108,
+      "name": "LionHub",
+      "pages": 0
+    },
+    {
+      "id": "columbia_business_school",
+      "answers": 69,
+      "name": "Columbia Business School",
+      "pages": 9
+    },
+    {
+      "id": "university_life",
+      "answers": 46,
+      "name": "University Life",
+      "pages": 1
+    },
+    {
+      "id": "wat2do",
+      "answers": 43,
+      "name": "Wat2Do",
+      "pages": 0
+    },
+    {
+      "id": "columbia_financial_investment_group_cfig",
+      "answers": 38,
+      "name": "Columbia Financial Investment Group (CFIG)",
+      "pages": 1
+    },
+    {
+      "id": "sps_engage_school_of_professional_studies",
+      "answers": 36,
+      "name": "SPS Engage (School of Professional Studies)",
+      "pages": 0
+    },
+    {
+      "id": "university_events_calendar",
+      "answers": 32,
+      "name": "University Events Calendar",
+      "pages": 1
+    },
+    {
+      "id": "activities_day",
+      "answers": 30,
+      "name": "Activities Day",
+      "pages": 1
+    },
+    {
+      "id": "lionlink",
+      "answers": 28,
+      "name": "LionLink",
+      "pages": 1
+    },
+    {
+      "id": "global_research_and_consulting_group",
+      "answers": 28,
+      "name": "Global Research and Consulting Group",
+      "pages": 0
+    },
+    {
+      "id": "columbia_undergraduate_consulting_club",
+      "answers": 28,
+      "name": "Columbia Undergraduate Consulting Club",
+      "pages": 0
+    },
+    {
+      "id": "columbia_global_research_and_consulting_grc",
+      "answers": 24,
+      "name": "Columbia Global Research & Consulting (GRC)",
+      "pages": 0
+    },
+    {
+      "id": "columbia_global_research_and_consulting_group",
+      "answers": 22,
+      "name": "Columbia Global Research & Consulting Group",
+      "pages": 0
+    },
+    {
+      "id": "columbia_graduate_consulting_club",
+      "answers": 21,
+      "name": "Columbia Graduate Consulting Club",
+      "pages": 0
+    },
+    {
+      "id": "columbia_undergraduate_wealth_management_club",
+      "answers": 18,
+      "name": "Columbia Undergraduate Wealth Management Club",
+      "pages": 0
+    },
+    {
+      "id": "wallach_art_gallery",
+      "answers": 15,
+      "name": "Wallach Art Gallery",
+      "pages": 0
+    },
+    {
+      "id": "arts_initiative",
+      "answers": 15,
+      "name": "Arts Initiative",
+      "pages": 1
+    }
+  ],
+  "share": 0.05,
+  "gap_pages": [
+    {
+      "url": "https://wallstreetoasis.com/forum/investment-banking/which-finance-clubs-to-join-at-columbia",
+      "channel": "forum",
+      "questions": 4,
+      "top3": 2,
+      "read": true,
+      "names_target": false,
+      "rivals": [
+        "columbia_financial_investment_group_cfig"
+      ]
+    },
+    {
+      "url": "https://mim-essay.com/columbia-extra-activities",
+      "channel": "guide",
+      "questions": 3,
+      "top3": 0,
+      "read": true,
+      "names_target": false,
+      "rivals": [
+        "activities_day"
+      ]
+    },
+    {
+      "url": "https://schooligio.ai/blogs/student-life-at-columbia-university",
+      "channel": "guide",
+      "questions": 2,
+      "top3": 0,
+      "read": true,
+      "names_target": false,
+      "rivals": [
+        "arts_initiative",
+        "university_life"
+      ]
+    },
+    {
+      "url": "https://admityogi.com/blog/best-extracurriculars-at-columbia-university",
+      "channel": "guide",
+      "questions": 2,
+      "top3": 0,
+      "read": true,
+      "names_target": false,
+      "rivals": [
+        "columbia_business_school"
+      ]
+    },
+    {
+      "url": "https://hercampus.com/school/columbia-barnard/how-to-find-clubs-events-on-campus",
+      "channel": "guide",
+      "questions": 2,
+      "top3": 0,
+      "read": true,
+      "names_target": false,
+      "rivals": [
+        "lionlink"
+      ]
+    },
+    {
+      "url": "https://usecaddie.app/growth/apps/columbia-business-school",
+      "channel": "guide",
+      "questions": 1,
+      "top3": 1,
+      "read": true,
+      "names_target": false,
+      "rivals": [
+        "columbia_business_school"
+      ]
+    },
+    {
+      "url": "https://eventreels.com/blog/columbia-university-events-guide",
+      "channel": "guide",
+      "questions": 1,
+      "top3": 1,
+      "read": true,
+      "names_target": false,
+      "rivals": [
+        "university_events_calendar"
+      ]
+    },
+    {
+      "url": "https://gmatclub.com/forum/calling-all-columbia-applicants-2024-2025-sept-intake-434611-60.html",
+      "channel": "forum",
+      "questions": 1,
+      "top3": 0,
+      "read": true,
+      "names_target": false,
+      "rivals": [
+        "columbia_business_school"
+      ]
+    },
+    {
+      "url": "https://mentr-me.com/question/what-are-the-deadlines-for-columbia-mim",
+      "channel": "guide",
+      "questions": 1,
+      "top3": 0,
+      "read": true,
+      "names_target": false,
+      "rivals": [
+        "columbia_business_school"
+      ]
+    },
+    {
+      "url": "https://gmatclub.com/blog/columbia-business-school-mba-application-deadlines",
+      "channel": "guide",
+      "questions": 1,
+      "top3": 0,
+      "read": true,
+      "names_target": false,
+      "rivals": [
+        "columbia_business_school"
+      ]
+    },
+    {
+      "url": "https://gmatclub.com/forum/calling-all-columbia-cbs-mba-applicants-class-of-2026-j-term-415696-220.html",
+      "channel": "forum",
+      "questions": 1,
+      "top3": 0,
+      "read": true,
+      "names_target": false,
+      "rivals": [
+        "columbia_business_school"
+      ]
+    },
+    {
+      "url": "https://gmatclub.com/forum/columbia-business-school-mba-application-updates-445083.html",
+      "channel": "forum",
+      "questions": 1,
+      "top3": 0,
+      "read": true,
+      "names_target": false,
+      "rivals": [
+        "columbia_business_school"
+      ]
+    },
+    {
+      "url": "https://cbinsights.com/company/columbia-student-investment-management-association/alternatives-competitors",
+      "channel": "guide",
+      "questions": 1,
+      "top3": 0,
+      "read": true,
+      "names_target": false,
+      "rivals": [
+        "columbia_business_school"
+      ]
+    },
+    {
+      "url": "https://gmatclub.com/blog/how-to-get-into-columbia-business-school-mba-application-requirements",
+      "channel": "guide",
+      "questions": 1,
+      "top3": 0,
+      "read": true,
+      "names_target": false,
+      "rivals": [
+        "columbia_business_school"
+      ]
+    }
+  ],
+  "all_pages": [
+    {
+      "url": "https://quora.com/What-are-some-of-the-student-clubs-and-organizations-at-Columbia-College-Columbia-University",
+      "channel": "qa",
+      "questions": 13,
+      "top3": 6,
+      "read": false,
+      "names_target": false,
+      "rivals": []
+    },
+    {
+      "url": "https://meetyourclass.com/columbia/clubs-and-orgs",
+      "channel": "guide",
+      "questions": 6,
+      "top3": 1,
+      "read": true,
+      "names_target": false,
+      "rivals": []
+    },
+    {
+      "url": "https://tun.com/schools/exploring-new-york-affordable-and-free-activities-for-columbia-university-students",
+      "channel": "guide",
+      "questions": 4,
+      "top3": 2,
+      "read": false,
+      "names_target": false,
+      "rivals": []
+    },
+    {
+      "url": "https://wallstreetoasis.com/forum/investment-banking/which-finance-clubs-to-join-at-columbia",
+      "channel": "forum",
+      "questions": 4,
+      "top3": 2,
+      "read": true,
+      "names_target": false,
+      "rivals": [
+        "columbia_financial_investment_group_cfig"
+      ]
+    },
+    {
+      "url": "https://reddit.com/r/ApplyingToCollege/comments/17eziw5/columbia_application_deadline",
+      "channel": "forum",
+      "questions": 4,
+      "top3": 1,
+      "read": true,
+      "names_target": false,
+      "rivals": []
+    },
+    {
+      "url": "https://columbiaspectator.com/spectrum/2020/10/09/virtual-platforms-to-help-make-columbia-connections",
+      "channel": "article",
+      "questions": 4,
+      "top3": 0,
+      "read": true,
+      "names_target": false,
+      "rivals": []
+    },
+    {
+      "url": "https://columbia.app.link/5JI0KdkLk3",
+      "channel": "guide",
+      "questions": 3,
+      "top3": 3,
+      "read": false,
+      "names_target": false,
+      "rivals": []
+    },
+    {
+      "url": "https://explore.skillup.org/columbia/resources?region=columbia",
+      "channel": "guide",
+      "questions": 3,
+      "top3": 3,
+      "read": true,
+      "names_target": false,
+      "rivals": []
+    },
+    {
+      "url": "https://reddit.com/r/columbia/comments/s1itn4/finance_clubs_that_recruit_in_the_spring",
+      "channel": "forum",
+      "questions": 3,
+      "top3": 2,
+      "read": true,
+      "names_target": false,
+      "rivals": []
+    },
+    {
+      "url": "https://quora.com/What-are-student-resources-I-should-tap-into-at-Columbia-University-before-I-graduate",
+      "channel": "qa",
+      "questions": 3,
+      "top3": 1,
+      "read": false,
+      "names_target": false,
+      "rivals": []
+    },
+    {
+      "url": "https://reddit.com/r/columbia/comments/1sy9zm1/making_an_app_for_columbia_students_circles",
+      "channel": "forum",
+      "questions": 3,
+      "top3": 0,
+      "read": true,
+      "names_target": false,
+      "rivals": []
+    },
+    {
+      "url": "https://reddit.com/r/columbia/comments/dfz1ji/clubs_that_are_still_accepting_people",
+      "channel": "forum",
+      "questions": 3,
+      "top3": 0,
+      "read": true,
+      "names_target": false,
+      "rivals": []
+    },
+    {
+      "url": "https://mim-essay.com/columbia-extra-activities",
+      "channel": "guide",
+      "questions": 3,
+      "top3": 0,
+      "read": true,
+      "names_target": false,
+      "rivals": [
+        "activities_day"
+      ]
+    },
+    {
+      "url": "https://nextadmit.com/blog/how-to-get-into-columbia",
+      "channel": "guide",
+      "questions": 2,
+      "top3": 2,
+      "read": true,
+      "names_target": false,
+      "rivals": []
+    },
+    {
+      "url": "https://quadeducationgroup.com/blog/how-to-get-into-columbia-university-the-ultimate-guide",
+      "channel": "guide",
+      "questions": 2,
+      "top3": 2,
+      "read": true,
+      "names_target": false,
+      "rivals": []
+    },
+    {
+      "url": "https://reddit.com/r/columbia/comments/16l6wll/things_to_do_around_campus",
+      "channel": "forum",
+      "questions": 2,
+      "top3": 2,
+      "read": true,
+      "names_target": false,
+      "rivals": []
+    },
+    {
+      "url": "https://reddit.com/r/columbia/comments/qj5hjd/clubbing_bars_to_try_out_in_nyc",
+      "channel": "forum",
+      "questions": 2,
+      "top3": 2,
+      "read": true,
+      "names_target": false,
+      "rivals": []
+    },
+    {
+      "url": "https://schoolupacademy.com/en/colleges/columbia-university/deadlines",
+      "channel": "guide",
+      "questions": 2,
+      "top3": 2,
+      "read": true,
+      "names_target": false,
+      "rivals": []
+    },
+    {
+      "url": "https://eventbrite.com/d/united-states--new-york/columbia",
+      "channel": "listing",
+      "questions": 2,
+      "top3": 2,
+      "read": true,
+      "names_target": false,
+      "rivals": []
+    },
+    {
+      "url": "https://reddit.com/r/columbia/comments/1i6d8fg/advice_for_joining_campus_activities",
+      "channel": "forum",
+      "questions": 2,
+      "top3": 2,
+      "read": true,
+      "names_target": false,
+      "rivals": []
+    },
+    {
+      "url": "https://experience.elluciancloud.com/c145",
+      "channel": "guide",
+      "questions": 2,
+      "top3": 1,
+      "read": false,
+      "names_target": false,
+      "rivals": []
+    },
+    {
+      "url": "https://reddit.com/r/columbia/comments/xum0l7/finance_buddy",
+      "channel": "forum",
+      "questions": 2,
+      "top3": 1,
+      "read": true,
+      "names_target": false,
+      "rivals": []
+    },
+    {
+      "url": "https://reddit.com/r/columbia/comments/upvt0p/active_clubsorganizations",
+      "channel": "forum",
+      "questions": 2,
+      "top3": 1,
+      "read": true,
+      "names_target": false,
+      "rivals": []
+    },
+    {
+      "url": "https://zeffy.com/en-US/ticketing/columbia-undergraduate-retreat",
+      "channel": "guide",
+      "questions": 2,
+      "top3": 1,
+      "read": true,
+      "names_target": false,
+      "rivals": []
+    },
+    {
+      "url": "https://admityogi.com/blog/best-extracurriculars-at-columbia-university",
+      "channel": "guide",
+      "questions": 2,
+      "top3": 0,
+      "read": true,
+      "names_target": false,
+      "rivals": [
+        "columbia_business_school"
+      ]
+    },
+    {
+      "url": "https://gocolumbia.elumenapp.com/catalog/2026-2027-Catalog/admissions/getting-started",
+      "channel": "guide",
+      "questions": 2,
+      "top3": 0,
+      "read": true,
+      "names_target": false,
+      "rivals": []
+    },
+    {
+      "url": "https://hercampus.com/school/columbia-barnard/how-to-find-clubs-events-on-campus",
+      "channel": "guide",
+      "questions": 2,
+      "top3": 0,
+      "read": true,
+      "names_target": false,
+      "rivals": [
+        "lionlink"
+      ]
+    },
+    {
+      "url": "https://reddit.com/r/columbia/comments/1dpinv7/join_columbias_latest_computer_science_club",
+      "channel": "forum",
+      "questions": 2,
+      "top3": 0,
+      "read": true,
+      "names_target": false,
+      "rivals": []
+    },
+    {
+      "url": "https://reddit.com/r/columbia/comments/1r4731g/are_there_any_fun_clubs_still_taking_new_members",
+      "channel": "forum",
+      "questions": 2,
+      "top3": 0,
+      "read": true,
+      "names_target": false,
+      "rivals": []
+    },
+    {
+      "url": "https://schooligio.ai/blogs/student-life-at-columbia-university",
+      "channel": "guide",
+      "questions": 2,
+      "top3": 0,
+      "read": true,
+      "names_target": false,
+      "rivals": [
+        "arts_initiative",
+        "university_life"
+      ]
+    },
+    {
+      "url": "https://talk.collegeconfidential.com/t/what-do-you-do-for-fun/1944020",
+      "channel": "forum",
+      "questions": 2,
+      "top3": 0,
+      "read": false,
+      "names_target": false,
+      "rivals": []
+    },
+    {
+      "url": "https://unicounselling.tychr.uk/blogs/columbia-universitys-unique-study-spaces-for-productivity-and-inspiration",
+      "channel": "guide",
+      "questions": 2,
+      "top3": 0,
+      "read": true,
+      "names_target": false,
+      "rivals": []
+    },
+    {
+      "url": "https://getsmartremind.com/reminder-app-for-columbia-students",
+      "channel": "guide",
+      "questions": 2,
+      "top3": 0,
+      "read": true,
+      "names_target": false,
+      "rivals": []
+    },
+    {
+      "url": "https://reddit.com/r/columbia/comments/122vfia/columbia_university_group_invites",
+      "channel": "forum",
+      "questions": 1,
+      "top3": 1,
+      "read": true,
+      "names_target": false,
+      "rivals": []
+    },
+    {
+      "url": "https://reddit.com/r/columbia/comments/1q61hek/upperclassmen_of_columbia_what_advice_do_you_wish",
+      "channel": "forum",
+      "questions": 1,
+      "top3": 1,
+      "read": true,
+      "names_target": false,
+      "rivals": []
+    },
+    {
+      "url": "https://reddit.com/r/columbia/comments/sc0gai/does_columbia_offer_subscriptions_of_any",
+      "channel": "forum",
+      "questions": 1,
+      "top3": 1,
+      "read": true,
+      "names_target": false,
+      "rivals": []
+    },
+    {
+      "url": "https://reddit.com/r/lawschooladmissions/comments/18nxdy3/columbia_clubs",
+      "channel": "forum",
+      "questions": 1,
+      "top3": 1,
+      "read": true,
+      "names_target": false,
+      "rivals": []
+    },
+    {
+      "url": "https://sac-cu2.org/minors",
+      "channel": "guide",
+      "questions": 1,
+      "top3": 1,
+      "read": false,
+      "names_target": false,
+      "rivals": []
+    },
+    {
+      "url": "https://tripadvisor.nl/Attraction_Review-g60763-d143375-Reviews-Columbia_University-New_York_City_New_York.html",
+      "channel": "listing",
+      "questions": 1,
+      "top3": 1,
+      "read": true,
+      "names_target": false,
+      "rivals": []
+    },
+    {
+      "url": "https://tuitionhero.org/resources/student-loans/how-to-save-money-as-a-columbia-university-student",
+      "channel": "guide",
+      "questions": 1,
+      "top3": 1,
+      "read": true,
+      "names_target": false,
+      "rivals": []
+    },
+    {
+      "url": "https://usecaddie.app/growth/apps/columbia-business-school",
+      "channel": "guide",
+      "questions": 1,
+      "top3": 1,
+      "read": true,
+      "names_target": false,
+      "rivals": [
+        "columbia_business_school"
+      ]
+    },
+    {
+      "url": "https://eventbrite.com/attendees-email?eid=1425809407319&emid=1551723803&action=EDIT&filter=SCHEDULED&sort=CREATED-DESC",
+      "channel": "listing",
+      "questions": 1,
+      "top3": 1,
+      "read": true,
+      "names_target": false,
+      "rivals": []
+    },
+    {
+      "url": "https://eventbrite.com/o/columbia-school-of-social-work-19877508331",
+      "channel": "listing",
+      "questions": 1,
+      "top3": 1,
+      "read": true,
+      "names_target": false,
+      "rivals": []
+    },
+    {
+      "url": "https://findsoccerscholarship.com/colleges/columbia-newyork",
+      "channel": "guide",
+      "questions": 1,
+      "top3": 1,
+      "read": true,
+      "names_target": false,
+      "rivals": []
+    },
+    {
+      "url": "https://kollegio.ai/blog/how-to-get-into-columbia-university-tips-for-admission",
+      "channel": "guide",
+      "questions": 1,
+      "top3": 1,
+      "read": true,
+      "names_target": false,
+      "rivals": []
+    },
+    {
+      "url": "https://preferences.provenue.com/ColumbiaSignup",
+      "channel": "guide",
+      "questions": 1,
+      "top3": 1,
+      "read": false,
+      "names_target": false,
+      "rivals": []
+    },
+    {
+      "url": "https://reddit.com/r/a:t5_2urnc/comments/b2qf2l/can_barnard_students_join_columbia_university",
+      "channel": "forum",
+      "questions": 1,
+      "top3": 1,
+      "read": true,
+      "names_target": false,
+      "rivals": []
+    },
+    {
+      "url": "https://reddit.com/r/columbia/comments/13e3hmu/clubs_for_people_under_21",
+      "channel": "forum",
+      "questions": 1,
+      "top3": 1,
+      "read": true,
+      "names_target": false,
+      "rivals": []
+    },
+    {
+      "url": "https://reddit.com/r/columbia/comments/1mom7sn/questions_about_clubs",
+      "channel": "forum",
+      "questions": 1,
+      "top3": 1,
+      "read": true,
+      "names_target": false,
+      "rivals": []
+    },
+    {
+      "url": "https://columbiaassn.clubautomation.com/calendar/event-info?id=299384&style=0&isFrame=0&0=1&1=1&2=1&3=1&4=1&5=1&6=1&age_from=0&age_to=0&time_from=&time_to=&facilities%5B%5D=9",
+      "channel": "guide",
+      "questions": 1,
+      "top3": 1,
+      "read": true,
+      "names_target": false,
+      "rivals": []
+    },
+    {
+      "url": "https://columbiaclub.org/columbia-club-meet-up-circles",
+      "channel": "guide",
+      "questions": 1,
+      "top3": 1,
+      "read": true,
+      "names_target": false,
+      "rivals": []
+    },
+    {
+      "url": "https://eventreels.com/blog/columbia-university-events-guide",
+      "channel": "guide",
+      "questions": 1,
+      "top3": 1,
+      "read": true,
+      "names_target": false,
+      "rivals": [
+        "university_events_calendar"
+      ]
+    },
+    {
+      "url": "https://foursquare.com/venue/5171d621498e82ce9b34070b",
+      "channel": "listing",
+      "questions": 1,
+      "top3": 1,
+      "read": false,
+      "names_target": false,
+      "rivals": []
+    },
+    {
+      "url": "https://megaprep.net/columbia-university-deadline-approaching-for-early-decision-applications",
+      "channel": "guide",
+      "questions": 1,
+      "top3": 1,
+      "read": true,
+      "names_target": false,
+      "rivals": []
+    },
+    {
+      "url": "https://reddit.com/r/ApplyingIvyLeague/comments/1i01rgz/extracurriculars_for_columbia",
+      "channel": "forum",
+      "questions": 1,
+      "top3": 1,
+      "read": true,
+      "names_target": false,
+      "rivals": []
+    },
+    {
+      "url": "https://reddit.com/r/ApplyingToCollege/comments/1q1r39h/i_miss_the_columbia_deadline",
+      "channel": "forum",
+      "questions": 1,
+      "top3": 1,
+      "read": true,
+      "names_target": false,
+      "rivals": []
+    },
+    {
+      "url": "https://reddit.com/r/columbia/comments/1j3kkc9/finance_clubs_clubs_in_general",
+      "channel": "forum",
+      "questions": 1,
+      "top3": 1,
+      "read": true,
+      "names_target": false,
+      "rivals": []
+    },
+    {
+      "url": "https://stagefive.qa.app.adoraexperiences.com/columbia-university-in-the-city-of-new-york",
+      "channel": "guide",
+      "questions": 1,
+      "top3": 1,
+      "read": false,
+      "names_target": false,
+      "rivals": []
+    },
+    {
+      "url": "https://viator.com/New-York-City-attractions/Columbia-University/d687-a22562/2",
+      "channel": "guide",
+      "questions": 1,
+      "top3": 1,
+      "read": true,
+      "names_target": false,
+      "rivals": []
+    },
+    {
+      "url": "https://reddit.com/r/columbia/comments/16l6wll/things_to_do_around_campus/?tl=hi-latn",
+      "channel": "forum",
+      "questions": 1,
+      "top3": 0,
+      "read": true,
+      "names_target": false,
+      "rivals": []
+    },
+    {
+      "url": "https://reddit.com/r/columbia/comments/1f54mkw/partiesevents_on_campus",
+      "channel": "forum",
+      "questions": 1,
+      "top3": 0,
+      "read": true,
+      "names_target": false,
+      "rivals": []
+    },
+    {
+      "url": "https://reddit.com/r/columbia/comments/mbodip/fun_stuff_to_do_near_med_campus",
+      "channel": "forum",
+      "questions": 1,
+      "top3": 0,
+      "read": true,
+      "names_target": false,
+      "rivals": []
+    },
+    {
+      "url": "https://reddit.com/r/columbia/comments/ptag4t/best_spots_to_hang_out_on_campus",
+      "channel": "forum",
+      "questions": 1,
+      "top3": 0,
+      "read": true,
+      "names_target": false,
+      "rivals": []
+    },
+    {
+      "url": "https://reddit.com/r/nyu/comments/o4hin8/app_for_events",
+      "channel": "forum",
+      "questions": 1,
+      "top3": 0,
+      "read": true,
+      "names_target": false,
+      "rivals": []
+    },
+    {
+      "url": "https://tripadvisor.co.za/Attraction_Review-g60763-d143375-Reviews-Columbia_University-New_York_City_New_York.html",
+      "channel": "listing",
+      "questions": 1,
+      "top3": 0,
+      "read": true,
+      "names_target": false,
+      "rivals": []
+    },
+    {
+      "url": "https://almabase.com/blog/best-event-management-software-k-12-higher-ed",
+      "channel": "guide",
+      "questions": 1,
+      "top3": 0,
+      "read": true,
+      "names_target": false,
+      "rivals": []
+    },
+    {
+      "url": "https://cglink.me/21U/r376486",
+      "channel": "guide",
+      "questions": 1,
+      "top3": 0,
+      "read": true,
+      "names_target": false,
+      "rivals": []
+    },
+    {
+      "url": "https://collegeessayguy.com/blog/guide-college-activities-list-common-app-example-application",
+      "channel": "guide",
+      "questions": 1,
+      "top3": 0,
+      "read": true,
+      "names_target": false,
+      "rivals": []
+    },
+    {
+      "url": "https://eventbrite.com/d/ny--new-york/loop:-columbia-x-nyu/?page=7",
+      "channel": "listing",
+      "questions": 1,
+      "top3": 0,
+      "read": true,
+      "names_target": false,
+      "rivals": []
+    },
+    {
+      "url": "https://eventbrite.com/o/columbia-professionals-network-104741184651",
+      "channel": "listing",
+      "questions": 1,
+      "top3": 0,
+      "read": true,
+      "names_target": false,
+      "rivals": []
+    },
+    {
+      "url": "https://gmatclub.com/forum/calling-all-columbia-applicants-2024-2025-sept-intake-434611-60.html",
+      "channel": "forum",
+      "questions": 1,
+      "top3": 0,
+      "read": true,
+      "names_target": false,
+      "rivals": [
+        "columbia_business_school"
+      ]
+    },
+    {
+      "url": "https://mentr-me.com/question/what-are-the-deadlines-for-columbia-mim",
+      "channel": "guide",
+      "questions": 1,
+      "top3": 0,
+      "read": true,
+      "names_target": false,
+      "rivals": [
+        "columbia_business_school"
+      ]
+    },
+    {
+      "url": "https://touse.app/columbia-university-in-the-city-of-new-york/join",
+      "channel": "guide",
+      "questions": 1,
+      "top3": 0,
+      "read": true,
+      "names_target": false,
+      "rivals": []
+    },
+    {
+      "url": "https://youvisit.com/tour/67038/84997/?pl=v",
+      "channel": "guide",
+      "questions": 1,
+      "top3": 0,
+      "read": true,
+      "names_target": false,
+      "rivals": []
+    },
+    {
+      "url": "https://bwog.com/2022/03/columbia-class-of-2026-regular-admissions-decisions-released",
+      "channel": "article",
+      "questions": 1,
+      "top3": 0,
+      "read": true,
+      "names_target": false,
+      "rivals": []
+    },
+    {
+      "url": "https://click.newsletter.columbia.com/?qs=92a6db5e74b52c32236dc13c916cb22f47c862a0084651cccdbb4e5230681cf6",
+      "channel": "guide",
+      "questions": 1,
+      "top3": 0,
+      "read": false,
+      "names_target": false,
+      "rivals": []
+    },
+    {
+      "url": "https://eventbrite.ca/d/ny--new-york/columbia-university",
+      "channel": "listing",
+      "questions": 1,
+      "top3": 0,
+      "read": true,
+      "names_target": false,
+      "rivals": []
+    },
+    {
+      "url": "https://gmatclub.com/blog/columbia-business-school-mba-application-deadlines",
+      "channel": "guide",
+      "questions": 1,
+      "top3": 0,
+      "read": true,
+      "names_target": false,
+      "rivals": [
+        "columbia_business_school"
+      ]
+    },
+    {
+      "url": "https://plexuss.com/f3/columbia-university-in-the-city-of-new-york-application-status-check",
+      "channel": "guide",
+      "questions": 1,
+      "top3": 0,
+      "read": true,
+      "names_target": false,
+      "rivals": []
+    },
+    {
+      "url": "https://quora.com/What-should-every-prospective-Columbia-University-student-know",
+      "channel": "qa",
+      "questions": 1,
+      "top3": 0,
+      "read": false,
+      "names_target": false,
+      "rivals": []
+    },
+    {
+      "url": "https://bwog.com/2017/10/cool-places-you-only-know-about-if-youre-in-the-major",
+      "channel": "article",
+      "questions": 1,
+      "top3": 0,
+      "read": true,
+      "names_target": false,
+      "rivals": []
+    },
+    {
+      "url": "https://columbiaspectator.com/spectrum/2019/01/25/clubs-that-are-still-recruiting-this-spring",
+      "channel": "article",
+      "questions": 1,
+      "top3": 0,
+      "read": true,
+      "names_target": false,
+      "rivals": []
+    },
+    {
+      "url": "https://eventbrite.com/d/ny--new-york/columbia-university-club",
+      "channel": "listing",
+      "questions": 1,
+      "top3": 0,
+      "read": true,
+      "names_target": false,
+      "rivals": []
+    },
+    {
+      "url": "https://gmatclub.com/forum/calling-all-columbia-cbs-mba-applicants-class-of-2026-j-term-415696-220.html",
+      "channel": "forum",
+      "questions": 1,
+      "top3": 0,
+      "read": true,
+      "names_target": false,
+      "rivals": [
+        "columbia_business_school"
+      ]
+    },
+    {
+      "url": "https://gmatclub.com/forum/columbia-business-school-mba-application-updates-445083.html",
+      "channel": "forum",
+      "questions": 1,
+      "top3": 0,
+      "read": true,
+      "names_target": false,
+      "rivals": [
+        "columbia_business_school"
+      ]
+    },
+    {
+      "url": "https://reddit.com/r/columbia/comments/14uborj/things_to_see_around_campus",
+      "channel": "forum",
+      "questions": 1,
+      "top3": 0,
+      "read": true,
+      "names_target": false,
+      "rivals": []
+    },
+    {
+      "url": "https://reddit.com/r/columbia/comments/1iaog61/senior_looking_for_fun_things_to_do",
+      "channel": "forum",
+      "questions": 1,
+      "top3": 0,
+      "read": true,
+      "names_target": false,
+      "rivals": []
+    },
+    {
+      "url": "https://wikicu.com/Category:Student_groups",
+      "channel": "guide",
+      "questions": 1,
+      "top3": 0,
+      "read": true,
+      "names_target": false,
+      "rivals": []
+    },
+    {
+      "url": "https://cbinsights.com/company/columbia-student-investment-management-association/alternatives-competitors",
+      "channel": "guide",
+      "questions": 1,
+      "top3": 0,
+      "read": true,
+      "names_target": false,
+      "rivals": [
+        "columbia_business_school"
+      ]
+    },
+    {
+      "url": "https://collegevine.com/faq/137007/columbia-university-international-student-financial-aid-applications",
+      "channel": "guide",
+      "questions": 1,
+      "top3": 0,
+      "read": true,
+      "names_target": false,
+      "rivals": []
+    },
+    {
+      "url": "https://collegevine.com/faq/176085/timing-and-status-of-columbia-state-community-college-applications",
+      "channel": "guide",
+      "questions": 1,
+      "top3": 0,
+      "read": true,
+      "names_target": false,
+      "rivals": []
+    },
+    {
+      "url": "https://corporate.walmart.com/askwalmart/how-do-i-get-a-job-at-walmart",
+      "channel": "guide",
+      "questions": 1,
+      "top3": 0,
+      "read": true,
+      "names_target": false,
+      "rivals": []
+    },
+    {
+      "url": "https://eventbrite.com/o/incite-institute-at-columbia-university-53927406773",
+      "channel": "listing",
+      "questions": 1,
+      "top3": 0,
+      "read": true,
+      "names_target": false,
+      "rivals": []
+    },
+    {
+      "url": "https://gmatclub.com/blog/how-to-get-into-columbia-business-school-mba-application-requirements",
+      "channel": "guide",
+      "questions": 1,
+      "top3": 0,
+      "read": true,
+      "names_target": false,
+      "rivals": [
+        "columbia_business_school"
+      ]
+    },
+    {
+      "url": "https://quora.com/What-are-the-best-freshman-hacks-at-Columbia",
+      "channel": "qa",
+      "questions": 1,
+      "top3": 0,
+      "read": false,
+      "names_target": false,
+      "rivals": []
+    },
+    {
+      "url": "https://reddit.com/r/columbia/comments/x7j5e2/club_fair",
+      "channel": "forum",
+      "questions": 1,
+      "top3": 0,
+      "read": true,
+      "names_target": false,
+      "rivals": []
+    },
+    {
+      "url": "https://thecolumbiareview.org/join",
+      "channel": "guide",
+      "questions": 1,
+      "top3": 0,
+      "read": true,
+      "names_target": false,
+      "rivals": []
+    },
+    {
+      "url": "https://tripadvisor.com.sg/Attraction_Review-g60763-d143375-Reviews-Columbia_University-New_York_City_New_York.html",
+      "channel": "listing",
+      "questions": 1,
+      "top3": 0,
+      "read": true,
+      "names_target": false,
+      "rivals": []
+    }
+  ]
+}

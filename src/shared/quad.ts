@@ -23,7 +23,7 @@ export const QUAD: Business = {
     strong_after: ["app", "website", "platform"],
     exclude_before: ["the", "a", "barnard's", "barnard", "columbia's", "campus", "main", "south", "north", "east", "west", "residential", "first-year"],
     exclude_after: ["dorm", "dorms", "residence", "residences", "hall", "halls", "lawn", "housing", "building", "buildings"],
-    exclude_near: ["college unfiltered", "unfiltered", "quadpay", "quad cities", "quad core", "quad bike", "quadriceps", "quads"],
+    exclude_near: ["college unfiltered", "unfiltered", "quadpay", "quad education", "quad cities", "quad core", "quad bike", "quadriceps", "quads"],
     window: 100,
   },
 };
