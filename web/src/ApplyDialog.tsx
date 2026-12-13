@@ -17,6 +17,7 @@ import { DEMO_SITE, getBilling, getSite, installSite, previewPage, publishToSite
 import { sheetIn } from "./motion.js";
 import { ApplyAgent } from "./ApplyAgent";
 import { InstallGuide } from "./InstallGuide";
+import { PasteText } from "./PasteText";
 
 interface Place {
   key: string;
@@ -132,7 +133,7 @@ export function ApplyDialog({ d, f, onClose }: { d: DashboardData; f: FixView; o
 
         <p className="fd-k">The text</p>
         <div className="paste">
-          <p>{f.text}</p>
+          <PasteText text={f.text} />
         </div>
 
         <label className="ap-confirm">
