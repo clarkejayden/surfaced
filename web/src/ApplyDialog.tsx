@@ -13,7 +13,7 @@
  */
 import { useCallback, useEffect, useRef, useState } from "react";
 import type { DashboardData, FixView } from "../../src/pipeline/dashboard.js";
-import { DEMO_SITE, getSite, installSite, previewPage, publishToSite, savedSite, type SiteInfo, unpublishFromSite } from "./api.js";
+import { DEMO_SITE, getBilling, getSite, installSite, previewPage, publishToSite, savedSite, type SiteInfo, startCheckout, unpublishFromSite } from "./api.js";
 import { sheetIn } from "./motion.js";
 
 interface Place {
@@ -56,6 +56,8 @@ export function ApplyDialog({ d, f, onClose }: { d: DashboardData; f: FixView; o
   const [installing, setInstalling] = useState(false);
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState("");
+  /** Publishing needs Pro: the upgrade button shows, with the monthly price. */
+  const [upgrade, setUpgrade] = useState<number | null>(null);
   const [copied, setCopied] = useState<string | null>(null);
   const [preview, setPreview] = useState<{ loading: boolean; html?: string; error?: string } | null>(null);
 
@@ -100,7 +102,11 @@ export function ApplyDialog({ d, f, onClose }: { d: DashboardData; f: FixView; o
     setError("");
     const r = await publishToSite(creds, { fix_id: f.id, title: f.title, text: f.text, confirmed });
     setBusy(false);
-    if (!r.ok) return setError(r.error);
+    if (!r.ok) {
+      if (r.upgrade) setUpgrade((await getBilling(d.business.id))?.price ?? 0);
+      return setError(r.error);
+    }
+    setUpgrade(null);
     setSite(r.site);
   };
   const undo = async () => {
@@ -243,6 +249,24 @@ export function ApplyDialog({ d, f, onClose }: { d: DashboardData; f: FixView; o
           )}
         </ul>
         {error && <p className="plan-warn">{error}</p>}
+        {upgrade !== null && (
+          <p className="fine">
+            <button
+              className="sm-btn dark"
+              disabled={busy}
+              onClick={() => {
+                setBusy(true);
+                startCheckout(d.business.id, me).catch((err) => {
+                  setBusy(false);
+                  setError(err instanceof Error ? err.message : String(err));
+                });
+              }}
+            >
+              {busy ? "Opening checkout…" : `Upgrade to Pro${upgrade ? `: $${upgrade}/month` : ""}`}
+            </button>{" "}
+            Pro publishes fixes for you and re-checks AI every week. Paid through Whop.
+          </p>
+        )}
 
         {preview && (
           <div className="ap-preview">

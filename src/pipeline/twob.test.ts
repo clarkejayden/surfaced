@@ -67,3 +67,22 @@ test("attach2b keeps the audit sections and replaces only 2b's", async () => {
   assert.equal(out.facts!.length, 7);
   assert.deepEqual(out.accuracy, base.accuracy); // no accuracy input: left as it was
 });
+
+test("confirmed homepage edits prioritize a missed reservation policy and use the owner's wording", async () => {
+  const { confirmedHomepageFixes } = await import("./twob.js");
+  const b = await loadEvalBusiness(dir);
+  const sheet = structuredClone(b.sheet);
+  assert.equal(sheet.type, "restaurant_bar");
+  sheet.facts.reservations = { accepts: true, channels: ["phone"] };
+  const fixes = confirmedHomepageFixes(sheet, {
+    headline_text: "One wrong answer", correct: 1, measured: 2,
+    items: [
+      { question_id: "price", label: "correct", label_text: "Correct", said: null, truth: "" },
+      { question_id: "reservations", label: "wrong", label_text: "Wrong", said: "Walk-in only", truth: "Phone" },
+    ],
+  });
+  assert.deepEqual(fixes?.map(f => f.id), ["confirmed-faq:reservations", "confirmed-faq:complete"]);
+  assert.match(fixes![0]!.text, /Book through phone/);
+  assert.doesNotMatch(fixes![0]!.text, /Walk-in only|Resy/);
+  assert.equal(fixes![0]!.lift_points, undefined);
+});

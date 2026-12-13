@@ -4,11 +4,12 @@
  * progress for the live check screen. Fast mode: 10 prompts, AI Mode only,
  * one run each, so it finishes in about a minute of engine time.
  */
+import { makeSimulationInput, saveSimulationInput } from "./simulation-input.js";
 import { batchKey, type AuditBatch } from "./audit-store.js";
 import { auditFiles, exportAudit } from "./export.js";
 import { summarizeAccuracy } from "../accuracy/score.js";
 import { checkFacts, factsFor, factActivity } from "./facts-live.js";
-import { attach2b } from "./twob.js";
+import { attach2b, confirmedHomepageFixes } from "./twob.js";
 import { draftForBusiness } from "../accuracy/draft-live.js";
 import { engineAvailable, type AreaSpec } from "../engines/index.js";
 import { byFastMode } from "../shared/prompts.js";
@@ -20,7 +21,7 @@ import type { DashboardData } from "./dashboard.js";
 import { answerActivity, type Activity } from "./activity.js";
 import { screenshotPage } from "../engines/string.js";
 import { onboardBusiness, snapshotOwnSite, type OnboardedBusiness } from "./onboard.js";
-import { Roster } from "./roster.js";
+import { Roster, slugId } from "./roster.js";
 import { cityOf, competitorMap, withAiPicks, type CompetitorMap } from "./geo.js";
 import { googleListing } from "../engines/google-places.js";
 import { identifyBusiness, type Question } from "./identify.js";
@@ -68,6 +69,16 @@ export function pickEngines(mode: "fast" | "full"): EngineId[] {
   return mode === "fast" ? available.slice(0, 1) : available;
 }
 
+/** The questions saved for a business (on its weekly watch), by any of the names it goes by. */
+export async function savedGrid(names: string[], lookup?: (id: string) => Promise<{ grid?: CustomGrid } | null>): Promise<CustomGrid | undefined> {
+  const get = lookup ?? (async (id: string) => (await import("./watch.js")).getWatch(id));
+  for (const id of [...new Set(names.filter(Boolean).map(slugId))]) {
+    const w = await get(id).catch(() => null);
+    if (w?.grid) return w.grid;
+  }
+  return undefined;
+}
+
 export async function runOnboarding(opts: RunOptions): Promise<DashboardData> {
   const emit: Emit = opts.emit ?? (() => {});
   const act = (step: ProgressEvent["step"], message: string, activity: Activity) => emit(step, message, activity);
@@ -78,12 +89,17 @@ export async function runOnboarding(opts: RunOptions): Promise<DashboardData> {
   let typed = { business: opts.business, website: opts.website, profile: opts.profile, grid: opts.grid };
   if (opts.ask && !opts.profile && !profileFor(opts.business).business) {
     const id = await identifyBusiness({ business: opts.business, website: opts.website }, { note: (m, a) => emit("scrape", m, a), ask: opts.ask });
-    typed = { business: id.business, website: id.website, profile: id.profile, grid: id.grid };
-    if (id.grid) {
-      emit("scrape", `Wrote ${id.grid.prompts.length} questions guests ask ${id.grid.area.short}`, {
+    // A business checked before keeps its questions, so this check compares with the last ones
+    // (history and alerts only compare checks that asked the same questions).
+    const saved = await savedGrid([id.business, opts.business]);
+    const grid = saved ?? id.grid;
+    typed = { business: id.business, website: id.website, profile: id.profile, grid };
+    if (grid) {
+      emit("scrape", saved ? `Asking the same ${grid.prompts.length} questions as your earlier checks` : `Wrote ${grid.prompts.length} questions guests ask ${grid.area.short}`, {
         kind: "questions",
-        area: id.grid.area.short.replace(/^in\s+/, ""),
-        items: id.grid.prompts.map((p) => p.text),
+        area: grid.area.short.replace(/^in\s+/, ""),
+        items: grid.prompts.map((p) => p.text),
+        reused: !!saved,
       } satisfies Activity);
     }
   }
@@ -151,11 +167,11 @@ export async function runOnboarding(opts: RunOptions): Promise<DashboardData> {
         .then((image) => image && act("scrape", "Here's your homepage as a guest sees it", { kind: "screenshot", url: site, image }))
         .catch(() => undefined)
     : undefined;
-  let siteText: { url: string; markdown: string } | undefined;
+  let siteText: Awaited<ReturnType<typeof snapshotOwnSite>>;
   if (site) {
     try {
       const snap = await snapshotOwnSite(business, site);
-      if (snap) siteText = { url: site, markdown: snap.markdown };
+      siteText = snap;
       const words = snap ? snap.markdown.split(/\s+/).length : 0;
       act("scrape", snap ? `Read your website (${words.toLocaleString("en-US")} words)` : "Your website didn't load for us", {
         kind: "page",
@@ -271,6 +287,16 @@ export async function runOnboarding(opts: RunOptions): Promise<DashboardData> {
     source: process.env.CACHE_ONLY === "1" ? "cached" : "live",
     place: place && { category: place.category, address: place.address, rating: place.rating, reviews: place.reviews },
   });
+  if (siteText) {
+    try {
+      data.simulation_input = await saveSimulationInput(makeSimulationInput(business, roster.all(), prompts, siteText, onboarded.rivalPlaces ?? []));
+    } catch (err) {
+      console.error("[simulation] Could not save the audit inputs", err);
+      data.simulation_unavailable = "The audit finished, but its simulation inputs could not be saved. Run a new check to try again.";
+    }
+  } else {
+    data.simulation_unavailable = "To test an edit, run a new check with a readable business website.";
+  }
   data.profile = profile.id;
   const map = await Promise.race([mapDone, new Promise<undefined>((r) => setTimeout(() => r(undefined), 1500))]);
   if (map && (map.you || map.rivals.length)) data.map = map;
@@ -289,7 +315,10 @@ export async function runOnboarding(opts: RunOptions): Promise<DashboardData> {
   if (typed.grid) data.grid = typed.grid;
   if (facts) {
     data = attach2b(data, { draft: facts.draft, sheet: facts.sheet, unverified: facts.unverified, accuracy: summarizeAccuracy(factResults) });
-    if (facts.by_owner) data.facts_by_owner = true;
+    if (facts.by_owner) {
+      data.facts_by_owner = true;
+      data.fixes = confirmedHomepageFixes(facts.sheet, data.accuracy) ?? data.fixes;
+    }
   } else if (profile.id === "restaurant") {
     // No confirmed facts yet: pre-fill them from the listing and website for the owner to confirm.
     // The fact sheet (hours, price, reservations, menu…) is a restaurant's; other kinds don't get one yet.

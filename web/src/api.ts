@@ -211,14 +211,39 @@ export async function getSite(siteKey: string): Promise<SiteInfo | null> {
 export async function publishToSite(
   site: { site_key: string; owner_token?: string },
   fix: { fix_id: string; title: string; text: string; confirmed: boolean },
-): Promise<{ ok: true; site: SiteInfo } | { ok: false; error: string }> {
+): Promise<{ ok: true; site: SiteInfo } | { ok: false; error: string; upgrade?: boolean }> {
   const r = await fetch(`/api/sites/${encodeURIComponent(site.site_key)}/publish`, {
     method: "POST",
     headers: { "content-type": "application/json", ...(site.owner_token ? { "x-surfaced-token": site.owner_token } : {}) },
     body: JSON.stringify(fix),
   });
   const body = await r.json().catch(() => ({}));
-  return r.ok ? { ok: true, site: body } : { ok: false, error: body.error ?? `HTTP ${r.status}` };
+  return r.ok ? { ok: true, site: body } : { ok: false, error: body.error ?? `HTTP ${r.status}`, upgrade: r.status === 402 };
+}
+
+/** Surfaced Pro (paid through Whop): is it on for this business, and what does it cost. */
+export interface Billing {
+  billing: boolean;
+  pro: boolean;
+  pro_until: string | null;
+  price: number;
+}
+
+export async function getBilling(businessId: string): Promise<Billing | null> {
+  const r = await fetch(`/api/billing/${encodeURIComponent(businessId)}`);
+  return r.ok ? r.json() : null;
+}
+
+/** Start the Whop checkout for Pro; the owner comes back to this page with ?pro=<business>. */
+export async function startCheckout(businessId: string, businessName: string): Promise<void> {
+  const r = await fetch("/api/billing/checkout", {
+    method: "POST",
+    headers: { "content-type": "application/json" },
+    body: JSON.stringify({ business_id: businessId, business_name: businessName, return_to: location.pathname + location.search }),
+  });
+  const body = await r.json().catch(() => ({}));
+  if (!r.ok || !body.purchase_url) throw new Error(body.error ?? "Couldn't open the checkout.");
+  location.assign(body.purchase_url);
 }
 
 export async function unpublishFromSite(site: { site_key: string; owner_token?: string }, fixId: string): Promise<void> {

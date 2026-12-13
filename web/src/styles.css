@@ -751,6 +751,11 @@ img { max-width: 100%; }
 .cmap-key span::before { content: ""; display: inline-block; width: 8px; height: 8px; border-radius: 50%; border: 2px solid var(--ink-2, #555); background: #fff; margin-right: 5px; vertical-align: -1px; }
 .cmap-key span.ai::before { background: var(--ink, #111); border-color: var(--ink, #111); }
 .cmap-key span.you::before { background: var(--you, #6d5cff); border-color: var(--you, #6d5cff); }
+
+.sim-results { margin: 1rem 0 1.5rem; overflow-x: auto; }
+.sim-results table { width: 100%; border-collapse: collapse; margin: .75rem 0; }
+.sim-results th, .sim-results td { padding: .65rem; text-align: left; border-bottom: 1px solid currentColor; }
+#fixes .block-h button { margin-top: .75rem; }
 /* AI's picks (and their names) sit above nearby-only pins, which their names may cover when crowded. */
 .cmap-pin.ai { z-index: 2; }
 .cmap-pin.you { z-index: 3; }
@@ -764,3 +769,18 @@ img { max-width: 100%; }
 /* The place AI picks most: its name is always shown, above everything but your own pin. */
 .cmap-pin.top { z-index: 4; }
 .cmap-pin.you { z-index: 5; }
+
+/* Monitoring with a single check: one line, not an empty chart (Monitor.tsx). */
+.mo-first { display: flex; align-items: baseline; gap: 12px; margin: 16px 0 0; padding: 14px 16px; border: 1px solid var(--line, #eee); border-radius: 14px; background: #fff; color: var(--ink-2, #555); font-size: 14px; }
+.mo-first b { font-size: 22px; color: var(--you, #6d5cff); font-weight: 600; flex: none; }
+
+/* Narrow screens: a section's buttons go under its heading instead of squeezing it into a column. */
+@media (max-width: 640px) {
+  .block-h { flex-direction: column; align-items: flex-start; gap: 12px; }
+  .block-h .mo-act { width: 100%; justify-content: flex-start; }
+}
+/* Tiles never push the page wider: grid items may shrink below their content, long names wrap. */
+.tiles { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.tile { min-width: 0; overflow-wrap: anywhere; }
+@media (max-width: 760px) { .tiles { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 420px) { .tiles { grid-template-columns: minmax(0, 1fr); } }
