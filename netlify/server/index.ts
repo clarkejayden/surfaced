@@ -373,7 +373,9 @@ export default async (req: Request) => {
       } catch {
         // No audit store (local dev): no history yet.
       }
-      const batches = (await Promise.all(summaries.map((b) => store.getBatch(b.key)))).filter((b): b is NonNullable<typeof b> => !!b);
+      const saved = (await Promise.all(summaries.map((b) => store.getBatch(b.key)))).filter((b): b is NonNullable<typeof b> => !!b);
+      // Only checks that asked the same questions as the latest are compared (the agent may have written new ones).
+      const batches = m.comparableChecks(saved);
       // Alerts compare the two latest checks that asked AI fresh (replays of the cache aren't news).
       const pair = m.latestPair(batches);
       const [prev, last] = pair ?? [undefined, undefined];

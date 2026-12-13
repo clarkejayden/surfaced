@@ -42,6 +42,34 @@ export function isReplay(b: BatchLike): boolean {
   return old * 2 > times.length;
 }
 
+/** The questions a check asked, folded so wording case and spacing don't matter. */
+function questionSet(b: BatchLike): Set<string> {
+  const prompts = (b.files["prompts.json"] as Prompt[] | undefined) ?? [];
+  return new Set(prompts.map((p) => p.text.toLowerCase().replace(/\s+/g, " ").trim()));
+}
+
+/**
+ * Two checks asked largely the same questions, so their results can be compared:
+ * at least half of the smaller set is in the other (a quick check's 10 are part
+ * of a full check's 50). A business whose questions were rewritten for it (the
+ * agent's own grid) isn't compared with checks that asked the old ones.
+ */
+export function sameQuestions(a: BatchLike, b: BatchLike): boolean {
+  const x = questionSet(a);
+  const y = questionSet(b);
+  // Checks saved without their questions: nothing to go on, so keep comparing them as before.
+  if (!x.size || !y.size) return true;
+  let shared = 0;
+  for (const q of x) if (y.has(q)) shared++;
+  return shared * 2 >= Math.min(x.size, y.size);
+}
+
+/** The checks comparable with the latest one, oldest first (the latest included). */
+export function comparableChecks<B extends BatchLike>(batches: B[]): B[] {
+  const last = batches.at(-1);
+  return last ? batches.filter((b) => sameQuestions(b, last)) : [];
+}
+
 /** The two latest checks that measured something new, to compare for alerts. */
 export function latestPair<B extends BatchLike>(batches: B[]): [B, B] | null {
   const fresh = batches.filter((b) => !isReplay(b));
