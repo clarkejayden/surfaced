@@ -39,20 +39,27 @@ export const proPrice = () => Number(process.env.WHOP_PRO_PRICE) || 49;
 /** A hosted checkout for one business's monthly Pro plan. The owner pays on purchase_url. */
 export async function createCheckout(opts: { business_id: string; business_name: string; return_url: string }): Promise<{ purchase_url: string }> {
   const price = proPrice();
-  const config = await whop().checkoutConfigurations.create({
-    variant: {
-      title: "Surfaced Pro",
-      description: `AI visibility fixes and weekly checks for ${opts.business_name}`,
-      billing_type: "renewal",
-      billing_period: PRO_PERIOD_DAYS,
-      initial_price: price,
-      renewal_price: price,
-      currency: "usd",
-    },
-    // Whop copies checkout metadata onto the payment, so the webhook knows which business paid.
-    metadata: { business_id: opts.business_id },
-    redirect_url: opts.return_url,
-  });
+  const config = await whop()
+    .checkoutConfigurations.create({
+      variant: {
+        title: "Surfaced Pro",
+        description: `AI visibility fixes and weekly checks for ${opts.business_name}`,
+        billing_type: "renewal",
+        billing_period: PRO_PERIOD_DAYS,
+        initial_price: price,
+        renewal_price: price,
+        currency: "usd",
+      },
+      // Whop copies checkout metadata onto the payment, so the webhook knows which business paid.
+      metadata: { business_id: opts.business_id },
+      redirect_url: opts.return_url,
+    })
+    .catch((err: unknown) => {
+      // Say what Whop said (status + its message; never the key), so a bad key or scope shows up in the UI.
+      const e = err as { statusCode?: number; body?: unknown; message?: string };
+      const detail = typeof e.body === "string" ? e.body : e.body ? JSON.stringify(e.body) : e.message;
+      throw new BillingError(`Whop refused the checkout (${e.statusCode ?? "no status"}): ${String(detail).slice(0, 300)}`, 502);
+    });
   if (!config.purchase_url) throw new BillingError("Whop didn't return a checkout link.", 502);
   return { purchase_url: config.purchase_url };
 }
