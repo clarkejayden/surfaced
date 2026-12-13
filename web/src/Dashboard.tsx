@@ -647,8 +647,16 @@ function Fixes({ d, selected, onSelect }: { d: DashboardData; selected?: string;
     try {
       for (const [index, item] of items.entries()) {
         const text = item.text.trim();
-        setMsg(`Testing ${index + 1} of ${items.length}: ${item.title}…`);
-        const response = await simulateChange(report, text);
+        // Each test asks AI every question twice (with and without the change): 30–60s, so show it's still going.
+        const label = `Testing ${index + 1} of ${items.length}: ${item.title}`;
+        const started = Date.now();
+        const show = () => {
+          const s = Math.floor((Date.now() - started) / 1000);
+          setMsg(`${label} · ${Math.floor(s / 60)}:${String(s % 60).padStart(2, "0")} (each test usually takes under a minute)`);
+        };
+        show();
+        const tick = window.setInterval(show, 1000);
+        const response = await simulateChange(report, text).finally(() => window.clearInterval(tick));
         if (!response.ok) { setMsg(response.message); return; }
         const trial = { title: item.title, text, r: response.result };
         setTrials(previous => [...previous.filter(t => t.text !== text), trial]);
