@@ -6,6 +6,7 @@
  */
 import type { FactSheetDraft } from "../accuracy/factsheet.js";
 import type { EngineId } from "../shared/types.js";
+import type { ProfileId } from "./profiles.js";
 
 export interface Count {
   count: number;
@@ -19,6 +20,8 @@ export interface DashboardData {
   generated_at: string;
   mode: "fast" | "full";
   area: string;
+  /** Which kind of check this was (restaurant, experience, quad); re-checks and weekly checks reuse it. */
+  profile?: ProfileId;
 
   business: {
     id: string;

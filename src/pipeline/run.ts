@@ -98,7 +98,9 @@ export async function runOnboarding(opts: RunOptions): Promise<DashboardData> {
     });
   }
 
-  const site = business.domains[0] ? `https://${business.domains[0]}` : undefined;
+  // The page the owner gave (e.g. a location page), else the domain's homepage.
+  const given = opts.website?.trim() ? (/^https?:\/\//.test(opts.website.trim()) ? opts.website.trim() : `https://${opts.website.trim()}`) : undefined;
+  const site = given ?? (business.domains[0] ? `https://${business.domains[0]}` : undefined);
   // The screenshot is evidence for the feed only: it runs beside the audit and
   // never holds the run up (it is dropped if it isn't back by the end).
   const shot = site
@@ -146,7 +148,7 @@ export async function runOnboarding(opts: RunOptions): Promise<DashboardData> {
         },
       }).catch(() => [])
     : Promise.resolve([]);
-  if (!facts) emit("accuracy", "We'll check what AI says about your hours, prices and details once you confirm them");
+  if (!facts && profile.id === "restaurant") emit("accuracy", "We'll check what AI says about your hours, prices and details once you confirm them");
   const answers = await collectAnswers({
     prompts,
     engines,
@@ -226,11 +228,15 @@ export async function runOnboarding(opts: RunOptions): Promise<DashboardData> {
     source: process.env.CACHE_ONLY === "1" ? "cached" : "live",
     place: place && { category: place.category, address: place.address, rating: place.rating, reviews: place.reviews },
   });
-  if (facts) data = attach2b(data, { draft: facts.draft, sheet: facts.sheet, unverified: facts.unverified, accuracy: summarizeAccuracy(factResults) });
-  if (facts?.by_owner) data.facts_by_owner = true;
-  // No confirmed facts yet: pre-fill them from the listing and website for the owner to confirm.
-  // The fact sheet (hours, price, reservations, menu…) is a restaurant's; other kinds don't get one yet.
-  else if (profile.id === "restaurant") data.fact_draft = draftForBusiness({ id: business.id, name: business.name, website: site }, area.label, { place, site: siteText });
+  data.profile = profile.id;
+  if (facts) {
+    data = attach2b(data, { draft: facts.draft, sheet: facts.sheet, unverified: facts.unverified, accuracy: summarizeAccuracy(factResults) });
+    if (facts.by_owner) data.facts_by_owner = true;
+  } else if (profile.id === "restaurant") {
+    // No confirmed facts yet: pre-fill them from the listing and website for the owner to confirm.
+    // The fact sheet (hours, price, reservations, menu…) is a restaurant's; other kinds don't get one yet.
+    data.fact_draft = draftForBusiness({ id: business.id, name: business.name, website: site }, area.label, { place, site: siteText });
+  }
   await Promise.race([shot, new Promise((r) => setTimeout(r, 1500))]);
   emit("audit", data.visibility.headline_text);
   emit("done", "Your results are ready", { business_id: business.id });

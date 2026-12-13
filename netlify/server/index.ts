@@ -21,6 +21,7 @@
  *   POST /api/monitor/:business/watch    -> { weekly?, day?, hour?, business_name?, website? } weekly schedule
  *   POST /api/monitor/run-due            -> start the weekly checks that are due (hourly scheduled function)
  *   POST /api/facts/:business { draft, facts } -> confirm the owner's facts, save them, check AI against them now
+ *   POST /api/lookup { query }           -> find the business on Google Maps and guess its kind, for the start page's questions
  *   POST /api/simulate { report, text }  -> predicted before/after for an owner's change (2a simulator)
  *
  * Without engine keys, a run replays the sample dashboard with a paced feed,
@@ -147,7 +148,7 @@ async function startRun(runId: string, body: { business: string; website?: strin
     const d = run.result as DashboardData;
     if (!run.sample && d?.business?.id) {
       const { ensureWatch } = await import("../../src/pipeline/watch.js");
-      await ensureWatch(d.business.id, d.business.name, d.business.website).catch(() => undefined);
+      await ensureWatch(d.business.id, d.business.name, body.website ?? d.business.website, d.profile).catch(() => undefined);
     }
   } catch (err) {
     run.status = "error";
@@ -302,7 +303,7 @@ export default async (req: Request) => {
     const [{ claimDue }, store] = await Promise.all([import("../../src/pipeline/watch.js"), import("../../src/pipeline/audit-store.js")]);
     const due = await claimDue();
     for (const w of due) {
-      void runOnboarding({ business: w.business_name, website: w.website, mode: "fast", fresh: true, onBatch: (b) => store.saveBatch(b) }).catch((err) =>
+      void runOnboarding({ business: w.business_name, website: w.website, profile: w.profile, mode: "fast", fresh: true, onBatch: (b) => store.saveBatch(b) }).catch((err) =>
         console.error(`[weekly] ${w.business_id} failed:`, err instanceof Error ? err.message : err),
       );
     }
@@ -381,6 +382,14 @@ export default async (req: Request) => {
       accuracy: report.measured > 0 ? twob.accuracyView(report) : undefined,
       checked: results.filter((r) => !r.skipped).length,
     });
+  }
+
+  if (url.pathname === "/api/lookup" && req.method === "POST") {
+    const body = (await req.json().catch(() => ({}))) as { query?: unknown };
+    const query = String(body.query ?? "").trim();
+    if (!query) return json({ error: "query is required" }, 400);
+    const { lookupBusiness } = await import("../../src/pipeline/lookup.js");
+    return json(await lookupBusiness(query));
   }
 
   if (url.pathname === "/api/simulate" && req.method === "POST") {

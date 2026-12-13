@@ -1,3 +1,5 @@
+import type { ProfileId } from "../../src/pipeline/profiles.js";
+import type { Lookup } from "../../src/pipeline/lookup.js";
 import type { DashboardData } from "../../src/pipeline/dashboard.js";
 import type { Plan } from "../../src/plan/plan.js";
 import type { ProgressEvent } from "../../src/shared/types.js";
@@ -17,7 +19,14 @@ export async function getReport(id: string): Promise<DashboardData> {
   return r.json();
 }
 
-export async function startRun(business: string, opts: { website?: string; sample?: boolean; mode?: "fast" | "full"; fresh?: boolean } = {}) {
+/** Find the business on Google Maps and guess its kind; empty when the lookup can't run (no keys). */
+export async function lookup(query: string): Promise<Lookup> {
+  const r = await fetch("/api/lookup", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ query }) });
+  if (!r.ok) return { query, candidates: [] };
+  return (await r.json()) as Lookup;
+}
+
+export async function startRun(business: string, opts: { website?: string; sample?: boolean; mode?: "fast" | "full"; fresh?: boolean; profile?: ProfileId } = {}) {
   const r = await fetch("/api/runs", {
     method: "POST",
     headers: { "content-type": "application/json" },
