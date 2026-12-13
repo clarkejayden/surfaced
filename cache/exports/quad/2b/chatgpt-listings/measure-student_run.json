@@ -1,0 +1,124 @@
+{
+  "plan": "student_run",
+  "label": "All three student-run channels",
+  "heldout_questions": 20,
+  "heldout_reached": 12,
+  "heldout": {
+    "text": "Predicted +44.2 points: named in 0 of 51 before, 23 of 52 after (95% range 24.5 to 64.7); not scored: 9 of 60 before, 8 of 60 after",
+    "lift": {
+      "prompt_ids": [
+        "columbia.club_events.none.short",
+        "columbia.club_events.this_week.short",
+        "columbia.club_events.none.conversational",
+        "columbia.club_events.this_week.conversational",
+        "columbia.join_clubs.none.short",
+        "columbia.join_clubs.one_place.short",
+        "columbia.join_clubs.none.conversational",
+        "columbia.join_clubs.one_place.conversational",
+        "columbia.app_deadlines.pre_professional.short",
+        "columbia.app_deadlines.one_place.short",
+        "columbia.app_deadlines.pre_professional.conversational",
+        "columbia.app_deadlines.one_place.conversational",
+        "columbia.events_app.first_year.short",
+        "columbia.events_app.pre_professional.short",
+        "columbia.events_app.first_year.conversational",
+        "columbia.events_app.pre_professional.conversational",
+        "columbia.things_to_do.this_week.short",
+        "columbia.things_to_do.first_year.short",
+        "columbia.things_to_do.this_week.conversational",
+        "columbia.things_to_do.first_year.conversational"
+      ],
+      "before": {
+        "count": 0,
+        "of": 51,
+        "rate": 0
+      },
+      "after": {
+        "count": 23,
+        "of": 52,
+        "rate": 0.4423076923076923
+      },
+      "lift_points": 44.230769230769226,
+      "range95": [
+        24.528301886792452,
+        64.70588235294117
+      ],
+      "coverage": {
+        "before": {
+          "total": 60,
+          "scored": 51,
+          "error": 1,
+          "no_answer": 8
+        },
+        "after": {
+          "total": 60,
+          "scored": 52,
+          "error": 1,
+          "no_answer": 7
+        }
+      }
+    }
+  },
+  "control_on_same_pages": {
+    "text": "Predicted +0.0 points: named in 0 of 51 before, 0 of 50 after (95% range 0.0 to 0.0); not scored: 9 of 60 before, 10 of 60 after",
+    "lift": {
+      "prompt_ids": [
+        "columbia.club_events.none.short",
+        "columbia.club_events.this_week.short",
+        "columbia.club_events.none.conversational",
+        "columbia.club_events.this_week.conversational",
+        "columbia.join_clubs.none.short",
+        "columbia.join_clubs.one_place.short",
+        "columbia.join_clubs.none.conversational",
+        "columbia.join_clubs.one_place.conversational",
+        "columbia.app_deadlines.pre_professional.short",
+        "columbia.app_deadlines.one_place.short",
+        "columbia.app_deadlines.pre_professional.conversational",
+        "columbia.app_deadlines.one_place.conversational",
+        "columbia.events_app.first_year.short",
+        "columbia.events_app.pre_professional.short",
+        "columbia.events_app.first_year.conversational",
+        "columbia.events_app.pre_professional.conversational",
+        "columbia.things_to_do.this_week.short",
+        "columbia.things_to_do.first_year.short",
+        "columbia.things_to_do.this_week.conversational",
+        "columbia.things_to_do.first_year.conversational"
+      ],
+      "before": {
+        "count": 0,
+        "of": 51,
+        "rate": 0
+      },
+      "after": {
+        "count": 0,
+        "of": 50,
+        "rate": 0
+      },
+      "lift_points": 0,
+      "range95": [
+        0,
+        0
+      ],
+      "coverage": {
+        "before": {
+          "total": 60,
+          "scored": 51,
+          "error": 1,
+          "no_answer": 8
+        },
+        "after": {
+          "total": 60,
+          "scored": 50,
+          "error": 1,
+          "no_answer": 9
+        }
+      }
+    }
+  },
+  "named_strict": {
+    "before": 0,
+    "after": 23,
+    "of": 60
+  },
+  "generation_calls": 49
+}

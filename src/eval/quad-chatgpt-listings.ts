@@ -2,7 +2,10 @@
  * Quad's listing test on the ChatGPT lane built from ChatGPT's own searches (PR 86).
  * Steps and results: cache/exports/quad/2b/chatgpt-listings/README.md.
  *
- *   OPENAI_API_KEY=... npx tsx src/eval/quad-chatgpt-listings.ts cache/raw/chatgpt-2b/frozen.json [--dry]
+ *   OPENAI_API_KEY=... npx tsx src/eval/quad-chatgpt-listings.ts cache/raw/chatgpt-2b/frozen.json [--dry | --measure <plan id>]
+ *
+ * --measure scores one plan (not just the tournament winner) on the 20 held-back
+ * questions, against the neutral line placed on that plan's own pages.
  *
  * ChatGPT's searches for Quad's questions return no Reddit or Quora pages, so the
  * off-site test's channels can't reach it. They return Columbia pages, club sites,
@@ -20,7 +23,7 @@
  */
 import { mkdir, readFile, writeFile } from "node:fs/promises";
 import path from "node:path";
-import { formatLift, runFixTournament, type Candidate } from "../fixes/lift.js";
+import { estimateLift, formatLift, runFixTournament, runSet, type Candidate } from "../fixes/lift.js";
 import type { Business, EngineId, Prompt, SnapshotSet } from "../shared/types.js";
 import { modelGenerator } from "../simulator/generate.js";
 import { createSimulator } from "../simulator/simulate.js";
@@ -132,6 +135,29 @@ async function main() {
       if (++calls % 50 === 0) console.error(`${calls} generation calls`);
     }) },
   });
+  const opts = { engines: [ENGINE], orders: ORDERS, seed: SEED };
+  const measure = process.argv.includes("--measure") ? process.argv[process.argv.indexOf("--measure") + 1] : undefined;
+  if (measure) {
+    const plan = plans.find((p) => p.id === measure);
+    if (!plan) throw new Error(`No plan ${measure}; plans: ${plans.map((p) => p.id).join(", ")}`);
+    const pages = new Set(plan.urls);
+    const ownControl = editThirdParty(baseline, (u) => pages.has(u), TEXT.control, `${baseline.id}-control-${plan.id}`);
+    const held = prompts.filter((p) => p.split === "holdout");
+    const ids = held.map((p) => p.id);
+    const [base, after, ctrl] = await Promise.all([runSet(simulate, held, baseline, opts), runSet(simulate, held, plan.set, opts), runSet(simulate, held, ownControl.set, opts)]);
+    const lift = estimateLift(base, after, ids, target, 2000, SEED);
+    const control = estimateLift(base, ctrl, ids, target, 2000, SEED);
+    const strict = (rs: typeof base) => rs.filter((r) => r.businesses_mentioned_in_order.includes("quad")).length;
+    const result = {
+      plan: plan.id, label: plan.label, heldout_questions: ids.length, heldout_reached: coverage.find((c) => c.id === plan.id)!.heldout_reached,
+      heldout: { text: formatLift(lift), lift }, control_on_same_pages: { text: formatLift(control), lift: control },
+      named_strict: { before: strict(base), after: strict(after), of: ids.length * ORDERS }, generation_calls: calls,
+    };
+    await mkdir(OUT, { recursive: true });
+    await writeFile(path.join(OUT, `measure-${plan.id}.json`), JSON.stringify(result, null, 2) + "\n");
+    console.log(`${plan.id} held-out: ${result.heldout.text}\ncontrol on its pages: ${result.control_on_same_pages.text}\nnamed in ${result.named_strict.before} -> ${result.named_strict.after} of ${result.named_strict.of} answers (declines count as not named)`);
+    return;
+  }
   const started = Date.now();
   const t = await runFixTournament({
     simulate, prompts, target, baseline, candidates,
