@@ -1,0 +1,38 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "app for finding campus events at Columbia for first-years",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 0,
+    "asOf": "2026-12-13"
+  },
+  "saved_at": "2026-12-13T06:13:51.516Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "app for finding campus events at Columbia for first-years",
+    "run": 0,
+    "text": "The primary app for Columbia undergraduates to browse campus events, discover student organizations, and connect with peers is LionHub , available on the Columbia LionHub Google Play page.\n\n### Key Event & Campus Tools for First-Years\n\n- LionHub: Built specifically for Columbia undergraduates to find events, search student organizations, and stay involved on campus.\n- Columbia University Life Welcome Week: Provides university-wide programming, interest-based meetups, and first-year traditions like Silent Disco and Speed Friending through Columbia University Life Welcome Week.\n- School-Specific Apps: If you are enrolled in a specialized program rather than general undergraduate studies, check your school's dedicated portal—such as the Columbia SPS Engage App Store listing for School of Professional Studies students.\n\nIf you share which Columbia school or program you're in and what kinds of events you're looking for (orientation, clubs, academic workshops, or socials), I can point you to the most relevant calendars and groups.\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://play.google.com/store/apps/details?id=com.novalsys.columbia",
+        "title": "Columbia LionHub - Apps on Google Play"
+      },
+      {
+        "url": "https://apps.apple.com/us/app/columbia-sps-engage/id1624616558",
+        "title": "Columbia SPS Engage - App Store"
+      },
+      {
+        "url": "https://universitylife.columbia.edu/content/welcome",
+        "title": "Welcome Week - Columbia University Life"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-13T06:13:47.504Z"
+  }
+}

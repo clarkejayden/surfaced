@@ -1,0 +1,38 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "I'm a student looking for club events to go to at Columbia as a first-year. Where can I find them?",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 2,
+    "asOf": "2026-12-13"
+  },
+  "saved_at": "2026-12-13T06:15:26.863Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "I'm a student looking for club events to go to at Columbia as a first-year. Where can I find them?",
+    "run": 2,
+    "text": "Check campus event calendars, student organization portals, and club fairs to find club events at Columbia.\n\n- CampusGroups event feeds: Sync calendars from specific student organizations or pull the public events feed into Google Calendar, Outlook, or Apple iCal using the Columbia University CampusGroups Calendar Helper.\n- University-wide event listings: Browse campus happenings and student council or cultural center events on the Columbia University Life Events Page.\n- Club directories: Explore groups by category—such as academic, cultural, performing arts, media, or advocacy—through the Columbia Undergraduate Admissions Student Groups Directory to see which organizations to follow.\n- Club social media and newsletters: Most active clubs post general body meetings, open workshops, and social mixers on Instagram and send weekly event roundups via email lists once you sign up at a club fair or join their group page.\n- First-year and semester activities fairs: Watch for orientation and early-semester club fairs on campus, which are the easiest way to meet current members, join mailing lists, and catch low-pressure intro events.\n\nIf you share your interests or club categories (like arts, tech, sports, cultural groups, or volunteering) and whether you're looking for events right now or next semester, I can help you narrow down relevant groups and what to watch for.\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://undergrad.admissions.columbia.edu/life/here/clubs/listings",
+        "title": "Student Groups - Columbia Undergraduate Admissions"
+      },
+      {
+        "url": "https://universitylife.columbia.edu/events",
+        "title": "Events - Columbia University Life"
+      },
+      {
+        "url": "https://columbiaigb.campusgroups.com/ics_helper?modal=true&embed=1&mode=set&width=850&height=550&TB_iframe=true",
+        "title": "UL - Student Clubs - Columbia University - CampusGroups"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-13T06:15:23.057Z"
+  }
+}

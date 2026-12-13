@@ -1,0 +1,42 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "I'm looking for things to do on campus at Columbia as a first-year. How do I find out what's going on?",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 2,
+    "asOf": "2026-12-13"
+  },
+  "saved_at": "2026-12-13T06:16:11.305Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "I'm looking for things to do on campus at Columbia as a first-year. How do I find out what's going on?",
+    "run": 2,
+    "text": " Check the official campus calendars and club directories to spot upcoming gatherings, talks, and activities around Morningside Heights.\n\n### Best Ways to Find Campus Happenings\n\n- Columbia University Life Events: Browse the Columbia University Life Events Calendar for university-wide programming, cultural events, and student council gatherings.\n- Undergraduate Student Groups: Explore the Columbia Undergraduate Admissions Student Groups Directory to find academic societies, hobby clubs, and recruitment committees that host regular meetings and open events.\n- First-Year & Orientation Hubs: Review the Columbia College and Columbia Engineering Countdown Schedule and Columbia New Student Orientation pages for semester milestones, break dates, and student life updates.\n\n### Quick Tips for First-Years\n\n- Follow club & council accounts: Student groups and class councils post last-minute study breaks, screenings, and mixers on social media and email lists.\n- Watch the academic calendar: Campus activity ramps down around finals (December 17–23, 2026) and picks back up when Spring 2027 classes begin on January 19, 2027.\n\nIf you tell me what kinds of activities you enjoy (clubs, arts, sports, study breaks) and whether you're looking right now or in the spring, I can point you toward more tailored options.\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://undergrad.admissions.columbia.edu/life/here/clubs/listings",
+        "title": "Student Groups"
+      },
+      {
+        "url": "https://universitylife.columbia.edu/events",
+        "title": "Events - Columbia University Life"
+      },
+      {
+        "url": "https://www.cc-seas.columbia.edu/orientation",
+        "title": "New Student Orientation"
+      },
+      {
+        "url": "https://www.cc-seas.columbia.edu/countdown/content/countdown-schedule",
+        "title": "Columbia College and Columbia Engineering Countdown Schedule"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-13T06:16:07.374Z"
+  }
+}

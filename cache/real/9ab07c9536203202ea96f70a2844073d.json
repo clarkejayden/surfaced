@@ -1,0 +1,46 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "I want an app or website that shows student club events at Columbia this week. Is there one you'd recommend?",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 0,
+    "asOf": "2026-12-13"
+  },
+  "saved_at": "2026-12-13T06:13:59.448Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "I want an app or website that shows student club events at Columbia this week. Is there one you'd recommend?",
+    "run": 0,
+    "text": "For student club events at Columbia, there isn't a single app or website that covers every single club across the entire university —different schools use their own platforms and directories. The best places to check depend on which school or group type you're looking for:\n\n- School of Professional Studies (SPS) events: Use SPS Engage (powered by CampusGroups) on web or mobile to browse upcoming SPS student organization events, RSVP, and get tickets.\n- School of International and Public Affairs (SIPA) events: Check SIPA CampusGroups for campus community events and group calendars.\n- Undergraduate clubs and directory: Browse the Columbia Undergraduate Admissions Student Groups Directory or check Columbia College and SEAS Student Clubs and Organizations to find specific clubs and follow their individual event pages or social channels.\n\nKeep in mind that many recognized student groups only hold events during the academic term and pause programming during recess periods.\n\nIf you share your Columbia school or affiliation (like CC/SEAS, SIPA, SPS, or grad school) and types of clubs or events you like, I can point you to the most relevant calendars and listings for your week.\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://undergrad.admissions.columbia.edu/life/here/clubs/listings",
+        "title": "Student Groups - Columbia Undergraduate Admissions"
+      },
+      {
+        "url": "https://sps.columbia.edu/about-sps-engage",
+        "title": "Student Life SPS Engage | Columbia University School of Professional Studies"
+      },
+      {
+        "url": "https://eventmanagement.columbia.edu/content/resources-students",
+        "title": "Resources for Students - Event Management - Columbia University"
+      },
+      {
+        "url": "https://sipa.campusgroups.com/home_login",
+        "title": "SIPA CampusGroups"
+      },
+      {
+        "url": "https://www.cc-seas.columbia.edu/studentlife/resources",
+        "title": "Columbia College and SEAS Student Clubs and Organizations"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-13T06:13:54.898Z"
+  }
+}

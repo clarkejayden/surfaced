@@ -1,0 +1,38 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "I'm looking for things to do on campus at Columbia this week. How do I find out what's going on?",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 0,
+    "asOf": "2026-12-13"
+  },
+  "saved_at": "2026-12-13T06:14:11.970Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "I'm looking for things to do on campus at Columbia this week. How do I find out what's going on?",
+    "run": 0,
+    "text": "To see what is happening on Columbia University’s campus in New York City this week, check the university's event calendars and major campus hubs directly , as many public listings are still ramping up for spring semester programs while campus activity winds down in mid-December.\n\n#### Best Places to Check for Schedules\n\n- School of the Arts calendar: Browse upcoming readings, lectures, screenings, and performances on the Columbia School of the Arts Upcoming Events page.\n- Campus venues: Check schedules for Miller Theatre (2960 Broadway) for concerts and talks, The Forum at Columbia University (601 W. 125th St.) for public discussions, and the Arthur Ross Architecture Gallery (Tue–Sat, 12–6 PM) for exhibitions.\n- Student and campus hubs: Stop by or check listings for Alfred Lerner Hall (2920 Broadway) and the Columbia University Visitors Center (2960 Broadway, Mon–Fri, 9 AM–5 PM).\n\n#### Easy Campus & Edge-of-Campus Things to Do\n\n- Columbia Greenmarket: Runs along Broadway between W. 114th and W. 116th Streets on Thursdays and Sundays from 8 AM to 4 PM with regional farm stands and neighborhood activity.\n- Campus stroll & bookstore: Walk the Morningside Heights grounds around 116th Street and Broadway or stop into the Columbia University Bookstore (2922 Broadway).\n\nIf you let me know what kinds of events you enjoy (talks, art/film, concerts, or casual visits) and whether you are affiliated with Columbia, I can point you toward the most relevant calendars and open-to-the-public spots.\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://arts.columbia.edu/events",
+        "title": "Upcoming Events | School of the Arts"
+      },
+      {
+        "url": "https://www.climate.columbia.edu/events/signature-speaker-series-kim-stanley-robinson",
+        "title": "Signature Speaker Series: Kim Stanley Robinson"
+      },
+      {
+        "url": "https://universitylife.columbia.edu/events",
+        "title": "event calendars"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-13T06:14:05.887Z"
+  }
+}

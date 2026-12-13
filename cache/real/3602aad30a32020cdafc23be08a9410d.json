@@ -1,0 +1,30 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "clubs to join at Columbia this week",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 2,
+    "asOf": "2026-12-13"
+  },
+  "saved_at": "2026-12-13T06:15:29.948Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "clubs to join at Columbia this week",
+    "run": 2,
+    "text": "Most Columbia clubs pause regular meetings and recruitment this week because December 14 is the last day of classes, followed by study days and final exams. You can still browse student groups online and get a head start before the spring semester kicks off.\n\n- CampusGroups directory: Search active student organizations by interest, category, or keyword through the Columbia University CampusGroups portal to bookmark clubs for next semester.\n- Academic and pre-professional clubs: Look up groups tied to finance, consulting, tech, or research majors so you can catch early spring application deadlines.\n- Arts, media, and cultural groups: Check out campus publications, performance ensembles, and cultural associations to see open auditions or general body meeting schedules for the spring.\n- Service and recreation clubs: Explore volunteering, outdoor trips, or club sports if you want low-pressure ways to meet people once finals wrap up.\n\nIf you tell me:\n\n- Your main interests (academic, arts, sports, service, cultural)\n- Whether you're a grad or undergrad student\n\nI can help you narrow down specific club types to look up for the spring semester.\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://registrar.columbia.edu/content/academic-calendar",
+        "title": "Academic Calendar - Columbia University Registrar"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-13T06:15:26.865Z"
+  }
+}

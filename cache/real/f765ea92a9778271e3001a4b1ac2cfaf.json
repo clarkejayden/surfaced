@@ -1,0 +1,38 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "app for finding campus events at Columbia all in one place",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 1,
+    "asOf": "2026-12-13"
+  },
+  "saved_at": "2026-12-13T06:14:58.411Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "app for finding campus events at Columbia all in one place",
+    "run": 1,
+    "text": " Columbia LionHub is Columbia University's mobile app for finding campus events, student clubs, and activities in one place.\n\nBecause different schools at Columbia sometimes use separate CampusGroups apps or portals, you may also want to check school-specific options depending on your program:\n\n- Columbia LionHub: Official app aimed at Columbia undergraduates for browsing campus events, joining organizations, and connecting with student groups. Available on the Apple App Store for Columbia LionHub.\n- School-Specific CampusGroups Apps: Graduate and specialized schools often run separate instances on CampusGroups (such as Columbia SPS Engage for School of Professional Studies or MyCBS / CBS CampusGroups for Columbia Business School, plus web portals like the Columbia SIPA Events List on CampusGroups).\n- University Life Calendar Sync: You can also pull public events from across student groups into your personal calendar using feeds from the Columbia University Life Calendar of Events on CampusGroups.\n\nIf you share your:\n\n- Affiliation at Columbia (undergrad, grad school, or specific program)\n- Device type (iOS or Android)\n\nI can point you to the exact app or calendar feed that covers your program's events.\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://columbiaigb.campusgroups.com/ics_helper?modal=true&embed=1&mode=set&width=850&height=550&TB_iframe=true",
+        "title": "UL - Student Clubs - Columbia University - CampusGroups"
+      },
+      {
+        "url": "https://sipa.campusgroups.com/events",
+        "title": "Events List - Columbia University"
+      },
+      {
+        "url": "https://apps.apple.com/us/app/columbia-lionhub/id6789559102?l=zh-Hans-CN",
+        "title": "Columbia LionHub - App Store"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-13T06:14:53.861Z"
+  }
+}

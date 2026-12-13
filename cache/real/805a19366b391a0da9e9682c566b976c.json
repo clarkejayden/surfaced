@@ -1,0 +1,50 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "app for finding campus events at Columbia in consulting or finance",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 0,
+    "asOf": "2026-12-13"
+  },
+  "saved_at": "2026-12-13T06:13:56.537Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "app for finding campus events at Columbia in consulting or finance",
+    "run": 0,
+    "text": "There isn't a single standalone app just for Columbia consulting and finance events, so the best move is to check LionSHARE (powered by Handshake) for career fairs and employer info sessions, and CampusGroups for student club events.\n\nFor Columbia University in New York City, the main platforms and portals to track are:\n\n- LionSHARE (powered by Handshake): The main hub for undergraduate career fairs, recruiter sessions, and career workshops like Lionsbridge: Finance and Lionsbridge: Consulting. You can filter events by industry and register directly through the platform.\n- CampusGroups (CBS / University Student Clubs): Used by Columbia Business School and student organizations to list club meetings, panels, and speaker series across finance, fintech, and consulting. Check the CBS CampusGroups Events List for business club listings, and browse the Columbia University Life Finance Events page for broader campus finance workshops and conferences.\n- Club & CCE Instagram Feeds: Many undergraduate finance and consulting groups—such as the Columbia Financial Investment Group (@cfig.columbia) and Columbia Center for Career Education (@columbiacce)—post last-minute info sessions, room locations, and application deadlines on Instagram.\n\nTo help narrow this down, let me know:\n\n- Your student level (undergraduate, Columbia Business School, or another grad school)\n- Whether you're leaning more toward finance, consulting, or both\n- What kind of events you want (recruiting & info sessions, case/technical workshops, or speaker panels)\n\nI can point you to the specific clubs, programs, and portals that fit best.\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://students.business.columbia.edu/office-of-student-affairs/student-life-and-engagement/student-clubs",
+        "title": "Student Clubs - CBS Students"
+      },
+      {
+        "url": "https://app.joinhandshake.com/events/1981411/share_preview",
+        "title": "Finance & Consulting Career Fair Warm-Up - Handshake"
+      },
+      {
+        "url": "https://www.careereducation.columbia.edu/programs/lionsbridge-finance",
+        "title": "Lionsbridge: Finance | Columbia Career Education"
+      },
+      {
+        "url": "https://universitylife.columbia.edu/finance",
+        "title": "Columbia University Life Finance Events"
+      },
+      {
+        "url": "https://groups.gsb.columbia.edu/events",
+        "title": "Columbia University"
+      },
+      {
+        "url": "https://www.instagram.com/p/DdEqtZQGyzK/",
+        "title": "Instagram · columbiacce"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-13T06:13:47.625Z"
+  }
+}

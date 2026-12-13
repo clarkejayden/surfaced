@@ -1,0 +1,34 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "app for finding campus events at Columbia",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 2,
+    "asOf": "2026-12-13"
+  },
+  "saved_at": "2026-12-13T06:15:49.065Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "app for finding campus events at Columbia",
+    "run": 2,
+    "text": "Use SPS Engage (powered by CampusGroups) if you are looking for a mobile app to discover, RSVP, and get tickets for Columbia School of Professional Studies events, or browse university-wide listings on the Columbia University Life Events page.\n\n- SPS Engage: Offers a mobile app option along with web access for discovering virtual and in-person events, RSVPing, buying tickets, and exploring student organizations at Columbia SPS.\n- Columbia University Life Events page: Lists broader university-wide events and student life programming across campus.\n\nAre you looking for events from a specific school (such as Columbia College, SEAS, or SPS), or do you want a specific type of event (talks, performances, club meetings) so I can help narrow down where to check?\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://universitylife.columbia.edu/events",
+        "title": "Events - Columbia University Life"
+      },
+      {
+        "url": "https://sps.columbia.edu/about-sps-engage",
+        "title": "Student Life SPS Engage"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-13T06:15:46.470Z"
+  }
+}

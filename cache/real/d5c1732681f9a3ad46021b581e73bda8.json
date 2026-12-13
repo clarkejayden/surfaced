@@ -1,0 +1,38 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "I want an app or website that shows student club events at Columbia as a first-year. Is there one you'd recommend?",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 2,
+    "asOf": "2026-12-13"
+  },
+  "saved_at": "2026-12-13T06:16:07.465Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "I want an app or website that shows student club events at Columbia as a first-year. Is there one you'd recommend?",
+    "run": 2,
+    "text": "Start with Columbia University CampusGroups for student club events and organization listings, and pair it with the Columbia University Life Events Calendar for broader campus happenings.\n\nHere is how to make the most of them as a first-year student:\n\n- CampusGroups: Use your Columbia login to browse recognized student groups, RSVP to club meetings and cultural events, and track upcoming activities in one place.\n- University Life Events Calendar: Check this calendar for campus-wide mixers, workshops, performances, and screenings across spots like Lerner Hall, Earl Hall, and Low Plaza.\n- Undergraduate Student Engagement: Reach out to Columbia University Undergraduate Student Engagement (at 2920 Broadway #515) for first-year involvement programs and student life guidance.\n\nIf you share a few details, I can help narrow down what to look for:\n\n- School or program (such as Columbia College or SEAS)\n- Interests or club types (arts, cultural, academic, sports, service)\n- Timing (current semester vs. upcoming spring term)\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://universitylife.columbia.edu/events",
+        "title": "Events | University Life"
+      },
+      {
+        "url": "https://columbiaigb.campusgroups.com/home_login",
+        "title": "Login"
+      },
+      {
+        "url": "https://request.usestring.ai/v1/search/link/v1.eyJwIjoiL2dvdG8_dXJsPUNBRVNaZ0hFSWtYWE9IWkVuOHNmdllmUTEyeXRxWUhYc2VHLUJVWEVudUl5cmpwUEdjalFJVHFLNFJoYThZQzRhaVRhMlphWWJhLW81a2gybi1nck1XMWNtdS1ya3NYcDJZNmNHbTV0OXRyVEN6Y0xWM1hSV05Id3hDSjRhc2loYmdVMC1Edy1zSnA5X2ciLCJjIjoidXMiLCJ0IjoxNzk3MTQyNTU3fQ.A-SolyJ1ayZVlmUiJpdwBA",
+        "title": "Columbia University Undergraduate Student Engagement"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-13T06:15:53.415Z"
+  }
+}

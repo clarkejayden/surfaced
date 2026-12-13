@@ -1,0 +1,34 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "I want to find student clubs to join at Columbia this week. What's the best way to find them?",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 0,
+    "asOf": "2026-12-13"
+  },
+  "saved_at": "2026-12-13T06:13:32.224Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "I want to find student clubs to join at Columbia this week. What's the best way to find them?",
+    "run": 0,
+    "text": " Browse the Columbia Undergraduate Admissions Student Groups directory to search organizations by category , though club activity will likely be quiet this week since Monday, December 14 is the last day of classes followed by study days and finals.\n\n### Ways to Find Clubs Right Now\n\n- Club directories: Filter groups by academic, athletic, cultural, identity-based, media, musical, or performing arts categories on Columbia Undergraduate Admissions Student Groups to build a shortlist before next semester starts.\n- Campus boards and social media: Check bulletin boards in Lerner Hall or club Instagram accounts to see if any low-key study breaks or end-of-semester hangouts are happening before finals begin on December 17.\n- Email outreach: Reach out directly to club officers listed on organization pages to ask about spring onboarding, tryouts, or general body meetings in January.\n\nIf you share your:\n\n- Interests or major (e.g., engineering, theater, sports, cultural groups)\n- Student status (undergrad, grad, or prospective student)\n\nI can help narrow down specific Columbia clubs to look into and plan your next steps for joining.\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://undergrad.admissions.columbia.edu/life/here/clubs/listings",
+        "title": "Student Groups - Columbia Undergraduate Admissions"
+      },
+      {
+        "url": "https://registrar.columbia.edu/content/academic-calendar",
+        "title": "Academic Calendar - Columbia University Registrar"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-13T06:13:29.070Z"
+  }
+}

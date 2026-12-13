@@ -1,0 +1,30 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "I want to find student clubs to join at Columbia. What's the best way to find them?",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 0,
+    "asOf": "2026-12-13"
+  },
+  "saved_at": "2026-12-13T06:13:31.794Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "I want to find student clubs to join at Columbia. What's the best way to find them?",
+    "run": 0,
+    "text": "The best way to find student clubs at Columbia is to browse the searchable Columbia Undergraduate Admissions Student Groups Directory and attend campus activities fairs at the start of each semester .\n\n### Ways to Discover Clubs\n\n- Searchable directory: Filter groups on the Columbia Undergraduate Admissions Student Groups Directory by category—such as Academic, Athletics, Cultural, Pre-Professional, Media and Publications, Performing Arts, Politics, Service, or Special Interest—or search by keyword.\n- Semester activities fairs: Walk through campus club fairs at the beginning of the fall and spring semesters to talk directly with current members, grab flyers, and join email lists.\n- School and department newsletters: Check announcements from your specific school (such as Columbia College, SEAS, or General Studies) and academic departments for specialized societies, advisory boards, and research groups.\n- Word of mouth and events: Attend open rehearsals, speaker panels, intramural games, and campus performances to see active groups in action before committing.\n\n### Tips for Joining\n\n- Go to general interest meetings: Most clubs host an introductory meeting early in the semester where you can learn about time commitments and upcoming events.\n- Check application deadlines: Some pre-professional, consulting, publication, and performing arts groups have tryouts or application rounds early in the term, while many social, advocacy, and special-interest clubs welcome members anytime.\n- Explore cross-campus life: Many student groups span Columbia and Barnard, giving you more options across shared interests.\n\nIf you share a few details, I can help narrow down specific clubs to look into:\n\n- Your school or major (e.g., Columbia College, SEAS, General Studies)\n- Interests or activities (e.g., pre-law, sports, music, advocacy, gaming)\n- Preferred commitment level (casual drop-in vs. competitive or pre-professional)\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://undergrad.admissions.columbia.edu/life/here/clubs/listings",
+        "title": "Student Groups - Columbia Undergraduate Admissions"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-13T06:13:28.751Z"
+  }
+}

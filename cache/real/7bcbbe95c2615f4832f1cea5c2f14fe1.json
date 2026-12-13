@@ -1,0 +1,30 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "I'm looking for things to do on campus at Columbia this week. How do I find out what's going on?",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 1,
+    "asOf": "2026-12-13"
+  },
+  "saved_at": "2026-12-13T06:15:11.390Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "I'm looking for things to do on campus at Columbia this week. How do I find out what's going on?",
+    "run": 1,
+    "text": "You can find out what's happening on campus by checking Columbia's official event calendars and arts hubs . Since it's mid-December, campus schedules can shift around finals and winter break, so checking live listings is the best way to see what's active this week.\n\nTo make sure you don't miss anything else happening across Morningside Heights or Manhattanville:\n\n- University-wide calendars: Check the main Columbia events calendar to filter by date, topic, or open-to-the-public status.\n- Department & venue pages: Look directly at specific hubs like Miller Theatre, the Wallach Art Gallery, or The Forum depending on what you're into.\n- Campus access rules: Double-check visitor and event access guidelines before heading over, as some buildings or events require registration or university ID.\n\nIf you share what types of events you enjoy (like concerts, talks, exhibitions, or theater) and whether you're looking for free or public-friendly options, I can help narrow down the best spots to check.\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://arts.columbia.edu/events",
+        "title": "Upcoming Events | School of the Arts"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-13T06:15:07.073Z"
+  }
+}

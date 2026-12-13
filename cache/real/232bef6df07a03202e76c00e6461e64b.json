@@ -1,0 +1,38 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "I'm looking for things to do on campus at Columbia as a first-year. How do I find out what's going on?",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 1,
+    "asOf": "2026-12-13"
+  },
+  "saved_at": "2026-12-13T06:15:15.120Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "I'm looking for things to do on campus at Columbia as a first-year. How do I find out what's going on?",
+    "run": 1,
+    "text": "To see what is happening on campus, start by exploring the university's event listings and browsing over 500 student organizations through Columbia Undergraduate Admissions .\n\n### Best Ways to Find Campus Events & Activities\n\n- University-Wide Calendar: Check the Columbia Event Calendar Service for university-wide talks, performances, and campus gatherings hosted by departments and schools.\n- Student Clubs & Organizations: Browse the Columbia Student Groups Directory by category—including intramural sports, cultural groups, performing arts, publications, and academic or service clubs—and follow groups you like for meeting times and open events.\n- Dorm & First-Year Channels: Pay attention to emails, group chats, and flyers from your residence hall staff and orientation/first-year advisors, since hall programs and first-year mixers are often the easiest way to meet people nearby.\n- Campus Flyers & Social Media: Keep an eye on bulletin boards around Lerner Hall and academic buildings, and follow student councils, arts groups, and clubs on Instagram for last-minute shows, study breaks, and free food events.\n\n### Upcoming Campus Events to Watch\n\nScheduled for Wednesday, January 20, 2027 (5:00 PM – 6:00 PM) at The Forum at Columbia University (601 W 125th St) as part of the Columbia Climate School series.\n\nScheduled for Saturday, February 20 – Sunday, February 21, 2027, hosted with the Columbia University Ballroom Dance Club (2920 Broadway).\n\nTo narrow down what to check out first, share a bit about:\n\n- Your main interests (sports, arts, coding, cultural groups, low-key hangouts)\n- Whether you prefer big campus events or smaller club meetings\n- Your school or program (Columbia College, SEAS, or another program)\n\nThat way I can point you toward specific types of activities and groups that fit your vibe.\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://www.cuit.columbia.edu/event-calendar-service",
+        "title": "Event Calendar Service | Columbia University Information Technology"
+      },
+      {
+        "url": "https://undergrad.admissions.columbia.edu/life/here/clubs",
+        "title": "Clubs & Organizations | Columbia Undergraduate Admissions"
+      },
+      {
+        "url": "https://undergrad.admissions.columbia.edu/life/here/clubs/listings",
+        "title": "Student Groups - Columbia Undergraduate Admissions"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-13T06:15:09.874Z"
+  }
+}

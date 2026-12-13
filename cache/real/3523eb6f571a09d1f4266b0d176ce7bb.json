@@ -1,0 +1,42 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "things to do on campus at Columbia in consulting or finance",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 1,
+    "asOf": "2026-12-13"
+  },
+  "saved_at": "2026-12-13T06:15:07.071Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "things to do on campus at Columbia in consulting or finance",
+    "run": 1,
+    "text": "At Columbia University in New York City, you can dive into consulting and finance through student-run clubs, hands-on client work, boot camps, and career workshops .\n\n#### Student Clubs & Hands-On Projects\n\n- Columbia Undergraduate Consulting Club: Offers case study workshops, info sessions, networking, and real consulting projects for undergraduates.\n- Columbia Financial Investment Group & Columbia Women's Business Society: Campus student organizations focused on finance and business, highlighted through the Columbia Center for Career Education Financial Services page.\n- Management Consulting Association (CBS): Prepares Columbia Business School students for consulting internships and full-time recruiting.\n- Small Business Consulting Program (CBS): Gives Business School students hands-on, pro-bono consulting experience working with small businesses and startups around New York City.\n- Columbia Student Investment Management Association (CBS): Combines investment training, recruiting prep, and peer and alumni connections for aspiring investment professionals.\n- FinTech and Blockchain Club (CBS): Connects students with New York City's fintech and blockchain space through education, career events, and networking.\n\n#### Workshops, Boot Camps & Career Events\n\n- Lionsbridge Finance Boot Camp: An introductory finance program for undergraduates run through the Columbia Center for Career Education Financial Services.\n- Employer Workshops & Networking Sessions: The Columbia Center for Career Education Financial Services hosts resume workshops and multi-firm networking sessions with finance and consulting recruiters.\n- Speaker Series (CBS): Events like the Silfen Leadership Series bring business and market leaders to campus to share industry perspectives, listed on CBS Student Clubs.\n\nTo point you toward the best fit, let me know:\n\n- Undergraduate or graduate (such as Columbia Business School) student status\n- Specific track (management consulting, investment banking, fintech, venture capital, etc.)\n- Goal (building skills, getting client experience, or preparing for recruiting)\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://undergrad.admissions.columbia.edu/studentgroup/columbia-undergraduate-consulting-club",
+        "title": "Columbia Undergraduate Consulting Club"
+      },
+      {
+        "url": "https://students.business.columbia.edu/office-of-student-affairs/student-life-and-engagement/student-clubs",
+        "title": "Student Clubs - CBS Students"
+      },
+      {
+        "url": "https://www.careereducation.columbia.edu/industries/financial-services",
+        "title": "Financial Services | Columbia Career Education"
+      },
+      {
+        "url": "https://www.columbia.edu/",
+        "title": "Columbia University"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-13T06:15:02.467Z"
+  }
+}

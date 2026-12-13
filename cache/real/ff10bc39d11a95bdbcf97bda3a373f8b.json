@@ -1,0 +1,50 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "I want an app or website that shows student club events at Columbia in consulting or finance. Is there one you'd recommend?",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 2,
+    "asOf": "2026-12-13"
+  },
+  "saved_at": "2026-12-13T06:15:58.717Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "I want an app or website that shows student club events at Columbia in consulting or finance. Is there one you'd recommend?",
+    "run": 2,
+    "text": "For tracking consulting and finance club events at Columbia, start with the campus portals tied to your school or program . Different divisions at Columbia run separate event calendars and group directories.\n\n- LionLink: Best starting point for undergraduate student group news, memberships, and event info through Columbia College and SEAS.\n- Columbia SIPA CampusGroups Events: Useful if you're looking at international finance, policy, or global markets events hosted by graduate and SIPA-affiliated groups.\n- Columbia Undergraduate Admissions Student Groups Directory: Handy for browsing undergraduate clubs and finding links to individual club sites, such as the Columbia Undergraduate Consulting Club.\n- Columbia ABC Current Groups: Lists active undergraduate groups by category—including pre-professional clubs like Columbia Quant Group and Columbia Women's Business Society—so you know which groups to follow directly.\n- Columbia Business School Student Clubs: Relevant if you're looking into MBA-side clubs and programs like the Small Business Consulting Program or the Private Equity and Venture Capital Club.\n\nBecause individual finance and consulting clubs often post time-sensitive workshops, case prep, and info sessions on their own websites, newsletters, or social channels, checking the campus portal alongside specific clubs you care about usually gives the fullest picture.\n\nIf you share your:\n\n- Affiliation (undergraduate, SIPA, MBA, or prospective student)\n- Focus area (consulting, investment banking, private equity, quant, or impact)\n\nI can narrow down the most relevant portals and student clubs to check first.\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://sipa.campusgroups.com/events",
+        "title": "Events List - Columbia University - CampusGroups"
+      },
+      {
+        "url": "https://undergrad.admissions.columbia.edu/life/here/clubs/listings",
+        "title": "Student Groups - Columbia Undergraduate Admissions"
+      },
+      {
+        "url": "https://www.cc-seas.columbia.edu/studentlife/resources",
+        "title": "Student Clubs and Organizations"
+      },
+      {
+        "url": "https://undergrad.admissions.columbia.edu/studentgroup/columbia-undergraduate-consulting-club",
+        "title": "Columbia Undergraduate Consulting Club"
+      },
+      {
+        "url": "https://abc.studentgroups.columbia.edu/content/current-groups",
+        "title": "Columbia University"
+      },
+      {
+        "url": "https://business.columbia.edu/socialenterprise/experiential-learning/student-clubs",
+        "title": "Columbia Business School"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-13T06:15:53.665Z"
+  }
+}

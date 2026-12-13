@@ -1,0 +1,34 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "I'm a student looking for club events to go to at Columbia. Where can I find them?",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 0,
+    "asOf": "2026-12-13"
+  },
+  "saved_at": "2026-12-13T06:13:21.022Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "I'm a student looking for club events to go to at Columbia. Where can I find them?",
+    "run": 0,
+    "text": "You can find student club events at Columbia University in New York, NY through a few main hubs:\n\n- Columbia University Life Events: Browse a broad campus calendar of student and university happenings on the Columbia University Life Events page.\n- CampusGroups: Log in with your Columbia credentials to browse individual student organizations, star favorite groups to build a custom feed, and subscribe to calendar feeds for both public and members-only gatherings via Columbia University CampusGroups.\n- Club social media & email lists: Many active clubs post last-minute meetings, socials, and workshops on Instagram or their own mailing lists before they hit main calendars.\n\nIf you share what kinds of clubs or activities you're into (like arts, cultural groups, sports, career/academic clubs, or casual socials), I can help narrow down specific student organizations to look up.\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://universitylife.columbia.edu/events",
+        "title": "Events - Columbia University Life"
+      },
+      {
+        "url": "https://columbiaigb.campusgroups.com/ics_helper?modal=true&embed=1&mode=set&width=850&height=550&TB_iframe=true",
+        "title": "UL - Student Clubs - Columbia University - CampusGroups"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-13T06:13:17.001Z"
+  }
+}

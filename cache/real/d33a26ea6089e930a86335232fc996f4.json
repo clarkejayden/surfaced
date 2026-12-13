@@ -1,0 +1,30 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "I want to find student clubs to join at Columbia as a first-year. What's the best way to find them?",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 0,
+    "asOf": "2026-12-13"
+  },
+  "saved_at": "2026-12-13T06:13:32.849Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "I want to find student clubs to join at Columbia as a first-year. What's the best way to find them?",
+    "run": 0,
+    "text": "The best way to find clubs as a first-year is to browse the Columbia Undergraduate Admissions Student Groups directory to spot your interests early, then sign up for mailing lists and attend in-person fairs and open meetings once you're on campus.\n\n- Browse the club directory: Scan categories like pre-professional, advocacy, cultural, religious/spiritual, and hobby groups on the Columbia Undergraduate Admissions Student Groups page to build a shortlist before term starts.\n- Hit the activities fairs: Walk the tables during orientation and early-semester student involvement fairs to talk directly with current members and join email lists.\n- Go to open meetings: Sample a few meetings in your first two weeks before committing—many groups host casual intro sessions or open houses for first-years.\n- Check recruitment timelines: Keep an eye on deadlines for application-based clubs (especially in consulting, finance, and pre-professional spaces) alongside open-membership clubs so you don't miss tryouts or info sessions.\n- Ask upperclassmen and peers: Chat with your orientation leader, RA, or classmates about what they actually enjoy so you find welcoming communities rather than overcommitting.\n\nTo help narrow down options, tell me:\n\n- Areas of interest (pre-professional, arts, sports, activism, casual hobbies)\n- Time commitment you have in mind\n- Open vs. application-based preference\n\nI can suggest specific clubs and next steps that fit what you're looking for.\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://undergrad.admissions.columbia.edu/life/here/clubs/listings",
+        "title": "Student Groups - Columbia Undergraduate Admissions"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-13T06:13:29.625Z"
+  }
+}

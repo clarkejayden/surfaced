@@ -1,0 +1,38 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "I'm a student looking for club events to go to at Columbia in consulting or finance. Where can I find them?",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 2,
+    "asOf": "2026-12-13"
+  },
+  "saved_at": "2026-12-13T06:15:28.566Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "I'm a student looking for club events to go to at Columbia in consulting or finance. Where can I find them?",
+    "run": 2,
+    "text": "You can check the Columbia Business School Events Calendar and the Columbia Business School Groups Events List to see upcoming talks, conferences, and workshops hosted by consulting and finance organizations at Columbia University in New York.\n\n#### Calendars & Club Hubs\n\n#### Key Clubs & Programs to Watch\n\n- Consulting: Management Consulting Association, Small Business Consulting Program (SBCP), and Columbia CaseWorks.\n- Investing & Markets: Columbia Student Investment Management Association (CSIMA), Investment Banking Club, Private Equity Club, Venture Capital Club, Restructuring and Debt Investing Group, and Quantitative Markets and Trading Club.\n- Specialized Finance: FinTech and Blockchain Club and the Heilbrunn Center for Graham and Dodd Investing.\n\nTo point you toward the most relevant events, let me know:\n\n- Undergraduate or graduate program (such as Columbia College, SEAS, or CBS)\n- Specific focus area (like management consulting, investment banking, private equity, or quantitative finance)\n- Event format you prefer (speaker panels, case workshops, networking mixers, or conferences)\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://business.columbia.edu/socialenterprise/experiential-learning/student-clubs",
+        "title": "Student Clubs | Columbia Business School"
+      },
+      {
+        "url": "https://events.business.columbia.edu/",
+        "title": "Events Calendar | Columbia Business School Events"
+      },
+      {
+        "url": "https://groups.gsb.columbia.edu/events",
+        "title": "Events List - Columbia Business School"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-13T06:15:23.795Z"
+  }
+}

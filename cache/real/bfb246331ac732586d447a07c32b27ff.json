@@ -1,0 +1,38 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "clubs to join at Columbia in consulting or finance",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 1,
+    "asOf": "2026-12-13"
+  },
+  "saved_at": "2026-12-13T06:14:27.835Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "clubs to join at Columbia in consulting or finance",
+    "run": 1,
+    "text": "Columbia offers several student organizations focused on consulting and finance. You can browse the full directory on the Columbia Undergraduate Admissions Student Groups page.\n\n### Consulting Clubs\n\n- Columbia Undergraduate Consulting Club: Focuses on consulting education, case study workshops, networking, and hands-on client projects (Columbia Undergraduate Consulting Club).\n- Columbia Global Research and Consulting Group: Listed in the undergraduate student group directory for research and consulting opportunities (Columbia Undergraduate Admissions Student Groups).\n\n### Finance & Investment Clubs\n\n- Columbia Financial Investment Group (CFIG): Columbia's largest undergraduate finance club, centered on financial markets and finance education (Columbia Financial Investment Group (CFIG)).\n- Columbia Alpha Partners: Listed among Columbia's undergraduate student organizations (Columbia Undergraduate Admissions Student Groups).\n- Columbia Quant Group: Listed among Columbia's undergraduate student organizations for quantitative interests (Columbia Undergraduate Admissions Student Groups).\n\n### Adjacent Business & Entrepreneurship\n\n- Columbia Organization of Rising Entrepreneurs (CORE): Listed in the undergraduate directory for students interested in entrepreneurship and business (Columbia Undergraduate Admissions Student Groups).\n- Columbia Corporate Law and Business Association: Listed in the undergraduate directory for corporate law and business topics (Columbia Undergraduate Admissions Student Groups).\n\nIf you share your class year or specific interests (such as investment banking, asset management, quant, or management consulting), I can help highlight the best fit and application or recruitment timing for you.\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://undergrad.admissions.columbia.edu/studentgroup/columbia-undergraduate-consulting-club",
+        "title": "Columbia Undergraduate Consulting Club"
+      },
+      {
+        "url": "https://undergrad.admissions.columbia.edu/life/here/clubs/listings",
+        "title": "Student Groups - Columbia Undergraduate Admissions"
+      },
+      {
+        "url": "https://undergrad.admissions.columbia.edu/studentgroup/columbia-financial-investment-group-cfig",
+        "title": "Columbia Financial Investment Group (CFIG)"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-13T06:14:24.558Z"
+  }
+}

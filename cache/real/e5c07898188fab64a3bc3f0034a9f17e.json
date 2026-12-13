@@ -1,0 +1,42 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "things to do on campus at Columbia this week",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 2,
+    "asOf": "2026-12-13"
+  },
+  "saved_at": "2026-12-13T06:16:03.009Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "things to do on campus at Columbia this week",
+    "run": 2,
+    "text": "This week (December 13–19, 2026) wraps up the Fall 2026 semester at Columbia—Monday, December 14 is the last day of classes, followed by study days (December 15–16) and final exams starting Thursday, December 17. Campus life quiets down into finals mode, but there are still a few performances, exhibitions, and campus spots to check out :\n\n- CMTS Presents: Dogfight: Catch the student musical production at Roone Arledge Auditorium on Sunday, December 13 (tickets listed at $8.50–$18.50 via the Arts Initiative at Columbia Events Calendar).\n- Acting Thesis: John Proctor is the Villain: Another student theater option wrapping up its run on Sunday, December 13 (listed on the Columbia Arts Upcoming Events page).\n- Collegium Musicum Winter Concert: A campus arts performance scheduled for Monday, December 14 (listed on the Arts Initiative at Columbia Events Calendar).\n- Allan Sekula: Fish Story: View the exhibition on campus through its closing date on Sunday, December 20, 2026 (details on the Wallach Art Gallery Exhibitions Page). Note that a transit advisory notes downtown 1 trains bypassing 125 St through December 18, so check your route if heading uptown/downtown.\n\nSince it's reading week and finals season, many campus spaces are geared toward studying or are restricted to students, and some public performances taper off after the first half of the week.\n\nIf you'd like to narrow down plans, let me know:\n\n- Whether you're looking for student-only or open-to-the-public activities\n- If you're up for nearby Morningside Heights / Harlem spots off campus\n- What vibe or time of day you have free\n\nI can filter options that fit your schedule and access.\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://registrar.columbia.edu/content/academic-calendar",
+        "title": "Academic Calendar - Columbia University Registrar"
+      },
+      {
+        "url": "https://wallach.columbia.edu/exhibitions",
+        "title": "EXHIBITIONS - Wallach Art Gallery - Columbia University"
+      },
+      {
+        "url": "https://artsinitiative.columbia.edu/events/",
+        "title": "Events Calendar - Arts Initiative at Columbia University"
+      },
+      {
+        "url": "https://arts.columbia.edu/events/celebration-performing-arts-columbia",
+        "title": "Columbia Arts Upcoming Events"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-13T06:15:58.317Z"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "student club events at Columbia all in one place",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 0,
+    "asOf": "2026-12-13"
+  },
+  "saved_at": "2026-12-13T06:13:20.734Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "student club events at Columbia all in one place",
+    "run": 0,
+    "text": " Columbia University doesn't run a single catch-all feed for every club event , so you'll want to check a few central hubs depending on whether you're browsing or booking space.\n\n### Where to Find & Track Events\n\n- Central university listings: Check the Columbia University Event Calendar Service for major university-wide listings and organization feeds managed across campus.\n- Room & event schedules: Use the CUIMC 25Live Event Scheduler to browse scheduled events and check room availability across campus spaces.\n- Club space & event requests: Recognized student groups manage event logistics and booking requests through the Columbia Event Management System (EMS) (or stop by Lerner Hall, Room 704).\n\n### Upcoming Columbia-Related Events\n\nTuesday, December 15, 2026 (6:30 PM – 8:30 PM) at The WILLIAMSBURG in Brooklyn, featuring Barnard psychology lecturer Dr. Ken Light.\n\nWednesday, January 20, 2027 (5:00 PM – 6:00 PM) at The Forum at Columbia University (601 W 125th St), hosted with the Columbia Climate School.\n\nSaturday, February 20 – Sunday, February 21, 2027, hosted with the Columbia University Ballroom Dance Club.\n\nTell me:\n\n- Your student or visitor status (undergrad, grad, staff, or external guest)\n- Any specific club types or topics you care about (arts, tech, career, social)\n\nI can point you to the best specific portals or upcoming events for your group.\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://www.cuit.columbia.edu/event-calendar-service",
+        "title": "Event Calendar Service | Columbia University Information Technology"
+      },
+      {
+        "url": "https://eventmanagement.columbia.edu/content/our-event-management-system-ems",
+        "title": "Our Event Management System (EMS) - Columbia University"
+      },
+      {
+        "url": "https://www.facilities.cuimc.columbia.edu/classroom-resources/space-reservations/25live-event-scheduler",
+        "title": "25Live Event Scheduler - CUIMC Facilities - Columbia University"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-13T06:13:15.775Z"
+  }
+}

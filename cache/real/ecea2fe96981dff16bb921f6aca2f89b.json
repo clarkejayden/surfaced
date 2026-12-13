@@ -1,0 +1,38 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "club application deadlines at Columbia for first-years",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 2,
+    "asOf": "2026-12-13"
+  },
+  "saved_at": "2026-12-13T06:15:46.469Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "club application deadlines at Columbia for first-years",
+    "run": 2,
+    "text": "Club application deadlines at Columbia University (New York, NY) depend on which school you are in and whether you are joining an existing club or starting a new one, as there is no single university-wide deadline for all clubs .\n\n#### Existing Student Clubs (Undergraduate & General)\n\n- Rolling & club-specific timelines: Individual undergraduate student organizations set their own recruitment schedules, info sessions, and application deadlines.\n- Fall vs. spring cycles: Many selective clubs (such as finance, consulting, pre-law, media, and performing arts groups) hold primary recruitment in September (fall) and secondary recruitment in January or February (spring), while open-membership clubs often accept members year-round or right after campus activities fairs.\n- Where to check: Browse active organizations and contact club leaders directly through Columbia's student organization portals or Columbia Career Education for career-related events and listings.\n\n#### Starting a New Club (Columbia Business School First-Years)\n\nIf you are a first-year student at Columbia Business School looking to launch a new club for the Spring 2027 cycle, the CBS New Club Application Process lists these deadlines:\n\n- Application opens: Friday, January 29, 2027\n- Meetings and endorsements due: Friday, February 26, 2027\n- Application closes: Friday, March 26, 2027\n\n(Note: CBS students cannot apply for or serve on the founding board of a new club during their very first academic semester at CBS.)\n\nIf you share your school or program (such as Columbia College, SEAS, or CBS) and type of club (consulting, arts, sports, etc.), I can help you narrow down the specific recruitment patterns and resources to watch.\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://request.usestring.ai/v1/search/link/v1.eyJwIjoiL2dvdG8_dXJsPUNBRVNpQUVCeENKRjF6VVJqQVlpVHZ4QUR3bDN1LThCajdZcHEzUUJ0TGJkcll3Rl9hQkt0M3Iydzg0bDEyYU12V1NaT29wdnRrQlNqQnhEWmdGUUE4UnA4VHBqWmRCTS1BcWJnekpNcUNFU2N0dklwWDA4TEhhNGpMSnktTVhzcmRVcjJUMnFKZVRJMWlJQWs1NEFJSjF3dmxSNXVEUmNsUW0tQXNoYXRrYndLZzBEd3hKS1piUTFScjN6IiwiYyI6InVzIiwidCI6MTc5NzE0MjU0MX0.PxQvLUMkxREHRhhzBXrGiA",
+        "title": "New Club Application Process - CBS Students - Columbia University"
+      },
+      {
+        "url": "https://www.careereducation.columbia.edu/programs/campus-recruiting",
+        "title": "On-Campus Recruiting | Columbia Career Education"
+      },
+      {
+        "url": "https://www.columbia.edu/",
+        "title": "Columbia University"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-13T06:15:37.762Z"
+  }
+}

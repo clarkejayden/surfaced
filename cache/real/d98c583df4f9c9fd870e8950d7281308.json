@@ -1,0 +1,38 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "I'm trying to keep track of club application deadlines at Columbia. Where can I check them?",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 0,
+    "asOf": "2026-12-13"
+  },
+  "saved_at": "2026-12-13T06:13:40.652Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "I'm trying to keep track of club application deadlines at Columbia. Where can I check them?",
+    "run": 0,
+    "text": "There isn't one single master calendar for every club's application deadline at Columbia because clubs set their own recruitment timelines, while starting a new club follows school-specific schedules. You can track deadlines by checking the main portals and pages for your school :\n\n- Columbia Business School (CBS) Clubs: Browse events, club pages, and recruitment announcements on the Columbia Business School CampusGroups portal. If you're looking to start a new CBS club, the Spring Application Window for First-Year Applicants opens January 29, 2027, and closes March 26, 2027 (with meetings/endorsements due February 26, 2027) via the CBS Students New Club Application Process page.\n- Columbia College & SEAS (Undergraduate): Individual clubs post tryout, application, and info-session dates directly on their LionHub profiles, Instagram accounts, and mailing lists. For starting a new undergraduate group, applications open each spring—check the Columbia College & SEAS Create a New Student Group page for the 2027 cycle dates.\n\n### Tips for Keeping Track\n\n- Follow clubs directly: Many competitive or application-based clubs (like consulting, finance, debate, publications, and performing arts) release application forms and deadlines on Instagram or via email lists right around the start of each semester.\n- Go to the club fair: Early-semester activities fairs are the easiest way to grab QR codes, linktrees, and exact due dates in one pass.\n- Check your school's newsletter: Undergraduate Student Life (USL) and school-specific student life newsletters regularly highlight upcoming recruitment and recognition deadlines.\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://groups.gsb.columbia.edu/home_login",
+        "title": "Columbia Business School"
+      },
+      {
+        "url": "https://students.business.columbia.edu/osa/sle/student-clubs/new-club-process",
+        "title": "New Club Application Process - CBS Students - Columbia University"
+      },
+      {
+        "url": "https://www.cc-seas.columbia.edu/student-groups/recognition",
+        "title": "Create a New Student Group"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-13T06:13:36.576Z"
+  }
+}

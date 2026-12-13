@@ -1,0 +1,38 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "I'm a student looking for club events to go to at Columbia, ideally all in one place. Where can I find them?",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 2,
+    "asOf": "2026-12-13"
+  },
+  "saved_at": "2026-12-13T06:15:29.475Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "I'm a student looking for club events to go to at Columbia, ideally all in one place. Where can I find them?",
+    "run": 2,
+    "text": "Your best all-in-one spot for student club events is Columbia’s CampusGroups portal, which aggregates club listings and lets you subscribe to school-wide feeds.\n\n- University Life Student Clubs (CampusGroups): Check the Columbia University Life CampusGroups Calendar for public events across student groups and to subscribe via Google Calendar, Outlook, or Apple iCal.\n- Columbia Business School Clubs (CampusGroups): If you’re looking at business school student groups, use the Columbia Business School CampusGroups Calendar to browse club listings and sync feeds.\n- Columbia College Student Council: Browse the Columbia College Student Council Events Page for additional campus event feeds.\n\nKeep in mind that many clubs also post last-minute meeting changes or member-only events on their own pages once you join or star them on CampusGroups.\n\nTo narrow down what you're looking for, let me know:\n\n- Your school or program (e.g., Columbia College, SEAS, GS, Business School)\n- Types of clubs or activities you're into (e.g., cultural, career, arts, sports)\n- Whether you want public events or members-only club meetings\n\nI can point you to the most relevant feeds and tips for tracking them.\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://groups.gsb.columbia.edu/ics_helper?modal=true&embed=1&mode=set&width=850&height=550&TB_iframe=true&TB_context=Subscribe_To_Calendars",
+        "title": "Subscribe to Calendars - CampusGroups - Columbia University"
+      },
+      {
+        "url": "https://columbiaigb.campusgroups.com/ics_helper?modal=true&embed=1&mode=set&width=850&height=550&TB_iframe=true",
+        "title": "UL - Student Clubs - Columbia University - CampusGroups"
+      },
+      {
+        "url": "https://studentcouncil.college.columbia.edu/content/events",
+        "title": "Events | Columbia College Student Council"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-13T06:15:26.374Z"
+  }
+}

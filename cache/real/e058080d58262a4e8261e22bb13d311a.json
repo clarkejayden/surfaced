@@ -1,0 +1,38 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "clubs to join at Columbia this week",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 0,
+    "asOf": "2026-12-13"
+  },
+  "saved_at": "2026-12-13T06:13:28.749Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "clubs to join at Columbia this week",
+    "run": 0,
+    "text": "Since Columbia University is wrapping up classes on Monday, December 14, and entering study days and final exams (December 15–23) in New York, NY, most clubs are pausing regular meetings or shifting to low-key study breaks rather than hosting full recruitment. You can still browse groups to line up for spring, check out the Columbia Undergraduate Admissions Student Groups directory, and look for end-of-semester campus happenings on Columbia University Life Events.\n\nThe university hosts a wide variety of student-run organizations spanning multiple interests. For a complete, searchable breakdown of all active groups, you can consult the official directories. Popular categories include:\n\n- Recreation & Hobby: Social and gaming groups like the Columbia Minecraft Club, Columbia Gaming Group, and Gosh Yarn It, alongside culinary and gardening societies.\n- Pre-Professional: Career-focused networks such as the Columbia Organization of Rising Entrepreneurs (CORE), consulting clubs, investment groups, and engineering chapters.\n- Advocacy, Service & Culture: Community-driven and identity-based organizations, including environmental advocates like Columbia EcoReps, public health clubs, and cultural business associations.\n\nIf you tell me what types of activities you enjoy (like gaming, career prep, volunteering, or arts) and whether you're planning ahead for spring or looking for study-break stress relief right now, I can narrow down specific groups and campus resources for you.\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://registrar.columbia.edu/content/academic-calendar",
+        "title": "Academic Calendar - Columbia University Registrar"
+      },
+      {
+        "url": "https://undergrad.admissions.columbia.edu/life/here/clubs/listings",
+        "title": "Student Groups - Columbia Undergraduate Admissions"
+      },
+      {
+        "url": "https://universitylife.columbia.edu/events",
+        "title": "Events - Columbia University Life"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-13T06:13:24.684Z"
+  }
+}

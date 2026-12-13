@@ -1,0 +1,34 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "I'm trying to keep track of club application deadlines at Columbia this week. Where can I check them?",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 2,
+    "asOf": "2026-12-13"
+  },
+  "saved_at": "2026-12-13T06:15:45.209Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "I'm trying to keep track of club application deadlines at Columbia this week. Where can I check them?",
+    "run": 2,
+    "text": "You can check club application timelines and governing board rules directly through Columbia's student life and organization portals , though individual clubs set their own recruitment deadlines.\n\n- Undergraduate Student Groups: Check Columbia Undergraduate Student Life Recognition for governing board timelines and group registration details.\n- Columbia Business School Clubs: Review CBS Student Life New Club Process for CBS-specific application windows and submission rules.\n- Individual Club Recruitment: Because many campus clubs recruit on their own schedules and post applications on their own pages, newsletters, or social accounts, check directly with the specific clubs you want to join.\n\nIf you'd like help tracking specific clubs or deadlines, let me know which ones you have in mind.\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://students.business.columbia.edu/osa/sle/student-clubs/new-club-process",
+        "title": "New Club Application Process - CBS Students - Columbia University"
+      },
+      {
+        "url": "https://www.cc-seas.columbia.edu/student-groups/recognition",
+        "title": "Create a New Student Group"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-13T06:15:42.269Z"
+  }
+}

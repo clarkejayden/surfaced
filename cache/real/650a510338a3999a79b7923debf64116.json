@@ -1,0 +1,34 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "I want to find student clubs to join at Columbia. What's the best way to find them?",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 1,
+    "asOf": "2026-12-13"
+  },
+  "saved_at": "2026-12-13T06:14:30.825Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "I want to find student clubs to join at Columbia. What's the best way to find them?",
+    "run": 1,
+    "text": " Browse the Columbia Undergraduate Admissions Student Groups Directory to filter organizations by category and find clubs that match your interests.\n\n- Directory filtering: Narrow options down by categories like Academic, Athletics, Cultural, Identity-Based, Media and Publications, Musical, Performing Arts, and Fraternity and Sorority Life.\n- Individual club sites: Look up specific groups on Columbia Student Groups for club-run pages and contact details.\n- Campus fairs and open houses: Attend semester activities fairs and early-semester info sessions to talk with current members directly and sign up for mailing lists.\n- School and department boards: Check notices tied to your specific school or major (such as Columbia College, SEAS, Barnard, or graduate departments) for specialized societies and pre-professional groups.\n\nTell me your:\n\n- School or program (undergraduate, SEAS, Barnard, or graduate)\n- Main interests (academic, arts, sports, cultural, advocacy, etc.)\n\nI can help you narrow down specific clubs and figure out how to get on their radar.\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://undergrad.admissions.columbia.edu/life/here/clubs/listings",
+        "title": "Student Groups - Columbia Undergraduate Admissions"
+      },
+      {
+        "url": "https://studentgroups.columbia.edu/",
+        "title": "Student Groups"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-13T06:14:27.836Z"
+  }
+}

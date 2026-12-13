@@ -1,0 +1,34 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "student club events at Columbia this week",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 2,
+    "asOf": "2026-12-13"
+  },
+  "saved_at": "2026-12-13T06:15:18.534Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "student club events at Columbia this week",
+    "run": 2,
+    "text": "There are a few campus and student-affiliated events on Columbia's calendar for the week of December 13–20, 2026:\n\n- CMTS Presents: Dogfight: Student event running through Sunday, December 13, 2026, at Roone Arledge Auditorium (tickets listed at $8.50–$18.50).\n- Montmartre - ADIFF Closing Night: Screening at Teachers College, Columbia University on Sunday, December 13, 2026, from 6:00 PM to 8:00 PM.\n- Collegium Musicum Winter Concert: Free Renaissance choral music performance at St. Hilda's and Hugh's School on Monday, December 14, 2026, at 4:30 PM.\n\nSince it's mid-December, many student clubs slow down or wrap up around finals and winter break. You can check the Arts Initiative at Columbia University Events Calendar for last-minute listings and updates.\n\nIf you share specific club interests (like theater, music, cultural groups, or academics) or whether you need Columbia ID access, I can help you spot more relevant listings or check how to attend.\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://artsinitiative.columbia.edu/events/",
+        "title": "Events Calendar - Arts Initiative at Columbia University"
+      },
+      {
+        "url": "https://allevents.in/new-york/montmartre-adiff-2026-closing-night/100002004587062867",
+        "title": "Montmartre - ADIFF Closing Night"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-13T06:15:14.911Z"
+  }
+}

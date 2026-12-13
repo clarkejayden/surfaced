@@ -1,0 +1,25 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "student club events at Columbia in consulting or finance",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 2,
+    "asOf": "2026-12-13"
+  },
+  "saved_at": "2026-12-13T06:15:21.627Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "student club events at Columbia in consulting or finance",
+    "run": 2,
+    "text": "I don't have live event listings right now, so I can't show specific upcoming dates for Columbia's consulting and finance clubs.\n\nYou can check these typical hubs for event calendars, case workshops, and info sessions:\n\n- Columbia Student Organizations Directory: Browse active undergraduate and graduate clubs in consulting, investment banking, asset management, and fintech.\n- Columbia Business School (CBS) Student Clubs: Look at finance and consulting clubs (such as investment banking, consulting, private equity, and venture capital groups) for open lectures, panels, or alumni events.\n- Columbia Center for Career Education (CCE): Check career fairs, employer info sessions, and workshops co-hosted with student groups.\n- Club Social Channels: Follow specific clubs on Instagram or LinkedIn for last-minute case prep sessions, coffee chats, and speaker announcements.\n\nIf you share a bit more about what you're looking for, I can point you toward the right groups or resources:\n\n- Undergraduate vs. graduate (Columbia College/SEAS vs. Columbia Business School or SIPA)\n- Focus area (management consulting, investment banking, quantitative finance, venture capital, etc.)\n- Event type (case workshops, speaker panels, recruiting prep, or networking)\n\nAI can make mistakes, so double-check responses",
+    "citations": [],
+    "places": [],
+    "fetched_at": "2026-12-13T06:15:18.536Z"
+  }
+}

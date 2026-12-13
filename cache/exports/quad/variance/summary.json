@@ -1,0 +1,506 @@
+{
+  "questions": 50,
+  "target": "quad",
+  "days": [
+    "2026-12-12",
+    "2026-12-13"
+  ],
+  "roster_note": "One roster from businesses.json scores every answer, so both days count names the same way. It can differ slightly from the audit's real.json, which grew its roster while scoring.",
+  "lanes": [
+    {
+      "lane": "ChatGPT, 2026-12-12",
+      "answers": 150,
+      "ok": 150,
+      "target_named_per_run": [
+        0,
+        0,
+        0
+      ],
+      "same_day": {
+        "pairs": 150,
+        "same_names": 0.45,
+        "named_again": 0.535,
+        "sites_again": 0.512,
+        "identical_name_lists": 20
+      },
+      "regulars": 12,
+      "check_noise_pooled": {
+        "moved_1": 0.525,
+        "moved_2": 0.115,
+        "moved_3": 0.022,
+        "p95_max": 3
+      },
+      "businesses": [
+        {
+          "id": "lionhub",
+          "name": "LionHub",
+          "named_per_run": [
+            27,
+            33,
+            30
+          ],
+          "spread": 6,
+          "check_noise": {
+            "draws": 6000,
+            "moved_1": 0.736,
+            "moved_2": 0.326,
+            "moved_3": 0.104,
+            "p95": 3
+          }
+        },
+        {
+          "id": "wat2do",
+          "name": "Wat2Do",
+          "named_per_run": [
+            15,
+            14,
+            14
+          ],
+          "spread": 1,
+          "check_noise": {
+            "draws": 6000,
+            "moved_1": 0.685,
+            "moved_2": 0.206,
+            "moved_3": 0.041,
+            "p95": 2
+          }
+        },
+        {
+          "id": "lionlink",
+          "name": "LionLink",
+          "named_per_run": [
+            7,
+            7,
+            12
+          ],
+          "spread": 5,
+          "check_noise": {
+            "draws": 6000,
+            "moved_1": 0.712,
+            "moved_2": 0.285,
+            "moved_3": 0.072,
+            "p95": 3
+          }
+        },
+        {
+          "id": "columbia_financial_investment_group_cfig",
+          "name": "Columbia Financial Investment Group (CFIG)",
+          "named_per_run": [
+            9,
+            8,
+            8
+          ],
+          "spread": 1,
+          "check_noise": {
+            "draws": 6000,
+            "moved_1": 0.326,
+            "moved_2": 0.011,
+            "moved_3": 0,
+            "p95": 1
+          }
+        },
+        {
+          "id": "activities_day",
+          "name": "Activities Day",
+          "named_per_run": [
+            7,
+            6,
+            7
+          ],
+          "spread": 1,
+          "check_noise": {
+            "draws": 6000,
+            "moved_1": 0.438,
+            "moved_2": 0.039,
+            "moved_3": 0.001,
+            "p95": 1
+          }
+        },
+        {
+          "id": "sps_engage_school_of_professional_studies",
+          "name": "SPS Engage (School of Professional Studies)",
+          "named_per_run": [
+            6,
+            6,
+            8
+          ],
+          "spread": 2,
+          "check_noise": {
+            "draws": 6000,
+            "moved_1": 0.54,
+            "moved_2": 0.09,
+            "moved_3": 0.005,
+            "p95": 2
+          }
+        },
+        {
+          "id": "university_events_calendar",
+          "name": "University Events Calendar",
+          "named_per_run": [
+            6,
+            6,
+            6
+          ],
+          "spread": 0,
+          "check_noise": {
+            "draws": 6000,
+            "moved_1": 0.446,
+            "moved_2": 0.038,
+            "moved_3": 0,
+            "p95": 1
+          }
+        },
+        {
+          "id": "global_research_and_consulting_group",
+          "name": "Global Research and Consulting Group",
+          "named_per_run": [
+            6,
+            6,
+            6
+          ],
+          "spread": 0,
+          "check_noise": {
+            "draws": 6000,
+            "moved_1": 0.454,
+            "moved_2": 0.039,
+            "moved_3": 0,
+            "p95": 1
+          }
+        },
+        {
+          "id": "columbia_business_school",
+          "name": "Columbia Business School",
+          "named_per_run": [
+            9,
+            5,
+            4
+          ],
+          "spread": 5,
+          "check_noise": {
+            "draws": 6000,
+            "moved_1": 0.595,
+            "moved_2": 0.178,
+            "moved_3": 0.034,
+            "p95": 2
+          }
+        },
+        {
+          "id": "columbia_undergraduate_wealth_management_club",
+          "name": "Columbia Undergraduate Wealth Management Club",
+          "named_per_run": [
+            6,
+            5,
+            5
+          ],
+          "spread": 1,
+          "check_noise": {
+            "draws": 6000,
+            "moved_1": 0.388,
+            "moved_2": 0.02,
+            "moved_3": 0,
+            "p95": 1
+          }
+        },
+        {
+          "id": "university_life",
+          "name": "University Life",
+          "named_per_run": [
+            4,
+            6,
+            5
+          ],
+          "spread": 2,
+          "check_noise": {
+            "draws": 6000,
+            "moved_1": 0.538,
+            "moved_2": 0.084,
+            "moved_3": 0.006,
+            "p95": 2
+          }
+        },
+        {
+          "id": "columbia_global_research_and_consulting_grc",
+          "name": "Columbia Global Research & Consulting (GRC)",
+          "named_per_run": [
+            4,
+            5,
+            6
+          ],
+          "spread": 2,
+          "check_noise": {
+            "draws": 6000,
+            "moved_1": 0.438,
+            "moved_2": 0.06,
+            "moved_3": 0.005,
+            "p95": 2
+          }
+        }
+      ]
+    },
+    {
+      "lane": "Google AI Mode, 2026-12-12",
+      "answers": 150,
+      "ok": 150,
+      "target_named_per_run": [
+        0,
+        0,
+        0
+      ],
+      "same_day": {
+        "pairs": 150,
+        "same_names": 0.275,
+        "named_again": 0.395,
+        "sites_again": 0.406,
+        "identical_name_lists": 15
+      },
+      "regulars": 4,
+      "check_noise_pooled": {
+        "moved_1": 0.662,
+        "moved_2": 0.201,
+        "moved_3": 0.039,
+        "p95_max": 3
+      },
+      "businesses": [
+        {
+          "id": "columbia_business_school",
+          "name": "Columbia Business School",
+          "named_per_run": [
+            17,
+            15,
+            19
+          ],
+          "spread": 4,
+          "check_noise": {
+            "draws": 6000,
+            "moved_1": 0.7,
+            "moved_2": 0.241,
+            "moved_3": 0.049,
+            "p95": 2
+          }
+        },
+        {
+          "id": "university_life",
+          "name": "University Life",
+          "named_per_run": [
+            9,
+            10,
+            12
+          ],
+          "spread": 3,
+          "check_noise": {
+            "draws": 6000,
+            "moved_1": 0.715,
+            "moved_2": 0.271,
+            "moved_3": 0.068,
+            "p95": 3
+          }
+        },
+        {
+          "id": "lionhub",
+          "name": "LionHub",
+          "named_per_run": [
+            7,
+            5,
+            6
+          ],
+          "spread": 2,
+          "check_noise": {
+            "draws": 6000,
+            "moved_1": 0.678,
+            "moved_2": 0.211,
+            "moved_3": 0.036,
+            "p95": 2
+          }
+        },
+        {
+          "id": "sps_engage_school_of_professional_studies",
+          "name": "SPS Engage (School of Professional Studies)",
+          "named_per_run": [
+            6,
+            5,
+            5
+          ],
+          "spread": 1,
+          "check_noise": {
+            "draws": 6000,
+            "moved_1": 0.553,
+            "moved_2": 0.081,
+            "moved_3": 0.002,
+            "p95": 2
+          }
+        }
+      ]
+    },
+    {
+      "lane": "Google AI Mode, 2026-12-13",
+      "answers": 150,
+      "ok": 150,
+      "target_named_per_run": [
+        0,
+        0,
+        0
+      ],
+      "same_day": {
+        "pairs": 150,
+        "same_names": 0.301,
+        "named_again": 0.463,
+        "sites_again": 0.457,
+        "identical_name_lists": 17
+      },
+      "regulars": 5,
+      "check_noise_pooled": {
+        "moved_1": 0.635,
+        "moved_2": 0.191,
+        "moved_3": 0.04,
+        "p95_max": 3
+      },
+      "businesses": [
+        {
+          "id": "columbia_business_school",
+          "name": "Columbia Business School",
+          "named_per_run": [
+            17,
+            17,
+            19
+          ],
+          "spread": 2,
+          "check_noise": {
+            "draws": 6000,
+            "moved_1": 0.552,
+            "moved_2": 0.09,
+            "moved_3": 0.007,
+            "p95": 2
+          }
+        },
+        {
+          "id": "university_life",
+          "name": "University Life",
+          "named_per_run": [
+            10,
+            10,
+            9
+          ],
+          "spread": 1,
+          "check_noise": {
+            "draws": 6000,
+            "moved_1": 0.731,
+            "moved_2": 0.302,
+            "moved_3": 0.08,
+            "p95": 3
+          }
+        },
+        {
+          "id": "columbia_financial_investment_group_cfig",
+          "name": "Columbia Financial Investment Group (CFIG)",
+          "named_per_run": [
+            7,
+            8,
+            3
+          ],
+          "spread": 5,
+          "check_noise": {
+            "draws": 6000,
+            "moved_1": 0.644,
+            "moved_2": 0.2,
+            "moved_3": 0.038,
+            "p95": 2
+          }
+        },
+        {
+          "id": "lionhub",
+          "name": "LionHub",
+          "named_per_run": [
+            8,
+            5,
+            5
+          ],
+          "spread": 3,
+          "check_noise": {
+            "draws": 6000,
+            "moved_1": 0.696,
+            "moved_2": 0.236,
+            "moved_3": 0.056,
+            "p95": 3
+          }
+        },
+        {
+          "id": "columbia_undergraduate_consulting_club",
+          "name": "Columbia Undergraduate Consulting Club",
+          "named_per_run": [
+            6,
+            7,
+            3
+          ],
+          "spread": 4,
+          "check_noise": {
+            "draws": 6000,
+            "moved_1": 0.553,
+            "moved_2": 0.126,
+            "moved_3": 0.017,
+            "p95": 2
+          }
+        }
+      ]
+    }
+  ],
+  "day_to_day": {
+    "lane": "Google AI Mode",
+    "a_day_apart": {
+      "pairs": 450,
+      "same_names": 0.302,
+      "named_again": 0.432,
+      "sites_again": 0.395,
+      "identical_name_lists": 42
+    },
+    "check_noise_pooled": {
+      "businesses": 6,
+      "moved_1": 0.609,
+      "moved_2": 0.165,
+      "moved_3": 0.029
+    },
+    "rate_changes": [
+      {
+        "id": "sps_engage_school_of_professional_studies",
+        "name": "SPS Engage (School of Professional Studies)",
+        "2026-12-12": 0.107,
+        "2026-12-13": 0.067,
+        "change": -0.04
+      },
+      {
+        "id": "columbia_financial_investment_group_cfig",
+        "name": "Columbia Financial Investment Group (CFIG)",
+        "2026-12-12": 0.087,
+        "2026-12-13": 0.12,
+        "change": 0.033
+      },
+      {
+        "id": "university_life",
+        "name": "University Life",
+        "2026-12-12": 0.207,
+        "2026-12-13": 0.193,
+        "change": -0.013
+      },
+      {
+        "id": "columbia_business_school",
+        "name": "Columbia Business School",
+        "2026-12-12": 0.34,
+        "2026-12-13": 0.353,
+        "change": 0.013
+      },
+      {
+        "id": "columbia_undergraduate_consulting_club",
+        "name": "Columbia Undergraduate Consulting Club",
+        "2026-12-12": 0.093,
+        "2026-12-13": 0.107,
+        "change": 0.013
+      },
+      {
+        "id": "lionhub",
+        "name": "LionHub",
+        "2026-12-12": 0.12,
+        "2026-12-13": 0.12,
+        "change": 0
+      }
+    ]
+  }
+}

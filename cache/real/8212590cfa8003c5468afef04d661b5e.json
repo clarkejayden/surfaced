@@ -1,0 +1,25 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "things to do on campus at Columbia for first-years",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 2,
+    "asOf": "2026-12-13"
+  },
+  "saved_at": "2026-12-13T06:16:03.317Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "things to do on campus at Columbia for first-years",
+    "run": 2,
+    "text": "For first-years at Columbia, campus life centers on joining student clubs, hanging out around the main quads and student center, and carving out favorite study spots in Morningside Heights .\n\n### Clubs & Campus Events\n\n- Activities Day: Student organizations line College Walk, Low Plaza, and Butler Plaza with tables, banners, and sign-ups across arts, culture, sports, identity, politics, and service. With over 500 university-wide student groups open to undergraduates, it is the easiest way to test out interests early.\n- First-Year & Advising Communities: Programs through Columbia Undergraduate Student Life and the Berick Center for Student Advising help first-years connect through orientation programming, student engagement events, and affinity or support networks like FLI@Columbia.\n\n### Hangouts & Everyday Spots\n\n- Alfred Lerner Hall: Head to the ground floor lounge and dining spots like Cafe East or Blue Java for boba, coffee, and casual meetups between classes.\n- South Lawn & Low Plaza: Grab lunch or unwind outdoors on the central lawns and steps near Low Memorial Library and Butler Library whenever weather and schedules allow.\n\n### Study Spots & Campus Landmarks\n\n- Butler Library: Columbia's flagship library offers grand reading rooms, specialized undergraduate spaces, and extended/24-hour access during terms for CUID holders—just get there early or later in the evening if you want a seat in popular rooms.\n- Campus Architecture & Archives: Check out Low Memorial Library, Alma Mater, and rotating exhibitions like those in Butler's Rare Book & Manuscript Library when you want a break from routine coursework.\n\nIf you want to narrow this down, let me know:\n\n- Your main interests (arts, sports, clubs, quiet study spots, casual hangouts)\n- Whether you're looking for right-now weekend ideas or general first-year staples\n\nI can pull together a tighter list tailored to what you're in the mood for.\n\nAI can make mistakes, so double-check responses",
+    "citations": [],
+    "places": [],
+    "fetched_at": "2026-12-13T06:15:58.718Z"
+  }
+}

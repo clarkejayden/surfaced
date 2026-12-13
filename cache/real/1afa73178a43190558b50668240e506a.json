@@ -1,0 +1,42 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "club application deadlines at Columbia in consulting or finance",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 0,
+    "asOf": "2026-12-13"
+  },
+  "saved_at": "2026-12-13T06:13:40.837Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "club application deadlines at Columbia in consulting or finance",
+    "run": 0,
+    "text": "Individual consulting and finance clubs at Columbia University set their own application deadlines each semester rather than following a single university-wide deadline. Most undergraduate and graduate organizations run recruitment waves at the start of the Fall (September) and Spring (January/February) semesters, right after activities fairs and info sessions.\n\n### How Deadlines & Recruitment Typically Work\n\n- Individual Club Timelines: Each student organization publishes its own application form, case/technical assessment dates, and interview windows each semester.\n- Semester Windows: Fall applications usually close in mid-to-late September, while Spring applications often run in late January or February (with occasional leadership or rolling windows at other points in the semester).\n- Membership & Onboarding: Some graduate groups, such as the Columbia Graduate Consulting Club, onboard members in regular semester batches rather than through a single fixed deadline and pause onboarding during summer and winter breaks.\n- New Club Proposals: If you are looking to start a new student organization at Columbia Business School rather than join an existing one, the CBS Students New Club Application Process sets formal windows—for 2026–2027, the Fall window closed October 30, 2026, and the Spring window opens January 29, 2027 (meetings/endorsements due February 26, 2027; applications close March 26, 2027).\n\n### Where to Check Specific Club Dates\n\n- Club Pages & Socials: Check the specific club's website, newsletter, or social channels (such as the Columbia Investment & Finance Society for announcements and deadlines).\n- Campus Directories & Career Offices: Look up active clubs through your Columbia school's student organization portal and track firm/career events through Columbia Career Education.\n\nIf you tell me:\n\n- Whether you are undergraduate or graduate (and your school)\n- Your target track (consulting, finance, or both)\n- Any specific clubs you have in mind\n\nI can look up the exact current or upcoming application details for those groups.\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://www.linkedin.com/company/columbiauniversitycifs",
+        "title": "Columbia Investment & Finance Society | LinkedIn"
+      },
+      {
+        "url": "https://students.business.columbia.edu/osa/sle/student-clubs/new-club-process",
+        "title": "New Club Application Process - CBS Students - Columbia University"
+      },
+      {
+        "url": "https://consulting.studentgroups.columbia.edu/content/become-member",
+        "title": "Join Membership | Columbia Graduate Consulting Club"
+      },
+      {
+        "url": "https://www.careereducation.columbia.edu/news/consulting-recruiting-summer-2027-what-you-need-know",
+        "title": "Columbia Career Education"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-13T06:13:36.073Z"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "I'm a student looking for club events to go to at Columbia. Where can I find them?",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 2,
+    "asOf": "2026-12-13"
+  },
+  "saved_at": "2026-12-13T06:15:26.373Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "I'm a student looking for club events to go to at Columbia. Where can I find them?",
+    "run": 2,
+    "text": "You can browse clubs and find campus activities through Columbia's official directories and event systems , though individual clubs often post their day-to-day meetings and open events on their own pages and social media accounts.\n\n- Student Groups Directory: Browse categories like academic, athletics, cultural, media, performing arts, politics, pre-professional, service, and special interest on the Columbia Undergraduate Admissions Student Groups Directory to find organizations to follow or contact.\n- Event Management System (EMS): Check campus space scheduling and student event logistics through the Columbia University Event Management System (or visit the Event Management office in Lerner Hall, Room 704, or email studentevents@columbia.edu if you need help locating an event or organization).\n- Club Pages & Social Media: Once you spot groups you like in the directory, check their individual websites, newsletters, and Instagram/social accounts for weekly general body meetings, open workshops, performances, and mixers.\n\nIf you share your interests or club categories (like performing arts, pre-professional, cultural, sports, or service) and whether you're looking for upcoming campus events or ways to join a group, I can help narrow down specific clubs and events to check out.\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://undergrad.admissions.columbia.edu/life/here/clubs/listings",
+        "title": "Student Groups - Columbia Undergraduate Admissions"
+      },
+      {
+        "url": "https://eventmanagement.columbia.edu/content/our-event-management-system-ems",
+        "title": "Our Event Management System (EMS) - Columbia University"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-13T06:15:21.628Z"
+  }
+}

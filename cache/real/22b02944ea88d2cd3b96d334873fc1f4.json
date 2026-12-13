@@ -1,0 +1,34 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "club application deadlines at Columbia this week",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 2,
+    "asOf": "2026-12-13"
+  },
+  "saved_at": "2026-12-13T06:15:39.060Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "club application deadlines at Columbia this week",
+    "run": 2,
+    "text": "Columbia University does not publish a single master list of individual student club application deadlines, and mid-December generally falls during exam/winter break periods rather than active campus recruitment windows. Individual club deadlines vary widely by organization and school.\n\nTo check specific deadlines or recognition windows:\n\n- Columbia Business School: Check the CBS New Club Application Process page for official club application windows (the next window opens January 29, 2027).\n- Interschool Groups: Review the Interschool Governing Board New Student Group Recognition timeline for recognition cycles (the next window runs February 1–March 1).\n- Individual Clubs: Reach out directly to the specific student organization's social media, email list, or campus portal page, as recruitment timelines are set by each club.\n\nIf you share which specific club(s) or school (such as Columbia College, SEAS, or CBS) you're looking at, I can search for details on that organization's recruitment cycle or contact info.\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://students.business.columbia.edu/osa/sle/student-clubs/new-club-process",
+        "title": "New Club Application Process - CBS Students - Columbia University"
+      },
+      {
+        "url": "https://igb.studentgroups.columbia.edu/content/new-student-group-recognition",
+        "title": "New Student Group Recognition | Interschool Governing Board (IGB)"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-13T06:15:36.473Z"
+  }
+}

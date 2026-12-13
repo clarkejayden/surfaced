@@ -1,0 +1,38 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "I'm a student looking for club events to go to at Columbia in consulting or finance. Where can I find them?",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 0,
+    "asOf": "2026-12-13"
+  },
+  "saved_at": "2026-12-13T06:13:24.781Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "I'm a student looking for club events to go to at Columbia in consulting or finance. Where can I find them?",
+    "run": 0,
+    "text": "You can find consulting and finance club events at Columbia University (in New York, NY) through school-wide club calendars and individual organization pages , depending on whether you are an undergraduate or graduate student.\n\nNote that December is finals and winter break season, so active event schedules will pick back up for the spring semester.\n\n- Columbia Financial Investment Group (CFIG): Check the Columbia Financial Investment Group Events Page for info sessions, workshops, and speaker series covering investment banking, private equity, and markets.\n- Columbia Undergraduate Consulting Club: Look up group details and links to their site via the Columbia Undergraduate Admissions Student Group Directory for case workshops, panels, and consulting events.\n- Columbia Business School (CBS) Clubs: Browse the Columbia Business School Events Calendar and filter by groups like the Management Consulting Association, Investment Banking Club, Private Equity Club, or Venture Capital Club.\n\nTo point you to the most relevant calendars and clubs, let me know:\n\n- Your student level (undergraduate, MBA, or other grad program)\n- Your main focus (consulting, investment banking, investing, fintech, etc.)\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://undergrad.admissions.columbia.edu/studentgroup/columbia-undergraduate-consulting-club",
+        "title": "Columbia Undergraduate Consulting Club"
+      },
+      {
+        "url": "https://groups.gsb.columbia.edu/events",
+        "title": "Events List - Columbia Business School"
+      },
+      {
+        "url": "https://www.cfig-columbia.com/events",
+        "title": "Events"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-13T06:13:21.023Z"
+  }
+}

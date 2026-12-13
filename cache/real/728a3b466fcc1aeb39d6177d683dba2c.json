@@ -1,0 +1,38 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "I'm a student looking for club events to go to at Columbia, ideally all in one place. Where can I find them?",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 0,
+    "asOf": "2026-12-13"
+  },
+  "saved_at": "2026-12-13T06:13:24.682Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "I'm a student looking for club events to go to at Columbia, ideally all in one place. Where can I find them?",
+    "run": 0,
+    "text": "Check out LionHub Events for the main central hub of undergraduate and campus club events at Columbia University in New York City.\n\nIf you tell me your school/program and types of clubs or activities you enjoy, I can point you toward the most relevant groups and calendars.\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://groups.gsb.columbia.edu/ics_helper?modal=true&embed=1&mode=set&width=850&height=550&TB_iframe=true&TB_context=Subscribe_To_Calendars",
+        "title": "Subscribe to Calendars - CampusGroups - Columbia University"
+      },
+      {
+        "url": "https://lionhub.columbia.edu/events",
+        "title": "Events List - LionHub"
+      },
+      {
+        "url": "https://groups.gsb.columbia.edu/home_login",
+        "title": "CampusGroups for Columbia Business School"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-13T06:13:21.201Z"
+  }
+}

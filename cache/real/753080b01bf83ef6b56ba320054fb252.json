@@ -1,0 +1,34 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "I'm a student looking for club events to go to at Columbia in consulting or finance. Where can I find them?",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 1,
+    "asOf": "2026-12-13"
+  },
+  "saved_at": "2026-12-13T06:14:24.556Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "I'm a student looking for club events to go to at Columbia in consulting or finance. Where can I find them?",
+    "run": 1,
+    "text": "You can find consulting and finance club events at Columbia University in New York through the Columbia Undergraduate Admissions Student Groups Directory and Columbia Business School Student Clubs .\n\nCheck these groups for workshops, panels, and recruiting events:\n\n- Columbia Financial Investment Group (CFIG): Focuses on investing and finance.\n- Columbia Undergraduate Consulting Club: Hosts consulting workshops, case prep, and industry events.\n- Columbia Global Research and Consulting Group: Focuses on global research and consulting projects.\n- Columbia Venture Partners: Connects students interested in venture capital and startups.\n- Columbia Quant Group: Geared toward quantitative finance and trading.\n- Consult Your Community: Offers pro bono consulting opportunities with local businesses.\n- Private Equity and Venture Capital Club: Offers events through Columbia Business School.\n\nBecause it is mid-December, many campus clubs wrap up events for finals and winter break, with regular schedules picking back up in January.\n\nTo help narrow down what to look for, let me know:\n\n- Undergrad or grad student status\n- Consulting or finance focus (or both)\n- Event type you prefer (case workshops, speaker panels, recruiting info sessions)\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://undergrad.admissions.columbia.edu/life/here/clubs/listings",
+        "title": "Student Groups - Columbia Undergraduate Admissions"
+      },
+      {
+        "url": "https://business.columbia.edu/socialenterprise/experiential-learning/student-clubs",
+        "title": "Student Clubs | Columbia Business School"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-13T06:14:21.067Z"
+  }
+}

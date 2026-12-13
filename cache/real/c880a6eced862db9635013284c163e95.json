@@ -1,0 +1,30 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "things to do on campus at Columbia for first-years",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 1,
+    "asOf": "2026-12-13"
+  },
+  "saved_at": "2026-12-13T06:15:11.969Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "things to do on campus at Columbia for first-years",
+    "run": 1,
+    "text": "First-years at Columbia University in New York City can dive into campus life through student clubs, academic spaces, performances, and classic campus traditions .\n\n#### Student Life & Hangouts\n\n- Alfred Lerner Hall: Hang out in the student center's lounges, grab bubble tea or a quick bite at Cafe East, or meet up with classmates between classes.\n- Student Clubs & Activities Fair: Join student-run groups—from dance collectives like Orchesis to cultural, academic, and hobby clubs—starting during early-semester activities fairs.\n- Campus Libraries: Claim a desk in the grand main reading room at Butler Library or head to specialized undergraduate study spaces for quiet focus and research help.\n\n#### Arts, Talks & Events\n\n- Miller Theatre: Catch live contemporary music, classical concerts, jazz, dance, and experimental performances on campus at Miller Theatre.\n- World Leaders Forum: Attend on-campus talks and panels featuring global figures and policy discussions during the fall semester.\n\n#### First-Year & Campus Traditions\n\n- New Student Orientation (NSOP): Kick things off with welcome events like Rally 'Round Columbia to meet your class and orientation leaders.\n- Alma Mater Owl Hunt: Look closely at the Alma Mater sculpture on Low Plaza to spot the hidden owl—campus lore says the first in your class to find it becomes valedictorian.\n- Seasonal Campus Events: Cheer on the Cardboard Boat Regatta races or take part in the fall lantern procession for Morningside Lights. Check out more staples on the Columbia Undergraduate Admissions Traditions page.\n\nTo narrow down what fits best, tell me:\n\n- Your main interests (arts, sports, clubs, quiet study spots, nightlife)\n- Whether you're planning ahead or looking for something to do right now\n\nI can share more specific spots, events, and tips for your routine.\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://request.usestring.ai/v1/search/link/v1.eyJwIjoiL2dvdG8_dXJsPUNBRVNlUUhFSWtYWFhqcmJxVnV2MFlzcTV2SzZGM0pPQWZKRzNjNlhkWDV4Y0RlZXFhdFBFRUctR3dkQ09SNDNmS3ZaaXRIeEhmUWY1RnlzcktCV2xXT21aWGFwb3czci12TDlBRnJlZHFlS1FTMjBvYTJjUi1LUjFwa2tIc3B1bmRDcHRrczI5YWxvbDFMVXBnSjdCcjJDUTFPYXc1Mnk3UkNXcEpzIiwiYyI6InVzIiwidCI6MTc5NzE0MjUwNn0.cUHD5uK8z_LhiMHbqJzpCQ",
+        "title": "Traditions - Columbia Undergraduate Admissions"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-13T06:15:02.207Z"
+  }
+}

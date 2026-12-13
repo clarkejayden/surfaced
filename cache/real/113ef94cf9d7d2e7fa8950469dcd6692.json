@@ -1,0 +1,34 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "student club events at Columbia for first-years",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 1,
+    "asOf": "2026-12-13"
+  },
+  "saved_at": "2026-12-13T06:14:17.552Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "student club events at Columbia for first-years",
+    "run": 1,
+    "text": "First-years at Columbia can jump into more than 500 student organizations through campus-wide fairs, welcome socials, and regular club programming across academic, cultural, service, and recreational groups .\n\n### Key Ways to Find & Join Events\n\n- Activities Day: Student clubs fill College Walk, Low Plaza, and Butler Plaza with banners, sign-ups, giveaways, and info on joining.\n- Welcome Week & University Life Socials: Early-semester events—like speed-friending mixers, scavenger hunts, and open houses—help first-years meet peers and sample campus groups.\n- Specialized Fairs & Info Sessions: Targeted gatherings, such as the Religious Life Activities Fair and info sessions at St. Paul's Chapel plaza and Earl Hall, showcase specific communities and spaces.\n\n### Popular Club Categories for First-Years\n\n- Arts & Media: Campus publications, performance groups, and creative outlets.\n- Service & Social Justice: Volunteering initiatives and community programs like the Columbia Community Impact food pantry.\n- Culture, Identity & Faith: Cultural councils and spiritual/interfaith student organizations.\n- Career, Academics & Hobbies: Pre-professional clubs (such as investment or consulting groups), academic journals, culinary societies, and intramural sports.\n\nBrowse the Columbia Undergraduate Admissions Clubs & Organizations page to explore student groups and activities, or check University Life at Columbia for campus-wide event updates.\n\nIf you share your interests or hobbies and whether you're looking for upcoming semester events or general ways to get involved, I can help narrow down specific clubs and next steps for you.\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://undergrad.admissions.columbia.edu/life/here/clubs",
+        "title": "Clubs & Organizations | Columbia Undergraduate Admissions"
+      },
+      {
+        "url": "https://universitylife.columbia.edu/news/university-life-weekly-welcome-week-starts-today",
+        "title": "University Life Weekly: Welcome Week starts today!"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-13T06:14:12.721Z"
+  }
+}

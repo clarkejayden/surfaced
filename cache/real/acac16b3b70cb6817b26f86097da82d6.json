@@ -1,0 +1,38 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "student club events at Columbia this week",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 1,
+    "asOf": "2026-12-13"
+  },
+  "saved_at": "2026-12-13T06:14:17.266Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "student club events at Columbia this week",
+    "run": 1,
+    "text": "Public listings for student club events at Columbia University in New York City are sparse for the week of December 13–20, 2026 , because Monday, December 14 is the last day of classes, followed by study days (December 15–16) and final exams starting December 17. Many student organizations scale back or pause regular meetings during finals season, and private student club calendars often stay internal.\n\nOne nearby event listed at Columbia for this week is:\n\n- Montmartre - ADIFF Closing Night: Screening of Montmartre closing out the African Diaspora International Film Festival on Sunday, December 13, 2026, from 6:00 PM to 8:00 PM at Teachers College, Columbia University (525 W 120th St, Manhattan), with tickets listed on Eventbrite starting around $45.\n\nCheck the Columbia University Registrar Academic Calendar for official exam and end-of-term dates.\n\nIf you tell me:\n\n- Specific club or interest (cultural, arts, tech, debate, sports, etc.)\n- Whether you're looking for open public events or campus-only student life\n\nI can help you search more targeted listings or find where Columbia clubs post their schedules.\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://registrar.columbia.edu/content/academic-calendar",
+        "title": "Academic Calendar - Columbia University Registrar"
+      },
+      {
+        "url": "https://allevents.in/new-york/montmartre-adiff-2026-closing-night/100002004587062867",
+        "title": "Montmartre - ADIFF Closing Night"
+      },
+      {
+        "url": "https://www.eventbrite.com/e/montmartre-adiff-2026-closing-night-tickets-2004587062867",
+        "title": "Eventbrite"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-13T06:14:12.061Z"
+  }
+}

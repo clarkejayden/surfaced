@@ -1,0 +1,25 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "app for finding campus events at Columbia this week",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 2,
+    "asOf": "2026-12-13"
+  },
+  "saved_at": "2026-12-13T06:15:49.962Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "app for finding campus events at Columbia this week",
+    "run": 2,
+    "text": "For finding Columbia University campus events, students and visitors typically use the university's official events calendar and student engagement platforms rather than a standalone third-party app.\n\n- Columbia University Events Calendar: The main hub for lectures, performances, exhibitions, and university-wide gatherings across campuses.\n- Columbia Student Engagement Platforms (such as CampusGroups / LionLink): Often used by student clubs and organizations to post campus meetings, socials, and student-run events.\n- School and Department Calendars: Individual schools (like Columbia College, SEAS, or Teachers College) and departments frequently post specialized talks and workshops on their own pages.\n\nBecause academic calendars and student platforms shift from semester to semester, check the current listings directly on Columbia's official portals before heading to campus.\n\nIf you let me know:\n\n- Who you are (current student, faculty/staff, alumni, or visitor)\n- Types of events you're looking for (lectures, concerts, club meetings, free food, arts)\n- iOS or Android preference\n\nI can point you to the best specific platforms or filters to check for this week.\n\nAI can make mistakes, so double-check responses",
+    "citations": [],
+    "places": [],
+    "fetched_at": "2026-12-13T06:15:47.110Z"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "I want an app or website that shows student club events at Columbia, ideally all in one place. Is there one you'd recommend?",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 2,
+    "asOf": "2026-12-13"
+  },
+  "saved_at": "2026-12-13T06:15:58.316Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "I want an app or website that shows student club events at Columbia, ideally all in one place. Is there one you'd recommend?",
+    "run": 2,
+    "text": "The best place to start is LionHub Events , which is Columbia’s official student organization hub and pulls together events across student clubs, governing boards, Greek life, and residence halls.\n\nA few practical things to keep in mind when using it:\n\n- Centralized club listings: You can browse upcoming and past events organized by individual student groups and campus councils in one spot.\n- Calendar syncing: It offers calendar subscription/sync options so you can pull events onto your personal calendar instead of checking manually.\n- Where else clubs post: Not every club keeps its full schedule updated on a single portal—many also announce last-minute meetings, auditions, or socials on Instagram or club newsletters, and university-wide or council-specific calendars (like the Columbia College Student Council Events page) highlight broader campus programming.\n\nIf you share which kinds of clubs or events you're most into (like performing arts, cultural groups, career/pre-med clubs, or club sports) and whether you're undergrad or grad, I can help you narrow down specific groups and calendars to watch.\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://studentcouncil.college.columbia.edu/content/events",
+        "title": "Events | Columbia College Student Council"
+      },
+      {
+        "url": "https://lionhub.columbia.edu/events",
+        "title": "Events List - LionHub"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-13T06:15:54.988Z"
+  }
+}

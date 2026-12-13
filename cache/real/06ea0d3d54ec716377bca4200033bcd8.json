@@ -1,0 +1,67 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "things to do on campus at Columbia all in one place",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 1,
+    "asOf": "2026-12-13"
+  },
+  "saved_at": "2026-12-13T06:15:09.873Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "things to do on campus at Columbia all in one place",
+    "run": 1,
+    "text": "The best things to do on Columbia University’s Morningside Heights (and nearby Manhattanville) campus span historic architecture, free art galleries, student-led tours, and open lawns —just keep in mind that campus access generally requires a Columbia ID (CUID), approved guest registration, or a scheduled tour.\n\n### Landmarks & Outdoor Spaces\n\n- College Walk & South Lawn: Stroll through the central Beaux-Arts quadrangle designed by McKim, Mead & White, featuring open green spaces, outdoor sculptures, and views of Low Memorial Library and Butler Library.\n- Low Memorial Library & Alma Mater: Check out the 1897 neoclassical dome and iconic campus steps along College Walk.\n- Butler Library: Columbia’s largest flagship library (535 W 114th St) is notable for its grand reading room, Athena lobby mural, and 6th-floor Rare Book & Manuscript Library.\n\n### Art, Culture & Performances\n\nLocated up in Manhattanville at 615 W 129th St, offering free admission and rotating contemporary and historical art exhibitions (typically open Wednesday–Sunday, 12:00 PM–6:00 PM; check the Wallach Art Gallery Visit Guide for holiday closures).\n\nView architecture and urban design exhibitions at Columbia GSAPP, open Tuesday–Saturday from 12:00 PM–6:00 PM.\n\nCatch live jazz, new music, or early music at Miller Theatre, or look out for public lectures and discussions hosted through programs like the World Leaders Forum and the Heyman Center for the Humanities.\n\n### Tours & Campus Essentials\n\n- Guided Campus Tours: Book a student-led tour ahead of time through the Columbia University Visitors Center (temporarily operating out of Uris Hall’s Hepburn Lounge, open Monday–Friday, 9:00 AM–5:00 PM). Advance registration is required, as walk-ons and unescorted self-guided tours are restricted.\n- Columbia University Bookstore: Browse Columbia gear, apparel, and books (open Monday–Friday 9:00 AM–6:00 PM, Saturday–Sunday 11:00 AM–5:00 PM).\n- Campus Cafes: Grab a coffee or quick bite at spots like Blue Java or Chef Mike’s Sub Shop near Uris Hall.\n\n### Quick Visitor Tip\n\nAccess to Morningside Heights is restricted to CUID holders, registered alumni, and approved/registered guests entering through designated gates (such as 116th St & Broadway or 116th St & Amsterdam). The closest subway stop is 116th St–Columbia University on the 1 local train (note that the 2 and 3 express trains don't stop there, and the 116th St station isn't wheelchair accessible).\n\nTo help you plan your visit, let me know:\n\n- Your visitor status (prospective student, alumni, family, or general visitor)\n- Whether you have campus access or plan to book a tour/event\n- What you're most into (architecture, art/performances, dining, or a quick walk-through)\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://wallach.columbia.edu/content/plan-your-visit",
+        "title": "PLAN YOUR VISIT - Wallach Art Gallery - Columbia University"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//615+W+129th+St,+New+York,+NY+10027/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c2f669e5c529db:0x9e1f1165c253bcfa?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://wallach.columbia.edu/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//515+W+116th+St,+New+York,+NY+10027/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c2f63e427bbc73:0x26b2385c20f559f4?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.arch.columbia.edu/exhibitions",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//2960+Broadway,+New+York,+NY+10027/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25a1f0f2bbad1:0xeb921aa9e2017afa?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://www.millertheatre.com/",
+        "title": "Website"
+      }
+    ],
+    "places": [
+      {
+        "name": "Wallach Art Gallery",
+        "address": "615 W 129th St"
+      },
+      {
+        "name": "Arthur Ross Architecture Gallery",
+        "address": "515 W 116th St"
+      },
+      {
+        "name": "Miller Theatre",
+        "address": "2960 Broadway"
+      }
+    ],
+    "fetched_at": "2026-12-13T06:15:04.146Z"
+  }
+}

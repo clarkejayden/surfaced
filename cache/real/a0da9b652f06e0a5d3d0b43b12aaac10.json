@@ -1,0 +1,38 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "student club events at Columbia for first-years",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 2,
+    "asOf": "2026-12-13"
+  },
+  "saved_at": "2026-12-13T06:15:19.361Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "student club events at Columbia for first-years",
+    "run": 2,
+    "text": "Columbia has more than 500 student clubs and organizations, and first-years can plug into club events through orientation programs, campus fairs, and ongoing student activities across the year . Because it is mid-December (right around finals and the end of the fall semester), most regular club programming pauses until January, though planning for spring semester activities is underway.\n\n### Key Ways First-Years Connect with Club Events\n\n- New Student Orientation Program (NSOP) & Immersion Experiences: Held before fall classes begin, NSOP introduces first-years to campus life and student communities through two-day themed immersion tracks—such as Arts and Media, Community Action, Responsibility and Engagement (CARE), Columbia Outdoor Orientation Program (COÖP), and Explore NYC.\n- Welcome Week & Activities Fairs: Early in the semester, campus offices and student groups host mixers, socials, and fairs—like the Religious Life Activities Fair and Speed Friending socials—so first-years can meet club members and sign up for groups.\n- Ongoing Club & Campus Events: Throughout the academic year, student organizations host meetings, performances, workshops, service shifts, and cultural gatherings. You can browse student groups on the Columbia Undergraduate Admissions Clubs & Organizations page and check upcoming university-wide happenings through Columbia University Life.\n\n### Popular Types of Clubs First-Years Join\n\n- Arts, Media, and Performance: Theater groups, dance troupes, music ensembles, and student publications.\n- Service and Advocacy: Volunteer projects, social justice initiatives, and programs like Columbia Community Impact.\n- Academic, Career, and Identity Groups: Pre-professional and investment clubs, academic journals, cultural councils, and affinity groups such as the Society of Women Engineers and the Native American Council.\n- Recreation and Social Clubs: Intramural sports, culinary societies, and outdoor activities.\n\nIf you share your interests or club types (like arts, pre-professional, service, cultural, or sports) and whether you're looking ahead to spring semester or upcoming orientation/fall events, I can point you toward specific organizations and ways to get involved.\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://www.cc-seas.columbia.edu/orientation/firstyear",
+        "title": "First-Year Students | Columbia College and Columbia Engineering"
+      },
+      {
+        "url": "https://undergrad.admissions.columbia.edu/life/here/clubs",
+        "title": "Clubs & Organizations | Columbia Undergraduate Admissions"
+      },
+      {
+        "url": "https://universitylife.columbia.edu/news/university-life-weekly-welcome-week-starts-today",
+        "title": "University Life Weekly: Welcome Week starts today!"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-13T06:15:15.121Z"
+  }
+}

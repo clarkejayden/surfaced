@@ -1,0 +1,42 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "student club events at Columbia all in one place",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 1,
+    "asOf": "2026-12-13"
+  },
+  "saved_at": "2026-12-13T06:14:21.102Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "student club events at Columbia all in one place",
+    "run": 1,
+    "text": " Columbia doesn't keep every single club event from every school on one universal feed , so the best single spot depends on which part of campus you're looking at:\n\n- Columbia Business School (CampusGroups): The CampusGroups Calendar Subscription Tool lets you pull all public club events into Google Calendar, Outlook, or Apple iCal, and star individual clubs for a personal feed.\n- Teachers College (TC Engage): The TC Engage Events Portal tracks student senate, graduate student life, and community events.\n- University-Wide Campus Life: The Columbia University Life Events Calendar highlights broader campus forums, workshops, and student-facing programs.\n- Finding Clubs by Category: If you want to track specific groups directly, browse the Columbia Undergraduate Admissions Student Groups Directory across categories like academic, cultural, identity-based, performing arts, and service.\n\nTell me a bit more so I can narrow down what you're looking for:\n\n- School or student status (undergrad, GS, SEAS, CBS, Teachers College, or another grad program)\n- Club interests (cultural, professional/pre-med/tech, arts, service, sports, etc.)\n- Date window (this week, January/spring semester, etc.)\n\nThat way I can point you to the right hub and flag relevant upcoming events.\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://undergrad.admissions.columbia.edu/life/here/clubs/listings",
+        "title": "Student Groups - Columbia Undergraduate Admissions"
+      },
+      {
+        "url": "https://universitylife.columbia.edu/events",
+        "title": "Events - Columbia University Life"
+      },
+      {
+        "url": "https://groups.gsb.columbia.edu/ics_helper?modal=true&embed=1&mode=set&width=850&height=550&TB_iframe=true&TB_context=Subscribe_To_Calendars",
+        "title": "Subscribe to Calendars - CampusGroups - Columbia University"
+      },
+      {
+        "url": "https://engage.tc.columbia.edu/events?tag=past&categories_or_fulltext=101238",
+        "title": "TC Engage Events Portal"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-13T06:14:16.262Z"
+  }
+}

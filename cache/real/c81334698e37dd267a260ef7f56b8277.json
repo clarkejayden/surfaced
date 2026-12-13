@@ -1,0 +1,38 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "app for finding campus events at Columbia this week",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 1,
+    "asOf": "2026-12-13"
+  },
+  "saved_at": "2026-12-13T06:14:54.775Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "app for finding campus events at Columbia this week",
+    "run": 1,
+    "text": "Use CampusGroups (or SPS Engage for the School of Professional Studies) to browse campus events, RSVP, and get tickets on your phone.\n\n- CampusGroups app: Pulls together public student club and university life events, and lets you sync schedules with Google, Apple iCal, or Outlook via the Columbia University Life Calendar of Events.\n- SPS Engage: Tailored to the School of Professional Studies on the CampusGroups platform for discovering and signing up for in-person and virtual events; details and app access are on the Columbia SPS Engage Page.\n- University Life events: General campus-wide programming and event listings are posted on Columbia University Life Events.\n\nIf you share your school or affiliation (undergrad, SPS, grad, or visitor) and the types of events you want, I can point you to the best calendar feed or club listings.\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://sps.columbia.edu/about-sps-engage",
+        "title": "Student Life SPS Engage | Columbia University School of Professional Studies"
+      },
+      {
+        "url": "https://universitylife.columbia.edu/events",
+        "title": "Events - Columbia University Life"
+      },
+      {
+        "url": "https://columbiaigb.campusgroups.com/ics_helper?modal=true&embed=1&mode=set&width=850&height=550&TB_iframe=true",
+        "title": "UL - Student Clubs - Columbia University - CampusGroups"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-13T06:14:50.921Z"
+  }
+}

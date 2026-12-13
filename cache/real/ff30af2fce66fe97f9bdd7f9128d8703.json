@@ -1,0 +1,46 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "things to do on campus at Columbia in consulting or finance",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 0,
+    "asOf": "2026-12-13"
+  },
+  "saved_at": "2026-12-13T06:14:05.886Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "things to do on campus at Columbia in consulting or finance",
+    "run": 0,
+    "text": "At Columbia University in New York City, you can get involved in consulting and finance on campus through student organizations, client project teams, speaker series, and career offices .\n\n#### Undergraduate Consulting & Finance Clubs\n\n- Columbia Undergraduate Consulting Club: Offers case study workshops, info sessions, networking, and hands-on consulting projects for undergraduates.\n- Columbia Global Research and Consulting Group (GRC): Listed under pre-professional undergraduate student groups for the 2026–2027 academic year.\n- Columbia Organization of Rising Entrepreneurs (CORE): An undergraduate pre-professional group focused on entrepreneurship and business building.\n- Columbia Financial Investment Group (CFIG): Described as Columbia's largest undergraduate finance club, focused on financial markets and finance education. You can browse additional active undergraduate student groups on the Columbia ABC Current Groups Directory.\n\n#### Columbia Business School (CBS) Clubs & Programs\n\nNote: CBS student clubs are open to CBS students (MBA, EMBA, MS, PhD, and eligible dual-degree or exchange students).\n\n- Management Consulting Association (MCA): Helps CBS students prepare for consulting careers and navigate internship and full-time recruiting.\n- Small Business Consulting Program (SBCP): Provides hands-on, pro-bono consulting experience working with NYC small businesses and startups.\n- Investment Banking Club: Focuses on helping CBS members land and succeed in investment banking roles.\n- Silfen Leadership Series: A student-run series at CBS that brings business and market leaders to campus to share insights with students. Explore more options on the Columbia Business School Student Clubs Page.\n\nIf you share a bit more about yourself, I can help narrow down the best options:\n\n- Student status (undergraduate, CBS grad student, or visiting/other)\n- Main focus (consulting vs. finance, case prep, live client projects, or speaker events)\n- Timing (upcoming spring semester or future planning)\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://undergrad.admissions.columbia.edu/studentgroup/columbia-undergraduate-consulting-club",
+        "title": "Columbia Undergraduate Consulting Club"
+      },
+      {
+        "url": "https://students.business.columbia.edu/office-of-student-affairs/student-life-and-engagement/student-clubs",
+        "title": "Student Clubs - CBS Students"
+      },
+      {
+        "url": "https://abc.studentgroups.columbia.edu/content/current-groups",
+        "title": "Current Groups | ABC - Columbia University"
+      },
+      {
+        "url": "https://www.columbia.edu/",
+        "title": "Columbia University"
+      },
+      {
+        "url": "https://undergrad.admissions.columbia.edu/studentgroup/columbia-financial-investment-group-cfig",
+        "title": "Columbia University"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-13T06:14:00.918Z"
+  }
+}

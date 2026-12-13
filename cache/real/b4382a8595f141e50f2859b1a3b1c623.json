@@ -1,0 +1,34 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "I'm a student looking for club events to go to at Columbia this week. Where can I find them?",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 2,
+    "asOf": "2026-12-13"
+  },
+  "saved_at": "2026-12-13T06:15:26.507Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "I'm a student looking for club events to go to at Columbia this week. Where can I find them?",
+    "run": 2,
+    "text": "Check out Columbia's official student portals and campus calendars to see what's happening this week:\n\nSince it's mid-December, club schedules can be lighter around finals and winter break, so checking group pages or social feeds directly is also smart if a club's LionHub listing isn't updated.\n\nIf you share your:\n\n- Interests or club types (arts, career, cultural, gaming, etc.)\n- Specific days or times you're free this week\n\nI can help you narrow down what to look for and highlight relevant groups to check.\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://universitylife.columbia.edu/events",
+        "title": "Events - Columbia University Life"
+      },
+      {
+        "url": "https://lionhub.columbia.edu/events",
+        "title": "Events List - LionHub"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-13T06:15:22.416Z"
+  }
+}

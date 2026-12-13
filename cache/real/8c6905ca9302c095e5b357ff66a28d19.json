@@ -1,0 +1,38 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "I'm a student looking for club events to go to at Columbia as a first-year. Where can I find them?",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 0,
+    "asOf": "2026-12-13"
+  },
+  "saved_at": "2026-12-13T06:13:26.831Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "I'm a student looking for club events to go to at Columbia as a first-year. Where can I find them?",
+    "run": 0,
+    "text": "You can find club events through Columbia Student Clubs and Organizations (which connects to LionLink for event listings and group memberships) and browse recognized organizations via the Columbia Undergraduate Admissions Student Groups directory across more than 350 student groups.\n\n### Where to Look\n\n- LionLink & Student Engagement: Check Columbia Student Clubs and Organizations to access LionLink for student group news, event details, and membership sign-ups.\n- Club Directory: Browse the Columbia Undergraduate Admissions Student Groups page to see categories like cultural, identity-based, performing arts, media, service, pre-professional, and athletics.\n- Governing & Programming Boards: Look into organizations like the Activities Board at Columbia (ABC), Columbia College Student Council (CCSC), and Engineering Student Council (ESC) for campus-wide events and student activities.\n\n### Tips for First-Years\n\n- Start with broad categories: Pick two or three areas you're curious about—such as cultural groups, performing arts, or pre-professional clubs—and check their upcoming general meetings or open events.\n- Watch for campus-wide & seasonal events: Big events (like cultural showcases, competitions, or speaker series) are often great low-pressure ways to meet people before committing to weekly meetings.\n- Ask for help if stuck: If you need guidance finding groups or events, you can reach out to student engagement resources listed on Columbia Student Clubs and Organizations.\n\nIf you share a bit more about what you're looking for, I can help narrow down options:\n\n- Interests or vibe (cultural, arts, sports, pre-professional, casual social)\n- Schedule or timing (this month, next semester, evenings/weekends)\n- School/program (Columbia College, SEAS, General Studies)\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://undergrad.admissions.columbia.edu/life/here/clubs/listings",
+        "title": "Student Groups - Columbia Undergraduate Admissions"
+      },
+      {
+        "url": "https://www.cc-seas.columbia.edu/studentlife/resources",
+        "title": "Student Clubs and Organizations"
+      },
+      {
+        "url": "https://www.facebook.com/events/2920-broadway-new-york-ny-united-states-new-york-10027/big-apple-dancesport-challenge/1702838198524493/",
+        "title": "Big Apple Dancesport Challenge"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-13T06:13:20.736Z"
+  }
+}

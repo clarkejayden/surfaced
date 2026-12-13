@@ -1,0 +1,67 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "things to do on campus at Columbia",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 2,
+    "asOf": "2026-12-13"
+  },
+  "saved_at": "2026-12-13T06:16:00.409Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "things to do on campus at Columbia",
+    "run": 2,
+    "text": "On Columbia University’s Morningside Heights and Manhattanville campuses, you can explore historic Beaux-Arts architecture, catch performances and gallery shows, and take in the lively campus squares —just keep in mind that campus access requires a Columbia ID, alumni registration, or approved guest access.\n\n### Landmarks & Outdoors\n\n- Low Memorial Library & South Lawn: Take in the central Beaux-Arts rotunda, the Alma Mater statue, and the expansive lawn at the heart of the main quadrangle.\n- Butler Library: Check out the grand Ionic-columned facade engraved with philosophers' names, the Athena mural in the lobby, and archival exhibitions in the 6th-floor Rare Book & Manuscript Library.\n- College Walk & Public Sculptures: Stroll along the tree-lined walkways and spot outdoor works like Greg Wyatt’s bronze Scholars' Lion sculpture.\n\n### Arts & Culture\n\nBrowse contemporary and historical visual art exhibitions curated by Columbia’s art history and curatorial community.\n\nVisit the Manhattanville campus venue for free-admission art spaces, screenings, and performances.\n\nCatch live new music, early music, or jazz concerts hosted right on campus.\n\n### Campus Essentials & Visitor Info\n\n- Columbia University Bookstore: Pick up apparel, books, and campus gear (open daily, with shorter hours on weekends).\n- Visitors Center & Access: Check the Columbia Visitors Center for campus highlights, and plan ahead for gate entry rules—guests and registered alumni typically enter through designated gates like 116th St. & Broadway or 116th St. & Amsterdam.\n\nTo help tailor this for your visit, let me know:\n\n- Are you a student, alum, or outside visitor? (So I can factor in campus access rules and free/discounted perks)\n- What kind of vibe you want (quiet architecture walk, art and live shows, or nearby food and neighborhood spots)\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://visit.columbia.edu/content/explore-highlights",
+        "title": "Explore the Highlights - Visitors Center - Columbia University"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//615+W+129th+St,+New+York,+NY+10027/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c2f669e5c529db:0x9e1f1165c253bcfa?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://wallach.columbia.edu/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//615+W+129th+St,+New+York,+NY+10027/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c2f669dd67ec51:0xc6556883117b1496?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.lenfest.arts.columbia.edu/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//2960+Broadway,+New+York,+NY+10027/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25a1f0f2bbad1:0xeb921aa9e2017afa?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://www.millertheatre.com/",
+        "title": "Website"
+      }
+    ],
+    "places": [
+      {
+        "name": "Wallach Art Gallery",
+        "address": "615 W 129th St"
+      },
+      {
+        "name": "Lenfest Center for the Arts",
+        "address": "615 W 129th St"
+      },
+      {
+        "name": "Miller Theatre",
+        "address": "2960 Broadway"
+      }
+    ],
+    "fetched_at": "2026-12-13T06:15:55.210Z"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "student club events at Columbia all in one place",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 2,
+    "asOf": "2026-12-13"
+  },
+  "saved_at": "2026-12-13T06:15:23.056Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "student club events at Columbia all in one place",
+    "run": 2,
+    "text": "You can browse and sync public student organization events across Columbia in one spot using the UL - Student Clubs - Columbia University CampusGroups Calendar .\n\n- School-wide feed: Subscribes to public events from across recognized student clubs through Google Calendar, Outlook, or Apple iCal.\n- Personal event feed: Lets you sign in to star specific student clubs and sync public or members-only events into your own calendar.\n- Space & booking requests: Recognized student groups use the Columbia Event Management System (EMS) to check room availability and request event services.\n\nIf you tell me what kinds of clubs you're interested in (cultural, tech, community impact, arts, etc.) or whether you're looking for public events or club-specific feeds, I can help you narrow down where to look.\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://columbiaigb.campusgroups.com/ics_helper?modal=true&embed=1&mode=set&width=850&height=550&TB_iframe=true",
+        "title": "UL - Student Clubs - Columbia University"
+      },
+      {
+        "url": "https://eventmanagement.columbia.edu/content/our-event-management-system-ems",
+        "title": "Our Event Management System (EMS) - Columbia University"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-13T06:15:19.363Z"
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "I want an app or website that shows student club events at Columbia. Is there one you'd recommend?",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 0,
+    "asOf": "2026-12-13"
+  },
+  "saved_at": "2026-12-13T06:13:55.459Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "I want an app or website that shows student club events at Columbia. Is there one you'd recommend?",
+    "run": 0,
+    "text": "At Columbia University in New York City, CampusGroups is the main platform used by individual schools and student organizations to list club activities, workshops, and social gatherings.\n\nBecause different Columbia schools run their own portals rather than one single app for the entire university, the best option depends on your affiliation:\n\nTo point you to the most relevant calendar, let me know:\n\n- Your school or program at Columbia (undergrad, GS, SPS, SIPA, or another graduate school)\n- Whether you prefer a mobile app or web calendar\n- Any types of clubs or events you care about most\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://sipa.campusgroups.com/events",
+        "title": "Events List - Columbia University - CampusGroups"
+      },
+      {
+        "url": "https://universitylife.columbia.edu/events",
+        "title": "Events - Columbia University Life"
+      },
+      {
+        "url": "https://play.google.com/store/apps/details?id=com.novalsys.spscolumbia",
+        "title": "Columbia SPS Engage - Apps on Google Play"
+      },
+      {
+        "url": "https://play.google.com/store/apps/details?id=com.novalsys.spscolumbia&hl=en_US",
+        "title": "Google Play"
+      },
+      {
+        "url": "https://www.campusgroups.com/home_login",
+        "title": "CampusGroups"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-13T06:13:51.518Z"
+  }
+}

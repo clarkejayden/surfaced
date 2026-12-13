@@ -1,0 +1,46 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "student club events at Columbia for first-years",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 0,
+    "asOf": "2026-12-13"
+  },
+  "saved_at": "2026-12-13T06:13:21.199Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "student club events at Columbia for first-years",
+    "run": 0,
+    "text": "First-years at Columbia University in New York City can explore more than 500 student clubs through major campus fairs and ongoing group meetings . Because finals and winter break are underway in mid-December, most active club events pick back up in the spring semester, though you can browse organizations and plan ahead now.\n\n#### Key Ways to Find & Join First-Year Club Events\n\n- Orientation & Welcome Fairs: Incoming students get introduced to campus organizations during the New Student Orientation Program (NSOP) and campus resource fairs like the Columbia University Life Weekly events.\n- Full Club Directory: Browse recognized student groups by category (such as performance, pre-professional, cultural, music, and media) on the Columbia ABC Current Groups Directory or the Columbia Undergraduate Admissions Student Groups List.\n- Campus Life & Service: Look into campus-wide hubs and initiatives highlighted on Columbia Undergraduate Admissions Clubs & Organizations, including intramural sports, cultural councils, and service groups like the Columbia Community Impact food pantry.\n\n#### Popular Club Categories for First-Years\n\n- Performing Arts & Comedy: Groups like CU Players, Chowdah Sketch Comedy Troupe, Fruit Paunch Improv, and Columbia Musical Theater Society (CMTS) host open meetings, auditions, and workshops.\n- Pre-Professional & Career: Clubs such as Columbia Organization of Rising Entrepreneurs (CORE), Society of Women Engineers, Columbia Women's Business Society (CWBS), and pre-health societies run info sessions and panels.\n- Cultural, Identity & Advocacy: Organizations like the African Students Association, Columbia Queer Alliance (CQA), and Native American Council host community socials, speaker events, and cultural celebrations.\n- Music & Media: Ensembles and student publications offer casual jams, open calls, and beginner-friendly entry points across campus.\n\nIf you tell me your:\n\n- Interests or major (arts, pre-med/tech, business, advocacy, sports, etc.)\n- Timing (looking for spring semester kickoffs or planning ahead for fall orientation)\n\nI can narrow down specific clubs and ways to get involved that match what you're looking for.",
+    "citations": [
+      {
+        "url": "https://request.usestring.ai/v1/search/link/v1.eyJwIjoiL2dvdG8_dXJsPUNBRVNkQUhFSWtYWHhrd29UemZyakN5dFh3Wm15THNVc2Z6VXppb3ZYYmNnNDJRZ242V3JTcVlTOUZmTzNMbEdPbWZNQkIwVlVOOEVNYTZ1Nl9yRzdvX3EtMWZ4b1E2dmE4d0JRdHducThnY2Z3WUxHZWNWMG5zUjF4MFJ1dXRyVmlacWdXS3lRb2Q1REVQY212bUFGX1JVWnZWblNZUTMiLCJjIjoidXMiLCJ0IjoxNzk3MTQyMzk2fQ.vcUNHx13qMNmW-hQSCQdkw",
+        "title": "Clubs & Organizations | Columbia Undergraduate Admissions"
+      },
+      {
+        "url": "https://www.cc-seas.columbia.edu/orientation/firstyear",
+        "title": "First-Year Students | Columbia College and Columbia Engineering"
+      },
+      {
+        "url": "https://universitylife.columbia.edu/news/university-life-weekly-get-ready-welcome-week",
+        "title": "University Life Weekly: Get ready for Welcome Week"
+      },
+      {
+        "url": "https://abc.studentgroups.columbia.edu/content/current-groups",
+        "title": "Columbia ABC Current Groups Directory"
+      },
+      {
+        "url": "https://undergrad.admissions.columbia.edu/studentgroupslist",
+        "title": "Columbia Undergraduate Admissions Student Groups List"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-13T06:13:11.700Z"
+  }
+}

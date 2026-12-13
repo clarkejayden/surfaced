@@ -1,0 +1,38 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "I want to find student clubs to join at Columbia, ideally all in one place. What's the best way to find them?",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 0,
+    "asOf": "2026-12-13"
+  },
+  "saved_at": "2026-12-13T06:13:36.574Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "I want to find student clubs to join at Columbia, ideally all in one place. What's the best way to find them?",
+    "run": 0,
+    "text": "The best centralized online places to browse Columbia University student clubs are the Columbia Undergraduate Admissions Student Groups Listings for categorized overviews and the Columbia Student Groups Portal for groups hosting sites on the university domain .\n\nFor an all-in-one look across hundreds of active student organizations in person, Activities Day (Columbia's club fair) brings together 300+ groups across Low Plaza, Butler Plaza, and College Walk, as highlighted on the Columbia School of General Studies Activities Day Page.\n\n#### Ways to Browse and Join\n\n- Categorized listings: Browse clubs grouped by focus—such as Academic, Religious/Spiritual, and Special Interest—on the Columbia Undergraduate Admissions Student Groups Listings.\n- University-hosted club sites: Look up student organizations with sites on the columbia.edu domain via the Columbia Student Groups Portal.\n- In-person club fair: Stop by Activities Day on campus (typically held early in the semester around Low Plaza, Butler Plaza, and College Walk) to talk directly with representatives from over 300 student organizations.\n\nIf you share a bit more about what you're looking for, I can help narrow down specific clubs:\n\n- Academic or career interests (pre-law, engineering, debate, policy, etc.)\n- Hobbies or special interests (gaming, culinary, sustainability, culture, sports)\n- Student status (undergraduate, General Studies, graduate, or incoming student)\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://www.gs.columbia.edu/events/activities-day-columbia-club-fair",
+        "title": "Events - Activities Day - Columbia Club Fair"
+      },
+      {
+        "url": "https://undergrad.admissions.columbia.edu/life/here/clubs/listings",
+        "title": "Student Groups"
+      },
+      {
+        "url": "https://studentgroups.columbia.edu/",
+        "title": "Student Groups"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-13T06:13:31.795Z"
+  }
+}

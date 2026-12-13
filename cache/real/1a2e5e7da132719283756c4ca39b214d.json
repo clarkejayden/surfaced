@@ -1,0 +1,38 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "app for finding campus events at Columbia all in one place",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 0,
+    "asOf": "2026-12-13"
+  },
+  "saved_at": "2026-12-13T06:13:55.038Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "app for finding campus events at Columbia all in one place",
+    "run": 0,
+    "text": "For an official mobile app built for Columbia undergraduates to browse events and student organizations, check out Columbia LionHub on the App Store.\n\nDepending on your affiliation and how you prefer to browse, these options also pull campus events together:\n\n- Columbia LionHub: Official mobile app from Columbia University for undergraduates to discover campus events, explore student groups, and connect with peers.\n- CBS CampusGroups: Dedicated mobile app for Columbia Business School affiliates to browse and register for school and club events using a Columbia UNI.\n- Circles: Student-built web app for Columbia and Barnard students designed to put campus events in one place so you do not have to rely on scattered emails or flyers, as shared in a Columbia Reddit post.\n\nIf you share your student status (undergrad, grad, business school, or Barnard) and device type (iOS, Android, or web), I can point you to the best fit and check for any other relevant portals.\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://apps.apple.com/us/app/cbs-campusgroups/id1547204712",
+        "title": "CBS CampusGroups - App Store - Apple"
+      },
+      {
+        "url": "https://apps.apple.com/us/app/columbia-lionhub/id6789559102?l=zh-Hans-CN",
+        "title": "Columbia LionHub - App Store"
+      },
+      {
+        "url": "https://www.reddit.com/r/columbia/comments/1sszuk5/my_friends_and_i_make_a_web_app_would_love_your/",
+        "title": "My friends and I make a web app. Would love your feedback! - Reddit"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-13T06:13:50.807Z"
+  }
+}
