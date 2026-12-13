@@ -19,6 +19,8 @@ export interface DashboardData {
   /** "sample" = made-up data for building and the fallback; never shown as a real business. */
   source: "live" | "cached" | "sample";
   generated_at: string;
+  simulation_input?: string;
+  simulation_unavailable?: string;
   mode: "fast" | "full";
   area: string;
   /** Which kind of check this was (restaurant, experience, quad); re-checks and weekly checks reuse it. */

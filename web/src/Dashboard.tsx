@@ -26,10 +26,10 @@ function Icon({ name, cls = "ic" }: { name: string; cls?: string }) {
 
 const RAIL: Array<[string, string, string]> = [
   ["top", "pie", "Overview"],
+  ["fixes", "spark", "Simulate changes"],
   ["answers", "chat", "What AI says"],
   ["rank", "rank", "Who gets picked"],
   ["facts", "check", "Your facts"],
-  ["fixes", "spark", "Fixes"],
 ];
 
 export function Dashboard({ d, onHome, onOpen }: { d: DashboardData; onHome: () => void; onOpen: (data: DashboardData) => void }) {
@@ -46,12 +46,8 @@ export function Dashboard({ d, onHome, onOpen }: { d: DashboardData; onHome: () 
   const me = d.business.name;
   const top = d.ladder.find((l) => !l.is_target);
   const myPos = d.ladder.findIndex((l) => l.is_target) + 1;
-  const fixes = d.fixes ?? [];
-  const best = fixes.find((f) => f.id === d.simulation?.fix_id) ?? fixes.find((f) => !f.what_if);
   const wrong = d.accuracy?.items.filter((i) => i.label !== "correct") ?? [];
   const when = d.source === "sample" ? "Sample report" : new Date(d.generated_at).toLocaleDateString(undefined, { weekday: "long", month: "long", day: "numeric" });
-  const sim = best && d.simulation?.fix_id === best.id ? d.simulation : undefined;
-
   useEffect(() => {
     document.body.className = "app";
     window.scrollTo({ top: 0 });
@@ -67,11 +63,6 @@ export function Dashboard({ d, onHome, onOpen }: { d: DashboardData; onHome: () 
     document.addEventListener("keydown", onKey);
     return () => document.removeEventListener("keydown", onKey);
   }, []);
-
-  const goFix = (id: string) => {
-    setFixId(id);
-    document.getElementById("fixes")?.scrollIntoView({ behavior: "smooth", block: "start" });
-  };
 
   return (
     <div ref={root} className="contents">
@@ -113,6 +104,7 @@ export function Dashboard({ d, onHome, onOpen }: { d: DashboardData; onHome: () 
             }
             actions={
               <>
+              <a className="act" href="#fixes"><Icon name="spark" cls="ic xs" /> Simulate changes</a>
               <a className="act" href="#answers">
                 <Icon name="chat" cls="ic xs" /> Read the answers
               </a>
@@ -124,15 +116,11 @@ export function Dashboard({ d, onHome, onOpen }: { d: DashboardData; onHome: () 
                   <Icon name="alert" cls="ic xs" /> Fix {wrong.length} wrong fact{wrong.length > 1 ? "s" : ""}
                 </a>
               )}
-              {best && (
-                <a className="act" href="#fixes">
-                  <Icon name="spark" cls="ic xs" /> Test a change
-                </a>
-              )}
               </>
             }
           />
 
+          <Fixes key={d.simulation_input ?? d.generated_at} d={d} selected={fixId} onSelect={setFixId} />
           <PlanSlot d={d} onPlan={setPlan} />
 
           <Recheck d={d} onOpen={onOpen} onChecked={() => setChecks((n) => n + 1)} />
@@ -185,38 +173,6 @@ export function Dashboard({ d, onHome, onOpen }: { d: DashboardData; onHome: () 
             )}
           </section>
 
-          {best && !plan && (
-            <a
-              className="next"
-              href="#fixes"
-              onClick={(e) => {
-                e.preventDefault();
-                goFix(best.id);
-              }}
-            >
-              <span className="next-k">Next step</span>
-              <span className="next-t">{best.title}</span>
-              <span className="next-s">
-                {sim ? (
-                  <>
-                    Predicted{" "}
-                    <b className="num">
-                      {sim.before.count} → {sim.after.count}
-                    </b>{" "}
-                    of {sim.after.of}
-                  </>
-                ) : best.lift_points !== undefined ? (
-                  <>
-                    Predicted <b className="num">{signed(best.lift_points)} pts</b>
-                  </>
-                ) : (
-                  best.where
-                )}
-              </span>
-              <Icon name="arrow" cls="ic xs" />
-            </a>
-          )}
-
           <Answers d={d} query={query} onOpen={setOpen} />
           <Rank d={d} />
           {d.insights.length > 0 && (
@@ -235,7 +191,7 @@ export function Dashboard({ d, onHome, onOpen }: { d: DashboardData; onHome: () 
             </section>
           )}
           {d.fact_draft && !d.facts ? <ConfirmFacts d={d} onConfirmed={onOpen} /> : (d.facts || d.accuracy) && <Facts d={d} />}
-          {fixes.length > 0 && !plan && <Fixes d={d} selected={fixId} onSelect={setFixId} />}
+
 
           <footer className="foot">
             <span>{d.source === "sample" ? "Sample data: a made-up restaurant, run through the real scoring." : `Checked ${new Date(d.generated_at).toLocaleString()}.`}</span>
@@ -602,7 +558,17 @@ type OwnResult = Extract<Awaited<ReturnType<typeof simulateChange>>, { ok: true 
 
 // Fixes and "test a change": pick a fix on the left, see its predicted effect and the text to paste.
 function Fixes({ d, selected, onSelect }: { d: DashboardData; selected?: string; onSelect: (id: string) => void }) {
-  const list = d.fixes ?? [];
+  const { name, address, category } = d.business;
+  const list: FixView[] = [...(d.fixes ?? [])];
+  if (!list.some(f => !f.what_if) && (address || category)) {
+    const description = category ? `${name} is a ${category.toLowerCase()}` : name;
+    list.push({ id: "introduction", title: "Identify your business on the homepage",
+      why: "Put the business details from your audit in one sentence.", where: "Homepage introduction",
+      text: address ? `${description} at ${address}.` : `${description}.` });
+    if (address) list.push({ id: "location", title: "Answer a location question",
+      why: "Give customers a direct answer using the address from the audit.", where: "Homepage FAQ",
+      text: `Where is ${name}?\n${name} is located at ${address}.` });
+  }
   const base = d.visibility.mention;
   const [own, setOwn] = useState("");
   const [msg, setMsg] = useState("");
@@ -610,46 +576,69 @@ function Fixes({ d, selected, onSelect }: { d: DashboardData; selected?: string;
   const [result, setResult] = useState<{ text: string; r: OwnResult } | null>(null);
   const [copied, setCopied] = useState(false);
   const [applying, setApplying] = useState<FixView | null>(null);
-  const f = result ? undefined : list.find((x) => x.id === selected);
-  const report = new URLSearchParams(location.search).get("report") ?? d.business.id;
-
-  const test = async (text: string) => {
-    if (!text.trim()) {
-      setMsg("Write the change you'd make first.");
-      return;
-    }
+  const f = result ? undefined : list.find(x => x.id === selected) ?? list[0];
+  const report = d.simulation_input ?? d.business.id;
+  const storageKey = `surfaced:change-results:v2:${report}:${d.generated_at}`;
+  type Trial = { title: string; text: string; r: OwnResult };
+  const [trials, setTrials] = useState<Trial[]>(() => {
+    try { return JSON.parse(sessionStorage.getItem(storageKey) ?? "[]"); } catch { return []; }
+  });
+  useEffect(() => {
+    try { sessionStorage.setItem(storageKey, JSON.stringify(trials)); } catch { /* Storage is optional. */ }
+  }, [storageKey, trials]);
+  const unavailable = d.simulation_unavailable ?? (!d.simulation_input && (report !== "pastis" || d.source === "sample")
+    ? "Start a fresh audit with your website to enable simulation for this business." : undefined);
+  const candidates = list.filter(x => !x.what_if && x.text.trim().length <= 2000);
+  const pending = candidates.filter(x => !trials.some(t => t.text === x.text.trim()));
+  const leaders = trials.filter(t => t.r.lift_points !== null && t.r.lift_points > 0 &&
+    t.r.before.of === t.r.questions * t.r.orders);
+  const highest = Math.max(...leaders.map(t => t.r.lift_points!));
+  const recommended = leaders.filter(t => t.r.lift_points === highest);
+  const test = async (items: Array<{title: string; text: string}>) => {
+    if (busy || unavailable || !items.length) return;
+    if (items.some(x => !x.text.trim())) { setMsg("Enter the wording you want to test."); return; }
     setBusy(true);
-    setMsg("Testing in the simulator. A new change takes about a minute…");
-    const r = await simulateChange(report, text.trim());
-    setBusy(false);
-    if (!r.ok) {
-      setMsg(r.message);
-      return;
-    }
-    setMsg("");
-    setResult({ text: text.trim(), r: r.result });
+    try {
+      for (const [index, item] of items.entries()) {
+        const text = item.text.trim();
+        setMsg(`Testing ${index + 1} of ${items.length}: ${item.title}…`);
+        const response = await simulateChange(report, text);
+        if (!response.ok) { setMsg(response.message); return; }
+        const trial = { title: item.title, text, r: response.result };
+        setTrials(previous => [...previous.filter(t => t.text !== text), trial]);
+        setResult(trial);
+      }
+      setMsg("");
+    } finally { setBusy(false); }
   };
 
   return (
     <section id="fixes" className="block">
       <header className="block-h">
         <div>
-          <h2>Fixes</h2>
-          <p>
-            {list.some((x) => x.lift_points !== undefined)
-              ? "Pick one to see what it would change. Each was tested in our simulator on questions it wasn't tuned on, so the numbers are predictions."
-              : "Ready to paste, written only from your confirmed facts. Not tested in the simulator yet, so there are no predictions."}
-          </p>
+          <h2>Simulate homepage changes</h2>
+          <p>Compare your current homepage with each proposed edit using the same audit questions. Both simulations include your homepage.</p>
+          {pending.length > 0 && <button className="sm-btn dark" disabled={busy || !!unavailable} onClick={() => void test(pending)}>
+            Test {pending.length} proposed {pending.length === 1 ? "change" : "changes"}
+          </button>}
         </div>
       </header>
+      {trials.length > 0 && <div className="sim-results">
+        <h3>Simulation results</h3>
+        <table><thead><tr><th>Change</th><th>Original homepage</th><th>Edited homepage</th><th>Difference</th></tr></thead>
+          <tbody>{trials.map(t => <tr key={t.text}><td><button className="link" onClick={() => setResult(t)}>{t.title}</button></td>
+            <td>{t.r.before.count} of {t.r.before.of}</td><td>{t.r.after.count} of {t.r.after.of}</td>
+            <td>{t.r.lift_points === null ? "Insufficient data" : `${signed(t.r.lift_points)} pp`}</td></tr>)}</tbody></table>
+        <p>{recommended.length ? `Recommended from completed tests: ${recommended.map(t => t.title).join(" and ")}. Highest simulated gain across all scheduled comparisons.` :
+          "No tested edit has increased mentions with complete paired results yet."}</p>
+      </div>}
       <div className="fix-wrap">
-        <div className="fix-list" role="radiogroup">
+        <div className="fix-list" aria-label="Proposed homepage edits">
           {list.map((x) => (
             <button
               key={x.id}
-              className={`fix-opt ${!result && x.id === selected ? "on" : ""}`}
-              role="radio"
-              aria-checked={!result && x.id === selected}
+              className={`fix-opt ${!result && x.id === f?.id ? "on" : ""}`}
+              aria-pressed={!result && x.id === f?.id}
               onClick={() => {
                 setResult(null);
                 setCopied(false);
@@ -668,12 +657,12 @@ function Fixes({ d, selected, onSelect }: { d: DashboardData; selected?: string;
           ))}
           <div className="own">
             <label htmlFor="own">Or test your own change</label>
-            <textarea id="own" rows={2} placeholder="e.g. Add to the website: “Kitchen open until midnight on Fridays and Saturdays.”" value={own} onChange={(e) => setOwn(e.target.value)} />
-            <button className="sm-btn dark" id="own-go" disabled={busy} onClick={() => void test(own)}>
+            <textarea id="own" rows={2} maxLength={2000} placeholder="e.g. Add to the website: “Kitchen open until midnight on Fridays and Saturdays.”" value={own} onChange={(e) => setOwn(e.target.value)} />
+            <button className="sm-btn dark" id="own-go" disabled={busy || !!unavailable} onClick={() => void test([{title: own.trim().slice(0, 75), text: own}])}>
               Test with homepage included
             </button>
-            <p className="fine" id="own-msg">
-              {msg}
+            <p className="fine" id="own-msg" role="status">
+              {unavailable ?? msg}
             </p>
           </div>
         </div>
@@ -690,9 +679,9 @@ function Fixes({ d, selected, onSelect }: { d: DashboardData; selected?: string;
                 await navigator.clipboard.writeText(f.text).catch(() => undefined);
                 setCopied(true);
               }}
-              onTest={() => {
+              onTest={unavailable || busy ? undefined : () => {
                 setOwn(f.text);
-                void test(f.text);
+                void test([f]);
               }}
               onApply={() => setApplying(f)}
             />
@@ -718,7 +707,7 @@ function FixDetail({
   base: { count: number; of: number };
   copied: boolean;
   onCopy: () => void;
-  onTest: () => void;
+  onTest?: () => void;
   onApply: () => void;
 }) {
   const s = d.simulation?.fix_id === f.id ? d.simulation : undefined;
@@ -732,7 +721,7 @@ function FixDetail({
         <>
           <div className="fd-ba">
             <div>
-              <span>Today</span>
+              <span>Baseline</span>
               <b className="num">{before.count}</b>
               <small>of {of}</small>
             </div>
@@ -775,7 +764,7 @@ function FixDetail({
             <Icon name="spark" cls="ic xs" /> Apply
           </button>
         )}
-        {after === undefined && !f.what_if && (
+        {after === undefined && !f.what_if && onTest && (
           <button className="sm-btn" onClick={onTest}>
             Test with homepage included
           </button>

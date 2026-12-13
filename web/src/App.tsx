@@ -24,7 +24,16 @@ export function App() {
     const params = new URLSearchParams(location.search);
     const fail = (e: unknown) => setScreen({ kind: "start", error: e instanceof Error ? e.message : String(e) });
     const report = params.get("report");
-    if (report) getReport(report).then((data) => setScreen({ kind: "dashboard", data }), fail);
+    const audit = params.get("audit");
+    if (audit) {
+      try {
+        const raw = sessionStorage.getItem(`surfaced:audit:${audit}`);
+        if (!raw) throw new Error("Open the audit in its original tab or start a new check.");
+        const data: DashboardData = JSON.parse(raw);
+        if (data.simulation_input !== audit) throw new Error("The saved report does not match this audit.");
+        setScreen({ kind: "dashboard", data });
+      } catch (err) { fail(err); }
+    } else if (report) getReport(report).then((data) => setScreen({ kind: "dashboard", data }), fail);
     else if (params.has("sample")) getSample().then((data) => setScreen({ kind: "dashboard", data }), fail);
     else {
       setScreen({ kind: "start" });
@@ -34,7 +43,22 @@ export function App() {
     }
   }, []);
 
+  const openDashboard = (data: DashboardData) => {
+    if (data.simulation_input) {
+      try {
+        sessionStorage.setItem(`surfaced:audit:${data.simulation_input}`, JSON.stringify(data));
+        const url = new URL(location.href);
+        url.search = new URLSearchParams({ audit: data.simulation_input }).toString();
+        history.replaceState(null, "", url);
+      } catch {
+        // Storage may be full or disabled. The current report still works.
+      }
+    }
+    setScreen({ kind: "dashboard", data });
+  };
+
   const home = (error?: string) => {
+    history.replaceState(null, "", location.pathname);
     window.scrollTo(0, 0);
     setScreen({ kind: "start", error });
   };
@@ -50,7 +74,7 @@ export function App() {
     case "start":
       return <Start error={screen.error} onCheck={check} />;
     case "dashboard":
-      return <Dashboard key={screen.data.generated_at} d={screen.data} onHome={() => home()} onOpen={(data) => setScreen({ kind: "dashboard", data })} />;
+      return <Dashboard key={screen.data.generated_at} d={screen.data} onHome={() => home()} onOpen={openDashboard} />;
     case "checking":
       return (
         <>
@@ -60,7 +84,7 @@ export function App() {
             run={screen.run}
             onDone={(data) => {
               window.scrollTo(0, 0);
-              setScreen({ kind: "dashboard", data });
+              openDashboard(data);
             }}
             onFail={(error) => home(error)}
           />
