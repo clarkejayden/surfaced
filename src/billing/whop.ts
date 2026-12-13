@@ -1,0 +1,81 @@
+/**
+ * Whop: how an owner pays for Pro. The rest of the app never imports this file;
+ * it only asks src/billing/plans.ts whether a business is pro.
+ *
+ *   createCheckout  -> a Whop hosted checkout for the monthly Pro plan, tagged with the business
+ *   readWebhook     -> verify a Whop webhook against the raw body and return the paid month, if any
+ *
+ * Env: WHOP_API_KEY, WHOP_WEBHOOK_SECRET (ws_…), WHOP_ENVIRONMENT=sandbox|production,
+ * WHOP_PRO_PRICE (USD/month, default 49). The SDK reads no env vars itself, so the
+ * sandbox has to be chosen here: a sandbox key sent to production gets a 401.
+ */
+import { WhopClient, WhopEnvironment } from "@whop/sdk";
+import { unwrapWebhook } from "@whop/sdk/helpers";
+import { PRO_PERIOD_DAYS, type PaidMonth } from "./plans.js";
+
+export class BillingError extends Error {
+  constructor(message: string, readonly status: number) {
+    super(message);
+  }
+}
+
+/** Billing is on only when a key is set; without one the app works as before (nothing gated). */
+export const billingEnabled = () => !!process.env.WHOP_API_KEY;
+
+const sandbox = () => process.env.WHOP_ENVIRONMENT !== "production";
+
+let client: WhopClient | undefined;
+function whop(): WhopClient {
+  if (!process.env.WHOP_API_KEY) throw new BillingError("Payments aren't set up on this server.", 503);
+  client ??= new WhopClient({
+    token: process.env.WHOP_API_KEY,
+    environment: sandbox() ? WhopEnvironment.Sandbox : WhopEnvironment.Production,
+  });
+  return client;
+}
+
+export const proPrice = () => Number(process.env.WHOP_PRO_PRICE) || 49;
+
+/** A hosted checkout for one business's monthly Pro plan. The owner pays on purchase_url. */
+export async function createCheckout(opts: { business_id: string; business_name: string; return_url: string }): Promise<{ purchase_url: string }> {
+  const price = proPrice();
+  const config = await whop().checkoutConfigurations.create({
+    variant: {
+      title: "Surfaced Pro",
+      description: `AI visibility fixes and weekly checks for ${opts.business_name}`,
+      billing_type: "renewal",
+      billing_period: PRO_PERIOD_DAYS,
+      initial_price: price,
+      renewal_price: price,
+      currency: "usd",
+    },
+    // Whop copies checkout metadata onto the payment, so the webhook knows which business paid.
+    metadata: { business_id: opts.business_id },
+    redirect_url: opts.return_url,
+  });
+  if (!config.purchase_url) throw new BillingError("Whop didn't return a checkout link.", 502);
+  return { purchase_url: config.purchase_url };
+}
+
+interface WhopEvent {
+  type?: string;
+  action?: string;
+  data?: { id?: string; metadata?: Record<string, unknown> | null; paid_at?: string | null; created_at?: string };
+}
+
+/**
+ * Verify a webhook (raw body, before any JSON parsing) and return the paid month it
+ * carries, or null for events we don't act on. Throws BillingError(400) on a bad signature.
+ */
+export function readWebhook(rawBody: string, headers: Headers): PaidMonth | null {
+  let event: WhopEvent;
+  try {
+    event = unwrapWebhook<WhopEvent>(rawBody, { headers: Object.fromEntries(headers), key: process.env.WHOP_WEBHOOK_SECRET });
+  } catch (err) {
+    throw new BillingError(`Webhook not verified: ${err instanceof Error ? err.message : String(err)}`, 400);
+  }
+  if ((event.type ?? event.action) !== "payment.succeeded") return null;
+  const business_id = event.data?.metadata?.business_id;
+  if (!event.data?.id || typeof business_id !== "string") return null;
+  return { payment_id: event.data.id, business_id, paid_at: event.data.paid_at ?? event.data.created_at ?? new Date().toISOString() };
+}

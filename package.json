@@ -27,6 +27,7 @@
     "@floating-ui/dom": "^1.8.0",
     "@netlify/blobs": "^11.1.13",
     "@netlify/server": "^0.2.1",
+    "@whop/sdk": "^2.8.1",
     "clsx": "^2.1.1",
     "lucide-react": "^1.91.0",
     "motion": "^15.0.2",
