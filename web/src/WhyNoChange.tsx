@@ -111,7 +111,7 @@ export function WhyNoChange({ d, recheck, auto = false }: { d: DashboardData; re
           // Every new row finishes the one before it.
           const settled = all.map((it) => (it.type === "step" && it.status === "active" ? { ...it, status: "complete" as const } : it));
           const key = String(all.length);
-          if (a?.kind === "agent" && a.action === "read") return [...settled, { id: key, type: "tool", action: "read", target: host(a.text) }];
+          if (a?.kind === "agent" && a.action === "read") return [...settled, { id: key, type: "tool", action: "read", target: host(a.text), detail: a.looking_for ? `for ${a.looking_for}` : undefined }];
           if (a?.kind === "agent" && a.action === "note" && a.text !== "start") return [...settled, { id: key, type: "trace", kind: "message", label: e.message }];
           return [...settled, { id: key, type: "step", label: e.message, status: "active" }];
         });

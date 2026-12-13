@@ -39,6 +39,8 @@ export interface AgentActivityTool {
   type: "tool";
   action: "read" | "edit" | "run" | (string & {});
   target: ReactNode;
+  /** Plain text after the target, e.g. what the agent is reading it for. */
+  detail?: ReactNode;
   additions?: number;
   deletions?: number;
 }

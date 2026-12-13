@@ -54,7 +54,7 @@ test("the agent reads pages, then its report is folded into the questions", asyn
       messages: {
         create: async () => {
           turn++;
-          if (turn === 1) return { stop_reason: "tool_use", content: [{ type: "text", text: "The Infatuation's brunch guide drives this." }, { type: "tool_use", id: "t1", name: "read_webpage", input: { url: "https://www.theinfatuation.com/new-york/guides/brunch" } }] };
+          if (turn === 1) return { stop_reason: "tool_use", content: [{ type: "text", text: "The Infatuation's brunch guide drives this." }, { type: "tool_use", id: "t1", name: "read_webpage", input: { url: "https://www.theinfatuation.com/new-york/guides/brunch", looking_for: "whether Pastis is on the brunch guide" } }] };
           return {
             stop_reason: "tool_use",
             content: [
@@ -94,6 +94,7 @@ test("the agent reads pages, then its report is folded into the questions", asyn
     assert.equal(brunch.sources.find((s) => s.domain === "pastisnyc.com")!.kind, "yours", "not in the report: plain-code kind kept");
     assert.ok(notes.some((n) => /Infatuation/.test(n)));
     assert.ok(notes.includes("theinfatuation.com doesn't mention Pastis."), "every read ends in a line saying whether the page mentions you");
+    assert.ok(notes.includes("Reading theinfatuation.com: whether Pastis is on the brunch guide"), "what the agent reads a page for goes with the read");
     assert.equal(read.length, 1);
   } finally {
     globalThis.fetch = realFetch;

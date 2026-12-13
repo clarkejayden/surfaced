@@ -209,9 +209,10 @@ function ToolRow({
         <ActionIcon action={item.action} />
       </span>
       <span className="shrink-0 font-medium text-foreground/90">{action}</span>
-      <span className="min-w-0 flex-1 truncate rounded-full bg-muted/80 px-2.5 py-1 font-mono text-xs text-muted-foreground/70">
+      <span className={`min-w-0 truncate rounded-full bg-muted/80 px-2.5 py-1 font-mono text-xs text-muted-foreground/70 ${item.detail ? "shrink-0" : "flex-1"}`}>
         {item.target}
       </span>
+      {item.detail ? <span className="min-w-0 flex-1 text-sm text-muted-foreground">{item.detail}</span> : null}
       {typeof item.additions === "number" || typeof item.deletions === "number" ? (
         <span className="flex shrink-0 items-center gap-2 font-mono tabular-nums">
           {typeof item.additions === "number" ? (
