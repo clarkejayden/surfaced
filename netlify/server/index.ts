@@ -22,9 +22,9 @@
  *   POST /api/monitor/run-due            -> start the weekly checks that are due (hourly scheduled function)
  *   POST /api/facts/:business { draft, facts } -> confirm the owner's facts, save them, check AI against them now
  *   GET  /api/journey/:business          -> the fix journey: { journey, step, recheck_at }
- *   POST /api/journey/:business { business_name, change, url, phrase?, ... } -> "I've made my change": start it and look for it now
- *   POST /api/journey/:business/verify   -> look again for the change on the page and in Google
- *   DELETE /api/journey/:business        -> start over (a new change)
+ *   POST /api/journey/:business/start { business_name, website, ... } -> copy the site now (reports from before journeys)
+ *   POST /api/journey/:business/scan     -> read the site again now and look for the change in Google
+ *   POST /api/journey/:business/ignore   -> "that's not my change": keep watching for the real one
  *   POST /api/runs/:id/answer { question_id, value } -> answer the question a run is waiting on (the agent's, inside the check)
  *   POST /api/simulate { report, text }  -> predicted before/after for an owner's change (2a simulator)
  *
@@ -140,6 +140,18 @@ async function replaySample(runId: string): Promise<DashboardData> {
   return data;
 }
 
+/** After a live check: keep a copy of the business's site, so the fix journey can spot the owner's change. */
+async function copyAfterCheck(d: DashboardData, website?: string) {
+  const site = d.business.website ?? website;
+  if (!site || !/^https?:\/\//.test(site)) return;
+  try {
+    const journey = await import("../../src/pipeline/journey.js");
+    await journey.recopyAfterCheck({ business_id: d.business.id, business_name: d.business.name, website: site, profile: d.profile, grid: d.grid }, await journey.stringCheckers());
+  } catch (err) {
+    console.error("[journey] couldn't copy the site:", err instanceof Error ? err.message : err);
+  }
+}
+
 /** How long a run waits for the owner before taking the first option. */
 const ANSWER_WAIT_MS = 10 * 60_000;
 
@@ -180,6 +192,7 @@ async function startRun(runId: string, body: { business: string; website?: strin
     if (!run.sample && d?.business?.id) {
       const { ensureWatch } = await import("../../src/pipeline/watch.js");
       await ensureWatch(d.business.id, d.business.name, d.business.website ?? body.website, d.profile, d.grid).catch(() => undefined);
+      void copyAfterCheck(d, body.website);
     }
   } catch (err) {
     run.status = "error";
@@ -352,53 +365,44 @@ export default async (req: Request) => {
       return [];
     });
     for (const j of ready) {
-      void runOnboarding({ business: j.business_name, website: j.website, profile: j.profile, grid: j.grid, mode: "fast", fresh: true, onBatch: (b) => store.saveBatch(b) }).catch((err) =>
+      void runOnboarding({ business: j.business_name, website: j.website, profile: j.profile, grid: j.grid, mode: "fast", fresh: true, onBatch: (b) => store.saveBatch(b) })
+        .then((d) => copyAfterCheck(d, j.website))
+        .catch((err) =>
         console.error(`[journey] ${j.business_id} re-check failed:`, err instanceof Error ? err.message : err),
       );
     }
     for (const w of due) {
-      void runOnboarding({ business: w.business_name, website: w.website, profile: w.profile, grid: w.grid, mode: "fast", fresh: true, onBatch: (b) => store.saveBatch(b) }).catch((err) =>
+      void runOnboarding({ business: w.business_name, website: w.website, profile: w.profile, grid: w.grid, mode: "fast", fresh: true, onBatch: (b) => store.saveBatch(b) })
+        .then((d) => copyAfterCheck(d, w.website))
+        .catch((err) =>
         console.error(`[weekly] ${w.business_id} failed:`, err instanceof Error ? err.message : err),
       );
     }
     return json({ started: due.map((w) => w.business_id), rechecked: ready.map((j) => j.business_id) });
   }
 
-  // The fix journey: make the change, it's live, Google has it, then the re-check.
-  const jr = url.pathname.match(/^\/api\/journey\/([a-z0-9_-]+)(\/verify)?$/);
+  // The fix journey: we copy the site, spot the owner's change, see Google pick it up, then re-check.
+  const jr = url.pathname.match(/^\/api\/journey\/([a-z0-9_-]+)(?:\/(start|scan|ignore))?$/);
   if (jr) {
     const id = jr[1]!;
     const journey = await import("../../src/pipeline/journey.js");
-    const view = (j: Awaited<ReturnType<typeof journey.getJourney>>) => json({ journey: j, step: journey.currentStep(j), recheck_at: j ? journey.recheckAt(j) : null });
+    const view = (j: Awaited<ReturnType<typeof journey.getJourney>>) => json({ journey: j && { ...j, pages: j.pages.map((p) => ({ url: p.url })) }, step: journey.currentStep(j), recheck_at: j ? journey.recheckAt(j) : null });
     if (req.method === "GET" && !jr[2]) return view(await journey.getJourney(id));
-    if (req.method === "DELETE" && !jr[2]) {
-      await journey.clearJourney(id);
-      return view(null);
-    }
-    if (req.method === "POST" && jr[2]) {
-      const j = await journey.getJourney(id);
-      if (!j) return json({ error: "Tell us about your change first." }, 400);
-      return view(await journey.putJourney(await journey.verifyJourney(j, await journey.stringCheckers())));
-    }
-    if (req.method === "POST") {
+    if (req.method === "POST" && jr[2] === "start") {
       const body = (await req.json().catch(() => ({}))) as Record<string, unknown>;
-      const page = typeof body.url === "string" ? body.url.trim() : "";
       const name = typeof body.business_name === "string" ? body.business_name.trim().slice(0, 120) : "";
-      const change = typeof body.change === "string" ? body.change.trim().slice(0, 300) : "";
-      if (!name || !change || !/^https?:\/\/\S+$/.test(page)) return json({ error: "Say what you changed and on which page (a full web address)." }, 400);
-      const phrase = typeof body.phrase === "string" ? body.phrase.trim().slice(0, 120) || undefined : undefined;
-      const started = {
-        business_id: id,
-        business_name: name,
-        website: typeof body.website === "string" && /^https?:\/\//.test(body.website) ? body.website : undefined,
-        profile: isProfileId(body.profile) ? body.profile : undefined,
-        grid: parseGrid(body.grid),
-        change,
-        url: page,
-        phrase,
-        changed_at: new Date().toISOString(),
-      };
-      return view(await journey.putJourney(await journey.verifyJourney(started, await journey.stringCheckers())));
+      const website = typeof body.website === "string" && /^https?:\/\/\S+$/.test(body.website) ? body.website : undefined;
+      if (!name || !website) return json({ error: "We need the business's website to watch it." }, 400);
+      const was = await journey.getJourney(id);
+      if (was) return view(was);
+      const j = await journey.recopyAfterCheck({ business_id: id, business_name: name, website, profile: isProfileId(body.profile) ? body.profile : undefined, grid: parseGrid(body.grid) }, await journey.stringCheckers());
+      return j ? view(j) : json({ error: "Your website didn't load for us." }, 502);
+    }
+    if (req.method === "POST" && (jr[2] === "scan" || jr[2] === "ignore")) {
+      const j = await journey.getJourney(id);
+      if (!j) return json({ error: "We haven't copied this site yet." }, 400);
+      if (jr[2] === "ignore") return view(await journey.putJourney(journey.ignoreChange(j)));
+      return view(await journey.putJourney(await journey.scanJourney(j, await journey.stringCheckers())));
     }
   }
 

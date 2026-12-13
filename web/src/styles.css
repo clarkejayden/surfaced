@@ -627,10 +627,9 @@ img { max-width: 100%; }
 .fj-step.later h3 { color: var(--ink-3); }
 .fj-body h3 { margin: 2px 0 4px; font-size: 15px; font-weight: 500; }
 .fj-body .fine { margin: 0 0 8px; }
-.fj-form { display: grid; gap: 10px; max-width: 520px; margin-top: 6px; }
-.fj-form label { display: grid; gap: 4px; font-size: 13px; }
-.fj-form label i { color: var(--ink-3); font-style: normal; }
-.fj-form input { padding: 8px 10px; border: 1px solid var(--line, #ddd); border-radius: 8px; font: inherit; }
-.fj-form small { color: var(--ink-3); }
-.fj-form button { justify-self: start; }
 .fj-act { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; margin-top: 14px; }
+.fj-quote { margin: 4px 0 8px; padding: 10px 14px; border-left: 3px solid var(--you, #6d5cff); background: var(--you-soft, #f3f1ff); border-radius: 0 10px 10px 0; display: grid; gap: 4px; font-size: 14px; }
+.fj-pulse { width: 8px; height: 8px; border-radius: 50%; background: var(--you, #6d5cff); animation: fj-pulse 1.6s ease-in-out infinite; }
+@keyframes fj-pulse { 0%, 100% { opacity: 1; transform: scale(1); } 50% { opacity: 0.35; transform: scale(0.7); } }
+@media (prefers-reduced-motion: reduce) { .fj-pulse { animation: none; } }
+.linklike { background: none; border: 0; padding: 0; color: inherit; text-decoration: underline; cursor: pointer; font: inherit; }
