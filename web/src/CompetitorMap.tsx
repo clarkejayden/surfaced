@@ -70,6 +70,8 @@ export function CompetitorMap({ map, height = 360, labels = 6, highlight }: { ma
       h: 20,
       dot,
       soft: anyAi && p !== you && !p.ai,
+      // The place AI picks most is always named, even if its name has to sit over other pins.
+      must: p !== you && rank(p) === 0,
     })),
     width,
     height,
@@ -86,7 +88,7 @@ export function CompetitorMap({ map, height = 360, labels = 6, highlight }: { ma
         <img key={`${t.x}-${t.y}`} className="cmap-tile" src={TILE_URL(t.x, t.y, zoom)} alt="" style={{ left: t.left, top: t.top }} draggable={false} />
       ))}
       {map.rivals.map((r, i) => (
-        <Pin key={r.name} p={r} pos={at(r)} side={sides.get(r.name)} delay={150 + i * 120} />
+        <Pin key={r.name} p={r} pos={at(r)} side={sides.get(r.name)} top={rank(r) === 0} delay={150 + i * 120} />
       ))}
       {/* Your name only where it fits: forcing it on would cover a rival's pin. The key says which pin is you. */}
       {map.you && <Pin p={map.you} pos={at(map.you)} you side={sides.get(map.you.name)} delay={0} />}
@@ -106,9 +108,9 @@ export function CompetitorMap({ map, height = 360, labels = 6, highlight }: { ma
 
 const xy = (q: { left: number; top: number }) => ({ x: q.left, y: q.top });
 
-function Pin({ p, pos, you, side, delay }: { p: MapPlace; pos: { left: number; top: number }; you?: boolean; side?: Side; delay: number }) {
+function Pin({ p, pos, you, side, top, delay }: { p: MapPlace; pos: { left: number; top: number }; you?: boolean; side?: Side; top?: boolean; delay: number }) {
   return (
-    <div className={`cmap-pin ${you ? "you" : p.ai ? "ai" : ""}`} style={{ left: pos.left, top: pos.top, animationDelay: `${delay}ms` }} title={`${p.name}${p.rating ? ` · ${p.rating}★` : ""}${p.category ? ` · ${p.category}` : ""}`}>
+    <div className={`cmap-pin ${you ? "you" : p.ai ? "ai" : ""} ${top ? "top" : ""}`} style={{ left: pos.left, top: pos.top, animationDelay: `${delay}ms` }} title={`${p.name}${p.rating ? ` · ${p.rating}★` : ""}${p.category ? ` · ${p.category}` : ""}`}>
       <i />
       {side && (
         <span className={`l-${side}`}>
