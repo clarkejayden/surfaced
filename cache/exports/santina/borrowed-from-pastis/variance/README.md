@@ -1,6 +1,6 @@
 # How much real AI changes on its own (Santina, Meatpacking District)
 
-Santina has no full audit yet, only one live check: its 10 questions, asked once, on Dec 13 ([../../2026-12-13T00-22-15-616Z](../../2026-12-13T00-22-15-616Z/)). One run is too little to measure change. But those 10 questions are 10 of Pastis's 50, with the same ids and asked from the same spot (Meatpacking District, 1 km radius), and Pastis's audit asked them three times on each of two days. Google AI Mode answers the question and the place, not the business asking, so those are Santina's answers too.
+Santina has no full audit yet, only one live check on Dec 13 ([../../2026-12-13T00-22-15-616Z](../../2026-12-13T00-22-15-616Z/)). That check wasn't a new answer: it replayed the answers fetched on Dec 12 at 05:38 UTC for Pastis's audit (its run 0), because the site only asks AI again when a check is marked fresh. One run is too little to measure change anyway. But those 10 questions are 10 of Pastis's 50, with the same ids and asked from the same spot (Meatpacking District, 1 km radius), and Pastis's audit asked them three times on each of two days. Google AI Mode answers the question and the place, not the business asking, so those are Santina's answers too.
 
 The answers are **borrowed from Pastis's export**, with no new calls:
 
@@ -20,7 +20,7 @@ All answers are scored with Santina's own roster ([../businesses.json](../busine
 \* Names both answers give, out of the names either gives.
 \** Of the businesses one answer names, how many the other answer also names.
 
-- **Santina is named in none of the 60 answers**, nor in the 10 of its own live check. As for Quad, any real mention after a fix would be a signal.
+- **Santina is named in none of the 60 answers.** Its live check is one of them (Pastis's Dec 12 run 0), not extra evidence. As for Quad, any real mention after a fix would be a signal.
 - **A day apart is less alike than the same day**, as for Pastis: 27% of names shared against 36–39%, and cited sites repeat 26% of the time against 36–39%.
 - **The 10-question check has the same noise floor as Pastis's and Quad's.** This is the live check's own 10 questions, so there's no sampling: for each business named for at least 1 of the 10 in an average run (12 on each day, 16 across the two days), compare its "named in k of 10" between two runs with nothing changed. It moves:
 
