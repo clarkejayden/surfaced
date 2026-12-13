@@ -15,6 +15,8 @@ export interface LabelPin {
   w: number;
   h: number;
   dot: number;
+  /** A pin that matters less (nearby only): its dot doesn't stop other pins' labels, which may cover it. */
+  soft?: boolean;
 }
 
 interface Box {
@@ -22,6 +24,8 @@ interface Box {
   y: number;
   w: number;
   h: number;
+  /** A soft pin's dot: only soft pins' labels have to keep off it. */
+  soft?: boolean;
 }
 
 const GAP = 4;
@@ -44,7 +48,7 @@ export const labelWidth = (text: string, bold = false) => Math.ceil(text.length 
  * is space already taken (the map's key, its credit line).
  */
 export function placeLabels(pins: LabelPin[], width: number, height: number, max = Infinity, avoid: Box[] = []): Map<string, Side> {
-  const taken: Box[] = [...avoid, ...pins.map((p) => ({ x: p.x - p.dot / 2, y: p.y - p.dot / 2, w: p.dot, h: p.dot }))];
+  const taken: Box[] = [...avoid, ...pins.map((p) => ({ x: p.x - p.dot / 2, y: p.y - p.dot / 2, w: p.dot, h: p.dot, soft: p.soft }))];
   const out = new Map<string, Side>();
   for (const p of pins) {
     if (out.size >= max) break;
@@ -53,7 +57,7 @@ export function placeLabels(pins: LabelPin[], width: number, height: number, max
       const inside = b.x >= GAP && b.y >= GAP && b.x + b.w <= width - GAP && b.y + b.h <= height - GAP;
       // A pin's own dot doesn't block its label.
       const mine = (t: Box) => t.x === p.x - p.dot / 2 && t.y === p.y - p.dot / 2;
-      if (inside && taken.every((t) => mine(t) || !overlaps(b, t))) {
+      if (inside && taken.every((t) => mine(t) || (t.soft && !p.soft) || !overlaps(b, t))) {
         out.set(p.id, side);
         taken.push(b);
         break;
