@@ -54,16 +54,17 @@ export function SiteBar({ links, onCta }: { links?: boolean; onCta?: () => void 
   );
 }
 
-// Questions guests really ask (from the Pastis prompt set).
+// Questions our agent wrote for real checks (Pastis, Joe's Pizza, Beat The Bomb): each business gets its own.
 const ASKS = [
-  "date night restaurants in the Meatpacking District",
-  "cheap eats in the Meatpacking District open late",
-  "restaurants for a group of 8 in the Meatpacking District",
-  "quick lunch spots in the Meatpacking District",
-  "bars in the Meatpacking District open late",
-  "date night restaurants in the Meatpacking District quiet enough to talk",
-  "restaurants for a group of 8 in the Meatpacking District that take reservations",
-  "cheap eats in the Meatpacking District with vegetarian options",
+  "best steak frites nyc west village",
+  "best pizza slice in Greenwich Village",
+  "team building activities in Brooklyn, something interactive",
+  "french onion soup manhattan",
+  "late night pizza West Village",
+  "Where can I get a Parisian-style breakfast with croissants near the Whitney Museum?",
+  "unique date ideas in Brooklyn that are interactive",
+  "oysters and wine meatpacking",
+  "I'm hosting a birthday dinner for 8 in the Meatpacking District, lively but not a club. Ideas?",
 ];
 
 const STEPS: Array<[string, string, string, string]> = [
@@ -138,7 +139,7 @@ export function Start({ error, onCheck }: { error?: string; onCheck: (run: Check
                   ref={biz}
                   id="biz"
                   name="business"
-                  placeholder="e.g. Pastis or Beat The Bomb"
+                  placeholder="e.g. Pastis"
                   required
                   value={business}
                   onChange={(e) => setBusiness(e.target.value)}
@@ -161,7 +162,7 @@ export function Start({ error, onCheck }: { error?: string; onCheck: (run: Check
             <label className="s-full">
               <input type="checkbox" id="full" checked={full} onChange={(e) => setFull(e.target.checked)} />
               <span>
-                <b>Full audit</b> · all 50 questions on Google AI Mode and ChatGPT, 3 runs each · about 8 minutes
+                <b>Full audit</b> · every question on Google AI Mode and ChatGPT, 3 runs each · a few minutes
               </span>
             </label>
           </div>
