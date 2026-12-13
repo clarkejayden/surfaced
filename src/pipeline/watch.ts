@@ -13,7 +13,7 @@
  * Netlify Blobs ("watch") on Netlify, memory locally.
  */
 
-import type { ProfileId } from "./profiles.js";
+import type { CustomGrid, ProfileId } from "./profiles.js";
 
 export const MAX_WATCHES = 50;
 export const RUN_PER_HOUR = 5;
@@ -26,6 +26,8 @@ export interface Watch {
   website?: string;
   /** Which kind of check to run (restaurant, experience, quad). Older watches have none: chosen by name. */
   profile?: ProfileId;
+  /** The business's own questions and area, when the agent wrote them. */
+  grid?: CustomGrid;
   weekly: boolean;
   /** 0 = Sunday … 6 = Saturday, New York time. */
   day: number;
@@ -87,7 +89,7 @@ export async function listWatches(): Promise<Watch[]> {
  */
 export async function setWatch(
   businessId: string,
-  change: { weekly?: boolean; day?: number; hour?: number; business_name?: string; website?: string; profile?: ProfileId },
+  change: { weekly?: boolean; day?: number; hour?: number; business_name?: string; website?: string; profile?: ProfileId; grid?: CustomGrid },
 ): Promise<Watch | null> {
   const was = await getWatch(businessId);
   const name = change.business_name ?? was?.business_name;
@@ -99,6 +101,7 @@ export async function setWatch(
     business_name: name,
     website: change.website ?? was?.website,
     profile: change.profile ?? was?.profile,
+    grid: change.grid ?? was?.grid,
     weekly: change.weekly ?? was?.weekly ?? true,
     day,
     hour,
@@ -111,10 +114,12 @@ export async function setWatch(
 }
 
 /** After a business's first live check: watch it weekly by default (within the cap). */
-export async function ensureWatch(businessId: string, businessName: string, website?: string, profile?: ProfileId): Promise<Watch | null> {
-  if (await getWatch(businessId)) return null;
+export async function ensureWatch(businessId: string, businessName: string, website?: string, profile?: ProfileId, grid?: CustomGrid): Promise<Watch | null> {
+  const was = await getWatch(businessId);
+  // A business watched before the agent wrote its questions picks them up now.
+  if (was) return grid && !was.grid ? setWatch(businessId, { grid }) : null;
   if ((await listWatches()).filter((w) => w.weekly).length >= MAX_WATCHES) return null;
-  return setWatch(businessId, { weekly: true, business_name: businessName, website, profile });
+  return setWatch(businessId, { weekly: true, business_name: businessName, website, profile, grid });
 }
 
 /** Watches due now, oldest first, up to RUN_PER_HOUR; each is moved to its next week before it runs. */

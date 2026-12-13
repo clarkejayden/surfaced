@@ -15,7 +15,7 @@ import type Anthropic from "@anthropic-ai/sdk";
 import { fetchMarkdown, searchPlaces, type SearchPlace } from "../engines/string.js";
 import type { Activity, QuestionOption } from "./activity.js";
 import { kindFromCategory, lookupBusiness } from "./lookup.js";
-import { PROFILES, type ProfileId } from "./profiles.js";
+import { parseGrid, PROFILES, type CustomGrid, type ProfileId } from "./profiles.js";
 
 export interface Identity {
   /** The business's name as it appears on Google Maps (with the location, when that's part of it). */
@@ -23,6 +23,8 @@ export interface Identity {
   /** The page for this business: its location page when it has several. */
   website?: string;
   profile: ProfileId;
+  /** The area and the customer questions the agent wrote for this business; unset: the profile's own. */
+  grid?: CustomGrid;
 }
 
 export interface Question {
@@ -52,9 +54,8 @@ const KINDS: Record<Exclude<ProfileId, "quad">, string> = {
   experience: "Experience or attraction",
 };
 
-const coverage = (["restaurant", "experience"] as const)
-  .map((id) => `- ${id}: ${KINDS[id]}. We ask what guests ask ${PROFILES[id].area.short} (${PROFILES[id].area.api_location}).`)
-  .join("\n");
+const coverage = (["restaurant", "experience"] as const).map((id) => `- ${id}: ${KINDS[id]}`).join("\n");
+const example = PROFILES.restaurant.prompts.filter((p) => p.fast_mode).slice(0, 4).map((p) => `“${p.text}”`).join(", ");
 
 // TODO(human): tune when the agent should ask the owner rather than decide.
 const WHEN_TO_ASK = `Ask the owner only when you can't tell from what you know and what you find:
@@ -77,7 +78,10 @@ ${WHEN_TO_ASK}
 
 Questions are shown inside the live check as a short card with one-tap options: give each option a short label (a location's name, a kind of place) and a one-line description (an address, a category, a rating). The owner can always pick "None of these".
 
-When you're sure, call start_check. Keep any text you write between tool calls to one short sentence: the owner sees it as a step in the check.`;
+When you're sure, call start_check. With it, set up what we ask AI for this business:
+- The area: the neighbourhood the business is in, as customers would name it (e.g. "Greenwich Village"), and its centre's latitude and longitude. We ask AI from there.
+- 10 questions real customers would put to Google or ChatGPT when looking for a place like this one in that area, without naming the business. Five short searches and five longer, conversational ones. Cover the main reasons people pick a place like this. For a restaurant, our generic ones look like ${example}; yours should fit this business (a slice shop gets asked about slices, not date night). Give each a short "intent" that finishes the sentence "AI never suggests you for…", e.g. "a quick slice".
+- 2 or 3 Google Maps searches that find the places competing for the same customers nearby (e.g. "pizza"). Keep any text you write between tool calls to one short sentence: the owner sees it as a step in the check.`;
 
 const tools: Anthropic.Beta.BetaTool[] = [
   {
@@ -141,8 +145,22 @@ const tools: Anthropic.Beta.BetaTool[] = [
         website: { type: "string", description: "Its web page (the location's page when it has several), or empty if it has none." },
         kind: { type: "string", enum: ["restaurant", "experience"] },
         summary: { type: "string", description: 'One short sentence for the owner, e.g. "Beat The Bomb Brooklyn, the escape game at 255 Water St."' },
+        area_name: { type: "string", description: 'The neighbourhood, as customers name it, e.g. "Greenwich Village".' },
+        area_latitude: { type: "number" },
+        area_longitude: { type: "number" },
+        questions: {
+          type: "array",
+          description: "10 customer questions for this business's area, five short and five conversational.",
+          items: {
+            type: "object",
+            properties: { text: { type: "string" }, intent: { type: "string" } },
+            required: ["text", "intent"],
+            additionalProperties: false,
+          },
+        },
+        rival_searches: { type: "array", items: { type: "string" }, description: 'Google Maps searches for nearby rivals, e.g. "pizza".' },
       },
-      required: ["name", "website", "kind", "summary"],
+      required: ["name", "website", "kind", "summary", "area_name", "area_latitude", "area_longitude", "questions", "rival_searches"],
       additionalProperties: false,
     },
   },
@@ -182,10 +200,37 @@ async function runTool(name: string, input: Record<string, unknown>, io: Identif
       const kind = input.kind === "experience" ? "experience" : "restaurant";
       const website = String(input.website ?? "").trim() || undefined;
       io.note(String(input.summary ?? input.name), { kind: "agent", action: "note", text: String(input.summary ?? "") });
-      return { text: "Started.", done: { business: String(input.name), website, profile: kind } };
+      return { text: "Started.", done: { business: String(input.name), website, profile: kind, grid: gridFrom(input) } };
     }
   }
   return { text: `Unknown tool ${name}` };
+}
+
+/** The agent's area and questions as a grid, or undefined when they don't hold up (the profile's own are used). */
+export function gridFrom(input: Record<string, unknown>): CustomGrid | undefined {
+  const name = String(input.area_name ?? "").trim();
+  if (!name) return undefined;
+  const questions = (input.questions as Array<{ text?: unknown; intent?: unknown }> | undefined) ?? [];
+  return parseGrid({
+    area: {
+      short: `in ${name}`,
+      api_location: `${name}, New York, NY`,
+      api_coordinates: { latitude: Number(input.area_latitude), longitude: Number(input.area_longitude), radius_m: 1500 },
+    },
+    prompts: questions.map((q, i) => {
+      const text = String(q.text ?? "").trim();
+      return {
+        id: `q${String(i + 1).padStart(2, "0")}`,
+        text,
+        intent: String(q.intent ?? "").trim().toLowerCase() || "other",
+        qualifier: "none",
+        phrasing: text.split(/\s+/).length > 9 ? "conversational" : "short",
+        split: "holdout",
+        fast_mode: true,
+      };
+    }),
+    competitorQueries: ((input.rival_searches as unknown[] | undefined) ?? []).map(String).filter(Boolean),
+  });
 }
 
 /** Identify the business with the agent. Throws when Claude can't be reached, so the caller can fall back. */

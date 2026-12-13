@@ -36,7 +36,7 @@ import type { FactSheetDraft } from "../../src/accuracy/factsheet.js";
 import type { DashboardData } from "../../src/pipeline/dashboard.js";
 import { pickEngines, runOnboarding } from "../../src/pipeline/run.js";
 import type { Question } from "../../src/pipeline/identify.js";
-import { isProfileId, type ProfileId } from "../../src/pipeline/profiles.js";
+import { isProfileId, parseGrid, type CustomGrid, type ProfileId } from "../../src/pipeline/profiles.js";
 import { loadPrompts } from "../../src/shared/prompts.js";
 import { testChange, TestChangeError } from "../../src/pipeline/test-change.js";
 import type { ProgressEvent } from "../../src/shared/types.js";
@@ -159,7 +159,7 @@ function asker(runId: string) {
     });
 }
 
-async function startRun(runId: string, body: { business: string; website?: string; mode?: "fast" | "full"; fresh?: boolean; profile?: ProfileId }) {
+async function startRun(runId: string, body: { business: string; website?: string; mode?: "fast" | "full"; fresh?: boolean; profile?: ProfileId; grid?: CustomGrid }) {
   const run = runs.get(runId)!;
   try {
     run.result = run.sample
@@ -175,7 +175,7 @@ async function startRun(runId: string, body: { business: string; website?: strin
     const d = run.result as DashboardData;
     if (!run.sample && d?.business?.id) {
       const { ensureWatch } = await import("../../src/pipeline/watch.js");
-      await ensureWatch(d.business.id, d.business.name, d.business.website ?? body.website, d.profile).catch(() => undefined);
+      await ensureWatch(d.business.id, d.business.name, d.business.website ?? body.website, d.profile, d.grid).catch(() => undefined);
     }
   } catch (err) {
     run.status = "error";
@@ -194,14 +194,14 @@ export default async (req: Request) => {
   if (url.pathname === "/api/sample") return json(sampleDashboard(await loadPrompts()));
 
   if (url.pathname === "/api/runs" && req.method === "POST") {
-    const body = (await req.json().catch(() => ({}))) as { business?: string; website?: string; mode?: "fast" | "full"; sample?: boolean; fresh?: boolean; profile?: unknown };
+    const body = (await req.json().catch(() => ({}))) as { business?: string; website?: string; mode?: "fast" | "full"; sample?: boolean; fresh?: boolean; profile?: unknown; grid?: unknown };
     if (body.profile !== undefined && !isProfileId(body.profile)) return json({ error: "profile must be restaurant, quad or experience" }, 400);
     const business = body.business?.trim();
     if (!business) return json({ error: "business is required" }, 400);
     const runId = crypto.randomUUID();
     const sample = body.sample === true || pickEngines("fast").length === 0;
     runs.set(runId, { status: "running", sample, events: [], sockets: new Set() });
-    void startRun(runId, { business, website: body.website, mode: body.mode === "full" ? "full" : "fast", fresh: body.fresh === true, profile: isProfileId(body.profile) ? body.profile : undefined });
+    void startRun(runId, { business, website: body.website, mode: body.mode === "full" ? "full" : "fast", fresh: body.fresh === true, profile: isProfileId(body.profile) ? body.profile : undefined, grid: parseGrid(body.grid) });
     return json({ run_id: runId, sample }, 202);
   }
 
@@ -342,7 +342,7 @@ export default async (req: Request) => {
     const [{ claimDue }, store] = await Promise.all([import("../../src/pipeline/watch.js"), import("../../src/pipeline/audit-store.js")]);
     const due = await claimDue();
     for (const w of due) {
-      void runOnboarding({ business: w.business_name, website: w.website, profile: w.profile, mode: "fast", fresh: true, onBatch: (b) => store.saveBatch(b) }).catch((err) =>
+      void runOnboarding({ business: w.business_name, website: w.website, profile: w.profile, grid: w.grid, mode: "fast", fresh: true, onBatch: (b) => store.saveBatch(b) }).catch((err) =>
         console.error(`[weekly] ${w.business_id} failed:`, err instanceof Error ? err.message : err),
       );
     }
