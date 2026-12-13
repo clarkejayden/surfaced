@@ -18,6 +18,7 @@ import type { ProfileId } from "../../src/pipeline/profiles.js";
 import { AgentActivity, type AgentActivityItem } from "@/components/agents/agent-activity";
 import { ApprovalCard, type ApprovalCardStatus } from "@/components/agents/approval-card";
 import { cn } from "@/lib/utils";
+import { CompetitorMap } from "./CompetitorMap";
 
 export interface CheckRun {
   business: string;
@@ -50,6 +51,8 @@ interface Findings {
   rivals: Map<string, number>;
   sites: Map<string, number>;
   latest?: Answer;
+  /** The most recent answer, for the big answer card. */
+  latestAny?: Answer;
   screenshot?: { url: string; image: string };
   /** Facts checked so far, in the order they came back. */
   facts: Fact[];
@@ -57,9 +60,21 @@ interface Findings {
   me: string;
   /** The question the check is waiting on, asked by the agent that identifies the business. */
   question?: Question;
+  /** How far the check has got (never goes back): finding you, rivals, your site, asking AI. */
+  stage: number;
+  /** The business as Google Maps lists it. */
+  found?: Extract<Activity, { kind: "found" }>;
+  map?: Extract<Activity, { kind: "map" }>;
+  /** The latest thing the agent said while finding the business. */
+  note?: string;
+  /** When AI started being asked (ms since the check began), for the time left. */
+  askedFrom?: number;
 }
 
-const emptyFindings = (me: string): Findings => ({ answers: 0, expected: 0, namedYou: 0, rivals: new Map(), sites: new Map(), facts: [], me });
+const emptyFindings = (me: string): Findings => ({ answers: 0, expected: 0, namedYou: 0, rivals: new Map(), sites: new Map(), facts: [], me, stage: 0 });
+
+export const STAGES = ["Finding you", "Scanning nearby competitors", "Reading your website", "Asking AI what guests ask"];
+const at = (f: Findings, stage: number): Findings => (f.stage >= stage ? f : { ...f, stage });
 
 /** A wrong fact as one sentence an owner reads at a glance. */
 export function factSentence(f: Fact): string {
@@ -72,8 +87,17 @@ export function factSentence(f: Fact): string {
 }
 
 /** One event in, the feed rows and the findings out. Pure, so it's easy to follow. */
-function apply(items: AgentActivityItem[], f: Findings, e: ProgressEvent): [AgentActivityItem[], Findings] {
-  const me = f.me;
+function apply(items: AgentActivityItem[], f0: Findings, e: ProgressEvent, now = 0): [AgentActivityItem[], Findings] {
+  const me = f0.me;
+  const a0 = e.data as Activity | undefined;
+  // Which stage this event belongs to (the screen's big picture moves forward only).
+  let f = f0;
+  if (a0?.kind === "found" || a0?.kind === "rivals" || a0?.kind === "map") f = at(f, 1);
+  if (a0?.kind === "page" || a0?.kind === "screenshot") f = at(f, 2);
+  if (a0?.kind === "plan" || a0?.kind === "answer" || a0?.kind === "missed") f = at(f, 3);
+  if (a0?.kind === "plan") f = { ...f, askedFrom: now };
+  if (a0?.kind === "map") f = { ...f, map: a0 };
+  if (a0?.kind === "agent" && a0.action !== "read") f = { ...f, note: a0.text };
   const a = e.data as Activity | undefined;
   const id = `${items.length}`;
   // Every new row finishes the step before it.
@@ -96,8 +120,10 @@ function apply(items: AgentActivityItem[], f: Findings, e: ProgressEvent): [Agen
     case "found":
       return [
         [...settled, step(<>Found <b className="font-medium text-foreground">{a.name}</b>{a.address ? ` · ${a.address}` : ""}</>, a.rating ? `${a.rating}★` : undefined)],
-        { ...f, me: a.name },
+        { ...f, me: a.name, found: a },
       ];
+    case "map":
+      return [[...settled, step(`${a.rivals.length} rivals on the map around you`)], f];
     case "rivals":
       return [
         [
@@ -173,7 +199,7 @@ function apply(items: AgentActivityItem[], f: Findings, e: ProgressEvent): [Agen
       };
       return [
         [...settled, row],
-        { ...f, answers: f.answers + 1, expected: a.of, namedYou: f.namedYou + (a.named_target ? 1 : 0), rivals, sites, latest: a.quote ? a : f.latest },
+        { ...f, answers: f.answers + 1, expected: a.of, namedYou: f.namedYou + (a.named_target ? 1 : 0), rivals, sites, latest: a.quote ? a : f.latest, latestAny: a },
       ];
     }
   }
@@ -197,7 +223,7 @@ export function Checking({ run, onDone, onFail }: { run: CheckRun; onDone: (d: D
     let cancelled = false;
     const onEvent = (e: ProgressEvent) => {
       if (cancelled) return;
-      const [nextItems, nextFindings] = apply(state.current.items, state.current.findings, e);
+      const [nextItems, nextFindings] = apply(state.current.items, state.current.findings, e, performance.now() - started);
       if (nextFindings.question !== state.current.findings.question) setAsking("pending");
       state.current = { items: nextItems, findings: nextFindings };
       setItems(nextItems);
@@ -240,32 +266,66 @@ export function Checking({ run, onDone, onFail }: { run: CheckRun; onDone: (d: D
     }
   };
 
+  // The big picture moves on at most one step every few seconds, so each one can be seen:
+  // the map step waits longer, since the map arrives a few seconds after the rivals.
+  const [shown, setShown] = useState(0);
+  const shownSince = useRef(performance.now());
+  const mapSeen = useRef<number | null>(null);
+  if (findings.map && mapSeen.current === null) mapSeen.current = performance.now();
+  useEffect(() => {
+    if (findings.stage <= shown) return;
+    const now = performance.now();
+    let until = shownSince.current + 3500;
+    // The map step: wait up to 7s for the map, and once it's there, leave it up for 4.5s.
+    if (shown === 1) until = mapSeen.current === null ? shownSince.current + 7000 : Math.max(until, mapSeen.current + 4500);
+    const t = window.setTimeout(() => {
+      shownSince.current = performance.now();
+      setShown((n) => n + 1);
+    }, Math.max(0, until - now));
+    return () => window.clearTimeout(t);
+  }, [findings.stage, findings.map, shown]);
+  const view = { ...findings, stage: Math.min(shown, findings.stage) };
+
   const q = findings.question;
   const full = run.mode === "full";
+  const left = timeLeft(findings, elapsed, full, status === "complete");
   return (
     <main className="checking live">
-      <header className="ck-h">
-        <h1>Checking {findings.me}</h1>
-        <p className="hero-sub">
-          {full
-            ? "Full audit: all 50 guest questions on Google AI Mode and ChatGPT, three times each. About 8 minutes; findings show up as they come in."
-            : "We're asking Google AI Mode what guests near you ask. Findings show up as they come in."}
+      <header className="scan-h">
+        <ol className="scan-dots" aria-label="Steps">
+          {STAGES.map((name, i) => (
+            <li key={name} className={i < view.stage || status === "complete" ? "done" : i === view.stage ? "now" : ""} title={name} />
+          ))}
+        </ol>
+        <h1 className="scan-title">
+          {status === "complete" ? "Your results are ready" : q ? "One question before we start" : <Shimmer text={STAGES[view.stage]!} />}
+        </h1>
+        <p className="scan-sub">
+          Checking <b>{findings.me}</b>
+          {left ? <span> · {left}</span> : null}
         </p>
       </header>
+
+      <section className="scan-stage" aria-live="polite">
+        {q ? (
+          <div className="ck-ask">
+            <ApprovalCard
+              key={q.id}
+              status={asking}
+              questions={[{ id: q.id, title: q.title, description: q.description, options: q.options, autoAdvance: false }]}
+              submitLabel="Continue"
+              onSubmit={(a) => void answer(q.id, a[q.id]?.selected[0])}
+            />
+            {askError && <p className="plan-warn">{askError}</p>}
+          </div>
+        ) : (
+          <Stage f={view} />
+        )}
+      </section>
+
       <div className="ck-grid">
-        <section className="rounded-[14px] border border-border bg-white px-4 py-3 text-sm" aria-label="What we're doing">
-          {q && (
-            <div className="ck-ask">
-              <ApprovalCard
-                key={q.id}
-                status={asking}
-                questions={[{ id: q.id, title: q.title, description: q.description, options: q.options, autoAdvance: false }]}
-                submitLabel="Continue"
-                onSubmit={(a) => void answer(q.id, a[q.id]?.selected[0])}
-              />
-              {askError && <p className="plan-warn">{askError}</p>}
-            </div>
-          )}
+        <details className="ck-steps rounded-[14px] border border-border bg-white px-4 py-3 text-sm">
+          <summary>See every step</summary>
           <AgentActivity
             items={items}
             contentType="mixed"
@@ -282,10 +342,127 @@ export function Checking({ run, onDone, onFail }: { run: CheckRun; onDone: (d: D
             summary={`Checked ${findings.answers} answer${findings.answers === 1 ? "" : "s"} in ${clock(elapsed)}`}
             labels={{ searching: "Asking AI…", searched: "Asked AI", workingMixed: "Checking…" }}
           />
-        </section>
+        </details>
         <FindingsPanel f={findings} me={findings.me} />
       </div>
+      {full ? <p className="fine scan-foot">Full audit: all 50 guest questions on Google AI Mode and ChatGPT, three times each.</p> : null}
     </main>
+  );
+}
+
+/** "About 40 seconds left": from how fast answers are coming in once AI is being asked; a rough guess before. */
+function timeLeft(f: Findings, elapsed: number, full: boolean, done: boolean): string {
+  if (done) return "";
+  let secs: number;
+  if (f.expected && f.answers && f.askedFrom !== undefined) {
+    const per = (elapsed - f.askedFrom / 1000) / f.answers;
+    secs = Math.max(5, Math.round(per * (f.expected - f.answers)) + 5);
+  } else {
+    secs = (full ? 480 : 75) - Math.round(elapsed);
+  }
+  if (secs < 10) return "a few seconds left";
+  if (secs < 90) return `about ${Math.round(secs / 5) * 5} seconds left`;
+  return `about ${Math.round(secs / 60)} minutes left`;
+}
+
+/** A label with a light sweeping across it while that step runs. */
+function Shimmer({ text }: { text: string }) {
+  return (
+    <span className="shimmer" key={text}>
+      {text}
+    </span>
+  );
+}
+
+/** The big picture for the step the check is on. */
+function Stage({ f }: { f: Findings }) {
+  if (f.stage === 0) {
+    return (
+      <div className="stage-find">
+        <span className="stage-orb" aria-hidden="true" />
+        <p>{f.note ?? "Looking you up on Google Maps…"}</p>
+      </div>
+    );
+  }
+  if (f.stage === 1) {
+    return (
+      <div className="stage-map">
+        {f.map ? <CompetitorMap map={f.map} height={380} /> : <div className="cmap cmap-wait" style={{ height: 380 }} />}
+        {f.found && <ListingCard found={f.found} />}
+      </div>
+    );
+  }
+  if (f.stage === 2) {
+    return f.screenshot ? (
+      <figure className="browser stage-site">
+        <figcaption>
+          <i />
+          <i />
+          <i />
+          <span>{hostOf(f.screenshot.url)}</span>
+        </figcaption>
+        <img src={f.screenshot.image} alt={`Screenshot of ${hostOf(f.screenshot.url)}`} />
+      </figure>
+    ) : (
+      <div className="stage-find">
+        <span className="stage-orb" aria-hidden="true" />
+        <p>Reading your website the way AI does…</p>
+      </div>
+    );
+  }
+  return <AnswerStage f={f} />;
+}
+
+function ListingCard({ found }: { found: Extract<Activity, { kind: "found" }> }) {
+  return (
+    <div className="listing-card">
+      <b>{found.name}</b>
+      {found.address && <span>{found.address.replace(/, United States$/, "")}</span>}
+      <span className="listing-meta">
+        {found.rating ? (
+          <>
+            <em className="stars" style={{ "--r": found.rating } as CSSProperties} aria-label={`${found.rating} stars`} /> {found.rating}
+            {found.reviews ? ` (${found.reviews.toLocaleString("en-US")})` : ""}
+          </>
+        ) : null}
+        {found.category ? <> · {found.category}</> : null}
+      </span>
+    </div>
+  );
+}
+
+/** One AI answer at a time: the question, whether it named you, and who it named. */
+function AnswerStage({ f }: { f: Findings }) {
+  const a = f.latestAny;
+  return (
+    <div className="stage-ask">
+      {a ? (
+        <div className="answer-card" key={a.query}>
+          <p className="answer-q">
+            <span>{ENGINE[a.engine] ?? a.engine}</span>“{a.query}”
+          </p>
+          <span className={cn("answer-badge", a.named_target && "yes")}>{a.named_target ? "Named you" : "Didn't name you"}</span>
+          <ol className="answer-named">
+            {a.named.slice(0, 5).map((n, i) => (
+              <li key={n} className={n === f.me ? "me" : undefined}>
+                <b>{i + 1}</b> {n}
+              </li>
+            ))}
+            {!a.named.length && <li className="none">No places named</li>}
+          </ol>
+        </div>
+      ) : (
+        <div className="stage-find">
+          <span className="stage-orb" aria-hidden="true" />
+          <p>Asking Google AI Mode the questions your guests ask…</p>
+        </div>
+      )}
+      {f.expected > 0 && (
+        <p className="answer-count">
+          <b className="num">{f.namedYou}</b> of {f.answers} answers named you so far · {f.answers} of {f.expected} asked
+        </p>
+      )}
+    </div>
   );
 }
 

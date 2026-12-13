@@ -13,6 +13,8 @@ export interface OnboardedBusiness {
   business: Business;
   place?: SearchPlace;
   competitors: Business[];
+  /** The Google Maps entries the competitors came from, in the same order (address, rating, category). */
+  rivalPlaces?: SearchPlace[];
 }
 
 function tokens(s: string): Set<string> {
@@ -57,14 +59,16 @@ export async function onboardBusiness(
   }
   const seen = new Set([slugId(business.name)]);
   const competitors: Business[] = [];
+  const rivalPlaces: SearchPlace[] = [];
   for (const p of nearby) {
     const id = slugId(p.name);
     if (seen.has(id) || nameSimilarity(p.name, business.name) >= 0.5) continue;
     seen.add(id);
     competitors.push(makeBusiness(p.name, { website: p.url }));
+    rivalPlaces.push(p);
     if (competitors.length >= (opts.maxCompetitors ?? 40)) break;
   }
-  return { business, place, competitors };
+  return { business, place, competitors, rivalPlaces };
 }
 
 /** The business's own homepage as a frozen snapshot, for 2a and the fact sheet. */

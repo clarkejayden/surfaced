@@ -21,6 +21,7 @@ import { answerActivity, type Activity } from "./activity.js";
 import { screenshotPage } from "../engines/string.js";
 import { onboardBusiness, snapshotOwnSite, type OnboardedBusiness } from "./onboard.js";
 import { Roster } from "./roster.js";
+import { competitorMap, type CompetitorMap } from "./geo.js";
 import { identifyBusiness, type Question } from "./identify.js";
 
 export type Emit = (step: ProgressEvent["step"], message: string, data?: unknown) => void;
@@ -103,7 +104,7 @@ export async function runOnboarding(opts: RunOptions): Promise<DashboardData> {
       place
         ? `Found ${business.name}${place.address ? ` at ${place.address}` : ""}${place.rating ? `, rated ${place.rating}` : ""}`
         : `Couldn't find ${typed.business} on Google Maps; carrying on with the name you gave`,
-      { kind: "found", name: business.name, address: place?.address, rating: place?.rating, business } as Activity,
+      { kind: "found", name: business.name, address: place?.address, rating: place?.rating, reviews: place?.reviews, category: place?.category, business } as Activity,
     );
     act("scrape", `${competitors.length} places nearby compete for the same customers`, {
       kind: "rivals",
@@ -111,6 +112,15 @@ export async function runOnboarding(opts: RunOptions): Promise<DashboardData> {
       total: competitors.length,
     });
   }
+  // The map runs beside the check: rivals drop onto it as their addresses are placed. It never holds the run up.
+  const mapDone: Promise<CompetitorMap | undefined> = profile.business
+    ? Promise.resolve(undefined)
+    : competitorMap(place, onboarded.rivalPlaces ?? [])
+        .then((m) => {
+          if (m.you || m.rivals.length) act("scrape", `${m.rivals.length} rivals on the map around you`, { kind: "map", ...m });
+          return m;
+        })
+        .catch(() => undefined);
 
   // The page the owner gave (e.g. a location page), else the domain's homepage.
   const w = typed.website?.trim();
@@ -244,6 +254,8 @@ export async function runOnboarding(opts: RunOptions): Promise<DashboardData> {
     place: place && { category: place.category, address: place.address, rating: place.rating, reviews: place.reviews },
   });
   data.profile = profile.id;
+  const map = await Promise.race([mapDone, new Promise<undefined>((r) => setTimeout(() => r(undefined), 1500))]);
+  if (map && (map.you || map.rivals.length)) data.map = map;
   if (typed.grid) data.grid = typed.grid;
   if (facts) {
     data = attach2b(data, { draft: facts.draft, sheet: facts.sheet, unverified: facts.unverified, accuracy: summarizeAccuracy(factResults) });

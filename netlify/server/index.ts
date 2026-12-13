@@ -108,6 +108,17 @@ async function replaySample(runId: string): Promise<DashboardData> {
     rating: data.business.rating,
   } satisfies Activity);
   await say("scrape", `${rivals.length} places nearby compete for the same customers`, 700, { kind: "rivals", names: rivals.slice(0, 6), total: rivals.length } satisfies Activity);
+  // A made-up map for the made-up business: rivals spread around the Meatpacking District.
+  const centre = { lat: 40.7406, lng: -74.0063 };
+  await say("scrape", `${rivals.length} rivals on the map around you (sample data)`, 1800, {
+    kind: "map",
+    you: { name: me, ...centre, rating: data.business.rating },
+    rivals: rivals.slice(0, 10).map((name, i) => {
+      const angle = (i * 137.5 * Math.PI) / 180;
+      const r = 0.0025 + (i % 4) * 0.0012;
+      return { name, lat: centre.lat + r * Math.sin(angle), lng: centre.lng + r * 1.3 * Math.cos(angle), rating: 4 + ((i * 3) % 9) / 10 };
+    }),
+  } satisfies Activity);
   await say("scrape", "Read your website (1,240 words)", 700, { kind: "page", url: "https://harbortestkitchen.example", ok: true, words: 1240 } satisfies Activity);
   const shown = data.answers.slice(0, 8);
   await say("audit", `Asking Google AI Mode and ChatGPT ${data.visibility.rows.total} questions customers ask…`, 500, {
