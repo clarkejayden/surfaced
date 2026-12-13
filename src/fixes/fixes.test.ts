@@ -249,6 +249,18 @@ test("online service: calling it official is removed, and listings it does not h
   await assert.rejects(generateRewrite(STRATEGIES.content_improvement, { snapshot: gbp, sheet: online }, async () => "x"), /own_site/);
 });
 
+test("online service with no app: app offers and unknown emails are removed, denials and the real email kept", () => {
+  assert.equal(online.facts.mobile_app, false);
+  const check = (t: string, original = "") => factCheckRewrite(t, online, original).removed.map((r) => r.reasons.join("; "));
+  assert.match(check("Download it free on the App Store today.")[0]!, /mobile app/);
+  assert.match(check("Find us on any browser + iOS.", "find us on any browser + ios.")[0]!, /mobile app/);
+  assert.deepEqual(check("A mobile app is not available yet."), []);
+  assert.deepEqual(check("Is there a mobile app?"), []);
+  assert.deepEqual(check("No, it has no mobile app."), []);
+  assert.match(check("Email hello@example.org with questions.")[0]!, /email hello@example.org/);
+  assert.deepEqual(check(`Email ${online.facts.contact_email}.`), []);
+});
+
 // ---------- Claude rewriter ----------
 
 test("rewriterFromEnv: GPT by default, Claude only when chosen, off without credentials", () => {

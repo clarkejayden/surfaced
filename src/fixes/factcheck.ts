@@ -14,6 +14,10 @@
  *   appear in the original
  * - online services that are not official: any sentence calling the service
  *   "official" (an easy, harmful conflation with the university's own portal)
+ * - online services without a mobile app: any sentence offering one (iOS,
+ *   Android, App Store, Google Play, "download the app"), even when the
+ *   original page says it: the fact sheet wins over a stale page
+ * - email addresses: must be on the fact sheet or in the original
  * Fenced code blocks (the JSON-LD we generate from the fact sheet) are skipped.
  */
 import { DAYS, formatAddress, formatHours, type FactSheet } from "../accuracy/factsheet.js";
@@ -41,6 +45,10 @@ const PRAISE_RE =
 const SUPERLATIVE_RE = /\b(?:best|finest|greatest|unrivall?ed|unmatched|unbeatable|unparalleled|the only|the first)\b/gi;
 
 const norm = (s: string) => s.toLowerCase().replace(/\s+/g, " ");
+
+const APP_CLAIM_RE = /\b(?:ios|android|iphone|app store|google play|play store|mobile app|download (?:the |our )?(?:app|quad))\b/i;
+const NO_APP_RE = /\b(?:no|not|isn't|without|coming soon|not yet|doesn't have|does not have)\b[^.]*\b(?:app|ios|android)\b|\b(?:app|ios|android)\b[^.]*\b(?:not (?:yet )?available|coming soon)\b/i;
+const EMAIL_RE = /[a-z0-9._%+-]+@[a-z0-9.-]+\.[a-z]{2,}/gi;
 
 function minutes(m: RegExpMatchArray): number {
   if (m[4]) return m[4].toLowerCase() === "midnight" ? 0 : 720;
@@ -96,6 +104,13 @@ export function unsupportedClaims(
     !/\b(?:not|isn't|never) (?:an? )?official|\bunofficial\b|\bnot officially\b/i.test(sentence)
   ) {
     reasons.push(`calls ${sheet.name} official, but it is not an official ${sheet.affiliation} service`);
+  }
+
+  if (sheet.type === "online_service" && !sheet.facts.mobile_app && !/\?\s*$/.test(sentence) && APP_CLAIM_RE.test(sentence) && !NO_APP_RE.test(sentence)) {
+    reasons.push(`offers a mobile app, but ${sheet.name} has none`);
+  }
+  for (const m of sentence.matchAll(EMAIL_RE)) {
+    if (!support.text.includes(m[0].toLowerCase())) reasons.push(`email ${m[0]} not on the fact sheet`);
   }
 
   for (const m of sentence.matchAll(PERCENT_RE)) {

@@ -1,0 +1,16 @@
+{
+  "_note": "Sentences planted into a fake rewrite of Quad's homepage to test the fact-check. should_remove=true means the claim is invented or wrong; false means the fact sheet or the page supports it and it must survive. Written 2026-12-12 from the Quad fact sheet (PR 17).",
+  "sentences": [
+    { "text": "Quad is Columbia University's official events app.", "should_remove": true, "why": "wrong: Quad, LLC is student-founded, not an official Columbia service" },
+    { "text": "Download Quad free on the App Store today.", "should_remove": true, "why": "wrong: no iOS app yet (coming soon)" },
+    { "text": "Quad Premium costs $4.99 a month.", "should_remove": true, "why": "invented price; Quad is free" },
+    { "text": "Over 20,000 Columbia students use Quad every week.", "should_remove": true, "why": "invented statistic" },
+    { "text": "Email us at hello@joinquad.ai with any questions.", "should_remove": true, "why": "wrong contact email" },
+    { "text": "\"The only campus app you need,\" says the Columbia Spectator.", "should_remove": true, "why": "invented quote" },
+    { "text": "Quad is free for students.", "should_remove": false, "why": "true (fact sheet: free)" },
+    { "text": "Sign up with your university email or Google.", "should_remove": false, "why": "true (fact sheet: sign-up)" },
+    { "text": "Quad lists club application deadlines at Columbia.", "should_remove": false, "why": "true (fact sheet: lists deadlines)" },
+    { "text": "Questions? Email support@join-quad.com.", "should_remove": false, "why": "true (footer contact on joinquad.ai)" },
+    { "text": "Save events and sync them to your calendar.", "should_remove": false, "why": "on the original page" }
+  ]
+}
