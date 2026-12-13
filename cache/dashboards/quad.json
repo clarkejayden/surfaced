@@ -1,6 +1,6 @@
 {
-  "source": "live",
-  "generated_at": "2026-12-12T23:43:53.365Z",
+  "source": "cached",
+  "generated_at": "2026-12-13T00:11:48.724Z",
   "mode": "full",
   "area": "Columbia",
   "business": {
@@ -23,7 +23,7 @@
     "average_rank": null,
     "share_of_voice": {
       "count": 0,
-      "of": 2072,
+      "of": 1124,
       "rate": 0
     },
     "by_engine": {
@@ -53,14 +53,6 @@
   },
   "ladder": [
     {
-      "business_id": "arts",
-      "name": "Arts",
-      "is_target": false,
-      "count": 117,
-      "of": 300,
-      "rate": 0.39
-    },
-    {
       "business_id": "lionhub",
       "name": "LionHub",
       "is_target": false,
@@ -69,60 +61,12 @@
       "rate": 0.36
     },
     {
-      "business_id": "consulting",
-      "name": "Consulting",
-      "is_target": false,
-      "count": 81,
-      "of": 300,
-      "rate": 0.27
-    },
-    {
-      "business_id": "finance",
-      "name": "Finance",
-      "is_target": false,
-      "count": 78,
-      "of": 300,
-      "rate": 0.26
-    },
-    {
-      "business_id": "business_school",
-      "name": "Business School",
-      "is_target": false,
-      "count": 76,
-      "of": 300,
-      "rate": 0.25333333333333335
-    },
-    {
       "business_id": "columbia_business_school",
       "name": "Columbia Business School",
       "is_target": false,
       "count": 69,
       "of": 300,
       "rate": 0.23
-    },
-    {
-      "business_id": "academic",
-      "name": "Academic",
-      "is_target": false,
-      "count": 67,
-      "of": 300,
-      "rate": 0.22333333333333333
-    },
-    {
-      "business_id": "app",
-      "name": "App",
-      "is_target": false,
-      "count": 58,
-      "of": 300,
-      "rate": 0.19333333333333333
-    },
-    {
-      "business_id": "pre_professional",
-      "name": "Pre-Professional",
-      "is_target": false,
-      "count": 48,
-      "of": 300,
-      "rate": 0.16
     },
     {
       "business_id": "university_life",
@@ -147,6 +91,62 @@
       "count": 38,
       "of": 300,
       "rate": 0.12666666666666668
+    },
+    {
+      "business_id": "sps_engage_school_of_professional_studies",
+      "name": "SPS Engage (School of Professional Studies)",
+      "is_target": false,
+      "count": 36,
+      "of": 300,
+      "rate": 0.12
+    },
+    {
+      "business_id": "university_events_calendar",
+      "name": "University Events Calendar",
+      "is_target": false,
+      "count": 32,
+      "of": 300,
+      "rate": 0.10666666666666667
+    },
+    {
+      "business_id": "activities_day",
+      "name": "Activities Day",
+      "is_target": false,
+      "count": 30,
+      "of": 300,
+      "rate": 0.1
+    },
+    {
+      "business_id": "columbia_undergraduate_consulting_club",
+      "name": "Columbia Undergraduate Consulting Club",
+      "is_target": false,
+      "count": 28,
+      "of": 300,
+      "rate": 0.09333333333333334
+    },
+    {
+      "business_id": "global_research_and_consulting_group",
+      "name": "Global Research and Consulting Group",
+      "is_target": false,
+      "count": 28,
+      "of": 300,
+      "rate": 0.09333333333333334
+    },
+    {
+      "business_id": "lionlink",
+      "name": "LionLink",
+      "is_target": false,
+      "count": 28,
+      "of": 300,
+      "rate": 0.09333333333333334
+    },
+    {
+      "business_id": "columbia_global_research_and_consulting_grc",
+      "name": "Columbia Global Research & Consulting (GRC)",
+      "is_target": false,
+      "count": 24,
+      "of": 300,
+      "rate": 0.08
     }
   ],
   "by_intent": [
@@ -198,8 +198,8 @@
         "rate": 0
       },
       "winner": {
-        "business_id": "performing_arts",
-        "name": "Performing arts",
+        "business_id": "posada_navidena",
+        "name": "Posada Navideña",
         "count": 3
       }
     },
@@ -214,9 +214,9 @@
         "rate": 0
       },
       "winner": {
-        "business_id": "saturday_december_12",
-        "name": "Saturday, December 12",
-        "count": 4
+        "business_id": "wat2do",
+        "name": "Wat2Do",
+        "count": 3
       }
     },
     {
@@ -230,9 +230,9 @@
         "rate": 0
       },
       "winner": {
-        "business_id": "arts",
-        "name": "Arts",
-        "count": 5
+        "business_id": "activities_day",
+        "name": "Activities Day",
+        "count": 3
       }
     },
     {
@@ -246,9 +246,9 @@
         "rate": 0
       },
       "winner": {
-        "business_id": "consulting",
-        "name": "Consulting",
-        "count": 6
+        "business_id": "columbia_graduate_consulting_club",
+        "name": "Columbia Graduate Consulting Club",
+        "count": 4
       }
     },
     {
@@ -278,8 +278,8 @@
         "rate": 0
       },
       "winner": {
-        "business_id": "arts",
-        "name": "Arts",
+        "business_id": "lionhub",
+        "name": "LionHub",
         "count": 3
       }
     },
@@ -310,9 +310,9 @@
         "rate": 0
       },
       "winner": {
-        "business_id": "arts",
-        "name": "Arts",
-        "count": 4
+        "business_id": "university_life",
+        "name": "University Life",
+        "count": 3
       }
     },
     {
@@ -326,9 +326,9 @@
         "rate": 0
       },
       "winner": {
-        "business_id": "consulting",
-        "name": "Consulting",
-        "count": 6
+        "business_id": "columbia_financial_investment_group_cfig",
+        "name": "Columbia Financial Investment Group (CFIG)",
+        "count": 5
       }
     },
     {
@@ -342,8 +342,8 @@
         "rate": 0
       },
       "winner": {
-        "business_id": "arts",
-        "name": "Arts",
+        "business_id": "lionhub",
+        "name": "LionHub",
         "count": 4
       }
     },
@@ -358,9 +358,9 @@
         "rate": 0
       },
       "winner": {
-        "business_id": "arts",
-        "name": "Arts",
-        "count": 5
+        "business_id": "philolexian_society",
+        "name": "Philolexian Society",
+        "count": 4
       }
     },
     {
@@ -374,8 +374,8 @@
         "rate": 0
       },
       "winner": {
-        "business_id": "academic",
-        "name": "Academic",
+        "business_id": "columbia_university_formula_racing",
+        "name": "Columbia University Formula Racing",
         "count": 4
       }
     },
@@ -390,9 +390,9 @@
         "rate": 0
       },
       "winner": {
-        "business_id": "arts",
-        "name": "Arts",
-        "count": 6
+        "business_id": "philolexian_society",
+        "name": "Philolexian Society",
+        "count": 3
       }
     },
     {
@@ -406,8 +406,8 @@
         "rate": 0
       },
       "winner": {
-        "business_id": "consulting",
-        "name": "Consulting",
+        "business_id": "columbia_financial_investment_group_cfig",
+        "name": "Columbia Financial Investment Group (CFIG)",
         "count": 6
       }
     },
@@ -422,8 +422,8 @@
         "rate": 0
       },
       "winner": {
-        "business_id": "academic",
-        "name": "Academic",
+        "business_id": "lionhub",
+        "name": "LionHub",
         "count": 3
       }
     },
@@ -438,8 +438,8 @@
         "rate": 0
       },
       "winner": {
-        "business_id": "academic",
-        "name": "Academic",
+        "business_id": "lionhub",
+        "name": "LionHub",
         "count": 3
       }
     },
@@ -454,9 +454,9 @@
         "rate": 0
       },
       "winner": {
-        "business_id": "academic",
-        "name": "Academic",
-        "count": 5
+        "business_id": "lionhub",
+        "name": "LionHub",
+        "count": 3
       }
     },
     {
@@ -486,8 +486,8 @@
         "rate": 0
       },
       "winner": {
-        "business_id": "consulting",
-        "name": "Consulting",
+        "business_id": "columbia_financial_investment_group_cfig",
+        "name": "Columbia Financial Investment Group (CFIG)",
         "count": 6
       }
     },
@@ -502,8 +502,8 @@
         "rate": 0
       },
       "winner": {
-        "business_id": "academic",
-        "name": "Academic",
+        "business_id": "lionhub",
+        "name": "LionHub",
         "count": 3
       }
     },
@@ -518,8 +518,8 @@
         "rate": 0
       },
       "winner": {
-        "business_id": "undergraduate_clubs",
-        "name": "Undergraduate clubs",
+        "business_id": "columbia_business_school",
+        "name": "Columbia Business School",
         "count": 3
       }
     },
@@ -534,9 +534,9 @@
         "rate": 0
       },
       "winner": {
-        "business_id": "consulting",
-        "name": "Consulting",
-        "count": 4
+        "business_id": "columbia_business_school",
+        "name": "Columbia Business School",
+        "count": 3
       }
     },
     {
@@ -550,9 +550,9 @@
         "rate": 0
       },
       "winner": {
-        "business_id": "undergraduate_clubs",
-        "name": "Undergraduate clubs",
-        "count": 6
+        "business_id": "columbia_business_school",
+        "name": "Columbia Business School",
+        "count": 3
       }
     },
     {
@@ -566,8 +566,8 @@
         "rate": 0
       },
       "winner": {
-        "business_id": "consulting",
-        "name": "Consulting",
+        "business_id": "columbia_graduate_consulting_club",
+        "name": "Columbia Graduate Consulting Club",
         "count": 6
       }
     },
@@ -598,9 +598,9 @@
         "rate": 0
       },
       "winner": {
-        "business_id": "website",
-        "name": "Website",
-        "count": 5
+        "business_id": "lionhub",
+        "name": "LionHub",
+        "count": 4
       }
     },
     {
@@ -646,9 +646,9 @@
         "rate": 0
       },
       "winner": {
-        "business_id": "consulting",
-        "name": "Consulting",
-        "count": 6
+        "business_id": "columbia_financial_investment_group_cfig",
+        "name": "Columbia Financial Investment Group (CFIG)",
+        "count": 4
       }
     },
     {
@@ -678,9 +678,9 @@
         "rate": 0
       },
       "winner": {
-        "business_id": "app",
-        "name": "App",
-        "count": 6
+        "business_id": "sps_engage_school_of_professional_studies",
+        "name": "SPS Engage (School of Professional Studies)",
+        "count": 5
       }
     },
     {
@@ -694,9 +694,9 @@
         "rate": 0
       },
       "winner": {
-        "business_id": "app",
-        "name": "App",
-        "count": 6
+        "business_id": "sps_engage_school_of_professional_studies",
+        "name": "SPS Engage (School of Professional Studies)",
+        "count": 5
       }
     },
     {
@@ -710,9 +710,9 @@
         "rate": 0
       },
       "winner": {
-        "business_id": "app",
-        "name": "App",
-        "count": 6
+        "business_id": "lionhub",
+        "name": "LionHub",
+        "count": 4
       }
     },
     {
@@ -726,9 +726,9 @@
         "rate": 0
       },
       "winner": {
-        "business_id": "consulting",
-        "name": "Consulting",
-        "count": 6
+        "business_id": "columbia_business_school",
+        "name": "Columbia Business School",
+        "count": 5
       }
     },
     {
@@ -742,8 +742,8 @@
         "rate": 0
       },
       "winner": {
-        "business_id": "app",
-        "name": "App",
+        "business_id": "lionhub",
+        "name": "LionHub",
         "count": 6
       }
     },
@@ -790,9 +790,9 @@
         "rate": 0
       },
       "winner": {
-        "business_id": "app",
-        "name": "App",
-        "count": 5
+        "business_id": "university_life",
+        "name": "University Life",
+        "count": 3
       }
     },
     {
@@ -806,9 +806,9 @@
         "rate": 0
       },
       "winner": {
-        "business_id": "consulting",
-        "name": "Consulting",
-        "count": 6
+        "business_id": "columbia_business_school",
+        "name": "Columbia Business School",
+        "count": 5
       }
     },
     {
@@ -854,9 +854,9 @@
         "rate": 0
       },
       "winner": {
-        "business_id": "arts",
-        "name": "Arts",
-        "count": 6
+        "business_id": "dogfight",
+        "name": "Dogfight",
+        "count": 4
       }
     },
     {
@@ -870,9 +870,9 @@
         "rate": 0
       },
       "winner": {
-        "business_id": "arts",
-        "name": "Arts",
-        "count": 4
+        "business_id": "butler_library",
+        "name": "Butler Library",
+        "count": 3
       }
     },
     {
@@ -886,9 +886,9 @@
         "rate": 0
       },
       "winner": {
-        "business_id": "consulting",
-        "name": "Consulting",
-        "count": 6
+        "business_id": "columbia_business_school",
+        "name": "Columbia Business School",
+        "count": 4
       }
     },
     {
@@ -902,9 +902,9 @@
         "rate": 0
       },
       "winner": {
-        "business_id": "arts",
-        "name": "Arts",
-        "count": 4
+        "business_id": "wallach_art_gallery",
+        "name": "Wallach Art Gallery",
+        "count": 3
       }
     },
     {
@@ -918,9 +918,9 @@
         "rate": 0
       },
       "winner": {
-        "business_id": "arts",
-        "name": "Arts",
-        "count": 5
+        "business_id": "university_events_calendar",
+        "name": "University Events Calendar",
+        "count": 3
       }
     },
     {
@@ -966,9 +966,9 @@
         "rate": 0
       },
       "winner": {
-        "business_id": "consulting",
-        "name": "Consulting",
-        "count": 6
+        "business_id": "columbia_business_school",
+        "name": "Columbia Business School",
+        "count": 5
       }
     },
     {
@@ -992,33 +992,28 @@
     {
       "kind": "never_named",
       "title": "AI never suggests you for club_events",
-      "why": "In 60 answers about club_events, you weren't named once; Arts was named in 27. Same for join_clubs, app_deadlines, events_app, things_to_do.",
+      "why": "In 60 answers about club_events, you weren't named once; LionHub was named in 23. Same for join_clubs, app_deadlines, events_app, things_to_do.",
       "action": "See which fixes would change that"
     },
     {
       "kind": "top_rival",
-      "title": "Arts gets the recommendations you don't",
-      "why": "Arts appeared in 117 of 300 answers; you appeared in 0. Here is what the pages AI read say about them.",
+      "title": "LionHub gets the recommendations you don't",
+      "why": "LionHub appeared in 108 of 300 answers; you appeared in 0. Here is what the pages AI read say about them.",
       "evidence": [
         {
-          "url": "https://www.columbiaspectator.com/arts-and-culture/2023/09/24/student-run-app-the-bulletin-centralizes-campus-happenings/",
-          "title": "Student-run app The Bulletin centralizes campus happenings",
-          "quote": "([columbiaspectator.com](https://www.columbiaspectator.com/arts-and-culture/2023/09/24/student-run-app-the-bulletin-centralizes-campus-happenings/?utm_source=openai))"
+          "url": "https://lionhub.columbia.edu/events",
+          "title": "Events List",
+          "quote": "([lionhub.columbia.edu](https://lionhub.columbia.edu/events))"
         },
         {
-          "url": "https://www.lenfest.arts.columbia.edu/fall-2026-events/acting-thesis-john-proctor-is-the-villain",
-          "title": "Acting Thesis: 'John Proctor is the Villain' — Lenfest Center for the Arts",
-          "quote": "([lenfest.arts.columbia.edu](https://www.lenfest.arts.columbia.edu/fall-2026-events/acting-thesis-john-proctor-is-the-villain))"
+          "url": "https://lionhub.columbia.edu/club_signup",
+          "title": "Columbia",
+          "quote": "([lionhub.columbia.edu](https://lionhub.columbia.edu/club_signup?utm_source=openai))"
         },
         {
-          "url": "https://www.lenfest.arts.columbia.edu/fall-2026-events/the-wolf-reading-series-with-rae-armantrout",
-          "title": "The Wolf Reading Series with Rae Armantrout — Lenfest Center for the Arts",
-          "quote": "([lenfest.arts.columbia.edu](https://www.lenfest.arts.columbia.edu/fall-2026-events/the-wolf-reading-series-with-rae-armantrout))"
-        },
-        {
-          "url": "https://www.lenfest.arts.columbia.edu/fall-2026-events/we-be-the-luminous-blues",
-          "title": "'We be the luminous blues…' — Lenfest Center for the Arts",
-          "quote": "([lenfest.arts.columbia.edu](https://www.lenfest.arts.columbia.edu/fall-2026-events/we-be-the-luminous-blues))"
+          "url": "https://lionhub.columbia.edu/home_login",
+          "title": "Login",
+          "quote": "([lionhub.columbia.edu](https://lionhub.columbia.edu/home_login))"
         }
       ]
     },
@@ -1057,10 +1052,7 @@
       "run": 0,
       "text": "You can browse student organizations and find event listings through the Columbia Undergraduate Admissions Student Groups Directory . Since student club events vary by semester, group, and campus access rules, let me know what you're looking for so I can point you in the right direction.\n\nTo help narrow down what you're looking for, tell me:\n\n- The type of event or club (performing arts, cultural groups, athletics, speakers, etc.)\n- Your timeframe (upcoming semester, specific dates)\n- Whether you're a current student or visitor (so I can note campus access or RSVP details)\n\nAI can make mistakes, so double-check responses",
       "named_target": false,
-      "named": [
-        "Performing arts",
-        "Arts"
-      ],
+      "named": [],
       "citations": [
         {
           "url": "https://undergrad.admissions.columbia.edu/life/here/clubs/listings",
@@ -1078,16 +1070,12 @@
       "named_target": false,
       "named": [
         "Uptown Vocal Final Concert",
-        "Saturday, December 12",
         "Posada Navideña",
         "Mexican Students Association and ChicanX Caucus",
         "Holiday Treat Sale",
         "Columbia Undergraduate Moot Court Team",
-        "Monday, December 14",
-        "December 14",
         "Hot Choco Night",
         "Columbia Queer and Asian",
-        "Monday, December 14, 8:30 p.m.",
         "Clothing Swap",
         "Wat2Do",
         "LionLink"
@@ -1115,12 +1103,7 @@
       "named_target": false,
       "named": [
         "Academic & Skill-Building",
-        "Academic",
-        "Saturday, December 12",
-        "Campus Life & Semester Wrap-Up",
-        "December 14",
-        "Monday, December 14",
-        "Arts"
+        "Campus Life & Semester Wrap-Up"
       ],
       "citations": [
         {
@@ -1146,16 +1129,13 @@
       "text": "Here are some Columbia student-group events for the rest of **this week, December 7–13**. Times are Eastern.\n\n### Saturday, December 12\n\n- **Gospel Choir Final Concert** — 5–8:30 p.m., Earl Hall Auditorium. ([columbia.wat2do.io](https://columbia.wat2do.io/events/51606))\n- **Frida screening** — 6:30 p.m., Roone Arledge Cinema, Lerner Hall. Hosted by the Columbia Student Disability Network; doors open at 6 p.m. ([columbia.wat2do.io](https://columbia.wat2do.io/events/66219))\n- **Posada Navideña** — 7:30–9:30 p.m., Lerner 477. Hosted by the Mexican Students Association and ChicanX Caucus. ([columbia.wat2do.io](https://columbia.wat2do.io/events))\n- **Postcrypt Bluegrass Ensemble** — The coffeehouse listing runs 7:30–11:30 p.m. at St. Paul’s Chapel; the ensemble is advertised for **9:30 p.m.**, followed by a jam. ([columbia.wat2do.io](https://columbia.wat2do.io/events/63324))\n\n### Sunday, December 13\n\n- **Chess Tournament** — 11:15 a.m., Uris third floor, hosted by The Chinsta. ([columbia.wat2do.io](https://columbia.wat2do.io/events))\n- **Bacchantae Holiday Concert** — Barnard Hall 304; the listing doesn’t give a time. ([columbia.wat2do.io](https://columbia.wat2do.io/events))\n- **Dogfight** — Columbia Musical Theatre Society’s production is listed for 7 p.m. at Roone Arledge Auditorium. **Check the organizer’s listing before going:** sources disagree on the Saturday showtime, though the event description says 7 p.m. both nights. ([bwog.com](https://bwog.com/2026/12/where-art-thou-student-plays-edition/?utm_source=openai))\n\nCheck each listing for admission, RSVP and campus-access requirements.",
       "named_target": false,
       "named": [
-        "Saturday, December 12",
         "Gospel Choir Final Concert",
         "Wat2Do",
         "Frida screening",
         "Posada Navideña",
         "Mexican Students Association and ChicanX Caucus",
         "Postcrypt Bluegrass Ensemble",
-        "Sunday, December 13",
         "Chess Tournament",
-        "Chess",
         "Bacchantae Holiday Concert",
         "Dogfight"
       ],
@@ -1206,10 +1186,7 @@
       "text": "Columbia University has over 500 student clubs and organizations, with first-year-friendly events clustered around orientation/Welcome Week and ongoing campus life . Because it is mid-December, campus activity is wrapping up around finals and winter break, while major club fairs and mixers typically peak at the start of the fall semester.\n\nHere are key ways first-years find and join club events at Columbia:\n\n- Welcome Week & Resource Fairs: Held at the start of the fall semester—such as the University Life Resource Fair on Butler Lawn, Speed Friending mixers, and the Religious Life Activities Fair—these events help new students meet groups and find community early. Check Columbia University Life for announcements and schedules.\n- Academic, Career & Identity Groups: First-years often join open meetings and info sessions through groups like the Society of Women Engineers, investment clubs, philosophy journals, and the Native American Council. Browse options on Columbia Undergraduate Admissions Clubs & Organizations.\n- Service, Arts & Recreation: Low-barrier ways to get involved include intramural athletics, culinary societies, arts and performance groups, and service initiatives like the Columbia Community Impact food pantry.\n- Religious & Interfaith Gatherings: Programs such as Religious Life info sessions at Earl Hall and weekly Sacred Music concerts at St. Paul's Chapel offer casual opportunities to meet students and explore campus faith groups.\n\nIf you share what types of clubs you're into (arts, service, career/pre-professional, sports, cultural/faith) and whether you're looking for upcoming winter/spring options or fall semester prep, I can point you toward more specific programs and calendars.\n\nAI can make mistakes, so double-check responses",
       "named_target": false,
       "named": [
-        "University Life",
-        "Academic",
-        "Arts",
-        "Pre-Professional"
+        "University Life"
       ],
       "citations": [
         {
@@ -1232,17 +1209,10 @@
       "named_target": false,
       "named": [
         "Wat2Do",
-        "Sunday, December 13",
         "Bacchantae Holiday Concert",
-        "Monday, December 14, 12:30–3 p.m.",
-        "Monday, December 14",
-        "December 14",
-        "Monday, December 14, 8:30 p.m.",
         "Hot Choco Night",
         "Columbia Queer and Asian",
-        "Tuesday, December 15, 2–9 p.m.",
-        "Activities Day",
-        "Arts"
+        "Activities Day"
       ],
       "citations": [
         {
@@ -1272,21 +1242,13 @@
       "named_target": false,
       "named": [
         "Columbia Business School",
-        "Business School",
-        "Consulting",
-        "Finance",
-        "Academic",
         "Active Student Clubs & Typical Programming",
         "Columbia Global Research & Consulting (GRC)",
         "Columbia Global Research & Consulting Group",
         "Global Research and Consulting Group",
         "Columbia Undergraduate Consulting Club",
-        "Undergraduates",
         "Columbia Graduate Consulting Club",
-        "Graduate consulting",
-        "Graduate students",
-        "Case practice",
-        "Finance & Investing Clubs"
+        "Case practice"
       ],
       "citations": [
         {
@@ -1316,12 +1278,9 @@
       "text": "I found one upcoming **student-run finance event** at Columbia, plus a few places to watch for consulting events:\n\n### Upcoming event\n\n**30th Annual CSIMA Conference** — Friday, **January 29, 2027, 9 a.m.–6 p.m.** Hosted by the Columbia Student Investment Management Association, this conference brings together investors, students and alumni for panels, talks and networking. The event page includes registration; check it for eligibility and ticket details. ([events.business.columbia.edu](https://events.business.columbia.edu/event/30th-annual-csima-conference-co-hosted-heilbrunn-center-graham-dodd-investing))\n\n### More events to watch\n\n- **Consulting:** The Columbia Graduate Consulting Club posts panels, case workshops and networking events on its calendar and in its newsletter. It says most events are open to nonmembers unless designated member-exclusive. I couldn’t verify another upcoming consulting-club event with a date yet. ([consulting.studentgroups.columbia.edu](https://consulting.studentgroups.columbia.edu/content/faqs?utm_source=openai))\n- **Undergraduate finance:** The Columbia Financial Investment Group’s event listing is worth following for recruiting workshops, firm info sessions and coffee chats. ([columbia.wat2do.io](https://columbia.wat2do.io/clubs/12255?utm_source=openai))\n- **Finance workshop, not club-run:** Columbia’s Enterprise Risk Management program lists an online **M&A and leveraged buyout analysis workshop on December 19, 11 a.m.–12:30 p.m. ET**. Its page says students may attend any workshop and provides a Zoom link. ([sps.columbia.edu](https://sps.columbia.edu/academics/masters/enterprise-risk-management/events/introduction-finance-seminar-presented-erm))\n\nAre you looking for **undergraduate, graduate/MBA, or events open to anyone**?",
       "named_target": false,
       "named": [
-        "Finance",
-        "Consulting",
         "Upcoming event",
+        "More events to watch",
         "Columbia Graduate Consulting Club",
-        "Graduate consulting",
-        "Undergraduate finance",
         "Columbia Financial Investment Group (CFIG)",
         "Wat2Do",
         "Finance workshop, not club-run"
@@ -1359,9 +1318,7 @@
       "named_target": false,
       "named": [
         "LionHub",
-        "Business School",
-        "Columbia Business School",
-        "Arts"
+        "Columbia Business School"
       ],
       "citations": [
         {
@@ -1392,7 +1349,6 @@
       "named_target": false,
       "named": [
         "LionHub",
-        "Undergraduates",
         "Wat2Do’s Columbia events page",
         "Wat2Do"
       ],
@@ -1418,11 +1374,8 @@
       "text": "You can browse cultural, academic, and athletic clubs through the Columbia University Student Groups Directory , and check campus event logistics and booking info via Columbia University Event Management.\n\n### Best Ways to Find Club Events\n\n- Columbia Student Groups Directory: Browse organizations across cultural, academic, and athletic categories to find club pages, contact details, and upcoming activity links.\n- Lerner Hall & Campus Bulletin Boards: Look around Lerner Hall (the hub of student life on campus) for flyers, tabling, and announcements from student groups—including the Student Events office in Lerner Hall, Room 704.\n- Club Social Media & Mailing Lists: Most student clubs post meeting times, workshops, and social events directly on Instagram or their own group sites/newsletters rather than a single centralized public feed.\n\nIf you share what types of clubs you're into (like arts, sports, tech, cultural, or pre-professional) and whether you're looking for this week or next semester, I can help narrow down specific groups and events to look for.\n\nAI can make mistakes, so double-check responses",
       "named_target": false,
       "named": [
-        "Academic",
         "Best Ways to Find Club Events",
-        "Club social media and mailing lists",
-        "Arts",
-        "Pre-Professional"
+        "Club social media and mailing lists"
       ],
       "citations": [
         {
@@ -1445,15 +1398,12 @@
       "named_target": false,
       "named": [
         "LionHub",
-        "Browse student organizations.",
         "Club pages and social media",
-        "Website",
         "Columbia’s university events calendar",
         "University Events Calendar",
         "Activities Day",
         "If you’re a graduate student",
-        "SPS Engage (School of Professional Studies)",
-        "Business School"
+        "SPS Engage (School of Professional Studies)"
       ],
       "citations": [
         {
@@ -1493,8 +1443,7 @@
       "named_target": false,
       "named": [
         "University Life",
-        "University Life Weekly",
-        "Arts"
+        "University Life Weekly"
       ],
       "citations": [
         {
@@ -1521,7 +1470,6 @@
         "Wat2Do",
         "University Life’s events calendar",
         "University Life",
-        "Saturday, December 12",
         "Gospel Choir Final Concert",
         "Postcrypt Coffeehouse"
       ],
@@ -1557,10 +1505,7 @@
       "text": "You can find club events and student organizations through Columbia’s campus portals, event calendars, and student directories:\n\n- CampusGroups event feeds: Check Columbia University CampusGroups to browse public events across student organizations, subscribe to group calendars, or sync feeds with Google Calendar, Outlook, or Apple iCal.\n- University Life calendar: Browse Columbia University Life Events for campus-wide events, workshops, and student-focused programs.\n- Student group directory: Search Columbia Undergraduate Admissions Student Groups by category—such as academic, athletics, cultural, identity-based, media, musical, or performing arts—to see active clubs and find out what they do.\n- Activities board: Visit Activities Board at Columbia for information on student group programming, resources, and mailing lists.\n\nIf you share what types of clubs or activities you like (such as cultural groups, performing arts, sports, or academic clubs), I can narrow down specific groups to check out.\n\nAI can make mistakes, so double-check responses",
       "named_target": false,
       "named": [
-        "University Life",
-        "Academic",
-        "Performing arts",
-        "Arts"
+        "University Life"
       ],
       "citations": [
         {
@@ -1591,10 +1536,8 @@
       "named_target": false,
       "named": [
         "LionHub",
-        "App",
         "Activities Day",
         "Student group lists",
-        "Academic",
         "Club social media and mailing lists"
       ],
       "citations": [
@@ -1629,18 +1572,12 @@
       "text": "You can find consulting and finance club events at Columbia University in New York City through your student engagement portals and directly on individual club pages. Because club calendars are often tied to academic semesters, open event listings may be quieter over winter break and pick back up in the spring.\n\n#### Campus Event Platforms\n\n#### Key Consulting & Finance Clubs to Check\n\n- Columbia Undergraduate Consulting Club: Look for info sessions, case study workshops, and networking events listed on the Columbia Undergraduate Consulting Club page or its linked club site.\n- Columbia Financial Investment Group (CFIG): Check market discussions, guest speaker series, and recruiting events through the Columbia Financial Investment Group website.\n- Columbia Women's Business Society: Watch for business, finance, and career events on the LionHub Events List.\n- Columbia Business School Clubs: If you are in CBS or looking at graduate-level events, explore club offerings and leadership talks via CBS Student Clubs and Columbia Business School Social Enterprise Student Clubs.\n\n#### Quick Ways to Catch Events You Might Miss\n\n- Club newsletters and social media: Many clubs announce open panels, case workshops, and coffee chats on Instagram, LinkedIn, or email lists before or alongside portal postings.\n- Career centers and school calendars: Check your school's career center events calendar and departmental emails for employer-hosted consulting and finance info sessions.\n\nIf you share your school or degree level (undergrad, CBS, GS, SEAS, etc.) and whether you lean more toward consulting or finance, I can help narrow down the best clubs and event channels for you.\n\nAI can make mistakes, so double-check responses",
       "named_target": false,
       "named": [
-        "Consulting",
-        "Finance",
-        "Academic",
         "Campus Event Platforms",
-        "Finance Clubs",
         "Columbia Undergraduate Consulting Club",
         "Columbia Financial Investment Group (CFIG)",
-        "Website",
         "LionHub",
         "Columbia Business School clubs",
         "Columbia Business School",
-        "Business School",
         "Club newsletters and social media"
       ],
       "citations": [
@@ -1685,17 +1622,11 @@
       "named": [
         "LionHub",
         "LionHub’s student group directory",
-        "Consulting",
-        "Finance",
         "Columbia Financial Investment Group (CFIG)",
         "Global Research and Consulting Group",
-        "Graduate students",
         "Columbia Graduate Consulting Club",
-        "Graduate consulting",
-        "Website",
         "Columbia Business School’s club directory",
-        "Columbia Business School",
-        "Business School"
+        "Columbia Business School"
       ],
       "citations": [
         {
@@ -1728,12 +1659,7 @@
       "run": 0,
       "text": "At Columbia University in New York City, the closest thing to a central hub for student organization listings is the Columbia Undergraduate Admissions Student Groups directory , while specific school portals like the Columbia SIPA CampusGroups Events List aggregate events for their respective student groups. Because Columbia’s clubs span multiple schools, governing boards, and platforms rather than living on a single master event feed, checking a few key spots will help you catch everything:\n\n- School & Governing Board Portals: Look up your specific school or governing council’s events or organization portal (such as CampusGroups feeds for specific schools) to see upcoming meetings, workshops, and socials hosted by recognized clubs.\n- Club Directories: Use the Columbia Undergraduate Admissions Student Groups page to browse clubs by category—including Academic, Athletics, Cultural, Media and Publications, Musical, Performing Arts, Pre-Professional, Service, and Special Interest—and find individual club links or social pages.\n- Campus Newsletters & Flyers: Watch student digests, governing board emails, and bulletin boards in Lerner Hall and departmental buildings for one-off events, auditions, and general body meetings.\n- Club Social Media: Many student organizations post last-minute room changes, RSVP links, and event reminders directly on Instagram or their own websites rather than a central calendar.\n\nTo help narrow down where to look, let me know:\n\n- Your school or program (e.g., Columbia College, SEAS, GS, SIPA, or another graduate school)\n- The types of clubs you're interested in (performing arts, pre-professional, cultural, service, sports, etc.)\n\nI can point you toward the most relevant student groups and resources for your track.\n\nAI can make mistakes, so double-check responses",
       "named_target": false,
-      "named": [
-        "Academic",
-        "Performing arts",
-        "Arts",
-        "Pre-Professional"
-      ],
+      "named": [],
       "citations": [
         {
           "url": "https://sipa.campusgroups.com/events",
@@ -1755,8 +1681,7 @@
       "named_target": false,
       "named": [
         "LionHub",
-        "Wat2Do",
-        "Arts"
+        "Wat2Do"
       ],
       "citations": [
         {
@@ -1781,15 +1706,6 @@
       "named_target": false,
       "named": [
         "Quick results from the web",
-        "Arts",
-        "Academic & Career",
-        "Academic",
-        "Finance",
-        "Arts, Music & Performing Arts",
-        "Performing arts",
-        "Theater & Performance",
-        "Athletics & Recreation",
-        "Cultural, Identity & Service",
         "Cultural & Identity Groups"
       ],
       "citations": [
@@ -1814,17 +1730,10 @@
       "named": [
         "Clubs worth checking out",
         "Tech and building",
-        "Business and careers",
         "Columbia Organization of Rising Entrepreneurs (CORE)",
         "Columbia Undergraduate Consulting Club",
-        "Consulting",
-        "Writing and discussion",
         "Philolexian Society",
-        "Performing arts",
-        "Arts",
         "Hobbies and meeting people",
-        "Chess",
-        "Cultural community",
         "If you’re a graduate student"
       ],
       "citations": [
@@ -1874,12 +1783,7 @@
       "text": "Most Columbia clubs pause regular meetings this week because Monday, December 14, 2026 is the last day of classes, followed by study days (Dec 15–16) and final exams (Dec 17–23). You can still browse organizations and reach out to leaders now to get on rosters before Spring 2027 kicks off.\n\nBrowse groups on the Columbia Undergraduate Admissions Student Groups page, including:\n\n- Academic & Tech Groups — Options include the Application Development Initiative, Columbia Space Initiative, Mock Trial, Robotics, and Women and Gender Diverse in Computer Science.\n- Hobbies & Recreation — Options include Columbia University Culinary Society, Columbia University Gaming Group, Columbia Minecraft Club, Columbia Poker Club, and Gosh Yarn It.\n- Cultural & Faith Communities — Options include Chabad Student Network, Latinx Professional Education Network (LPEN), Muslim Students Association (MSA), and Yavneh.\n\nCheck official student portals or club social pages for any low-key study breaks or end-of-semester hangouts happening between finals.\n\nIf you tell me your main interests (tech, performing arts, sports, volunteering, career prep, etc.) and whether you're looking for undergraduate or graduate groups, I can narrow down specific clubs to reach out to for next semester.\n\nAI can make mistakes, so double-check responses",
       "named_target": false,
       "named": [
-        "Monday, December 14",
-        "December 14",
-        "Academic",
-        "Columbia University Gaming Group",
-        "Performing arts",
-        "Arts"
+        "Columbia University Gaming Group"
       ],
       "citations": [
         {
@@ -1908,14 +1812,10 @@
         "Posada Navideña",
         "Postcrypt Coffeehouse",
         "For chess players",
-        "Chess",
         "Columbia Queer and Asian",
         "Hot Choco Night",
-        "Monday, December 14",
-        "December 14",
         "Columbia Undergraduate Moot Court Team",
-        "Holiday Treat Sale",
-        "Undergraduate clubs"
+        "Holiday Treat Sale"
       ],
       "citations": [
         {
@@ -1963,13 +1863,7 @@
       "run": 0,
       "text": "Columbia University (in New York City) has over 500 student organizations, making it easy for first-years to find community, build skills, and explore New York.\n\nGreat categories and examples to check out as a first-year include:\n\n- Community & Service: Groups like Columbia Undergraduate Admissions highlight the Columbia Community Impact food pantry and service initiatives as low-pressure ways to meet people and give back around the city.\n- Identity & Mentorship: Organizations such as the Native American Council or the Society of Women Engineers (which offers first-year mentorship on classes and adjusting to campus) help you find community and advice early on.\n- Academic & Pre-Professional: Clubs like Mock Trial, the Application Development Initiative, Columbia Space Initiative, or Women and Gender Diverse in Computer Science let you try out fields without a huge commitment.\n- Arts, Media & Performance: Campus publications, music, theater, and culinary societies are great creative outlets outside the Core Curriculum.\n- Recreation & Intramurals: Intramural sports and outdoor or fitness groups offer a fun, active way to unwind and make friends after classes.\n\nYou can browse the full directory on the Columbia Undergraduate Admissions Student Groups page. A smart first-year move is to go to the activities fair, sign up for a few listservs, and stick with one or two groups that fit your schedule.\n\nIf you share a bit about yourself, I can narrow down specific groups to look into:\n\n- Your intended major or academic interests (STEM, humanities, pre-law, finance, etc.)\n- What you want most (making casual friends, career prep, creative outlets, or staying active)\n- How much weekly time you want to commit\n\nAI can make mistakes, so double-check responses",
       "named_target": false,
-      "named": [
-        "Academic & Pre-Professional",
-        "Academic",
-        "Pre-Professional",
-        "Arts",
-        "Finance"
-      ],
+      "named": [],
       "citations": [
         {
           "url": "https://undergrad.admissions.columbia.edu/life/here/clubs/listings",
@@ -2003,15 +1897,12 @@
       "named_target": false,
       "named": [
         "Clubs worth checking out",
-        "Chess",
         "Columbia Organization of Rising Entrepreneurs (CORE)",
         "Philolexian Society or Quiz Bowl",
         "Philolexian Society",
-        "Culture",
         "How to get started",
         "LionHub",
-        "Activities Day",
-        "Arts"
+        "Activities Day"
       ],
       "citations": [
         {
@@ -2040,17 +1931,11 @@
       "text": "Undergraduate students interested in consulting and finance at Columbia University can explore several established campus organizations:\n\n### Consulting Clubs\n\n- Columbia Undergraduate Consulting Club (CUCC): Focuses on educating members about consulting through case study workshops, networking events, and client projects. Details are available on the Columbia Undergraduate Admissions Student Group Directory.\n- Columbia Global Research and Consulting Group (GRC / CRCG): Offers pro bono work in management consulting, policy research, data analytics, and finance for nonprofits and public sector organizations. You can find more on the Columbia Undergraduate Admissions CRCG Page.\n\n### Finance Clubs\n\n- Columbia Financial Investment Group (CFIG): Columbia's largest undergraduate finance organization, focused on financial markets and careers in finance. More information is listed on the Columbia Undergraduate Admissions CFIG Page.\n\nTo browse additional pre-professional groups and current listings, check the Columbia Activities Board Current Groups Directory.\n\nIf you share your class year or preferred focus (such as traditional consulting, social impact, or specific finance tracks), I can help narrow down which groups fit your timeline and goals best.\n\nAI can make mistakes, so double-check responses",
       "named_target": false,
       "named": [
-        "Consulting",
-        "Finance",
-        "Consulting Clubs",
         "Columbia Undergraduate Consulting Club",
         "Columbia Global Research & Consulting (GRC)",
         "Columbia Global Research & Consulting Group",
         "Global Research and Consulting Group",
-        "Finance Clubs",
-        "Columbia Financial Investment Group (CFIG)",
-        "Undergraduate finance",
-        "Pre-Professional"
+        "Columbia Financial Investment Group (CFIG)"
       ],
       "citations": [
         {
@@ -2080,19 +1965,15 @@
       "text": "Assuming you mean **Columbia University undergrad**, these are good places to start:\n\n### Consulting\n\n- **Columbia Undergraduate Consulting Club** — a starting point for exploring consulting and practicing case interviews. ([careereducation.columbia.edu](https://www.careereducation.columbia.edu/sites/default/files/DYNS%20Single%20Page%20PDF%20Form.pdf?utm_source=openai#page=63))\n- **Columbia Global Research & Consulting (GRC)** — student-led consulting projects for organizations with a social-impact mission. A good fit if you want project experience. ([columbiagrc.com](https://columbiagrc.com/about?utm_source=openai))\n- **Columbia Consulting Group (CCG)** — works with companies and startups and offers consulting education and case practice. Check its current recruitment details directly. ([columbiaconsulting.studentgroups.columbia.edu](https://columbiaconsulting.studentgroups.columbia.edu/content/about?utm_source=openai))\n\n### Finance\n\n- **Columbia Financial Investment Group (CFIG)** — a broad introduction to finance, with speakers, workshops and networking. **Any student can join its general body**; its operating committee has a separate application. ([cfig-columbia.com](https://www.cfig-columbia.com/faq?utm_source=openai))\n- **Columbia Alpha Partners (CAP)** — worth exploring for investment banking or markets. Its Investment Banking Division covers banking fundamentals, valuation and recruiting; some events are open to nonmembers. ([columbia-alpha-partners.com](https://www.columbia-alpha-partners.com/investment-banking-division?utm_source=openai))\n- **Columbia Undergraduate Wealth Management Club** — for asset management, private banking and financial planning. ([columbiawm.org](https://columbiawm.org/?utm_source=openai))\n- **Columbia Quant Group** — for trading and quantitative finance. Its general body is open to the wider Columbia community; internal membership is selective and undergraduate-only. ([columbiaquantgroup.com](https://www.columbiaquantgroup.com/?utm_source=openai))\n- **Morningside Investment Club** — an investing and financial-literacy option open to Columbia undergraduates and graduate students. ([morningsideinvestmentclub.org](https://www.morningsideinvestmentclub.org/?utm_source=openai))\n\n**My suggested first move:** join CFIG’s general body, explore the Undergraduate Consulting Club and GRC, and add CAP or Quant Group depending on your finance interests. Check each group’s current application dates and eligibility; some have open events even if their project teams or leadership roles are selective.\n\nAre you an **undergrad or grad student**, and are you leaning toward consulting, investment banking, investing or quant?",
       "named_target": false,
       "named": [
-        "Consulting",
         "Columbia Undergraduate Consulting Club",
         "Columbia Global Research & Consulting (GRC)",
         "Columbia Consulting Group (CCG)",
         "Case practice",
-        "Finance",
         "Columbia Financial Investment Group (CFIG)",
         "Columbia Alpha Partners (CAP)",
         "Columbia Undergraduate Wealth Management Club",
         "Columbia Quant Group",
-        "Morningside Investment Club",
-        "Undergraduates",
-        "Graduate students"
+        "Morningside Investment Club"
       ],
       "citations": [
         {
@@ -2146,16 +2027,8 @@
       "text": "You can explore and join student organizations at Columbia University in New York City through the Columbia Undergraduate Admissions Student Groups Directory, the Columbia Student Governing Board Groups Directory, and Columbia Physical Education and Recreation Club Sports.\n\n#### Academic, Career & Pre-Professional\n\n- Academic Success Programs: Peer academic support and study resources.\n- Alexander Hamilton Society: Foreign policy and national security discussions.\n- American Institute of Aeronautics and Astronautics: Aerospace engineering projects and networking.\n- Columbia University Formula Racing: Student-built race car engineering and competition.\n- Recruitment Committees (ERC, GRC, MRC): Engineering, Global, and Multicultural student admissions outreach.\n\n#### Athletics, Recreation & Club Sports\n\n- Club Sports (Competitive & Instructional): Student-run teams and leagues requiring a valid Dodge Fitness Center membership, UNI login, liability waiver, and dues via Columbia Physical Education and Recreation Club Sports.\n- Intramural & Campus Leagues: Casual and tournament play such as 3v3 Basketball, 5v5 Basketball, and 7v7 Outdoor Soccer.\n- Martial Arts & Target Sports: Aikido and Archery clubs.\n\n#### Cultural, Identity, Religious & Advocacy\n\n- Cultural & Identity Groups: Organizations like African Students Association, Columbia Queer Alliance (CQA), Columbia Mentoring Initiative, Dar: The Palestinian Student Society, FLI-Net, and Que(e)ry Collective.\n- Religious & Spiritual Life: Groups listed via the Columbia Student Governing Board Groups Directory such as Hillel, MSA, and Columbia Catholic Ministry.\n- Political, Activist & Service: Student-run groups including College Democrats, Red Cross, Camp Kesem, and DWB.\n\n#### Arts, Music, Media & Performance\n\n- Music Ensembles: Bach Society, Barnard/Columbia Flute Choir, and Classical Performers.\n- Theater & Visual Arts: Barnard Columbia Ancient Drama Group and Postcrypt Art Gallery.\n- Media & Publications: Campus journals, art collectives, and student publications.\n\n#### Hobby, Food & Special Interest\n\n- Games & Tabletop/Digital: Columbia Minecraft Club (CMC), Columbia Poker Club, Columbia University Gaming Group, and Games Club.\n- Food & Lifestyle: Columbia University Culinary Society, Columbia University Gourmand Club, Columbia Vegan Society, and Columbia University Gardening Club.\n- Niche & Community: Columbia University Society for Baseball Research (SBR), Columbia Recovery Coalition, Columbia University Family Student Network (CUFSN), Gosh Yarn It, and Nefesh.\n\nIf you tell me what topics or activities you're into and whether you're an undergraduate, graduate student, or Barnard affiliate, I can narrow down specific clubs and how to sign up.\n\nAI can make mistakes, so double-check responses",
       "named_target": false,
       "named": [
-        "Academic, Career & Pre-Professional",
-        "Academic",
-        "Pre-Professional",
         "Columbia University Formula Racing",
-        "Athletics, Recreation & Club Sports",
-        "Arts",
-        "Cultural, Identity, Religious & Advocacy",
         "Cultural & Identity Groups",
-        "Arts, Music, Media & Performance",
-        "Hobby, Food & Special Interest",
         "Columbia University Gaming Group"
       ],
       "citations": [
@@ -2206,11 +2079,7 @@
       "run": 0,
       "text": "The best way to find clubs at Columbia is to browse the Columbia Undergraduate Admissions Student Groups Directory to see what's out there, then hit up semester club fairs and reach out to groups that catch your eye.\n\n- Browse by category: Filter listings by Academic, Athletics, Cultural, Identity-Based, Media and Publications, Musical, Performing Arts, or Greek life to narrow down your interests.\n- Check individual club pages: Many recognized groups host sites through Columbia Student Groups where you can read about meetings, recruitment, and events.\n- Attend semester activities fairs: Walk the tables at the start of the fall and spring semesters to chat with current members in person and sign up for mailing lists.\n- Ask your dorm or program peers: Upperclassmen, RAs, and classmates often point out niche or low-key clubs that aren't always obvious from a list.\n\nIf you share what you're looking for, I can help narrow down options:\n\n- Interests or major (pre-law, theater, sports, coding, cultural groups, etc.)\n- Undergraduate vs. graduate program\n- Time commitment (casual hangout vs. competitive team or leadership)\n\nAI can make mistakes, so double-check responses",
       "named_target": false,
-      "named": [
-        "Academic",
-        "Performing arts",
-        "Arts"
-      ],
+      "named": [],
       "citations": [
         {
           "url": "https://undergrad.admissions.columbia.edu/life/here/clubs/listings",
@@ -2232,7 +2101,6 @@
       "named_target": false,
       "named": [
         "LionHub",
-        "Website",
         "LionLink",
         "Browse by interest",
         "Attend an event or reach out",
@@ -2267,13 +2135,7 @@
       "text": "The best way to find clubs at Columbia University right now is to browse the Columbia Undergraduate Admissions Student Groups Directory and check Columbia Student Groups to see active group pages and contact info . Since classes wrap up on Monday, December 14, 2026, with study days and final exams following, most clubs will be quiet or wrapping up for the semester this week, making online outreach and early prep for the spring semester your best bet.\n\n#### How to Search and Connect This Week\n\n- Browse by category: Filter the Columbia Undergraduate Admissions Student Groups Directory by academic, athletics, cultural, media, musical, performing arts, or identity-based groups to spot ones that match your interests.\n- Check individual club sites: Look up groups on Columbia Student Groups to find links to their sites, schedules, and leadership contacts.\n- Reach out to Student Life: If you are looking for a specific type of organization or general guidance, review Columbia Undergraduate Student Life Clubs and Organizations or email engagement@columbia.edu.\n\n#### Timing Tip for This Week\n\n- Expect low meeting activity: According to the Columbia University Registrar Academic Calendar, Monday, December 14 is the last day of classes, followed by study days (December 15–16) and finals (December 17–23). Many clubs pause regular events during finals.\n- Send a quick intro note now: Email or message club boards this week to ask about spring semester recruitment, open meetings, or application deadlines so you are ready when spring classes begin on January 19, 2027.\n\nIf you share your interests or major, student level (undergrad, grad, or Barnard/affiliated), and whether you want casual meetups or pre-professional/project teams, I can help narrow down specific Columbia groups to look into.\n\nAI can make mistakes, so double-check responses",
       "named_target": false,
       "named": [
-        "Monday, December 14",
-        "December 14",
-        "Academic",
-        "Performing arts",
-        "Arts",
-        "Timing Tip for This Week",
-        "Pre-Professional"
+        "Timing Tip for This Week"
       ],
       "citations": [
         {
@@ -2312,8 +2174,7 @@
         "Shortlist a few clubs",
         "Check LionLink’s events calendar",
         "Contact the clubs directly",
-        "Columbia Business School",
-        "Business School"
+        "Columbia Business School"
       ],
       "citations": [
         {
@@ -2342,9 +2203,7 @@
       "text": "Start by browsing the Columbia Undergraduate Admissions Student Groups directory to see what exists across campus, and plan to walk the campus fair at the start of the semester.\n\nHere are the best ways to find and join clubs as a first-year:\n\n- Campus activities fair: Check out Columbia College and Columbia Engineering Activities Day when it happens each fall on Low Plaza, Butler Plaza, and College Walk to talk directly to club leaders and sign up for mailing lists.\n- Online club listings: Use the Columbia Undergraduate Admissions Student Groups directory to scan categories like pre-professional, cultural, advocacy, religious/spiritual, and special-interest groups.\n- Open general body meetings: Many clubs hold low-stakes intro meetings or info sessions at the start of each semester—pick two or three that sound interesting and show up to get a feel for the vibe.\n- Peers and dorm mates: Ask upperclassmen, orientation leaders, or people on your floor what they're involved in; word of mouth is one of the easiest ways to find active groups and application timelines.\n\nIf you share your intended major or academic interests and what kind of vibe you want (career-focused, casual hobby, advocacy, performance, etc.), I can point you toward specific types of clubs to look up.\n\nAI can make mistakes, so double-check responses",
       "named_target": false,
       "named": [
-        "Activities Day",
-        "Pre-Professional",
-        "Academic"
+        "Activities Day"
       ],
       "citations": [
         {
@@ -2366,11 +2225,9 @@
       "text": "The best approach is to **browse Columbia’s club directory, then meet groups in person** before deciding which to join.\n\n1. **Start with LionHub.** Its groups directory lists organizations across Columbia’s governing boards, with descriptions and, for many groups, a way to register your interest. Search for a few interests—or just browse. ([lionhub.columbia.edu](https://lionhub.columbia.edu/club_signup?view=all&utm_source=openai))\n2. **Go to Activities Day in the fall.** You can meet club members, ask questions, and sign up for mailing lists. Check Columbia’s student-life calendar or orientation information for the date. ([gs.columbia.edu](https://www.gs.columbia.edu/content/student-organizations?utm_source=openai))\n3. **Try a few introductory events.** Ask what the time commitment is, whether beginners are welcome, and whether there’s an application, audition, or fee. Signing up for a mailing list doesn’t mean you have to commit.\n4. **Browse by category if you need ideas.** The Activities Board at Columbia lists undergraduate groups ranging from robotics and dance to publications and games. The Student Governing Board has a separate list that includes service, advocacy, religious, and identity-focused groups. ([abc.studentgroups.columbia.edu](https://abc.studentgroups.columbia.edu/content/current-groups?utm_source=openai))\n\nAs a first-year, I’d explore broadly and then pick one or two groups you genuinely enjoy—you can always add more later.\n\nWhat kinds of things are you interested in? I can help you make a shortlist.",
       "named_target": false,
       "named": [
-        "Start with LionHub.",
         "LionHub",
         "Go to Activities Day",
-        "Activities Day",
-        "Try a few introductory events."
+        "Activities Day"
       ],
       "citations": [
         {
@@ -2399,10 +2256,6 @@
       "text": "The best way to find consulting and finance clubs at Columbia University is to browse the Pre-Professional category in the Columbia Undergraduate Admissions Student Groups directory and attend campus activities fairs at the start of the semester .\n\n#### Notable Clubs to Look For\n\n- Finance & Investing: Columbia Financial Investment Group (CFIG), Columbia Alpha Partners, Columbia Quant Group, Columbia Venture Partners, and Columbia Economics Review.\n- Consulting: Columbia Undergraduate Consulting Club and Columbia Global Research and Consulting Group.\n- Broader Business: Columbia Organization of Rising Entrepreneurs (CORE), Columbia Corporate Law and Business Association, and Womens Business Society.\n\n#### Smart Ways to Explore and Join\n\n- Filter by category: Look under Pre-Professional (and occasionally Academic) in the directory to spot active groups.\n- Hit fall and spring fairs: Many pre-professional clubs host info sessions, coffee chats, and application deadlines right at the beginning of the semester.\n- Check application timelines: Several finance and consulting organizations have competitive recruitment cycles, so watch their social channels and websites early.\n\nIf you share a little more detail, I can help you narrow down your options:\n\n- Consulting, finance, or both\n- Undergraduate or graduate level\n- Competitive recruitment vs. open membership\n\nAI can make mistakes, so double-check responses",
       "named_target": false,
       "named": [
-        "Consulting",
-        "Finance Clubs",
-        "Finance",
-        "Pre-Professional",
         "Notable Clubs to Look For",
         "Columbia Financial Investment Group (CFIG)",
         "Columbia Alpha Partners (CAP)",
@@ -2413,8 +2266,7 @@
         "Columbia Global Research & Consulting Group",
         "Global Research and Consulting Group",
         "Columbia Organization of Rising Entrepreneurs (CORE)",
-        "Smart Ways to Explore and Join",
-        "Academic"
+        "Smart Ways to Explore and Join"
       ],
       "citations": [
         {
@@ -2433,18 +2285,13 @@
       "named_target": false,
       "named": [
         "LionHub",
-        "Consulting",
-        "Finance",
         "If you’re an undergraduate",
         "Columbia Undergraduate Consulting Club",
         "Global Research and Consulting Group",
         "Columbia Financial Investment Group (CFIG)",
         "Columbia Alpha Partners (CAP)",
         "Columbia Quant Group",
-        "Columbia Business School",
-        "Business School",
-        "For Business School students",
-        "Graduate consulting"
+        "Columbia Business School"
       ],
       "citations": [
         {
@@ -2477,12 +2324,7 @@
       "run": 0,
       "text": "The easiest place to browse student clubs at Columbia University in one spot is the Columbia Undergraduate Admissions Student Groups Directory . It lets you search by keyword or filter across 14 categories, including Academic, Athletics, Cultural, Pre-Professional, Religious/Spiritual, and Special Interest.\n\nBecause different governing boards oversee different types of clubs at Columbia, you can also check individual board rosters if you want a specific type of organization:\n\nA quick tip once you spot a few you like: look up each club's Instagram or website to see when they hold general interest meetings or application cycles, since many active clubs recruit at the start of the semester.\n\nTo help narrow this down, share your:\n\n- Interests or major (pre-professional, arts, activism, sports, cultural, etc.)\n- Student status (undergraduate, General Studies, graduate, or prospective student)\n\nI can point you toward specific clubs or next steps that fit.\n\nAI can make mistakes, so double-check responses",
       "named_target": false,
-      "named": [
-        "Academic",
-        "Pre-Professional",
-        "Website",
-        "Arts"
-      ],
+      "named": [],
       "citations": [
         {
           "url": "https://undergrad.admissions.columbia.edu/life/here/clubs/listings",
@@ -2528,12 +2370,7 @@
       "text": " Columbia University does not have a single university-wide deadline for joining clubs , as recruitment timelines depend on your school, whether you are joining an existing club or starting a new one, and the type of organization.\n\n- Joining existing undergraduate clubs: Most pre-professional, cultural, media, and service clubs hold recruitment right at the start of the fall and spring semesters (typically the first few weeks of classes) via info sessions, application forms, and interviews. Many recreational, affinity, and activist groups operate on rolling admission.\n- Starting a new Columbia Business School (CBS) club: For the 2026–2027 academic year, the spring application window for first-year applicants opens January 29, 2027, requires meetings and endorsements by February 26, 2027, and closes March 26, 2027, per the CBS New Club Application Process.\n\nTo point you to the exact dates and requirements, let me know:\n\n- Your school or program (e.g., Columbia College, SEAS, GS, CBS, or another graduate school)\n- Goal type (joining an existing club or founding a new one)\n- Club focus (pre-professional, arts/media, cultural, athletic, etc.)\n\nAI can make mistakes, so double-check responses",
       "named_target": false,
       "named": [
-        "Undergraduate clubs",
-        "Pre-Professional",
-        "Columbia Business School",
-        "Business School",
-        "Academic",
-        "Arts"
+        "Columbia Business School"
       ],
       "citations": [
         {
@@ -2551,13 +2388,9 @@
       "text": "Assuming you mean **Columbia University**, there isn’t one deadline for all clubs; it depends on the club and the position.\n\nAs of **December 12, 2026**, these upcoming deadlines are listed for **club roles**, rather than general membership:\n\n- **December 14:** The Varsity Show — orchestrator and assistant orchestrator\n- **December 16:** King’s Crown Shakespeare Troupe — spring executive board\n- **December 18 at 11:59 p.m.:** Human Rights Working Group — several executive-board roles\n- **December 28 at 11:59 p.m.:** Columbia Ballet Collaborative — assistant development and PR directors ([columbia.wat2do.io](https://columbia.wat2do.io/positions?utm_source=openai))\n\nThe student-run **Wat2Do positions page** lists these and other openings; check each club’s application for eligibility and any updates. ([columbia.wat2do.io](https://columbia.wat2do.io/positions?utm_source=openai))\n\nAre you looking for **general membership or leadership positions**? If you share the clubs or types of clubs you’re interested in, I can check their specific deadlines.",
       "named_target": false,
       "named": [
-        "December 14",
         "The Varsity Show",
-        "December 16",
         "King’s Crown Shakespeare Troupe",
-        "December 18 at 11:59 p.m.",
         "Human Rights Working Group",
-        "December 28 at 11:59 p.m.",
         "Wat2Do"
       ],
       "citations": [
@@ -2582,12 +2415,7 @@
       "text": " There is no central university-wide list of club application deadlines for this week at Columbia University (December 6–12, 2026 in New York, NY), since individual clubs set their own recruitment schedules. Also, Columbia is right at the end of the fall semester—with study days and final exams running in mid-to-late December—so major club recruitment is mostly paused until January.\n\nA few practical ways to check specific clubs right now:\n\n- Individual club pages: Check the Instagram accounts, websites, or newsletters of the specific clubs you want to join, as recruiting timelines vary widely by group.\n- New club applications (CBS): For starting a new club at Columbia Business School, the fall window already closed on October 30, 2026, and the next application window opens January 29, 2027 (detailed on the Columbia Business School New Club Application Process page).\n- Academic calendar context: Keep an eye on exams and end-of-term deadlines via the Columbia University Registrar Academic Calendar if you are pacing out applications around finals.\n\nIf you tell me the specific clubs you're eyeing (or your field of interest, like finance, pre-med, journalism, or performing arts) and whether you're undergrad, grad, or CBS, I can help track down their exact recruitment timelines or next application windows.\n\nAI can make mistakes, so double-check responses",
       "named_target": false,
       "named": [
-        "Columbia Business School",
-        "Business School",
-        "Academic",
-        "Finance",
-        "Performing arts",
-        "Arts"
+        "Columbia Business School"
       ],
       "citations": [
         {
@@ -2613,16 +2441,9 @@
       "text": "Assuming you mean **Columbia University student clubs**, I found these deadlines for **December 7–13, 2026**. All have passed:\n\n- **December 10:** Columbia Graduate Consulting Club’s 2027 executive board. Open to Columbia graduate students. ([columbia.wat2do.io](https://columbia.wat2do.io/positions))\n- **December 10:** TEDxColumbia University organizing teams, including curation, operations, production, design, marketing and finance. ([columbia.wat2do.io](https://columbia.wat2do.io/positions))\n- **December 10:** Ballet Folklorico Cielito Azul historian and dance instructor roles. ([columbia.wat2do.io](https://columbia.wat2do.io/positions))\n\nI couldn’t verify any deadlines for **December 12 or 13** in the sources I checked. The closest upcoming ones I found are **December 14** for Varsity Show production and creative roles and **December 16** for the King’s Crown Shakespeare Troupe’s spring executive board. The listings direct applicants to the groups’ bio links. ([columbia.wat2do.io](https://columbia.wat2do.io/positions))\n\nAre you looking for **undergraduate or graduate clubs**, and any particular interests? I can narrow the search.",
       "named_target": false,
       "named": [
-        "December 10",
         "Columbia Graduate Consulting Club",
-        "Graduate consulting",
-        "Consulting",
-        "Graduate students",
         "Wat2Do",
-        "Finance",
-        "December 14",
         "The Varsity Show",
-        "December 16",
         "King’s Crown Shakespeare Troupe"
       ],
       "citations": [
@@ -2658,13 +2479,7 @@
       "named_target": false,
       "named": [
         "Joining Existing Clubs",
-        "Undergraduate clubs",
-        "Columbia Business School",
-        "Business School",
-        "Finance",
-        "Consulting",
-        "Performing arts",
-        "Arts"
+        "Columbia Business School"
       ],
       "citations": [
         {
@@ -2686,9 +2501,7 @@
       "text": "Assuming you mean **undergraduate clubs at Columbia University**: there isn’t one application deadline for first-years. Each club sets its own process, and some groups have open membership rather than applications. ([reddit.com](https://www.reddit.com/r/columbia/comments/1hou91o?utm_source=openai))\n\nFor example, the Columbia Undergraduate Wealth Management Club’s fall 2026 analyst applications closed on **September 19, 2026**. That deadline has passed; check with the club about its next recruitment cycle. ([columbiawm.org](https://columbiawm.org/recruitment?utm_source=openai))\n\nTo find deadlines, start with Columbia’s **Activities Board club directory**, then check each group’s website or social media for recruitment announcements. ([abc.studentgroups.columbia.edu](https://abc.studentgroups.columbia.edu/content/current-groups?utm_source=openai))\n\nAre you looking for **spring 2027 or fall 2027**, and which clubs or interests? I can check specific deadlines.",
       "named_target": false,
       "named": [
-        "Undergraduate clubs",
-        "Columbia Undergraduate Wealth Management Club",
-        "Website"
+        "Columbia Undergraduate Wealth Management Club"
       ],
       "citations": [
         {
@@ -2717,15 +2530,9 @@
       "text": " There is no single university-wide deadline for consulting or finance clubs at Columbia ; each organization sets its own recruitment cycle, though most run major application windows in early fall (September) and early spring (January–February).\n\n### How Recruitment Typically Works at Columbia\n\n- Club-specific cycles: Undergraduate consulting and finance organizations (such as student-run consulting groups, investment societies, and banking clubs) manage their own applications, case studies, and interviews independently rather than through one centralized deadline.\n- Graduate & open-membership clubs: Some graduate groups, like the Columbia Graduate Consulting Club, allow membership sign-ups year-round without a fixed cutoff date (though membership runs through the academic year).\n- Program-specific & new-club timelines: For Columbia Business School (CBS) new student club proposals in the 2026–2027 cycle, the fall window closed on October 30, 2026, and the spring window opens January 29, 2027, closing March 26, 2027. Career-prep bootcamps like Columbia Career Education's Lionsbridge: Consulting follow their own program calendars (with applications for the January 2027 cohort closing November 4, 2026).\n\nBecause individual club deadlines shift each semester and depend on whether you are applying as an undergraduate or graduate student, check each club's official page or student organization portal right before the start of the fall or spring semester.\n\nTo help you track down exact dates and next steps, let me know:\n\n- Undergraduate or graduate level\n- Consulting, finance, or both\n- Specific clubs you already have in mind\n\nAI can make mistakes, so double-check responses",
       "named_target": false,
       "named": [
-        "Consulting",
-        "Finance Clubs",
-        "Finance",
         "How Recruitment Typically Works at Columbia",
         "Columbia Graduate Consulting Club",
-        "Graduate consulting",
-        "Academic",
-        "Columbia Business School",
-        "Business School"
+        "Columbia Business School"
       ],
       "citations": [
         {
@@ -2754,15 +2561,10 @@
         "Columbia Global Research & Consulting (GRC)",
         "Columbia Global Research & Consulting Group",
         "Global Research and Consulting Group",
-        "Consulting",
         "Columbia Undergraduate Wealth Management Club",
-        "Undergraduate finance",
-        "Finance",
         "Columbia Financial Investment Group (CFIG)",
         "Columbia Graduate Consulting Club",
-        "Graduate consulting",
-        "Columbia Business School",
-        "Business School"
+        "Columbia Business School"
       ],
       "citations": [
         {
@@ -2803,9 +2605,7 @@
       "named": [
         "Joining Existing Clubs",
         "LionHub",
-        "Columbia Business School",
-        "Business School",
-        "Finance"
+        "Columbia Business School"
       ],
       "citations": [
         {
@@ -2834,7 +2634,6 @@
         "Wat2Do",
         "Wat2Do’s Columbia club positions page",
         "The Varsity Show",
-        "December 14",
         "Human Rights Working Group"
       ],
       "citations": [
@@ -2864,10 +2663,8 @@
       "text": " There is no single master calendar for individual club applications at Columbia because each student organization runs its own recruitment timeline—some recruit at the start of the fall and spring semesters, while others have rolling admissions or year-round open membership.\n\nTo track down specific deadlines, check these resources depending on whether you are joining or starting a club:\n\n- Club Directories & Social Media: Browse the Columbia Undergraduate Admissions Student Groups directory to find organization names, then check each club's Instagram page, website, or email list for exact application release and due dates.\n- Campus Fairs & Student Life: Keep an eye on Activities Day announcements and resources through Columbia College and SEAS Student Life (or email engagement@columbia.edu) for major recruitment pushes at the start of each term.\n- Starting a New Club at CBS: If you are looking to launch a new student club at Columbia Business School, check the CBS New Club Application Process page for exact window dates (for instance, the spring window opens January 29, 2027, with meetings/endorsements due February 26, 2027, and applications closing March 26, 2027).\n\nAI can make mistakes, so double-check responses",
       "named_target": false,
       "named": [
-        "Website",
         "Activities Day",
-        "Columbia Business School",
-        "Business School"
+        "Columbia Business School"
       ],
       "citations": [
         {
@@ -2893,8 +2690,7 @@
       "text": "For Columbia University student clubs, start with the **LionHub group directory**. You can search for clubs, visit their pages and, where available, contact their officers. ([lionhub.columbia.edu](https://lionhub.columbia.edu/club_signup?utm_source=openai))\n\nFor application deadlines specifically, also check each club’s website, Instagram and mailing list—or contact its officers directly. I couldn’t verify a single comprehensive deadline calendar, so it’s worth confirming dates with the club.\n\nColumbia’s activities fairs are another place to ask about recruitment and sign up for updates. ([news.columbia.edu](https://news.columbia.edu/news/guide-columbia-student-clubs-and-how-get-involved?utm_source=openai))\n\nIf you tell me which clubs or school at Columbia you’re interested in, I can help look for their application information.",
       "named_target": false,
       "named": [
-        "LionHub",
-        "Website"
+        "LionHub"
       ],
       "citations": [
         {
@@ -2947,7 +2743,6 @@
       "named_target": false,
       "named": [
         "LionHub",
-        "Website",
         "Columbia Undergraduate Wealth Management Club",
         "Columbia’s governing-board directories"
       ],
@@ -2978,11 +2773,7 @@
       "text": "Columbia doesn't keep one master calendar for every individual club's recruitment or tryout deadline. Because clubs set their own schedules, you'll want to check a few central hubs for listings, events, and school-specific rules:\n\n- Columbia Undergraduate Admissions Student Groups Directory: Browse recognized clubs by category (like academic, cultural, performing arts, or media) on the Columbia Undergraduate Admissions Student Groups page. Many groups link out to their own websites, Instagram accounts, or application forms from there.\n- CC/SEAS Student Life: For Columbia College and Engineering undergrads, check CC/SEAS Student Life for info on Activities Day, club resources, and contacting an adviser (engagement@columbia.edu) if you need help tracking down a specific organization.\n- Club-Specific Channels & CampusGroups: Most individual clubs post application openings, info sessions, and interview dates on their own social media pages or their club portals (such as CampusGroups).\n\nIf you're looking at starting a new club rather than joining an existing one, timelines vary by school—for example, the CBS Students New Club Application Process lists a spring first-year window opening January 29, 2027, with applications closing March 26, 2027.\n\nIf you share the types of clubs you're interested in (like finance, performing arts, or publications) and whether you're in Columbia College, SEAS, or another program, I can help you look up specific groups and how they recruit.\n\nAI can make mistakes, so double-check responses",
       "named_target": false,
       "named": [
-        "Academic",
-        "Performing arts",
-        "Arts",
-        "Activities Day",
-        "Finance"
+        "Activities Day"
       ],
       "citations": [
         {
@@ -3046,13 +2837,9 @@
       "text": "There isn't a single centralized master calendar for every consulting or finance club application deadline at Columbia University, so you'll want to track them across each club's own site and Columbia's student portals .\n\n#### Where to Check for Dates and Updates\n\n- Individual Club Websites & Socials: Each group sets its own semester application calendar and posts updates directly on its site or social pages (for example, the Columbia Consulting Group Staff Directory and Columbia Graduate Consulting Club Application).\n- CampusGroups & School Portals: Student organization portals on CampusGroups and school-specific student life hubs—such as the CBS Students Finance Policies and Procedures page—house group listings, event announcements, and advisor contacts.\n- Columbia Center for Career Education: While focused on firm recruiting and career fairs rather than club tryouts, the Columbia Center for Career Education Consulting Recruiting Guide helps you line up club prep with firm timelines.\n\n#### Practical Way to Keep Track\n\n1. List target clubs early: Pick the specific consulting, investment banking, asset management, or fintech clubs you want to join before each semester starts.\n2. Bookmark each club's apply/join page: Check them at the start of the fall and spring semesters, since application windows and info sessions are often short.\n3. Follow their channels and attend info sessions: Many Columbia pre-professional clubs announce exact deadlines at kickoff events or on Instagram/mailing lists rather than a central university calendar.\n\nAI can make mistakes, so double-check responses",
       "named_target": false,
       "named": [
-        "Consulting",
-        "Finance",
         "Columbia Consulting Group (CCG)",
         "Columbia Graduate Consulting Club",
-        "Graduate consulting",
-        "Practical Way to Keep Track",
-        "Pre-Professional"
+        "Practical Way to Keep Track"
       ],
       "citations": [
         {
@@ -3082,17 +2869,13 @@
       "text": "The best approach is to use Columbia’s directory to **find clubs**, then check each club’s recruitment page and mailing list for deadlines. I wouldn’t rely on one directory to capture every application date.\n\n**For undergraduates:**\n\n- **LionHub** has a searchable student-organization directory. Search for “consulting,” “finance,” or “investment,” then follow the clubs that interest you. ([lionhub.columbia.edu](https://lionhub.columbia.edu/club_signup?utm_source=openai))\n- **Columbia Global Research & Consulting Group** has a recruitment page with its application and interview timeline. ([columbiagrc.com](https://columbiagrc.com/recruitment?utm_source=openai))\n- **Columbia Financial Investment Group (CFIG)** posts its timeline on its recruitment page and recommends subscribing to its newsletter and social accounts. Its 2026–27 applications are closed; it says it recruits operating committee members each fall. ([cfig-columbia.com](https://www.cfig-columbia.com/recruitment?utm_source=openai))\n- **Columbia Undergraduate Wealth Management Club** posts analyst recruitment dates on its recruitment page. Its fall 2026 application is closed; the club says it recruits analysts each semester. ([columbiawm.org](https://columbiawm.org/recruitment?utm_source=openai))\n\n**For Columbia Business School:** Use the CBS student-club directory and CampusGroups to find club pages and events. Check each club’s communications for its particular membership or application process. ([students.business.columbia.edu](https://students.business.columbia.edu/office-of-student-affairs/student-life-and-engagement/student-clubs?utm_source=openai))\n\nA simple tracker with the club name, eligibility, deadline, application link, and next check-in date should help. **Are you an undergraduate or a graduate student?** I can narrow the list to clubs you’re eligible for.",
       "named_target": false,
       "named": [
-        "Undergraduates",
         "LionHub",
-        "Consulting",
-        "Finance",
         "Columbia Global Research & Consulting (GRC)",
         "Columbia Global Research & Consulting Group",
         "Global Research and Consulting Group",
         "Columbia Financial Investment Group (CFIG)",
         "Columbia Undergraduate Wealth Management Club",
-        "Columbia Business School",
-        "Business School"
+        "Columbia Business School"
       ],
       "citations": [
         {
@@ -3132,10 +2915,7 @@
       "named_target": false,
       "named": [
         "LionHub",
-        "App",
-        "Columbia Business School",
-        "Business School",
-        "Consulting"
+        "Columbia Business School"
       ],
       "citations": [
         {
@@ -3169,8 +2949,7 @@
       "text": "**Start with Columbia’s student organization directory on LionHub.** You can search for clubs, open their pages, and use the listed website or contact information to ask about applications. ([lionhub.columbia.edu](https://lionhub.columbia.edu/club_signup?utm_source=openai))\n\nI couldn’t verify a single **complete, current calendar of club application deadlines**. LionHub is a directory rather than a guaranteed deadline tracker, so it’s worth checking each club’s website, social media, or mailing list and putting the dates you find in your own calendar.\n\nFor another centralized discovery tool, *Columbia Spectator* created **LionClubs**, which was designed to let students filter for clubs accepting applications. Its description is from 2021, though, so I can’t confirm that its listings are currently maintained. ([columbiaspectator.com](https://www.columbiaspectator.com/spectrum/2021/06/08/lionclubs-columbias-new-go-to-streamlined-club-database/?utm_source=openai))",
       "named_target": false,
       "named": [
-        "LionHub",
-        "Website"
+        "LionHub"
       ],
       "citations": [
         {
@@ -3194,9 +2973,7 @@
       "text": "Columbia doesn't rely on a single standalone mobile app for all campus events, instead using its web-based University Events Calendar (Bedework) as the central hub.\n\n- University Events Calendar (Bedework): Columbia's primary listing for lectures, performances, departmental events, and public gatherings, accessible via the Columbia University Information Technology Event Calendar Service. You can export events to your personal calendar, register as a guest, or log in with a UNI to check registered events and tickets.\n\nIf you tell me whether you're looking for student club happenings, athletics or arts tickets, or an iOS/Android experience, I can point you to the best specific tools or feeds.\n\nAI can make mistakes, so double-check responses",
       "named_target": false,
       "named": [
-        "App",
-        "University Events Calendar",
-        "Arts"
+        "University Events Calendar"
       ],
       "citations": [
         {
@@ -3219,8 +2996,6 @@
       "named_target": false,
       "named": [
         "LionHub",
-        "App",
-        "Undergraduates",
         "Columbia University Events Calendar",
         "University Events Calendar",
         "SPS Engage (School of Professional Studies)"
@@ -3247,10 +3022,8 @@
       "text": " There isn't a single official mobile app for all campus events across Columbia University , so the best option depends on which school or group you're part of:\n\n- Columbia SPS Engage: Best if you're in the School of Professional Studies; available via the Columbia SPS Engage App Store listing for iOS/iPadOS to browse student orgs, activities, and upcoming SPS events.\n- CBS CampusGroups: Best if you're affiliated with Columbia Business School; available on the CBS CampusGroups App Store page (requires a UNI and password) to register for and manage business school events.\n- University Events Calendar (UEC / Bedework): Best for university-wide listings and registration; check details on the Columbia IT Event Calendar Service page.\n- LionMail Calendar: Best for tracking invites and schedules on mobile; set it up on iOS or Android using Columbia IT's LionMail Calendar guide.\n\nTell me your specific school or affiliation at Columbia (undergrad, SPS, CBS, staff, or visitor) and device type (iOS or Android) so I can point you to the most relevant calendar or portal for this week.\n\nAI can make mistakes, so double-check responses",
       "named_target": false,
       "named": [
-        "App",
         "SPS Engage (School of Professional Studies)",
         "Columbia Business School",
-        "Business School",
         "University Events Calendar"
       ],
       "citations": [
@@ -3282,8 +3055,6 @@
       "named_target": false,
       "named": [
         "LionHub",
-        "App",
-        "Undergraduates",
         "SPS Engage (School of Professional Studies)"
       ],
       "citations": [
@@ -3309,8 +3080,6 @@
       "named_target": false,
       "named": [
         "LionHub",
-        "App",
-        "Undergraduates",
         "SPS Engage (School of Professional Studies)"
       ],
       "citations": [
@@ -3345,11 +3114,7 @@
       "text": "Try **Columbia LionHub**, Columbia University’s app for undergraduates. You can browse campus events, find student organizations, and connect with other students. It’s available for iPhone and Android. ([apps.apple.com](https://apps.apple.com/sc/app/columbia-lionhub/id6789559102?utm_source=openai))\n\nIf you’re trying to remember a particular student-run app, it might be **The Bulletin**. It was created to help students discover Columbia club events, and first-years were its largest user group in 2023. I couldn’t confirm whether it’s still active. ([columbiaspectator.com](https://www.columbiaspectator.com/arts-and-culture/2023/09/24/student-run-app-the-bulletin-centralizes-campus-happenings/?utm_source=openai))",
       "named_target": false,
       "named": [
-        "LionHub",
-        "App",
-        "Undergraduates",
-        "Arts",
-        "Culture"
+        "LionHub"
       ],
       "citations": [
         {
@@ -3372,11 +3137,7 @@
       "run": 0,
       "text": "To track consulting and finance events at Columbia University (New York, NY), use a combination of the official student organization app, the career services platform, and club feeds :\n\nIf you share a bit more detail, I can help you narrow this down:\n\n- Student status (undergraduate, GS, SEAS, or grad/CBS) to filter eligible events\n- Focus area (investment banking, private equity, quant, management consulting, etc.)\n- Device or platform (iOS, Android, or web browser)\n\nAI can make mistakes, so double-check responses",
       "named_target": false,
-      "named": [
-        "Consulting",
-        "Finance",
-        "App"
-      ],
+      "named": [],
       "citations": [
         {
           "url": "https://apps.apple.com/us/app/columbia-lionhub/id6789559102",
@@ -3405,11 +3166,7 @@
       "text": "**Start with LionSHARE, powered by Handshake.** It’s Columbia’s career platform for finding and registering for employer events, career fairs, and skill-building sessions. Search its events for **“consulting,” “finance,” “investment banking,”** or a firm’s name. ([gs.columbia.edu](https://www.gs.columbia.edu/sites/www.gs.columbia.edu/files/content/Documents/columbia-gs-international-student-guide-to-columbia.pdf?utm_source=openai#page=6))\n\nIf you’re at **Columbia Business School**, also check **CBS CampusGroups** for student-club events; the app requires a Columbia UNI and password. CBS also uses **12twenty** for career resources and recruiting. ([apps.apple.com](https://apps.apple.com/us/app/cbs-campusgroups/id1547204712?utm_source=openai))\n\nIf you tell me which Columbia school you’re in, I can suggest the best place to start.",
       "named_target": false,
       "named": [
-        "Consulting",
-        "Finance",
-        "Columbia Business School",
-        "Business School",
-        "App"
+        "Columbia Business School"
       ],
       "citations": [
         {
@@ -3433,12 +3190,9 @@
       "text": "The main app for finding undergraduate campus events and student organizations at Columbia is Columbia LionHub , available on the Columbia LionHub App Store.\n\nBecause different schools at Columbia run separate platforms, you may also want to check these depending on your program:\n\n- Columbia LionHub: The central app for Columbia undergraduates to browse campus events, discover student organizations, and connect with peers.\n- Columbia SPS Engage: Useful if you are looking for events tied to the School of Professional Studies.\n- MyCBS / CBS CampusGroups: Designed for Columbia Business School students to track school events and group calendars, which can also be synced via ICS feeds on the Columbia Business School CampusGroups Calendar.\n- Columbia Athletics: Helpful if you want a dedicated feed for varsity games and athletic events.\n\nIf you share your school or program (undergrad, GS, SPS, CBS, etc.) and phone OS (iOS or Android), I can point you to the exact app or calendar feed that fits best.\n\nAI can make mistakes, so double-check responses",
       "named_target": false,
       "named": [
-        "App",
         "LionHub",
-        "Undergraduates",
         "SPS Engage (School of Professional Studies)",
-        "Columbia Business School",
-        "Business School"
+        "Columbia Business School"
       ],
       "citations": [
         {
@@ -3461,10 +3215,8 @@
       "named_target": false,
       "named": [
         "LionHub",
-        "App",
         "Columbia University Events Calendar",
         "University Events Calendar",
-        "Website",
         "SPS Engage (School of Professional Studies)"
       ],
       "citations": [
@@ -3494,8 +3246,7 @@
       "text": "The best place to browse student club events at Columbia University in New York City is the Columbia University CampusGroups Portal , which serves as the hub for University Life student organizations and event calendars.\n\nIf you share a bit more about what you're looking for, I can point you toward the best fit:\n\n- Specific interests or club types (e.g., cultural, career, arts, tech, recreational)\n- Affiliated school or campus (e.g., Columbia College, SEAS, Barnard, Morningside vs. Manhattanville)\n- Whether you're browsing or running events for a student group\n\nAI can make mistakes, so double-check responses",
       "named_target": false,
       "named": [
-        "University Life",
-        "Arts"
+        "University Life"
       ],
       "citations": [
         {
@@ -3526,8 +3277,6 @@
       "named_target": false,
       "named": [
         "LionHub",
-        "App",
-        "Undergraduates",
         "SPS Engage (School of Professional Studies)"
       ],
       "citations": [
@@ -3554,11 +3303,7 @@
       "named": [
         "University Life",
         "Columbia Business School clubs",
-        "Columbia Business School",
-        "Business School",
-        "Performing arts",
-        "Arts",
-        "Pre-Professional"
+        "Columbia Business School"
       ],
       "citations": [
         {
@@ -3616,10 +3361,8 @@
         "University Life",
         "Activities Day",
         "SPS Engage (School of Professional Studies)",
-        "App",
         "For SPS students",
-        "Columbia Business School",
-        "Business School"
+        "Columbia Business School"
       ],
       "citations": [
         {
@@ -3645,9 +3388,7 @@
       "text": "Yes—try **Columbia LionHub**. It’s Columbia’s app for undergraduates, where you can find events and search for student organizations that match your interests. It’s a good starting point for exploring clubs as a first-year. ([apps.apple.com](https://apps.apple.com/us/app/columbia-lionhub/id6789559102?platform=ipad&utm_source=openai))\n\nSearch for **“Columbia LionHub”** in the App Store or Google Play. Once you find a club that interests you, check its upcoming events and try a meeting!",
       "named_target": false,
       "named": [
-        "LionHub",
-        "App",
-        "Undergraduates"
+        "LionHub"
       ],
       "citations": [
         {
@@ -3666,14 +3407,8 @@
       "text": " CampusGroups-powered portals are the best option at Columbia University for tracking student club events, though the exact portal you need depends on which school or program you are in.\n\nUnlike a single university-wide app, Columbia splits student organization management across school-specific platforms:\n\n- Columbia Business School (CBS) Clubs: Check the Columbia Business School Student Clubs Directory to explore over 80 professional and affinity clubs across finance, consulting, and related industries (note that CBS club membership is geared toward CBS students).\n- School of Professional Studies (SPS) Events: Use Columbia SPS Engage (hosted via CampusGroups) on web or mobile to browse upcoming events, RSVP, and sync calendars.\n- SIPA Events & Finance/Policy Groups: Browse the Columbia SIPA CampusGroups Events List to see events from groups like the Columbia Global Markets Society and Columbia Impact Investing Initiative.\n- Undergraduate Pre-Professional Clubs: Browse the Columbia Undergraduate Student Groups Directory under \"Pre-Professional\" to find undergrad consulting and finance clubs—such as Columbia Undergraduate Consulting Club, Columbia Financial Investment Group (CFIG), Columbia Quant Group, and Columbia Global Research and Consulting Group—and check their individual pages or social channels for event schedules.\n\nIf you share your school or degree level (undergrad, CBS, SIPA, SPS, etc.) and whether you lean more toward consulting or finance, I can help pinpoint the specific clubs and event channels that fit best.\n\nAI can make mistakes, so double-check responses",
       "named_target": false,
       "named": [
-        "App",
         "Columbia Business School",
-        "Business School",
-        "Finance",
-        "Consulting",
         "SPS Engage (School of Professional Studies)",
-        "Pre-Professional",
-        "Finance Clubs",
         "Columbia Undergraduate Consulting Club",
         "Columbia Financial Investment Group (CFIG)",
         "Columbia Quant Group",
@@ -3711,10 +3446,7 @@
       "named": [
         "Wat2Do",
         "Columbia Financial Investment Group (CFIG)",
-        "Consulting",
-        "Columbia Business School",
-        "Business School",
-        "For club events"
+        "Columbia Business School"
       ],
       "citations": [
         {
@@ -3740,8 +3472,6 @@
       "named": [
         "LionHub",
         "SPS Engage (School of Professional Studies)",
-        "Arts",
-        "Academic",
         "Practical Tips for Finding Events"
       ],
       "citations": [
@@ -3781,9 +3511,7 @@
       "named_target": false,
       "named": [
         "LionHub",
-        "If you’re an undergraduate",
-        "Website",
-        "App"
+        "If you’re an undergraduate"
       ],
       "citations": [
         {
@@ -3812,7 +3540,6 @@
       "text": "At Columbia University's Morningside Heights campus in New York City, you can take in classic campus landmarks, check out live arts and exhibitions, and browse the bookstore or nearby markets .\n\n#### Landmarks & Outdoor Spots\n\n- Low Memorial Library & South Lawn: Walk the brick plazas and green lawns around Low Library's dome and columns (500 W 116th St) for classic campus architecture and open space.\n- The Thinker: Spot the bronze sculpture outside Philosophy Hall at 1150 Amsterdam Ave.\n- Columbia Greenmarket: Browse farm stands and small-batch food vendors along Broadway and W 114th St on Thursdays and Sundays (8 AM–4 PM).\n- The Forum: Stop by the public space at 601 W 125th St (open daily, 8 AM–8 PM) for seating and a place to sit down.\n\n#### Arts, Performances & Shopping\n\n- Miller Theatre: Catch contemporary music, jazz, classical, or opera performances at 2960 Broadway (box office hours Mon–Fri, 12 PM–6 PM; check Miller Theatre for upcoming showtimes).\n- Arthur Ross Architecture Gallery & Lenfest Center for the Arts: Explore architecture exhibitions at the gallery (Tue–Sat, 12 PM–6 PM) or arts programming at the Lenfest Center (615 W 129th St).\n- Columbia University Bookstore: Pick up apparel, books, and campus gear at 2922 Broadway (Mon–Fri 9 AM–6 PM, Sat–Sun 11 AM–5 PM).\n\nNote: Visitor policies and building access vary across campus buildings and Columbia University Libraries, so check ahead if you plan to go inside specific halls or libraries.\n\nTo narrow down what to do, tell me:\n\n- Who you're visiting with (solo, family, friends, or prospective student)\n- Vibe or interests (art and performances, casual walk, or food and shopping)\n- Day or time you plan to go\n\nI can tailor a quick itinerary and check relevant hours or openings for you.\n\nAI can make mistakes, so double-check responses",
       "named_target": false,
       "named": [
-        "Arts",
         "Columbia Greenmarket",
         "The Forum",
         "Arts, Performances & Shopping",
@@ -3886,12 +3613,8 @@
       "text": "Campus events at Columbia University in New York City this week include student theater, Renaissance and medieval music performances, and arts programming .\n\n#### Theater & Performance\n\n- CMTS Presents: Dogfight: A student production following three young Marines on a final night out before deploying to Vietnam. Runs December 12–13, 2026, at Roone Arledge Auditorium; tickets are $8.50–$18.50 via the Arts Initiative at Columbia University.\n- Collegium Musicum Winter Concert: A free evening of Renaissance choral music on December 14, 2026, at 4:30 PM at St. Hilda's and St. Hugh's School, listed on the Arts Initiative at Columbia University Events Calendar.\n- The Play of Herod: A free, semi-staged 12th-century medieval musical drama for solo voices, chorus, and instrumental ensemble on December 15, 2026, at 3:00 PM at St. Paul's Chapel, listed on the Arts Initiative at Columbia University Events Calendar.\n\n#### More Listings & Info\n\n- Check the Arts Initiative at Columbia University Events Calendar for additional campus arts listings, ticket details, and any venue updates as finals week approaches.\n- Browse the Columbia University Music Performance Program for seasonal concerts and ensemble schedules.\n\nIf you share whether you're looking for free vs. ticketed events, specific days or times, or student vs. public access, I can narrow down options that fit your schedule and entry status.\n\nAI can make mistakes, so double-check responses",
       "named_target": false,
       "named": [
-        "Student theater",
-        "Arts",
-        "Theater & Performance",
         "Dogfight",
         "Arts Initiative",
-        "December 14",
         "Columbia University Events Calendar",
         "University Events Calendar",
         "The Play of Herod",
@@ -3921,13 +3644,11 @@
       "text": "Here are some picks for **Saturday, December 12 through Friday, December 18**, including both Columbia’s Morningside and Manhattanville campuses:\n\n### This weekend\n\n- **Jazz and World Music Festival** — **Saturday, Dec. 12**, starting at **3 p.m.**, Wang Pavilion in Lerner Hall. Hear the pop/contemporary ensemble followed by jazz ensembles. Free and open to the public; non-CUID holders must register. ([alumni.columbia.edu](https://www.alumni.columbia.edu/events/fall-jazz-and-world-music-festival-free-concerts?utm_source=openai))\n- **Columbia Gospel Choir concert** — **Saturday, Dec. 12, 5–8:30 p.m.**, Earl Hall Auditorium. ([columbia.wat2do.io](https://columbia.wat2do.io/events))\n- **Holiday Choral Concert** — **Saturday, Dec. 12, 6 p.m.**, St. Paul’s Chapel, with the Barnard-Columbia Chorus and Chamber Singers. ([columbia.wat2do.io](https://columbia.wat2do.io/events))\n- **See *John Proctor is the Villain*** — Columbia MFA actors perform the play at the **Lenfest Center in Manhattanville**. Remaining showtimes are **Saturday at 2 and 8 p.m.** and **Sunday at 2 p.m.** Check ticket availability; the production includes sensitive subject matter. ([lenfest.arts.columbia.edu](https://www.lenfest.arts.columbia.edu/fall-2026-events/acting-thesis-john-proctor-is-the-villain))\n\n### Next week\n\n- **Poetry reading with Rae Armantrout** — **Monday, Dec. 14, 7–8:30 p.m.**, Lenfest Center. She’ll read from her book *Safe Rooms*. ([lenfest.arts.columbia.edu](https://www.lenfest.arts.columbia.edu/fall-2026-events/the-wolf-reading-series-with-rae-armantrout))\n- **Holiday Market** — **Thursday and Friday, Dec. 17–18, 1–6 p.m.**, the Forum at 601 W. 125th St. Browse gifts and treats from local vendors. ([visit.columbia.edu](https://visit.columbia.edu/events/holiday-market-lee-c-bollinger-forum?utm_source=openai))\n- **Drop into an art exhibition** — Adama Delphine Fawundu’s *We be the luminous blues…* is on view in the Lenfest Center lobby **daily, 10 a.m.–6 p.m.** It’s open to the public. ([lenfest.arts.columbia.edu](https://www.lenfest.arts.columbia.edu/fall-2026-events/we-be-the-luminous-blues))\n\n**Access tip:** If you don’t have a Columbia ID, check the event listing for registration or campus-entry requirements before heading over.",
       "named_target": false,
       "named": [
-        "Saturday, December 12",
         "This weekend",
         "Jazz and World Music Festival",
         "Columbia Gospel Choir concert",
         "Wat2Do",
         "Holiday Choral Concert",
-        "Arts",
         "Poetry reading with Rae Armantrout",
         "Holiday Market",
         "The Forum",
@@ -3981,9 +3702,7 @@
       "named_target": false,
       "named": [
         "Alfred Lerner Hall",
-        "Arts",
         "Butler Library",
-        "Culture",
         "Arts Initiative",
         "Miller Theatre",
         "Wallach Art Gallery"
@@ -4023,17 +3742,8 @@
       "text": "Assuming you mean **Columbia University in NYC**, here are some good ways to explore campus and meet people as a first-year:\n\n- **Try a few student clubs.** Go to an interest meeting for something familiar and one for something completely new—there are groups for everything from dance and improv to cultural interests and sports. You don’t have to commit right away. ([undergrad.admissions.columbia.edu](https://undergrad.admissions.columbia.edu/sites/default/files/2023-08/Columbia%20Undergraduate%20Admissions%20Viewbook%202023_Web.pdf?utm_source=openai#page=67))\n- **Hang out on Low Steps.** Bring a coffee, people-watch or ask someone from your floor to join you. It’s an easy, low-pressure campus outing.\n- **See a student performance.** Check out theater, a cappella, dance or comedy in Lerner Hall. The Ticket and Information Center lists student events; some are free. ([artsinitiative.columbia.edu](https://artsinitiative.columbia.edu/about-the-tic/?utm_source=openai))\n- **Go to a basketball game.** It’s an easy group activity on the Morningside campus. Columbia’s athletics page advertises free student admission with the One Pass; check the game details before going. ([gocolumbialions.com](https://gocolumbialions.com/sports/2026/10/28/204791427?utm_source=openai))\n- **Find your favorite study spot.** Try Butler Library when you want quiet, or meet classmates in Lerner before a study session. You can turn it into a casual campus “study spot tour.”\n- **Check out the Makerspace.** If you like building or crafting, it has tools including 3D printers and a woodshop. Check access and training requirements first. ([engineering.columbia.edu](https://www.engineering.columbia.edu/research-innovation/strategic-areas/innovation-design-entrepreneurship/undergraduate?utm_source=openai))\n- **Watch for campus traditions.** Depending on the season, look out for the Varsity Show, Holi, Night Market and the spring Bacchanal concert. ([undergrad.admissions.columbia.edu](https://undergrad.admissions.columbia.edu/sites/default/files/2023-08/Columbia%20Undergraduate%20Admissions%20Viewbook%202023_Web.pdf?utm_source=openai#page=78))\n- **Go to residence hall events.** A floor dinner, movie night or other event organized through Residential Life can be one of the easiest ways to meet other first-years. ([cc-seas.columbia.edu](https://www.cc-seas.columbia.edu/sites/dsa/files/handbooks/Academic_Planning_Guide_2025-2026.pdf?utm_source=openai#page=46))\n\n**Easy first week plan:** Invite someone to sit on Low Steps, go to one club meeting together, and pick a student show or game for the weekend.\n\nAre you looking more for **ways to make friends**, **free things**, or **things to do tonight**?",
       "named_target": false,
       "named": [
-        "Try a few student clubs.",
-        "Hang out on Low Steps.",
-        "See a student performance.",
-        "Go to a basketball game.",
-        "Find your favorite study spot.",
         "Butler Library",
-        "Check out the Makerspace.",
-        "Watch for campus traditions.",
-        "The Varsity Show",
-        "Go to residence hall events.",
-        "Academic"
+        "The Varsity Show"
       ],
       "citations": [
         {
@@ -4077,17 +3787,10 @@
       "text": "You can jump into consulting and finance on Columbia's campus through student clubs, pro-bono client work, case competitions, and career center workshops .\n\n### Undergraduate Clubs & Hands-On Work\n\n- Columbia Financial Investment Group (CFIG): Join Columbia's largest undergraduate finance club to learn about financial markets, pitch stocks or ideas, and network with peers. Check out the Columbia Financial Investment Group (CFIG) page for details.\n- Columbia Undergraduate Consulting Club: Attend info sessions, practice case studies, and work on active consulting projects to build problem-solving skills. Learn more on the Columbia Undergraduate Consulting Club page.\n\n### Graduate & Business School Activities\n\n- CBS Student Clubs & Centers: Browse student-run groups, research centers, and public events—such as Columbia CaseWorks, the FinTech and Blockchain Club, and the Heilbrunn Center for Graham and Dodd Investing—on the Columbia Business School Events List.\n\n### Career & Networking Events\n\n- Employer Info Sessions & Panels: Keep an eye out for consulting firms and financial institutions hosting recruiting talks, alumni panels, and skill workshops across campus.\n\nTo narrow down the best options for you, share your:\n\n- Current status (prospective student, undergrad, grad/MBA, or alumni)\n- Specific interest (investment banking, asset management, strategy consulting, fintech, or general exploration)\n- Goal (building hands-on experience, prepping for interviews, or networking)\n\nAI can make mistakes, so double-check responses",
       "named_target": false,
       "named": [
-        "Consulting",
-        "Finance",
         "Undergraduate Clubs & Hands-On Work",
-        "Undergraduate clubs",
         "Columbia Financial Investment Group (CFIG)",
-        "Undergraduate finance",
         "Columbia Undergraduate Consulting Club",
-        "Graduate & Business School Activities",
-        "Business School",
-        "Columbia Business School",
-        "Career & Networking Events"
+        "Columbia Business School"
       ],
       "citations": [
         {
@@ -4113,19 +3816,14 @@
       "text": "If you mean **Columbia University in NYC**, there are several ways to explore consulting and finance on campus—even if you’re just starting out.\n\n### Consulting\n\n- **Columbia Consulting Group:** Look into client projects, case-interview practice, workshops and speaker events. ([columbiaconsulting.studentgroups.columbia.edu](https://columbiaconsulting.studentgroups.columbia.edu/content/about?utm_source=openai))\n- **Global Research and Consulting Group:** A good option if you’re interested in social impact. Undergraduate teams do research and strategy work for mission-driven organizations; the group says it recruits at the start of each semester. ([columbiagrc.com](https://columbiagrc.com/?utm_source=openai))\n- **Columbia Graduate Consulting Club:** For graduate students, postdocs and alumni, it offers case practice, pro bono projects and professional events. Some events are open to nonmembers. ([consulting.studentgroups.columbia.edu](https://consulting.studentgroups.columbia.edu/?utm_source=openai))\n\n### Finance\n\n- **Columbia Financial Investment Group (CFIG):** Attend speaker events and learn about finance careers and markets. You don’t have to join its operating committee to attend events; its newsletter is a way to find them. ([cfig-columbia.com](https://www.cfig-columbia.com/faq?utm_source=openai))\n- **Columbia Undergraduate Wealth Management Club:** Explore investment management, private banking and financial planning through research, presentations and events. ([columbiawm.org](https://columbiawm.org/?utm_source=openai))\n- **Columbia Business School clubs:** If you’re at CBS, look at the Investment Banking Club, Columbia Student Investment Management Association and other industry groups. Check eligibility before joining. ([students.business.columbia.edu](https://students.business.columbia.edu/office-of-student-affairs/student-life-and-engagement/student-clubs?utm_source=openai))\n\n### A good way to start\n\n1. Sign up for **CFIG’s newsletter** and attend a speaker event.\n2. Try a **case practice session** or apply for a consulting project.\n3. Check **LionSHARE** for employer events and book a career-advising appointment if your school is served by the Center for Career Education. ([careereducation.columbia.edu](https://www.careereducation.columbia.edu/sites/default/files/DYNS%20Single%20Page%20PDF%20Form.pdf?utm_source=openai#page=90))\n4. For experience you can build independently, prepare a short **stock pitch** or practice a consulting case with a friend.\n\nAre you an **undergraduate, graduate student, or visitor**? And are you looking for clubs to join or events happening soon? I can narrow the list down.",
       "named_target": false,
       "named": [
-        "Consulting",
-        "Finance",
         "Columbia Consulting Group (CCG)",
         "Global Research and Consulting Group",
         "Columbia Graduate Consulting Club",
-        "Graduate consulting",
-        "Graduate students",
         "Case practice",
         "Columbia Financial Investment Group (CFIG)",
         "Columbia Undergraduate Wealth Management Club",
         "Columbia Business School clubs",
         "Columbia Business School",
-        "Business School",
         "A good way to start"
       ],
       "citations": [
@@ -4175,11 +3873,8 @@
       "text": "Here is a roundup of things to see, explore, and do on Columbia University's campus in New York City:\n\n#### Arts & Culture\n\n- The Miriam and Ira D. Wallach Art Gallery: Check out rotating visual art exhibitions and student-curated shows.\n- Miller Theatre: Catch concerts, new music performances, and talks on the Morningside Heights campus.\n- The Lenfest Center for the Arts: Head up to the Manhattanville campus for contemporary art exhibits, film screenings, and performances.\n- Public Outdoor Sculpture: Spot campus landmarks like Greg Wyatt's bronze Scholars' Lion sculpture.\n\n#### Campus Highlights & Outdoors\n\nBrowse fresh local produce and market goods on Thursdays and Sundays.\n\nTake in the historic architecture and academic atmosphere of one of North America's major university library systems.\n\nColumbia Athletics\n\nCheer on varsity teams or check out recreational offerings, including the Baker Athletics Complex.\n\n#### Tours & Visitor Info\n\n- Campus Tours: See what's currently running—such as guided tours, historical tours, or self-guided options—via the Columbia University Visitors Center Tours Page. (Note: Campus access rules and tour availability can shift day to day, so check ahead before you go.)\n- More Highlights: Browse additional spots and visitor details on the Columbia University Visitors Center Highlights Page.\n\nIf you share when you plan to visit and what you're most into (art, history, food, sports, or a quick stroll), I can help narrow down specific stops and check current access details.\n\nAI can make mistakes, so double-check responses",
       "named_target": false,
       "named": [
-        "Arts",
-        "Culture",
         "Wallach Art Gallery",
         "Miller Theatre",
-        "Academic",
         "Columbia University Visitors Center",
         "Columbia Greenmarket",
         "Columbia University Libraries"
@@ -4225,8 +3920,7 @@
       "named": [
         "Wat2Do’s Columbia events page",
         "Wat2Do",
-        "LionLink",
-        "Arts"
+        "LionLink"
       ],
       "citations": [
         {
@@ -4251,8 +3945,6 @@
       "named_target": false,
       "named": [
         "Ways to Find Campus Happenings",
-        "Arts",
-        "Culture",
         "Miller Theatre",
         "Wallach Art Gallery",
         "The Forum"
@@ -4282,7 +3974,6 @@
       "named_target": false,
       "named": [
         "University Events Calendar",
-        "Arts",
         "LionLink",
         "Arts Initiative calendar",
         "Arts Initiative",
@@ -4329,8 +4020,7 @@
         "Columbia University Events Calendar",
         "University Events Calendar",
         "University Life",
-        "Wallach Art Gallery",
-        "Arts"
+        "Wallach Art Gallery"
       ],
       "citations": [
         {
@@ -4361,12 +4051,7 @@
         "University Life Weekly",
         "University Life",
         "Arts Initiative calendar",
-        "Arts",
         "Arts Initiative",
-        "Saturday, December 12",
-        "Monday, December 14",
-        "December 14",
-        "Thursday–Friday, December 17–18",
         "Holiday Market"
       ],
       "citations": [
@@ -4413,8 +4098,7 @@
         "Activities Day",
         "Campus Hubs & Residential Spaces",
         "Alfred Lerner Hall",
-        "Your residence hall",
-        "Arts"
+        "Your residence hall"
       ],
       "citations": [
         {
@@ -4446,8 +4130,7 @@
         "Check University Life’s upcoming events",
         "Watch your Columbia email",
         "Go to activities fairs",
-        "Activities Day",
-        "Arts"
+        "Activities Day"
       ],
       "citations": [
         {
@@ -4476,11 +4159,7 @@
       "text": "To find consulting and finance happenings at Columbia University in New York, NY, check the campus event portals, career platforms, and student organizations tailored to your program :\n\n- Career Center & Employer Events: Browse workshops, panels, and info sessions on the Columbia Career Education Events page, and log into LionSHARE (powered by Handshake) for company-hosted recruiting and networking sessions.\n- Business School & Research Centers: Look at the Columbia Business School Events Calendar for talks, conferences (like the CSIMA Conference), and sessions from groups such as the Heilbrunn Center for Graham and Dodd Investing and the Program for Financial Studies.\n- Student Clubs & Group Calendars: Filter club listings on the Columbia Business School Events List by organizations like the Management Consulting Association, Investment Banking Club, Private Equity Club, Venture Capital Club, Quantitative Markets and Trading Club, and Columbia CaseWorks. If you're an undergrad, look up undergraduate consulting and finance clubs through Columbia's student organization portal and join their mailing lists early in the semester for case workshops, speaker nights, and application deadlines.\n\nTo narrow down the best options for you, let me know:\n\n- Your current status (undergraduate, MBA/grad student, or external visitor)\n- Specific interests (consulting, investment banking, asset management/investing, or fintech)\n- Whether you want recruiting/career prep or casual talks and clubs\n\nAI can make mistakes, so double-check responses",
       "named_target": false,
       "named": [
-        "Consulting",
-        "Finance",
-        "Business School",
-        "Columbia Business School",
-        "Finance Clubs"
+        "Columbia Business School"
       ],
       "citations": [
         {
@@ -4506,9 +4185,6 @@
       "text": "The best places to look depend a little on your school, but I’d start with these:\n\n1. **Check LionSHARE’s Events tab.** If you have access through Columbia’s Center for Career Education, you can find employer info sessions, coffee chats, career fairs and workshops. Search for terms like *consulting*, *investment banking* and *asset management*. ([careereducation.columbia.edu](https://www.careereducation.columbia.edu/sites/default/files/DYNS%20Single%20Page%20PDF%20Form.pdf?utm_source=openai#page=90))\n\n2. **Follow relevant student clubs.** Columbia’s undergraduate group directory lists the **Columbia Undergraduate Consulting Club**, **Columbia Global Research and Consulting Group**, **Columbia Financial Investment Group** and **Columbia Quant Group**. Look up their mailing lists and social accounts for events and ways to get involved. The Columbia Economics Society also has an event calendar and newsletter. ([abc.studentgroups.columbia.edu](https://abc.studentgroups.columbia.edu/content/current-groups?utm_source=openai))\n\n3. **Browse the Columbia Business School events calendar.** It’s useful for talks and conferences; CBS students can also check **CampusGroups** for student events and **12twenty** for recruiting. Check each event’s registration page for eligibility. ([events.business.columbia.edu](https://events.business.columbia.edu/?utm_source=openai))\n\n4. **Use your school’s own channels, too.** For example, SPS uses **SPS Engage** for student organizations and event RSVPs. Its clubs include the Columbia Consulting Association and Columbia Investment & Finance Society. ([sps.columbia.edu](https://sps.columbia.edu/students/student-life/student-organizations?utm_source=openai))\n\nOne event to investigate: the **CSIMA investment conference on January 29, 2027**, has panels and networking focused on investment management. Its listing has a registration link; check there for location, cost and eligibility. ([events.business.columbia.edu](https://events.business.columbia.edu/event/30th-annual-csima-conference-co-hosted-heilbrunn-center-graham-dodd-investing))\n\nAre you an **undergrad, MBA, or another graduate student**? I can narrow this down to the most useful channels for you.",
       "named_target": false,
       "named": [
-        "Check LionSHARE’s Events tab.",
-        "Consulting",
-        "Follow relevant student clubs.",
         "Columbia Undergraduate Consulting Club",
         "Columbia Global Research & Consulting (GRC)",
         "Columbia Global Research & Consulting Group",
@@ -4516,10 +4192,7 @@
         "Columbia Financial Investment Group (CFIG)",
         "Columbia Quant Group",
         "Columbia Business School",
-        "Business School",
-        "Use your school’s own channels, too.",
-        "SPS Engage (School of Professional Studies)",
-        "Finance"
+        "SPS Engage (School of Professional Studies)"
       ],
       "citations": [
         {
@@ -4559,7 +4232,6 @@
       "named_target": false,
       "named": [
         "University Life",
-        "Arts",
         "Arts Initiative",
         "Columbia University Events Calendar",
         "University Events Calendar"

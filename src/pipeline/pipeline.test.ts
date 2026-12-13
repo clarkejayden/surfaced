@@ -93,3 +93,26 @@ test("section headings over a list aren't names; plain 'Name (address):' items a
   const md = "#### Casual & Pubs\n\n- Brass Monkey (55 Little W 12th St): pub\n- Common Ground Bar (63 Gansevoort St) – bar";
   assert.deepEqual(extractCandidateNames(md), ["Brass Monkey", "Common Ground Bar"]);
 });
+
+test("generic topic labels, dates and advice lines aren't names", () => {
+  const md = [
+    "### Arts",
+    "Some text",
+    "### Finance",
+    "Text",
+    "#### Academic & Career",
+    "x",
+    "### Business School",
+    "x",
+    "### Monday, December 14",
+    "x",
+    "- **App** – an app",
+    "- **Start with LionHub.** It lists every group.",
+    "- **LionHub** – Columbia's group directory",
+    "- **Columbia Business School** – MBA clubs",
+    "- **Wat2Do** – events",
+    "- **University Life** – calendar",
+    "- **Arts Initiative** – calendar",
+  ].join("\n");
+  assert.deepEqual(extractCandidateNames(md), ["LionHub", "Columbia Business School", "Wat2Do", "University Life", "Arts Initiative"]);
+});

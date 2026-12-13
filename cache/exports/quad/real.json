@@ -4,10 +4,7 @@
     "engine": "google_ai_mode",
     "run": 0,
     "source": "real",
-    "businesses_mentioned_in_order": [
-      "performing_arts",
-      "arts"
-    ],
+    "businesses_mentioned_in_order": [],
     "cited_urls": [
       "https://undergrad.admissions.columbia.edu/life/here/clubs/listings"
     ],
@@ -22,16 +19,12 @@
     "source": "real",
     "businesses_mentioned_in_order": [
       "uptown_vocal_final_concert",
-      "saturday_december_12",
       "posada_navidena",
       "mexican_students_association_and_chicanx_caucus",
       "holiday_treat_sale",
       "columbia_undergraduate_moot_court_team",
-      "monday_december_14",
-      "december_14",
       "hot_choco_night",
       "columbia_queer_and_asian",
-      "monday_december_14_8_30_p_m",
       "clothing_swap",
       "wat2do",
       "lionlink"
@@ -51,12 +44,7 @@
     "source": "real",
     "businesses_mentioned_in_order": [
       "academic_and_skill_building",
-      "academic",
-      "saturday_december_12",
-      "campus_life_and_semester_wrap_up",
-      "december_14",
-      "monday_december_14",
-      "arts"
+      "campus_life_and_semester_wrap_up"
     ],
     "cited_urls": [
       "https://registrar.columbia.edu/content/academic-calendar",
@@ -73,16 +61,13 @@
     "run": 0,
     "source": "real",
     "businesses_mentioned_in_order": [
-      "saturday_december_12",
       "gospel_choir_final_concert",
       "wat2do",
       "frida_screening",
       "posada_navidena",
       "mexican_students_association_and_chicanx_caucus",
       "postcrypt_bluegrass_ensemble",
-      "sunday_december_13",
       "chess_tournament",
-      "chess",
       "bacchantae_holiday_concert",
       "dogfight"
     ],
@@ -105,10 +90,7 @@
     "run": 0,
     "source": "real",
     "businesses_mentioned_in_order": [
-      "university_life",
-      "academic",
-      "arts",
-      "pre_professional"
+      "university_life"
     ],
     "cited_urls": [
       "https://undergrad.admissions.columbia.edu/life/here/clubs",
@@ -125,17 +107,10 @@
     "source": "real",
     "businesses_mentioned_in_order": [
       "wat2do",
-      "sunday_december_13",
       "bacchantae_holiday_concert",
-      "monday_december_14_12_30_3_p_m",
-      "monday_december_14",
-      "december_14",
-      "monday_december_14_8_30_p_m",
       "hot_choco_night",
       "columbia_queer_and_asian",
-      "tuesday_december_15_2_9_p_m",
-      "activities_day",
-      "arts"
+      "activities_day"
     ],
     "cited_urls": [
       "https://columbia.wat2do.io/events",
@@ -153,21 +128,13 @@
     "source": "real",
     "businesses_mentioned_in_order": [
       "columbia_business_school",
-      "business_school",
-      "consulting",
-      "finance",
-      "academic",
       "active_student_clubs_and_typical_programming",
       "columbia_global_research_and_consulting_grc",
       "columbia_global_research_and_consulting_group",
       "global_research_and_consulting_group",
       "columbia_undergraduate_consulting_club",
-      "undergraduates",
       "columbia_graduate_consulting_club",
-      "graduate_consulting",
-      "graduate_students",
-      "case_practice",
-      "finance_and_investing_clubs"
+      "case_practice"
     ],
     "cited_urls": [
       "https://undergrad.admissions.columbia.edu/studentgroup/columbia-undergraduate-consulting-club",
@@ -185,12 +152,9 @@
     "run": 0,
     "source": "real",
     "businesses_mentioned_in_order": [
-      "finance",
-      "consulting",
       "upcoming_event",
+      "more_events_to_watch",
       "columbia_graduate_consulting_club",
-      "graduate_consulting",
-      "undergraduate_finance",
       "columbia_financial_investment_group_cfig",
       "wat2do",
       "finance_workshop_not_club_run"
@@ -212,9 +176,7 @@
     "source": "real",
     "businesses_mentioned_in_order": [
       "lionhub",
-      "business_school",
-      "columbia_business_school",
-      "arts"
+      "columbia_business_school"
     ],
     "cited_urls": [
       "https://lionhub.columbia.edu/ics_helper?modal=true&embed=1&mode=set&width=850&height=550&TB_iframe=true&TB_context=Subscribe_To_Calendars",
@@ -233,7 +195,6 @@
     "source": "real",
     "businesses_mentioned_in_order": [
       "lionhub",
-      "undergraduates",
       "wat2dos_columbia_events_page",
       "wat2do"
     ],
@@ -251,11 +212,8 @@
     "run": 0,
     "source": "real",
     "businesses_mentioned_in_order": [
-      "academic",
       "best_ways_to_find_club_events",
-      "club_social_media_and_mailing_lists",
-      "arts",
-      "pre_professional"
+      "club_social_media_and_mailing_lists"
     ],
     "cited_urls": [
       "https://eventmanagement.columbia.edu/content/our-event-management-system-ems",
@@ -272,15 +230,12 @@
     "source": "real",
     "businesses_mentioned_in_order": [
       "lionhub",
-      "browse_student_organizations",
       "club_pages_and_social_media",
-      "website",
       "columbias_university_events_calendar",
       "university_events_calendar",
       "activities_day",
       "if_youre_a_graduate_student",
-      "sps_engage_school_of_professional_studies",
-      "business_school"
+      "sps_engage_school_of_professional_studies"
     ],
     "cited_urls": [
       "https://lionhub.columbia.edu/events",
@@ -300,8 +255,7 @@
     "source": "real",
     "businesses_mentioned_in_order": [
       "university_life",
-      "university_life_weekly",
-      "arts"
+      "university_life_weekly"
     ],
     "cited_urls": [
       "https://universitylife.columbia.edu/events",
@@ -322,7 +276,6 @@
       "wat2do",
       "university_lifes_events_calendar",
       "university_life",
-      "saturday_december_12",
       "gospel_choir_final_concert",
       "postcrypt_coffeehouse"
     ],
@@ -342,10 +295,7 @@
     "run": 0,
     "source": "real",
     "businesses_mentioned_in_order": [
-      "university_life",
-      "academic",
-      "performing_arts",
-      "arts"
+      "university_life"
     ],
     "cited_urls": [
       "https://undergrad.admissions.columbia.edu/life/here/clubs/listings",
@@ -364,10 +314,8 @@
     "source": "real",
     "businesses_mentioned_in_order": [
       "lionhub",
-      "app",
       "activities_day",
       "student_group_lists",
-      "academic",
       "club_social_media_and_mailing_lists"
     ],
     "cited_urls": [
@@ -386,18 +334,12 @@
     "run": 0,
     "source": "real",
     "businesses_mentioned_in_order": [
-      "consulting",
-      "finance",
-      "academic",
       "campus_event_platforms",
-      "finance_clubs",
       "columbia_undergraduate_consulting_club",
       "columbia_financial_investment_group_cfig",
-      "website",
       "lionhub",
       "columbia_business_school_clubs",
       "columbia_business_school",
-      "business_school",
       "club_newsletters_and_social_media"
     ],
     "cited_urls": [
@@ -421,17 +363,11 @@
     "businesses_mentioned_in_order": [
       "lionhub",
       "lionhubs_student_group_directory",
-      "consulting",
-      "finance",
       "columbia_financial_investment_group_cfig",
       "global_research_and_consulting_group",
-      "graduate_students",
       "columbia_graduate_consulting_club",
-      "graduate_consulting",
-      "website",
       "columbia_business_schools_club_directory",
-      "columbia_business_school",
-      "business_school"
+      "columbia_business_school"
     ],
     "cited_urls": [
       "https://lionhub.columbia.edu/club_signup?view=all",
@@ -448,12 +384,7 @@
     "engine": "google_ai_mode",
     "run": 0,
     "source": "real",
-    "businesses_mentioned_in_order": [
-      "academic",
-      "performing_arts",
-      "arts",
-      "pre_professional"
-    ],
+    "businesses_mentioned_in_order": [],
     "cited_urls": [
       "https://sipa.campusgroups.com/events",
       "https://undergrad.admissions.columbia.edu/life/here/clubs/listings"
@@ -469,8 +400,7 @@
     "source": "real",
     "businesses_mentioned_in_order": [
       "lionhub",
-      "wat2do",
-      "arts"
+      "wat2do"
     ],
     "cited_urls": [
       "https://lionhub.columbia.edu/events",
@@ -487,15 +417,6 @@
     "source": "real",
     "businesses_mentioned_in_order": [
       "quick_results_from_the_web",
-      "arts",
-      "academic_and_career",
-      "academic",
-      "finance",
-      "arts_music_and_performing_arts",
-      "performing_arts",
-      "theater_and_performance",
-      "athletics_and_recreation",
-      "cultural_identity_and_service",
       "cultural_and_identity_groups"
     ],
     "cited_urls": [
@@ -514,17 +435,10 @@
     "businesses_mentioned_in_order": [
       "clubs_worth_checking_out",
       "tech_and_building",
-      "business_and_careers",
       "columbia_organization_of_rising_entrepreneurs_core",
       "columbia_undergraduate_consulting_club",
-      "consulting",
-      "writing_and_discussion",
       "philolexian_society",
-      "performing_arts",
-      "arts",
       "hobbies_and_meeting_people",
-      "chess",
-      "cultural_community",
       "if_youre_a_graduate_student"
     ],
     "cited_urls": [
@@ -546,12 +460,7 @@
     "run": 0,
     "source": "real",
     "businesses_mentioned_in_order": [
-      "monday_december_14",
-      "december_14",
-      "academic",
-      "columbia_university_gaming_group",
-      "performing_arts",
-      "arts"
+      "columbia_university_gaming_group"
     ],
     "cited_urls": [
       "https://undergrad.admissions.columbia.edu/life/here/clubs/listings",
@@ -574,14 +483,10 @@
       "posada_navidena",
       "postcrypt_coffeehouse",
       "for_chess_players",
-      "chess",
       "columbia_queer_and_asian",
       "hot_choco_night",
-      "monday_december_14",
-      "december_14",
       "columbia_undergraduate_moot_court_team",
-      "holiday_treat_sale",
-      "undergraduate_clubs"
+      "holiday_treat_sale"
     ],
     "cited_urls": [
       "https://columbia.wat2do.io/events/61479",
@@ -601,13 +506,7 @@
     "engine": "google_ai_mode",
     "run": 0,
     "source": "real",
-    "businesses_mentioned_in_order": [
-      "academic_and_pre_professional",
-      "academic",
-      "pre_professional",
-      "arts",
-      "finance"
-    ],
+    "businesses_mentioned_in_order": [],
     "cited_urls": [
       "https://undergrad.admissions.columbia.edu/life/here/clubs/listings",
       "https://undergrad.admissions.columbia.edu/life/here/clubs",
@@ -626,15 +525,12 @@
     "source": "real",
     "businesses_mentioned_in_order": [
       "clubs_worth_checking_out",
-      "chess",
       "columbia_organization_of_rising_entrepreneurs_core",
       "philolexian_society_or_quiz_bowl",
       "philolexian_society",
-      "culture",
       "how_to_get_started",
       "lionhub",
-      "activities_day",
-      "arts"
+      "activities_day"
     ],
     "cited_urls": [
       "https://abc.studentgroups.columbia.edu/content/current-groups",
@@ -651,17 +547,11 @@
     "run": 0,
     "source": "real",
     "businesses_mentioned_in_order": [
-      "consulting",
-      "finance",
-      "consulting_clubs",
       "columbia_undergraduate_consulting_club",
       "columbia_global_research_and_consulting_grc",
       "columbia_global_research_and_consulting_group",
       "global_research_and_consulting_group",
-      "finance_clubs",
-      "columbia_financial_investment_group_cfig",
-      "undergraduate_finance",
-      "pre_professional"
+      "columbia_financial_investment_group_cfig"
     ],
     "cited_urls": [
       "https://undergrad.admissions.columbia.edu/studentgroup/columbia-global-research-and-consulting-group",
@@ -679,19 +569,15 @@
     "run": 0,
     "source": "real",
     "businesses_mentioned_in_order": [
-      "consulting",
       "columbia_undergraduate_consulting_club",
       "columbia_global_research_and_consulting_grc",
       "columbia_consulting_group_ccg",
       "case_practice",
-      "finance",
       "columbia_financial_investment_group_cfig",
       "columbia_alpha_partners_cap",
       "columbia_undergraduate_wealth_management_club",
       "columbia_quant_group",
-      "morningside_investment_club",
-      "undergraduates",
-      "graduate_students"
+      "morningside_investment_club"
     ],
     "cited_urls": [
       "https://www.careereducation.columbia.edu/sites/default/files/DYNS%20Single%20Page%20PDF%20Form.pdf#page=63",
@@ -713,16 +599,8 @@
     "run": 0,
     "source": "real",
     "businesses_mentioned_in_order": [
-      "academic_career_and_pre_professional",
-      "academic",
-      "pre_professional",
       "columbia_university_formula_racing",
-      "athletics_recreation_and_club_sports",
-      "arts",
-      "cultural_identity_religious_and_advocacy",
       "cultural_and_identity_groups",
-      "arts_music_media_and_performance",
-      "hobby_food_and_special_interest",
       "columbia_university_gaming_group"
     ],
     "cited_urls": [
@@ -756,11 +634,7 @@
     "engine": "google_ai_mode",
     "run": 0,
     "source": "real",
-    "businesses_mentioned_in_order": [
-      "academic",
-      "performing_arts",
-      "arts"
-    ],
+    "businesses_mentioned_in_order": [],
     "cited_urls": [
       "https://undergrad.admissions.columbia.edu/life/here/clubs/listings",
       "https://studentgroups.columbia.edu/"
@@ -776,7 +650,6 @@
     "source": "real",
     "businesses_mentioned_in_order": [
       "lionhub",
-      "website",
       "lionlink",
       "browse_by_interest",
       "attend_an_event_or_reach_out",
@@ -799,13 +672,7 @@
     "run": 0,
     "source": "real",
     "businesses_mentioned_in_order": [
-      "monday_december_14",
-      "december_14",
-      "academic",
-      "performing_arts",
-      "arts",
-      "timing_tip_for_this_week",
-      "pre_professional"
+      "timing_tip_for_this_week"
     ],
     "cited_urls": [
       "https://undergrad.admissions.columbia.edu/life/here/clubs/listings",
@@ -829,8 +696,7 @@
       "shortlist_a_few_clubs",
       "check_lionlinks_events_calendar",
       "contact_the_clubs_directly",
-      "columbia_business_school",
-      "business_school"
+      "columbia_business_school"
     ],
     "cited_urls": [
       "https://lionhub.columbia.edu/club_signup",
@@ -847,9 +713,7 @@
     "run": 0,
     "source": "real",
     "businesses_mentioned_in_order": [
-      "activities_day",
-      "pre_professional",
-      "academic"
+      "activities_day"
     ],
     "cited_urls": [
       "https://undergrad.admissions.columbia.edu/life/here/clubs/listings",
@@ -865,11 +729,9 @@
     "run": 0,
     "source": "real",
     "businesses_mentioned_in_order": [
-      "start_with_lionhub",
       "lionhub",
       "go_to_activities_day",
-      "activities_day",
-      "try_a_few_introductory_events"
+      "activities_day"
     ],
     "cited_urls": [
       "https://lionhub.columbia.edu/club_signup?view=all",
@@ -886,10 +748,6 @@
     "run": 0,
     "source": "real",
     "businesses_mentioned_in_order": [
-      "consulting",
-      "finance_clubs",
-      "finance",
-      "pre_professional",
       "notable_clubs_to_look_for",
       "columbia_financial_investment_group_cfig",
       "columbia_alpha_partners_cap",
@@ -900,8 +758,7 @@
       "columbia_global_research_and_consulting_group",
       "global_research_and_consulting_group",
       "columbia_organization_of_rising_entrepreneurs_core",
-      "smart_ways_to_explore_and_join",
-      "academic"
+      "smart_ways_to_explore_and_join"
     ],
     "cited_urls": [
       "https://undergrad.admissions.columbia.edu/life/here/clubs/listings"
@@ -917,18 +774,13 @@
     "source": "real",
     "businesses_mentioned_in_order": [
       "lionhub",
-      "consulting",
-      "finance",
       "if_youre_an_undergraduate",
       "columbia_undergraduate_consulting_club",
       "global_research_and_consulting_group",
       "columbia_financial_investment_group_cfig",
       "columbia_alpha_partners_cap",
       "columbia_quant_group",
-      "columbia_business_school",
-      "business_school",
-      "for_business_school_students",
-      "graduate_consulting"
+      "columbia_business_school"
     ],
     "cited_urls": [
       "https://lionhub.columbia.edu/club_signup?view=all",
@@ -945,12 +797,7 @@
     "engine": "google_ai_mode",
     "run": 0,
     "source": "real",
-    "businesses_mentioned_in_order": [
-      "academic",
-      "pre_professional",
-      "website",
-      "arts"
-    ],
+    "businesses_mentioned_in_order": [],
     "cited_urls": [
       "https://undergrad.admissions.columbia.edu/life/here/clubs/listings",
       "https://sgb.studentgroups.columbia.edu/groups"
@@ -982,12 +829,7 @@
     "run": 0,
     "source": "real",
     "businesses_mentioned_in_order": [
-      "undergraduate_clubs",
-      "pre_professional",
-      "columbia_business_school",
-      "business_school",
-      "academic",
-      "arts"
+      "columbia_business_school"
     ],
     "cited_urls": [
       "https://students.business.columbia.edu/osa/sle/student-clubs/new-club-process"
@@ -1002,13 +844,9 @@
     "run": 0,
     "source": "real",
     "businesses_mentioned_in_order": [
-      "december_14",
       "the_varsity_show",
-      "december_16",
       "kings_crown_shakespeare_troupe",
-      "december_18_at_11_59_p_m",
       "human_rights_working_group",
-      "december_28_at_11_59_p_m",
       "wat2do"
     ],
     "cited_urls": [
@@ -1025,12 +863,7 @@
     "run": 0,
     "source": "real",
     "businesses_mentioned_in_order": [
-      "columbia_business_school",
-      "business_school",
-      "academic",
-      "finance",
-      "performing_arts",
-      "arts"
+      "columbia_business_school"
     ],
     "cited_urls": [
       "https://registrar.columbia.edu/content/academic-calendar",
@@ -1047,16 +880,9 @@
     "run": 0,
     "source": "real",
     "businesses_mentioned_in_order": [
-      "december_10",
       "columbia_graduate_consulting_club",
-      "graduate_consulting",
-      "consulting",
-      "graduate_students",
       "wat2do",
-      "finance",
-      "december_14",
       "the_varsity_show",
-      "december_16",
       "kings_crown_shakespeare_troupe"
     ],
     "cited_urls": [
@@ -1076,13 +902,7 @@
     "source": "real",
     "businesses_mentioned_in_order": [
       "joining_existing_clubs",
-      "undergraduate_clubs",
-      "columbia_business_school",
-      "business_school",
-      "finance",
-      "consulting",
-      "performing_arts",
-      "arts"
+      "columbia_business_school"
     ],
     "cited_urls": [
       "https://students.business.columbia.edu/osa/sle/student-clubs/new-club-process",
@@ -1098,9 +918,7 @@
     "run": 0,
     "source": "real",
     "businesses_mentioned_in_order": [
-      "undergraduate_clubs",
-      "columbia_undergraduate_wealth_management_club",
-      "website"
+      "columbia_undergraduate_wealth_management_club"
     ],
     "cited_urls": [
       "https://www.reddit.com/r/columbia/comments/1hou91o",
@@ -1117,15 +935,9 @@
     "run": 0,
     "source": "real",
     "businesses_mentioned_in_order": [
-      "consulting",
-      "finance_clubs",
-      "finance",
       "how_recruitment_typically_works_at_columbia",
       "columbia_graduate_consulting_club",
-      "graduate_consulting",
-      "academic",
-      "columbia_business_school",
-      "business_school"
+      "columbia_business_school"
     ],
     "cited_urls": [
       "https://students.business.columbia.edu/osa/sle/student-clubs/new-club-process",
@@ -1145,15 +957,10 @@
       "columbia_global_research_and_consulting_grc",
       "columbia_global_research_and_consulting_group",
       "global_research_and_consulting_group",
-      "consulting",
       "columbia_undergraduate_wealth_management_club",
-      "undergraduate_finance",
-      "finance",
       "columbia_financial_investment_group_cfig",
       "columbia_graduate_consulting_club",
-      "graduate_consulting",
-      "columbia_business_school",
-      "business_school"
+      "columbia_business_school"
     ],
     "cited_urls": [
       "https://columbiagrc.com/recruitment",
@@ -1174,9 +981,7 @@
     "businesses_mentioned_in_order": [
       "joining_existing_clubs",
       "lionhub",
-      "columbia_business_school",
-      "business_school",
-      "finance"
+      "columbia_business_school"
     ],
     "cited_urls": [
       "https://undergrad.admissions.columbia.edu/life/here/clubs/listings",
@@ -1196,7 +1001,6 @@
       "wat2do",
       "wat2dos_columbia_club_positions_page",
       "the_varsity_show",
-      "december_14",
       "human_rights_working_group"
     ],
     "cited_urls": [
@@ -1214,10 +1018,8 @@
     "run": 0,
     "source": "real",
     "businesses_mentioned_in_order": [
-      "website",
       "activities_day",
-      "columbia_business_school",
-      "business_school"
+      "columbia_business_school"
     ],
     "cited_urls": [
       "https://undergrad.admissions.columbia.edu/life/here/clubs/listings",
@@ -1234,8 +1036,7 @@
     "run": 0,
     "source": "real",
     "businesses_mentioned_in_order": [
-      "lionhub",
-      "website"
+      "lionhub"
     ],
     "cited_urls": [
       "https://lionhub.columbia.edu/club_signup",
@@ -1268,7 +1069,6 @@
     "source": "real",
     "businesses_mentioned_in_order": [
       "lionhub",
-      "website",
       "columbia_undergraduate_wealth_management_club",
       "columbias_governing_board_directories"
     ],
@@ -1287,11 +1087,7 @@
     "run": 0,
     "source": "real",
     "businesses_mentioned_in_order": [
-      "academic",
-      "performing_arts",
-      "arts",
-      "activities_day",
-      "finance"
+      "activities_day"
     ],
     "cited_urls": [
       "https://undergrad.admissions.columbia.edu/life/here/clubs/listings",
@@ -1330,13 +1126,9 @@
     "run": 0,
     "source": "real",
     "businesses_mentioned_in_order": [
-      "consulting",
-      "finance",
       "columbia_consulting_group_ccg",
       "columbia_graduate_consulting_club",
-      "graduate_consulting",
-      "practical_way_to_keep_track",
-      "pre_professional"
+      "practical_way_to_keep_track"
     ],
     "cited_urls": [
       "https://students.business.columbia.edu/osa/sle/slr/finance-policies-procedures",
@@ -1354,17 +1146,13 @@
     "run": 0,
     "source": "real",
     "businesses_mentioned_in_order": [
-      "undergraduates",
       "lionhub",
-      "consulting",
-      "finance",
       "columbia_global_research_and_consulting_grc",
       "columbia_global_research_and_consulting_group",
       "global_research_and_consulting_group",
       "columbia_financial_investment_group_cfig",
       "columbia_undergraduate_wealth_management_club",
-      "columbia_business_school",
-      "business_school"
+      "columbia_business_school"
     ],
     "cited_urls": [
       "https://lionhub.columbia.edu/club_signup",
@@ -1384,10 +1172,7 @@
     "source": "real",
     "businesses_mentioned_in_order": [
       "lionhub",
-      "app",
-      "columbia_business_school",
-      "business_school",
-      "consulting"
+      "columbia_business_school"
     ],
     "cited_urls": [
       "https://lionhub.columbia.edu/",
@@ -1406,8 +1191,7 @@
     "run": 0,
     "source": "real",
     "businesses_mentioned_in_order": [
-      "lionhub",
-      "website"
+      "lionhub"
     ],
     "cited_urls": [
       "https://lionhub.columbia.edu/club_signup",
@@ -1423,9 +1207,7 @@
     "run": 0,
     "source": "real",
     "businesses_mentioned_in_order": [
-      "app",
-      "university_events_calendar",
-      "arts"
+      "university_events_calendar"
     ],
     "cited_urls": [
       "https://www.cuit.columbia.edu/event-calendar-service",
@@ -1442,8 +1224,6 @@
     "source": "real",
     "businesses_mentioned_in_order": [
       "lionhub",
-      "app",
-      "undergraduates",
       "columbia_university_events_calendar",
       "university_events_calendar",
       "sps_engage_school_of_professional_studies"
@@ -1462,10 +1242,8 @@
     "run": 0,
     "source": "real",
     "businesses_mentioned_in_order": [
-      "app",
       "sps_engage_school_of_professional_studies",
       "columbia_business_school",
-      "business_school",
       "university_events_calendar"
     ],
     "cited_urls": [
@@ -1485,8 +1263,6 @@
     "source": "real",
     "businesses_mentioned_in_order": [
       "lionhub",
-      "app",
-      "undergraduates",
       "sps_engage_school_of_professional_studies"
     ],
     "cited_urls": [
@@ -1504,8 +1280,6 @@
     "source": "real",
     "businesses_mentioned_in_order": [
       "lionhub",
-      "app",
-      "undergraduates",
       "sps_engage_school_of_professional_studies"
     ],
     "cited_urls": [
@@ -1525,11 +1299,7 @@
     "run": 0,
     "source": "real",
     "businesses_mentioned_in_order": [
-      "lionhub",
-      "app",
-      "undergraduates",
-      "arts",
-      "culture"
+      "lionhub"
     ],
     "cited_urls": [
       "https://apps.apple.com/sc/app/columbia-lionhub/id6789559102",
@@ -1544,11 +1314,7 @@
     "engine": "google_ai_mode",
     "run": 0,
     "source": "real",
-    "businesses_mentioned_in_order": [
-      "consulting",
-      "finance",
-      "app"
-    ],
+    "businesses_mentioned_in_order": [],
     "cited_urls": [
       "https://apps.apple.com/us/app/columbia-lionhub/id6789559102",
       "https://www.instagram.com/p/DdEqtZQGyzK/",
@@ -1565,11 +1331,7 @@
     "run": 0,
     "source": "real",
     "businesses_mentioned_in_order": [
-      "consulting",
-      "finance",
-      "columbia_business_school",
-      "business_school",
-      "app"
+      "columbia_business_school"
     ],
     "cited_urls": [
       "https://www.gs.columbia.edu/sites/www.gs.columbia.edu/files/content/Documents/columbia-gs-international-student-guide-to-columbia.pdf#page=6",
@@ -1585,12 +1347,9 @@
     "run": 0,
     "source": "real",
     "businesses_mentioned_in_order": [
-      "app",
       "lionhub",
-      "undergraduates",
       "sps_engage_school_of_professional_studies",
-      "columbia_business_school",
-      "business_school"
+      "columbia_business_school"
     ],
     "cited_urls": [
       "https://groups.gsb.columbia.edu/ics_helper?modal=true&embed=1&mode=set&width=850&height=550&TB_iframe=true&TB_context=Subscribe_To_Calendars",
@@ -1607,10 +1366,8 @@
     "source": "real",
     "businesses_mentioned_in_order": [
       "lionhub",
-      "app",
       "columbia_university_events_calendar",
       "university_events_calendar",
-      "website",
       "sps_engage_school_of_professional_studies"
     ],
     "cited_urls": [
@@ -1628,8 +1385,7 @@
     "run": 0,
     "source": "real",
     "businesses_mentioned_in_order": [
-      "university_life",
-      "arts"
+      "university_life"
     ],
     "cited_urls": [
       "https://eventmanagement.columbia.edu/content/our-event-management-system-ems",
@@ -1648,8 +1404,6 @@
     "source": "real",
     "businesses_mentioned_in_order": [
       "lionhub",
-      "app",
-      "undergraduates",
       "sps_engage_school_of_professional_studies"
     ],
     "cited_urls": [
@@ -1668,11 +1422,7 @@
     "businesses_mentioned_in_order": [
       "university_life",
       "columbia_business_school_clubs",
-      "columbia_business_school",
-      "business_school",
-      "performing_arts",
-      "arts",
-      "pre_professional"
+      "columbia_business_school"
     ],
     "cited_urls": [
       "https://undergrad.admissions.columbia.edu/life/here/clubs/listings",
@@ -1710,10 +1460,8 @@
       "university_life",
       "activities_day",
       "sps_engage_school_of_professional_studies",
-      "app",
       "for_sps_students",
-      "columbia_business_school",
-      "business_school"
+      "columbia_business_school"
     ],
     "cited_urls": [
       "https://universitylife.columbia.edu/events",
@@ -1730,9 +1478,7 @@
     "run": 0,
     "source": "real",
     "businesses_mentioned_in_order": [
-      "lionhub",
-      "app",
-      "undergraduates"
+      "lionhub"
     ],
     "cited_urls": [
       "https://apps.apple.com/us/app/columbia-lionhub/id6789559102?platform=ipad"
@@ -1747,14 +1493,8 @@
     "run": 0,
     "source": "real",
     "businesses_mentioned_in_order": [
-      "app",
       "columbia_business_school",
-      "business_school",
-      "finance",
-      "consulting",
       "sps_engage_school_of_professional_studies",
-      "pre_professional",
-      "finance_clubs",
       "columbia_undergraduate_consulting_club",
       "columbia_financial_investment_group_cfig",
       "columbia_quant_group",
@@ -1780,10 +1520,7 @@
     "businesses_mentioned_in_order": [
       "wat2do",
       "columbia_financial_investment_group_cfig",
-      "consulting",
-      "columbia_business_school",
-      "business_school",
-      "for_club_events"
+      "columbia_business_school"
     ],
     "cited_urls": [
       "https://columbia.wat2do.io/clubs",
@@ -1801,8 +1538,6 @@
     "businesses_mentioned_in_order": [
       "lionhub",
       "sps_engage_school_of_professional_studies",
-      "arts",
-      "academic",
       "practical_tips_for_finding_events"
     ],
     "cited_urls": [
@@ -1824,9 +1559,7 @@
     "source": "real",
     "businesses_mentioned_in_order": [
       "lionhub",
-      "if_youre_an_undergraduate",
-      "website",
-      "app"
+      "if_youre_an_undergraduate"
     ],
     "cited_urls": [
       "https://esc.studentgroups.columbia.edu/",
@@ -1843,7 +1576,6 @@
     "run": 0,
     "source": "real",
     "businesses_mentioned_in_order": [
-      "arts",
       "columbia_greenmarket",
       "the_forum",
       "arts_performances_and_shopping",
@@ -1890,12 +1622,8 @@
     "run": 0,
     "source": "real",
     "businesses_mentioned_in_order": [
-      "student_theater",
-      "arts",
-      "theater_and_performance",
       "dogfight",
       "arts_initiative",
-      "december_14",
       "columbia_university_events_calendar",
       "university_events_calendar",
       "the_play_of_herod",
@@ -1916,13 +1644,11 @@
     "run": 0,
     "source": "real",
     "businesses_mentioned_in_order": [
-      "saturday_december_12",
       "this_weekend",
       "jazz_and_world_music_festival",
       "columbia_gospel_choir_concert",
       "wat2do",
       "holiday_choral_concert",
-      "arts",
       "poetry_reading_with_rae_armantrout",
       "holiday_market",
       "the_forum",
@@ -1948,9 +1674,7 @@
     "source": "real",
     "businesses_mentioned_in_order": [
       "alfred_lerner_hall",
-      "arts",
       "butler_library",
-      "culture",
       "arts_initiative",
       "miller_theatre",
       "wallach_art_gallery"
@@ -1972,17 +1696,8 @@
     "run": 0,
     "source": "real",
     "businesses_mentioned_in_order": [
-      "try_a_few_student_clubs",
-      "hang_out_on_low_steps",
-      "see_a_student_performance",
-      "go_to_a_basketball_game",
-      "find_your_favorite_study_spot",
       "butler_library",
-      "check_out_the_makerspace",
-      "watch_for_campus_traditions",
-      "the_varsity_show",
-      "go_to_residence_hall_events",
-      "academic"
+      "the_varsity_show"
     ],
     "cited_urls": [
       "https://undergrad.admissions.columbia.edu/sites/default/files/2023-08/Columbia%20Undergraduate%20Admissions%20Viewbook%202023_Web.pdf#page=67",
@@ -2002,17 +1717,10 @@
     "run": 0,
     "source": "real",
     "businesses_mentioned_in_order": [
-      "consulting",
-      "finance",
       "undergraduate_clubs_and_hands_on_work",
-      "undergraduate_clubs",
       "columbia_financial_investment_group_cfig",
-      "undergraduate_finance",
       "columbia_undergraduate_consulting_club",
-      "graduate_and_business_school_activities",
-      "business_school",
-      "columbia_business_school",
-      "career_and_networking_events"
+      "columbia_business_school"
     ],
     "cited_urls": [
       "https://undergrad.admissions.columbia.edu/studentgroup/columbia-undergraduate-consulting-club",
@@ -2029,19 +1737,14 @@
     "run": 0,
     "source": "real",
     "businesses_mentioned_in_order": [
-      "consulting",
-      "finance",
       "columbia_consulting_group_ccg",
       "global_research_and_consulting_group",
       "columbia_graduate_consulting_club",
-      "graduate_consulting",
-      "graduate_students",
       "case_practice",
       "columbia_financial_investment_group_cfig",
       "columbia_undergraduate_wealth_management_club",
       "columbia_business_school_clubs",
       "columbia_business_school",
-      "business_school",
       "a_good_way_to_start"
     ],
     "cited_urls": [
@@ -2063,11 +1766,8 @@
     "run": 0,
     "source": "real",
     "businesses_mentioned_in_order": [
-      "arts",
-      "culture",
       "wallach_art_gallery",
       "miller_theatre",
-      "academic",
       "columbia_university_visitors_center",
       "columbia_greenmarket",
       "columbia_university_libraries"
@@ -2092,8 +1792,7 @@
     "businesses_mentioned_in_order": [
       "wat2dos_columbia_events_page",
       "wat2do",
-      "lionlink",
-      "arts"
+      "lionlink"
     ],
     "cited_urls": [
       "https://columbia.wat2do.io/events",
@@ -2110,8 +1809,6 @@
     "source": "real",
     "businesses_mentioned_in_order": [
       "ways_to_find_campus_happenings",
-      "arts",
-      "culture",
       "miller_theatre",
       "wallach_art_gallery",
       "the_forum"
@@ -2132,7 +1829,6 @@
     "source": "real",
     "businesses_mentioned_in_order": [
       "university_events_calendar",
-      "arts",
       "lionlink",
       "arts_initiative_calendar",
       "arts_initiative",
@@ -2159,8 +1855,7 @@
       "columbia_university_events_calendar",
       "university_events_calendar",
       "university_life",
-      "wallach_art_gallery",
-      "arts"
+      "wallach_art_gallery"
     ],
     "cited_urls": [
       "https://www.cuit.columbia.edu/event-calendar-service",
@@ -2182,12 +1877,7 @@
       "university_life_weekly",
       "university_life",
       "arts_initiative_calendar",
-      "arts",
       "arts_initiative",
-      "saturday_december_12",
-      "monday_december_14",
-      "december_14",
-      "thursday_friday_december_17_18",
       "holiday_market"
     ],
     "cited_urls": [
@@ -2214,8 +1904,7 @@
       "activities_day",
       "campus_hubs_and_residential_spaces",
       "alfred_lerner_hall",
-      "your_residence_hall",
-      "arts"
+      "your_residence_hall"
     ],
     "cited_urls": [
       "https://universitylife.columbia.edu/events",
@@ -2238,8 +1927,7 @@
       "check_university_lifes_upcoming_events",
       "watch_your_columbia_email",
       "go_to_activities_fairs",
-      "activities_day",
-      "arts"
+      "activities_day"
     ],
     "cited_urls": [
       "https://www.gs.columbia.edu/content/student-organizations",
@@ -2256,11 +1944,7 @@
     "run": 0,
     "source": "real",
     "businesses_mentioned_in_order": [
-      "consulting",
-      "finance",
-      "business_school",
-      "columbia_business_school",
-      "finance_clubs"
+      "columbia_business_school"
     ],
     "cited_urls": [
       "https://events.business.columbia.edu/",
@@ -2277,9 +1961,6 @@
     "run": 0,
     "source": "real",
     "businesses_mentioned_in_order": [
-      "check_lionshares_events_tab",
-      "consulting",
-      "follow_relevant_student_clubs",
       "columbia_undergraduate_consulting_club",
       "columbia_global_research_and_consulting_grc",
       "columbia_global_research_and_consulting_group",
@@ -2287,10 +1968,7 @@
       "columbia_financial_investment_group_cfig",
       "columbia_quant_group",
       "columbia_business_school",
-      "business_school",
-      "use_your_schools_own_channels_too",
-      "sps_engage_school_of_professional_studies",
-      "finance"
+      "sps_engage_school_of_professional_studies"
     ],
     "cited_urls": [
       "https://www.careereducation.columbia.edu/sites/default/files/DYNS%20Single%20Page%20PDF%20Form.pdf#page=90",
@@ -2310,7 +1988,6 @@
     "source": "real",
     "businesses_mentioned_in_order": [
       "university_life",
-      "arts",
       "arts_initiative",
       "columbia_university_events_calendar",
       "university_events_calendar"
@@ -2348,10 +2025,7 @@
     "run": 1,
     "source": "real",
     "businesses_mentioned_in_order": [
-      "upcoming_student_organization_events_teachers_college",
-      "academic",
-      "performing_arts",
-      "arts"
+      "upcoming_student_organization_events_teachers_college"
     ],
     "cited_urls": [
       "https://undergrad.admissions.columbia.edu/life/here/clubs/listings",
@@ -2367,14 +2041,11 @@
     "run": 1,
     "source": "real",
     "businesses_mentioned_in_order": [
-      "saturday_december_12",
       "uptown_vocal_final_concert",
       "colab_x_molab_showcase",
       "posada_navidena",
       "mexican_students_association_and_chicanx_caucus",
       "wat2do",
-      "monday_december_14",
-      "december_14",
       "holiday_treat_sale",
       "columbia_undergraduate_moot_court_team",
       "hot_choco_night",
@@ -2399,12 +2070,8 @@
       "university_life",
       "activities_day",
       "campus_community_and_wellness",
-      "december_14",
       "arts_culture_and_roundtables",
-      "arts",
-      "culture",
-      "world_and_jazz_music_fest",
-      "skills_and_workshops"
+      "world_and_jazz_music_fest"
     ],
     "cited_urls": [
       "https://universitylife.columbia.edu/events",
@@ -2421,7 +2088,6 @@
     "run": 1,
     "source": "real",
     "businesses_mentioned_in_order": [
-      "saturday_december_12",
       "frida_screening",
       "wat2do",
       "uptown_vocal_final_concert",
@@ -2430,9 +2096,7 @@
       "mexican_students_association_and_chicanx_caucus",
       "postcrypt_coffeehouse",
       "postcrypt_coffeehouse_bluegrass_ensemble",
-      "sunday_december_13",
-      "chess_tournament",
-      "chess"
+      "chess_tournament"
     ],
     "cited_urls": [
       "https://columbia.wat2do.io/events/66219",
@@ -2452,9 +2116,7 @@
     "run": 1,
     "source": "real",
     "businesses_mentioned_in_order": [
-      "university_life",
-      "arts",
-      "academic"
+      "university_life"
     ],
     "cited_urls": [
       "https://www.cc-seas.columbia.edu/orientation/firstyear",
@@ -2472,12 +2134,8 @@
     "businesses_mentioned_in_order": [
       "cu_sign",
       "lionhub",
-      "culture",
       "columbia_university_gaming_group",
-      "activities_day",
-      "performing_arts",
-      "arts",
-      "app"
+      "activities_day"
     ],
     "cited_urls": [
       "https://news.columbia.edu/news/learn-new-language-and-culture-cu-sign",
@@ -2495,10 +2153,7 @@
     "run": 1,
     "source": "real",
     "businesses_mentioned_in_order": [
-      "consulting",
-      "finance",
-      "columbia_business_school",
-      "business_school"
+      "columbia_business_school"
     ],
     "cited_urls": [
       "https://students.business.columbia.edu/office-of-student-affairs/student-life-and-engagement/student-clubs"
@@ -2513,11 +2168,7 @@
     "run": 1,
     "source": "real",
     "businesses_mentioned_in_order": [
-      "finance",
-      "consulting",
-      "columbia_graduate_consulting_club",
-      "graduate_consulting",
-      "website"
+      "columbia_graduate_consulting_club"
     ],
     "cited_urls": [
       "https://events.business.columbia.edu/event/30th-annual-csima-conference-co-hosted-heilbrunn-center-graham-dodd-investing",
@@ -2571,9 +2222,7 @@
     "source": "real",
     "businesses_mentioned_in_order": [
       "lionlink",
-      "university_life",
-      "arts",
-      "pre_professional"
+      "university_life"
     ],
     "cited_urls": [
       "https://universitylife.columbia.edu/events",
@@ -2597,7 +2246,6 @@
       "wat2do",
       "columbias_university_life_calendar",
       "university_life",
-      "graduate_students",
       "activities_day"
     ],
     "cited_urls": [
@@ -2616,8 +2264,7 @@
     "run": 1,
     "source": "real",
     "businesses_mentioned_in_order": [
-      "university_life",
-      "arts"
+      "university_life"
     ],
     "cited_urls": [],
     "raw_text": "Check Columbia's main student engagement portal, campus event calendars, and student organization pages to spot club meetings, socials, and activities happening this week.\n\n- Campus engagement portals: Search for Columbia's official student organization hub (such as University Life or student activities listings) to filter upcoming club events by date and category.\n- School-specific calendars: Check calendars for Columbia College, SEAS (Columbia Engineering), or your specific school, since many student groups post department-backed or building-specific events there.\n- Student media and publications: Look at campus outlets like Columbia Daily Spectator or Bwog for roundups, open meetings, and last-minute happenings around campus.\n- Club social feeds: Check Instagram accounts and mailing lists for clubs you already follow, as groups often announce casual meetups, study breaks, or end-of-semester hangouts directly there.\n\nIf you share:\n\n- Your specific school or program (like Columbia College, SEAS, or GS)\n- The types of clubs you like (career, arts, sports, cultural, or social)\n\nI can help you narrow down where to look and what to check out.\n\nAI can make mistakes, so double-check responses",
@@ -2635,9 +2282,7 @@
       "wat2do",
       "columbias_university_events_calendar",
       "university_events_calendar",
-      "academic",
-      "gospel_choir_final_concert",
-      "saturday_december_12"
+      "gospel_choir_final_concert"
     ],
     "cited_urls": [
       "https://lionhub.columbia.edu/events",
@@ -2654,10 +2299,7 @@
     "engine": "google_ai_mode",
     "run": 1,
     "source": "real",
-    "businesses_mentioned_in_order": [
-      "arts",
-      "pre_professional"
-    ],
+    "businesses_mentioned_in_order": [],
     "cited_urls": [
       "https://eventmanagement.columbia.edu/content/student-events",
       "https://columbiaigb.campusgroups.com/ics_helper?modal=true&embed=1&mode=set&width=850&height=550&TB_iframe=true"
@@ -2676,8 +2318,7 @@
       "activities_day",
       "activities_board_at_columbias_group_list",
       "columbias_student_events_calendar",
-      "lionlink",
-      "arts"
+      "lionlink"
     ],
     "cited_urls": [
       "https://lionhub.columbia.edu/club_signup?view=all",
@@ -2696,14 +2337,8 @@
     "run": 1,
     "source": "real",
     "businesses_mentioned_in_order": [
-      "consulting",
-      "finance",
       "columbia_business_school",
-      "business_school",
-      "graduate_and_business_school_events",
       "undergraduate_clubs_and_student_engagement",
-      "undergraduate_clubs",
-      "pre_professional",
       "columbia_financial_investment_group_cfig",
       "columbia_undergraduate_consulting_club",
       "columbia_global_research_and_consulting_grc",
@@ -2729,18 +2364,10 @@
     "source": "real",
     "businesses_mentioned_in_order": [
       "lionhub",
-      "consulting",
-      "finance",
-      "undergraduate_clubs",
-      "pre_professional",
       "columbia_undergraduate_consulting_club",
       "global_research_and_consulting_group",
       "columbia_financial_investment_group_cfig",
-      "graduate_consulting",
       "columbia_graduate_consulting_club",
-      "website",
-      "graduate_students",
-      "business_school",
       "more_career_events"
     ],
     "cited_urls": [
@@ -2759,9 +2386,7 @@
     "engine": "google_ai_mode",
     "run": 1,
     "source": "real",
-    "businesses_mentioned_in_order": [
-      "arts"
-    ],
+    "businesses_mentioned_in_order": [],
     "cited_urls": [
       "https://eventmanagement.columbia.edu/content/our-event-management-system-ems",
       "https://sipa.campusgroups.com/home_login",
@@ -2797,15 +2422,7 @@
     "source": "real",
     "businesses_mentioned_in_order": [
       "quick_results_from_the_web",
-      "culture",
-      "academic_and_pre_professional",
-      "academic",
-      "pre_professional",
-      "publications_and_media",
-      "cultural_and_identity_groups",
-      "sports_and_recreation",
-      "special_interests_and_service",
-      "chess"
+      "cultural_and_identity_groups"
     ],
     "cited_urls": [
       "https://perec.columbia.edu/club-sports",
@@ -2824,18 +2441,8 @@
     "source": "real",
     "businesses_mentioned_in_order": [
       "meeting_people_over_hobbies",
-      "chess",
-      "writing_and_discussion",
       "philolexian_society",
-      "tech_and_science",
-      "business_and_careers",
-      "columbia_venture_partners_cvp",
-      "culture_and_community",
-      "culture",
-      "arts",
-      "performing_arts",
-      "academic",
-      "graduate_students"
+      "columbia_venture_partners_cvp"
     ],
     "cited_urls": [
       "https://abc.studentgroups.columbia.edu/content/current-groups",
@@ -2851,11 +2458,7 @@
     "run": 1,
     "source": "real",
     "businesses_mentioned_in_order": [
-      "academic",
-      "pre_professional",
-      "columbia_organization_of_rising_entrepreneurs_core",
-      "athletics_and_recreation",
-      "arts"
+      "columbia_organization_of_rising_entrepreneurs_core"
     ],
     "cited_urls": [
       "https://undergrad.admissions.columbia.edu/life/here/clubs/listings",
@@ -2871,11 +2474,6 @@
     "run": 1,
     "source": "real",
     "businesses_mentioned_in_order": [
-      "games_and_hobbies",
-      "chess",
-      "academic_and_professional",
-      "academic",
-      "culture",
       "lionhub",
       "columbia_university_formula_racing",
       "wat2do"
@@ -2895,10 +2493,6 @@
     "run": 1,
     "source": "real",
     "businesses_mentioned_in_order": [
-      "arts",
-      "pre_professional",
-      "finance",
-      "consulting",
       "columbia_financial_investment_group_cfig"
     ],
     "cited_urls": [
@@ -2917,15 +2511,10 @@
     "businesses_mentioned_in_order": [
       "clubs_worth_checking_out",
       "for_low_pressure_fun",
-      "chess",
-      "for_conversation_and_creativity",
       "philolexian_society",
       "for_tech_and_building",
       "tech_and_building",
-      "for_arts_and_performance",
-      "arts",
       "for_finding_community",
-      "for_service",
       "how_to_get_started",
       "go_to_an_activities_fair"
     ],
@@ -2948,17 +2537,11 @@
     "run": 1,
     "source": "real",
     "businesses_mentioned_in_order": [
-      "pre_professional",
-      "consulting",
-      "finance",
-      "consulting_clubs",
       "columbia_undergraduate_consulting_club",
       "columbia_global_research_and_consulting_grc",
       "columbia_global_research_and_consulting_group",
       "global_research_and_consulting_group",
-      "finance_and_investing_clubs",
       "columbia_financial_investment_group_cfig",
-      "undergraduate_finance",
       "columbia_quant_group",
       "columbia_venture_partners_cvp",
       "columbia_undergraduate_wealth_management_club",
@@ -2980,13 +2563,11 @@
     "run": 1,
     "source": "real",
     "businesses_mentioned_in_order": [
-      "consulting",
       "columbia_global_research_and_consulting_grc",
       "columbia_global_research_and_consulting_group",
       "global_research_and_consulting_group",
       "lionhub",
       "columbia_undergraduate_consulting_club",
-      "finance",
       "columbia_financial_investment_group_cfig",
       "columbia_alpha_partners_cap",
       "columbia_undergraduate_wealth_management_club",
@@ -3011,14 +2592,7 @@
     "run": 1,
     "source": "real",
     "businesses_mentioned_in_order": [
-      "academic_and_pre_professional",
-      "academic",
-      "pre_professional",
-      "athletics_and_recreation",
       "columbia_university_formula_racing",
-      "cultural_identity_and_service",
-      "arts_media_and_hobby_clubs",
-      "arts",
       "columbia_university_gaming_group"
     ],
     "cited_urls": [
@@ -3036,8 +2610,7 @@
     "run": 1,
     "source": "real",
     "businesses_mentioned_in_order": [
-      "lionhub",
-      "graduate_students"
+      "lionhub"
     ],
     "cited_urls": [
       "https://lionhub.columbia.edu/club_signup?order=name_asc&view=all",
@@ -3053,10 +2626,7 @@
     "run": 1,
     "source": "real",
     "businesses_mentioned_in_order": [
-      "activities_day",
-      "arts",
-      "academic",
-      "pre_professional"
+      "activities_day"
     ],
     "cited_urls": [
       "https://www.gs.columbia.edu/events/activities-day-columbia-club-fair",
@@ -3096,11 +2666,6 @@
     "run": 1,
     "source": "real",
     "businesses_mentioned_in_order": [
-      "december_14",
-      "academic",
-      "pre_professional",
-      "performing_arts",
-      "arts",
       "arts_initiative",
       "dogfight",
       "the_play_of_herod",
@@ -3124,8 +2689,7 @@
     "businesses_mentioned_in_order": [
       "lionhub",
       "if_youre_an_undergraduate",
-      "if_youre_a_graduate_student",
-      "academic"
+      "if_youre_a_graduate_student"
     ],
     "cited_urls": [
       "https://lionhub.columbia.edu/club_signup",
@@ -3142,9 +2706,7 @@
     "run": 1,
     "source": "real",
     "businesses_mentioned_in_order": [
-      "arts",
-      "cultural_and_identity_groups",
-      "pre_professional"
+      "cultural_and_identity_groups"
     ],
     "cited_urls": [
       "https://undergrad.admissions.columbia.edu/life/here/clubs"
@@ -3160,11 +2722,8 @@
     "source": "real",
     "businesses_mentioned_in_order": [
       "lionhub",
-      "search_the_lionhub_groups_directory",
       "browse_by_interest",
-      "go_to_an_activities_fair",
-      "undergraduate_clubs",
-      "culture"
+      "go_to_an_activities_fair"
     ],
     "cited_urls": [
       "https://lionhub.columbia.edu/club_signup?order=name_asc&view=all",
@@ -3182,11 +2741,7 @@
     "run": 1,
     "source": "real",
     "businesses_mentioned_in_order": [
-      "consulting",
-      "finance_clubs",
-      "finance",
       "ways_to_find_clubs",
-      "graduate_consulting",
       "columbia_graduate_consulting_club",
       "columbia_undergraduate_consulting_club",
       "examples_listed_in_columbias_directory",
@@ -3194,8 +2749,7 @@
       "columbia_global_research_and_consulting_grc",
       "columbia_global_research_and_consulting_group",
       "global_research_and_consulting_group",
-      "columbia_venture_partners_cvp",
-      "academic"
+      "columbia_venture_partners_cvp"
     ],
     "cited_urls": [
       "https://undergrad.admissions.columbia.edu/studentgroup/columbia-undergraduate-consulting-club",
@@ -3213,9 +2767,6 @@
     "source": "real",
     "businesses_mentioned_in_order": [
       "if_youre_an_undergraduate",
-      "pre_professional",
-      "consulting",
-      "finance",
       "columbia_undergraduate_consulting_club",
       "columbia_global_research_and_consulting_grc",
       "columbia_global_research_and_consulting_group",
@@ -3223,13 +2774,8 @@
       "columbia_financial_investment_group_cfig",
       "columbia_quant_group",
       "columbia_undergraduate_wealth_management_club",
-      "check_how_each_club_recruits",
-      "website",
-      "meet_people_at_an_activities_fair",
       "activities_day",
-      "columbia_business_school",
-      "business_school",
-      "graduate_consulting"
+      "columbia_business_school"
     ],
     "cited_urls": [
       "https://abc.studentgroups.columbia.edu/content/current-groups",
@@ -3247,9 +2793,7 @@
     "run": 1,
     "source": "real",
     "businesses_mentioned_in_order": [
-      "academic",
-      "ways_to_find_clubs",
-      "arts"
+      "ways_to_find_clubs"
     ],
     "cited_urls": [
       "https://undergrad.admissions.columbia.edu/life/here/clubs/listings",
@@ -3283,15 +2827,8 @@
     "run": 1,
     "source": "real",
     "businesses_mentioned_in_order": [
-      "pre_professional",
       "joining_existing_student_clubs",
-      "undergraduate_clubs",
-      "columbia_business_school",
-      "business_school",
-      "academic",
-      "finance",
-      "consulting",
-      "arts"
+      "columbia_business_school"
     ],
     "cited_urls": [
       "https://students.business.columbia.edu/osa/sle/student-clubs/new-club-process"
@@ -3307,9 +2844,7 @@
     "source": "real",
     "businesses_mentioned_in_order": [
       "the_varsity_show",
-      "december_14",
       "kings_crown_shakespeare_troupe",
-      "december_16",
       "human_rights_working_group",
       "wat2do",
       "lionhub"
@@ -3328,10 +2863,7 @@
     "run": 1,
     "source": "real",
     "businesses_mentioned_in_order": [
-      "monday_december_14",
-      "december_14",
-      "columbia_business_school",
-      "business_school"
+      "columbia_business_school"
     ],
     "cited_urls": [
       "https://registrar.columbia.edu/content/academic-calendar",
@@ -3351,11 +2883,7 @@
       "the_varsity_show",
       "wat2do",
       "kings_crown_shakespeare_troupe",
-      "dec_18",
-      "human_rights_working_group",
-      "finance",
-      "consulting",
-      "arts"
+      "human_rights_working_group"
     ],
     "cited_urls": [
       "https://columbia.wat2do.io/positions",
@@ -3372,19 +2900,10 @@
     "run": 1,
     "source": "real",
     "businesses_mentioned_in_order": [
-      "undergraduate_clubs",
       "activities_day",
       "how_club_deadlines_work_by_category",
-      "activities_fairs",
-      "pre_professional",
-      "consulting",
-      "finance",
       "columbia_business_school",
-      "business_school",
-      "what_to_do_next",
-      "performing_arts",
-      "arts",
-      "website"
+      "what_to_do_next"
     ],
     "cited_urls": [
       "https://students.business.columbia.edu/osa/sle/student-clubs/new-club-process",
@@ -3400,10 +2919,8 @@
     "run": 1,
     "source": "real",
     "businesses_mentioned_in_order": [
-      "undergraduate_clubs",
       "columbia_university_ems",
       "club_leadership_roles",
-      "december_16",
       "kings_crown_shakespeare_troupe",
       "human_rights_working_group",
       "wat2do",
@@ -3425,16 +2942,10 @@
     "run": 1,
     "source": "real",
     "businesses_mentioned_in_order": [
-      "consulting",
-      "finance_clubs",
-      "finance",
       "typical_semester_recruitment_cycles",
       "how_to_check_exact_club_dates",
       "columbia_graduate_consulting_club",
-      "graduate_consulting",
-      "columbia_business_school",
-      "business_school",
-      "academic"
+      "columbia_business_school"
     ],
     "cited_urls": [
       "https://www.instagram.com/p/DTI6zaoEdXh/?hl=af",
@@ -3452,17 +2963,13 @@
     "run": 1,
     "source": "real",
     "businesses_mentioned_in_order": [
-      "undergraduate_clubs",
       "columbia_global_research_and_consulting_grc",
       "columbia_global_research_and_consulting_group",
       "global_research_and_consulting_group",
-      "consulting",
       "columbia_undergraduate_wealth_management_club",
       "columbia_financial_investment_group_cfig",
-      "finance",
       "columbia_alpha_partners_cap",
-      "columbia_graduate_consulting_club",
-      "graduate_consulting"
+      "columbia_graduate_consulting_club"
     ],
     "cited_urls": [
       "https://columbiagrc.com/recruitment",
@@ -3482,15 +2989,8 @@
     "source": "real",
     "businesses_mentioned_in_order": [
       "joining_existing_student_clubs",
-      "pre_professional",
-      "academic",
-      "performing_arts",
-      "arts",
       "columbia_business_school",
-      "business_school",
-      "joining_existing_clubs",
-      "consulting",
-      "finance"
+      "joining_existing_clubs"
     ],
     "cited_urls": [
       "https://students.business.columbia.edu/osa/sle/student-clubs/new-club-process",
@@ -3509,10 +3009,7 @@
     "businesses_mentioned_in_order": [
       "wat2do",
       "wat2dos_columbia_club_positions_page",
-      "dec_18",
       "human_rights_working_group",
-      "dec_20",
-      "dec_28",
       "lionhub"
     ],
     "cited_urls": [
@@ -3530,12 +3027,7 @@
     "run": 1,
     "source": "real",
     "businesses_mentioned_in_order": [
-      "academic",
-      "pre_professional",
-      "performing_arts",
-      "arts",
-      "columbia_business_school",
-      "business_school"
+      "columbia_business_school"
     ],
     "cited_urls": [
       "https://undergrad.admissions.columbia.edu/life/here/clubs/listings",
@@ -3554,7 +3046,6 @@
       "wat2do",
       "wat2dos_columbia_club_positions_page",
       "lionhub",
-      "website",
       "club_recruitment_pages"
     ],
     "cited_urls": [
@@ -3573,9 +3064,7 @@
     "source": "real",
     "businesses_mentioned_in_order": [
       "lionhub",
-      "columbia_business_school",
-      "business_school",
-      "consulting"
+      "columbia_business_school"
     ],
     "cited_urls": [
       "https://students.business.columbia.edu/osa/sle/student-clubs/new-club-process",
@@ -3593,7 +3082,6 @@
     "businesses_mentioned_in_order": [
       "lionhub",
       "lionhubs_group_directory",
-      "website",
       "each_clubs_own_channels",
       "governing_board_lists",
       "university_life_newsletters",
@@ -3614,12 +3102,7 @@
     "run": 1,
     "source": "real",
     "businesses_mentioned_in_order": [
-      "pre_professional",
-      "arts",
       "activities_day",
-      "consulting",
-      "finance",
-      "performing_arts",
       "quick_way_to_stay_organized"
     ],
     "cited_urls": [
@@ -3638,9 +3121,6 @@
     "source": "real",
     "businesses_mentioned_in_order": [
       "lionhub",
-      "each_clubs_website_and_social_media",
-      "website",
-      "club_mailing_lists_and_information_sessions",
       "activities_day"
     ],
     "cited_urls": [
@@ -3659,12 +3139,7 @@
     "run": 1,
     "source": "real",
     "businesses_mentioned_in_order": [
-      "consulting",
-      "finance",
       "columbia_business_school",
-      "business_school",
-      "finance_clubs",
-      "pre_professional",
       "columbia_financial_investment_group_cfig",
       "columbia_undergraduate_consulting_club",
       "columbia_global_research_and_consulting_grc",
@@ -3687,12 +3162,9 @@
     "source": "real",
     "businesses_mentioned_in_order": [
       "lionlink",
-      "consulting",
-      "finance",
       "columbia_financial_investment_group_cfig",
       "columbia_undergraduate_wealth_management_club",
-      "columbia_business_school",
-      "business_school"
+      "columbia_business_school"
     ],
     "cited_urls": [
       "https://www.gs.columbia.edu/content/student-organizations",
@@ -3711,8 +3183,7 @@
     "run": 1,
     "source": "real",
     "businesses_mentioned_in_order": [
-      "columbia_business_school",
-      "business_school"
+      "columbia_business_school"
     ],
     "cited_urls": [
       "https://undergrad.admissions.columbia.edu/life/here/clubs/listings",
@@ -3728,10 +3199,6 @@
     "run": 1,
     "source": "real",
     "businesses_mentioned_in_order": [
-      "app",
-      "arts",
-      "culture",
-      "website",
       "lionhub"
     ],
     "cited_urls": [
@@ -3749,7 +3216,6 @@
     "run": 1,
     "source": "real",
     "businesses_mentioned_in_order": [
-      "app",
       "sps_engage_school_of_professional_studies",
       "lionhub"
     ],
@@ -3768,8 +3234,6 @@
     "source": "real",
     "businesses_mentioned_in_order": [
       "lionhub",
-      "app",
-      "undergraduates",
       "university_events_calendar",
       "sps_engage_school_of_professional_studies"
     ],
@@ -3787,11 +3251,9 @@
     "run": 1,
     "source": "real",
     "businesses_mentioned_in_order": [
-      "app",
       "university_events_calendar",
       "sps_engage_school_of_professional_studies",
-      "columbia_business_school",
-      "business_school"
+      "columbia_business_school"
     ],
     "cited_urls": [
       "https://www.cuit.columbia.edu/event-calendar-service",
@@ -3811,11 +3273,8 @@
     "businesses_mentioned_in_order": [
       "wat2dos_columbia_events_page",
       "wat2do",
-      "website",
       "world_and_jazz_music_fest",
-      "saturday_december_12",
       "holiday_choral_concert",
-      "app",
       "sps_engage_school_of_professional_studies"
     ],
     "cited_urls": [
@@ -3833,9 +3292,7 @@
     "engine": "google_ai_mode",
     "run": 1,
     "source": "real",
-    "businesses_mentioned_in_order": [
-      "app"
-    ],
+    "businesses_mentioned_in_order": [],
     "cited_urls": [
       "https://universitylife.columbia.edu/news/university-life-weekly-get-ready-welcome-week",
       "https://lionhub.columbia.edu/ics_helper?modal=true&embed=1&mode=set&width=850&height=550&TB_iframe=true&TB_context=Subscribe_To_Calendars",
@@ -3853,11 +3310,7 @@
     "run": 1,
     "source": "real",
     "businesses_mentioned_in_order": [
-      "lionhub",
-      "app",
-      "undergraduates",
-      "arts",
-      "culture"
+      "lionhub"
     ],
     "cited_urls": [
       "https://apps.apple.com/us/app/columbia-lionhub/id6789559102?platform=ipad",
@@ -3873,13 +3326,8 @@
     "run": 1,
     "source": "real",
     "businesses_mentioned_in_order": [
-      "app",
-      "consulting",
-      "finance",
       "columbia_business_school",
-      "business_school",
-      "university_life",
-      "consulting_clubs"
+      "university_life"
     ],
     "cited_urls": [
       "https://apps.apple.com/us/app/cbs-campusgroups/id1547204712",
@@ -3899,14 +3347,9 @@
     "businesses_mentioned_in_order": [
       "if_youre_an_undergraduate",
       "lionhub",
-      "app",
-      "consulting",
-      "finance",
       "columbia_undergraduate_consulting_club",
       "columbia_financial_investment_group_cfig",
-      "columbia_business_school",
-      "business_school",
-      "for_club_events"
+      "columbia_business_school"
     ],
     "cited_urls": [
       "https://apps.apple.com/us/app/columbia-lionhub/id6789559102?platform=ipad",
@@ -3923,9 +3366,7 @@
     "run": 1,
     "source": "real",
     "businesses_mentioned_in_order": [
-      "app",
       "lionhub",
-      "undergraduates",
       "sps_engage_school_of_professional_studies"
     ],
     "cited_urls": [
@@ -3943,8 +3384,6 @@
     "source": "real",
     "businesses_mentioned_in_order": [
       "lionhub",
-      "app",
-      "undergraduates",
       "sps_engage_school_of_professional_studies"
     ],
     "cited_urls": [
@@ -3961,9 +3400,7 @@
     "engine": "google_ai_mode",
     "run": 1,
     "source": "real",
-    "businesses_mentioned_in_order": [
-      "app"
-    ],
+    "businesses_mentioned_in_order": [],
     "cited_urls": [
       "https://sipa.campusgroups.com/events",
       "https://universitylife.columbia.edu/events",
@@ -3981,10 +3418,7 @@
     "run": 1,
     "source": "real",
     "businesses_mentioned_in_order": [
-      "lionhub",
-      "undergraduates",
-      "website",
-      "app"
+      "lionhub"
     ],
     "cited_urls": [
       "https://play.google.com/store/apps/details?hl=en_US&id=com.novalsys.columbia",
@@ -4002,7 +3436,6 @@
     "businesses_mentioned_in_order": [
       "lionhub",
       "sps_engage_school_of_professional_studies",
-      "app",
       "university_life"
     ],
     "cited_urls": [
@@ -4021,8 +3454,6 @@
     "source": "real",
     "businesses_mentioned_in_order": [
       "lionhub",
-      "app",
-      "undergraduates",
       "sps_engage_school_of_professional_studies"
     ],
     "cited_urls": [
@@ -4039,10 +3470,7 @@
     "run": 1,
     "source": "real",
     "businesses_mentioned_in_order": [
-      "app",
-      "pre_professional",
-      "university_life",
-      "academic"
+      "university_life"
     ],
     "cited_urls": [
       "https://universitylife.columbia.edu/events",
@@ -4059,11 +3487,7 @@
     "run": 1,
     "source": "real",
     "businesses_mentioned_in_order": [
-      "lionhub",
-      "undergraduates",
-      "website",
-      "app",
-      "for_club_events"
+      "lionhub"
     ],
     "cited_urls": [
       "https://lionhub.columbia.edu/home_login",
@@ -4080,11 +3504,7 @@
     "engine": "google_ai_mode",
     "run": 1,
     "source": "real",
-    "businesses_mentioned_in_order": [
-      "app",
-      "consulting",
-      "finance"
-    ],
+    "businesses_mentioned_in_order": [],
     "cited_urls": [
       "https://sipa.campusgroups.com/events",
       "https://undergrad.admissions.columbia.edu/life/here/clubs/listings",
@@ -4103,17 +3523,12 @@
     "businesses_mentioned_in_order": [
       "lionhub",
       "if_youre_an_undergraduate",
-      "website",
-      "app",
-      "consulting",
-      "finance",
       "columbia_financial_investment_group_cfig",
       "columbia_global_research_and_consulting_grc",
       "columbia_global_research_and_consulting_group",
       "global_research_and_consulting_group",
       "check_their_event_listings",
-      "columbia_business_school",
-      "business_school"
+      "columbia_business_school"
     ],
     "cited_urls": [
       "https://lionhub.columbia.edu/club_signup?category_tags=&group_type=86689&view=all",
@@ -4131,8 +3546,6 @@
     "source": "real",
     "businesses_mentioned_in_order": [
       "lionhub",
-      "undergraduates",
-      "app",
       "sps_engage_school_of_professional_studies",
       "university_life",
       "butler_library"
@@ -4155,10 +3568,8 @@
     "businesses_mentioned_in_order": [
       "if_youre_an_undergraduate",
       "lionhub",
-      "app",
       "sps_engage_school_of_professional_studies",
-      "columbia_business_school",
-      "business_school"
+      "columbia_business_school"
     ],
     "cited_urls": [
       "https://apps.apple.com/us/app/columbia-lionhub/id6789559102?platform=ipad",
@@ -4174,9 +3585,7 @@
     "run": 1,
     "source": "real",
     "businesses_mentioned_in_order": [
-      "arts",
       "wallach_art_gallery",
-      "academic",
       "butler_library"
     ],
     "cited_urls": [
@@ -4195,14 +3604,9 @@
     "run": 1,
     "source": "real",
     "businesses_mentioned_in_order": [
-      "hang_out_on_low_steps",
-      "explore_the_campus_architecture",
       "butler_library",
-      "catch_live_music_at_postcrypt_coffeehouse",
       "postcrypt_coffeehouse",
       "lionhub",
-      "relax_in_lerner_hall",
-      "find_a_talk_or_performance",
       "university_life",
       "wallach_art_gallery"
     ],
@@ -4225,15 +3629,10 @@
     "run": 1,
     "source": "real",
     "businesses_mentioned_in_order": [
-      "monday_december_14",
-      "december_14",
       "dogfight",
-      "sunday_december_13",
-      "arts",
       "arts_initiative",
       "columbia_university_events_calendar",
-      "university_events_calendar",
-      "academic"
+      "university_events_calendar"
     ],
     "cited_urls": [
       "https://registrar.columbia.edu/content/academic-calendar",
@@ -4249,18 +3648,12 @@
     "run": 1,
     "source": "real",
     "businesses_mentioned_in_order": [
-      "saturday_december_12",
       "this_weekend",
-      "student_theater",
-      "arts",
       "dogfight",
       "late_night_sketch_comedy",
       "poetry_reading_with_rae_armantrout",
-      "monday_december_14",
-      "december_14",
       "the_play_of_herod",
       "student_composers_concert",
-      "december_16",
       "holiday_market",
       "the_forum"
     ],
@@ -4286,8 +3679,6 @@
     "businesses_mentioned_in_order": [
       "campus_traditions_and_big_events",
       "activities_day",
-      "arts",
-      "culture",
       "clubs_hubs_and_everyday_hangouts"
     ],
     "cited_urls": [
@@ -4305,14 +3696,9 @@
     "source": "real",
     "businesses_mentioned_in_order": [
       "easy_ways_to_meet_people",
-      "try_a_few_club_meetings",
       "visit_an_activities_fair",
-      "hang_out_in_lerner_hall",
       "your_residence_hall",
-      "see_a_student_performance",
-      "try_dodge_fitness_center",
-      "explore_the_libraries",
-      "look_for_campus_wide_events",
+      "for_a_fun_break",
       "university_life",
       "this_weekend"
     ],
@@ -4334,11 +3720,8 @@
     "run": 1,
     "source": "real",
     "businesses_mentioned_in_order": [
-      "consulting",
       "columbia_business_school",
-      "business_school",
       "hands_on_consulting_and_finance_experience",
-      "finance",
       "talks_conferences_and_career_events"
     ],
     "cited_urls": [
@@ -4355,8 +3738,6 @@
     "run": 1,
     "source": "real",
     "businesses_mentioned_in_order": [
-      "consulting",
-      "finance",
       "columbia_consulting_group_ccg",
       "columbia_global_research_and_consulting_grc",
       "columbia_global_research_and_consulting_group",
@@ -4364,8 +3745,6 @@
       "practice_cases_with_classmates",
       "broadway_student_investment_fund",
       "morningside_investment_club",
-      "undergraduates",
-      "graduate_students",
       "columbia_undergraduate_wealth_management_club",
       "use_the_center_for_career_education",
       "look_into_business_coursework",
@@ -4393,8 +3772,6 @@
       "landmarks_and_outdoor_spaces",
       "butler_library",
       "columbia_university_visitors_center",
-      "arts",
-      "culture",
       "miller_theatre",
       "wallach_art_gallery",
       "columbia_greenmarket",
@@ -4464,7 +3841,6 @@
       "lionlink",
       "university_life",
       "university_life_weekly",
-      "arts",
       "arts_at_columbia"
     ],
     "cited_urls": [
@@ -4486,7 +3862,6 @@
     "businesses_mentioned_in_order": [
       "university_life",
       "arts_initiative_calendar",
-      "arts",
       "arts_initiative",
       "columbia_university_events_calendar",
       "university_events_calendar",
@@ -4510,13 +3885,9 @@
     "businesses_mentioned_in_order": [
       "university_events_calendar",
       "lionlink",
-      "saturday_december_12",
       "this_weekend",
       "free_jazz_and_world_music",
       "holiday_choral_concert",
-      "student_theater",
-      "sunday_december_13",
-      "arts",
       "arts_initiative_calendar",
       "arts_initiative"
     ],
@@ -4539,11 +3910,9 @@
     "source": "real",
     "businesses_mentioned_in_order": [
       "your_residence_hall",
-      "arts",
       "arts_initiative",
       "columbia_university_events_calendar",
-      "university_events_calendar",
-      "student_theater"
+      "university_events_calendar"
     ],
     "cited_urls": [
       "https://www.cc-seas.columbia.edu/orientation",
@@ -4584,16 +3953,11 @@
     "run": 1,
     "source": "real",
     "businesses_mentioned_in_order": [
-      "consulting",
-      "finance",
-      "business_school",
       "key_calendars_and_hubs",
       "columbia_business_school",
       "columbia_graduate_consulting_club",
-      "graduate_consulting",
       "case_practice",
-      "ways_to_stay_in_the_loop",
-      "finance_clubs"
+      "ways_to_stay_in_the_loop"
     ],
     "cited_urls": [
       "https://events.business.columbia.edu/",
@@ -4610,18 +3974,9 @@
     "run": 1,
     "source": "real",
     "businesses_mentioned_in_order": [
-      "check_your_career_platform",
-      "consulting",
-      "finance",
-      "follow_relevant_student_clubs",
-      "undergraduates",
       "columbia_undergraduate_consulting_club",
       "columbia_financial_investment_group_cfig",
       "columbia_quant_group",
-      "graduate_students",
-      "graduate_consulting",
-      "business_school",
-      "check_your_schools_event_hub",
       "sps_engage_school_of_professional_studies"
     ],
     "cited_urls": [
@@ -4642,9 +3997,7 @@
     "source": "real",
     "businesses_mentioned_in_order": [
       "university_events_calendar",
-      "arts",
       "miller_theatre",
-      "academic",
       "the_forum",
       "the_forum_at_columbia_university",
       "wallach_art_gallery",
@@ -4685,10 +4038,7 @@
     "source": "real",
     "businesses_mentioned_in_order": [
       "upcoming_student_organization_and_campus_events",
-      "the_forum",
-      "performing_arts",
-      "arts",
-      "academic"
+      "the_forum"
     ],
     "cited_urls": [
       "https://engage.tc.columbia.edu/events?categories_or_fulltext=45466",
@@ -4707,14 +4057,10 @@
     "businesses_mentioned_in_order": [
       "posada_navidena",
       "mexican_students_association_and_chicanx_caucus",
-      "saturday_december_12",
       "holiday_treat_sale",
       "columbia_undergraduate_moot_court_team",
-      "monday_december_14",
-      "december_14",
       "hot_choco_night",
       "columbia_queer_and_asian",
-      "monday_december_14_8_30_p_m",
       "clothing_swap",
       "wat2do",
       "lionlink"
@@ -4733,11 +4079,8 @@
     "run": 2,
     "source": "real",
     "businesses_mentioned_in_order": [
-      "arts",
       "dogfight",
-      "arts_initiative",
-      "monday_december_14",
-      "december_14"
+      "arts_initiative"
     ],
     "cited_urls": [
       "https://artsinitiative.columbia.edu/events/"
@@ -4753,14 +4096,12 @@
     "source": "real",
     "businesses_mentioned_in_order": [
       "this_weekend",
-      "saturday_december_12",
       "cu_formula_racing_holiday_party",
       "formula_racing_holiday_party",
       "wat2do",
       "postcrypt_coffeehouse",
       "postcrypt_coffeehouse_harvey_on_fifth",
       "latenite_prank_show",
-      "sunday_december_13",
       "dogfight"
     ],
     "cited_urls": [
@@ -4782,11 +4123,6 @@
     "businesses_mentioned_in_order": [
       "ways_first_years_find_and_join_events",
       "types_of_club_events_youll_see",
-      "arts",
-      "academic_career_and_pre_professional",
-      "academic",
-      "pre_professional",
-      "finance",
       "cultural_and_identity_groups"
     ],
     "cited_urls": [
@@ -4806,12 +4142,9 @@
       "wat2do",
       "holiday_treat_sale",
       "columbia_undergraduate_moot_court_team",
-      "monday_december_14",
-      "december_14",
       "christmas_movie_night_and_cookie_decorating",
       "hot_choco_night",
       "columbia_queer_and_asian",
-      "monday_december_14_8_30_p_m",
       "clothing_swap",
       "lionhub",
       "activities_day"
@@ -4832,13 +4165,8 @@
     "run": 2,
     "source": "real",
     "businesses_mentioned_in_order": [
-      "consulting",
-      "finance",
       "columbia_business_school",
-      "business_school",
-      "key_clubs_and_event_hubs",
-      "academic",
-      "undergraduate_finance"
+      "key_clubs_and_event_hubs"
     ],
     "cited_urls": [
       "https://students.business.columbia.edu/office-of-student-affairs/student-life-and-engagement/student-clubs"
@@ -4853,11 +4181,7 @@
     "run": 2,
     "source": "real",
     "businesses_mentioned_in_order": [
-      "finance",
-      "consulting",
-      "columbia_graduate_consulting_club",
-      "graduate_consulting",
-      "website"
+      "columbia_graduate_consulting_club"
     ],
     "cited_urls": [
       "https://events.business.columbia.edu/event/30th-annual-csima-conference-co-hosted-heilbrunn-center-graham-dodd-investing",
@@ -4876,8 +4200,7 @@
     "businesses_mentioned_in_order": [
       "columbia_university_events_calendar",
       "university_events_calendar",
-      "sps_engage_school_of_professional_studies",
-      "arts"
+      "sps_engage_school_of_professional_studies"
     ],
     "cited_urls": [
       "https://www.cuit.columbia.edu/event-calendar-service",
@@ -4896,8 +4219,7 @@
     "businesses_mentioned_in_order": [
       "wat2dos_columbia_events_page",
       "wat2do",
-      "lionhub",
-      "undergraduates"
+      "lionhub"
     ],
     "cited_urls": [
       "https://columbia.wat2do.io/events",
@@ -4915,10 +4237,7 @@
     "businesses_mentioned_in_order": [
       "university_life_weekly",
       "university_life",
-      "for_club_events",
-      "club_pages_and_social_media",
-      "arts",
-      "academic"
+      "club_pages_and_social_media"
     ],
     "cited_urls": [
       "https://universitylife.columbia.edu/content/university-life-weekly-newsletters",
@@ -4958,9 +4277,7 @@
     "engine": "google_ai_mode",
     "run": 2,
     "source": "real",
-    "businesses_mentioned_in_order": [
-      "arts"
-    ],
+    "businesses_mentioned_in_order": [],
     "cited_urls": [
       "https://undergrad.admissions.columbia.edu/life/here/clubs/listings",
       "https://universitylife.columbia.edu/events",
@@ -4977,14 +4294,11 @@
     "source": "real",
     "businesses_mentioned_in_order": [
       "lionhub",
-      "app",
       "wat2do_columbia",
       "wat2do",
       "columbias_university_events_calendar",
       "university_events_calendar",
-      "academic",
       "sps_engage_school_of_professional_studies",
-      "saturday_december_12",
       "columbia_gospel_choir_concert",
       "formula_racing_holiday_party"
     ],
@@ -5007,9 +4321,7 @@
     "businesses_mentioned_in_order": [
       "lionlink",
       "upcoming_event",
-      "university_life",
-      "arts",
-      "pre_professional"
+      "university_life"
     ],
     "cited_urls": [
       "https://undergrad.admissions.columbia.edu/life/here/clubs",
@@ -5027,7 +4339,6 @@
     "source": "real",
     "businesses_mentioned_in_order": [
       "lionhub",
-      "app",
       "activities_day",
       "club_mailing_lists_and_social_media",
       "university_life"
@@ -5047,10 +4358,7 @@
     "run": 2,
     "source": "real",
     "businesses_mentioned_in_order": [
-      "columbia_business_school",
-      "business_school",
-      "consulting",
-      "finance"
+      "columbia_business_school"
     ],
     "cited_urls": [
       "https://events.business.columbia.edu/",
@@ -5067,18 +4375,11 @@
     "source": "real",
     "businesses_mentioned_in_order": [
       "lionhub",
-      "for_club_events",
-      "consulting",
-      "finance",
       "columbia_undergraduate_consulting_club",
       "columbia_financial_investment_group_cfig",
       "columbia_alpha_partners_cap",
-      "for_graduate_consulting",
-      "graduate_consulting",
       "columbia_graduate_consulting_club",
       "case_practice",
-      "for_business_school_students",
-      "business_school",
       "for_sps_students",
       "sps_engage_school_of_professional_studies"
     ],
@@ -5099,11 +4400,7 @@
     "run": 2,
     "source": "real",
     "businesses_mentioned_in_order": [
-      "lionhub",
-      "academic",
-      "performing_arts",
-      "arts",
-      "pre_professional"
+      "lionhub"
     ],
     "cited_urls": [
       "https://undergrad.admissions.columbia.edu/life/here/clubs/listings",
@@ -5120,7 +4417,6 @@
     "source": "real",
     "businesses_mentioned_in_order": [
       "lionhub",
-      "app",
       "wat2do"
     ],
     "cited_urls": [
@@ -5138,9 +4434,6 @@
     "source": "real",
     "businesses_mentioned_in_order": [
       "quick_results_from_the_web",
-      "arts",
-      "culture",
-      "academic",
       "philolexian_society",
       "columbia_university_formula_racing"
     ],
@@ -5159,18 +4452,9 @@
     "source": "real",
     "businesses_mentioned_in_order": [
       "tech_and_building",
-      "debate_and_ideas",
       "philolexian_society",
-      "creative_and_performing_arts",
-      "performing_arts",
-      "arts",
-      "low_key_hobbies",
-      "chess",
-      "career_interests",
       "columbia_organization_of_rising_entrepreneurs_core",
       "columbia_undergraduate_consulting_club",
-      "consulting",
-      "cultural_community",
       "lionhub"
     ],
     "cited_urls": [
@@ -5187,15 +4471,7 @@
     "run": 2,
     "source": "real",
     "businesses_mentioned_in_order": [
-      "monday_december_14",
-      "december_14",
-      "academic_and_pre_professional",
-      "academic",
-      "pre_professional",
-      "performing_arts",
-      "arts",
-      "columbia_university_formula_racing",
-      "chess"
+      "columbia_university_formula_racing"
     ],
     "cited_urls": [
       "https://registrar.columbia.edu/content/academic-calendar",
@@ -5217,9 +4493,7 @@
       "wat2do",
       "postcrypt_coffeehouse",
       "columbia_university_formula_racing",
-      "chess",
-      "lionhub",
-      "arts"
+      "lionhub"
     ],
     "cited_urls": [
       "https://columbia.wat2do.io/events/66295",
@@ -5238,14 +4512,7 @@
     "run": 2,
     "source": "real",
     "businesses_mentioned_in_order": [
-      "pre_professional",
-      "pre_professional_and_stem",
-      "columbia_undergraduate_wealth_management_club",
-      "finance",
-      "consulting",
-      "community_service_and_advocacy",
-      "arts",
-      "arts_media_and_recreation"
+      "columbia_undergraduate_wealth_management_club"
     ],
     "cited_urls": [
       "https://undergrad.admissions.columbia.edu/life/here/clubs",
@@ -5265,8 +4532,7 @@
       "philolexian_society",
       "columbia_organization_of_rising_entrepreneurs_core",
       "lionlink",
-      "activities_day",
-      "arts"
+      "activities_day"
     ],
     "cited_urls": [
       "https://abc.studentgroups.columbia.edu/content/current-groups",
@@ -5282,12 +4548,8 @@
     "run": 2,
     "source": "real",
     "businesses_mentioned_in_order": [
-      "consulting",
-      "finance",
-      "consulting_clubs",
       "columbia_consulting_group_ccg",
       "global_research_and_consulting_group",
-      "finance_clubs",
       "columbia_financial_investment_group_cfig",
       "columbia_alpha_partners_cap",
       "columbia_quant_group",
@@ -5307,16 +4569,12 @@
     "run": 2,
     "source": "real",
     "businesses_mentioned_in_order": [
-      "consulting",
       "columbia_undergraduate_consulting_club",
-      "pre_professional",
       "columbia_global_research_and_consulting_grc",
       "columbia_global_research_and_consulting_group",
       "global_research_and_consulting_group",
       "columbia_consulting_group_ccg",
-      "website",
       "case_practice",
-      "finance",
       "columbia_financial_investment_group_cfig",
       "lionhub",
       "columbia_alpha_partners_cap",
@@ -5343,21 +4601,12 @@
     "run": 2,
     "source": "real",
     "businesses_mentioned_in_order": [
-      "academic",
       "philolexian_society",
-      "pre_professional",
       "columbia_financial_investment_group_cfig",
       "columbia_quant_group",
-      "finance",
       "columbia_organization_of_rising_entrepreneurs_core",
       "columbia_venture_partners_cvp",
-      "columbia_undergraduate_consulting_club",
-      "consulting",
-      "athletics_and_recreation",
-      "arts",
-      "games_and_hobbies",
-      "chess",
-      "performing_arts"
+      "columbia_undergraduate_consulting_club"
     ],
     "cited_urls": [
       "https://undergrad.admissions.columbia.edu/life/here/clubs/listings"
@@ -5387,9 +4636,7 @@
     "engine": "google_ai_mode",
     "run": 2,
     "source": "real",
-    "businesses_mentioned_in_order": [
-      "academic"
-    ],
+    "businesses_mentioned_in_order": [],
     "cited_urls": [],
     "raw_text": "Start with Columbia's official student organization directory and campus activities fairs , then narrow things down by attending open meetings.\n\n- Student organization directory: Browse active clubs by category, interest, or school affiliation through Columbia's official student engagement portal to see descriptions, leadership contacts, and application timelines.\n- Activities fairs: Walk the tables at beginning-of-semester fairs (like the Club Fair or Lerner/Low Plaza showcases) to talk directly to members and grab sign-up links.\n- Open general interest meetings (GIMs): Check club social media or bulletin boards for open GIMs during the first few weeks of a semester so you can feel out the vibe before committing.\n- Departmental and school groups: Look into clubs tied to your specific school (such as Columbia College, SEAS, or General Studies) or academic major if you want career panels, study groups, or specialized projects.\n\nIf you share your interests or major and whether you're an undergrad or grad student, I can suggest specific types of clubs to look into.\n\nAI can make mistakes, so double-check responses",
     "status": "ok",
@@ -5403,7 +4650,6 @@
     "businesses_mentioned_in_order": [
       "lionhub",
       "browse_by_interest",
-      "check_out_an_activities_fair",
       "if_youre_a_graduate_student"
     ],
     "cited_urls": [
@@ -5421,10 +4667,7 @@
     "engine": "google_ai_mode",
     "run": 2,
     "source": "real",
-    "businesses_mentioned_in_order": [
-      "academic",
-      "pre_professional"
-    ],
+    "businesses_mentioned_in_order": [],
     "cited_urls": [
       "https://undergrad.admissions.columbia.edu/life/here/clubs/listings",
       "https://studentgroups.columbia.edu/"
@@ -5441,11 +4684,8 @@
     "businesses_mentioned_in_order": [
       "lionhub",
       "pick_a_few_clubs",
-      "chess",
       "check_their_event_listings",
-      "lionlink",
-      "contact_the_groups_that_interest_you",
-      "academic"
+      "lionlink"
     ],
     "cited_urls": [
       "https://lionhub.columbia.edu/club_signup?order=name_asc&view=all",
@@ -5462,12 +4702,7 @@
     "engine": "google_ai_mode",
     "run": 2,
     "source": "real",
-    "businesses_mentioned_in_order": [
-      "academic",
-      "pre_professional",
-      "performing_arts",
-      "arts"
-    ],
+    "businesses_mentioned_in_order": [],
     "cited_urls": [
       "https://undergrad.admissions.columbia.edu/life/here/clubs/listings"
     ],
@@ -5481,11 +4716,9 @@
     "run": 2,
     "source": "real",
     "businesses_mentioned_in_order": [
-      "start_with_columbias_lionhub_club_directory",
       "lionhub",
       "go_to_activities_day",
-      "activities_day",
-      "try_a_few_meetings_before_committing"
+      "activities_day"
     ],
     "cited_urls": [
       "https://lionhub.columbia.edu/club_signup?order=name_asc&view=all",
@@ -5504,18 +4737,12 @@
       "best_ways_to_find_clubs",
       "ways_to_find_clubs",
       "columbia_business_school",
-      "business_school",
-      "consulting",
-      "finance_clubs",
-      "finance",
-      "academic",
       "examples_to_look_into",
       "columbia_undergraduate_consulting_club",
       "columbia_global_research_and_consulting_grc",
       "columbia_global_research_and_consulting_group",
       "global_research_and_consulting_group",
       "columbia_financial_investment_group_cfig",
-      "undergraduate_finance",
       "columbia_quant_group",
       "columbia_venture_partners_cvp"
     ],
@@ -5538,8 +4765,6 @@
       "contact_the_clubs_directly",
       "if_youre_an_undergraduate",
       "lionlink",
-      "consulting",
-      "finance",
       "columbia_undergraduate_consulting_club",
       "columbia_global_research_and_consulting_grc",
       "columbia_global_research_and_consulting_group",
@@ -5547,15 +4772,9 @@
       "columbia_financial_investment_group_cfig",
       "columbia_quant_group",
       "columbia_undergraduate_wealth_management_club",
-      "activities_fairs",
       "if_youre_a_graduate_student",
       "columbia_graduate_consulting_club",
-      "graduate_consulting",
-      "graduate_students",
-      "columbia_business_school",
-      "business_school",
-      "for_business_school_students",
-      "website"
+      "columbia_business_school"
     ],
     "cited_urls": [
       "https://www.gs.columbia.edu/content/student-organizations",
@@ -5573,15 +4792,7 @@
     "engine": "google_ai_mode",
     "run": 2,
     "source": "real",
-    "businesses_mentioned_in_order": [
-      "academic_and_pre_professional",
-      "academic",
-      "pre_professional",
-      "consulting",
-      "athletics_and_recreation",
-      "arts",
-      "performing_arts"
-    ],
+    "businesses_mentioned_in_order": [],
     "cited_urls": [
       "https://undergrad.admissions.columbia.edu/life/here/clubs/listings"
     ],
@@ -5614,11 +4825,7 @@
     "run": 2,
     "source": "real",
     "businesses_mentioned_in_order": [
-      "undergraduate_clubs",
-      "columbia_business_school",
-      "business_school",
-      "pre_professional",
-      "arts"
+      "columbia_business_school"
     ],
     "cited_urls": [
       "https://students.business.columbia.edu/osa/sle/student-clubs/new-club-process",
@@ -5634,9 +4841,7 @@
     "run": 2,
     "source": "real",
     "businesses_mentioned_in_order": [
-      "december_14",
       "the_varsity_show",
-      "december_16",
       "kings_crown_shakespeare_troupe",
       "human_rights_working_group",
       "wat2do"
@@ -5654,12 +4859,7 @@
     "run": 2,
     "source": "real",
     "businesses_mentioned_in_order": [
-      "website",
-      "columbia_business_school",
-      "business_school",
-      "consulting",
-      "performing_arts",
-      "arts"
+      "columbia_business_school"
     ],
     "cited_urls": [
       "https://undergrad.admissions.columbia.edu/life/here/clubs",
@@ -5680,10 +4880,7 @@
       "the_varsity_show",
       "kings_crown_shakespeare_troupe",
       "human_rights_working_group",
-      "december_10",
-      "columbia_graduate_consulting_club",
-      "graduate_consulting",
-      "consulting"
+      "columbia_graduate_consulting_club"
     ],
     "cited_urls": [
       "https://columbia.wat2do.io/positions",
@@ -5701,16 +4898,9 @@
     "source": "real",
     "businesses_mentioned_in_order": [
       "typical_recruitment_and_application_timelines",
-      "undergraduate_clubs",
-      "pre_professional",
-      "performing_arts",
-      "arts",
       "lionhub",
       "columbia_business_school",
-      "business_school",
-      "how_to_track_exact_deadlines",
-      "consulting",
-      "finance"
+      "how_to_track_exact_deadlines"
     ],
     "cited_urls": [
       "https://students.business.columbia.edu/osa/sle/student-clubs/new-club-process",
@@ -5728,7 +4918,6 @@
     "run": 2,
     "source": "real",
     "businesses_mentioned_in_order": [
-      "undergraduate_clubs",
       "columbia_undergraduate_law_review",
       "columbia_undergraduate_wealth_management_club"
     ],
@@ -5747,14 +4936,9 @@
     "run": 2,
     "source": "real",
     "businesses_mentioned_in_order": [
-      "consulting",
-      "finance_clubs",
-      "finance",
       "columbia_business_school",
-      "business_school",
       "how_deadlines_and_recruiting_typically_work",
       "columbia_graduate_consulting_club",
-      "graduate_consulting",
       "next_steps_to_catch_exact_dates"
     ],
     "cited_urls": [
@@ -5772,17 +4956,13 @@
     "run": 2,
     "source": "real",
     "businesses_mentioned_in_order": [
-      "consulting",
-      "finance_clubs",
-      "finance",
       "columbia_global_research_and_consulting_grc",
       "columbia_global_research_and_consulting_group",
       "global_research_and_consulting_group",
       "columbia_financial_investment_group_cfig",
       "columbia_undergraduate_wealth_management_club",
       "columbia_alpha_partners_cap",
-      "columbia_graduate_consulting_club",
-      "graduate_consulting"
+      "columbia_graduate_consulting_club"
     ],
     "cited_urls": [
       "https://columbiagrc.com/recruitment",
@@ -5803,14 +4983,8 @@
     "source": "real",
     "businesses_mentioned_in_order": [
       "joining_existing_student_clubs",
-      "activities_fairs",
       "columbia_business_school",
-      "business_school",
-      "joining_existing_clubs",
-      "consulting",
-      "finance",
-      "arts",
-      "culture"
+      "joining_existing_clubs"
     ],
     "cited_urls": [
       "https://students.business.columbia.edu/osa/sle/student-clubs/new-club-process",
@@ -5828,8 +5002,7 @@
     "source": "real",
     "businesses_mentioned_in_order": [
       "lionhub",
-      "wat2do",
-      "website"
+      "wat2do"
     ],
     "cited_urls": [
       "https://lionhub.columbia.edu/club_signup",
@@ -5847,15 +5020,8 @@
     "source": "real",
     "businesses_mentioned_in_order": [
       "lionhub",
-      "pre_professional",
-      "performing_arts",
-      "arts",
-      "consulting",
-      "finance",
-      "website",
       "other_key_application_timelines",
-      "columbia_business_school",
-      "business_school"
+      "columbia_business_school"
     ],
     "cited_urls": [
       "https://undergrad.admissions.columbia.edu/life/here/clubs/listings",
@@ -5874,10 +5040,7 @@
     "run": 2,
     "source": "real",
     "businesses_mentioned_in_order": [
-      "lionhub",
-      "website",
-      "the_clubs_officers",
-      "the_student_group_events_calendar"
+      "lionhub"
     ],
     "cited_urls": [
       "https://lionhub.columbia.edu/club_signup",
@@ -5915,9 +5078,7 @@
       "lionlink",
       "individual_clubs_websites_and_social_accounts",
       "the_varsity_show",
-      "december_14",
-      "kings_crown_shakespeare_troupe",
-      "december_16"
+      "kings_crown_shakespeare_troupe"
     ],
     "cited_urls": [
       "https://columbia.wat2do.io/positions",
@@ -5934,12 +5095,8 @@
     "run": 2,
     "source": "real",
     "businesses_mentioned_in_order": [
-      "academic",
       "columbia_business_school",
-      "business_school",
-      "practical_tips_for_tracking_deadlines",
-      "consulting",
-      "finance"
+      "practical_tips_for_tracking_deadlines"
     ],
     "cited_urls": [
       "https://undergrad.admissions.columbia.edu/life/here/clubs/listings",
@@ -5957,10 +5114,6 @@
     "source": "real",
     "businesses_mentioned_in_order": [
       "lionhub",
-      "each_clubs_website_and_instagram",
-      "website",
-      "club_mailing_lists_and_info_sessions",
-      "activities_fairs",
       "activities_board_at_columbias_group_list"
     ],
     "cited_urls": [
@@ -5979,12 +5132,8 @@
     "run": 2,
     "source": "real",
     "businesses_mentioned_in_order": [
-      "consulting",
-      "finance",
       "columbia_business_school",
-      "business_school",
-      "columbia_undergraduate_consulting_club",
-      "website"
+      "columbia_undergraduate_consulting_club"
     ],
     "cited_urls": [
       "https://undergrad.admissions.columbia.edu/studentgroup/columbia-undergraduate-consulting-club",
@@ -6002,17 +5151,13 @@
     "run": 2,
     "source": "real",
     "businesses_mentioned_in_order": [
-      "undergraduate_clubs",
       "lionlink",
-      "consulting",
-      "finance",
       "club_recruitment_pages",
       "columbia_global_research_and_consulting_grc",
       "columbia_financial_investment_group_cfig",
       "columbia_undergraduate_wealth_management_club",
       "wat2do",
-      "club_newsletters_and_social_media",
-      "business_school"
+      "club_newsletters_and_social_media"
     ],
     "cited_urls": [
       "https://www.gs.columbia.edu/content/student-organizations",
@@ -6034,12 +5179,7 @@
     "source": "real",
     "businesses_mentioned_in_order": [
       "lionhub",
-      "pre_professional",
-      "academic",
-      "performing_arts",
-      "arts",
-      "columbia_business_school",
-      "business_school"
+      "columbia_business_school"
     ],
     "cited_urls": [
       "https://lionhub.columbia.edu/home/groups/",
@@ -6056,8 +5196,7 @@
     "source": "real",
     "businesses_mentioned_in_order": [
       "wat2do",
-      "lionhub",
-      "website"
+      "lionhub"
     ],
     "cited_urls": [
       "https://columbia.wat2do.io/positions",
@@ -6073,12 +5212,9 @@
     "run": 2,
     "source": "real",
     "businesses_mentioned_in_order": [
-      "app",
       "sps_engage_school_of_professional_studies",
-      "browse_student_organizations",
       "university_life",
-      "university_events_calendar",
-      "arts"
+      "university_events_calendar"
     ],
     "cited_urls": [
       "https://www.cuit.columbia.edu/event-calendar-service",
@@ -6099,7 +5235,6 @@
     "businesses_mentioned_in_order": [
       "lionhub",
       "if_youre_an_undergraduate",
-      "app",
       "sps_engage_school_of_professional_studies"
     ],
     "cited_urls": [
@@ -6116,7 +5251,6 @@
     "run": 2,
     "source": "real",
     "businesses_mentioned_in_order": [
-      "app",
       "dedicated_school_apps_and_calendars"
     ],
     "cited_urls": [
@@ -6137,8 +5271,6 @@
     "source": "real",
     "businesses_mentioned_in_order": [
       "lionhub",
-      "app",
-      "undergraduates",
       "sps_engage_school_of_professional_studies"
     ],
     "cited_urls": [
@@ -6156,11 +5288,9 @@
     "run": 2,
     "source": "real",
     "businesses_mentioned_in_order": [
-      "app",
       "university_life",
       "sps_engage_school_of_professional_studies",
-      "columbia_business_school",
-      "business_school"
+      "columbia_business_school"
     ],
     "cited_urls": [
       "https://www.cc-seas.columbia.edu/orientation/leadership/committee/app",
@@ -6179,8 +5309,6 @@
     "source": "real",
     "businesses_mentioned_in_order": [
       "lionhub",
-      "undergraduates",
-      "app",
       "lionlink"
     ],
     "cited_urls": [
@@ -6197,12 +5325,8 @@
     "run": 2,
     "source": "real",
     "businesses_mentioned_in_order": [
-      "app",
-      "consulting",
-      "finance",
       "university_life",
-      "columbia_business_school",
-      "business_school"
+      "columbia_business_school"
     ],
     "cited_urls": [
       "https://students.business.columbia.edu/office-of-student-affairs/student-life-and-engagement/student-clubs",
@@ -6220,10 +5344,7 @@
     "run": 2,
     "source": "real",
     "businesses_mentioned_in_order": [
-      "consulting",
-      "finance",
-      "columbia_business_school",
-      "business_school"
+      "columbia_business_school"
     ],
     "cited_urls": [
       "https://www.careereducation.columbia.edu/sites/default/files/DYNS%20Single%20Page%20PDF%20Form.pdf#page=90",
@@ -6240,12 +5361,9 @@
     "source": "real",
     "businesses_mentioned_in_order": [
       "lionhub",
-      "app",
-      "undergraduates",
       "university_life",
       "sps_engage_school_of_professional_studies",
-      "columbia_business_school",
-      "business_school"
+      "columbia_business_school"
     ],
     "cited_urls": [
       "https://apps.apple.com/us/app/columbia-lionhub/id6789559102?l=zh-Hans-CN",
@@ -6261,9 +5379,7 @@
     "run": 2,
     "source": "real",
     "businesses_mentioned_in_order": [
-      "app",
       "lionhub",
-      "undergraduates",
       "sps_engage_school_of_professional_studies"
     ],
     "cited_urls": [
@@ -6282,9 +5398,7 @@
     "businesses_mentioned_in_order": [
       "lionhub",
       "university_life",
-      "columbia_business_school",
-      "business_school",
-      "arts"
+      "columbia_business_school"
     ],
     "cited_urls": [
       "https://groups.gsb.columbia.edu/home_login",
@@ -6303,10 +5417,7 @@
     "run": 2,
     "source": "real",
     "businesses_mentioned_in_order": [
-      "lionhub",
-      "undergraduates",
-      "website",
-      "app"
+      "lionhub"
     ],
     "cited_urls": [
       "https://esc.studentgroups.columbia.edu/",
@@ -6322,8 +5433,7 @@
     "run": 2,
     "source": "real",
     "businesses_mentioned_in_order": [
-      "university_life",
-      "arts"
+      "university_life"
     ],
     "cited_urls": [
       "https://universitylife.columbia.edu/events",
@@ -6343,9 +5453,7 @@
     "businesses_mentioned_in_order": [
       "wat2dos_columbia_events_page",
       "wat2do",
-      "lionhub",
-      "app",
-      "undergraduates"
+      "lionhub"
     ],
     "cited_urls": [
       "https://columbia.wat2do.io/events",
@@ -6362,10 +5470,7 @@
     "source": "real",
     "businesses_mentioned_in_order": [
       "university_life",
-      "best_ways_to_find_club_events",
-      "academic",
-      "performing_arts",
-      "arts"
+      "best_ways_to_find_club_events"
     ],
     "cited_urls": [
       "https://universitylife.columbia.edu/events",
@@ -6383,10 +5488,7 @@
     "run": 2,
     "source": "real",
     "businesses_mentioned_in_order": [
-      "lionhub",
-      "undergraduates",
-      "website",
-      "app"
+      "lionhub"
     ],
     "cited_urls": [
       "https://play.google.com/store/apps/details?hl=en_US&id=com.novalsys.columbia",
@@ -6403,11 +5505,7 @@
     "run": 2,
     "source": "real",
     "businesses_mentioned_in_order": [
-      "consulting",
-      "finance",
-      "columbia_business_school",
-      "business_school",
-      "app"
+      "columbia_business_school"
     ],
     "cited_urls": [
       "https://columbiaigb.campusgroups.com/home_login",
@@ -6426,16 +5524,11 @@
     "source": "real",
     "businesses_mentioned_in_order": [
       "lionhub",
-      "app",
-      "website",
-      "consulting",
-      "finance",
       "columbia_financial_investment_group_cfig",
       "columbia_global_research_and_consulting_grc",
       "columbia_global_research_and_consulting_group",
       "global_research_and_consulting_group",
       "columbia_business_school",
-      "business_school",
       "sps_engage_school_of_professional_studies"
     ],
     "cited_urls": [
@@ -6453,8 +5546,7 @@
     "source": "real",
     "businesses_mentioned_in_order": [
       "university_life",
-      "sps_engage_school_of_professional_studies",
-      "app"
+      "sps_engage_school_of_professional_studies"
     ],
     "cited_urls": [
       "https://universitylife.columbia.edu/events",
@@ -6473,10 +5565,6 @@
     "source": "real",
     "businesses_mentioned_in_order": [
       "lionhub",
-      "undergraduates",
-      "website",
-      "app",
-      "business_school",
       "sps_engage_school_of_professional_studies"
     ],
     "cited_urls": [
@@ -6495,7 +5583,6 @@
     "run": 2,
     "source": "real",
     "businesses_mentioned_in_order": [
-      "arts",
       "wallach_art_gallery",
       "miller_theatre",
       "butler_library"
@@ -6523,7 +5610,6 @@
     "businesses_mentioned_in_order": [
       "explore_the_main_campus",
       "catch_a_performance_or_talk",
-      "arts",
       "visit_the_wallach_art_gallery",
       "wallach_art_gallery",
       "take_a_student_led_tour"
@@ -6546,8 +5632,6 @@
     "source": "real",
     "businesses_mentioned_in_order": [
       "dogfight",
-      "december_14",
-      "arts",
       "arts_initiative",
       "columbia_university_events_calendar",
       "university_events_calendar"
@@ -6565,10 +5649,8 @@
     "run": 2,
     "source": "real",
     "businesses_mentioned_in_order": [
-      "saturday_december_12",
       "jazz_and_contemporary_music_festival",
       "holiday_choral_concert",
-      "arts",
       "poetry_reading_with_rae_armantrout",
       "holiday_market",
       "the_forum"
@@ -6591,11 +5673,8 @@
     "run": 2,
     "source": "real",
     "businesses_mentioned_in_order": [
-      "arts",
       "orientation_and_campus_kickoffs",
       "arts_culture_and_campus_events",
-      "culture",
-      "student_theater",
       "butler_library",
       "alfred_lerner_hall",
       "university_life"
@@ -6614,24 +5693,14 @@
     "run": 2,
     "source": "real",
     "businesses_mentioned_in_order": [
-      "try_a_club_meeting",
-      "chess",
-      "go_to_a_social_event",
       "university_life",
-      "see_a_student_performance",
       "arts_initiative_calendar",
-      "arts",
       "arts_initiative",
-      "cheer_at_a_home_game",
-      "make_a_campus_tradition_of_it",
       "the_varsity_show",
-      "explore_the_arts",
       "miller_theatre",
       "visit_the_wallach_art_gallery",
       "wallach_art_gallery",
-      "keep_it_casual",
       "your_residence_hall",
-      "hang_out_on_low_steps",
       "this_weekend"
     ],
     "cited_urls": [
@@ -6652,12 +5721,7 @@
     "run": 2,
     "source": "real",
     "businesses_mentioned_in_order": [
-      "consulting",
-      "finance",
       "columbia_business_school",
-      "business_school",
-      "consulting_activities",
-      "finance_activities",
       "talks_and_campus_events"
     ],
     "cited_urls": [
@@ -6673,8 +5737,6 @@
     "run": 2,
     "source": "real",
     "businesses_mentioned_in_order": [
-      "consulting",
-      "finance",
       "columbia_consulting_group_ccg",
       "columbia_global_research_and_consulting_grc",
       "columbia_global_research_and_consulting_group",
@@ -6686,10 +5748,7 @@
       "columbia_quant_group",
       "build_something_yourself",
       "if_youre_a_graduate_student",
-      "columbia_graduate_consulting_club",
-      "graduate_consulting",
-      "for_business_school_students",
-      "business_school"
+      "columbia_graduate_consulting_club"
     ],
     "cited_urls": [
       "https://www.columbia-consulting-group.com/",
@@ -6711,9 +5770,6 @@
     "businesses_mentioned_in_order": [
       "landmarks_and_outdoor_spaces",
       "butler_library",
-      "arts",
-      "art_culture_and_events",
-      "culture",
       "wallach_art_gallery",
       "miller_theatre",
       "tours_shopping_and_quick_stops",
@@ -6752,7 +5808,6 @@
     "run": 2,
     "source": "real",
     "businesses_mentioned_in_order": [
-      "arts",
       "miller_theatre",
       "wallach_art_gallery"
     ],
@@ -6773,9 +5828,7 @@
     "businesses_mentioned_in_order": [
       "columbias_university_events_calendar",
       "university_events_calendar",
-      "academic",
       "lionlink",
-      "arts",
       "arts_initiative",
       "university_life"
     ],
@@ -6795,9 +5848,7 @@
     "engine": "google_ai_mode",
     "run": 2,
     "source": "real",
-    "businesses_mentioned_in_order": [
-      "arts"
-    ],
+    "businesses_mentioned_in_order": [],
     "cited_urls": [
       "https://arts.columbia.edu/programs-study/theatre/events",
       "https://www.publichealth.columbia.edu/about-us/events/upcoming-events",
@@ -6815,13 +5866,9 @@
     "source": "real",
     "businesses_mentioned_in_order": [
       "university_events_calendar",
-      "academic",
       "lionlink",
       "university_life_weekly",
       "university_life",
-      "monday_december_14",
-      "monday_december_14_7_8_p_m",
-      "december_14",
       "butler_library"
     ],
     "cited_urls": [
@@ -6842,9 +5889,7 @@
     "source": "real",
     "businesses_mentioned_in_order": [
       "ways_to_stay_in_the_loop",
-      "university_life",
-      "academic",
-      "arts"
+      "university_life"
     ],
     "cited_urls": [
       "https://undergrad.admissions.columbia.edu/life/here/clubs/listings",
@@ -6869,7 +5914,6 @@
       "activities_day_and_welcome_week",
       "your_residence_hall",
       "ask_your_ra_or_hallmates",
-      "arts",
       "arts_initiative"
     ],
     "cited_urls": [
@@ -6889,11 +5933,8 @@
     "run": 2,
     "source": "real",
     "businesses_mentioned_in_order": [
-      "consulting",
-      "finance",
       "columbia_undergraduate_consulting_club",
       "columbia_business_school",
-      "business_school",
       "ways_to_stay_in_the_loop"
     ],
     "cited_urls": [
@@ -6912,14 +5953,10 @@
     "source": "real",
     "businesses_mentioned_in_order": [
       "if_youre_an_undergraduate",
-      "consulting",
-      "browse_student_organizations",
       "columbia_undergraduate_consulting_club",
       "global_research_and_consulting_group",
       "columbia_financial_investment_group_cfig",
-      "use_your_schools_own_platform_too",
       "columbia_business_school",
-      "business_school",
       "sps_engage_school_of_professional_studies"
     ],
     "cited_urls": [
@@ -6937,10 +5974,8 @@
     "run": 2,
     "source": "real",
     "businesses_mentioned_in_order": [
-      "arts",
       "the_forum",
       "the_forum_at_columbia_university",
-      "academic",
       "miller_theatre",
       "wallach_art_gallery",
       "levien_gymnasium",
