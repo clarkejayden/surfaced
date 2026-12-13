@@ -51,6 +51,12 @@ export function Recheck({ d, onOpen, onChecked }: { d: DashboardData; onOpen: (d
     }
   };
 
+  const watchSite = () => {
+    const website = d.business.website;
+    if (!website) return;
+    return act("copying", () => startWatching(d.business.id, { business_name: me, website, profile: d.profile, grid: d.grid }));
+  };
+
   // Watching starts by itself: a report from before journeys gets its site copied on first view.
   useEffect(() => {
     if (sample) return;
@@ -58,9 +64,9 @@ export function Recheck({ d, onOpen, onChecked }: { d: DashboardData; onOpen: (d
     getJourney(id)
       .then((v) => {
         setView(v);
-        if (!v.journey && d.business.website) void act("copying", () => startWatching(id, { business_name: me, website: d.business.website, profile: d.profile, grid: d.grid }));
+        if (!v.journey) void watchSite();
       })
-      .catch(() => setView({ journey: null, step: "change", recheck_at: null }));
+      .catch((err) => setError(err instanceof Error ? err.message : String(err)));
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [d.business.id, sample]);
 
@@ -177,7 +183,12 @@ export function Recheck({ d, onOpen, onChecked }: { d: DashboardData; onOpen: (d
           })}
         </ol>
       )}
-      {error && <p className="plan-warn">{error}</p>}
+      {error && (
+        <div className="plan-warn" role="status">
+          <p>{error}</p>
+          {!j && d.business.website && <button className="sm-btn" disabled={!!busy} onClick={() => void watchSite()}>Retry website monitoring</button>}
+        </div>
+      )}
 
       <div className="fj-act">
         {state.kind !== "running" && (
