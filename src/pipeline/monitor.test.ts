@@ -37,7 +37,7 @@ test("alerts: overtaken, new wrong and fixed facts; one question flipping each w
     { question_id: "phone", label: "correct", said: "(212) 929-4844", truth: "(212) 929-4844" },
   ]);
   const kinds = alertsBetween(prev, curr, "Pastis").map((a) => a.kind);
-  assert.deepEqual(kinds, ["wrong_fact", "overtaken", "fixed_fact"]);
+  assert.deepEqual(kinds, ["wrong_fact", "overtaken", "fixed_fact", "steady"]);
   const wrong = alertsBetween(prev, curr, "Pastis")[0]!;
   assert.equal(wrong.text, "AI now says your Friday closing time is 22:00. It's 00:00.");
   assert.equal(wrong.good, false);
@@ -51,10 +51,16 @@ const weekly = (created_at: string, namedFor: number[]) => {
   return b;
 };
 
-test("questions flipping by normal run-to-run variation raise no alerts", () => {
+test("questions flipping by normal run-to-run variation get one calm line, not per-question alerts", () => {
   // 8 → 9 of 10, and 5 → 5 with two questions swapped: what real AI does with nothing changed.
-  assert.deepEqual(alertsBetween(weekly("t1", [0, 1, 2, 3, 4, 5, 6, 7]), weekly("t2", [0, 1, 2, 3, 4, 5, 6, 7, 8]), "Pastis"), []);
-  assert.deepEqual(alertsBetween(weekly("t1", [0, 1, 2, 3, 4]), weekly("t2", [0, 1, 2, 5, 6]), "Pastis"), []);
+  const up = alertsBetween(weekly("t1", [0, 1, 2, 3, 4, 5, 6, 7]), weekly("t2", [0, 1, 2, 3, 4, 5, 6, 7, 8]), "Pastis");
+  assert.deepEqual(
+    up.map((a) => [a.kind, a.text]),
+    [["steady", "Small changes, within normal variation: named for 9 of 10 questions, up from 8. Real AI answers move this much between checks even with nothing changed."]],
+  );
+  const swapped = alertsBetween(weekly("t1", [0, 1, 2, 3, 4]), weekly("t2", [0, 1, 2, 5, 6]), "Pastis").filter((a) => a.kind !== "overtaken");
+  assert.deepEqual(swapped.map((a) => a.kind), ["steady"]);
+  assert.match(swapped[0]!.text, /still named for 5 of 10 questions, though 4 questions changed/);
 });
 
 test("a drop beyond normal variation lists the questions lost, not the stray ones gained", () => {
@@ -66,6 +72,7 @@ test("a drop beyond normal variation lists the questions lost, not the stray one
 test("a rise beyond normal variation lists the questions gained", () => {
   const alerts = alertsBetween(weekly("t1", [0]), weekly("t2", [0, 1, 2, 3, 4, 5]), "Pastis");
   assert.deepEqual(alerts.map((a) => [a.kind, a.good]), Array(5).fill(["gained", true]));
+  assert.ok(!alerts.some((a) => a.kind === "steady"), "a real move gets no 'within normal variation' line");
 });
 
 test("no change, no alerts", () => {
