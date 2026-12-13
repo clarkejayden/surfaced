@@ -27,7 +27,7 @@ test("history counts questions where most answers name you", () => {
   assert.deepEqual({ questions: p.questions, named: p.named, rate: p.rate }, { questions: 2, named: 1, rate: 0.5 });
 });
 
-test("alerts: overtaken, dropped and gained questions, new wrong and fixed facts", () => {
+test("alerts: overtaken, new wrong and fixed facts; one question flipping each way is noise", () => {
   const prev = batch("t1", [rec("q1", ["pastis"]), rec("q2", ["serafina"])], [
     { question_id: "hours_close_fri", label: "correct", said: "00:00", truth: "00:00" },
     { question_id: "phone", label: "wrong", said: "(212) 555-0000", truth: "(212) 929-4844" },
@@ -37,10 +37,35 @@ test("alerts: overtaken, dropped and gained questions, new wrong and fixed facts
     { question_id: "phone", label: "correct", said: "(212) 929-4844", truth: "(212) 929-4844" },
   ]);
   const kinds = alertsBetween(prev, curr, "Pastis").map((a) => a.kind);
-  assert.deepEqual(kinds, ["wrong_fact", "overtaken", "dropped", "gained", "fixed_fact"]);
+  assert.deepEqual(kinds, ["wrong_fact", "overtaken", "fixed_fact"]);
   const wrong = alertsBetween(prev, curr, "Pastis")[0]!;
   assert.equal(wrong.text, "AI now says your Friday closing time is 22:00. It's 00:00.");
   assert.equal(wrong.good, false);
+});
+
+// Ten questions, one answer each, naming Pastis for the given ones.
+const tenQs = Array.from({ length: 10 }, (_, i) => ({ id: `q${i}`, text: `question ${i}` }));
+const weekly = (created_at: string, namedFor: number[]) => {
+  const b = batch(created_at, tenQs.map((q, i) => rec(q.id, namedFor.includes(i) ? ["pastis"] : ["serafina"])));
+  b.files["prompts.json"] = tenQs;
+  return b;
+};
+
+test("questions flipping by normal run-to-run variation raise no alerts", () => {
+  // 8 → 9 of 10, and 5 → 5 with two questions swapped: what real AI does with nothing changed.
+  assert.deepEqual(alertsBetween(weekly("t1", [0, 1, 2, 3, 4, 5, 6, 7]), weekly("t2", [0, 1, 2, 3, 4, 5, 6, 7, 8]), "Pastis"), []);
+  assert.deepEqual(alertsBetween(weekly("t1", [0, 1, 2, 3, 4]), weekly("t2", [0, 1, 2, 5, 6]), "Pastis"), []);
+});
+
+test("a drop beyond normal variation lists the questions lost, not the stray ones gained", () => {
+  const alerts = alertsBetween(weekly("t1", [0, 1, 2, 3, 4, 5, 6]), weekly("t2", [7]), "Pastis").filter((a) => a.kind !== "overtaken");
+  assert.deepEqual(alerts.map((a) => a.kind), Array(7).fill("dropped"));
+  assert.equal(alerts[0]!.text, "AI stopped naming you for “question 0”; it picks Serafina now.");
+});
+
+test("a rise beyond normal variation lists the questions gained", () => {
+  const alerts = alertsBetween(weekly("t1", [0]), weekly("t2", [0, 1, 2, 3, 4, 5]), "Pastis");
+  assert.deepEqual(alerts.map((a) => [a.kind, a.good]), Array(5).fill(["gained", true]));
 });
 
 test("no change, no alerts", () => {

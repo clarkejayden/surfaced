@@ -6,8 +6,8 @@
  *  - History: per check, the share of questions where AI names you (a question
  *    counts when most of its answers do), so quick and full checks line up.
  *  - Alerts, latest check vs the one before: a competitor overtakes you, you
- *    drop out of (or newly appear in) a question, AI states a new wrong fact,
- *    or fixes one it had wrong.
+ *    drop out of (or newly appear in) questions by more than normal run-to-run
+ *    variation, AI states a new wrong fact, or fixes one it had wrong.
  */
 import type { AccuracyLabel, AnswerRecord, Business, Prompt } from "../shared/types.js";
 import { compareChecks, type AnswerLike } from "./recheck.js";
@@ -155,10 +155,15 @@ export function alertsBetween(prev: BatchLike, curr: BatchLike, me: string): Ale
     alerts.push({ kind: "overtaken", good: false, at, text: `${names.get(id) ?? id} overtook you: AI now names it in ${Math.round(rate * 100)}% of answers, you in ${Math.round(meNow * 100)}%.` });
   }
 
-  // Questions you dropped out of or newly appear in.
+  // Questions you dropped out of or newly appear in, only when the overall move is beyond what
+  // real AI does on its own with nothing changed (recheck-noise.ts), and only in that direction:
+  // otherwise single questions flipping either way are run-to-run noise, not news.
   const diff = compareChecks(asAnswers(prev), asAnswers(curr), me);
-  for (const q of diff.lost) alerts.push({ kind: "dropped", good: false, at, text: `AI stopped naming you for “${q.prompt}”${q.picked.length ? `; it picks ${q.picked.join(" and ")} now` : ""}.` });
-  for (const q of diff.gained) alerts.push({ kind: "gained", good: true, at, text: `AI now names you for “${q.prompt}”${q.picked.length ? ` (it picked ${q.picked.join(" and ")} before)` : ""}.` });
+  const real = diff.verdict === "likely_real";
+  const lost = real && diff.after < diff.before ? diff.lost : [];
+  const gained = real && diff.after > diff.before ? diff.gained : [];
+  for (const q of lost) alerts.push({ kind: "dropped", good: false, at, text: `AI stopped naming you for “${q.prompt}”${q.picked.length ? `; it picks ${q.picked.join(" and ")} now` : ""}.` });
+  for (const q of gained) alerts.push({ kind: "gained", good: true, at, text: `AI now names you for “${q.prompt}”${q.picked.length ? ` (it picked ${q.picked.join(" and ")} before)` : ""}.` });
 
   // Facts: new wrong ones, and ones AI fixed.
   const before = new Map((prev.facts ?? []).map((f) => [f.question_id, f]));
