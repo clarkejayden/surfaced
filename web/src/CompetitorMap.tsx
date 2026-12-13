@@ -11,6 +11,24 @@ import { fitZoom, placeIn, tilesFor, type LatLng } from "../../src/shared/mapmat
 // OpenStreetMap's own tiles (light use, credited), greyed in CSS for a quiet base under the pins.
 const TILE_URL = (x: number, y: number, z: number) => `https://tile.openstreetmap.org/${z}/${x}/${y}.png`;
 
+const FIT_NEAREST = 7;
+const dist = (a: LatLng, b: LatLng) => Math.hypot(a.lat - b.lat, (a.lng - b.lng) * 0.76);
+
+/**
+ * Which rivals get a name label: the chosen ones, skipping any whose label
+ * would sit on top of one already placed (yours always counts as placed).
+ */
+function labelled(map: MapData, named: Set<string>, at: (p: LatLng) => { left: number; top: number }) {
+  const taken: Array<{ left: number; top: number }> = map.you ? [at(map.you)] : [];
+  const clear = (p: { left: number; top: number }) => taken.every((q) => Math.abs(q.top - p.top) > 22 || p.left - q.left > 150 || q.left - p.left > 150);
+  return map.rivals.map((r) => {
+    const p = at(r);
+    const label = named.has(r.name) && clear(p);
+    if (label) taken.push(p);
+    return { r, label };
+  });
+}
+
 /** The middle of a set of places (by extent, so the map is balanced). */
 function middle(points: LatLng[]): LatLng {
   const lats = points.map((p) => p.lat);
@@ -31,8 +49,12 @@ export function CompetitorMap({ map, height = 360, labels = 6, highlight }: { ma
 
   const points: LatLng[] = [...(map.you ? [map.you] : []), ...map.rivals];
   if (!points.length) return null;
-  const zoom = fitZoom(points, width, height);
-  const center = map.you && map.rivals.length < 2 ? map.you : middle(points);
+  // Fit the map to you and your nearest rivals, not the furthest one: a single far pin would shrink everything.
+  const you = map.you;
+  const nearest = you ? [...map.rivals].sort((a, b) => dist(a, you) - dist(b, you)).slice(0, FIT_NEAREST) : map.rivals;
+  const fit = [...(you ? [you] : []), ...nearest];
+  const zoom = fitZoom(fit, width, height, 56, 14, 17);
+  const center = you && nearest.length < 2 ? you : middle(fit);
   const at = (p: LatLng) => placeIn(p, center, zoom, width, height);
   // Name the best-rated rivals (or the ones AI picked, when given); the rest are dots.
   const named = new Set(
@@ -46,8 +68,8 @@ export function CompetitorMap({ map, height = 360, labels = 6, highlight }: { ma
       {tilesFor(center, zoom, width, height).map((t) => (
         <img key={`${t.x}-${t.y}`} className="cmap-tile" src={TILE_URL(t.x, t.y, zoom)} alt="" style={{ left: t.left, top: t.top }} draggable={false} />
       ))}
-      {map.rivals.map((r, i) => (
-        <Pin key={r.name} p={r} pos={at(r)} label={named.has(r.name)} delay={150 + i * 120} />
+      {labelled(map, named, at).map(({ r, label }, i) => (
+        <Pin key={r.name} p={r} pos={at(r)} label={label} delay={150 + i * 120} />
       ))}
       {map.you && <Pin p={map.you} pos={at(map.you)} you label delay={0} />}
       <a className="cmap-attr" href="https://www.openstreetmap.org/copyright" target="_blank" rel="noreferrer">
