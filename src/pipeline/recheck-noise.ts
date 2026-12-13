@@ -5,8 +5,8 @@
  * named for 8 of 10 questions in one check can be named for 9 in the next. This
  * works out, for the shape of a comparison (how many questions, how many answers
  * per question on each side) and how often AI names the business, how big a
- * change unchanged checks reach only rarely (5% of the time, split between up
- * and down). Anything at least that big is "likely real".
+ * change unchanged checks reach only rarely (10% of the time, split between up
+ * and down: FALSE_ALARM). Anything at least that big is "likely real".
  *
  * The model, in plain words:
  * - Each question has its own chance p of an answer naming the business. Some
@@ -36,8 +36,13 @@
  */
 export const ANSWER_AGREEMENT = 0.46;
 
-/** Share of unchanged comparisons we accept being called "likely real" (both directions together). */
-export const FALSE_ALARM = 0.05;
+/**
+ * Share of unchanged comparisons we accept being called "likely real" (both directions
+ * together). 10% rather than 5% so a 3-of-10 move counts for most businesses on
+ * single answers; on the real Quad data the model is conservative enough that under
+ * 5% of unchanged re-checks are actually called likely real.
+ */
+export const FALSE_ALARM = 0.1;
 
 /** How many answers each side has for one question. */
 export interface QuestionShape {

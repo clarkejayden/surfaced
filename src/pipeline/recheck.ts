@@ -10,7 +10,7 @@
  *
  * Real AI answers vary from run to run, so every result carries a verdict:
  * "likely_real" only when the change is bigger than unchanged checks of the same
- * shape reach 95% of the time (see recheck-noise.ts).
+ * shape reach 90% of the time (see recheck-noise.ts).
  */
 import { estimateAgreement, judgeChange, namingRate, type QuestionShape, type RepeatCount, type Verdict } from "./recheck-noise.js";
 
