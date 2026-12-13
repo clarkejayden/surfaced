@@ -18,6 +18,7 @@ import { ConfirmFacts } from "./ConfirmFacts";
 import { Monitor } from "./Monitor";
 import { Recheck } from "./Recheck";
 import { ReportHeader } from "./ReportHeader";
+import { copyForWebsite, PasteText } from "./PasteText";
 import { WhyNoChange } from "./WhyNoChange";
 import { AscendCard, FixSteps, Page, PageDots, type PageDef } from "./ReportPages";
 
@@ -731,7 +732,7 @@ function Fixes({ d, selected, onSelect }: { d: DashboardData; selected?: string;
               base={base}
               copied={copied}
               onCopy={async () => {
-                await navigator.clipboard.writeText(f.text).catch(() => undefined);
+                await copyForWebsite(f.text);
                 setCopied(true);
               }}
               onTest={unavailable || busy ? undefined : () => {
@@ -802,7 +803,7 @@ function FixDetail({
       <p className="fd-v">{f.where}</p>
       <p className="fd-k">Text to paste</p>
       <div className="paste">
-        <p>{f.text}</p>
+        <PasteText text={f.text} />
         <button className="sm-btn" onClick={onCopy}>
           {copied ? (
             "Copied"
@@ -923,3 +924,4 @@ function AnswerSheet({ a, d, onClose }: { a: AnswerView; d: DashboardData; onClo
     </div>
   );
 }
+
