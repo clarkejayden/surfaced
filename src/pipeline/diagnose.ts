@@ -142,7 +142,7 @@ You get the questions AI still leaves them out of, the places it names instead, 
 - out_of_reach: competitors' own sites, news and editorial pieces, forums. Nothing to change there.
 Sources marked "?" need your judgement: decide which of the three they are.
 
-Read the few pages that matter most (at most 6): the ones cited most often, and the guides or lists where the business could appear. Note whether each mentions the business.
+Read the few pages that matter most (at most 6): the ones cited most often, and the guides or lists where the business could appear. Note whether each mentions the business. After each page you read, write one short sentence saying what it shows, e.g. "Tripadvisor's late-night list has 9 places; Pastis isn't one." The owner watches these appear as you work.
 
 Then call report once with:
 - summary: two sentences for the owner, plain and specific: what's holding them back and the most useful thing to do.
@@ -290,7 +290,10 @@ const agentAvailable = () => !!(process.env.ANTHROPIC_API_KEY?.trim() || process
 
 /** The agent when Claude is set up (falling back to plain sorting if it fails), else plain sorting. */
 export async function diagnose(input: DiagnoseInput, note: Note = () => {}): Promise<Diagnosis> {
-  if (!missedQuestions(input).length) return rulesDiagnosis(input);
+  const missed = missedQuestions(input);
+  if (!missed.length) return rulesDiagnosis(input);
+  const pages = new Set(missed.flatMap((q) => q.urls.map((u) => u.url))).size;
+  note(`${missed.length} question${missed.length === 1 ? "" : "s"} AI leaves you out of, ${pages} page${pages === 1 ? "" : "s"} it cited`, { kind: "agent", action: "note", text: "start" });
   if (agentAvailable()) {
     try {
       return await diagnoseWithAgent(input, note);
