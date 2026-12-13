@@ -21,7 +21,7 @@ All answers are scored with The Standard Grill's own roster ([../businesses.json
 \** Of the businesses one answer names, how many the other answer also names.
 
 - **The Grill is named for one question, and nearly always for it.** "Quick lunch spots in the Meatpacking District that take reservations" names it in 5 of 6 runs; none of the other 9 questions name it in any run. On Pastis's full 50 questions it's named for 6–8 per run ([Pastis's summary](../../../pastis/variance/summary.json)), so most of its mentions come from questions outside this 10-question check.
-- **Its own count barely moves.** Between two runs its "named in k of 10" moved by 1 in 1 of 3 Dec 13 pairs that involve the run without it, 3 of 9 pairs a day apart, and never on Dec 12. It never moved by 2.
+- **Its own count barely moves.** Between two runs its "named in k of 10" moved by 1 in 2 of the 3 Dec 13 pairs (the two that include the run without it), in 3 of the 9 pairs a day apart, and never on Dec 12. It never moved by 2.
 - **The 10-question check has the same noise floor as Santina's, Pastis's and Quad's.** These are the same 60 answers as Santina's, scored with an almost identical roster, so the figures match Santina's. For each business named for at least 1 of the 10 in an average run (12 on each day, 16 across the two days), "named in k of 10" moves between two runs with nothing changed:
 
   | Run pairs | By 1+ | 2+ | 3+ |
