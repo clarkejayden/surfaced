@@ -1,0 +1,84 @@
+{
+  "_note": "Candidate replacements for snapshot quad-home in cache/exports/quad/2a/frozen-*.json. Each keeps the frozen page and adds one block. Built by src/eval/quad-candidates.ts.",
+  "snapshot_id": "quad-home",
+  "frozen_chars": 9121,
+  "baseline_facts_stated": [],
+  "candidates": [
+    {
+      "id": "copy_as_is",
+      "label": "The site's own copy, made visible",
+      "file": "copy_as_is.md",
+      "chars": 10031,
+      "added_chars": 922,
+      "facts_stated": [
+        "email"
+      ],
+      "fact_check_removed": [
+        "find us on any browser + ios. get started. (offers a mobile app, but Quad has none)"
+      ]
+    },
+    {
+      "id": "answer_first_faq",
+      "label": "Answer-first FAQ",
+      "file": "answer_first_faq.md",
+      "chars": 11088,
+      "added_chars": 1979,
+      "facts_stated": [
+        "free",
+        "signup",
+        "deadlines",
+        "no_app",
+        "email",
+        "not_official"
+      ],
+      "fact_check_removed": [
+        "find us on any browser + ios. get started. (offers a mobile app, but Quad has none)"
+      ]
+    },
+    {
+      "id": "content_improvement",
+      "label": "Content improvement",
+      "file": "content_improvement.md",
+      "chars": 10235,
+      "added_chars": 1126,
+      "facts_stated": [
+        "free",
+        "deadlines",
+        "email",
+        "not_official"
+      ],
+      "fact_check_removed": [
+        "You can access Quad at joinquad.ai from any browser or on iOS, and you can sign up using your university email or a Google account. (offers a mobile app, but Quad has none)",
+        "Access Quad on any browser or iOS device and get started for free. (offers a mobile app, but Quad has none)"
+      ]
+    },
+    {
+      "id": "authoritative_tone",
+      "label": "Authoritative tone",
+      "file": "authoritative_tone.md",
+      "chars": 9920,
+      "added_chars": 811,
+      "facts_stated": [
+        "free",
+        "signup",
+        "deadlines",
+        "no_app",
+        "email",
+        "not_official"
+      ],
+      "fact_check_removed": []
+    },
+    {
+      "id": "structured_data",
+      "label": "Structured data only",
+      "file": "structured_data.md",
+      "chars": 9719,
+      "added_chars": 595,
+      "facts_stated": [
+        "deadlines",
+        "email"
+      ],
+      "fact_check_removed": []
+    }
+  ]
+}
