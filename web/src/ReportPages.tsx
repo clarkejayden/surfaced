@@ -14,17 +14,24 @@ export interface PageDef {
   label: string;
 }
 
-/** One page of the report: fills the screen, snaps into place, says which page it is. */
-export function Page({ id, n, of, eyebrow, children }: { id: string; n: number; of: number; eyebrow: string; children: ReactNode }) {
+/** One page of the report: fills the screen, snaps into place, says which page it is, and ends with a way on to the next. */
+export function Page({ id, pages, eyebrow, children }: { id: string; pages: PageDef[]; eyebrow: string; children: ReactNode }) {
+  const i = pages.findIndex((p) => p.id === id);
+  const next = pages[i + 1];
   return (
     <section className="rp-page" id={id} aria-label={eyebrow}>
       <p className="rp-eyebrow">
         <span className="num">
-          {n} / {of}
+          {i + 1} / {pages.length}
         </span>{" "}
         {eyebrow}
       </p>
       {children}
+      {next && (
+        <button type="button" className="rp-next" onClick={() => document.getElementById(next.id)?.scrollIntoView({ behavior: "smooth", block: "start" })}>
+          <span>Next</span> {next.label} <span aria-hidden="true">↓</span>
+        </button>
+      )}
     </section>
   );
 }
@@ -37,6 +44,8 @@ export function PageDots({ pages }: { pages: PageDef[] }) {
     root.classList.add("rp-snap");
     const seen = new IntersectionObserver(
       (entries) => {
+        // Each page plays its entrance once, the first time it's on screen.
+        for (const e of entries) if (e.isIntersecting && e.intersectionRatio >= 0.25) e.target.classList.add("rp-in");
         const top = entries.filter((e) => e.isIntersecting).sort((a, b) => b.intersectionRatio - a.intersectionRatio)[0];
         if (top) setOn(top.target.id);
       },
