@@ -1,35 +1,28 @@
 /**
- * The top of the report, Owner.com-style: a score ring (questions where AI
- * names you), one plain sentence, who AI picks more often than you as a
+ * The top of the report, Owner.com-style: a score ring (the share of every
+ * answer AI gave that names you), the questions you appear in, who AI picks more often than you as a
  * ranked list, and those places on the map around you. Everything comes from
  * the real answers on the report; nothing here is estimated.
  */
 import type { CSSProperties, ReactNode } from "react";
 import type { DashboardData } from "../../src/pipeline/dashboard.js";
-import { questionTally } from "../../src/plan/honesty.js";
+import { coverage, grade } from "../../src/plan/honesty.js";
 import { CompetitorMap } from "./CompetitorMap";
 
-/** How a share of questions reads to an owner. */
-export function grade(named: number, of: number): { word: string; tone: "good" | "mid" | "low" } {
-  const r = of ? named / of : 0;
-  if (r >= 0.7) return { word: "Strong", tone: "good" };
-  if (r >= 0.4) return { word: "Mixed", tone: "mid" };
-  return { word: "Weak", tone: "low" };
-}
-
-function Ring({ named, of }: { named: number; of: number }) {
-  const g = grade(named, of);
+/** The ring: the share of every answer AI gave that names you, graded on that same share. */
+function Ring({ share }: { share: number }) {
+  const g = grade(share);
   const C = 2 * Math.PI * 52;
   return (
     <div className={`rh-ring ${g.tone}`}>
       <svg viewBox="0 0 120 120" aria-hidden="true">
         <circle cx="60" cy="60" r="52" className="rh-track" />
-        {named > 0 && <circle cx="60" cy="60" r="52" className="rh-fill" style={{ strokeDasharray: `${C * (of ? named / of : 0)} ${C}` } as CSSProperties} />}
+        {share > 0 && <circle cx="60" cy="60" r="52" className="rh-fill" style={{ strokeDasharray: `${C * share} ${C}` } as CSSProperties} />}
       </svg>
       <div className="rh-ring-c">
         <b className="num">
-          {named}
-          <small>/{of}</small>
+          {Math.round(share * 100)}
+          <small>%</small>
         </b>
         <span>{g.word}</span>
       </div>
@@ -39,7 +32,7 @@ function Ring({ named, of }: { named: number; of: number }) {
 
 export function ReportHeader({ d, eyebrow, extra, actions }: { d: DashboardData; eyebrow: ReactNode; extra?: ReactNode; actions: ReactNode }) {
   const me = d.business.name;
-  const q = questionTally(d.answers);
+  const q = coverage(d);
   const mine = d.ladder.find((l) => l.is_target);
   const myCount = mine?.count ?? 0;
   // Places AI names more often than you, best first.
@@ -51,16 +44,21 @@ export function ReportHeader({ d, eyebrow, extra, actions }: { d: DashboardData;
   return (
     <section className="rh" id="top-score">
       <div className="rh-top">
-        <Ring named={q.named} of={q.of} />
+        <Ring share={q.share} />
         <div className="rh-t">
           <p className="rh-eyebrow">{eyebrow}</p>
           <h1>
-            AI recommends {me} for{" "}
+            AI names {me} for{" "}
             <span className="num">
-              {q.named} of {q.of}
+              {q.inQuestions} of {q.questions}
             </span>{" "}
             questions guests ask.
           </h1>
+          <p className="rh-count">
+            In <span className="num">{q.named} of {q.answers}</span> answers in all ({q.questions} questions, each asked {d.visibility.runs_per_prompt === 1 ? "once" : `${d.visibility.runs_per_prompt} times`}
+            {d.visibility.engines.length > 1 ? ` on ${d.visibility.engines.length} AIs` : ""}).
+            {q.missing > 0 && ` ${q.missing} answer${q.missing === 1 ? "" : "s"} didn't come back and aren't counted.`}
+          </p>
           <p className="rh-s">
             {ahead.length
               ? `${ahead.length === 1 ? `${ahead[0]!.name} is` : `${ahead.length} places are`} picked more often than you.`

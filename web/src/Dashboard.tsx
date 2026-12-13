@@ -167,7 +167,7 @@ export function Dashboard({ d, onHome, onOpen }: { d: DashboardData; onHome: () 
             </header>
           )}
           <section className="tiles">
-            <Tile href="answers" label="Answers naming you" value={<span className="num">{v.mention.count}</span>} sub={`of ${v.mention.of} AI answers`} cls="me" />
+            <Tile href="answers" label="Questions you appear in" value={<span className="num">{d.prompts.filter((p) => p.target.count > 0).length}</span>} sub={`of ${d.prompts.length} questions, in ${v.mention.count} of ${v.mention.of} answers`} cls="me" />
             <Tile href="rank" label="Most recommended nearby" value={top ? top.name : "–"} sub={top ? `in ${top.count} of ${top.of} answers` : ""} />
             <Tile href="rank" label="Your place nearby" value={myPos ? <span className="num">#{myPos}</span> : "–"} sub={`of ${d.ladder.length} places named`} />
             {v.engines.length === 1 ? (

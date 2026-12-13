@@ -136,7 +136,9 @@ export function buildDashboard(input: BuildInput): DashboardData {
       engines: input.engines,
       rows: report.rows,
     },
-    ladder: ladder.slice(0, 12),
+    // Top 12, but never without the business itself: a business named once, tied with
+    // others, used to fall off and show "–" for its own place.
+    ladder: ladder.slice(0, 12).some((l) => l.is_target) ? ladder.slice(0, 12) : [...ladder.slice(0, 11), ladder.find((l) => l.is_target)!],
     by_intent: [...byIntent.entries()].map(([intent, a]) => ({
       intent,
       label: INTENT_LABELS[intent] ?? intent.replace(/_/g, " "),

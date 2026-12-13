@@ -27,6 +27,24 @@ const SUFFIXES = [
   "meatpacking district",
   "west village",
   "chelsea",
+  // Boroughs and neighbourhoods: "Beat The Bomb Brooklyn" is also "Beat The Bomb".
+  "brooklyn",
+  "manhattan",
+  "queens",
+  "bronx",
+  "the bronx",
+  "staten island",
+  "dumbo",
+  "williamsburg",
+  "soho",
+  "tribeca",
+  "harlem",
+  "midtown",
+  "greenwich village",
+  "east village",
+  "lower east side",
+  "upper east side",
+  "upper west side",
   "bar and restaurant",
   "bar and grill",
 ];
@@ -158,6 +176,13 @@ export class Roster {
 const NOT_NAMES =
   /^(why|vibe|price|prices|best for|tip|tips|note|notes|budget|location|hours|what to order|must[- ]try|atmosphere|highlights?|pros|cons|top picks?|summary|overview|reservations?|address|good for|cuisine|ambiance|ambience|recommended|bottom line|quick (?:comparison|picks?|guide|take)|comparison|at a glance|key takeaways?|final thoughts|in short|options|more options|other options|also consider|honou?rable mentions?|best (?:overall|options|bets?)|for (?:groups|dates?|drinks|lunch|dinner|brunch))\b/i;
 
+/**
+ * Whole headings that aren't businesses ("Where", "Booking", "For kids") and bare
+ * neighbourhood names ("DUMBO"). Matched whole, so "Time Out Market" still counts.
+ */
+const HEADINGS =
+  /^(?:where|when|time|times|experience|ages?|planning|booking|transit|getting there|parking|cost|costs|duration|group size|for kids|kids|families|what to expect|accessibility|brooklyn|manhattan|queens|the bronx|bronx|staten island|dumbo|williamsburg|soho|tribeca|harlem|midtown|chelsea|meatpacking(?: district)?|west village|greenwich village|east village|lower east side|upper (?:east|west) side)$/i;
+
 /** Words that mark a section heading, not a business ("Top Late-Night Spots"). */
 const SECTION_WORDS = /\b(spots|comparison|options|picks|recommendations|alternatives|places to|where to)\b/i;
 
@@ -195,7 +220,7 @@ export function extractCandidateNames(markdown: string): string[] {
   const clean = (raw: string | undefined): string | undefined => {
     if (!raw) return undefined;
     const name = raw.trim().replace(/[:–—-]+$/, "").trim().replace(/^\d+[.)]\s*/, "");
-    if (!name || NOT_NAMES.test(name) || SECTION_WORDS.test(name) || name.endsWith("?")) return undefined;
+    if (!name || NOT_NAMES.test(name) || HEADINGS.test(name) || SECTION_WORDS.test(name) || name.endsWith("?")) return undefined;
     // "Start with LionHub." is advice; a name doesn't end in a full stop.
     if (/[^.]\.$/.test(name) && !/\b[A-Z][a-z]?\.$/.test(name)) return undefined;
     if (isGenericLabel(name) || DATE_LABEL.test(name)) return undefined;
