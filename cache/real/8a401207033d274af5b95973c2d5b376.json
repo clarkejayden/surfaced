@@ -1,0 +1,42 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "I'm looking for things to do on campus at Columbia. How do I find out what's going on?",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 2,
+    "asOf": "2026-12-13"
+  },
+  "saved_at": "2026-12-13T06:16:07.372Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "I'm looking for things to do on campus at Columbia. How do I find out what's going on?",
+    "run": 2,
+    "text": "The easiest way to see what is happening on Columbia University's campus in New York City is to check its main event hubs and arts calendars :\n\nIf you let me know:\n\n- Whether you are a student/staff member or visiting from the public\n- What kinds of activities you enjoy (music, talks, fitness, arts, etc.)\n- When you plan to go\n\nI can help you narrow down relevant options or check specific event details.\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://www.millertheatre.com/events",
+        "title": "Upcoming Events | Miller Theatre at Columbia University"
+      },
+      {
+        "url": "https://universitylife.columbia.edu/events",
+        "title": "Events - Columbia University Life"
+      },
+      {
+        "url": "https://www.cuit.columbia.edu/event-calendar-service",
+        "title": "Event Calendar Service | Columbia University Information Technology"
+      },
+      {
+        "url": "https://artsinitiative.columbia.edu/events/",
+        "title": "Columbia Arts Initiative Events Calendar"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-13T06:16:03.319Z"
+  }
+}

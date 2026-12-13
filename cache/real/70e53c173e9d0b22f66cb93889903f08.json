@@ -1,0 +1,42 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "I'm looking for things to do on campus at Columbia this week. How do I find out what's going on?",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 2,
+    "asOf": "2026-12-13"
+  },
+  "saved_at": "2026-12-13T06:16:12.605Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "I'm looking for things to do on campus at Columbia this week. How do I find out what's going on?",
+    "run": 2,
+    "text": "The best way to find out what's happening on campus this week is to check Columbia's official event calendars and arts hubs . Because it's mid-December, campus schedules can shift around finals and winter break, so checking live listings is your safest bet.\n\n- Columbia University Life Events: Browse student life gatherings, wellness sessions, and campus-wide programs on the Columbia University Life Events page.\n- Campus & Community Listings: Check talks, screenings, and general campus happenings through the Columbia News Campus & Community calendar.\n- Arts & Performances: Look up screenings, concerts, theater, and student shows on the Arts Initiative at Columbia Events Calendar.\n- Local & Public Listings: See public lectures, talks, and nearby listings related to the area on Eventbrite's Columbia University page.\n\nA couple of quick tips before heading over: check whether an event requires an RSVP or ticket, and verify campus access rules if you aren't a current student, faculty, or staff member.\n\nIf you share a bit more about what you're looking for, I can help narrow down options:\n\n- Your vibe or interests (art, film, music, talks, fitness, etc.)\n- Campus affiliation (student, alumni, local neighbor, visitor)\n- Specific days or times you're free this week\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://universitylife.columbia.edu/events",
+        "title": "Events - Columbia University Life"
+      },
+      {
+        "url": "https://request.usestring.ai/v1/search/link/v1.eyJwIjoiL2dvdG8_dXJsPUNBRVNaZ0hFSWtYWEl2cW5wY1BQQXk4TzlCMy1pQUVLd2VjeDZFZ3lrZ19hcGtTRWs0eG9wZnA4T0FkVG1GZ1dSVGRCTnlIaGktYjc1bUhhOUpzMHFrN0VDR0xGMVZvREtfd0pTNzkzV21hN1hxbGhhRXNXNURETFBIZzM3U1VkRlh1M1NrV2VwODZ2alEiLCJjIjoidXMiLCJ0IjoxNzk3MTQyNTY3fQ.zAUhJv51eLvKzrFfRIk79A",
+        "title": "Events Calendar - Arts Initiative at Columbia University"
+      },
+      {
+        "url": "https://www.eventbrite.com/d/ny--new-york/columbia-university/",
+        "title": "Discover Columbia University Events & Activities in New York, NY | Eventbrite"
+      },
+      {
+        "url": "https://news.columbia.edu/content/campus-community",
+        "title": "Columbia News Campus & Community calendar"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-13T06:16:04.922Z"
+  }
+}

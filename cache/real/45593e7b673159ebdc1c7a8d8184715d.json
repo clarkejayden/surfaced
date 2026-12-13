@@ -1,0 +1,42 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "I want an app or website that shows student club events at Columbia as a first-year. Is there one you'd recommend?",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 0,
+    "asOf": "2026-12-13"
+  },
+  "saved_at": "2026-12-13T06:13:59.917Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "I want an app or website that shows student club events at Columbia as a first-year. Is there one you'd recommend?",
+    "run": 0,
+    "text": " LionHub (also tied to LionLink / CampusGroups across Columbia University in New York, NY) is the main hub to check for student club events and browse organizations.\n\n- LionHub Events Portal: Browse upcoming and past events across hundreds of student groups, councils, cultural associations, and Special Interest Communities on the LionHub Events List.\n- Calendar Syncing: Export or subscribe to school-wide and group feeds (for Google Calendar, Apple iCal, or Outlook) through Columbia University Student Clubs on CampusGroups so you do not miss meetings.\n- First-Year & Club Directories: Look up club directories, memberships, and first-year engagement details via Columbia University Student Clubs and Organizations and Columbia University Undergraduate Student Engagement.\n\nIn practice, many Columbia clubs also post last-minute event reminders or flyers on Instagram, so pairing LionHub with the accounts of clubs you like gives you the fullest picture.\n\nIf you share your:\n\n- Interests or majors (arts, pre-law, engineering, cultural groups, sports, etc.)\n- School (Columbia College or Columbia Engineering)\n\nI can help you spot relevant club types and point you toward first-year resources like fall lottery info.\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://www.cc-seas.columbia.edu/studentlife/resources",
+        "title": "Student Clubs and Organizations"
+      },
+      {
+        "url": "https://lionhub.columbia.edu/events",
+        "title": "Events List - LionHub"
+      },
+      {
+        "url": "https://columbiaigb.campusgroups.com/ics_helper?modal=true&embed=1&mode=set&width=850&height=550&TB_iframe=true",
+        "title": "UL - Student Clubs - Columbia University - CampusGroups"
+      },
+      {
+        "url": "https://www.cc-seas.columbia.edu/engagement",
+        "title": "Columbia University Undergraduate Student Engagement"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-13T06:13:55.039Z"
+  }
+}

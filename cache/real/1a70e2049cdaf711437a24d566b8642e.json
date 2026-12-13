@@ -1,0 +1,38 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "student club events at Columbia",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 0,
+    "asOf": "2026-12-13"
+  },
+  "saved_at": "2026-12-13T06:13:15.771Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "student club events at Columbia",
+    "run": 0,
+    "text": "Because Columbia student clubs often host events for members or post updates internally, a single public list of all club happenings isn't always published outside campus portals. You can check the Columbia University CampusGroups Event Feed to browse public and group-specific calendars .\n\nA few upcoming Columbia-affiliated events around campus include:\n\nClosing night screening of Montmartre for the African Diaspora International Film Festival on Sunday, December 13, 2026, from 6:00 PM to 8:00 PM at Teachers College, Columbia University (525 W 120th St).\n\nTalk and social event with Barnard College psychology lecturer Dr. Ken Light on Tuesday, December 15, 2026, from 6:30 PM to 8:30 PM at 373 Wythe Ave #2f in Brooklyn.\n\nCollegiate ballroom and Latin dance competition hosted in connection with Columbia's ballroom dance community on February 20–21, 2027, at 2920 Broadway.\n\nIf you tell me:\n\n- The type of club or topic you're interested in (arts, tech, cultural, service, sports)\n- Whether you're looking for campus-only or public events\n- Your target dates\n\nI can help you narrow down relevant groups and events.\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://columbiaigb.campusgroups.com/ics_helper?modal=true&embed=1&mode=set&width=850&height=550&TB_iframe=true",
+        "title": "UL - Student Clubs - Columbia University - CampusGroups"
+      },
+      {
+        "url": "https://allevents.in/new-york/montmartre-adiff-2026-closing-night/100002004587062867",
+        "title": "Montmartre - ADIFF Closing Night"
+      },
+      {
+        "url": "https://www.eventbrite.com/e/2004724980382?aff=ebdiglgoogleliveevents",
+        "title": "Lectures on Tap - \"How to Make Memories\""
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-13T06:13:11.689Z"
+  }
+}

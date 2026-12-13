@@ -1,0 +1,67 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "things to do on campus at Columbia",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 0,
+    "asOf": "2026-12-13"
+  },
+  "saved_at": "2026-12-13T06:14:07.597Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "things to do on campus at Columbia",
+    "run": 0,
+    "text": "On Columbia University’s campuses in Morningside Heights and Manhattanville, you can explore Beaux-Arts architecture, catch live music or contemporary art, and grab campus gear .\n\n### Arts, Culture & Performances\n\nVisit this free contemporary art gallery inside the Lenfest Center for the Arts on the Manhattanville campus (615 W 129th St) for rotating, thought-provoking exhibitions (open Wednesday–Sunday, 12:00 PM–6:00 PM). Check the Wallach Art Gallery website for current shows and gallery talks.\n\nCatch live performances spanning new music, jazz, early music, and dance in an intimate 500-plus-seat venue on Broadway at 116th Street. Browse upcoming shows and tickets on the Miller Theatre site.\n\nHead up to the Manhattanville campus for free admission to art spaces, screenings, and public programming.\n\n### Architecture & Campus Landmarks\n\n- Beaux-Arts Quadrangle: Stroll around iconic McKim, Mead & White-designed landmarks on the Morningside campus (116th St & Broadway), including Low Memorial Library, Butler Library, St. Paul’s Chapel, and College Walk.\n- Public Outdoor Sculpture: Look for outdoor works around campus, such as Greg Wyatt’s bronze Scholars’ Lion sculpture.\n- Columbia University Bookstore: Stop by for apparel, books, and gifts (open Monday–Friday 9:00 AM–6:00 PM, Saturday–Sunday 11:00 AM–5:00 PM).\n\n### Good to Know Before You Go\n\n- Visitor Access: Morningside campus entry requires ID or approved guest/visitor access through designated gates (such as 116th St & Broadway or 116th St & Amsterdam). Check the Columbia University Visitors Center for current visitor info, tours, and campus highlights.\n- Transit: Take the 1 train to 116th Street–Columbia University (note that this station does not have elevator/wheelchair access).\n\nIf you tell me a bit more about your visit, I can tailor this to your plans:\n\n- Who you are (visitor, prospective student, alumni, or current student)\n- What you enjoy most (art, live music, architecture, or nearby food)\n- When you plan to go\n\nSharing those details lets me narrow down the best stops and check current access or schedule options for your trip.\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://visit.columbia.edu/content/explore-highlights",
+        "title": "Explore the Highlights - Visitors Center - Columbia University"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//615+W+129th+St,+New+York,+NY+10027/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c2f669e5c529db:0x9e1f1165c253bcfa?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://wallach.columbia.edu/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//2960+Broadway,+New+York,+NY+10027/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25a1f0f2bbad1:0xeb921aa9e2017afa?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://www.millertheatre.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//615+W+129th+St,+New+York,+NY+10027/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c2f669dd67ec51:0xc6556883117b1496?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.lenfest.arts.columbia.edu/",
+        "title": "Website"
+      }
+    ],
+    "places": [
+      {
+        "name": "The Wallach Art Gallery",
+        "address": "615 W 129th St"
+      },
+      {
+        "name": "Miller Theatre",
+        "address": "2960 Broadway"
+      },
+      {
+        "name": "Lenfest Center for the Arts",
+        "address": "615 W 129th St"
+      }
+    ],
+    "fetched_at": "2026-12-13T06:13:59.451Z"
+  }
+}

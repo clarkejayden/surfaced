@@ -1,0 +1,111 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "things to do on campus at Columbia all in one place",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 0,
+    "asOf": "2026-12-13"
+  },
+  "saved_at": "2026-12-13T06:14:09.490Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "things to do on campus at Columbia all in one place",
+    "run": 0,
+    "text": "From historic Beaux-Arts architecture and art galleries to live music and campus walks , here is what you can check out on Columbia University’s Morningside Heights campus (around 116th Street and Broadway) and nearby campus spaces.\n\n### Landmarks & Sightseeing\n\n- McKim, Mead & White Architecture: Stroll through the quadrangle to see Low Memorial Library, Butler Library, St. Paul’s Chapel, College Walk, and the Alma Mater statue.\n- South Lawn & Public Outdoor Sculpture: Relax on the open campus lawns and spot outdoor works like Greg Wyatt’s bronze Scholars’ Lion.\n- Campus Walking Tours: Take a one-hour walking tour through Columbia Undergraduate Admissions (check-in is temporarily at the Visitors Center in Hepburn Lounge, Uris Hall; prior registration required).\n\n### Arts & Performances\n\nCheck out visual arts exhibitions showcasing historical, critical, and contemporary work through the Columbia Visitors Center Highlights.\n\nBrowse free admission arts programming and exhibitions on the Manhattanville campus.\n\nCatch live performances spanning new music, early music, and jazz.\n\nStop by Tuesday–Saturday (12:00 PM–6:00 PM) at Columbia GSAPP for architecture exhibits.\n\n### Talks, Shops & Neighboring Stops\n\nLectures & Public Events\n\nLook for public talks and discussions hosted across campus, including series through the World Leaders Forum and the Heyman Center for the Humanities.\n\nPick up apparel, books, and campus gear (open Monday–Friday 9:00 AM–6:00 PM; Saturday–Sunday 11:00 AM–5:00 PM).\n\nStep right off campus to explore Riverside Park, the Cathedral of St. John the Divine, or classic neighborhood spots like the Hungarian Pastry Shop and Tom’s Restaurant.\n\n### Quick Visitor Tip\n\nAccess policies and hours vary by building and day—check Columbia University before heading over, and note that campus access for guests/alumni uses designated entry gates and requires registration or approval.\n\nTo help narrow this down, let me know if you're looking for:\n\n- Free or low-cost activities\n- Current student perks vs. general visitor options\n- A specific day of the week or time of day\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://visit.columbia.edu/content/explore-highlights",
+        "title": "Explore the Highlights - Visitors Center - Columbia University"
+      },
+      {
+        "url": "https://undergrad.admissions.columbia.edu/visit/campus",
+        "title": "Campus Visits - Columbia Undergraduate Admissions"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//615+W+129th+St,+New+York,+NY+10027/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c2f669e5c529db:0x9e1f1165c253bcfa?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://wallach.columbia.edu/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//615+W+129th+St,+New+York,+NY+10027/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c2f669dd67ec51:0xc6556883117b1496?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.lenfest.arts.columbia.edu/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//2960+Broadway,+New+York,+NY+10027/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25a1f0f2bbad1:0xeb921aa9e2017afa?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://www.millertheatre.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//515+W+116th+St,+New+York,+NY+10027/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c2f63e427bbc73:0x26b2385c20f559f4?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.arch.columbia.edu/exhibitions",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//2922+Broadway,+New+York,+NY+10027/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c2f63eebde9207:0x94e239c78ab052cd?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://columbia.bncollege.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//601+W+112th+St,+New+York,+NY+10025/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c2f63b8c3f4d39:0x7facdf61eac20119?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://salon601.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.columbia.edu/",
+        "title": "Columbia University"
+      }
+    ],
+    "places": [
+      {
+        "name": "Wallach Art Gallery",
+        "address": "615 W 129th St"
+      },
+      {
+        "name": "Lenfest Center for the Arts",
+        "address": "615 W 129th St"
+      },
+      {
+        "name": "Miller Theatre",
+        "address": "2960 Broadway"
+      },
+      {
+        "name": "Arthur Ross Architecture Gallery",
+        "address": "515 W 116th St"
+      },
+      {
+        "name": "Columbia University Bookstore",
+        "address": "2922 Broadway"
+      },
+      {
+        "name": "Morningside Heights Highlights",
+        "address": "601 W 112th St"
+      }
+    ],
+    "fetched_at": "2026-12-13T06:14:03.805Z"
+  }
+}

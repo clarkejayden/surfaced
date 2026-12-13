@@ -1,0 +1,38 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "I'm trying to keep track of club application deadlines at Columbia in consulting or finance. Where can I check them?",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 0,
+    "asOf": "2026-12-13"
+  },
+  "saved_at": "2026-12-13T06:13:44.677Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "I'm trying to keep track of club application deadlines at Columbia in consulting or finance. Where can I check them?",
+    "run": 0,
+    "text": "There isn't a single master calendar for all consulting and finance club application deadlines at Columbia University, so the best approach is to check the Columbia Undergraduate Admissions Student Groups Directory to find specific organizations and follow each group's individual announcements.\n\n#### Where to Find Clubs & Check Deadlines\n\n- Undergraduate Directory: Use the Columbia Undergraduate Admissions Student Groups Directory (under Pre-Professional or Media and Publications) to spot relevant groups and look up their websites, social media, or email lists for semesterly recruitment dates.\n- Columbia Business School (MBA) Clubs: If you're looking at graduate/MBA student organizations, browse CBS Student Clubs or Columbia Business School Social Enterprise Student Clubs.\n\n#### Examples of Relevant Columbia Clubs\n\n- Columbia Financial Investment Group (CFIG): Listed under pre-professional student groups at Columbia.\n- Columbia Undergraduate Consulting Club: Listed under pre-professional student groups at Columbia.\n- Columbia Global Research and Consulting Group: Listed under pre-professional student groups at Columbia.\n- Columbia Quant Group: Listed under pre-professional student groups at Columbia.\n- Columbia Venture Partners: Listed under pre-professional student groups at Columbia.\n- Columbia Economics Review: Listed under media and publications at Columbia.\n- Economics Society: Listed under pre-professional student groups at Columbia.\n\n#### Tips for Tracking Recruitment\n\n- Watch semesterly cycles: Student clubs typically recruit at the start of the fall and spring semesters, with exact deadlines posted by each organization rather than on a central university deadline board.\n- Follow each group directly: Once you identify clubs from the directory, check their individual websites, Instagram accounts, or mailing lists right before each semester begins so you don't miss info sessions or application cutoffs.\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://undergrad.admissions.columbia.edu/life/here/clubs/listings",
+        "title": "Student Groups - Columbia Undergraduate Admissions"
+      },
+      {
+        "url": "https://students.business.columbia.edu/office-of-student-affairs/student-life-and-engagement/student-clubs",
+        "title": "Student Clubs - CBS Students"
+      },
+      {
+        "url": "https://business.columbia.edu/socialenterprise/experiential-learning/student-clubs",
+        "title": "Student Clubs | Columbia Business School"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-13T06:13:40.839Z"
+  }
+}

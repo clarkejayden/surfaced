@@ -1,0 +1,42 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "I want an app or website that shows student club events at Columbia in consulting or finance. Is there one you'd recommend?",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 1,
+    "asOf": "2026-12-13"
+  },
+  "saved_at": "2026-12-13T06:15:02.205Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "I want an app or website that shows student club events at Columbia in consulting or finance. Is there one you'd recommend?",
+    "run": 1,
+    "text": "For Columbia Business School (CBS) events, the Columbia Business School Events Calendar is the best place to start because you can filter directly by Consulting, Finance, Asset Management, Banking, Investing, or Private Equity, and see club-hosted conferences, panels, and series. For broader campus-wide discovery, Columbia uses CampusGroups portals across schools/programs (such as the Columbia SIPA CampusGroups Events directory) and maintains the Columbia Undergraduate Admissions Student Groups directory for finding undergrad pre-professional clubs.\n\n### Best Portals & Directories to Check\n\n- Columbia Business School Events Calendar: Best for topic filtering (Consulting, Finance, Investing, Private Equity, etc.) and tracking club-hosted events like Columbia Student Investment Management Association (CSIMA) sessions or Private Equity club/program events.\n- CampusGroups Portals: Used by Columbia student clubs for event listings, RSVPs, and memberships (for example, Columbia SIPA CampusGroups Events lists events by organization).\n- Columbia Undergraduate Admissions Student Groups: Useful for browsing undergraduate pre-professional organizations in consulting and finance so you know which specific club pages or newsletters to watch.\n\n### Notable Undergrad Clubs to Look Up\n\n- Columbia Financial Investment Group (CFIG): Listed under undergraduate pre-professional groups on the Columbia Undergraduate Admissions Student Groups directory.\n- Columbia Undergraduate Consulting Club: Listed under undergraduate pre-professional groups on the Columbia Undergraduate Admissions Student Groups directory.\n- Columbia Global Research and Consulting Group: Listed under undergraduate pre-professional groups on the Columbia Undergraduate Admissions Student Groups directory.\n- Consult Your Community - Columbia University: Listed under undergraduate service groups on the Columbia Undergraduate Admissions Student Groups directory.\n\nIf you share a bit more about what you're looking for, I can narrow down the best options:\n\n- Student level (undergrad, CBS/MBA, SIPA/grad, or prospective student)\n- Main focus (consulting, finance/investing, or both)\n\nThat way I can point you toward the most relevant calendars and clubs without extra noise.\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://sipa.campusgroups.com/events",
+        "title": "Events List - Columbia University"
+      },
+      {
+        "url": "https://undergrad.admissions.columbia.edu/life/here/clubs/listings",
+        "title": "Student Groups - Columbia Undergraduate Admissions"
+      },
+      {
+        "url": "https://events.business.columbia.edu/",
+        "title": "Events Calendar | Columbia Business School Events"
+      },
+      {
+        "url": "https://students.business.columbia.edu/osa/sle/slr/finance-policies-procedures",
+        "title": "Columbia University"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-13T06:14:57.873Z"
+  }
+}

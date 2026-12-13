@@ -1,0 +1,42 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "I'm a student looking for club events to go to at Columbia as a first-year. Where can I find them?",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 1,
+    "asOf": "2026-12-13"
+  },
+  "saved_at": "2026-12-13T06:14:23.632Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "I'm a student looking for club events to go to at Columbia as a first-year. Where can I find them?",
+    "run": 1,
+    "text": "Check LionHub Events for the main undergraduate club calendar and RSVPs, and browse Columbia University Life Events for broader campus-wide social programming.\n\nIf you share your interests or club categories (like arts, cultural groups, sports, or career clubs) and whether you're looking for events right now or next semester, I can narrow down specific groups and ways to jump in.\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://universitylife.columbia.edu/events",
+        "title": "Events - Columbia University Life"
+      },
+      {
+        "url": "https://undergrad.admissions.columbia.edu/life/here/clubs/listings",
+        "title": "Student Groups - Columbia Undergraduate Admissions"
+      },
+      {
+        "url": "https://lionhub.columbia.edu/events",
+        "title": "Events List - LionHub"
+      },
+      {
+        "url": "https://universitylife.columbia.edu/events-council",
+        "title": "University Life Events Council"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-13T06:14:19.104Z"
+  }
+}

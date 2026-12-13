@@ -1,0 +1,50 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "app for finding campus events at Columbia this week",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 0,
+    "asOf": "2026-12-13"
+  },
+  "saved_at": "2026-12-13T06:13:50.805Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "app for finding campus events at Columbia this week",
+    "run": 0,
+    "text": "You can find campus events at Columbia University in New York using Columbia LionHub for undergraduates or Columbia SPS Engage for School of Professional Studies students, staff, and faculty .\n\nIf you let me know:\n\n- Your student or visitor status (undergrad, SPS, graduate, or general public)\n- Your device type (iPhone, Android, or web browser)\n\nI can point you to the best way to view this week's listings.\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://sps.columbia.edu/about-sps-engage",
+        "title": "Student Life SPS Engage"
+      },
+      {
+        "url": "https://apps.apple.com/us/app/columbia-sps-engage/id1624616558",
+        "title": "Columbia SPS Engage - App Store"
+      },
+      {
+        "url": "https://play.google.com/store/apps/details?id=com.novalsys.spscolumbia",
+        "title": "Columbia SPS Engage - Apps on Google Play"
+      },
+      {
+        "url": "https://lionhub.columbia.edu/",
+        "title": "Columbia LionHub"
+      },
+      {
+        "url": "https://apps.apple.com/co/app/columbia-lionhub/id6789559102",
+        "title": "Columbia LionHub on the App Store"
+      },
+      {
+        "url": "https://play.google.com/store/apps/details?id=com.novalsys.spscolumbia&hl=en_US",
+        "title": "Columbia SPS Engage on Google Play"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-13T06:13:46.631Z"
+  }
+}

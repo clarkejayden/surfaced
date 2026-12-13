@@ -1,0 +1,38 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "I'm trying to keep track of club application deadlines at Columbia, ideally all in one place. Where can I check them?",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 2,
+    "asOf": "2026-12-13"
+  },
+  "saved_at": "2026-12-13T06:15:49.603Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "I'm trying to keep track of club application deadlines at Columbia, ideally all in one place. Where can I check them?",
+    "run": 2,
+    "text": " Columbia does not have a single, official master calendar or directory that tracks individual club recruitment and application deadlines across all student organizations . Because clubs set their own schedules, interview rounds, and application windows each semester, you will typically need to check a few different spots depending on what you are looking for.\n\nWhere to start looking and tracking:\n\n- Club Directories & Listings: Browse the Columbia Undergraduate Admissions Student Groups page to explore active student organizations by category and find individual group sites or contact info. Student organizations also host individual pages through the Columbia Student Groups platform.\n- School-Specific Portals: If you are at a specific school—such as Columbia Business School—check your program's student life or student affairs pages, like the CBS Students New Club Application Process page, for formal administrative windows and rules.\n- Club Social Media & Mailing Lists: Most student clubs announce tryouts, info sessions, and application deadlines directly on Instagram, their own websites, or semesterly club fairs rather than a centralized deadline board.\n- Personal Tracker: Since deadlines vary widely by club and semester, keeping your own spreadsheet or calendar with club names, info session dates, application links, and due dates is usually the easiest way to keep everything in one place.\n\nIf you are looking for clubs in a specific area (like finance, media, consulting, or culture) or at a specific school, share which ones and I can help look into them!\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://undergrad.admissions.columbia.edu/life/here/clubs/listings",
+        "title": "Student Groups - Columbia Undergraduate Admissions"
+      },
+      {
+        "url": "https://students.business.columbia.edu/osa/sle/student-clubs/new-club-process",
+        "title": "New Club Application Process - CBS Students - Columbia University"
+      },
+      {
+        "url": "https://studentgroups.columbia.edu/",
+        "title": "Student Groups"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-13T06:15:45.210Z"
+  }
+}

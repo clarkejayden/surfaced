@@ -1,0 +1,34 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "clubs to join at Columbia all in one place",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 2,
+    "asOf": "2026-12-13"
+  },
+  "saved_at": "2026-12-13T06:15:34.263Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "clubs to join at Columbia all in one place",
+    "run": 2,
+    "text": "Columbia University has over 500 student clubs, teams, and organizations . You can search the full catalog using the Columbia Undergraduate Admissions Student Groups Directory or explore highlights on the Columbia Undergraduate Admissions Clubs & Organizations Page.\n\n### Academic, Tech & Pre-Professional\n\n- Application Development Initiative (ADI) builds software and hosts tech events.\n- Columbia Debate Society competes in parliamentary and policy debate.\n- Columbia International Relations Council and Association (CIRCA) runs Model UN and global policy programs.\n- Columbia Space Initiative and Columbia University Formula Racing work on hands-on engineering builds.\n- Mock Trial and Alexander Hamilton Society focus on law, politics, and policy.\n- Women and Gender Diverse in Computer Science and Society of Women Engineers support STEM students.\n\n### Arts, Music & Performance\n\n- Bach Society, Barnard/Columbia Flute Choir, and Classical Performers cover classical and chamber music.\n- Barnard Columbia Ancient Drama Group stages classical theater.\n- Philolexian Society is Columbia's historic literary and debating society.\n\n### Cultural, Identity & Service\n\n- African Students Association and Native American Council build cultural community on campus.\n- Columbia Queer Alliance (CQA) advocates for and connects LGBTQ+ students.\n- Columbia Community Impact runs volunteer and service initiatives across New York City.\n\n### Sports, Games & Lifestyle\n\n- Intramural and club sports range from 5v5 basketball and 7v7 soccer to archery and aikido.\n- Columbia University Culinary Society and Columbia University Gourmand Club center on food and cooking.\n- Columbia University Gaming Group, Columbia Minecraft Club, and Columbia Poker Club host casual and competitive play.\n- Columbia University Gardening Club and Gosh Yarn It offer creative, low-pressure hangouts.\n\nTo narrow this down to a specific shortlist, share:\n\n- Your main interests or intended major\n- Whether you want competitive, career-focused, or casual social clubs\n- Whether you're looking at undergraduate or graduate groups\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://undergrad.admissions.columbia.edu/life/here/clubs/listings",
+        "title": "Student Groups - Columbia Undergraduate Admissions"
+      },
+      {
+        "url": "https://undergrad.admissions.columbia.edu/life/here/clubs",
+        "title": "Clubs & Organizations | Columbia Undergraduate Admissions"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-13T06:15:29.949Z"
+  }
+}

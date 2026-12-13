@@ -1,0 +1,30 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "club application deadlines at Columbia",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 2,
+    "asOf": "2026-12-13"
+  },
+  "saved_at": "2026-12-13T06:15:38.525Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "club application deadlines at Columbia",
+    "run": 2,
+    "text": "At Columbia, club application deadlines depend on whether you are joining an existing organization or starting a new one, as well as which school you attend (such as Columbia College, SEAS, or Columbia Business School).\n\n- Joining existing clubs (Fall & Spring recruitment): Most undergraduate clubs recruit during the first two to three weeks of each semester right after the Activities Fair, with individual deadlines set by each club.\n- Starting a new CBS club (Spring 2027 window): For first-year Columbia Business School applicants, applications open Friday, January 29, 2027, meetings and endorsements are due Friday, February 26, 2027, and applications close Friday, March 26, 2027.\n- Starting a new CBS club (Fall 2026 window): The second-year window opened September 8, 2026, required meetings/endorsements by October 9, 2026, and closed October 30, 2026.\n\nCheck the CBS New Club Application Process page for business school timelines and requirements.\n\nIf you share a bit more context, I can look up exact dates or details for your situation:\n\n- Joining vs. starting a club\n- Your school or program (e.g., Columbia College, SEAS, CBS, or a grad program)\n- Any specific club type or industry (such as finance, consulting, media, or cultural groups)\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://students.business.columbia.edu/osa/sle/student-clubs/new-club-process",
+        "title": "New Club Application Process - CBS Students - Columbia University"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-13T06:15:35.586Z"
+  }
+}

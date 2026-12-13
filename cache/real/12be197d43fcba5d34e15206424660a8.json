@@ -1,0 +1,42 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "I'm trying to keep track of club application deadlines at Columbia. Where can I check them?",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 2,
+    "asOf": "2026-12-13"
+  },
+  "saved_at": "2026-12-13T06:15:43.082Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "I'm trying to keep track of club application deadlines at Columbia. Where can I check them?",
+    "run": 2,
+    "text": "There isn’t a single master calendar for individual club recruitment deadlines at Columbia because clubs set their own application schedules each semester. Instead, check the portals and directories for your specific school or division :\n\n- Undergraduate Groups (CC & SEAS): Browse active organizations and links to club websites or contact info on LionHub and the Columbia Undergraduate Admissions Student Groups Directory. Many pre-professional, publication, and performing arts clubs post application timelines on their individual websites, Instagram accounts, or semester recruitment roundups.\n- Starting a New Undergraduate Group: Check the Columbia College & SEAS Create a New Student Group page for governing board recognition timelines and contacts.\n- Columbia Business School (CBS): Check CBS Student Life resources and the CBS New Club Application Process page for school-specific club timelines and requirements.\n\nA quick way to stay on top of things is to follow the clubs you're eyeing on social media or join their mailing lists early in the semester, since competitive clubs often close applications within the first few weeks of classes.\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://undergrad.admissions.columbia.edu/life/here/clubs/listings",
+        "title": "Student Groups - Columbia Undergraduate Admissions"
+      },
+      {
+        "url": "https://lionhub.columbia.edu/home/groups/",
+        "title": "List Of Groups - LionHub - Columbia University"
+      },
+      {
+        "url": "https://students.business.columbia.edu/osa/sle/student-clubs/new-club-process",
+        "title": "New Club Application Process - CBS Students - Columbia University"
+      },
+      {
+        "url": "https://www.cc-seas.columbia.edu/student-groups/recognition",
+        "title": "Columbia College & SEAS Create a New Student Group page"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-13T06:15:39.061Z"
+  }
+}

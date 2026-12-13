@@ -1,0 +1,34 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "I want to find student clubs to join at Columbia this week. What's the best way to find them?",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 2,
+    "asOf": "2026-12-13"
+  },
+  "saved_at": "2026-12-13T06:15:35.585Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "I want to find student clubs to join at Columbia this week. What's the best way to find them?",
+    "run": 2,
+    "text": "The fastest way to find clubs with happenings this week is to check the event calendar on LionHub for upcoming meetings and filter your search by interest in the Columbia Undergraduate Admissions Student Groups directory .\n\n- LionHub event calendar: Browse the LionHub Events List to see open meetings, workshops, and social gatherings hosted by student organizations.\n- Admissions club directory: Filter groups by category—including Academic, Athletics, Cultural, Identity-Based, Media and Publications, Musical, and Performing Arts—on the Columbia Undergraduate Admissions Student Groups page to find contact info or websites.\n- Campus flyers and student groups: Keep an eye out for posted flyers around campus buildings or message clubs directly via Instagram and their organization pages to confirm if they're meeting during finals/winter break period in mid-December.\n\nShare your:\n\n- Interests or major (e.g., engineering, theater, cultural groups, sports)\n- Student status (undergrad, grad, or specific school)\n\nI can point you toward specific student groups to check out.\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://undergrad.admissions.columbia.edu/life/here/clubs/listings",
+        "title": "Student Groups - Columbia Undergraduate Admissions"
+      },
+      {
+        "url": "https://lionhub.columbia.edu/events",
+        "title": "Events List - LionHub"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-13T06:15:32.738Z"
+  }
+}

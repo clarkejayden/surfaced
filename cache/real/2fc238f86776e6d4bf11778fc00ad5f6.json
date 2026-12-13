@@ -1,0 +1,30 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "student club events at Columbia",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 2,
+    "asOf": "2026-12-13"
+  },
+  "saved_at": "2026-12-13T06:15:14.909Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "student club events at Columbia",
+    "run": 2,
+    "text": "I found one upcoming event at Columbia University today, December 13, 2026:\n\nScreening of Montmartre wrapping up the African Diaspora International Film Festival. Runs from 6:00 PM to 8:00 PM at Teachers College, Columbia University (525 W 120th St, Manhattan).\n\nBecause campus club schedules and private student meetings often aren't listed on public event feeds—especially around mid-December finals and winter break—check Columbia's official student life portals directly for full listings and RSVP rules.\n\nIf you tell me:\n\n- The specific date or range you're looking for\n- Any club interests (arts, tech, sports, cultural, etc.)\n- Whether you're a current student or external guest\n\nI can help narrow down what to look for or point you to the right campus calendars.\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://allevents.in/new-york/montmartre-adiff-2026-closing-night/100002004587062867",
+        "title": "Montmartre - ADIFF Closing Night"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-13T06:15:11.971Z"
+  }
+}

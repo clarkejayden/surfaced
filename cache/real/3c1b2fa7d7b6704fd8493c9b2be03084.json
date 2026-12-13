@@ -1,0 +1,34 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "student club events at Columbia in consulting or finance",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 1,
+    "asOf": "2026-12-13"
+  },
+  "saved_at": "2026-12-13T06:14:19.102Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "student club events at Columbia in consulting or finance",
+    "run": 1,
+    "text": "You can browse upcoming club sessions, panels, and conferences on the Columbia Business School Events Calendar and filter by club on the Columbia Business School Events List.\n\n### Upcoming Finance & Business Events\n\n- New York: Built to Scale - Capital, Structure and Brand: Tuesday, December 15, 2026 (6:00 PM – 8:30 PM), hosted by Alumni Events on growth capital, governance, and brand scaling.\n- Wealth Management Voices featuring Arjun Raghavan: Wednesday, January 27, 2027 (12:30 PM – 1:30 PM), hosted by the Heilbrunn Center for Graham and Dodd Investing.\n- 30th Annual CSIMA Conference: Friday, January 29, 2027 (9:00 AM – 6:00 PM) and Thursday, February 4, 2027, hosted by the Columbia Student Investment Management Association with the Heilbrunn Center for Graham & Dodd Investing.\n- PE Program Breakfast Series Spring 2027 - 1: Thursday, February 4, 2027 (7:30 AM – 9:00 AM), hosted by the Private Equity Program.\n\n### Key Consulting & Finance Student Groups\n\n- Management Consulting Association: Focuses on strategy and management consulting recruiting, case prep, and industry panels.\n- Columbia CaseWorks: Offers hands-on consulting project and casework opportunities.\n- Small Business Consulting Program: Connects students with local and small business consulting engagements.\n- Columbia Student Investment Management Association: Runs investment education, speaker events, and the annual CSIMA Conference.\n- Investment Banking Club: Covers M&A, corporate finance, and banking recruiting and workshops.\n- Private Equity Club: Focuses on buyouts, growth equity, and private equity career prep.\n- Venture Capital Club: Centers on early-stage investing, startups, and VC networking.\n- Quantitative Markets and Trading Club: Explores quantitative trading, systematic strategies, and market structure.\n- FinTech and Blockchain Club: Covers financial technology, digital assets, and payments innovation.\n- Restructuring and Debt Investing Group: Focuses on credit, distressed debt, and corporate restructuring.\n\nTo help you find the right sessions or clubs, let me know:\n\n- Undergraduate or MBA/grad student status (so I can point to the right campus portal or club track)\n- Consulting or finance focus (or a specific sub-sector like PE, VC, or strategy)\n- Date window you're looking to attend\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://events.business.columbia.edu/",
+        "title": "Events Calendar | Columbia Business School Events"
+      },
+      {
+        "url": "https://groups.gsb.columbia.edu/events",
+        "title": "Events List - Columbia Business School"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-13T06:14:15.006Z"
+  }
+}

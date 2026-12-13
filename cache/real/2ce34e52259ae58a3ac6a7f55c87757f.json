@@ -1,0 +1,42 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "app for finding campus events at Columbia for first-years",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 2,
+    "asOf": "2026-12-13"
+  },
+  "saved_at": "2026-12-13T06:15:51.480Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "app for finding campus events at Columbia for first-years",
+    "run": 2,
+    "text": "For finding campus events as a first-year at Columbia, start with CampusGroups, which powers official university event listings and student organization activities (available via web portals like Columbia University - CampusGroups and school-specific portals like Columbia Business School CampusGroups).\n\nHere is how to track down campus happenings as a first-year:\n\n- CampusGroups: Use this platform to browse upcoming campus events, join student organizations, and RSVP to workshops, socials, and university-wide programming.\n- NSOP & First-Year Channels: Keep an eye on emails and updates from the Columbia New Student Orientation Program and your residence hall or advising team for first-year-specific mixers, info sessions, and campus tours.\n- Eventbrite & Social Apps: Many student groups, cultural clubs, and campus/NYC social gatherings also post tickets or event invites on Eventbrite, Instagram, Facebook, or WhatsApp group chats once you connect with peers.\n\nAre you looking for undergraduate first-year (Columbia College or SEAS) events, or graduate student events? Letting me know what types of events you like (clubs, arts, career, social) can also help me point you to the right spots.\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://www.cc-seas.columbia.edu/orientation/leadership/committee/app",
+        "title": "2027 New Student Orientation Program Committee Member ..."
+      },
+      {
+        "url": "https://groups.gsb.columbia.edu/home_login",
+        "title": "Columbia Business School"
+      },
+      {
+        "url": "https://columbiaigb.campusgroups.com/home_login",
+        "title": "Login - Columbia University - CampusGroups"
+      },
+      {
+        "url": "https://www.sipa.columbia.edu/admissions-blog/apps-on-apps-on-apps-on-apps",
+        "title": "Columbia SIPA | School of International and Public Affairs"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-13T06:15:47.324Z"
+  }
+}

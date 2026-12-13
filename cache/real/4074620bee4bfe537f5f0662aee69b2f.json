@@ -1,0 +1,34 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "app for finding campus events at Columbia",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 0,
+    "asOf": "2026-12-13"
+  },
+  "saved_at": "2026-12-13T06:13:47.502Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "app for finding campus events at Columbia",
+    "run": 0,
+    "text": " Columbia doesn't have a single university-wide events app for all schools , though there are school-specific apps and web calendars you can use:\n\n- Columbia SPS Engage: An iOS app for the School of Professional Studies (powered by CampusGroups) where SPS students, faculty, and staff can browse upcoming events, student organizations, and campus resources on the Columbia SPS Engage App Store page.\n- University Events Calendar (UEC): Columbia's central web calendar for events across schools, departments, and organizations, with registration and ticketing support; check details via the Columbia University Information Technology Event Calendar Service.\n\nIf you share your specific school or affiliation (like Columbia College, SEAS, SPS, or general public) and device type (iOS, Android, or web), I can point you to the most relevant calendars or student portals for your needs.\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://www.cuit.columbia.edu/event-calendar-service",
+        "title": "Event Calendar Service | Columbia University Information Technology"
+      },
+      {
+        "url": "https://apps.apple.com/us/app/columbia-sps-engage/id1624616558",
+        "title": "Columbia SPS Engage - App Store"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-13T06:13:44.678Z"
+  }
+}

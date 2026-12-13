@@ -1,0 +1,38 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "I'm trying to keep track of club application deadlines at Columbia, ideally all in one place. Where can I check them?",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 1,
+    "asOf": "2026-12-13"
+  },
+  "saved_at": "2026-12-13T06:14:50.670Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "I'm trying to keep track of club application deadlines at Columbia, ideally all in one place. Where can I check them?",
+    "run": 1,
+    "text": " There isn't a single master calendar or portal that automatically tracks every student club's recruitment and application deadlines across Columbia University (in New York, NY). Because individual organizations run their own recruitment timelines—often clustered around the start of the fall and spring semesters—students typically piece deadlines together from a few key places:\n\n- Columbia's student organization directory & campus platforms: Use Columbia's official student group directory and campus engagement platforms (such as CampusGroups at Columbia Business School or undergraduate student life portals) to find active clubs, follow their pages, and grab links to their interest forms or application sheets.\n- Club social media and newsletters: Many undergraduate and graduate clubs post recruitment dates, info sessions, and application links primarily on Instagram, listservs, or their own websites rather than a central deadline feed.\n- Activity fairs and governing boards: Early-semester activities fairs and umbrella governing councils (like undergraduate activity boards or school-specific student life offices) are good starting points for spotting which groups hold open membership versus selective applications.\n\n(Note: If you meant starting a new club rather than applying to join an existing one, offices like Columbia Business School's Office of Student Affairs publish set application windows—for example, its Spring Application Window for first-year applicants opens January 29, 2027, and closes March 26, 2027. And if you meant Columbia University admissions application deadlines rather than student clubs, Regular Decision is January 1 and Transfer is March 1.)\n\nTo help narrow this down: are you looking at undergraduate clubs, Columbia Business School, or another school at Columbia, and is there a specific type of club (like finance/consulting, media, or arts) you're targeting?\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://undergrad.admissions.columbia.edu/apply/process/supplementary-materials",
+        "title": "Supplementary Materials | Columbia Undergraduate Admissions"
+      },
+      {
+        "url": "https://students.business.columbia.edu/osa/sle/student-clubs/new-club-process",
+        "title": "New Club Application Process - CBS Students - Columbia University"
+      },
+      {
+        "url": "https://undergrad.admissions.columbia.edu/life/here/clubs/listings",
+        "title": "student group directory"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-13T06:14:46.518Z"
+  }
+}

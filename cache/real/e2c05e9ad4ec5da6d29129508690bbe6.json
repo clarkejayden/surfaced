@@ -1,0 +1,30 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "student club events at Columbia in consulting or finance",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 0,
+    "asOf": "2026-12-13"
+  },
+  "saved_at": "2026-12-13T06:13:16.999Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "student club events at Columbia in consulting or finance",
+    "run": 0,
+    "text": "Live event listings for specific upcoming dates at Columbia aren't published directly in a single real-time feed, though several active consulting and finance student organizations host speaker series, case workshops, recruiting panels, and hands-on projects throughout the academic year .\n\n- Small Business Consulting Program (SBCP): Connects Columbia Business School students with pro-bono consulting projects for NYC small businesses and startups.\n- Columbia Student Investment Management Association (CSIMA): Focuses on investment training, recruiting events, and peer/alumni networking for aspiring finance professionals.\n- Columbia Entrepreneurs Organization (CEO): Hosts educational programs, startup/VC networking, and venture-focused events across Columbia and NYC.\n- Columbia Entrepreneurship Through Acquisition (ETA): Runs programming and industry sessions around search funds and acquiring businesses.\n- Silfen Leadership Series: Brings market and business leaders to Columbia Business School for talks and discussions during the academic year.\n\nTo check current calendars, club rosters, and event schedules, browse the CBS Student Clubs directory.\n\nIf you share a bit more context, I can help narrow down the right clubs and calendars to check:\n\n- Undergraduate vs. graduate/MBA student status (or general visitor)\n- Specific focus (such as management consulting, investment banking, venture capital, or asset management)\n- Target timeframe (such as upcoming spring semester events)\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://students.business.columbia.edu/office-of-student-affairs/student-life-and-engagement/student-clubs",
+        "title": "Student Clubs - CBS Students"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-13T06:13:11.700Z"
+  }
+}

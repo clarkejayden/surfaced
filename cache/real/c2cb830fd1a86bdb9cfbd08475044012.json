@@ -1,0 +1,34 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "app for finding campus events at Columbia in consulting or finance",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 1,
+    "asOf": "2026-12-13"
+  },
+  "saved_at": "2026-12-13T06:14:56.279Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "app for finding campus events at Columbia in consulting or finance",
+    "run": 1,
+    "text": "Use the CBS CampusGroups app for Columbia Business School student clubs and events, or Handshake (LionSHARE) for undergraduate career and recruiting events in consulting and finance.\n\n- CBS CampusGroups: Available on iOS via the CBS CampusGroups on the App Store, letting affiliates browse, register for, and manage student organization events using a Columbia UNI.\n- Handshake (LionSHARE): Used by Columbia's Center for Career Education (CCE) for undergraduate recruiting sessions, career fairs, and employer events, as seen on the Finance & Consulting Career Fair Warm-Up on Handshake.\n\nIf you share whether you are an undergraduate or MBA/grad student and your operating system (iOS, Android, or web), I can point you to the exact portal and filters for your recruiting track.\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://apps.apple.com/us/app/cbs-campusgroups/id1547204712",
+        "title": "CBS CampusGroups - App Store - Apple"
+      },
+      {
+        "url": "https://app.joinhandshake.com/events/1981411/share_preview",
+        "title": "Finance & Consulting Career Fair Warm-Up"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-13T06:14:52.840Z"
+  }
+}

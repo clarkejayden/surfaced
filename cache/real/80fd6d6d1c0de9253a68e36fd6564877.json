@@ -1,0 +1,34 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "I'm trying to keep track of club application deadlines at Columbia this week. Where can I check them?",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 0,
+    "asOf": "2026-12-13"
+  },
+  "saved_at": "2026-12-13T06:13:42.514Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "I'm trying to keep track of club application deadlines at Columbia this week. Where can I check them?",
+    "run": 0,
+    "text": "There isn't a single master calendar for every club's application deadlines at Columbia, so the best spot depends on whether you're joining an existing group or starting a new one :\n\n- Existing student groups: Browse the Columbia Undergraduate Admissions Student Groups Directory to find specific clubs and check their individual websites, newsletters, or social channels for recruitment dates.\n- Starting a new club (Columbia Business School): Check the CBS Students New Club Application Process page for official application windows and submission deadlines.\n\nKeep in mind that mid-December usually falls around finals and winter break, so many club recruitment cycles may be paused until the spring semester.\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://undergrad.admissions.columbia.edu/life/here/clubs/listings",
+        "title": "Student Groups - Columbia Undergraduate Admissions"
+      },
+      {
+        "url": "https://students.business.columbia.edu/osa/sle/student-clubs/new-club-process",
+        "title": "New Club Application Process - CBS Students - Columbia University"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-13T06:13:39.550Z"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "student club events at Columbia this week",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 0,
+    "asOf": "2026-12-13"
+  },
+  "saved_at": "2026-12-13T06:13:17.294Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "student club events at Columbia this week",
+    "run": 0,
+    "text": "Student club activity at Columbia is winding down for the semester as classes end on Monday, December 14, followed by study days (December 15–16) and final exams (December 17–23) .\n\n### Student & Campus Events This Week (Dec. 13–20, 2026)\n\n- CMTS Presents: Dogfight – Runs through Sunday, December 13, 2026, at Roone Arledge Auditorium (tickets $8.50–$18.50 via the Arts Initiative Events Calendar).\n- Collegium Musicum Winter Concert – Monday, December 14, 2026, at 4:30 PM at St. Hilda's and Hugh's School (free admission; details on the Arts Initiative Events Calendar).\n- December Pause & Flow: Yoga with Spirituality at TC – Tuesday, December 15, 2026, from 5:30 PM to 7:00 PM at 525 W 120th St (free; listed on TC Engage).\n- GKC Karaoke & Knit – Hosted by the Graduate Knitting Circle on Tuesday, December 15, 2026, from 7:00 PM to 9:00 PM (free; listed on TC Engage).\n\n### Where to Check for Late Additions\n\nClubs often post last-minute study breaks, de-stress socials, or rescheduled meetings during reading period. Check the Arts Initiative Events Calendar for arts and performance groups, TC Engage for Teachers College student organizations, or your specific club's group page and mailing list.\n\nIf you let me know:\n\n- Undergraduate, GS, or graduate/TC student status\n- Specific club interests (arts, cultural, academic, wellness, etc.)\n\nI can help you track down relevant campus calendars or spot final-exam de-stress events.\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://registrar.columbia.edu/content/academic-calendar",
+        "title": "Academic Calendar - Columbia University Registrar"
+      },
+      {
+        "url": "https://artsinitiative.columbia.edu/events/",
+        "title": "Events Calendar - Arts Initiative at Columbia University"
+      },
+      {
+        "url": "https://engage.tc.columbia.edu/events?categories_or_fulltext=45466",
+        "title": "Events | TC Engage"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-13T06:13:11.698Z"
+  }
+}

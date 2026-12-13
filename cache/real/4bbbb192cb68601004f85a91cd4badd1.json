@@ -1,0 +1,34 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "I'm looking for things to do on campus at Columbia, ideally all in one place. How do I find out what's going on?",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 2,
+    "asOf": "2026-12-13"
+  },
+  "saved_at": "2026-12-13T06:16:14.555Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "I'm looking for things to do on campus at Columbia, ideally all in one place. How do I find out what's going on?",
+    "run": 2,
+    "text": " The Columbia University Life Events page is your best one-stop hub for finding campus happenings across Morningside Heights and nearby Columbia spaces.\n\nHere is what you can use to browse and plan what's on:\n\nIf you share what you're looking for (lectures, arts and performances, student clubs, or public vs. student-only events) and when you plan to visit, I can pull together specific options and details for you.\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://eventmanagement.columbia.edu/content/resources-students",
+        "title": "Resources for Students - Event Management - Columbia University"
+      },
+      {
+        "url": "https://universitylife.columbia.edu/events",
+        "title": "Events - Columbia University Life"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-13T06:16:10.596Z"
+  }
+}

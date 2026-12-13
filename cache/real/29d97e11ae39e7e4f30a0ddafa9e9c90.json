@@ -1,0 +1,42 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "I'm a student looking for club events to go to at Columbia this week. Where can I find them?",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 1,
+    "asOf": "2026-12-13"
+  },
+  "saved_at": "2026-12-13T06:14:22.344Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "I'm a student looking for club events to go to at Columbia this week. Where can I find them?",
+    "run": 1,
+    "text": "You can find student club listings on LionHub Events and campus-wide happenings on Columbia University Life Events . Because Monday, December 14 is the last day of classes followed by study days and final exams, club events this week may be lighter than usual or focused on de-stressing.\n\nWhere to check for updates:\n\nIf you share what types of clubs you're into (like arts, cultural, career, or low-key study breaks), I can help you narrow down which groups to check on LionHub.\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://universitylife.columbia.edu/events",
+        "title": "Events - Columbia University Life"
+      },
+      {
+        "url": "https://registrar.columbia.edu/content/academic-calendar",
+        "title": "Academic Calendar - Columbia University Registrar"
+      },
+      {
+        "url": "https://artsinitiative.columbia.edu/events/",
+        "title": "Events Calendar - Arts Initiative at Columbia University"
+      },
+      {
+        "url": "https://lionhub.columbia.edu/events",
+        "title": "LionHub Events"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-13T06:14:17.553Z"
+  }
+}

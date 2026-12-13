@@ -1,0 +1,38 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "app for finding campus events at Columbia all in one place",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 2,
+    "asOf": "2026-12-13"
+  },
+  "saved_at": "2026-12-13T06:15:55.208Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "app for finding campus events at Columbia all in one place",
+    "run": 2,
+    "text": "Columbia University does not use a single university-wide app for every event across all schools, instead relying on school-specific platforms—most notably CampusGroups —to bring student organizations, RSVPs, and event listings into one place.\n\n- SPS Engage (CampusGroups): Acts as a central hub for the School of Professional Studies to browse upcoming events, RSVP, join clubs, and access campus resources on mobile or web, as outlined on Columbia SPS Engage.\n- SIPA CampusGroups: Aggregates club and program events for the School of International and Public Affairs with calendar sync options, listed on the Columbia SIPA Events List.\n- LionMail Calendar: Columbia's Google Calendar implementation for iOS and Android to manage schedules, reminders, and shared team or club calendars, detailed on Columbia University Information Technology.\n\nIf you tell me your specific school or program (such as Columbia College, SEAS, SPS, or SIPA) and whether you prefer mobile app RSVPs or calendar syncing, I can help point you to the exact portal you need.\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://sipa.campusgroups.com/events",
+        "title": "Events List - Columbia University - CampusGroups"
+      },
+      {
+        "url": "https://sps.columbia.edu/about-sps-engage",
+        "title": "Student Life SPS Engage | Columbia University School of Professional Studies"
+      },
+      {
+        "url": "https://www.cuit.columbia.edu/email/lionmail/calendar",
+        "title": "LionMail (Google) Calendar | Columbia University Information Technology"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-13T06:15:49.604Z"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "club application deadlines at Columbia for first-years",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 0,
+    "asOf": "2026-12-13"
+  },
+  "saved_at": "2026-12-13T06:13:39.548Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "club application deadlines at Columbia for first-years",
+    "run": 0,
+    "text": "At Columbia University (in New York, NY), there isn't a single university-wide deadline to join existing clubs —individual student organizations set their own recruitment and application schedules. However, major recruitment waves happen in September (early fall) and late January through February (early spring), while specific programs like Columbia Business School (CBS) have formal club application windows.\n\n#### How Club Timelines Work Across Columbia\n\n- Undergraduate Clubs (Columbia College, SEAS, and General Studies): Most clubs recruit at the start of the fall semester during orientation/activities fairs and hold a second wave of recruitment or open meetings in late January and early February for the spring semester. Individual clubs run their own tryouts, applications, or general interest meetings—check the LionHub student platform and Columbia College and Columbia Engineering Student Life pages for active groups and event announcements.\n- Columbia Business School (CBS) New Club Applications: For CBS first-year applicants proposing a new student club in the 2026–2027 cycle, the Spring Application Window opens Friday, January 29, 2027, requires meetings and endorsements by Friday, February 26, 2027, and closes Friday, March 26, 2027 (per CBS Students New Club Application Process). (Note that CBS students cannot apply for or serve on a founding board during their first academic semester.)\n\n#### Practical Tips for Right Now (Mid-December)\n\n- Use finals/winter break to shortlist: Browse groups on LionHub or club social channels and note upcoming spring info sessions.\n- Watch early spring dates: If you're aiming for spring recruitment or tryouts, plan around the first two to three weeks of the spring semester when most clubs open applications.\n\nTo give you more relevant info, let me know:\n\n- Your school or program (e.g., Columbia College, SEAS, General Studies, or CBS)\n- The type of club you're interested in (e.g., finance/consulting, publications, performing arts, culture, or starting a new club)\n\nThat way I can help you track down specific groups or prep for upcoming deadlines.\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://students.business.columbia.edu/osa/sle/student-clubs/new-club-process",
+        "title": "New Club Application Process - CBS Students - Columbia University"
+      },
+      {
+        "url": "https://www.cc-seas.columbia.edu/studentlife/groups/training/fall2026",
+        "title": "Club Refuel Fall 2026 | Columbia College and Columbia Engineering"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-13T06:13:35.315Z"
+  }
+}

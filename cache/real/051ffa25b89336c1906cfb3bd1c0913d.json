@@ -1,0 +1,46 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "I'm trying to keep track of club application deadlines at Columbia in consulting or finance. Where can I check them?",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 1,
+    "asOf": "2026-12-13"
+  },
+  "saved_at": "2026-12-13T06:14:52.838Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "I'm trying to keep track of club application deadlines at Columbia in consulting or finance. Where can I check them?",
+    "run": 1,
+    "text": "There isn't a single master calendar for club application deadlines at Columbia University, so the best move is to check each organization's site directly alongside Columbia's main directories and event portals .\n\n#### Where to Check for Deadlines and Info\n\n- Columbia Undergraduate Admissions Student Groups: Filter by \"Pre-Professional\" or \"Academic\" on the Columbia Undergraduate Admissions Student Groups page to find clubs like Columbia Financial Investment Group (CFIG), Columbia Undergraduate Consulting Club, Columbia Global Research and Consulting Group, and Columbia Venture Partners, then jump to their individual pages or social channels for recruitment dates.\n- Columbia Business School Student Clubs: If you're looking at graduate or CBS-affiliated groups, browse the CBS Student Clubs directory for club listings and campus event portals.\n- Individual Club Sites: Check dedicated club pages directly for semester-specific timelines—for example, the Columbia Wealth Management Club posts its analyst recruitment updates on its site, and the Columbia Graduate Consulting Club posts membership and event details on its homepage.\n- Columbia Center for Career Education: Use Columbia Career Education Consulting to find industry overviews, club pointers, and career fair updates.\n\n#### Practical Tips for Tracking Dates\n\n- Watch semester kickoffs: Most pre-professional clubs run recruitment cycles at the start of the fall and spring semesters rather than publishing year-round deadlines.\n- Follow club socials: Instagram and mailing lists are often faster than static web pages when application forms open or extend.\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://undergrad.admissions.columbia.edu/life/here/clubs/listings",
+        "title": "Student Groups - Columbia Undergraduate Admissions"
+      },
+      {
+        "url": "https://students.business.columbia.edu/office-of-student-affairs/student-life-and-engagement/student-clubs",
+        "title": "Student Clubs - CBS Students"
+      },
+      {
+        "url": "https://consulting.studentgroups.columbia.edu/",
+        "title": "Columbia Graduate Consulting Club - Columbia University"
+      },
+      {
+        "url": "https://columbiawm.org/recruitment",
+        "title": "Columbia Wealth Management Club"
+      },
+      {
+        "url": "https://www.careereducation.columbia.edu/industries/consulting",
+        "title": "Columbia Career Education Consulting"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-13T06:14:45.823Z"
+  }
+}

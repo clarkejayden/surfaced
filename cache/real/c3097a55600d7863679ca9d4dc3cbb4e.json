@@ -1,0 +1,30 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "club application deadlines at Columbia all in one place",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 1,
+    "asOf": "2026-12-13"
+  },
+  "saved_at": "2026-12-13T06:14:50.919Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "club application deadlines at Columbia all in one place",
+    "run": 1,
+    "text": " There is no single central application deadline across all of Columbia University because individual clubs, governing boards, and schools set their own recruitment and recognition schedules.\n\nHowever, here is what applies across the university and the main 2026–2027 dates found for Columbia Business School:\n\n### How Club Deadlines Work at Columbia\n\n- Individual club recruitment: Most undergraduate clubs and campus organizations run their own application and interview timelines in early fall (September) and mid-to-late winter/spring (January–February), typically right around activities fairs or club rush.\n- School and governing-board recognition: Starting a new club or registering an organization depends on your specific school or governing council (such as Columbia College Student Council, Engineering Student Council, Barnard, or Columbia Business School).\n\n### Columbia Business School (CBS) New Club Deadlines (2026–2027)\n\nFor new CBS clubs, the CBS New Club Application Process lists two windows:\n\n- Fall window (closed): Opened September 8, 2026; meetings and endorsements due October 9, 2026; applications closed October 30, 2026.\n- Spring window (upcoming): Opens Friday, January 29, 2027; all meetings and endorsements must be completed by Friday, February 26, 2027; applications close Friday, March 26, 2027.\n\nTo point you to the exact deadlines and portals you need, let me know:\n\n- Your school or program (Columbia College, SEAS, Barnard, GS, CBS, etc.)\n- Whether you are joining an existing club or starting a new one\n- Any specific club types (finance, consulting, media, cultural, pre-law, etc.)\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://students.business.columbia.edu/osa/sle/student-clubs/new-club-process",
+        "title": "New Club Application Process - CBS Students - Columbia University"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-13T06:14:37.418Z"
+  }
+}

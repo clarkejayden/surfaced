@@ -1,0 +1,38 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "clubs to join at Columbia in consulting or finance",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 0,
+    "asOf": "2026-12-13"
+  },
+  "saved_at": "2026-12-13T06:13:29.623Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "clubs to join at Columbia in consulting or finance",
+    "run": 0,
+    "text": "Columbia University offers several undergraduate pre-professional clubs focused on consulting and finance, including hands-on client work, case prep, and market education .\n\n### Consulting\n\n- Columbia Undergraduate Consulting Club: Focuses on consulting education, case study workshops, networking, and real consulting projects. Check out details on the Columbia Undergraduate Admissions student group page.\n- Columbia Global Research and Consulting Group (GRC): Listed under pre-professional groups on the Columbia Activities Board (ABC) current groups directory.\n\n### Finance\n\n- Columbia Financial Investment Group (CFIG): Described as Columbia's largest undergraduate finance club, centered on financial markets and building interest in finance. More details are available on the Columbia Undergraduate Admissions CFIG page.\n\nIf you share your class year or specific interest (like investment banking, asset management, strategy consulting, or pro-bono work), I can help you figure out which clubs fit your timeline and goals best.\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://undergrad.admissions.columbia.edu/studentgroup/columbia-undergraduate-consulting-club",
+        "title": "Columbia Undergraduate Consulting Club"
+      },
+      {
+        "url": "https://undergrad.admissions.columbia.edu/studentgroup/columbia-financial-investment-group-cfig",
+        "title": "Columbia Financial Investment Group (CFIG)"
+      },
+      {
+        "url": "https://abc.studentgroups.columbia.edu/content/current-groups",
+        "title": "Current Groups | ABC - Columbia University"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-13T06:13:26.010Z"
+  }
+}

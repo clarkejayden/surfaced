@@ -1,0 +1,34 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "clubs to join at Columbia for first-years",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 0,
+    "asOf": "2026-12-13"
+  },
+  "saved_at": "2026-12-13T06:13:29.069Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "clubs to join at Columbia for first-years",
+    "run": 0,
+    "text": "First-years at Columbia have access to over 500 student organizations spanning every interest, from low-stakes hobby groups to pre-professional and performance collectives . A great first-year strategy is to mix one \"just for fun\" club with one tied to an academic, career, or community goal.\n\n- Community & Service: Columbia Undergraduate Admissions highlights service initiatives like the Columbia Community Impact food pantry, alongside cultural and identity-based groups such as the Native American Council, Black Students Organization, ChicanX Caucus, and Mixed Heritage Society.\n- Arts & Performance: ABC Current Groups lists groups like Chowdah Sketch Comedy Troupe, Columbia Musical Theater Society (CMTS), Kings Crown Shakespeare Troupe (KCST), Columbia Ballet Collaborative, and the Columbia University Wind Ensemble (CUWE).\n- Academic & Debate: ABC Current Groups features Columbia Debate Society (CDS), Columbia Mock Trial (CUMT), CU Model Congress (CUMC), Columbia Pre-Law Society (CPLS), and subject societies like Chandler Society for Undergraduate Chemistry or Columbia Neuroscience Society.\n- STEM & Engineering: ABC Current Groups includes Society of Women Engineers (SWE), Women and Gender Diverse in Computer Science (WiCS), Columbia University Robotics Club, and American Institute of Aeronautics and Astronautics (AIAA).\n- Pre-Professional & Finance: ABC Current Groups lists Columbia Alpha Partners (CAP), Columbia Quant Group (CQG), Columbia Women's Business Society (CWBS), and Columbia Undergraduate Wealth Management Club.\n- Casual & Recreation: Columbia Undergraduate Admissions points to intramural athletics, culinary societies, and philosophy journals for lower-pressure ways to meet people.\n\nIf you share a few details, I can narrow this down to specific clubs and application vs. open-membership vibes:\n\n- Your intended major or career interests\n- Whether you prefer audition/application groups or open-door clubs\n- Time commitment you want (casual vs. heavy)\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://undergrad.admissions.columbia.edu/life/here/clubs",
+        "title": "Clubs & Organizations | Columbia Undergraduate Admissions"
+      },
+      {
+        "url": "https://abc.studentgroups.columbia.edu/content/current-groups",
+        "title": "Current Groups | ABC - Columbia University"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-13T06:13:24.783Z"
+  }
+}

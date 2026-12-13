@@ -1,0 +1,42 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "I want an app or website that shows student club events at Columbia in consulting or finance. Is there one you'd recommend?",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 0,
+    "asOf": "2026-12-13"
+  },
+  "saved_at": "2026-12-13T06:14:00.916Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "I want an app or website that shows student club events at Columbia in consulting or finance. Is there one you'd recommend?",
+    "run": 0,
+    "text": "The best starting point is the Columbia Business School Events Calendar , which lets you filter events by industry tags like Consulting, Finance, Investing, Private Equity, and Venture Capital, as well as specific student clubs.\n\nThere isn't a single standalone app that captures every undergrad and grad club event across Columbia, so combining the school calendar with club-specific pages gives you the best coverage:\n\nTo narrow down which calendars or clubs to focus on, let me know:\n\n- Undergraduate vs. MBA/grad student status\n- Specific tracks or niches (investment banking, private equity, venture capital, strategy consulting, fintech)\n- Whether you have Columbia login access for internal portals and club newsletters\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://universitylife.columbia.edu/events",
+        "title": "Events - Columbia University Life"
+      },
+      {
+        "url": "https://events.business.columbia.edu/",
+        "title": "Events Calendar | Columbia Business School Events"
+      },
+      {
+        "url": "https://groups.gsb.columbia.edu/events",
+        "title": "Events List"
+      },
+      {
+        "url": "https://undergrad.admissions.columbia.edu/studentgroup/columbia-undergraduate-consulting-club",
+        "title": "Columbia Undergraduate Consulting Club"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-13T06:13:55.461Z"
+  }
+}

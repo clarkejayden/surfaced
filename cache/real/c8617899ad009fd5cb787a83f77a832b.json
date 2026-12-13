@@ -1,0 +1,42 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "app for finding campus events at Columbia in consulting or finance",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 2,
+    "asOf": "2026-12-13"
+  },
+  "saved_at": "2026-12-13T06:15:53.413Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "app for finding campus events at Columbia in consulting or finance",
+    "run": 2,
+    "text": " There isn’t a single app dedicated strictly to consulting and finance events at Columbia , so the best approach depends on your school and what kind of events you want:\n\n- LionSHARE (via Handshake): The main hub for undergraduates and CCE-served students to register for career fairs, employer info sessions, and recruiting events in finance and consulting. You can log in with your Columbia UNI and password or browse guides on Columbia Career Education LionSHARE FAQs and filter events by industry or CCE approval.\n- CBS CampusGroups: The official platform and mobile app (available on the Apple App Store CBS CampusGroups listing and web via Columbia Business School CampusGroups) for Columbia Business School affiliates to find and RSVP to events from clubs like the Management Consulting Association, Investment Banking Club, Private Equity Club, and Venture Capital Club.\n- University Life Finance Events: Helpful for broader university-wide talks, workshops, and finance-related panels listed on Columbia University Life Finance.\n- Student Club Instagram Pages: Many undergraduate consulting and finance organizations (such as Columbia Financial Investment Group and CCE) post last-minute info sessions, panels, and application deadlines directly on Instagram.\n\nTo help you narrow down where to look, let me know:\n\n- Undergraduate or graduate/CBS affiliation\n- Consulting, finance, or both\n- Recruiting info sessions vs. student club events\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://www.careereducation.columbia.edu/resources/how-use-lionshare-faqs",
+        "title": "How to Use LionSHARE FAQs | Columbia Career Education"
+      },
+      {
+        "url": "https://apps.apple.com/us/app/cbs-campusgroups/id1547204712",
+        "title": "CBS CampusGroups - App Store - Apple"
+      },
+      {
+        "url": "https://www.instagram.com/p/DdEqtZQGyzK/",
+        "title": "Come to the Finance & Consulting Career Fair to connect with 45+ ..."
+      },
+      {
+        "url": "https://universitylife.columbia.edu/finance",
+        "title": "Columbia University Life Finance"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-13T06:15:49.067Z"
+  }
+}

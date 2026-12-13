@@ -1,0 +1,38 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "I'm trying to keep track of club application deadlines at Columbia as a first-year. Where can I check them?",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 1,
+    "asOf": "2026-12-13"
+  },
+  "saved_at": "2026-12-13T06:14:46.517Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "I'm trying to keep track of club application deadlines at Columbia as a first-year. Where can I check them?",
+    "run": 1,
+    "text": "Because Columbia University doesn't have a single master calendar for every student club's recruitment and application deadlines, the best way to track them is by checking the student organization directory/engagement portal (such as CampusGroups/Columbia student life portals), club-specific websites and Instagram accounts, and governing board announcements (like Student Governing Board or Activities Board) each semester .\n\nHere is how first-years typically keep track of club deadlines at Columbia:\n\n- Student engagement & organization portals: Look up clubs in Columbia's official student organization directory to find contact info, event listings, and links to individual application forms.\n- Club social media (especially Instagram): Most undergraduate clubs at Columbia—from consulting and pre-law groups to publications, performing arts, and cultural organizations—post exact application opening dates, info sessions, and deadlines on Instagram and their own sites rather than a central feed.\n- Semester involvement fairs & listservs: Fall and spring involvement fairs and first-year newsletters/listservs are great places to catch recruitment timelines early, since many clubs recruit heavily in the first few weeks of the semester (with smaller spring cycles or rolling openings for certain groups).\n- School-specific student life pages: If you're looking at a specific school or program—for instance, Columbia Business School's New Club Application Process lists specific spring application dates for first-year applicants (opening January 29, 2027, with meetings/endorsements due February 26, 2027, and applications closing March 26, 2027)—check that school's student life office directly. (If you meant undergraduate admissions deadlines rather than joining clubs, Columbia Undergraduate Admissions lists first-year application dates, including Regular Decision due January 1, 2027.)\n\nTo help you track down the right timelines, let me know:\n\n- Which school you're in (e.g., Columbia College, Columbia Engineering, or another program)\n- Types of clubs you're interested in (e.g., finance/consulting, media, arts, cultural, service)\n\nThat way I can point you toward the most relevant student boards, directories, or tips for finding their exact dates.\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://undergrad.admissions.columbia.edu/apply/firstyear",
+        "title": "First-Year Applicants | Columbia Undergraduate Admissions"
+      },
+      {
+        "url": "https://students.business.columbia.edu/osa/sle/student-clubs/new-club-process",
+        "title": "New Club Application Process - CBS Students - Columbia University"
+      },
+      {
+        "url": "https://www.columbia.edu/content/category/student-organizations",
+        "title": "student organization directory"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-13T06:14:42.916Z"
+  }
+}

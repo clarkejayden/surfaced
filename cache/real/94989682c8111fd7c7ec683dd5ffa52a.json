@@ -1,0 +1,34 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "I want to find student clubs to join at Columbia, ideally all in one place. What's the best way to find them?",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 2,
+    "asOf": "2026-12-13"
+  },
+  "saved_at": "2026-12-13T06:15:38.217Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "I want to find student clubs to join at Columbia, ideally all in one place. What's the best way to find them?",
+    "run": 2,
+    "text": "The best place to browse Columbia student clubs all in one spot is the Columbia Undergraduate Admissions Student Groups Listings page , which groups organizations by category. You can also look up group sites hosted through the Columbia Student Groups platform.\n\n- Categorized directory: Check the Columbia Undergraduate Admissions Student Groups Listings to scan options across sections like Academic, Religious/Spiritual, and Special Interest.\n- Club websites: Visit Columbia Student Groups to see how campus organizations set up and manage their university-hosted pages.\n- In-person discovery: Attend campus activities fairs at the start of the semester to talk directly with current members and ask about tryouts or application deadlines.\n\nIf you share your interests or major and whether you're undergraduate or graduate, I can help narrow down specific clubs to check out.\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://undergrad.admissions.columbia.edu/life/here/clubs/listings",
+        "title": "Student Groups"
+      },
+      {
+        "url": "https://studentgroups.columbia.edu/",
+        "title": "Student Groups"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-13T06:15:34.522Z"
+  }
+}

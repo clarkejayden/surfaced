@@ -1,0 +1,42 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "things to do on campus at Columbia this week",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 1,
+    "asOf": "2026-12-13"
+  },
+  "saved_at": "2026-12-13T06:15:06.279Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "things to do on campus at Columbia this week",
+    "run": 1,
+    "text": "Campus activities at Columbia this week (December 13–19, 2026) center around final exams and the close of the fall semester, alongside art exhibitions and nearby talks .\n\n### Art & Theater\n\n- Acting Thesis: 'John Proctor is the Villain': Wrapping up its run on Sunday, December 13, 2026. Check Columbia University Arts for final performance details.\n- Allan Sekula: Fish Story: On view at the Miriam & Ira D. Wallach Art Gallery on the sixth floor of the Lenfest Center for the Arts (615 W. 129th St.) through Sunday, December 20, 2026. Visit the Wallach Art Gallery Exhibitions page for hours and visitor guidelines.\n- 'We be the luminous blues…': Ongoing exhibition listed on the Columbia University Arts calendar through March 14, 2027.\n\n### Talks & Nearby Events\n\nColumbia mechanical engineering chair and roboticist Hod Lipson discusses advances in artificial intelligence and robotics on Tuesday, December 15, 2026, from 7:00 PM to 1:00 AM at Bohemian National Hall (321 E. 73rd St.).\n\n### Campus & Transit Notes\n\n- Finals & Semester Wind-Down: Because mid-December is finals season at Columbia, many student clubs and campus spaces shift toward study hours rather than regular programming.\n- Subway Advisory: Downtown 1 trains are bypassing 125th Street through December 18, 2026, which affects travel between Morningside Heights and the Manhattanville campus/Wallach Art Gallery.\n\nTo help narrow down what fits your plans this week, let me know:\n\n- Visitor or student status (since some campus spaces and finals resources require a Columbia ID)\n- Preferred vibe (art and theater, a quiet study spot, or off-campus lectures)\n- Specific day you plan to be around campus\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://wallach.columbia.edu/exhibitions",
+        "title": "EXHIBITIONS - Wallach Art Gallery - Columbia University"
+      },
+      {
+        "url": "https://wallach.columbia.edu/events",
+        "title": "Events - Wallach Art Gallery"
+      },
+      {
+        "url": "https://arts.columbia.edu/events/celebration-performing-arts-columbia",
+        "title": "Upcoming Events"
+      },
+      {
+        "url": "https://universitylife.columbia.edu/news/week-columbia-events-opportunities-1216-1226",
+        "title": "Columbia University Life"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-13T06:15:00.929Z"
+  }
+}

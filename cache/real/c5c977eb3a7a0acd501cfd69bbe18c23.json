@@ -1,0 +1,30 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "clubs to join at Columbia this week",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 1,
+    "asOf": "2026-12-13"
+  },
+  "saved_at": "2026-12-13T06:14:28.197Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "clubs to join at Columbia this week",
+    "run": 1,
+    "text": "Since it is mid-December on Columbia University's campus in New York City, most clubs are winding down for finals and winter break rather than holding big recruitment drives. You can still reach out to active groups directly through the Columbia Undergraduate Admissions Student Groups Directory to get on mailing lists or plan for spring onboarding.\n\nExamples of organizations across different categories include:\n\n- Academic & Pre-Professional: Application Development Initiative, Mock Trial, Columbia Debate Society, Columbia Organization of Rising Entrepreneurs (CORE), and Columbia Financial Investment Group (CFIG).\n- Arts, Media & Culture: Barnard Columbia Ancient Drama Group, Bach Society, African Students Association, and Columbia Queer Alliance (CQA).\n- Sports & Recreation: Archery (Club), Aikido, Columbia University Gaming Group, and Columbia University Gardening Club.\n- Advocacy & Service: Doctors Without Borders Student Chapter, Columbia EcoReps, and Student Union for Sustainable Development.\n\nMany clubs run their main info sessions and tryouts at the start of the semester, so mid-December is a good window to email leaders and ask when spring meetings or applications open.\n\nIf you share your main interests (such as tech, performing arts, sports, or pre-professional), class year or school (like SEAS, CC, GS, or grad school), and whether you want low-commitment or competitive groups, I can help narrow down specific clubs to contact.\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://undergrad.admissions.columbia.edu/life/here/clubs/listings",
+        "title": "Student Groups - Columbia Undergraduate Admissions"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-13T06:14:23.634Z"
+  }
+}

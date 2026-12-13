@@ -1,0 +1,38 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "I'm trying to keep track of club application deadlines at Columbia in consulting or finance. Where can I check them?",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 2,
+    "asOf": "2026-12-13"
+  },
+  "saved_at": "2026-12-13T06:15:47.108Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "I'm trying to keep track of club application deadlines at Columbia in consulting or finance. Where can I check them?",
+    "run": 2,
+    "text": "There is no single master calendar for club application deadlines at Columbia, so the best approach is to browse the main club directories and check each organization’s own website or social media right at the start of the semester . Most pre-professional consulting and finance clubs recruit heavily in the early fall (and sometimes again in January/February).\n\n### Where to Find Clubs and Deadlines\n\n- Undergraduate Admissions Directory: Browse the Columbia Student Groups Directory under \"Pre-Professional\" to spot finance and consulting groups.\n- Individual Club Websites & Socials: Most clubs post exact application dates, info sessions, and coffee chat windows on their own sites—for example, check Columbia Financial Investment Group Recruitment for how they structure fall timelines.\n- Campus Fairs & Newsletters: Hit Activities Day in early September and sign up for club email lists or Instagram pages so you don't miss quick turnarounds.\n\n### Key Clubs to Watch\n\n- Columbia Undergraduate Consulting Club: Focuses on undergraduate consulting projects and recruiting prep.\n- Columbia Global Research and Consulting Group: Another consulting-focused student organization listed in Columbia's directory.\n- Consult Your Community - Columbia University: Offers pro-bono consulting work with local businesses.\n- Columbia Financial Investment Group (CFIG): Focuses on finance and investing, with early-September recruitment windows in past cycles.\n- Columbia Quant Group: Centered on quantitative finance.\n- Columbia Venture Partners: Focused on venture capital and startups.\n- Economics Society: Great for broader economics and finance networking.\n\n(Note: If you are looking at graduate business club formation rather than joining existing clubs, CBS Students New Club Process lists the 2026–2027 submission windows for starting a new club at Columbia Business School.)\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://undergrad.admissions.columbia.edu/life/here/clubs/listings",
+        "title": "Student Groups - Columbia Undergraduate Admissions"
+      },
+      {
+        "url": "https://students.business.columbia.edu/osa/sle/student-clubs/new-club-process",
+        "title": "New Club Application Process - CBS Students - Columbia University"
+      },
+      {
+        "url": "https://www.cfig-columbia.com/recruitment",
+        "title": "Recruitment — Columbia Financial Investment Group"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-13T06:15:43.084Z"
+  }
+}

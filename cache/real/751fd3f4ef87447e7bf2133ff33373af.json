@@ -1,0 +1,75 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "things to do on campus at Columbia all in one place",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 2,
+    "asOf": "2026-12-13"
+  },
+  "saved_at": "2026-12-13T06:16:10.595Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "things to do on campus at Columbia all in one place",
+    "run": 2,
+    "text": "Columbia University’s Morningside Heights and Manhattanville campuses offer art galleries, live music, historic landmarks, greenmarkets, and guided tours —though campus access for non-CUID holders generally requires advance or same-day guest registration.\n\n### Art & Performances\n\nContemporary and historical visual art exhibitions in the Lenfest Center for the Arts on the Manhattanville campus.\n\nLive concerts, experimental performances, and talks focused on new and contemporary music.\n\nHistoric campus chapel hosting concerts, worship services, and special university events.\n\n### Landmarks & Outdoors\n\n- Low Memorial Library & Low Steps: Iconic neoclassical campus centerpiece and gathering steps.\n- Butler Library & Avery Library: Historic research libraries known for grand architecture and quiet study spaces.\n- Outdoor Sculptures & Campus Grounds: Walk past campus landmarks like Alma Mater and public sculptures such as Scholars' Lion.\n- Columbia Greenmarket: Open-air market held on Thursdays and Sundays along the edge of campus.\n\n### Tours & Shopping\n\n- Student-Led Campus Tours: Hourly weekday tours (typically 10:00 AM–4:00 PM when classes are in session) coordinated through the Columbia University Visitors Center.\n- Columbia Highlights Overview: Check current visitor guidelines and campus spots on the Columbia Visitors Center Highlights page.\n- University Bookstore: Browse Columbia apparel, books, and supplies near campus.\n\nNote: Gate access and visitor policies can change daily, so check ahead if you do not have a Columbia ID (CUID).\n\nTo narrow down the best spots for your visit, let me know:\n\n- Whether you have a Columbia ID (CUID) or are visiting as a guest\n- Your preferred day and time of day\n- What you're most into (art and music, architecture and history, food and markets, or admissions tours)\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://visit.columbia.edu/content/explore-highlights",
+        "title": "Explore the Highlights - Visitors Center"
+      },
+      {
+        "url": "https://www.college.columbia.edu/cct/issue/springsummer-2021/article/your-favorite-campus-places",
+        "title": "Your Favorite Campus Places | Columbia College Today"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//615+W+129th+St,+New+York,+NY+10027/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c2f669e5c529db:0x9e1f1165c253bcfa?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://wallach.columbia.edu/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//2960+Broadway,+New+York,+NY+10027/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25a1f0f2bbad1:0xeb921aa9e2017afa?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://www.millertheatre.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//1160+Amsterdam+Ave,+New+York,+NY+10027/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c2f63e3f50c901:0x1cd4c630dfe149b0?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://religiouslife.columbia.edu/",
+        "title": "Website"
+      },
+      {
+        "url": "https://undergrad.admissions.columbia.edu/visit",
+        "title": "Columbia University Visitors Center"
+      }
+    ],
+    "places": [
+      {
+        "name": "Miriam and Ira D. Wallach Art Gallery",
+        "address": "615 W 129th St"
+      },
+      {
+        "name": "Miller Theatre",
+        "address": "2960 Broadway"
+      },
+      {
+        "name": "St. Paul’s Chapel",
+        "address": "1160 Amsterdam Ave"
+      }
+    ],
+    "fetched_at": "2026-12-13T06:16:03.011Z"
+  }
+}

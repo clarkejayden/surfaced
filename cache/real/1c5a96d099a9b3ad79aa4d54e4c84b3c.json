@@ -1,0 +1,34 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "clubs to join at Columbia for first-years",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 2,
+    "asOf": "2026-12-13"
+  },
+  "saved_at": "2026-12-13T06:15:32.736Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "clubs to join at Columbia for first-years",
+    "run": 2,
+    "text": "First-years at Columbia University in New York City can jump right into more than 500 student groups across academics, arts, pre-professional fields, cultural communities, and casual hobbies . Many clubs welcome newcomers in the fall with open meetings or tryouts, and you can browse the full directory on the Columbia ABC Current Groups page or explore campus life via Columbia Undergraduate Admissions.\n\n#### Low-Pressure & Special Interest\n\n- Columbia University Culinary Society & Gourmand Club: Great for food lovers looking to cook, try spots around NYC, and meet people without heavy time commitments.\n- Columbia University Gardening Club: A relaxed way to get outside, learn about plants, and take a break from campus coursework.\n- Games, Chess, & Gaming Clubs: Options like the Chess Club, Games Club, and Columbia Gaming Group make it easy to find casual hangouts right away.\n- Gosh Yarn It: A cozy, low-stress craft and fiber-arts group.\n\n#### Arts, Performance & Music\n\n- Chowdah Sketch Comedy Troupe & Kings Crown Shakespeare Troupe (KCST): Fun entry points into comedy writing, acting, and theater production.\n- Columbia Musical Theater Society (CMTS): Ideal if you want to sing, dance, act, or work behind the scenes on stage productions.\n- Columbia Ballet Collaborative, Columbia Repertory Ballet (CRB) & Columbia University Wind Ensemble (CUWE): Great options for dancers and musicians looking to keep performing in college.\n\n#### Academic & Pre-Professional\n\n- Columbia Debate Society (CDS) & Columbia Mock Trial (CUMT): Popular choices if you like public speaking, research, and competitive argumentation.\n- Columbia Pre-Law Society (CPLS) & Columbia Women’s Business Society (CWBS): Helpful for early networking, panels, and exploring career paths.\n- STEM & Engineering Groups: Societies like the Society of Women Engineers (SWE) and Columbia University Robotics Club often offer peer mentorship and beginner-friendly projects for first-years.\n\n#### Cultural & Community Spaces\n\n- Cultural & Heritage Unions: Groups like the Black Students Organization, Native American Council, Chinese Students Club, and ChicanX Caucus offer community, events, and a strong sense of home on campus.\n\nTo help narrow down the best options for you, tell me about your:\n\n- Main interests (arts, STEM, pre-med/law/finance, sports, or casual hobbies)\n- Desired time commitment (low-key hangouts vs. competitive or career-focused teams)\n- Goal (making friends, building skills, or exploring NYC)\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://undergrad.admissions.columbia.edu/life/here/clubs",
+        "title": "Clubs & Organizations - Columbia Undergraduate Admissions"
+      },
+      {
+        "url": "https://abc.studentgroups.columbia.edu/content/current-groups",
+        "title": "Current Groups | ABC - Columbia University"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-13T06:15:28.568Z"
+  }
+}

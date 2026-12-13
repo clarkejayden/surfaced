@@ -1,0 +1,42 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "I'm looking for things to do on campus at Columbia. How do I find out what's going on?",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 0,
+    "asOf": "2026-12-13"
+  },
+  "saved_at": "2026-12-13T06:14:10.013Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "I'm looking for things to do on campus at Columbia. How do I find out what's going on?",
+    "run": 0,
+    "text": "The best way to see what is happening around Columbia University in New York City is to check its centralized event listings and specialized arts calendars :\n\n- University Life Events: Browse campus-wide gatherings, info sessions, and community activities on the Columbia University Life Events Page.\n- Arts & Culture Listings: Find concerts, theater, student performances, and gallery shows on the Arts Initiative at Columbia University Events Calendar.\n- School of the Arts: Check out MFA productions, readings, and visual arts lectures through the Columbia School of the Arts Upcoming Events Page.\n- Saved RSVPs: If you have a Columbia UNI and want to track events you signed up for, manage them via the Columbia Event Calendar Service.\n\nIf you tell me:\n\n- What kinds of events you like (concerts, theater, talks, student activities)\n- Whether you're looking for today/this week or a specific date range\n- If you have a UNI or are visiting from off campus\n\nI can narrow down what fits your plans and check access details.\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://www.cuit.columbia.edu/event-calendar-service",
+        "title": "Event Calendar Service | Columbia University Information Technology"
+      },
+      {
+        "url": "https://universitylife.columbia.edu/events",
+        "title": "Events - Columbia University Life"
+      },
+      {
+        "url": "https://artsinitiative.columbia.edu/events/",
+        "title": "Events Calendar - Arts Initiative at Columbia University"
+      },
+      {
+        "url": "https://arts.columbia.edu/events",
+        "title": "Columbia School of the Arts Upcoming Events Page"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-13T06:14:05.470Z"
+  }
+}

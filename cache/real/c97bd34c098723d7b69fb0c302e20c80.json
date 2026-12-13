@@ -1,0 +1,42 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "things to do on campus at Columbia in consulting or finance",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 2,
+    "asOf": "2026-12-13"
+  },
+  "saved_at": "2026-12-13T06:16:04.921Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "things to do on campus at Columbia in consulting or finance",
+    "run": 2,
+    "text": "At Columbia University in New York City, you can get hands-on consulting and finance experience through student-run organizations, pro-bono client work, investment clubs, and career workshops .\n\n#### Student Clubs & Hands-On Projects\n\n- Small Business Consulting Program (SBCP): Provides pro-bono consulting—from market research to business planning—for local New York City startups and nonprofits through Columbia Business School.\n- Columbia Student Investment Management Association: Combines investment training, recruiting prep, and alumni networking for students interested in asset management and markets via Columbia Business School Student Clubs.\n- Columbia Entrepreneurs Organization (CEO): Connects aspiring venture capitalists and startup-focused students with investors and programs across Columbia and NYC through Columbia Business School Student Clubs.\n- Columbia Entrepreneurship Through Acquisition: Focuses on search funds and acquiring existing businesses with hands-on industry resources via Columbia Business School Student Clubs.\n- CBS Community Impact Club: Offers volunteer opportunities teaching personal finance workshops and supporting community development across NYC through Columbia Business School Social Enterprise.\n\n#### Campus Workshops, Talks & Career Events\n\n- Career Skills Workshops: Hosts sessions on resumes, alumni networking, interviewing, and finance and consulting career fair prep on Columbia Career Education.\n- CCE Events & Employer Sessions: Lists upcoming info sessions and employer recruiting events (alongside LionSHARE listings) on Columbia Career Education Events.\n- Silfen Leadership Series: Hosts talks with business and market leaders at Columbia Business School via Columbia Business School Student Clubs.\n\nIf you share a little more context, I can narrow this down to the best fit:\n\n- Undergraduate vs. graduate/MBA status (to filter out programs limited to specific degrees)\n- Consulting, finance, or both (plus any niche like VC, investment banking, or social impact)\n- Active student vs. visiting/prospective (so I only highlight options open to you right now)\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://students.business.columbia.edu/office-of-student-affairs/student-life-and-engagement/student-clubs",
+        "title": "Student Clubs - CBS Students - Columbia University"
+      },
+      {
+        "url": "https://business.columbia.edu/socialenterprise/experiential-learning/student-clubs",
+        "title": "Student Clubs | Columbia Business School"
+      },
+      {
+        "url": "https://www.careereducation.columbia.edu/programs/career-skills-workshops",
+        "title": "Career Skills Workshops | Columbia Career Education"
+      },
+      {
+        "url": "https://www.careereducation.columbia.edu/events",
+        "title": "Columbia Career Education Events"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-13T06:16:00.412Z"
+  }
+}

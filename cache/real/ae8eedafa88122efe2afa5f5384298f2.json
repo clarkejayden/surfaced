@@ -1,0 +1,38 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "I want to find student clubs to join at Columbia in consulting or finance. What's the best way to find them?",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 2,
+    "asOf": "2026-12-13"
+  },
+  "saved_at": "2026-12-13T06:15:37.760Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "I want to find student clubs to join at Columbia in consulting or finance. What's the best way to find them?",
+    "run": 2,
+    "text": "The best way to find consulting and finance clubs at Columbia University in New York City is to search your specific school's official club directory and attend semester club fairs .\n\n- Undergraduate club directories & fairs: Check Columbia’s undergraduate student organization portals and attend the fall and spring activities fairs to browse student-run finance and consulting groups.\n- Columbia Business School (CBS) directory: Graduate and CBS students can browse over 80 organizations—including finance and consulting clubs like the Columbia Student Investment Management Association—through the Columbia Business School Student Clubs page and CampusGroups.\n- Experiential and pro-bono programs: Look into hands-on student groups and consulting initiatives, such as those listed on the Columbia Business School Social Enterprise Student Clubs page.\n- Career events: Watch your career center calendar for campus events like the Charles River Associates Columbia Finance and Consulting Career Fair, where student clubs often network alongside recruiters.\n- Application timelines: Many competitive undergraduate consulting and investment clubs recruit early in the fall and spring semesters, so check club websites and social pages right as classes start.\n\nIf you tell me whether you are an undergraduate or graduate/CBS student, along with your specific interest (such as management consulting, investment banking, asset management, or impact/pro-bono work), I can help you narrow down relevant groups and recruitment timelines.\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://students.business.columbia.edu/office-of-student-affairs/student-life-and-engagement/student-clubs",
+        "title": "Student Clubs | Students"
+      },
+      {
+        "url": "https://business.columbia.edu/socialenterprise/experiential-learning/student-clubs",
+        "title": "Student Clubs | Columbia Business School"
+      },
+      {
+        "url": "https://www.crai.com/cra-careers/events/columbia-finance-and-consulting-career-fair/",
+        "title": "Columbia Finance and Consulting Career Fair"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-13T06:15:34.265Z"
+  }
+}

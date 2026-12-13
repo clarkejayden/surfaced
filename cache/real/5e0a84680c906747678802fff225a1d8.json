@@ -1,0 +1,38 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "I'm looking for things to do on campus at Columbia in consulting or finance. How do I find out what's going on?",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 2,
+    "asOf": "2026-12-13"
+  },
+  "saved_at": "2026-12-13T06:16:11.037Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "I'm looking for things to do on campus at Columbia in consulting or finance. How do I find out what's going on?",
+    "run": 2,
+    "text": "To find consulting and finance events at Columbia, check the university's career portals, business school calendars, and student clubs directly .\n\n- Columbia Business School Events: Browse the Columbia Business School Events Calendar and filter by topics like Consulting, Finance, Fintech, Investing, or Private Equity to spot talks, breakfasts, and conferences.\n- Center for Career Education (CCE): Reach out to or check programming through Columbia's Center for Career Education for info sessions, workshops, and recruiting events.\n- Student Consulting & Finance Clubs: Follow active student groups—such as the Columbia Graduate Consulting Club or groups listed on the business school calendar like the Columbia Student Investment Management Association and Columbia FinTech and Blockchain—for case competitions, speaker series, and networking socials.\n\nTo help narrow down the best options, let me know:\n\n- Your student status (undergrad, master's, MBA, or non-student)\n- Your main focus (management consulting, investing, fintech, private equity, etc.)\n- Whether you want hands-on projects/competitions or speaker/networking events\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://www.columbia.edu/cu/consultingclub/index.html",
+        "title": "CGCC: Columbia Graduate Consulting Club"
+      },
+      {
+        "url": "https://events.business.columbia.edu/",
+        "title": "Events Calendar | Columbia Business School Events"
+      },
+      {
+        "url": "https://www.careereducation.columbia.edu/club-page",
+        "title": "Student Groups/Clubs Seeking Partnerships with CCE"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-13T06:16:07.466Z"
+  }
+}

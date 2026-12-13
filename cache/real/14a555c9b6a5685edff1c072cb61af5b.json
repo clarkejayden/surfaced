@@ -1,0 +1,38 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "I want to find student clubs to join at Columbia. What's the best way to find them?",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 2,
+    "asOf": "2026-12-13"
+  },
+  "saved_at": "2026-12-13T06:15:34.521Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "I want to find student clubs to join at Columbia. What's the best way to find them?",
+    "run": 2,
+    "text": "The best way to find student clubs at Columbia is to browse the online directory on Columbia LionHub and attend campus club fairs like Activities Day .\n\nHere are the easiest ways to discover and join organizations:\n\n- LionHub: Columbia’s campus engagement platform (powered by CampusGroups) lets you search recognized student groups, browse upcoming events, and manage memberships using your Columbia credentials.\n- Activities Day: Held at the start of the semester across campus spots like Low Plaza, Butler Plaza, and College Walk, this club fair brings together hundreds of undergraduate student organizations so you can talk to members in person and sign up for mailing lists.\n- Alfred Lerner Hall: As Columbia’s student center in Morningside Heights, Alfred Lerner Hall is a central hub for student engagement, co-curricular programs, and campus events where clubs regularly host meetings and tabling.\n- LionSHARE: If you are looking for pre-professional, career-focused, or research-oriented student organizations tied to career events, Columbia Career Education LionSHARE can help connect you with opportunities for eligible undergraduate students.\n\nIf you share your school or class level (undergraduate, GS, or graduate) and a few interests or club types, I can point you toward the most relevant groups and resources.\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://www.careereducation.columbia.edu/resources/how-use-lionshare-faqs",
+        "title": "How to Use LionSHARE FAQs | Columbia Career Education"
+      },
+      {
+        "url": "https://www.gs.columbia.edu/events/activities-day-columbia-club-fair",
+        "title": "Events - Activities Day - Columbia Club Fair"
+      },
+      {
+        "url": "https://lionhub.columbia.edu/",
+        "title": "Login - Columbia University"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-13T06:15:30.327Z"
+  }
+}

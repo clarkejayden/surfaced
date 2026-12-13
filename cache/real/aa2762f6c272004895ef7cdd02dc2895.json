@@ -1,0 +1,34 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "club application deadlines at Columbia all in one place",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 2,
+    "asOf": "2026-12-13"
+  },
+  "saved_at": "2026-12-13T06:15:42.268Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "club application deadlines at Columbia all in one place",
+    "run": 2,
+    "text": " There is no single master calendar listing every individual student club application deadline at Columbia University . Unlike university admissions—which follow fixed dates like November 1 for Early Decision and January 1 for Regular Decision—student organizations across Columbia College, SEAS, and graduate schools like Columbia Business School set their own recruitment timelines or new-club registration windows.\n\n#### How Club Deadlines Actually Work at Columbia\n\n- Individual Student Clubs (Joining): Recruitment usually spikes during the first few weeks of the fall and spring semesters (around the Activities Fair / Club Day), with rolling admissions, early-semester applications, or semester-specific timelines set by each organization rather than a central office.\n- Starting a New Club (Columbia Business School): For CBS students registering new clubs through the Office of Student Affairs (OSA), the 2026–2027 windows are: Fall Window (Second-Year Applicants): Opens September 8, 2026; meetings/endorsements due October 9, 2026; application closes October 30, 2026. Spring Window (First-Year Applicants): Opens January 29, 2027; meetings/endorsements due February 26, 2027; application closes March 26, 2027.\n- Where to Check Specific Clubs: Because each club manages its own application link and deadline, you will typically find exact dates on each organization's Instagram, mailing list, or campus student organization portal (such as CampusGroups or Undergraduate Student Life / Activities Board listings).\n\nTo help you track down exact dates, let me know:\n\n- Which school you're in or applying to (e.g., Columbia College, SEAS, CBS, SIPA)\n- What type of clubs you're targeting (e.g., finance, consulting, media, cultural, pre-law)\n- Whether you want to join an existing club or start a new one\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://students.business.columbia.edu/osa/sle/student-clubs/new-club-process",
+        "title": "New Club Application Process - CBS Students"
+      },
+      {
+        "url": "https://undergrad.admissions.columbia.edu/apply/firstyear",
+        "title": "First-Year Applicants | Columbia Undergraduate Admissions"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-13T06:15:38.526Z"
+  }
+}

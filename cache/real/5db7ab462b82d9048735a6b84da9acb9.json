@@ -1,0 +1,30 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "club application deadlines at Columbia this week",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 1,
+    "asOf": "2026-12-13"
+  },
+  "saved_at": "2026-12-13T06:14:37.416Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "club application deadlines at Columbia this week",
+    "run": 1,
+    "text": "There isn’t a single university-wide club application calendar at Columbia, and mid-December (around December 13, 2026) usually falls during finals or right after fall classes wrap up —when most student clubs pause recruitment until the spring semester.\n\nBecause individual clubs, governing boards, and schools set their own timelines, check these spots for specific deadlines:\n\n- Student Organization Portals: Browse active clubs and check individual application forms or announcements on Columbia’s student organization directories (such as LionSHARE or your specific school's student life hub) to see if any groups are running rolling or winter applications.\n- Columbia Business School (CBS) New Clubs: If you mean starting a new club at CBS, the fall window closed on October 30, 2026, and the spring window opens January 29, 2027, according to the Columbia Business School New Club Application Process.\n- Individual Club Socials & Newsletters: Finance, consulting, pre-med, publication, and performing arts groups often post exact application dates on Instagram or listservs ahead of spring recruitment.\n\nIf you tell me:\n\n- The specific club or category (consulting, finance, publications, cultural, etc.)\n- Your school or program (Columbia College, SEAS, GS, CBS, etc.)\n\nI can help track down specific application dates or recruitment pages for those groups.\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://students.business.columbia.edu/osa/sle/student-clubs/new-club-process",
+        "title": "New Club Application Process - CBS Students - Columbia University"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-13T06:14:34.512Z"
+  }
+}

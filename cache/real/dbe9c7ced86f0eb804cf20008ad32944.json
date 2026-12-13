@@ -1,0 +1,25 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "I want to find student clubs to join at Columbia as a first-year. What's the best way to find them?",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 2,
+    "asOf": "2026-12-13"
+  },
+  "saved_at": "2026-12-13T06:15:36.471Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "I want to find student clubs to join at Columbia as a first-year. What's the best way to find them?",
+    "run": 2,
+    "text": "The best way to find clubs as a Columbia first-year is to combine campus-wide activities fairs with browsing Columbia's official student organization directory .\n\n- Campus Activities Fairs: Attend the fall and spring activities fairs hosted during orientation and the start of each semester to talk directly to club members and sign up on mailing lists.\n- Student Organization Directory: Browse the official campus club listings to filter organizations by category, such as academic, cultural, service, media, or arts, and find contact details.\n- First-Year Orientation & Peer Advisors: Use first-year orientation programming and ask your Orientation Leader or Resident Adviser for recommendations tailored to your interests and schedule.\n- Club Info Sessions & Open Meetings: Go to early-semester general body meetings or info sessions to get a feel for the group's vibe and time commitment before joining.\n\nIf you share your:\n\n- Main interests (such as pre-med, journalism, theater, sports, or community service)\n- Preferred time commitment (casual drop-in vs. competitive or leadership-heavy)\n\nI can help narrow down the types of clubs and next steps to check out.\n\nAI can make mistakes, so double-check responses",
+    "citations": [],
+    "places": [],
+    "fetched_at": "2026-12-13T06:15:34.206Z"
+  }
+}

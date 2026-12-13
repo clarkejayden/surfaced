@@ -1,0 +1,38 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "club application deadlines at Columbia in consulting or finance",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 2,
+    "asOf": "2026-12-13"
+  },
+  "saved_at": "2026-12-13T06:15:42.564Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "club application deadlines at Columbia in consulting or finance",
+    "run": 2,
+    "text": "At Columbia University, application deadlines for consulting and finance clubs vary by organization and whether you are applying to join an existing club or start a new one, with most individual club recruitment cycles running in the fall and spring semesters.\n\n### General club patterns\n\n- Existing student clubs: Individual consulting and finance groups generally set their own semester recruitment timelines (typically early fall and early spring) rather than following a single university-wide deadline.\n- Columbia Graduate Consulting Club: Has no strict deadline to become a general member—you can join anytime during the academic year, though membership expires at the end of the academic year.\n- Starting a new club at Columbia Business School (CBS): For the 2026–2027 academic year, the Spring Application Window for first-year applicants opens January 29, 2027, requires meetings/endorsements by February 26, 2027, and closes March 26, 2027. (The fall window closed in October 2026.)\n\n### Where to check exact dates & recruiting info\n\n- Check the Columbia Graduate Consulting Club FAQs for graduate membership details.\n- Review the Columbia Business School New Club Application Process if you are looking at CBS club governance and windows.\n- Browse Columbia Career Education and LionSHARE/Handshake to track broader consulting and finance recruiting timelines alongside club events.\n\nTo help you track down the exact dates and requirements you need, let me know:\n\n- Undergraduate vs. graduate program (e.g., Columbia College/SEAS, GS, CBS, or another grad school)\n- Specific clubs you are eyeing (or whether you want a list of active clubs in consulting or finance)\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://students.business.columbia.edu/osa/sle/student-clubs/new-club-process",
+        "title": "New Club Application Process - CBS Students - Columbia University"
+      },
+      {
+        "url": "https://consulting.studentgroups.columbia.edu/content/faqs",
+        "title": "FAQs | Columbia Graduate Consulting Club"
+      },
+      {
+        "url": "https://www.careereducation.columbia.edu/news/consulting-recruiting-summer-2027-what-you-need-know",
+        "title": "Consulting Recruiting Summer 2027: What You Need to Know"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-13T06:15:38.218Z"
+  }
+}

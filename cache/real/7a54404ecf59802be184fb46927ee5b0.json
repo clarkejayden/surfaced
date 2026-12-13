@@ -1,0 +1,30 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "clubs to join at Columbia all in one place",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 0,
+    "asOf": "2026-12-13"
+  },
+  "saved_at": "2026-12-13T06:13:31.100Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "clubs to join at Columbia all in one place",
+    "run": 0,
+    "text": "Browse hundreds of active student groups on the Columbia Undergraduate Admissions Student Groups Directory.\n\nPopular clubs across categories include:\n\n### Academic & Tech\n\n- Alexander Hamilton Society: Foreign policy and national security discussions.\n- American Institute of Aeronautics and Astronautics: Aerospace engineering projects and networking.\n- Application Development Initiative: Software building, workshops, and tech community.\n- Columbia Debate Society: Competitive parliamentary and policy debate.\n- Mock Trial: Intercollegiate courtroom simulation and advocacy.\n\n### Politics, Activism & Advocacy\n\n- Columbia Political Union (CPU): Nonpartisan political debate and policy events.\n- College Democrats & College Republicans (CUCR): Campus partisan organizing and events.\n- Columbia Policy Institute: Student-led policy research and publishing.\n- Doctors Without Borders Student Chapter: Global health awareness and humanitarian advocacy.\n\n### Arts, Music & Media\n\n- Bach Society: Classical choral and orchestral performances.\n- Barnard Columbia Ancient Drama Group: Classic theater productions.\n- Student Advocates for the Arts: Campus arts advocacy and cultural programming.\n\n### Athletics & Recreation\n\n- Archery (Club): Target archery practice and competitions.\n- Aikido: Traditional Japanese martial arts training.\n- Columbia University Formula Racing: Designing and building a formula-style race car.\n- 3v3 Basketball Tournament & 7v7 Outdoor Soccer League: Intramural and recreational sports.\n\n### Identity, Culture & Special Interest\n\n- African Students Association: Cultural events, community, and advocacy.\n- Columbia Queer Alliance (CQA): LGBTQ+ community, support, and campus advocacy.\n- Columbia University Culinary Society: Cooking, food culture, and events.\n- Columbia Gaming Group & Columbia Minecraft Club: Casual and competitive gaming.\n\nTo help narrow down options that fit you best, share:\n\n- Your academic major or interests\n- Whether you want competitive/project teams or casual social clubs\n- Your weekly time commitment\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://undergrad.admissions.columbia.edu/life/here/clubs/listings",
+        "title": "Student Groups - Columbia Undergraduate Admissions"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-13T06:13:26.832Z"
+  }
+}
