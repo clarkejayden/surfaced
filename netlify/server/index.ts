@@ -26,6 +26,7 @@
  *   POST /api/journey/:business/scan     -> read the site again now and look for the change in Google
  *   POST /api/journey/:business/ignore   -> "that's not my change": keep watching for the real one
  *   POST /api/diagnose { business, area, answers, recheck? } -> { run_id }: why AI still leaves the business out, and what's in reach
+ *   POST /api/apply-agent { business, fix } -> { run_id }: the Apply agent (asks where the site lives, opens a PR / hands over / guides)
  *   POST /api/runs/:id/answer { question_id, value } -> answer the question a run is waiting on (the agent's, inside the check)
  *   POST /api/simulate { report, text }  -> 202 { job_id }
  *   GET  /api/simulate/:job_id           -> simulation status and completed result
@@ -302,6 +303,37 @@ export default async (req: Request) => {
         run.status = "error";
         run.error = err instanceof Error ? err.message : String(err);
         emit(runId, "error", "Couldn't work out why. Try again.", { error: run.error });
+      }
+    })();
+    return json({ run_id: runId }, 202);
+  }
+
+  // The Apply agent (Ascend): asks the owner what it needs, then applies one fix, live.
+  if (url.pathname === "/api/apply-agent" && req.method === "POST") {
+    const body = (await req.json().catch(() => ({}))) as Record<string, unknown>;
+    const str = (x: unknown, n = 400) => (typeof x === "string" ? x.slice(0, n) : "");
+    const b = (body.business ?? {}) as Record<string, unknown>;
+    const f = (body.fix ?? {}) as Record<string, unknown>;
+    const input = {
+      business: { id: str(b.id, 120), name: str(b.name, 120), website: /^https?:\/\//.test(str(b.website)) ? str(b.website) : undefined },
+      fix: { id: str(f.id, 120), title: str(f.title, 200), why: str(f.why, 600) || undefined, where: str(f.where, 120), text: str(f.text, 4000) },
+    };
+    if (!input.business.name || !input.fix.text.trim()) return json({ error: "business and fix are required" }, 400);
+    const runId = crypto.randomUUID();
+    runs.set(runId, { status: "running", sample: false, events: [], sockets: new Set() });
+    void (async () => {
+      const run = runs.get(runId)!;
+      try {
+        const { applyWithAgent } = await import("../../src/apply/agent.js");
+        emit(runId, "scrape", "Getting ready to apply your fix");
+        run.result = (await applyWithAgent(input, { note: (m, a) => emit(runId, "scrape", m, a), ask: asker(runId) })) as unknown as DashboardData;
+        run.status = "done";
+        emit(runId, "done", "Done");
+      } catch (err) {
+        run.status = "error";
+        run.error = err instanceof Error ? err.message : String(err);
+        console.error("[apply-agent]", run.error);
+        emit(runId, "error", "The agent hit a problem. Nothing was published.", { error: run.error });
       }
     })();
     return json({ run_id: runId }, 202);

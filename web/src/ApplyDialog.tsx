@@ -15,6 +15,7 @@ import { useCallback, useEffect, useRef, useState } from "react";
 import type { DashboardData, FixView } from "../../src/pipeline/dashboard.js";
 import { DEMO_SITE, getBilling, getSite, installSite, previewPage, publishToSite, savedSite, type SiteInfo, startCheckout, unpublishFromSite } from "./api.js";
 import { sheetIn } from "./motion.js";
+import { ApplyAgent } from "./ApplyAgent";
 
 interface Place {
   key: string;
@@ -134,6 +135,8 @@ export function ApplyDialog({ d, f, onClose }: { d: DashboardData; f: FixView; o
         </button>
         <p className="s-k">Apply a fix</p>
         <h3 className="sheet-h">{f.title}</h3>
+
+        <ApplyAgent d={d} f={f} onSnippet={() => void install()} />
 
         <p className="fd-k">The text</p>
         <div className="paste">

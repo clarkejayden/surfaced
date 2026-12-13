@@ -27,7 +27,7 @@ export type Activity =
   | { kind: "photos"; urls: string[] }
   | { kind: "rivals"; names: string[]; total: number }
   | { kind: "page"; url: string; ok: boolean; words?: number }
-  | { kind: "screenshot"; url: string; image: string }
+  | { kind: "screenshot"; url: string; image: string; /** e.g. "Before", "After (preview)" (the Apply agent). */ label?: string }
   | { kind: "plan"; total: number; engines: EngineId[] }
   | {
       kind: "answer";
@@ -62,7 +62,9 @@ export type Activity =
       truth: string;
     }
   /** The agent that identifies the business, at work: a lookup, a page read, a decision. */
-  | { kind: "agent"; action: "search" | "read" | "note"; text: string; looking_for?: string }
+  | { kind: "agent"; action: "search" | "read" | "note" | "edit"; text: string; looking_for?: string; additions?: number; deletions?: number }
+  /** The Apply agent opened a pull request on the owner's repo. */
+  | { kind: "pr"; url: string; number: number; title: string; files: string[] }
   /** The agent needs the owner: the check waits until they answer (POST /api/runs/:id/answer). */
   | { kind: "question"; id: string; title: string; description?: string; options: QuestionOption[] }
   | { kind: "answered"; id: string; label: string };
