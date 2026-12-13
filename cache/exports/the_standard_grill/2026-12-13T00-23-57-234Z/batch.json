@@ -1,0 +1,19 @@
+{
+  "key": "the_standard_grill/2026-12-13T00-23-57-234Z",
+  "business_id": "the_standard_grill",
+  "business_name": "The Standard Grill",
+  "created_at": "2026-12-13T00:23:57.234Z",
+  "area": "the Meatpacking District",
+  "mode": "fast",
+  "engines": [
+    "google_ai_mode"
+  ],
+  "runs": 1,
+  "counts": {
+    "answers": 10,
+    "ok": 10,
+    "errors": 0,
+    "named_target": 1
+  },
+  "facts": []
+}
