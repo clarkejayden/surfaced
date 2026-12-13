@@ -22,7 +22,7 @@ export type Activity =
   /** The business's Google reviews (as Google shares them, with the reviewer's name). */
   | { kind: "reviews"; rating?: number; count?: number; maps_url?: string; reviews: GoogleReview[]; /** Made-up, on the sample run. */ sample?: boolean }
   /** The questions written for this business (by the agent that identified it), before AI is asked them. */
-  | { kind: "questions"; area?: string; items: string[] }
+  | { kind: "questions"; area?: string; items: string[]; /** The business's saved questions, asked again so checks compare. */ reused?: boolean }
   /** The business's photos on Google. */
   | { kind: "photos"; urls: string[] }
   | { kind: "rivals"; names: string[]; total: number }
