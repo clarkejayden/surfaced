@@ -18,6 +18,7 @@ import { ConfirmFacts } from "./ConfirmFacts";
 import { Monitor } from "./Monitor";
 import { Recheck } from "./Recheck";
 import { ReportHeader } from "./ReportHeader";
+import { WhyNoChange } from "./WhyNoChange";
 import { AscendCard, FixSteps, Page, PageDots, type PageDef } from "./ReportPages";
 
 /** The app's line icons (shared.ts), as React. */
@@ -225,6 +226,7 @@ export function Dashboard({ d, onHome, onOpen }: { d: DashboardData; onHome: () 
                   <Reason key={n} i={i} />
                 ))}
               </div>
+              {d.source !== "sample" && <WhyNoChange d={d} />}
             </section>
             </Page>
           )}
