@@ -17,6 +17,7 @@ import { ApplyDialog } from "./ApplyDialog";
 import { ConfirmFacts } from "./ConfirmFacts";
 import { Monitor } from "./Monitor";
 import { Recheck } from "./Recheck";
+import { ReportHeader } from "./ReportHeader";
 
 /** The app's line icons (shared.ts), as React. */
 function Icon({ name, cls = "ic" }: { name: string; cls?: string }) {
@@ -55,7 +56,7 @@ export function Dashboard({ d, onHome, onOpen }: { d: DashboardData; onHome: () 
     document.body.className = "app";
     window.scrollTo({ top: 0 });
     growBars(".br-bar i");
-    reveal(".hello, .tiles, .next, .block");
+    reveal(".rh, .tiles, .next, .block");
     tactile(".act, .tile, .seg button, .fix-opt, .sm-btn, .rail a, .rail-new, .next");
     const onKey = (e: KeyboardEvent) => {
       if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === "k") {
@@ -101,29 +102,17 @@ export function Dashboard({ d, onHome, onOpen }: { d: DashboardData; onHome: () 
         </header>
 
         <main className="home" id="top">
-          <section className="hello">
-            <h1>{greeting()}</h1>
-            {plan ? (
-              <p className="hello-s" id="hello-s" dangerouslySetInnerHTML={{ __html: plan.headline }} />
-            ) : (
-              <p className="hello-s" id="hello-s">
-                AI recommended <b>{me}</b> in{" "}
-                <b className="num">
-                  {v.mention.count} of {v.mention.of}
-                </b>{" "}
-                searches
-                {top ? (
-                  <>
-                    . {top.name} was recommended in <b className="num">{top.count}</b>
-                  </>
-                ) : null}
-                .
-              </p>
-            )}
-            <p className="hello-m">
-              {cap(d.area)} · {when}
-            </p>
-            <div className="actions">
+          <ReportHeader
+            d={d}
+            // The plan's verdict after its first sentence (which repeats the count the header already gives).
+            extra={plan ? <span dangerouslySetInnerHTML={{ __html: plan.headline.replace(/^[^.]*\.\s*/, "") }} /> : null}
+            eyebrow={
+              <>
+                {greeting()} · {cap(d.area)} · {when}
+              </>
+            }
+            actions={
+              <>
               <a className="act" href="#answers">
                 <Icon name="chat" cls="ic xs" /> Read the answers
               </a>
@@ -140,8 +129,9 @@ export function Dashboard({ d, onHome, onOpen }: { d: DashboardData; onHome: () 
                   <Icon name="spark" cls="ic xs" /> Test a change
                 </a>
               )}
-            </div>
-          </section>
+              </>
+            }
+          />
 
           <PlanSlot d={d} onPlan={setPlan} />
 

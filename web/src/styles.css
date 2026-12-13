@@ -692,3 +692,35 @@ img { max-width: 100%; }
 .ck-steps[open] summary { margin-bottom: 10px; }
 .ck-grid { align-items: start; }
 .scan-foot { text-align: center; }
+
+/* Report header (ReportHeader.tsx): score ring, one sentence, who's beating you, the map. */
+.rh { max-width: 1080px; margin: 8px auto 28px; background: #fff; border: 1px solid var(--line, #eee); border-radius: 22px; padding: 28px; box-shadow: 0 10px 40px rgba(0,0,0,.05); }
+.rh-top { display: grid; grid-template-columns: 148px minmax(0, 1fr); gap: 28px; align-items: center; }
+.rh-ring { position: relative; width: 148px; height: 148px; }
+.rh-ring svg { width: 100%; height: 100%; transform: rotate(-90deg); }
+.rh-track { fill: none; stroke: var(--line, #eee); stroke-width: 10; }
+.rh-fill { fill: none; stroke-width: 10; stroke-linecap: round; stroke: var(--you, #6d5cff); transition: stroke-dasharray 1s ease; }
+.rh-ring.mid .rh-fill { stroke: #e0a100; }
+.rh-ring.low .rh-fill { stroke: #e2553d; }
+.rh-ring-c { position: absolute; inset: 0; display: grid; place-content: center; text-align: center; }
+.rh-ring-c b { font-size: 40px; font-weight: 600; letter-spacing: -0.02em; line-height: 1; }
+.rh-ring-c b small { font-size: 18px; color: var(--ink-3, #888); font-weight: 500; }
+.rh-ring-c span { font-size: 12px; color: var(--ink-3, #888); margin-top: 4px; text-transform: uppercase; letter-spacing: .06em; }
+.rh-eyebrow { margin: 0 0 6px; font-size: 13px; color: var(--ink-3, #888); }
+.rh-t h1 { margin: 0; font-size: clamp(24px, 3vw, 34px); line-height: 1.15; letter-spacing: -0.02em; font-weight: 600; }
+.rh-t h1 .num { color: var(--you, #6d5cff); }
+.rh-s { margin: 10px 0 0; font-size: 16px; color: var(--ink-2, #555); }
+.rh-t .actions { margin-top: 16px; }
+.rh-bottom { display: grid; gap: 24px; margin-top: 26px; padding-top: 22px; border-top: 1px solid var(--line, #eee); }
+.rh-bottom.with-map { grid-template-columns: minmax(0, 1fr) minmax(0, 1.25fr); align-items: start; }
+.rh-rank h2 { font-size: 17px; margin: 0 0 12px; font-weight: 600; }
+.rh-rank ol { list-style: none; margin: 0 0 8px; padding: 0; display: grid; gap: 8px; }
+.rh-rank li { display: grid; grid-template-columns: 22px minmax(0, 1fr) 30px; grid-template-rows: auto 4px; column-gap: 10px; row-gap: 4px; align-items: center; font-size: 14px; }
+.rh-rank li .rh-pos { grid-row: 1 / 3; color: var(--ink-3, #888); font-size: 13px; }
+.rh-rank li .rh-name { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.rh-rank li b { grid-row: 1 / 3; grid-column: 3; text-align: right; font-weight: 500; }
+.rh-rank li i { grid-column: 2; height: 4px; border-radius: 4px; background: var(--line, #eee); position: relative; overflow: hidden; }
+.rh-rank li i::after { content: ""; position: absolute; inset: 0; width: var(--w); background: var(--ink-2, #555); border-radius: 4px; }
+.rh-rank li.me { color: var(--you, #6d5cff); font-weight: 600; }
+.rh-rank li.me i::after { background: var(--you, #6d5cff); }
+@media (max-width: 760px) { .rh-top { grid-template-columns: 1fr; justify-items: center; text-align: center; } .rh-bottom.with-map { grid-template-columns: 1fr; } .rh { padding: 20px; } }
