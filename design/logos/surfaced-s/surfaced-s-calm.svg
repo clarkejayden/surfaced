@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300">
+  <style>@import url('https://fonts.googleapis.com/css2?family=Sora:wght@600&family=Fraunces:ital,wght@1,600&family=Space+Grotesk:wght@600&family=Manrope:wght@800&display=block');
+    .w{font-family:'Manrope',sans-serif;font-weight:800;font-size:34px;letter-spacing:-.01em}</style>
+  <defs><linearGradient id="g-calm" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#E8956B"/><stop offset="1" stop-color="#F2B58E"/></linearGradient></defs>
+  <rect width="300" height="300" fill="#F7F1E8"/>
+  <g transform="translate(150,128) scale(.8) translate(-150,-150)">
+  <path d="M190 85 A46 46 0 1 0 150 154" fill="none" stroke="#1E3A34" stroke-width="30" stroke-linecap="round"/>
+  <path d="M150 154 A46 46 0 1 1 110 223" fill="none" stroke="url(#g-calm)" stroke-width="30" stroke-linecap="round"/>
+  <circle cx="214" cy="52" r="13" fill="#E8956B"/>
+  </g>
+  <text x="150" y="282" text-anchor="middle" class="w" fill="#1E3A34">surfaced</text>
+</svg>

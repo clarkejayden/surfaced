@@ -8,6 +8,7 @@ import { getReport, getSample } from "./api.js";
 import { Checking, type CheckRun } from "./Checking";
 import { Dashboard } from "./Dashboard";
 import { intro } from "./intro.js";
+import { Loader } from "./Loader";
 import { SiteBar, Start } from "./Start";
 
 type Screen =
@@ -70,7 +71,7 @@ export function App() {
 
   switch (screen.kind) {
     case "loading":
-      return null;
+      return <Loader />;
     case "start":
       return <Start error={screen.error} onCheck={check} />;
     case "dashboard":

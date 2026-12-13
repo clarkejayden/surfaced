@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300" aria-label="Surfaced breaking-surface icon">
+      <defs><clipPath id="disc"><circle cx="150" cy="150" r="110"/></clipPath></defs>
+      <g clip-path="url(#disc)">
+        <rect width="300" height="300" fill="#1F3FA8"/>
+        <circle cx="150" cy="158" r="44" fill="#E9BFA0"/>
+        <path d="M0 168 Q37 150 75 168 T150 168 T225 168 T300 168 V300 H0Z" fill="#0B4F6C"/>
+        <path d="M0 206 Q37 190 75 206 T150 206 T225 206 T300 206 V300 H0Z" fill="#0B0B0F"/>
+      </g>
+    </svg>

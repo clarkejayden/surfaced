@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300" aria-label="Surfaced ripple S monogram">
+      <path d="M182 92 A36 36 0 1 0 150 140" fill="none" stroke="#CFE5E6" stroke-width="26" stroke-linecap="round"/>
+      <path d="M150 140 A36 36 0 1 1 118 188" fill="none" stroke="#1F3FA8" stroke-width="26" stroke-linecap="round"/>
+      <circle cx="196" cy="62" r="13" fill="#E9BFA0"/>
+      <text x="150" y="272" text-anchor="middle" font-family="Futura, 'Avenir Next', Inter, 'Helvetica Neue', Arial, sans-serif" font-weight="700" font-size="30" fill="#CFE5E6" letter-spacing="2">surfaced</text>
+    </svg>
