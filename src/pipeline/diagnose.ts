@@ -289,7 +289,7 @@ export async function diagnoseWithAgent(input: DiagnoseInput, note: Note, client
         }
         reads++;
         const why = String(args.looking_for ?? "").trim();
-        note(`Reading ${hostOf(url)}${why ? `: ${why}` : ""}`, { kind: "agent", action: "read", text: url });
+        note(`Reading ${hostOf(url)}${why ? `: ${why}` : ""}`, { kind: "agent", action: "read", text: url, ...(why ? { looking_for: why } : {}) });
         const page = await fetchMarkdown(url, { readable: true }).catch(() => undefined);
         const text = page && page.status < 400 ? page.markdown.trim() : "";
         // Every read ends in a line the owner can see, written from the page itself rather than left to the agent.

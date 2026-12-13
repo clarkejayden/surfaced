@@ -62,7 +62,7 @@ export type Activity =
       truth: string;
     }
   /** The agent that identifies the business, at work: a lookup, a page read, a decision. */
-  | { kind: "agent"; action: "search" | "read" | "note"; text: string }
+  | { kind: "agent"; action: "search" | "read" | "note"; text: string; looking_for?: string }
   /** The agent needs the owner: the check waits until they answer (POST /api/runs/:id/answer). */
   | { kind: "question"; id: string; title: string; description?: string; options: QuestionOption[] }
   | { kind: "answered"; id: string; label: string };
