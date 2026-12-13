@@ -327,7 +327,7 @@ export function Checking({ run, onDone, onFail }: { run: CheckRun; onDone: (d: D
           ) : q ? (
             "One question before we start"
           ) : view.stage === 0 && findings.questions ? (
-            <Shimmer text="Writing the questions guests ask" />
+            <Shimmer text={findings.questions.reused ? "Asking your questions again" : "Writing the questions guests ask"} />
           ) : (
             <Shimmer text={STAGES[view.stage]!} />
           )}
@@ -411,7 +411,11 @@ function Stage({ f }: { f: Findings }) {
   if (f.stage === 0 && f.questions) {
     return (
       <div className="stage-questions">
-        <p className="fine">The questions guests ask about places like yours{f.questions.area ? ` in ${f.questions.area}` : ""}, written for you:</p>
+        <p className="fine">
+          {f.questions.reused
+            ? "The same questions as your earlier checks, so this one compares with them:"
+            : `The questions guests ask about places like yours${f.questions.area ? ` in ${f.questions.area}` : ""}, written for you:`}
+        </p>
         <ol>
           {f.questions.items.map((q, i) => (
             <li key={q} style={{ animationDelay: `${i * 280}ms` }}>

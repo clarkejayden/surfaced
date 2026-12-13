@@ -21,7 +21,7 @@ import type { DashboardData } from "./dashboard.js";
 import { answerActivity, type Activity } from "./activity.js";
 import { screenshotPage } from "../engines/string.js";
 import { onboardBusiness, snapshotOwnSite, type OnboardedBusiness } from "./onboard.js";
-import { Roster } from "./roster.js";
+import { Roster, slugId } from "./roster.js";
 import { cityOf, competitorMap, withAiPicks, type CompetitorMap } from "./geo.js";
 import { googleListing } from "../engines/google-places.js";
 import { identifyBusiness, type Question } from "./identify.js";
@@ -69,6 +69,16 @@ export function pickEngines(mode: "fast" | "full"): EngineId[] {
   return mode === "fast" ? available.slice(0, 1) : available;
 }
 
+/** The questions saved for a business (on its weekly watch), by any of the names it goes by. */
+export async function savedGrid(names: string[], lookup?: (id: string) => Promise<{ grid?: CustomGrid } | null>): Promise<CustomGrid | undefined> {
+  const get = lookup ?? (async (id: string) => (await import("./watch.js")).getWatch(id));
+  for (const id of [...new Set(names.filter(Boolean).map(slugId))]) {
+    const w = await get(id).catch(() => null);
+    if (w?.grid) return w.grid;
+  }
+  return undefined;
+}
+
 export async function runOnboarding(opts: RunOptions): Promise<DashboardData> {
   const emit: Emit = opts.emit ?? (() => {});
   const act = (step: ProgressEvent["step"], message: string, activity: Activity) => emit(step, message, activity);
@@ -79,12 +89,17 @@ export async function runOnboarding(opts: RunOptions): Promise<DashboardData> {
   let typed = { business: opts.business, website: opts.website, profile: opts.profile, grid: opts.grid };
   if (opts.ask && !opts.profile && !profileFor(opts.business).business) {
     const id = await identifyBusiness({ business: opts.business, website: opts.website }, { note: (m, a) => emit("scrape", m, a), ask: opts.ask });
-    typed = { business: id.business, website: id.website, profile: id.profile, grid: id.grid };
-    if (id.grid) {
-      emit("scrape", `Wrote ${id.grid.prompts.length} questions guests ask ${id.grid.area.short}`, {
+    // A business checked before keeps its questions, so this check compares with the last ones
+    // (history and alerts only compare checks that asked the same questions).
+    const saved = await savedGrid([id.business, opts.business]);
+    const grid = saved ?? id.grid;
+    typed = { business: id.business, website: id.website, profile: id.profile, grid };
+    if (grid) {
+      emit("scrape", saved ? `Asking the same ${grid.prompts.length} questions as your earlier checks` : `Wrote ${grid.prompts.length} questions guests ask ${grid.area.short}`, {
         kind: "questions",
-        area: id.grid.area.short.replace(/^in\s+/, ""),
-        items: id.grid.prompts.map((p) => p.text),
+        area: grid.area.short.replace(/^in\s+/, ""),
+        items: grid.prompts.map((p) => p.text),
+        reused: !!saved,
       } satisfies Activity);
     }
   }
