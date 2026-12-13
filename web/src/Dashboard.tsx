@@ -19,6 +19,7 @@ import { Monitor } from "./Monitor";
 import { Recheck } from "./Recheck";
 import { ReportHeader } from "./ReportHeader";
 import { WhyNoChange } from "./WhyNoChange";
+import { AscendCard, FixSteps, Page, PageDots, type PageDef } from "./ReportPages";
 
 /** The app's line icons (shared.ts), as React. */
 function Icon({ name, cls = "ic" }: { name: string; cls?: string }) {
@@ -49,6 +50,18 @@ export function Dashboard({ d, onHome, onOpen }: { d: DashboardData; onHome: () 
   const myPos = d.ladder.findIndex((l) => l.is_target) + 1;
   const wrong = d.accuracy?.items.filter((i) => i.label !== "correct") ?? [];
   const when = d.source === "sample" ? "Sample report" : new Date(d.generated_at).toLocaleDateString(undefined, { weekday: "long", month: "long", day: "numeric" });
+  // One page per thing the report is for (ReportPages.tsx); pages without content are left out.
+  const pages: PageDef[] = [
+    { id: "p-overview", label: "Overview" },
+    { id: "p-fix", label: "Fix it" },
+    { id: "p-check", label: "Did it work?" },
+    { id: "p-stand", label: "Where you stand" },
+    { id: "p-answers", label: "What AI says" },
+    { id: "p-rank", label: "Who gets picked" },
+    ...(d.insights.length ? [{ id: "p-why", label: "Why others get picked" }] : []),
+    ...(d.fact_draft || d.facts || d.accuracy ? [{ id: "p-facts", label: "Your facts" }] : []),
+  ];
+  const pageN = (id: string) => pages.findIndex((p) => p.id === id) + 1;
   useEffect(() => {
     document.body.className = "app";
     window.scrollTo({ top: 0 });
@@ -94,6 +107,8 @@ export function Dashboard({ d, onHome, onOpen }: { d: DashboardData; onHome: () 
         </header>
 
         <main className="home" id="top">
+          <PageDots pages={pages} />
+          <Page id="p-overview" n={pageN("p-overview")} of={pages.length} eyebrow="Overview">
           <ReportHeader
             d={d}
             // The plan's verdict after its first sentence (which repeats the count the header already gives).
@@ -120,14 +135,28 @@ export function Dashboard({ d, onHome, onOpen }: { d: DashboardData; onHome: () 
               </>
             }
           />
+          </Page>
 
+          <Page id="p-fix" n={pageN("p-fix")} of={pages.length} eyebrow="Fix it">
+            <header className="block-h rp-h">
+              <div>
+                <h2>Make AI pick you more often</h2>
+                <p>Changes to your homepage, tested before anything goes live.</p>
+              </div>
+            </header>
+            <FixSteps />
+            <AscendCard d={d} />
           <Fixes key={d.simulation_input ?? d.generated_at} d={d} selected={fixId} onSelect={setFixId} />
           <PlanSlot d={d} onPlan={setPlan} />
+          </Page>
 
+          <Page id="p-check" n={pageN("p-check")} of={pages.length} eyebrow="Did it work?">
           <Recheck d={d} onOpen={onOpen} onChecked={() => setChecks((n) => n + 1)} />
 
           <Monitor d={d} refresh={checks} />
+          </Page>
 
+          <Page id="p-stand" n={pageN("p-stand")} of={pages.length} eyebrow="Where you stand">
           {d.source !== "sample" && (
             <header className="block-h stand-h">
               <div>
@@ -173,10 +202,18 @@ export function Dashboard({ d, onHome, onOpen }: { d: DashboardData; onHome: () 
               <Tile href="facts" label="Facts AI gets right" value="Not checked" sub="Confirm your details to check them" />
             )}
           </section>
+          </Page>
 
-          <Answers d={d} query={query} onOpen={setOpen} />
-          <Rank d={d} />
+          <Page id="p-answers" n={pageN("p-answers")} of={pages.length} eyebrow="What AI says">
+            <Answers d={d} query={query} onOpen={setOpen} />
+          </Page>
+
+          <Page id="p-rank" n={pageN("p-rank")} of={pages.length} eyebrow="Who gets picked">
+            <Rank d={d} />
+          </Page>
+
           {d.insights.length > 0 && (
+            <Page id="p-why" n={pageN("p-why")} of={pages.length} eyebrow="Why others get picked">
             <section className="block">
               <header className="block-h">
                 <div>
@@ -191,8 +228,14 @@ export function Dashboard({ d, onHome, onOpen }: { d: DashboardData; onHome: () 
               </div>
               {d.source !== "sample" && <WhyNoChange d={d} />}
             </section>
+            </Page>
           )}
+
+          {(d.fact_draft || d.facts || d.accuracy) && (
+            <Page id="p-facts" n={pageN("p-facts")} of={pages.length} eyebrow="Your facts">
           {d.fact_draft && !d.facts ? <ConfirmFacts d={d} onConfirmed={onOpen} /> : (d.facts || d.accuracy) && <Facts d={d} />}
+            </Page>
+          )}
 
 
           <footer className="foot">
