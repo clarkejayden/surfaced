@@ -22,6 +22,7 @@ import { screenshotPage } from "../engines/string.js";
 import { onboardBusiness, snapshotOwnSite, type OnboardedBusiness } from "./onboard.js";
 import { Roster } from "./roster.js";
 import { competitorMap, type CompetitorMap } from "./geo.js";
+import { googleListing } from "../engines/google-places.js";
 import { identifyBusiness, type Question } from "./identify.js";
 
 export type Emit = (step: ProgressEvent["step"], message: string, data?: unknown) => void;
@@ -111,6 +112,16 @@ export async function runOnboarding(opts: RunOptions): Promise<DashboardData> {
       names: competitors.slice(0, 6).map((c) => c.name),
       total: competitors.length,
     });
+  }
+  // Google reviews and photos (Places API, when a key is set): beside the check, like the map.
+  if (!profile.business && place) {
+    void googleListing(place.name, place.address)
+      .then((g) => {
+        if (!g) return;
+        if (g.reviews.length) act("scrape", `Read ${g.reviews.length} of your Google reviews`, { kind: "reviews", rating: g.rating, count: g.reviews_count, maps_url: g.maps_url, reviews: g.reviews });
+        if (g.photos.length) act("scrape", `Looked at ${g.photos.length} of your photos on Google`, { kind: "photos", urls: g.photos });
+      })
+      .catch(() => undefined);
   }
   // The map runs beside the check: rivals drop onto it as their addresses are placed. It never holds the run up.
   const mapDone: Promise<CompetitorMap | undefined> = profile.business

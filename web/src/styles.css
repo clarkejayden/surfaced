@@ -724,3 +724,19 @@ img { max-width: 100%; }
 .rh-rank li.me { color: var(--you, #6d5cff); font-weight: 600; }
 .rh-rank li.me i::after { background: var(--you, #6d5cff); }
 @media (max-width: 760px) { .rh-top { grid-template-columns: 1fr; justify-items: center; text-align: center; } .rh-bottom.with-map { grid-template-columns: 1fr; } .rh { padding: 20px; } }
+
+/* Scan steps from Google (Checking.tsx): review cards one after another, a photo collage. */
+.stage-reviews { display: grid; gap: 12px; justify-items: center; }
+.review-card { width: min(560px, 100%); margin: 0; background: #fff; border: 1px solid var(--line, #eee); border-radius: 16px; padding: 16px 20px; box-shadow: 0 8px 30px rgba(0,0,0,.07); display: grid; gap: 8px; text-align: left; animation: card-in .5s ease both; }
+.review-card blockquote { margin: 0; font-size: 15px; line-height: 1.45; color: var(--ink, #111); }
+.review-card figcaption { font-size: 13px; color: var(--ink-3, #888); }
+.review-card figcaption a { color: inherit; }
+.stage-photos { position: relative; height: 380px; max-width: 640px; margin: 0 auto; }
+.stage-photos .ph { position: absolute; object-fit: cover; border-radius: 12px; box-shadow: 0 10px 30px rgba(0,0,0,.15); animation: card-in .5s ease both; background: #eee; }
+.stage-photos .ph0 { width: 46%; height: 62%; left: 27%; top: 19%; z-index: 2; }
+.stage-photos .ph1 { width: 26%; height: 34%; left: 2%; top: 8%; }
+.stage-photos .ph2 { width: 24%; height: 30%; left: 74%; top: 2%; }
+.stage-photos .ph3 { width: 22%; height: 28%; left: 76%; top: 60%; }
+.stage-photos .ph4 { width: 24%; height: 30%; left: 4%; top: 62%; }
+.stage-photos .ph5 { width: 16%; height: 20%; left: 52%; top: 80%; z-index: 3; }
+@media (prefers-reduced-motion: reduce) { .review-card, .stage-photos .ph { animation: none; } }
