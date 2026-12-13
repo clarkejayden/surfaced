@@ -36,7 +36,7 @@ export const FACT_TESTS: Record<string, RegExp> = {
   free: /\bfree\b/i,
   signup: /university email[\s\S]{0,80}google|google[\s\S]{0,80}university email/i,
   deadlines: /\bdeadlines?\b/i,
-  no_app: /\b(?:no (?:mobile )?app|website only|app is not available|not available as an app|coming soon)\b/i,
+  no_app: /\b(?:no (?:mobile )?app|website only|app is not available|not available as an app|coming soon)\b|mobile app\?\s*not yet\b/i,
   email: /support@join-quad\.com/i,
   not_official: /\bnot (?:an )?official\b|\bindependent\b/i,
 };
@@ -60,6 +60,32 @@ export function insertCopy(frozen: string, block: string): string {
 export function appendJsonLd(frozen: string, jsonLdTag: string): string {
   const json = jsonLdTag.replace(/^<script[^>]*>\s*/, "").replace(/\s*<\/script>\s*$/, "");
   return `${frozen.trimEnd()}\n\n\`\`\`json\n${JSON.stringify(JSON.parse(json))}\n\`\`\`\n`;
+}
+
+/**
+ * The FAQ to hand the founder: the answer-first FAQ block and its JSON-LD, from
+ * the current fact sheet, ready to put in the homepage's HTML (not rendered in
+ * the browser, or crawlers never see it). Template only: no rewriter calls.
+ *
+ *   npx tsx src/eval/quad-candidates.ts publish
+ *
+ * The lift test ran on candidates/answer_first_faq.md; this differs only where
+ * the fact sheet or the FAQ template changed since (see publish/README.md).
+ */
+async function publish() {
+  const b = await loadEvalBusiness(businessDir("quad"));
+  const own = (await loadPages(b)).find((p) => p.kind === "own_site")!;
+  const rewrite = await generateRewrite(STRATEGIES.answer_first_faq, { snapshot: own, sheet: b.sheet });
+  const pkg = buildFixPackage(rewrite, b.sheet);
+  const block = bodyOf(pkg.paste_text).split(/\n(?=discover what is happening)/)[0]!.trim();
+  const checked = factCheckRewrite(block, b.sheet, own.markdown);
+  if (checked.removed.length) throw new Error(`fact-check removed: ${checked.removed.map((r) => r.sentence).join(" | ")}`);
+  const out = "cache/exports/quad/2b/publish";
+  await mkdir(out, { recursive: true });
+  await writeFile(path.join(out, "faq.md"), `${checked.text.trim()}\n`);
+  await writeFile(path.join(out, "faq-jsonld.html"), `${pkg.json_ld_tag!.trim()}\n`);
+  console.log(checked.text.trim());
+  console.log(`\nfacts stated: ${factsStated(checked.text).join(", ")}`);
 }
 
 async function main() {
@@ -121,7 +147,7 @@ async function main() {
 }
 
 if (import.meta.url === `file://${process.argv[1]}`) {
-  main().catch((err) => {
+  (process.argv[2] === "publish" ? publish() : main()).catch((err) => {
     console.error(err instanceof Error ? err.message : err);
     process.exit(1);
   });

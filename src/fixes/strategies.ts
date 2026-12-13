@@ -120,7 +120,8 @@ function onlineServiceFaq(sheet: OnlineServiceFactSheet): string {
     yn(f.lists_events, "Yes, it lists student organization events.", "No, it does not list events."),
     "",
     `### Is there a ${n} mobile app?`,
-    yn(f.mobile_app, `Yes, ${n} has a mobile app.`, `No, ${n} is a website only.`),
+    // "Not yet", not "website only": a service with no app may have one on the way.
+    yn(f.mobile_app, `Yes, ${n} has a mobile app.`, `Not yet. ${n} works in any web browser.`),
     "",
     `### How do I contact ${n}?`,
     `Email ${f.contact_email}.`,
