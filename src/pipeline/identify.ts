@@ -277,7 +277,7 @@ export async function identifyWithAgent(typed: { business: string; website?: str
 export async function identifyWithoutAgent(typed: { business: string; website?: string }, io: IdentifyIO): Promise<Identity> {
   io.note(`Looking up “${typed.business}” on Google Maps`, { kind: "agent", action: "search", text: typed.business });
   const { candidates } = await lookupBusiness(typed.business);
-  let pick = candidates[0];
+  let pick: (typeof candidates)[number] | undefined = candidates[0];
   if (candidates.length > 1) {
     const v = await io.ask({
       title: `Which ${typed.business} is yours?`,

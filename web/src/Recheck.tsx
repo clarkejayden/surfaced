@@ -7,6 +7,7 @@
  * real AI says now.
  */
 import { useEffect, useState } from "react";
+import { WhyNoChange } from "./WhyNoChange";
 import type { DashboardData } from "../../src/pipeline/dashboard.js";
 import { compareChecks, type Recheck as RecheckResult } from "../../src/pipeline/recheck.js";
 import type { ProgressEvent } from "../../src/shared/types.js";
@@ -211,6 +212,10 @@ export function Recheck({ d, onOpen, onChecked }: { d: DashboardData; onOpen: (d
       {state.kind === "error" && <p className="plan-warn">{state.message}</p>}
 
       {state.kind === "done" && <Result r={state.result} me={me} at={state.at} onOpen={() => onOpen(state.data)} />}
+      {/* No real gain: the agent works out why, from the answers this re-check just got. */}
+      {state.kind === "done" && state.result.questions > 0 && !(state.result.after > state.result.before && state.result.verdict === "likely_real") && (
+        <WhyNoChange d={state.data} recheck={{ before: state.result.before, after: state.result.after, questions: state.result.questions }} auto />
+      )}
     </section>
   );
 }

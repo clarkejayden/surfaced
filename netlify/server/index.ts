@@ -25,6 +25,7 @@
  *   POST /api/journey/:business/start { business_name, website, ... } -> copy the site now (reports from before journeys)
  *   POST /api/journey/:business/scan     -> read the site again now and look for the change in Google
  *   POST /api/journey/:business/ignore   -> "that's not my change": keep watching for the real one
+ *   POST /api/diagnose { business, area, answers, recheck? } -> { run_id }: why AI still leaves the business out, and what's in reach
  *   POST /api/runs/:id/answer { question_id, value } -> answer the question a run is waiting on (the agent's, inside the check)
  *   POST /api/simulate { report, text }  -> 202 { job_id }
  *   GET  /api/simulate/:job_id           -> simulation status and completed result
@@ -263,6 +264,47 @@ export default async (req: Request) => {
     runs.set(runId, { status: "running", sample, events: [], sockets: new Set() });
     void startRun(runId, { business, website: body.website, mode: body.mode === "full" ? "full" : "fast", fresh: body.fresh === true, profile: isProfileId(body.profile) ? body.profile : undefined, grid: parseGrid(body.grid) });
     return json({ run_id: runId, sample }, 202);
+  }
+
+  // Why didn't it improve? The diagnosis agent, run like a check: live steps, then the result.
+  if (url.pathname === "/api/diagnose" && req.method === "POST") {
+    const body = (await req.json().catch(() => ({}))) as Record<string, unknown>;
+    const b = body.business as { name?: unknown; website?: unknown; domains?: unknown } | undefined;
+    const answers = Array.isArray(body.answers) ? body.answers.slice(0, 200) : [];
+    if (!b || typeof b.name !== "string" || !answers.length) return json({ error: "business and answers are required" }, 400);
+    const str = (x: unknown, n = 400) => (typeof x === "string" ? x.slice(0, n) : "");
+    const input = {
+      business: { name: str(b.name, 120), website: str(b.website) || undefined, domains: Array.isArray(b.domains) ? b.domains.filter((x): x is string => typeof x === "string").slice(0, 5) : [] },
+      area: str(body.area, 80),
+      answers: answers.map((a: Record<string, unknown>) => ({
+        prompt_id: str(a.prompt_id, 60),
+        prompt: str(a.prompt),
+        named_target: a.named_target === true,
+        named: Array.isArray(a.named) ? a.named.filter((x): x is string => typeof x === "string").slice(0, 10) : [],
+        citations: Array.isArray(a.citations) ? (a.citations as Array<Record<string, unknown>>).slice(0, 12).map((c) => ({ url: str(c.url, 500), title: str(c.title, 200) || undefined })).filter((c) => /^https?:\/\//.test(c.url)) : [],
+      })),
+      recheck:
+        body.recheck && typeof body.recheck === "object"
+          ? { before: Number((body.recheck as Record<string, unknown>).before) || 0, after: Number((body.recheck as Record<string, unknown>).after) || 0, questions: Number((body.recheck as Record<string, unknown>).questions) || 0 }
+          : undefined,
+    };
+    const runId = crypto.randomUUID();
+    runs.set(runId, { status: "running", sample: false, events: [], sockets: new Set() });
+    void (async () => {
+      const run = runs.get(runId)!;
+      try {
+        const { diagnose } = await import("../../src/pipeline/diagnose.js");
+        emit(runId, "audit", "Looking at the questions AI still leaves you out of");
+        run.result = (await diagnose(input, (m, a) => emit(runId, "audit", m, a))) as unknown as DashboardData;
+        run.status = "done";
+        emit(runId, "done", "Your diagnosis is ready");
+      } catch (err) {
+        run.status = "error";
+        run.error = err instanceof Error ? err.message : String(err);
+        emit(runId, "error", "Couldn't work out why. Try again.", { error: run.error });
+      }
+    })();
+    return json({ run_id: runId }, 202);
   }
 
   const one = url.pathname.match(/^\/api\/runs\/([\w-]+)$/);
