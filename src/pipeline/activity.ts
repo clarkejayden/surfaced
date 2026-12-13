@@ -7,6 +7,7 @@
  * sources from its citations, `quote` is a sentence the engine wrote.
  */
 import type { AccuracyLabel, EngineId } from "../shared/types.js";
+import type { CompetitorMap } from "./geo.js";
 
 export interface ActivitySource {
   domain: string;
@@ -14,7 +15,9 @@ export interface ActivitySource {
 }
 
 export type Activity =
-  | { kind: "found"; name: string; address?: string; rating?: number }
+  | { kind: "found"; name: string; address?: string; rating?: number; reviews?: number; category?: string }
+  /** The business and its nearby rivals placed on a map (arrives while the check runs). */
+  | ({ kind: "map" } & CompetitorMap)
   | { kind: "rivals"; names: string[]; total: number }
   | { kind: "page"; url: string; ok: boolean; words?: number }
   | { kind: "screenshot"; url: string; image: string }

@@ -7,6 +7,7 @@
 import type { FactSheetDraft } from "../accuracy/factsheet.js";
 import type { EngineId } from "../shared/types.js";
 import type { CustomGrid, ProfileId } from "./profiles.js";
+import type { CompetitorMap } from "./geo.js";
 
 export interface Count {
   count: number;
@@ -24,6 +25,8 @@ export interface DashboardData {
   profile?: ProfileId;
   /** The questions and area written for this business, so a re-check asks the same ones. */
   grid?: CustomGrid;
+  /** The business and nearby rivals on a map, when their addresses could be placed. */
+  map?: CompetitorMap;
 
   business: {
     id: string;
