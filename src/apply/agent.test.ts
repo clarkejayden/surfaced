@@ -100,3 +100,14 @@ test("GitHub sign-in not set up and not connected: guided, no PR", async () => {
   const r = await applyWithAgent({ business, fix }, { note: () => {}, ask: async (q) => (q.title.startsWith("Where") ? "github" : "yes") }, { connectedGitHub: async () => undefined, screenshot: async () => undefined });
   assert.equal(r.status, "guided");
 });
+
+import { detectBuilder, hasSnippet } from "../sites/detect.js";
+test("install guide: tells builders apart and finds the line", () => {
+  assert.equal(detectBuilder('<img src="https://static.wixstatic.com/media/x.jpg">'), "wix");
+  assert.equal(detectBuilder('<link href="https://static1.squarespace.com/static/x.css">'), "squarespace");
+  assert.equal(detectBuilder('<script src="/wp-content/themes/x.js">'), "wordpress");
+  assert.equal(detectBuilder("<html><body>hi</body></html>"), "other");
+  assert.equal(detectBuilder(`<script src="/_next/static/x.js">`), "code");
+  assert.ok(hasSnippet('<script async src="https://surfaced.app/s/s_abc.js"></script>', "s_abc"));
+  assert.ok(!hasSnippet("<html></html>", "s_abc"));
+});

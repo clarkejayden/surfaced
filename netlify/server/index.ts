@@ -29,6 +29,7 @@
  *   GET  /api/connect/github?key=        -> GitHub sign-in for this browser's connection key (the owner's own account)
  *   GET  /api/connect/github/callback    -> stores the owner's token under the key, closes the window
  *   GET  /api/connect/github/status?key= -> { ready (sign-in set up), connected, login }
+ *   POST /api/site-check { url, site_key? } -> { loaded, builder, found }: what the site is built with, and whether the Surfaced line is on it
  *   POST /api/apply-agent { business, fix, connection_key? } -> { run_id }: the Apply agent (asks where the site lives, opens a PR / hands over / guides)
  *   POST /api/runs/:id/answer { question_id, value } -> answer the question a run is waiting on (the agent's, inside the check)
  *   POST /api/simulate { report, text }  -> 202 { job_id }
@@ -397,6 +398,29 @@ export default async (req: Request) => {
     if (!run.pending.question.options.some((o) => o.value === value)) return json({ error: "Pick one of the options" }, 400);
     run.pending.answer(value);
     return json({ ok: true });
+  }
+
+  // The install guide: what the owner's site is built with, and whether the Surfaced line is on it yet.
+  if (url.pathname === "/api/site-check" && req.method === "POST") {
+    const body = (await req.json().catch(() => ({}))) as { url?: unknown; site_key?: unknown };
+    const page = typeof body.url === "string" && /^https?:\/\/[^\s]+$/.test(body.url) ? body.url.slice(0, 500) : "";
+    if (!page) return json({ error: "A website address is required" }, 400);
+    const key = typeof body.site_key === "string" && /^[\w-]{4,80}$/.test(body.site_key) ? body.site_key : "";
+    try {
+      const { fetchRenderedHtml } = await import("../../src/engines/string.js");
+      const { detectBuilder, hasSnippet } = await import("../../src/sites/detect.js");
+      // Opening the page in a real browser also runs the snippet, which reports itself installed.
+      const r = await fetchRenderedHtml(page);
+      if (r.status >= 400 || !r.html) return json({ loaded: false, builder: null, found: false });
+      let found = key ? hasSnippet(r.html, key) : false;
+      if (key && !found) {
+        const { getSite } = await import("../../src/sites/sites.js");
+        found = !!(await getSite(key))?.installed_on;
+      }
+      return json({ loaded: true, builder: detectBuilder(r.html), found });
+    } catch (err) {
+      return json({ loaded: false, builder: null, found: false, error: err instanceof Error ? err.message : String(err) });
+    }
   }
 
   const events = url.pathname.match(/^\/api\/runs\/([\w-]+)\/events$/);
