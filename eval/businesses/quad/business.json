@@ -54,10 +54,10 @@
     "free": "Team, 2026-12-12 (direct contact with the founder). No public page states the price.",
     "lists_deadlines": "Team, 2026-12-12 (direct contact with the founder). The club directory ('explore clubs, recruitment') is behind login, so no public page shows a deadline.",
     "mobile_app": "Team confirmed 2026-12-12: no app yet. The site footer says 'find us on any browser + ios', but /coming-soon-ios says 'coming soon to app store'. Update when the iOS app ships.",
-    "contact_email": "support@join-quad.com is the footer contact; the Terms list admin@join-quad.com. The founder can confirm which is public. Note the emails use join-quad.com while the site is joinquad.ai."
+    "contact_email": "support@join-quad.com is the footer contact; the Terms list admin@join-quad.com. The founder signed off on support@join-quad.com as the public contact (via the FAQ, 2026-12-13). Note the emails use join-quad.com while the site is joinquad.ai."
   },
   "unverified": [],
-  "confirmed_by": "2b session from joinquad.ai, the Terms and the Spectator, plus the team's answers (founder contact), 2026-12-12. Not yet signed off by the founder.",
+  "confirmed_by": "2b session from joinquad.ai, the Terms and the Spectator, plus the team's answers (founder contact), 2026-12-12. Signed off by the founder, as reported by the team, 2026-12-13.",
   "sources_seen": [
     "https://joinquad.ai/ (tagline 'built by students, for students'; events for 9 campuses; campus list of 12; q, the AI advisor)",
     "https://joinquad.ai/signin (university email or Google)",

@@ -60,7 +60,7 @@ The tournament verdict for the winner was "real", with no warnings. The `--measu
 - **No case where real AI names Quad.** The simulator has never been checked against one, so it may react more strongly to a listing than real ChatGPT does.
 - **The real test** is the re-audit: `src/eval/reaudit.ts`, see `../../reaudit/README.md`.
 - **Search is assumed fixed.** The test assumes a listing doesn't change which pages search returns.
-- **Unconfirmed facts.** The listing text uses "free" and "application deadlines", which the founders haven't confirmed publicly yet.
+- **Facts not public yet.** The listing text uses "free" and "application deadlines". The founder has signed them off (2026-12-13), but no public page states them yet.
 - **First run.** `first-run-summary.json` is from before the council pages were split from the recognized-group lists: council +50.6 on tuning, and the same held-back +58.2 for the winner.
 
 ## Reproduce

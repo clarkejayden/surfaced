@@ -10,7 +10,8 @@
 
 The tested candidates are unchanged and stay the record of what was measured. Rebuilding them now would give the new wording and new GPT text, so don't, unless you're re-running the lift test.
 
-**Confirm with the founder before publishing:**
-- "Free" and "shows club application deadlines": both came from the team via the founder, and no public page states them.
-- Contact email: the footer uses support@, the Terms use admin@.
-- Remove the footer's "find us on any browser + ios" line and the "download" button until the app ships, or the page contradicts the FAQ.
+**Signed off by the founder** (as reported by the team, 2026-12-13), as written here:
+- "Free" and "shows club application deadlines". Both came from the team via the founder; no public page states them yet.
+- support@join-quad.com as the contact email. The Terms also list admin@.
+
+**When publishing:** remove the footer's "find us on any browser + ios" line and the "download" button until the app ships, or the page contradicts the FAQ's "Not yet. Quad works in any web browser."
