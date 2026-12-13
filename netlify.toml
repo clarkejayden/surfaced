@@ -1,7 +1,7 @@
 # Static dashboard from web/dist; everything else goes to Netlify Server
 # (netlify/server/index.ts: run API and the WebSocket live feed).
 [build]
-  command = "npm run build:web"
+  command = "NETLIFY=true npm run build:web"
   publish = "web/dist"
 
 [build.environment]
