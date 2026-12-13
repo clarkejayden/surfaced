@@ -221,7 +221,7 @@ export async function publishToSite(
   return r.ok ? { ok: true, site: body } : { ok: false, error: body.error ?? `HTTP ${r.status}`, upgrade: r.status === 402 };
 }
 
-/** Surfaced Pro (paid through Whop): is it on for this business, and what does it cost. */
+/** Ascend, the paid tier (paid through Whop): is it on for this business, and what does it cost. */
 export interface Billing {
   billing: boolean;
   pro: boolean;
@@ -234,7 +234,7 @@ export async function getBilling(businessId: string): Promise<Billing | null> {
   return r.ok ? r.json() : null;
 }
 
-/** Start the Whop checkout for Pro; the owner comes back to this page with ?pro=<business>. */
+/** Start the Whop checkout for Ascend; the owner comes back to this page with ?pro=<business>. */
 export async function startCheckout(businessId: string, businessName: string): Promise<void> {
   const r = await fetch("/api/billing/checkout", {
     method: "POST",

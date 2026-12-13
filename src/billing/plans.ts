@@ -25,7 +25,7 @@ export interface PaidMonth {
   paid_at: string;
 }
 
-/** One paid month (Whop's billing_period for the Pro plan). */
+/** One paid month (Whop billing_period for the Ascend plan). */
 export const PRO_PERIOD_DAYS = 30;
 
 export const freePlan = (business_id: string): BusinessPlan => ({ business_id, plan: "free", pro_until: null, payment_ids: [], updated_at: new Date(0).toISOString() });

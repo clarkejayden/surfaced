@@ -262,9 +262,9 @@ export function ApplyDialog({ d, f, onClose }: { d: DashboardData; f: FixView; o
                 });
               }}
             >
-              {busy ? "Opening checkout…" : `Upgrade to Pro${upgrade ? `: $${upgrade}/month` : ""}`}
+              {busy ? "Opening checkout…" : `Upgrade to Ascend${upgrade ? `: $${upgrade}/month` : ""}`}
             </button>{" "}
-            Pro publishes fixes for you and re-checks AI every week. Paid through Whop.
+            Ascend publishes fixes for you and re-checks AI every week. Paid through Whop.
           </p>
         )}
 

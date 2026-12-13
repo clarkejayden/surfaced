@@ -1,8 +1,8 @@
 /**
- * Whop: how an owner pays for Pro. The rest of the app never imports this file;
+ * Whop: how an owner pays for Ascend, the paid tier (Discover, the audit, is free). The rest of the app never imports this file;
  * it only asks src/billing/plans.ts whether a business is pro.
  *
- *   createCheckout  -> a Whop hosted checkout for the monthly Pro plan, tagged with the business
+ *   createCheckout  -> a Whop hosted checkout for the monthly Ascend plan, tagged with the business
  *   readWebhook     -> verify a Whop webhook against the raw body and return the paid month, if any
  *
  * Env: WHOP_API_KEY, WHOP_WEBHOOK_SECRET (ws_…), WHOP_ENVIRONMENT=sandbox|production,
@@ -36,12 +36,12 @@ function whop(): WhopClient {
 
 export const proPrice = () => Number(process.env.WHOP_PRO_PRICE) || 49;
 
-const PRODUCT_TITLE = "Surfaced Pro";
+const PRODUCT_TITLE = "Surfaced Ascend";
 let productId: Promise<string> | undefined;
 
 /**
  * Whop only makes a renewal (monthly) plan inside a product. Use WHOP_PRODUCT_ID if set,
- * else find our "Surfaced Pro" product, else create it once. Cached per server process.
+ * else find our "Surfaced Ascend" product, else create it once. Cached per server process.
  */
 function proProduct(): Promise<string> {
   if (process.env.WHOP_PRODUCT_ID) return Promise.resolve(process.env.WHOP_PRODUCT_ID);
@@ -60,7 +60,7 @@ function proProduct(): Promise<string> {
   return productId;
 }
 
-/** A hosted checkout for one business's monthly Pro plan. The owner pays on purchase_url. */
+/** A hosted checkout for one business's monthly Ascend plan. The owner pays on purchase_url. */
 export async function createCheckout(opts: { business_id: string; business_name: string; return_url: string }): Promise<{ purchase_url: string }> {
   const price = proPrice();
   const product_id = await proProduct().catch((err: unknown) => {

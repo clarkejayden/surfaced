@@ -331,7 +331,7 @@ export default async (req: Request) => {
     if (req.method === "POST") {
       const [{ billingEnabled }, plans] = await Promise.all([import("../../src/billing/whop.js"), import("../../src/billing/plans.js")]);
       if (billingEnabled() && !plans.isPro(await plans.getPlan(site.business_id))) {
-        return json({ error: "Publishing fixes for you is part of Surfaced Pro.", upgrade: true }, 402);
+        return json({ error: "Discover shows what AI says about you. Publishing fixes for you is part of Ascend.", upgrade: true }, 402);
       }
       const { ApplyError, checkFix } = await import("../../src/apply/apply.js");
       try {
