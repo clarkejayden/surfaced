@@ -75,7 +75,8 @@ export async function createCheckout(opts: { business_id: string; business_name:
         description: `AI visibility fixes and weekly checks for ${opts.business_name}`,
         billing_type: "renewal",
         billing_period: PRO_PERIOD_DAYS,
-        initial_price: price,
+        // No initial_price: on a renewal plan Whop charges it on top of the first period (2× on day one).
+        initial_price: 0,
         renewal_price: price,
         currency: "usd",
       },
