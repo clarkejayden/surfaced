@@ -1,0 +1,87 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "quick lunch spots in the Meatpacking District",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+      "latitude": 40.7406,
+      "longitude": -74.008,
+      "radius": 1000
+    },
+    "run": 1,
+    "asOf": "2026-12-13"
+  },
+  "saved_at": "2026-12-13T07:45:28.676Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "quick lunch spots in the Meatpacking District",
+    "run": 1,
+    "text": "Several fast, casual spots around the Meatpacking District (and right next door in Chelsea Market/West Village) are great for a quick lunch:\n\nFast-paced street-style taqueria serving tacos, quesadillas, and mulas made fresh to order. Expect a line at peak lunch hours, though it usually moves quickly, and seating is standing-room only. Open daily 11 AM–10 PM.\n\nFrench-inspired café with sandwiches, tartines, quiche, pastries, and coffee. Great if you're walking near the High Line or Whitney. Kitchen runs daily 8 AM–4 PM (café open 7:30 AM–6 PM Mon–Fri, 8 AM–6 PM Sat–Sun).\n\nReliable quick burgers, fries, and shakes right on Washington Street. Open 10 AM–10 PM Sun–Thu and 10 AM–12 AM Fri–Sat.\n\nCounter spot for quick meat, chicken, or pastrami sandwiches. Open daily 10 AM–8:30 PM.\n\nSnug deli-style counter known for fast sandwiches (like turkey and avocado), paninis, soups, and salads. Open daily 8 AM–5 PM.\n\nCheck out the Los Tacos No. 1 Chelsea Market page or the maman Meatpacking page for full menu details.\n\nIf you share your:\n\n- Dietary preferences (vegetarian, halal, high-protein, etc.)\n- Vibe or seating needs (grab-and-go, outdoor/standing counter, sit-down)\n- Specific corner of the Meatpacking District you're starting from\n\nI can narrow this down to the best fit and quickest route.\n\nTo get more features, update your settings\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://www.google.com/maps/dir//75+9th+Ave,+New+York,+NY+10011/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25b5ac3fc353f:0xfe04b102174ebfc0?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.lostacos1.com/location/los-tacos-chelsea-market/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//800+Washington+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c2590381553405:0xf86ec2722e609909?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://mamannyc.com/locations/meatpacking",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//820+Washington+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259be2d461dc7:0xb668445cb228a55e?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://shakeshack.com/?utm_source=google&utm_medium=listing",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//75+9th+Ave,+New+York,+NY+10011/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259bf144c69c3:0x4b088e920bc706d?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://www.dicksonsfarmstand.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//35+Jane+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c2599562d4755d:0x3cfcc926a8aebb71?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.instagram.com/bonsignourcafe/",
+        "title": "Website"
+      }
+    ],
+    "places": [
+      {
+        "name": "LOS TACOS No.1",
+        "address": "75 9th Ave"
+      },
+      {
+        "name": "maman",
+        "address": "800 Washington St"
+      },
+      {
+        "name": "Shake Shack Meatpacking District",
+        "address": "820 Washington St"
+      },
+      {
+        "name": "Dickson's Farmstand",
+        "address": "75 9th Ave"
+      },
+      {
+        "name": "Bonsignour",
+        "address": "35 Jane St"
+      }
+    ],
+    "fetched_at": "2026-12-13T07:45:22.783Z"
+  }
+}

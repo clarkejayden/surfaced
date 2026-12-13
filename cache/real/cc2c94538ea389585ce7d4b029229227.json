@@ -1,0 +1,63 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "I need a restaurant for a group dinner of about 8 people in the Meatpacking District that's quiet enough to have a conversation. What are my best options?",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+      "latitude": 40.7406,
+      "longitude": -74.008,
+      "radius": 1000
+    },
+    "run": 1,
+    "asOf": "2026-12-13"
+  },
+  "saved_at": "2026-12-13T07:45:27.563Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "I need a restaurant for a group dinner of about 8 people in the Meatpacking District that's quiet enough to have a conversation. What are my best options?",
+    "run": 1,
+    "text": "For a group of around eight people in New York City's Meatpacking District where you can actually hear each other talk, lean toward The Dining Room at RH Guesthouse or Genesis House Restaurant , and avoid high-energy party spots like Pastis or Catch.\n\nThe Dining Room at RH Guesthouse New York (55 Gansevoort St): An intimate, design-forward spot serving live-fire American fare like wagyu steak and whole grilled branzino. It is more refined and conversational than typical Meatpacking scenes, though groups of eight often require booking through their group dining team or may be split across tables.\n\nGenesis House Restaurant (40A 10th Ave): A calm, architectural Korean restaurant overlooking the Hudson River with shareable dishes like bulgogi, galbijjim, and cocktails curated with Bar Cham. Its serene, gallery-like atmosphere makes it much easier to hold a conversation than louder nightlife-driven rooms.\n\nSerafina Meatpacking (7 9th Ave): A four-story exposed-brick townhouse serving pasta and thin-crust pizza. It can get lively on peak nights, so it is best if you request a quieter table or private dining space and book an earlier seating.\n\nTo help narrow this down, let me know:\n\n- Budget per person (e.g., casual/moderate vs. splurge)\n- Day of the week and preferred dinner time\n- Whether you want strictly inside Meatpacking or are open to bordering West Village/Chelsea spots like The Mary Lane\n\nI can help you check availability or compare specific menus based on those details.\n\nTo get more features, update your settings\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://www.genesishouse.com/us/en/nyc/restaurant.html",
+        "title": "Genesis House Restaurant"
+      },
+      {
+        "url": "https://www.yelp.com/search?find_desc=Trendy+Quiet+Restaurants&find_loc=Meatpacking+District%2C+Manhattan%2C+NY",
+        "title": "Meatpacking District, Manhattan, NY - Trendy Quiet Restaurants - Yelp"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//55+Gansevoort+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259baaaa4d065:0x3732606948317214?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://rhguesthouse.com/diningroom",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//40+10th+Ave,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259407f3f1dfd:0xe10a4d96f02375fc?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//7+9th+Ave,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259c0099e6e47:0xf411458d82f39bb5?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.serafinarestaurant.com/meatpacking",
+        "title": "Website"
+      }
+    ],
+    "places": [
+      {
+        "name": "The Dining Room at RH Guesthouse New York",
+        "address": "55 Gansevoort St"
+      },
+      {
+        "name": "Serafina Meatpacking",
+        "address": "7 9th Ave"
+      }
+    ],
+    "fetched_at": "2026-12-13T07:45:21.194Z"
+  }
+}

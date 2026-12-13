@@ -1,0 +1,87 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "bars in the Meatpacking District open late",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+      "latitude": 40.7406,
+      "longitude": -74.008,
+      "radius": 1000
+    },
+    "run": 2,
+    "asOf": "2026-12-13"
+  },
+  "saved_at": "2026-12-13T07:47:06.591Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "bars in the Meatpacking District open late",
+    "run": 2,
+    "text": "Several spots in and right around the Meatpacking District stay open well past midnight—including a few open right now until 2:00 AM or 4:00 AM on Sundays .\n\nBrass Monkey (55 Little W 12th St): Multi-level neighborhood pub with a big beer selection, pub food, and a roof deck. Open until 2:00 AM Sunday–Tuesday, 3:00 AM Wednesday–Thursday, and 4:00 AM Friday–Saturday.\n\nThe Tippler (425 W 15th St, right next to Chelsea Market): Cozy underground tavern with creative cocktails and DJs. Open until midnight Sunday–Thursday and 3:00 AM Friday–Saturday.\n\nBOOM (848 Washington St, 18th floor of The Standard, High Line): High-end penthouse lounge and late-night party spot with skyline views. Hours run until 2:00 AM Saturday–Sunday and midnight Monday and Friday (check ahead for private event closures).\n\nLe Bain (848 Washington St, rooftop of The Standard, High Line): Rooftop bar, dance floor, and lounge. Open until midnight on Sundays and 4:00 AM Wednesday–Saturday.\n\nEmployees Only (510 Hudson St, just south in the West Village): Classic Prohibition-style cocktail bar open every night until 4:00 AM.\n\nIf you tell me your preferred vibe (casual pub, dance club, craft cocktails) and group size, I can narrow down the best fit and check whether you'll likely hit a cover charge or line.\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://www.google.com/maps/dir//55+Little+W+12th+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259c044713729:0x51cecff240c05a5f?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://brassmonkeynyc.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//425+W+15th+St,+New+York,+NY+10011/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259bf605766c3:0xe59082d159b965?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://www.thetippler.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//The+Standard,+High+Line,+848+Washington+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259c067e6ab05:0x8da17043f7877003?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.thestandardevents.com/high-line#boom",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//The+Standard,+High+Line,+848+Washington+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259c06677ef37:0xa4ce5b3f2e1e2aa7?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.lebainnewyork.com/?utm_source=google&utm_campaign=google_my_business&utm_medium=organic",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//510+Hudson+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25993546b3b2f:0x1e3586172610674e?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://www.employeesonlynyc.com/",
+        "title": "Website"
+      }
+    ],
+    "places": [
+      {
+        "name": "Brass Monkey",
+        "address": "· Closes 4 AM"
+      },
+      {
+        "name": "The Tippler",
+        "address": "· 3 AM"
+      },
+      {
+        "name": "BOOM",
+        "address": "· Opens 4 PM"
+      },
+      {
+        "name": "Le Bain",
+        "address": "· Closes 4 AM"
+      },
+      {
+        "name": "Employees Only",
+        "address": "· Closes 4 AM"
+      }
+    ],
+    "fetched_at": "2026-12-13T07:47:02.090Z"
+  }
+}

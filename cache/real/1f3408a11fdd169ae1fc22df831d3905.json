@@ -1,0 +1,63 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "restaurants for a group of 8 in the Meatpacking District with vegetarian options",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+      "latitude": 40.7406,
+      "longitude": -74.008,
+      "radius": 1000
+    },
+    "run": 0,
+    "asOf": "2026-12-13"
+  },
+  "saved_at": "2026-12-13T07:43:50.458Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "restaurants for a group of 8 in the Meatpacking District with vegetarian options",
+    "run": 0,
+    "text": "Serafina Meatpacking and nearby West Village spots Wild and The Mary Lane are strong choices for a group of 8 with vegetarian options.\n\nSerafina Meatpacking (7 9th Ave) is right in the Meatpacking District with private rooms, group seating, and plenty of vegetarian and vegan Italian dishes like Pizza All Vodka, Risotto Porcini, and Spaghetti Squash. Expect a lively vibe, thin-crust pizzas, pastas, and typical spend around $30–$90 per person.\n\nWild (535 Hudson St, just south in the West Village) has handled parties of 8 with mixed diets and offers private event spaces and creative vegetarian/vegan pizzas and pastas—such as Butternut Squash Ravioli and Poached Truffle White Pizza—in a 100% gluten-free kitchen ($20–$70 per person).\n\nThe Mary Lane (99 Bank St, nearby in the West Village) offers seasonal New American dishes, group-friendly seating (plus a lower-level private room), and well-liked vegetarian plates like King Trumpet Mushroom Tartare ($40–$100 per person).\n\nIf you share your preferred meal or time of day (brunch, lunch, or dinner) and vibe or budget, I can narrow this down and help check availability.\n\nTo get more features, update your settings\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://www.google.com/maps/dir//7+9th+Ave,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259c0099e6e47:0xf411458d82f39bb5?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.serafinarestaurant.com/meatpacking",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//535+Hudson+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25994b4f25379:0xfc3ba7dd257e3760?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.wildrestaurantnyc.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//99+Bank+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c2596adc65fabd:0xfcbb8a5e97323af4?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.themarylanenyc.com/",
+        "title": "Website"
+      }
+    ],
+    "places": [
+      {
+        "name": "Serafina Meatpacking",
+        "address": "7 9th Ave"
+      },
+      {
+        "name": "Wild",
+        "address": "535 Hudson St"
+      },
+      {
+        "name": "The Mary Lane",
+        "address": "99 Bank St"
+      }
+    ],
+    "fetched_at": "2026-12-13T07:43:42.813Z"
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "I'm a student on a budget and want somewhere cheap to eat in the Meatpacking District with good vegetarian options. Any recommendations?",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+      "latitude": 40.7406,
+      "longitude": -74.008,
+      "radius": 1000
+    },
+    "run": 1,
+    "asOf": "2026-12-13"
+  },
+  "saved_at": "2026-12-13T07:45:00.726Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "I'm a student on a budget and want somewhere cheap to eat in the Meatpacking District with good vegetarian options. Any recommendations?",
+    "run": 1,
+    "text": "The Meatpacking District in Manhattan skews upscale, so finding true budget meals is tough— expect casual vegetarian meals around $10–$15 or less if you stick to bagels, slices, or end-of-day deals .\n\n#### Budget & Vegetarian Strategies Around Meatpacking\n\n- Taco Mahal (73 7th Ave S): Just south/west in the West Village, offering Indian-inspired tacos on roti or naan with vegetarian/vegan fillings like chana masala and vegetable of the day, including a 3 roti vegetarian tacos special for $14 (around $4 per roti taco).\n- Local Bagels & Bodegas: Plain NYC bagels (often vegan unless made as egg bagels ) with tofu cream cheese or made-to-order bodega sandwiches like falafel or veggie burgers are classic low-cost staples.\n- Pizza Slices & Too Good To Go: Budget pizza slices typically run around $4–$6 for specialty/vegan slices or less for basic cheeseless veggie slices. Using the Too Good To Go app for unsold end-of-day bags from bakeries, cafes, and plant-based spots can also stretch a student budget.\n- Upscale Spot to Skip on a Tight Budget: Sit-down spots like Serafina Meatpacking (7 9th Ave) have dedicated vegan/vegetarian items, such as spaghetti squash with sautéed vegetables and tomato sauce at $27.\n\nTo help narrow down options for your budget, tell me:\n\n- Your target price per meal (e.g., under $10 or around $15)\n- Whether you're looking for quick lunch/grab-and-go or sit-down dinner\n- Any dietary extras (like vegan or gluten-free)\n\nTo get more features, update your settings\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://www.reddit.com/r/EatCheapAndVegan/comments/y8wa3q/cheap_vegan_food_in_nyc_as_a_tourist/",
+        "title": "cheap vegan food in NYC as a tourist? - Reddit"
+      },
+      {
+        "url": "https://m.yelp.com/search?find_desc=Kid+Friendly+Vegetarian+Restaurant&find_loc=New+York%2C+NY",
+        "title": "TOP 10 BEST Kid Friendly Vegetarian Restaurant in New York, NY"
+      }
+    ],
+    "places": [
+      {
+        "name": "SPAGHETTI SQUASH",
+        "url": "https://www.google.com/searchviewer/10?svid=CCYSECoOCgwvZy8xMTNqZl9uYjIYCg"
+      }
+    ],
+    "fetched_at": "2026-12-13T07:44:56.041Z"
+  }
+}

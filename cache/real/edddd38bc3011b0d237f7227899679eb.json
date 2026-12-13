@@ -1,0 +1,55 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "Where can I grab a quick lunch in the Meatpacking District that takes reservations. Give me a few options.",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+      "latitude": 40.7406,
+      "longitude": -74.008,
+      "radius": 1000
+    },
+    "run": 2,
+    "asOf": "2026-12-13"
+  },
+  "saved_at": "2026-12-13T07:47:04.631Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "Where can I grab a quick lunch in the Meatpacking District that takes reservations. Give me a few options.",
+    "run": 2,
+    "text": "For a quick lunch in the Meatpacking District where you can book ahead, Serafina Meatpacking is your best bet for fast, casual service with reservations. If you're open to a slightly more upscale sit-down meal, The Dining Room at RH Guesthouse New York also takes reservations for all-day dining.\n\nSerafina Meatpacking (7 9th Ave) – Known for fast service, thin-crust pizzas, pastas, and burgers in a lively townhouse setting. Opens at 11:30 AM on weekdays and 11:00 AM on weekends, with typical prices around $30–$90.\n\nThe Dining Room at RH Guesthouse New York (55 Gansevoort St) – Offers an upscale, design-forward dining room with all-day service featuring burgers, salads, and live-fire dishes. Reservations are strongly recommended, and prices run higher ($100+).\n\nNote that many of the fastest counter-service lunch spots right around the Meatpacking District—like La sandwicherie chelsea and Bonsignour—are walk-in and takeout-focused rather than taking reservations. You can browse additional lunch spots taking bookings on the OpenTable Meatpacking District Lunch Guide.\n\nTo get more features, update your settings\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://www.opentable.com/features/best-lunch-restaurants-meatpacking-district-ny",
+        "title": "249 Best Lunch Restaurants in Meatpacking District | OpenTable"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//7+9th+Ave,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259c0099e6e47:0xf411458d82f39bb5?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.serafinarestaurant.com/meatpacking",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//55+Gansevoort+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259baaaa4d065:0x3732606948317214?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://rhguesthouse.com/diningroom",
+        "title": "Website"
+      }
+    ],
+    "places": [
+      {
+        "name": "Serafina Meatpacking",
+        "address": "7 9th Ave"
+      },
+      {
+        "name": "The Dining Room at RH Guesthouse New York",
+        "address": "55 Gansevoort St"
+      }
+    ],
+    "fetched_at": "2026-12-13T07:46:58.008Z"
+  }
+}

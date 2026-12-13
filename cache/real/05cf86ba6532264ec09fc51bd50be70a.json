@@ -1,0 +1,55 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "quick lunch spots in the Meatpacking District quiet enough to talk",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+      "latitude": 40.7406,
+      "longitude": -74.008,
+      "radius": 1000
+    },
+    "run": 1,
+    "asOf": "2026-12-13"
+  },
+  "saved_at": "2026-12-13T07:45:33.519Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "quick lunch spots in the Meatpacking District quiet enough to talk",
+    "run": 1,
+    "text": "Finding a spot in the Meatpacking District that is both quick and quiet enough for a real conversation takes a little strategy, since the area and nearby Chelsea Market can get lively. Going slightly off-peak (around 11:30 AM–12:00 PM or after 1:30 PM) helps keep noise down.\n\n#### Low-Key & Casual Sit-Down\n\n- Why it works: A low-key eatery across from the Whitney Museum with patio tables, serving Neapolitan-style pizza along with vegan and gluten-free options.\n- Hours: Typically opens around 11:00 AM–11:30 AM through 10:00 PM.\n\n#### Fast-Casual & Nearby Stops\n\nIf you share your budget per person, dietary preferences, and day/time of lunch, I can narrow this down to spots that fit your schedule and quieter hours.\n\nTo get more features, update your settings\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://www.reddit.com/r/FoodNYC/comments/1sjmimj/good_quick_lunch_spots_near_the_whitney/",
+        "title": "Good quick lunch spots near the Whitney / Meatpacking?"
+      },
+      {
+        "url": "https://meatpacking-district.com/preview/simo-pizza",
+        "title": "SIMÒ PIZZA - Meatpacking District"
+      },
+      {
+        "url": "https://m.yelp.com/biz/sim%C3%B2-pizza-meatpacking-new-york-6",
+        "title": "Simò Pizza - Meatpacking - New York, NY - Yelp"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//90-92+Gansevoort+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25905b0f252f9:0x194beeb43d09013?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://simopizza.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Xi%27an_Famous_Foods",
+        "title": "Xi'an Famous Foods"
+      }
+    ],
+    "places": [
+      {
+        "name": "Simò Pizza",
+        "address": "90-92 Gansevoort St"
+      }
+    ],
+    "fetched_at": "2026-12-13T07:45:28.677Z"
+  }
+}

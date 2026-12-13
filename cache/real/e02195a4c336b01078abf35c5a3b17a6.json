@@ -1,0 +1,67 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "quick lunch spots in the Meatpacking District",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+      "latitude": 40.7406,
+      "longitude": -74.008,
+      "radius": 1000
+    },
+    "run": 0,
+    "asOf": "2026-12-13"
+  },
+  "saved_at": "2026-12-13T07:44:02.424Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "quick lunch spots in the Meatpacking District",
+    "run": 0,
+    "text": "Great quick lunch spots in and around the Meatpacking District include LOS TACOS No.1, maman, Bonsignour, and Greenwhich Café .\n\nLOS TACOS No.1 (75 9th Ave): Fast street-style tacos, quesadillas, and mulas with handmade tortillas inside Chelsea Market. Expect a line at peak lunch, though it moves fast and there is only standing room or shared market seating. Open daily 11 AM–10 PM.\n\nmaman (800 Washington St): Cozy French-inspired café right near the Whitney offering sandwiches, quiche, tartines, and pastries. Open daily 8 AM–6 PM (Sat–Sun) / 7:30 AM–6 PM (Mon–Fri); kitchen runs 8 AM–4 PM.\n\nBonsignour (35 Jane St): Snug deli-style counter nearby known for fast sandwiches, paninis, soups, and prepared salads. Open daily 8 AM–5 PM.\n\nGreenwhich Café (58 Greenwich Ave): Classic NYC deli spot a bit further east with rapid counter service for chopped cheese, wraps, and platters. Open 24/7.\n\nIf you tell me your:\n\n- Meal style (tacos, sandwiches, salads, burgers)\n- Dining vibe (grab-and-go, quick sit-down, market food hall)\n- Budget\n\nI can narrow this down to the best fit for your stop.\n\nTo get more features, update your settings\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://www.google.com/maps/dir//75+9th+Ave,+New+York,+NY+10011/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25b5ac3fc353f:0xfe04b102174ebfc0?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.lostacos1.com/location/los-tacos-chelsea-market/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//35+Jane+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c2599562d4755d:0x3cfcc926a8aebb71?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.instagram.com/bonsignourcafe/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//58+Greenwich+Ave,+New+York,+NY+10011/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259a209330bb9:0x5066655eb7faee8f?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.greenwhichcafe.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://mamannyc.com/locations/meatpacking",
+        "title": "maman"
+      }
+    ],
+    "places": [
+      {
+        "name": "LOS TACOS No.1",
+        "address": "75 9th Ave"
+      },
+      {
+        "name": "Bonsignour",
+        "address": "35 Jane St"
+      },
+      {
+        "name": "Greenwhich Café",
+        "address": "58 Greenwich Ave"
+      }
+    ],
+    "fetched_at": "2026-12-13T07:43:57.434Z"
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "I'm looking for a good date night restaurant in the Meatpacking District that's open late. Where would you suggest?",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+      "latitude": 40.7406,
+      "longitude": -74.008,
+      "radius": 1000
+    },
+    "run": 2,
+    "asOf": "2026-12-13"
+  },
+  "saved_at": "2026-12-13T07:46:09.636Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "I'm looking for a good date night restaurant in the Meatpacking District that's open late. Where would you suggest?",
+    "run": 2,
+    "text": " Pastis (52 Gansevoort St) is a top pick for a lively, late-night date in the Meatpacking District, staying open until 11:00 PM Sunday–Thursday and midnight on Friday and Saturday.\n\nA bustling French brasserie with warm lighting, a lively bar scene, and classic comfort dishes like steak frites, moules frites, and French onion soup. It stays open until 11:00 PM Sun–Thu and 12:00 AM Fri–Sat. Check out Pastis for reservations and menus.\n\nA cozy yet upscale spot on Gansevoort Plaza with a slightly calmer vibe for conversation, serving contemporary American plates (like hanger steak frites and paccheri alla norma) and craft cocktails. Open until 10:00 PM Mon, 11:00 PM Tue–Thu and Sun, and 12:00 AM Fri–Sat. You can view details on Estelle's.\n\nA sleek, trendy multi-level spot known for sushi, seafood, and a lively atmosphere, open until 10:15 PM daily. Browse offerings on Catch.\n\nYou can also browse more late-night options in the area on Tripadvisor's Meatpacking District Late Night Guide.\n\nTo help narrow this down, let me know your:\n\n- Vibe preference (lively and buzzy vs. quieter and more intimate)\n- Budget or cuisine cravings\n- Day of the week you plan to go\n\nI can tailor the best spot and timing for your night.\n\nTo get more features, update your settings\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://www.tripadvisor.com/Restaurants-g60763-zfn7212958-zfp8-New_York_City_New_York.html",
+        "title": "Late Night Restaurants in Meatpacking District"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//52+Gansevoort+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259bff5c54ff1:0x283591a50cf2a14d?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://pastisnyc.com/?utm_source=GoogleBusinessProfile&utm_medium=Website&utm_campaign=MapLabs",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//18+9th+Ave,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259c3717e62ab:0x4db6f5084aedd923?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://estellesnyc.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//21+9th+Ave,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259bf8beb1109:0xc0125ca4bb571bb5?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.catchrestaurants.com/location/catch-nyc/",
+        "title": "Website"
+      }
+    ],
+    "places": [
+      {
+        "name": "Pastis",
+        "address": "52 Gansevoort St"
+      },
+      {
+        "name": "Estelle's",
+        "address": "18 9th Ave"
+      },
+      {
+        "name": "Catch",
+        "address": "21 9th Ave"
+      }
+    ],
+    "fetched_at": "2026-12-13T07:46:03.117Z"
+  }
+}

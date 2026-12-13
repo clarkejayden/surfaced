@@ -1,0 +1,75 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "restaurants for a group of 8 in the Meatpacking District quiet enough to talk",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+      "latitude": 40.7406,
+      "longitude": -74.008,
+      "radius": 1000
+    },
+    "run": 2,
+    "asOf": "2026-12-13"
+  },
+  "saved_at": "2026-12-13T07:46:50.251Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "restaurants for a group of 8 in the Meatpacking District quiet enough to talk",
+    "run": 2,
+    "text": "For a group of 8 in the Meatpacking District where you can actually hear each other, aim for spots with private or semi-private rooms, upper floors, or quieter side-street locations rather than lively main floors .\n\nBarbuto (113 Horatio St) – Serves vibrant Italian plates and shareable dishes with a basement private dining option and a generally relaxed vibe compared to louder nightlife spots. Typical range is $40–$100 per person.\n\nSerafina Meatpacking (7 9th Ave) – Offers thin-crust pizza, homemade pasta, and a private dining room plus upper seating in a four-story townhouse, making it easier to carve out space for larger groups. Typical range is $30–$90 per person.\n\nThe Dining Room at RH Guesthouse New York (55 Gansevoort St) – Features live-fire American dishes, wagyu, and caviar in a plush setting with private event/dining options, though the main dining room can get lively at peak hours. Typical range is $100+ per person.\n\nPetite Boucherie (14 Christopher St, just south in the West Village) – A snug Parisian-style bistro with classic French comfort food that works best on weeknights or Sunday evenings when you want a calmer room, though its small footprint means booking ahead for 8 is essential. Typical range is $30–$90 per person.\n\nQuick tip for a party of 8: Call or submit a group inquiry directly rather than relying on standard online table-for-two booking slots, and ask specifically for a private room, corner table, or early seating to keep background noise down.\n\nIf you share a bit more about your plans, I can help narrow down the best fit and check timing:\n\n- Day of the week and preferred mealtime (lunch, early dinner, late dinner)\n- Budget range per person\n- Vibe or cuisine preferences (upscale, casual, Italian, French, etc.)\n\nTo get more features, update your settings\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://www.google.com/maps/dir//113+Horatio+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259fa2b5e7855:0x43e34a4243e8d20c?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://www.barbutonyc.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//7+9th+Ave,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259c0099e6e47:0xf411458d82f39bb5?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.serafinarestaurant.com/meatpacking",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//55+Gansevoort+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259baaaa4d065:0x3732606948317214?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://rhguesthouse.com/diningroom",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//First+Floor,+14+Christopher+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259941967edc9:0xb134b1b0991fdfa6?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.boucherieus.com/",
+        "title": "Website"
+      }
+    ],
+    "places": [
+      {
+        "name": "Barbuto",
+        "address": "113 Horatio St"
+      },
+      {
+        "name": "Serafina Meatpacking",
+        "address": "7 9th Ave"
+      },
+      {
+        "name": "The Dining Room at RH Guesthouse New York",
+        "address": "55 Gansevoort St"
+      },
+      {
+        "name": "Petite Boucherie",
+        "address": "First Floor, 14 Christopher St"
+      }
+    ],
+    "fetched_at": "2026-12-13T07:46:31.424Z"
+  }
+}

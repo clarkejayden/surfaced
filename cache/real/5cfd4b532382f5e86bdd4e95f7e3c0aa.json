@@ -1,0 +1,59 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "quick lunch spots in the Meatpacking District open late",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+      "latitude": 40.7406,
+      "longitude": -74.008,
+      "radius": 1000
+    },
+    "run": 1,
+    "asOf": "2026-12-13"
+  },
+  "saved_at": "2026-12-13T07:45:31.894Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "quick lunch spots in the Meatpacking District open late",
+    "run": 1,
+    "text": "In and right next to the Meatpacking District, a few casual lunch spots stay open past typical afternoon cafe hours:\n\nThe Grey Dog - Chelsea (242 W 16th St): Casual counter-order and sit-down spot open daily from 8 AM to 9 PM, serving sandwiches, wraps, burgers, and salads all day.\n\nChelsea Market (75 9th Ave): The market concourse is open daily from 7 AM to 10 PM with quick food stalls and prepared counters, though individual vendors close at different times (many wind down earlier in the evening, so check specific stalls if going late).\n\nTrue late-night/after-hours quick bites in this area are limited—many lunch-focused spots like Maman wrap up earlier in the evening (kitchen closes at 4 PM, café at 6 PM)—and most venues are closed right now at 2:45 AM.\n\nIf you tell me what time you're planning to eat (for example, a late lunch around 2–4 PM or a true late-night bite) and any food preferences, I can narrow down spots that match your timing.\n\nTo get more features, update your settings\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://www.chelseamarket.com/visit",
+        "title": "Visit — Chelsea Market"
+      },
+      {
+        "url": "https://www.thegreydog.com/location/the-grey-dog-chelsea/",
+        "title": "Chelsea - Hours & Location | The Grey Dog in New York, NY"
+      },
+      {
+        "url": "https://mamannyc.com/locations",
+        "title": "Locations - Maman"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//242+W+16th+St,+New+York,+NY+10011/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259be81f8a8f9:0x8dc0415a726fcddf?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//75+9th+Ave,+New+York,+NY+10011/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259bf144c69c3:0x7e61762e972dc0a2?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.chelseamarket.com/",
+        "title": "Website"
+      }
+    ],
+    "places": [
+      {
+        "name": "The Grey Dog - Chelsea",
+        "address": "· Opens 8 AM"
+      },
+      {
+        "name": "Chelsea Market",
+        "address": "· Opens 7 AM"
+      }
+    ],
+    "fetched_at": "2026-12-13T07:45:23.289Z"
+  }
+}

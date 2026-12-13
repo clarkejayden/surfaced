@@ -1,0 +1,25 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "I need a restaurant for a group dinner of about 8 people in the Meatpacking District that's open late. What are my best options?",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+      "latitude": 40.7406,
+      "longitude": -74.008,
+      "radius": 1000
+    },
+    "run": 2,
+    "asOf": "2026-12-13"
+  },
+  "saved_at": "2026-12-13T07:46:42.524Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "I need a restaurant for a group dinner of about 8 people in the Meatpacking District that's open late. What are my best options?",
+    "run": 2,
+    "text": "For a late group dinner of around 8 people in the Meatpacking District, Pastis, Mēdüzā Mediterrania New York, and STK Steakhouse are top picks that stay open past 11:00 PM.\n\n- Pastis (52 Gansevoort St): A lively French brasserie open until 12:00 AM on Fridays and Saturdays (11:00 PM Sun–Thu), offering steak frites, moules frites, and a bustling group-friendly room ($30–$90).\n- Mēdüzā Mediterrania New York (657 Hudson St): Stays open late until 12:00 AM (Mon–Tue, Sun), 12:30 AM (Wed–Thu), and 1:30 AM (Fri–Sat), with kitchen hours running until 11:30 PM on weekends and a high-energy social vibe ($100+).\n- STK Steakhouse (412 W 15th St): Open until 12:00 AM on Thursdays–Saturdays (11:00 PM Sun–Wed) with a loud, party-forward atmosphere, steaks, and late happy hour specials ($100+).\n- Buddakan (75 9th Ave): Serves shareable Asian dishes in a dramatic setting until 12:00 AM on Fridays and Saturdays (11:00 PM Sun–Thu), though group tables can sometimes be on a tight turn time ($100+).\n- The Standard Biergarten (848 Washington St): Best if your group wants a casual, beer-and-pretzel hang rather than a sit-down dinner, open until 2:00 AM on Fridays and Saturdays (11:00 PM Wed–Thu, Sun) ($20–$50).\n\nQuick tip for a party of 8: Book well in advance (especially for prime or late Friday/Saturday slots), and check whether the restaurant requires a set tasting menu or minimum spend for larger tables.\n\nTo help narrow this down, let me know:\n\n- Day of the week and target dinner time\n- Vibe & budget (upscale sit-down vs. loud party/casual)\n- Food preferences (steaks, seafood, Mediterranean, shareable plates)\n\nI can flag the best fits for your exact night and check availability.\n\nTo get more features, update your settings\n\nAI can make mistakes, so double-check responses",
+    "citations": [],
+    "places": [],
+    "fetched_at": "2026-12-13T07:46:36.176Z"
+  }
+}

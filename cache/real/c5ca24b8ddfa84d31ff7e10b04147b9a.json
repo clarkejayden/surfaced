@@ -1,0 +1,87 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "I'm looking for a good date night restaurant in the Meatpacking District that's open late. Where would you suggest?",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+      "latitude": 40.7406,
+      "longitude": -74.008,
+      "radius": 1000
+    },
+    "run": 1,
+    "asOf": "2026-12-13"
+  },
+  "saved_at": "2026-12-13T07:44:45.676Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "I'm looking for a good date night restaurant in the Meatpacking District that's open late. Where would you suggest?",
+    "run": 1,
+    "text": "For a late-night date in the Meatpacking District (and right along its West Village edge), Mēdüzā Mediterrania New York and Pastis are great options depending on whether you want high-energy nightlife or a classic bistro feel.\n\nRomantic, upscale pan-Mediterranean spot with lush decor, craft cocktails, live music, and DJ energy. Open until 12:00 AM Sun–Tue, 12:30 AM Wed–Thu, and 1:30 AM Fri–Sat (note that kitchen hours end slightly earlier).\n\nIconic French brasserie with a lively bar and bustling dining room. Dinner runs until 11:00 PM Sun–Thu and until midnight on Fri–Sat.\n\nClassic neighborhood-meets-elevated dining room reflecting the Meatpacking District's history. Open until 11:00 PM Sun, 10:00 PM Mon, 11:00 PM Tue–Thu, and midnight Fri–Sat.\n\nSleek, high-energy steakhouse with a lively scene. Open until 11:00 PM Sun–Wed and midnight Thu–Sat.\n\nDimly lit Italian spot with handmade pastas and a strong wine list. Open until 11:00 PM Sun–Thu and midnight Fri–Sat.\n\nIf you share your preferred vibe (quiet and intimate vs. loud and lively), cuisine or budget, and day of the week, I can narrow this down to the best fit and check timing details.\n\nTo get more features, update your settings\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://www.google.com/maps/dir//657+Hudson+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259220ba10179:0xaa90d62ae42cb2a6?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://restaurants.meduza33.com/en/meduza-mediterranean-cuisine/657-hudson-st-new-york/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//52+Gansevoort+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259bff5c54ff1:0x283591a50cf2a14d?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://pastisnyc.com/?utm_source=GoogleBusinessProfile&utm_medium=Website&utm_campaign=MapLabs",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//18+9th+Ave,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259c3717e62ab:0x4db6f5084aedd923?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://estellesnyc.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//412+W+15th+St,+New+York,+NY+10011/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259c012e7ed43:0xfd48015ba4abad66?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://stksteakhouse.com/location/nyc-chelsea/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//228+W+10th+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25994a2220ac7:0xb5043ebd59fcdcb6?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://lartusi.com/",
+        "title": "Website"
+      }
+    ],
+    "places": [
+      {
+        "name": "Mēdüzā Mediterrania New York",
+        "address": "657 Hudson St"
+      },
+      {
+        "name": "Pastis",
+        "address": "52 Gansevoort St"
+      },
+      {
+        "name": "Estelle's",
+        "address": "18 9th Ave"
+      },
+      {
+        "name": "STK Steakhouse",
+        "address": "412 W 15th St"
+      },
+      {
+        "name": "L'Artusi",
+        "address": "228 W 10th St"
+      }
+    ],
+    "fetched_at": "2026-12-13T07:44:38.511Z"
+  }
+}

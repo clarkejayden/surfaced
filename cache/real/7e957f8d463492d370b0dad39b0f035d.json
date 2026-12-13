@@ -1,0 +1,99 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "restaurants for a group of 8 in the Meatpacking District",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+      "latitude": 40.7406,
+      "longitude": -74.008,
+      "radius": 1000
+    },
+    "run": 2,
+    "asOf": "2026-12-13"
+  },
+  "saved_at": "2026-12-13T07:46:33.696Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "restaurants for a group of 8 in the Meatpacking District",
+    "run": 2,
+    "text": "Several lively restaurants in and right around the Meatpacking District handle groups of 8 well, depending on whether you want big shareable plates, steaks, or a bustling bistro vibe .\n\nA grand, dramatic space serving shareable Asian dishes and cocktails. Great for a group of 8 because family-style plates make ordering easy. ($100+)\n\nA classic, high-energy French bistro with steak frites, raw bar items, and daily specials. It gets loud and busy, so book well ahead—check Pastis for reservations and hours ($30–$90).\n\nA multi-level spot known for sushi, seafood, and large-format/tableside options like Wagyu and big cuts of steak. See menus and booking details at Catch New York ($100+).\n\nA sleek, upbeat steakhouse built for larger tables, cocktails, and lively group nights out ($100+).\n\nA multi-story townhouse spot with homemade pastas and thin-crust pizzas that work well for sharing across a bigger table ($30–$90).\n\nAn American bistro under the High Line with a bustling dining room and classic crowd-pleasers ($30–$90).\n\nQuick tip for a party of 8: Many Meatpacking spots treat 6–8+ guests as a large party, which can mean limited prime-time slots, a set/prix-fixe menu requirement, or a service charge—so booking ahead is strongly recommended.\n\nTo help narrow down the best fit for your group of 8, share your:\n\n- Vibe & occasion (casual dinner, celebratory night out, business meal)\n- Rough budget per person\n- Preferred cuisine or dietary needs\n\nTo get more features, update your settings\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://www.google.com/maps/dir//75+9th+Ave,+New+York,+NY+10011/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259bf3e57060b:0x4f1608274f5e6fe6?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.buddakannyc.com/?utm_source=GoogleBusinessProfile&utm_medium=Website&utm_campaign=MapLabs",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//52+Gansevoort+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259bff5c54ff1:0x283591a50cf2a14d?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://pastisnyc.com/?utm_source=GoogleBusinessProfile&utm_medium=Website&utm_campaign=MapLabs",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//21+9th+Ave,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259bf8beb1109:0xc0125ca4bb571bb5?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.catchrestaurants.com/location/catch-nyc/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//412+W+15th+St,+New+York,+NY+10011/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259c012e7ed43:0xfd48015ba4abad66?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://stksteakhouse.com/location/nyc-chelsea/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//7+9th+Ave,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259c0099e6e47:0xf411458d82f39bb5?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.serafinarestaurant.com/meatpacking",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//The+Standard,+High+Line,+848+Washington+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259c06677ef37:0x5707f22fe7137aa2?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.thestandardgrill.com/?utm_source=google&utm_campaign=google_my_business&utm_medium=organic",
+        "title": "Website"
+      }
+    ],
+    "places": [
+      {
+        "name": "Buddakan",
+        "address": "75 9th Ave"
+      },
+      {
+        "name": "Pastis",
+        "address": "52 Gansevoort St"
+      },
+      {
+        "name": "Catch",
+        "address": "21 9th Ave"
+      },
+      {
+        "name": "STK Steakhouse",
+        "address": "412 W 15th St"
+      },
+      {
+        "name": "Serafina Meatpacking",
+        "address": "7 9th Ave"
+      },
+      {
+        "name": "The Standard Grill",
+        "address": "The Standard, High Line, 848 Washington St"
+      }
+    ],
+    "fetched_at": "2026-12-13T07:46:25.118Z"
+  }
+}

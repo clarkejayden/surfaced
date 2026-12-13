@@ -1,0 +1,87 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "restaurants for a group of 8 in the Meatpacking District that take reservations",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+      "latitude": 40.7406,
+      "longitude": -74.008,
+      "radius": 1000
+    },
+    "run": 2,
+    "asOf": "2026-12-13"
+  },
+  "saved_at": "2026-12-13T07:46:36.174Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "restaurants for a group of 8 in the Meatpacking District that take reservations",
+    "run": 2,
+    "text": "Here are several restaurants in and right around the Meatpacking District that take reservations and work well for a group of 8:\n\nA lively Italian spot known for sharing-friendly plates like pizza, pasta, and roasted meats, with reservations available via Resy and private/semi-private options for larger groups.\n\nLocated beneath The Standard, High Line, this bustling American bistro and steakhouse takes reservations and offers both main dining room seating and a private Wine Room for up to 20 guests.\n\nA classic, high-energy French brasserie with all-day dining and steaks, frites, and seafood that are easy to share; book ahead on Resy, especially for prime evening slots.\n\nJust on the edge of the area in the West Village, this seasonal American spot offers a back/private dining space for larger parties and recommends booking ahead.\n\nA casual, energetic rooftop option in the Meatpacking District with shareable bites, cocktails, and group dining/event options starting around 8 guests.\n\nFor a party of 8, it's usually best to book well in advance and call the restaurant directly if you don't see an 8-top listed online, as many places split large parties or require a prix fixe menu.\n\nTo get more features, update your settings\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://www.google.com/maps/dir//113+Horatio+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259fa2b5e7855:0x43e34a4243e8d20c?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://www.barbutonyc.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//The+Standard,+High+Line,+848+Washington+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259c06677ef37:0x5707f22fe7137aa2?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.thestandardgrill.com/?utm_source=google&utm_campaign=google_my_business&utm_medium=organic",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//52+Gansevoort+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259bff5c54ff1:0x283591a50cf2a14d?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://pastisnyc.com/?utm_source=GoogleBusinessProfile&utm_medium=Website&utm_campaign=MapLabs",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//99+Bank+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c2596adc65fabd:0xfcbb8a5e97323af4?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.themarylanenyc.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//446+W+14th+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259b36678c5f1:0x9852ddeaf6a67b99?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://rorysrooftop.com/",
+        "title": "Website"
+      }
+    ],
+    "places": [
+      {
+        "name": "Barbuto",
+        "address": "113 Horatio St"
+      },
+      {
+        "name": "The Standard Grill",
+        "address": "The Standard, High Line, 848 Washington St"
+      },
+      {
+        "name": "Pastis",
+        "address": "52 Gansevoort St"
+      },
+      {
+        "name": "The Mary Lane",
+        "address": "99 Bank St"
+      },
+      {
+        "name": "Rory's Rooftop Bar",
+        "address": "446 W 14th St"
+      }
+    ],
+    "fetched_at": "2026-12-13T07:46:30.822Z"
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "I want to go out for drinks with friends at a bar in the Meatpacking District that's quiet enough to have a conversation. Which bars would you recommend?",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+      "latitude": 40.7406,
+      "longitude": -74.008,
+      "radius": 1000
+    },
+    "run": 2,
+    "asOf": "2026-12-13"
+  },
+  "saved_at": "2026-12-13T07:47:22.435Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "I want to go out for drinks with friends at a bar in the Meatpacking District that's quiet enough to have a conversation. Which bars would you recommend?",
+    "run": 2,
+    "text": "For a quieter spot to catch up with friends near the Meatpacking District, skip the rowdy clubs and head to a cozy, intimate lounge or neighborhood bar :\n\nA dimly lit, candlelit hideaway with a large couch in the back and a relaxed crowd—great for low-key group conversation over beer, wine, or cocktails (no reservations, walk-in only).\n\nA snug, classic cocktail den with cozy booths and mellow jazz; house rules encourage keeping things chill and respectful of neighbors, though late weekends can get busy.\n\nA multi-level pub that feels more laid-back earlier in the evening or on off-peak nights, though late Friday and Saturday nights turn lively and packed. Visit the Brass Monkey website for hours and menu details.\n\nWorks well for an earlier drink or happy hour before dinner, though it shifts toward a louder party/DJ vibe later at night. Check the Common Ground Bar website for current hours and specials.\n\nTo help narrow down the best spot, let me know:\n\n- How many friends are going (especially if you want a booth or couch)\n- What time and day of the week you're planning to go\n- Drink preferences (craft cocktails, beer/wine, or casual pub drinks)\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://www.google.com/maps/dir//143+Perry+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259eb69f2f8c1:0xe4a4a0af51c4354c?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//20+7th+Ave+S,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25992e9f28e8d:0xe297f8f503425e5c?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//55+Little+W+12th+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259c044713729:0x51cecff240c05a5f?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://brassmonkeynyc.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//63+Gansevoort+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259c011c808af:0xad6cc888adc3a816?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://commongroundnyc.com/",
+        "title": "Website"
+      }
+    ],
+    "places": [
+      {
+        "name": "The Otheroom",
+        "address": "143 Perry St"
+      },
+      {
+        "name": "Little Branch",
+        "address": "20 7th Ave S"
+      },
+      {
+        "name": "Brass Monkey",
+        "address": "55 Little W 12th St"
+      },
+      {
+        "name": "Common Ground Bar",
+        "address": "63 Gansevoort St"
+      }
+    ],
+    "fetched_at": "2026-12-13T07:47:14.559Z"
+  }
+}

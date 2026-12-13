@@ -1,0 +1,51 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "cheap eats in the Meatpacking District quiet enough to talk",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+      "latitude": 40.7406,
+      "longitude": -74.008,
+      "radius": 1000
+    },
+    "run": 1,
+    "asOf": "2026-12-13"
+  },
+  "saved_at": "2026-12-13T07:45:21.190Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "cheap eats in the Meatpacking District quiet enough to talk",
+    "run": 1,
+    "text": "For affordable food in the Meatpacking District where you can actually hear yourself talk, Simò Pizza - Meatpacking and Feast on Us are solid bets—just watch out for weekday lunch rushes and late-night bar crowds.\n\nSimò Pizza - Meatpacking (90-92 Gansevoort St): Fast-casual Neapolitan pizza and salads with large marble-top tables. Pizzas and salads generally run around $17–$20 on their regular menu (with some reports of lower/promo pricing), and diners note it stays low-key and easy to chat during quieter evening hours. Open daily, 11 AM–10 PM.\n\nFeast on Us (645 Hudson St # A): A casual neighborhood spot serving rotating sandwiches, wraps, and healthy lunch plates around $15. It is geared toward a daytime crowd rather than a loud nightlife scene. Open Monday–Friday, 11:30 AM–3 PM.\n\nIf you're open to walking a bit outside the Meatpacking core toward Greenwich Village, Mamoun's Falafel (119 MacDougal St) has cheap pitas and platters (roughly $8–$13), though the space is tiny and can get lively during peak hours.\n\nIf you tell me what time of day you're going (lunch, dinner, late night) and how many people are in your group, I can help narrow this down to spots with the best seating and quietest vibe for your exact window.\n\nTo get more features, update your settings\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://www.google.com/maps/dir//90-92+Gansevoort+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25905b0f252f9:0x194beeb43d09013?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://simopizza.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//645+Hudson+St+%23+A,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259bfe5804bbf:0xc48e3f95f37a1e1a?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.feastonus.com/",
+        "title": "Website"
+      }
+    ],
+    "places": [
+      {
+        "name": "Simò Pizza - Meatpacking",
+        "address": "90-92 Gansevoort St"
+      },
+      {
+        "name": "Feast on Us",
+        "address": "645 Hudson St # A"
+      }
+    ],
+    "fetched_at": "2026-12-13T07:44:50.606Z"
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "cheap eats in the Meatpacking District with vegetarian options",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+      "latitude": 40.7406,
+      "longitude": -74.008,
+      "radius": 1000
+    },
+    "run": 0,
+    "asOf": "2026-12-13"
+  },
+  "saved_at": "2026-12-13T07:43:35.148Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "cheap eats in the Meatpacking District with vegetarian options",
+    "run": 0,
+    "text": " Chelsea Market sits right on the edge of the Meatpacking District and is your best bet for budget-friendly, veggie-friendly spots without paying sit-down restaurant prices.\n\nTakumi Taco (75 9th Ave inside Chelsea Market): Japanese-Mexican street food with individual tacos around $4.82 each, plus a bento box deal. Go for the vegetarian Japanese lentil taco, veggie taco with charred corn and black beans, or tofu tinga taco.\n\nVery Fresh Noodles (409 W 15th St inside Chelsea Market): Counter stall making hand-pulled biangbiang noodles to order, with bowls generally around $16.75–$17.50. Their spicy vegan noodles with mock duck and shiitake mushrooms or very spicy vegan dan dan are standouts.\n\nTings (75 9th Ave inside Chelsea Market): Casual Jamaican counter serving quick grab-and-go bites like a $5 veggie patty, alongside hearty sides and wraps such as curry veggies, rice and peas, and mac and cheese.\n\nIf you want to narrow this down, let me know:\n\n- Target budget per person\n- Meal vibe (quick snack vs. full filling meal)\n- Willingness to walk a bit further into Greenwich Village or Chelsea\n\nI can give you more tailored spots and price estimates based on what you're looking for.\n\nTo get more features, update your settings\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://www.google.com/maps/dir//75+9th+Ave,+New+York,+NY+10011/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259bf5cc935ab:0x14374b11034f050?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://takumitaco.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//409+W+15th+St,+New+York,+NY+10011/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259bf609ef01d:0xf9b2b09c373f9058?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://www.veryfreshnoodles.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//75+9th+Ave,+New+York,+NY+10011/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259ce09fa9f3f:0xe4694eb8003f202c?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.chelseamarket.com/directory-all/tings",
+        "title": "Website"
+      }
+    ],
+    "places": [
+      {
+        "name": "Takumi Taco",
+        "address": "75 9th Ave"
+      },
+      {
+        "name": "Very Fresh Noodles",
+        "address": "409 W 15th St"
+      },
+      {
+        "name": "Tings",
+        "address": "75 9th Ave"
+      }
+    ],
+    "fetched_at": "2026-12-13T07:43:30.274Z"
+  }
+}

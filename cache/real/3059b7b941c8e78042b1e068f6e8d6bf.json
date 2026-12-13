@@ -1,0 +1,75 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "date night restaurants in the Meatpacking District quiet enough to talk",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+      "latitude": 40.7406,
+      "longitude": -74.008,
+      "radius": 1000
+    },
+    "run": 0,
+    "asOf": "2026-12-13"
+  },
+  "saved_at": "2026-12-13T07:43:24.680Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "date night restaurants in the Meatpacking District quiet enough to talk",
+    "run": 0,
+    "text": "The Meatpacking District leans loud and high-energy, so the best spots for an easy conversation sit right on its quiet West Village border . Booking an early seating (around 5:30 PM or 6:00 PM) before the dining rooms fill up helps keep noise levels low.\n\nTucked right where Hudson Street meets the Meatpacking District, this cozy Italian spot offers soft lighting, exposed brick, and house-made pasta like cacio e pepe. See the menu and hours on the Osteria Nonnino website.\n\nLocated just minutes away on a quieter cobblestone corner, this seasonal American spot serves market-driven dishes like hiramasa crudo and braised chicken cacciatore in a warm, intimate room. Check hours and reservations on The Mary Lane website.\n\nA short walk into the West Village, Palma pairs organic Italian classics and handmade pasta with a romantic, tucked-away courtyard garden. Explore menus and booking options on the Palma website.\n\nA classic candlelit choice with fireplaces and live piano, suited for a slower, more formal evening. Details and reservations are available on the One if by Land, Two if by Sea website.\n\nTo narrow down the best spot for you, share your:\n\n- Budget or preferred cuisine\n- Day of the week and ideal dinner time\n- Preference for cozy casual versus dressed-up romantic\n\nTo get more features, update your settings\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://www.google.com/maps/dir//637+Hudson+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c2593ffb8575bb:0x595f97d975458948?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://www.osterianonnino.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//99+Bank+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c2596adc65fabd:0xfcbb8a5e97323af4?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.themarylanenyc.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//28+Cornelia+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25993b75afcc3:0xfbb05d3ab4816fa5?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.palmanyc.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//17+Barrow+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259938fdac797:0x4e32d9fa927cb0b9?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://www.oneifbyland.com/",
+        "title": "Website"
+      }
+    ],
+    "places": [
+      {
+        "name": "Osteria Nonnino",
+        "address": "637 Hudson St"
+      },
+      {
+        "name": "The Mary Lane",
+        "address": "99 Bank St"
+      },
+      {
+        "name": "Palma",
+        "address": "28 Cornelia St"
+      },
+      {
+        "name": "One if by Land, Two if by Sea",
+        "address": "17 Barrow St"
+      }
+    ],
+    "fetched_at": "2026-12-13T07:43:18.718Z"
+  }
+}

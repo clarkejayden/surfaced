@@ -1,0 +1,63 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "I'm looking for a good date night restaurant in the Meatpacking District that takes reservations. Where would you suggest?",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+      "latitude": 40.7406,
+      "longitude": -74.008,
+      "radius": 1000
+    },
+    "run": 0,
+    "asOf": "2026-12-13"
+  },
+  "saved_at": "2026-12-13T07:43:30.272Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "I'm looking for a good date night restaurant in the Meatpacking District that takes reservations. Where would you suggest?",
+    "run": 0,
+    "text": " Sirrah and Salinas Restaurant are great date night spots in and around the Meatpacking District that take reservations.\n\nA moody French steakhouse with velvet drapes, chandeliers, and a four-course dinner prix fixe that includes unlimited fries. You can book a table on Sirrah's website.\n\nOffers low-lit, candlelit Spanish dining with a stone fireplace and a glass-roofed garden room. Great for sharing tapas, paella, and drinks—check out Salinas Restaurant for dinner reservations (note that reservations generally have a 90-minute dining limit).\n\nA cozy Italian spot and wine bar with exposed brick, warm lighting, handmade pasta, and a strong wine list. Browse details and book via Felice on Hudson.\n\nTo help narrow down the best spot, tell me:\n\n- Vibe & noise level (quiet and tucked-away vs. lively and upbeat)\n- Food & drink preferences (steaks, pasta, tapas, cocktails, wine)\n- Rough budget per person\n\nI can match you with the right place and help check availability if you share a target date and time.\n\nTo get more features, update your settings\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://www.google.com/maps/dir//1+Little+W+12th+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259e78625555d:0xc21dc75b1665c154?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://sirrahny.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//136+9th+Ave,+New+York,+NY+10011/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259b92fa3c71d:0xb8dbc9965cf2d536?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://www.salinasnyc.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//615+Hudson+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25932896b79cb:0x18de14309e1cd173?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.felicerestaurants.com/felice-hudson/",
+        "title": "Website"
+      }
+    ],
+    "places": [
+      {
+        "name": "Sirrah",
+        "address": "1 Little W 12th St"
+      },
+      {
+        "name": "Salinas Restaurant",
+        "address": "136 9th Ave"
+      },
+      {
+        "name": "Felice on Hudson",
+        "address": "615 Hudson St"
+      }
+    ],
+    "fetched_at": "2026-12-13T07:43:24.683Z"
+  }
+}

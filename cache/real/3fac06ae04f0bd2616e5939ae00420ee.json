@@ -1,0 +1,71 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "Where can I grab a quick lunch in the Meatpacking District that's open late. Give me a few options.",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+      "latitude": 40.7406,
+      "longitude": -74.008,
+      "radius": 1000
+    },
+    "run": 0,
+    "asOf": "2026-12-13"
+  },
+  "saved_at": "2026-12-13T07:44:13.762Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "Where can I grab a quick lunch in the Meatpacking District that's open late. Give me a few options.",
+    "run": 0,
+    "text": "For a quick bite around the Meatpacking District that stays open late into the night, check out these spots:\n\nRosetta Pizza (304 W 14th St): Casual counter-service spot serving slices, pies, wraps, and hot subs. Open from 10 AM until 2 AM on Sundays and Mondays–Wednesdays, and until 4 AM Thursday–Saturday.\n\nBrass Monkey (55 Little W 12th St): Laid-back multi-level pub right in the Meatpacking District with burgers, flatbreads, and pub fare. Opens at 1 PM on Sundays (12 PM most other days) and stays open until 2 AM on Sundays, Mondays, and Tuesdays (later later in the week).\n\nNY GRILL AND DELI (79 Greenwich Ave): No-frills deli and grill offering hot sandwiches, chopped cheese, salads by the pound, and smoothies. Open 24 hours a day.\n\nNeighborhood deli and cafe with hot and cold sandwiches, wraps, and quick snacks. Open 24 hours a day.\n\nTo get more features, update your settings\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://www.google.com/maps/dir//304+W+14th+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259be4c6e6b6f:0xa2e785f0723ab3b7?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.rosettapizzany.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//55+Little+W+12th+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259c044713729:0x51cecff240c05a5f?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://brassmonkeynyc.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//79+Greenwich+Ave,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259c0b4ad76f3:0xae8251c31a068f13?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://nygrillanddeli79.dine.online/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//130+9th+Ave,+New+York,+NY+10011/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259697b6a0cdd:0x3e3cb1fcfe7589d?entry=s",
+        "title": "Directions"
+      }
+    ],
+    "places": [
+      {
+        "name": "Rosetta Pizza",
+        "address": "304 W 14th St"
+      },
+      {
+        "name": "Brass Monkey",
+        "address": "55 Little W 12th St"
+      },
+      {
+        "name": "NY GRILL AND DELI",
+        "address": "79 Greenwich Ave"
+      },
+      {
+        "name": "Cafe & deli corp",
+        "address": "130 9th Ave"
+      }
+    ],
+    "fetched_at": "2026-12-13T07:44:07.897Z"
+  }
+}

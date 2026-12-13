@@ -1,0 +1,79 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "I'm looking for a good date night restaurant in the Meatpacking District with good vegetarian options. Where would you suggest?",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+      "latitude": 40.7406,
+      "longitude": -74.008,
+      "radius": 1000
+    },
+    "run": 1,
+    "asOf": "2026-12-13"
+  },
+  "saved_at": "2026-12-13T07:44:44.187Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "I'm looking for a good date night restaurant in the Meatpacking District with good vegetarian options. Where would you suggest?",
+    "run": 1,
+    "text": "For a Meatpacking District date night with strong vegetarian options, Serafina Meatpacking is a great fit right in the area, while Shukette (just north in Chelsea) and Wild or Nerea (just south in the Village) are very close options if you want a slightly different vibe.\n\n#### At a Glance\n\n| Restaurant | Neighborhood | Style / Vibe | Est. Price Range | Rating |\n| --- | --- | --- | --- | --- |\n| Serafina Meatpacking | Meatpacking District | Cozy, romantic, lively Italian townhouse | $30–$90 | 4.2 ★ (1,688) |\n| Shukette | Chelsea (just north) | Energetic, buzzy Middle Eastern / chef's counter | $50–$100 | 4.8 ★ (5,544) |\n| Wild | Greenwich / West Village | Rustic, cozy farmhouse-chic (100% gluten-free) | $20–$70 | 4.6 ★ (3,206) |\n| Nerea | West Village | Intimate, refined Italian & seafood | $40–$100 | 4.5 ★ (504) |\n\n#### Top Recommendations\n\n##### In the Meatpacking District\n\n7 9th Ave, New York, NY 10014\n\n- Why it works for date night: Set inside a multi-story exposed-brick townhouse with booths, warm lighting, cocktails, and wine; reviewers note the music isn't overpowering and it feels cozy and romantic.\n- Vegetarian highlights: Dedicated vegetarian and vegan options alongside classic pastas and thin-crust pizzas, including Eggplant Parmigiana ($27), Spaghetti Squash with sautéed veggies and pine nuts ($27), Risotto Porcini ($29), and Ricotta & Porcini Ravioli ($27).\n- Good to know: Dinner reservations are recommended, especially for Friday and Saturday nights.\n\n##### Right Next Door (Easy Walks)\n\n230 9th Ave, New York, NY 10001\n\n- Why it works for date night: High-energy, vibrant Levantine sharing plates with great cocktails and a lively atmosphere—best if you want something energetic rather than quiet.\n- Vegetarian highlights: Vegetable-forward menu where vegetables aren't an afterthought, including Roasted Cauliflower with tahini and medjool date ($18), Kataifi Wrapped Halloumi ($16), house breads, and dips like Beet Tzatziki ($12) and Parsnip ($12).\n- Good to know: Dinner-only hours (Mon–Sat 5:00 PM–11:00 PM, Sun 4:00 PM–10:00 PM); book ahead or aim for early counter/bar walk-ins.\n\n535 Hudson St, New York, NY 10014\n\n- Why it works for date night: Intimate, rustic, and warm with creative pizzas, pastas, and cocktails.\n- Vegetarian highlights: Plenty of vegetarian and vegan-friendly comfort dishes—such as Butternut Squash Ravioli ($26) and creative pizzas—on a 100% gluten-free menu.\n\n89 Greenwich Ave, New York, NY 10014\n\n- Why it works for date night: A smaller, romantic setting with thoughtful cocktails and wine for an unhurried dinner for two.\n- Vegetarian highlights: Reviewers highlight vegetarian-friendly pastas and starters alongside the restaurant's broader Italian and seafood menu.\n\nMeatpacking District\n\nNearby\n\nTo narrow this down to the right spot, let me know:\n\n- Preferred vibe (quiet and intimate vs. lively and buzzy)\n- Target budget per person\n- Whether vegan options are also needed alongside vegetarian dishes\n\nI can help you pick the best fit and check what to expect for booking.\n\nTo get more features, update your settings\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://www.yelp.com/search?find_desc=Vegetarian+Friendly&find_loc=Brooklyn%2C+NY",
+        "title": "Vegetarian Friendly Brooklyn, NY - Yelp"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//7+9th+Ave,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259c0099e6e47:0xf411458d82f39bb5?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.serafinarestaurant.com/meatpacking",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//230+9th+Ave,+New+York,+NY+10001/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259a8a3d9a6b9:0xa91f343a1ae86384?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://www.shukettenyc.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//535+Hudson+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25994b4f25379:0xfc3ba7dd257e3760?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.wildrestaurantnyc.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//89+Greenwich+Ave,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259830de8aa3f:0xe2f87365d4efc6e2?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.nereanyc.com/",
+        "title": "Website"
+      }
+    ],
+    "places": [
+      {
+        "name": "Serafina Meatpacking",
+        "address": "7 9th Ave"
+      },
+      {
+        "name": "Shukette",
+        "address": "230 9th Ave"
+      },
+      {
+        "name": "Wild",
+        "address": "535 Hudson St"
+      },
+      {
+        "name": "Nerea",
+        "address": "89 Greenwich Ave"
+      }
+    ],
+    "fetched_at": "2026-12-13T07:44:38.549Z"
+  }
+}

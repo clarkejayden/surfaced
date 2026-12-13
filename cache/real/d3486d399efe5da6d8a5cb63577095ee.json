@@ -1,0 +1,87 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "I need a restaurant for a group dinner of about 8 people in the Meatpacking District that's open late. What are my best options?",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+      "latitude": 40.7406,
+      "longitude": -74.008,
+      "radius": 1000
+    },
+    "run": 1,
+    "asOf": "2026-12-13"
+  },
+  "saved_at": "2026-12-13T07:45:25.374Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "I need a restaurant for a group dinner of about 8 people in the Meatpacking District that's open late. What are my best options?",
+    "run": 1,
+    "text": "For a group dinner of around 8 in the Meatpacking District that stays open late, your best bets are lively spots with big menus, shareable plates, and late-evening hours (11:00 PM or later).\n\nPastis (52 Gansevoort St) — Iconic Parisian bistro with a high-energy dining room and classic crowd-pleasers like steak frites, raw bar items, and escargot. Open until 11:00 PM Sun–Thu and midnight Fri–Sat. ($30–90)\n\nBuddakan (75 9th Ave) — Lavish, dramatic space built around a big communal table and shareable Asian dishes, making it great for groups. Open until 11:00 PM Sun–Thu and midnight Fri–Sat. ($100+)\n\nSTK Steakhouse (412 W 15th St) — Sleek, high-music steakhouse with large-format cuts, shareable sides, and late-night energy. Open until 11:00 PM Sun–Wed and midnight Thu–Sat. ($100+)\n\nMēdüzā Mediterrania New York (657 Hudson St) — Trendy Mediterranean spot with shareable mezze, seafood, and late-night hours (open until midnight Sun–Tue, 12:30 AM Wed–Thu, and 1:30 AM Fri–Sat; kitchen hours typically wind down about an hour earlier). ($100+)\n\nBrass Monkey (55 Little W 12th St) — Casual, multi-level neighborhood pub with hearty American/Celtic fare (burgers, flatbreads, pub classics) and open very late (2:00 AM Sun–Tue, 3:00 AM Wed–Thu, 4:00 AM Fri–Sat). Note that walk-in groups are welcomed, though group reservations aren't taken on weekends. ($10–40)\n\nBecause 8 people is right on the line for large-party policies or set menus at upscale Meatpacking spots, booking ahead—and checking whether the kitchen stays open as late as the bar—is smart.\n\nTo narrow this down for your group, let me know:\n\n- Day of the week and target dinner time\n- Vibe & budget (lively/upscale vs. casual pub)\n- Any dietary restrictions or menu preferences (steaks, seafood, shareable plates)\n\nI can tailor the best picks and check what fits your timing.\n\nTo get more features, update your settings\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://www.google.com/maps/dir//52+Gansevoort+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259bff5c54ff1:0x283591a50cf2a14d?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://request.usestring.ai/v1/search/link/v1.eyJwIjoiL2dvdG8_dXJsPUNBRVNtZ0VCeENKRjF6QkNwUGNHTHBCM0I4NDk2dWYzSGpnVHVSSUVuTTgzRmVyXzdUM2ZtVENTNUhqRVM3Z3FHaUpQT1MyeGo3Mm5aNGpsb3pNOFoyVThRajdqSk1uaDRXLXY2R2tIbEFJT0YxcnVxRTVaczFvazVHU1BxOS1jSl9BeTVtWG0yVUZEWWJZRHM1WlQteGgwbHg4ZGpYZU5VSE1sNGJnVnctX0RvMmplVFFSNktJeDJwN2hldjJIY0lJcWtFb2NVd0pSbXVNbFI1bHBLIiwiYyI6InVzIiwidCI6MTc5NzE0NzkxOX0.FJomrmyq4h6hPoRHmsBCog",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//75+9th+Ave,+New+York,+NY+10011/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259bf3e57060b:0x4f1608274f5e6fe6?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.buddakannyc.com/?utm_source=GoogleBusinessProfile&utm_medium=Website&utm_campaign=MapLabs",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//412+W+15th+St,+New+York,+NY+10011/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259c012e7ed43:0xfd48015ba4abad66?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://stksteakhouse.com/location/nyc-chelsea/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//657+Hudson+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259220ba10179:0xaa90d62ae42cb2a6?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://restaurants.meduza33.com/en/meduza-mediterranean-cuisine/657-hudson-st-new-york/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//55+Little+W+12th+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259c044713729:0x51cecff240c05a5f?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://brassmonkeynyc.com/",
+        "title": "Website"
+      }
+    ],
+    "places": [
+      {
+        "name": "Pastis",
+        "address": "52 Gansevoort St"
+      },
+      {
+        "name": "Buddakan",
+        "address": "75 9th Ave"
+      },
+      {
+        "name": "STK Steakhouse",
+        "address": "412 W 15th St"
+      },
+      {
+        "name": "Mēdüzā Mediterrania New York",
+        "address": "657 Hudson St"
+      },
+      {
+        "name": "Brass Monkey",
+        "address": "55 Little W 12th St"
+      }
+    ],
+    "fetched_at": "2026-12-13T07:45:12.371Z"
+  }
+}

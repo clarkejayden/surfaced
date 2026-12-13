@@ -1,0 +1,63 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "quick lunch spots in the Meatpacking District with vegetarian options",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+      "latitude": 40.7406,
+      "longitude": -74.008,
+      "radius": 1000
+    },
+    "run": 2,
+    "asOf": "2026-12-13"
+  },
+  "saved_at": "2026-12-13T07:46:54.059Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "quick lunch spots in the Meatpacking District with vegetarian options",
+    "run": 2,
+    "text": " Locanut and Desi flavors Deli are quick counter-serve spots near the Meatpacking District with strong vegetarian options.\n\nCounter-serve spot with organic, allergen-free bowls and grab-and-go items like the Quinoa Veggie Power Bowl and Roasted Veggies & Tzatziki Bowl. Open 9 AM–9:45 PM Mon–Fri and 10 AM–9:45 PM Sat–Sun.\n\nNo-frills counter joint serving budget-friendly Indian vegetarian combo plates and dishes like palak paneer, aloo gobhi, and choley kabool. Open 24 hours daily.\n\nCasual, dedicated gluten-free eatery nearby in the West Village with vegetarian pizzas, pastas, and salads. Open 10 AM–10:30 PM daily.\n\nIf you tell me your budget or vibe preference (grab-and-go vs. sit-down), I can narrow down the best spot for your lunch.\n\nTo get more features, update your settings\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://www.google.com/maps/dir//361+W+17th+St,+New+York,+NY+10011/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c2597b417d095d:0xf715c6a6e4f1d746?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.locanut.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//165+9th+Ave,+New+York,+NY+10011/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259b90d8842af:0x5c4affe352ecdb5c?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://desiflavorsdeli.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//535+Hudson+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25994b4f25379:0xfc3ba7dd257e3760?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.wildrestaurantnyc.com/",
+        "title": "Website"
+      }
+    ],
+    "places": [
+      {
+        "name": "Locanut",
+        "address": "361 W 17th St"
+      },
+      {
+        "name": "Desi flavors Deli",
+        "address": "165 9th Ave"
+      },
+      {
+        "name": "Wild",
+        "address": "535 Hudson St"
+      }
+    ],
+    "fetched_at": "2026-12-13T07:46:48.156Z"
+  }
+}

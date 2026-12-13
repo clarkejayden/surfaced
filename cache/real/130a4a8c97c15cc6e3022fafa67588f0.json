@@ -1,0 +1,63 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "restaurants for a group of 8 in the Meatpacking District open late",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+      "latitude": 40.7406,
+      "longitude": -74.008,
+      "radius": 1000
+    },
+    "run": 2,
+    "asOf": "2026-12-13"
+  },
+  "saved_at": "2026-12-13T07:46:31.422Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "restaurants for a group of 8 in the Meatpacking District open late",
+    "run": 2,
+    "text": "Here are spots in or right by the Meatpacking District that stay open into the evening and can work for a group of 8:\n\nPastis (52 Gansevoort St) — Classic French brasserie open until 11 PM Sun–Thu and midnight Fri–Sat. Good for groups looking for steak frites, raw bar items, and a lively scene, though booking ahead for 8 is smart.\n\nThe Living Room (848 Washington St, at The Standard, High Line) — Casual lounge open daily until 11 PM with small plates, burgers, and cocktails. Better suited to a relaxed hangout and lighter bites than a full sit-down feast for 8.\n\nCatch (21 9th Ave) — Trendy seafood, sushi, and steak spot open until 10:15 PM daily. Works well for a group night out with shareable plates, with reservations recommended.\n\nSince a party of 8 is on the larger side for late dining, calling ahead or booking online is a good move to confirm table availability.\n\nTo get more features, update your settings\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://www.google.com/maps/dir//52+Gansevoort+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259bff5c54ff1:0x283591a50cf2a14d?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://pastisnyc.com/?utm_source=GoogleBusinessProfile&utm_medium=Website&utm_campaign=MapLabs",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//848+Washington+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259000500626d:0xf2cd563def7c300d?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.standardhotels.com/new-york/features/the-living-room",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//21+9th+Ave,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259bf8beb1109:0xc0125ca4bb571bb5?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.catchrestaurants.com/location/catch-nyc/",
+        "title": "Website"
+      }
+    ],
+    "places": [
+      {
+        "name": "Pastis",
+        "address": "· Opens 10 AM"
+      },
+      {
+        "name": "The Living Room",
+        "address": "· Opens 11 AM"
+      },
+      {
+        "name": "Catch",
+        "address": "· Opens 5 PM"
+      }
+    ],
+    "fetched_at": "2026-12-13T07:46:26.046Z"
+  }
+}

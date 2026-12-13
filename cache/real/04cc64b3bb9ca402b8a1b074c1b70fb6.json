@@ -1,0 +1,87 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "restaurants for a group of 8 in the Meatpacking District",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+      "latitude": 40.7406,
+      "longitude": -74.008,
+      "radius": 1000
+    },
+    "run": 0,
+    "asOf": "2026-12-13"
+  },
+  "saved_at": "2026-12-13T07:43:47.143Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "restaurants for a group of 8 in the Meatpacking District",
+    "run": 0,
+    "text": "Several spots in New York City's Meatpacking District work well for a group of eight, depending on your vibe and budget:\n\nMulti-level townhouse Italian with thin-crust pizzas, pastas, vegan/vegetarian options, and private rooms with plaza views; reviewers note it handles large parties well. Typically $30–$90 per person. Check Serafina Meatpacking for reservations and details.\n\nClassic American brasserie at The Standard, High Line, with a lively dining room and private dining options for bigger crews. Typically $30–$90 per person.\n\nBustling French bistro with a crowd-pleasing menu and plenty of energy for a group night out. Typically $30–$90 per person.\n\nMoody, dramatic Asian-fusion spot known for large tables and shareable plates, though dining room noise can run high. Typically $100+ per person.\n\nHigh-energy seafood and steak spot offering group tables, cabanas, and private dining spaces. Typically $100+ per person.\n\nQuick tip for a group of 8: Book well ahead—especially on weekends—and check if the restaurant uses a set/prix-fixe menu or automatic gratuity for parties of six or more.\n\nTo narrow this down for your group, share:\n\n- Vibe or occasion (casual catch-up, lively night out, celebratory dinner)\n- Target budget per person\n- Meal time (brunch, dinner, late night)\n\nTo get more features, update your settings\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://www.google.com/maps/dir//7+9th+Ave,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259c0099e6e47:0xf411458d82f39bb5?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.serafinarestaurant.com/meatpacking",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//The+Standard,+High+Line,+848+Washington+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259c06677ef37:0x5707f22fe7137aa2?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.thestandardgrill.com/?utm_source=google&utm_campaign=google_my_business&utm_medium=organic",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//52+Gansevoort+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259bff5c54ff1:0x283591a50cf2a14d?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://pastisnyc.com/?utm_source=GoogleBusinessProfile&utm_medium=Website&utm_campaign=MapLabs",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//75+9th+Ave,+New+York,+NY+10011/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259bf3e57060b:0x4f1608274f5e6fe6?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.buddakannyc.com/?utm_source=GoogleBusinessProfile&utm_medium=Website&utm_campaign=MapLabs",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//21+9th+Ave,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259bf8beb1109:0xc0125ca4bb571bb5?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.catchrestaurants.com/location/catch-nyc/",
+        "title": "Website"
+      }
+    ],
+    "places": [
+      {
+        "name": "Serafina Meatpacking",
+        "address": "7 9th Ave"
+      },
+      {
+        "name": "The Standard Grill",
+        "address": "The Standard, High Line, 848 Washington St"
+      },
+      {
+        "name": "Pastis",
+        "address": "52 Gansevoort St"
+      },
+      {
+        "name": "Buddakan",
+        "address": "75 9th Ave"
+      },
+      {
+        "name": "Catch",
+        "address": "21 9th Ave"
+      }
+    ],
+    "fetched_at": "2026-12-13T07:43:41.030Z"
+  }
+}

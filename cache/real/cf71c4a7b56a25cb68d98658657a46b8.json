@@ -1,0 +1,75 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "cheap eats in the Meatpacking District",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+      "latitude": 40.7406,
+      "longitude": -74.008,
+      "radius": 1000
+    },
+    "run": 1,
+    "asOf": "2026-12-13"
+  },
+  "saved_at": "2026-12-13T07:44:49.475Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "cheap eats in the Meatpacking District",
+    "run": 1,
+    "text": "You can get great meals around the Meatpacking District (and right next door in Chelsea Market) for around $10–$20 without blowing your budget.\n\nStreet-style tacos, mulas, and quesadillas on handmade tortillas with lines that move fast. Grab a couple of adobada or nopal tacos or a breakfast burrito on weekday mornings. Check out the LOS TACOS No.1 Chelsea Market Page (75 9th Ave, inside Chelsea Market).\n\nFrench baguette sandwiches, crepes, and coffee tucked on West 15th Street near the neighborhood border. Classic options like Le Jambon Beurre start right around $11–$12, with crepes around $7. See the menu on the La Sandwicherie NYC Website (239 W 15th St).\n\nGluten-free Korean kimbap rolls, triangle rice balls, and rice bowls tucked into the lower-level Pearl River Mart Foods area inside Chelsea Market. Visit the Kimbap Lab Website (Lower Level, 75 9th Ave).\n\nFast-casual burgers, melts, and shakes made with local ingredients inside Chelsea Market. A grilled cheese or single burger/melt helps keep the bill on the lower end. Browse options on the Creamline NYC Website (75 9th Ave).\n\nIf you tell me your target budget per person, meal time, and dietary preferences, I can narrow this down to the best specific orders and spots.\n\nTo get more features, update your settings\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://www.google.com/maps/dir//75+9th+Ave,+New+York,+NY+10011/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25b5ac3fc353f:0xfe04b102174ebfc0?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.lostacos1.com/location/los-tacos-chelsea-market/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//239+W+15th+St,+New+York,+NY+10011/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259f2e5a9ae49:0x32ba076e8331b6c6?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.lasandwicherienyc.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//Lower+Level,+75+9th+Ave,+New+York,+NY+10011/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c2590e7f4a26eb:0x59185b060fff8e39?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://www.kimbaplab.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//75+9th+Ave,+New+York,+NY+10011/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259bf5cc9a40d:0xd8d6994d2cd1ca99?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.creamlinenyc.com/",
+        "title": "Website"
+      }
+    ],
+    "places": [
+      {
+        "name": "Los Tacos No.1",
+        "address": "75 9th Ave"
+      },
+      {
+        "name": "La Sandwicherie Chelsea",
+        "address": "239 W 15th St"
+      },
+      {
+        "name": "Kimbap Lab",
+        "address": "Lower Level, 75 9th Ave"
+      },
+      {
+        "name": "Creamline",
+        "address": "75 9th Ave"
+      }
+    ],
+    "fetched_at": "2026-12-13T07:44:44.817Z"
+  }
+}

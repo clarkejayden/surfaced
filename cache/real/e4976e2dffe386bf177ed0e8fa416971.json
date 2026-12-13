@@ -1,0 +1,87 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "restaurants for a group of 8 in the Meatpacking District",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+      "latitude": 40.7406,
+      "longitude": -74.008,
+      "radius": 1000
+    },
+    "run": 1,
+    "asOf": "2026-12-13"
+  },
+  "saved_at": "2026-12-13T07:45:07.950Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "restaurants for a group of 8 in the Meatpacking District",
+    "run": 1,
+    "text": "Great spots in the Meatpacking District for a group of 8 depend on the vibe and menu you want—many feature large tables, family-style plates, or lively scenes that fit bigger parties well:\n\nKnown for a dramatic dining room, shareable Asian-inspired dishes, and a central communal table setup that works well for groups.\n\nA high-energy steakhouse with shareable cuts, sides, and a lively atmosphere suited to celebratory or night-out groups.\n\nA classic neighborhood brasserie and American spot offering roomy tables and crowd-pleasing menu options.\n\nA laid-back, group-friendly American spot with comfort food and space for larger parties.\n\nYou can browse group-friendly options and check availability on OpenTable's Meatpacking District Group Guide or Tripadvisor's Meatpacking District Large Groups List.\n\nIf you share a bit more about your plans, I can help narrow down the best spots and check availability:\n\n- Occasion or vibe (casual dinner, birthday, business meal, lively scene)\n- Budget or cuisine preferences\n- Target date and time\n\nTo get more features, update your settings\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://www.opentable.com/features/best-restaurants-for-groups-meatpacking-district-ny",
+        "title": "56 Best Restaurants for Groups in Meatpacking District | OpenTable"
+      },
+      {
+        "url": "https://www.tripadvisor.com/Restaurants-g60763-zfn7212958-zfp9-New_York_City_New_York.html",
+        "title": "Large groups Restaurants in Meatpacking District - Tripadvisor"
+      },
+      {
+        "url": "https://m.yelp.com/search?find_desc=Restaurants+For+Large+Groups&find_loc=Meatpacking+District%2C+Manhattan%2C+NY",
+        "title": "Best Restaurants For Large Groups near Meatpacking District ... - Yelp"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//75+9th+Ave,+New+York,+NY+10011/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259bf3e57060b:0x4f1608274f5e6fe6?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.buddakannyc.com/?utm_source=GoogleBusinessProfile&utm_medium=Website&utm_campaign=MapLabs",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//412+W+15th+St,+New+York,+NY+10011/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259c012e7ed43:0xfd48015ba4abad66?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://stksteakhouse.com/location/nyc-chelsea/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//The+Standard,+High+Line,+848+Washington+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259c06677ef37:0x5707f22fe7137aa2?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.thestandardgrill.com/?utm_source=google&utm_campaign=google_my_business&utm_medium=organic",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//31+8th+Ave,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259957d5092bd:0x6e0cd41bbb63ea30?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://tavernonjane.com/",
+        "title": "Website"
+      }
+    ],
+    "places": [
+      {
+        "name": "Buddakan",
+        "address": "75 9th Ave"
+      },
+      {
+        "name": "STK Steakhouse",
+        "address": "412 W 15th St"
+      },
+      {
+        "name": "The Standard Grill",
+        "address": "The Standard, High Line, 848 Washington St"
+      },
+      {
+        "name": "Tavern on Jane",
+        "address": "31 8th Ave"
+      }
+    ],
+    "fetched_at": "2026-12-13T07:45:00.728Z"
+  }
+}

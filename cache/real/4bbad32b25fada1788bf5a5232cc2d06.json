@@ -1,0 +1,75 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "quick lunch spots in the Meatpacking District that take reservations",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+      "latitude": 40.7406,
+      "longitude": -74.008,
+      "radius": 1000
+    },
+    "run": 0,
+    "asOf": "2026-12-13"
+  },
+  "saved_at": "2026-12-13T07:44:10.012Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "quick lunch spots in the Meatpacking District that take reservations",
+    "run": 0,
+    "text": "Several casual spots in and right along the border of the Meatpacking District serve lunch quickly and accept reservations:\n\nCafe Luna West Village — Cozy café on Hudson St (just south of the Meatpacking District) serving sandwiches, wraps, salads, and all-day breakfast with quick service and sidewalk seating; typically $20–$30 per person.\n\nFriedman's — Casual luncheonette at Chelsea Market (75 9th Ave) known for quick service, sandwiches, burgers, and extensive gluten-free options; typically $20–$30 per person.\n\nSerafina Meatpacking — Lively spot on 9th Ave with thin-crust pizzas, pastas, and salads and fast service for a sit-down lunch; typically $30–$90 per person.\n\nThe Living Room — Relaxed lounge off the main entrance of The Standard, High Line on Washington St for coffee, small plates, and casual bites.\n\nMany fast-casual staples in the area—like Shake Shack, Feast on Us, and Los Tacos No. 1—are walk-in or counter-service only rather than reservation-based.\n\nTo get more features, update your settings\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://www.google.com/maps/dir//628+Hudson+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c2596fcedfcf91:0xf0952161b4afbde?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://www.cafelunanewyork.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//75+9th+Ave,+New+York,+NY+10011/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259bf144c69c3:0x8bf25365a3f9efc8?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.friedmansrestaurant.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//7+9th+Ave,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259c0099e6e47:0xf411458d82f39bb5?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.serafinarestaurant.com/meatpacking",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//848+Washington+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259000500626d:0xf2cd563def7c300d?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.standardhotels.com/new-york/features/the-living-room",
+        "title": "Website"
+      }
+    ],
+    "places": [
+      {
+        "name": "Cafe Luna West Village",
+        "address": "628 Hudson St"
+      },
+      {
+        "name": "Friedman's",
+        "address": "75 9th Ave"
+      },
+      {
+        "name": "Serafina Meatpacking",
+        "address": "7 9th Ave"
+      },
+      {
+        "name": "The Living Room",
+        "address": "848 Washington St"
+      }
+    ],
+    "fetched_at": "2026-12-13T07:44:02.737Z"
+  }
+}

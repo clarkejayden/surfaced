@@ -1,0 +1,63 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "I want to go out for drinks with friends at a bar in the Meatpacking District with good vegetarian options. Which bars would you recommend?",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+      "latitude": 40.7406,
+      "longitude": -74.008,
+      "radius": 1000
+    },
+    "run": 0,
+    "asOf": "2026-12-13"
+  },
+  "saved_at": "2026-12-13T07:44:29.136Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "I want to go out for drinks with friends at a bar in the Meatpacking District with good vegetarian options. Which bars would you recommend?",
+    "run": 0,
+    "text": "For drinks and vegetarian bites in or right next to the Meatpacking District, White Maize + and The Mary Lane are strong options, while Bangkok Supper Club sits just south near the neighborhood border.\n\nA cozy Venezuelan spot with a lively bar area, craft cocktails, and plenty of vegetarian and vegan options—including tequeños, mandocas, and Parrilla Vegetariana or Pabellón Vegetariano arepas. Check out details on the White Maize + website.\n\nLocated just south in the West Village, this seasonal American spot features a curved wooden bar, strong cocktails, and well-liked vegetarian choices like King Trumpet Mushroom Tartare and burrata. Visit The Mary Lane website for menus and hours.\n\nJust south of the Meatpacking District, this stylish spot offers a praised cocktail program and walk-in bar seating alongside creative meat-free plates like grilled mushroom salad and grilled eggplant or green beans. Browse offerings on the Bangkok Supper Club website.\n\nShare a few details so I can narrow down the best spot for your crew:\n\n- Vibe & scene (casual bar hangout, lively cocktail lounge, or sit-down dinner with drinks)\n- Group size\n- Dietary preferences (strictly vegetarian, vegan, or gluten-free)\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://www.google.com/maps/dir//228+W+18th+St,+New+York,+NY+10011/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25916f66ff543:0x7b493f73a53bde4d?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.whitemaizechelsea.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//99+Bank+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c2596adc65fabd:0xfcbb8a5e97323af4?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.themarylanenyc.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//641+Hudson+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259350ea1dbbd:0xa4414d5a0ffb0e7a?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.bangkoksupperclubnyc.com/",
+        "title": "Website"
+      }
+    ],
+    "places": [
+      {
+        "name": "White Maize +",
+        "address": "228 W 18th St"
+      },
+      {
+        "name": "The Mary Lane",
+        "address": "99 Bank St"
+      },
+      {
+        "name": "Bangkok Supper Club",
+        "address": "641 Hudson St"
+      }
+    ],
+    "fetched_at": "2026-12-13T07:44:22.753Z"
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "quick lunch spots in the Meatpacking District open late",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+      "latitude": 40.7406,
+      "longitude": -74.008,
+      "radius": 1000
+    },
+    "run": 0,
+    "asOf": "2026-12-13"
+  },
+  "saved_at": "2026-12-13T07:44:04.804Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "quick lunch spots in the Meatpacking District open late",
+    "run": 0,
+    "text": "For a quick lunch spot in or right next to the Meatpacking District that stays open into the evening, Chelsea Market (75 9th Ave) is your most reliable bet—the concourse runs from 7:00 AM to 10:00 PM daily, though individual stalls keep their own hours.\n\nLos Tacos No. 1: Counter-service tacos, quesadillas, and mulas inside Chelsea Market, open daily from 11:00 AM to 10:00 PM. The line moves fast, even when it wraps around.\n\nCreamline: Fast-casual burgers, chopped cheese, chicken sandwiches, and milkshakes on the Chelsea Market concourse, open 11:00 AM–8:00 PM (Sun–Thu) and 11:00 AM–9:00 PM (Fri–Sat).\n\n(Note: Most quick-casual counters around here close earlier than late-night sit-down restaurants, so if you're looking past 9 or 10 PM, sit-down spots like those listed on OpenTable's Meatpacking District Late Night guide tend to stay open later.)\n\nIf you share what time you're planning to go and any dietary or budget preferences, I can narrow this down to spots that match your exact window.\n\nTo get more features, update your settings\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://www.lostacos1.com/location/los-tacos-chelsea-market/",
+        "title": "Chelsea Market | Hours + Location | Taquerias in New York City"
+      },
+      {
+        "url": "https://www.chelseamarket.com/directory-all/creamline",
+        "title": "Creamline - Chelsea Market"
+      },
+      {
+        "url": "https://www.opentable.com/features/best-late-night-dining-restaurants-meatpacking-district-ny",
+        "title": "Best Restaurants for Late Night Dining in Meatpacking District"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//75+9th+Ave,+New+York,+NY+10011/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25b5ac3fc353f:0xfe04b102174ebfc0?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//75+9th+Ave,+New+York,+NY+10011/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259bf5cc9a40d:0xd8d6994d2cd1ca99?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.creamlinenyc.com/",
+        "title": "Website"
+      }
+    ],
+    "places": [
+      {
+        "name": "Los Tacos No. 1",
+        "address": "· Opens 11 AM"
+      },
+      {
+        "name": "Creamline",
+        "address": "· Opens 11 AM"
+      }
+    ],
+    "fetched_at": "2026-12-13T07:43:59.495Z"
+  }
+}

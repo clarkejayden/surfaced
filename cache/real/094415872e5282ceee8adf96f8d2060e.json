@@ -1,0 +1,75 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "I want to go out for drinks with friends at a bar in the Meatpacking District with good vegetarian options. Which bars would you recommend?",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+      "latitude": 40.7406,
+      "longitude": -74.008,
+      "radius": 1000
+    },
+    "run": 1,
+    "asOf": "2026-12-13"
+  },
+  "saved_at": "2026-12-13T07:46:07.385Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "I want to go out for drinks with friends at a bar in the Meatpacking District with good vegetarian options. Which bars would you recommend?",
+    "run": 1,
+    "text": "For a night out with friends in or right around the Meatpacking District that pairs drinks with strong vegetarian options, these spots stand out:\n\nJungle Bird (174 8th Ave, just north in Chelsea) — A lively, two-story tropical cocktail lounge serving drinks like its namesake Jungle Bird alongside vegetarian-friendly small plates, including mushroom bao, edamame dumplings, crispy vegetable spring rolls, smashed cucumbers, and crunchy chickpeas.\n\nWhite Maize + (228 W 18th St, just north near the Meatpacking/Chelsea border) — A cozy spot with craft cocktails and a dedicated vegetarian and vegan lineup, featuring tequeños, mandocas, tostones vegetarianos, and arepas filled with grilled portabella, avocado, cheese, or black beans.\n\nSerafina Meatpacking (7 9th Ave) — An exposed-brick townhouse restaurant and bar offering cocktails, wine, and plenty of meat-free mains and starters, such as eggplant parmigiana, spaghetti squash, cacio e pepe, and pizza alla vodka.\n\nCommon Ground Bar (63 Gansevoort St) — A casual Meatpacking hangout with a patio, beer, and cocktails, offering shareable bar bites like guacamole and chips, french fries, and cheese or veggie quesadillas.\n\nTo help narrow down the best fit, let me know:\n\n- Preferred vibe (laid-back pub, lively cocktail lounge, or sit-down dinner and drinks)\n- Day of the week or time of night you plan to go\n- Dietary preferences (strict vegetarian vs. vegan-friendly)\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://www.google.com/maps/dir//174+8th+Ave,+New+York,+NY+10011/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259f01642ca01:0x8a303e633b540d74?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://junglebirdnyc.com/?utm_source=google&utm_medium=organic&utm_campaign=gbp",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//228+W+18th+St,+New+York,+NY+10011/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25916f66ff543:0x7b493f73a53bde4d?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.whitemaizechelsea.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//7+9th+Ave,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259c0099e6e47:0xf411458d82f39bb5?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.serafinarestaurant.com/meatpacking",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//63+Gansevoort+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259c011c808af:0xad6cc888adc3a816?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://commongroundnyc.com/",
+        "title": "Website"
+      }
+    ],
+    "places": [
+      {
+        "name": "Jungle Bird",
+        "address": "174 8th Ave"
+      },
+      {
+        "name": "White Maize +",
+        "address": "228 W 18th St"
+      },
+      {
+        "name": "Serafina Meatpacking",
+        "address": "7 9th Ave"
+      },
+      {
+        "name": "Common Ground Bar",
+        "address": "63 Gansevoort St"
+      }
+    ],
+    "fetched_at": "2026-12-13T07:45:49.905Z"
+  }
+}

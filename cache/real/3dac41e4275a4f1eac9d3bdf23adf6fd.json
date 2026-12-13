@@ -1,0 +1,79 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "I need a restaurant for a group dinner of about 8 people in the Meatpacking District that's open late. What are my best options?",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+      "latitude": 40.7406,
+      "longitude": -74.008,
+      "radius": 1000
+    },
+    "run": 0,
+    "asOf": "2026-12-13"
+  },
+  "saved_at": "2026-12-13T07:43:57.432Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "I need a restaurant for a group dinner of about 8 people in the Meatpacking District that's open late. What are my best options?",
+    "run": 0,
+    "text": "For a group of about 8 in the Meatpacking District that stays open late, your best bets are Pastis, Buddakan, STK Steakhouse, and Mēdüzā Mediterrania . Each brings a different vibe, from classic bistro energy to high-octane nightlife.\n\nA lively French bistro with steak frites, moules frites, and cocktails. Open until 11:00 PM Sun–Thu and 12:00 AM Fri–Sat. Large party and private event inquiries start at 9+ guests, so call ahead for an 8-top. Check Pastis for reservations.\n\nA dramatic, dimly lit spot known for shareable Asian plates and big group energy. Open until 11:00 PM Sun–Thu and 12:00 AM Fri–Sat. Browse group options on OpenTable.\n\nA high-energy steakhouse with DJs, steaks, and seafood built for big nights out. Open until 11:00 PM Sun–Wed and 12:00 AM Thu–Sat.\n\nA trendy Mediterranean spot with late hours (open until 12:00 AM Sun–Tue, 12:30 AM Wed–Thu, and 1:30 AM Fri–Sat, with kitchen hours running slightly shorter).\n\nQuick tip for a group of 8: Book well in advance—especially on weekends—and double-check whether the restaurant routes an 8-person table through standard reservations or a group-dining/events desk.\n\nIf you share a bit more detail, I can help narrow this down:\n\n- Day of the week and target dinner time\n- Preferred vibe (chill and conversational vs. loud and party-heavy)\n- Budget per person\n\nTo get more features, update your settings\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://www.opentable.com/features/best-restaurants-for-groups-meatpacking-district-ny",
+        "title": "56 Best Restaurants for Groups in Meatpacking District | OpenTable"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//52+Gansevoort+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259bff5c54ff1:0x283591a50cf2a14d?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://pastisnyc.com/?utm_source=GoogleBusinessProfile&utm_medium=Website&utm_campaign=MapLabs",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//75+9th+Ave,+New+York,+NY+10011/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259bf3e57060b:0x4f1608274f5e6fe6?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.buddakannyc.com/?utm_source=GoogleBusinessProfile&utm_medium=Website&utm_campaign=MapLabs",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//412+W+15th+St,+New+York,+NY+10011/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259c012e7ed43:0xfd48015ba4abad66?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://stksteakhouse.com/location/nyc-chelsea/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//657+Hudson+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259220ba10179:0xaa90d62ae42cb2a6?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://restaurants.meduza33.com/en/meduza-mediterranean-cuisine/657-hudson-st-new-york/",
+        "title": "Website"
+      }
+    ],
+    "places": [
+      {
+        "name": "Pastis",
+        "address": "52 Gansevoort St"
+      },
+      {
+        "name": "Buddakan",
+        "address": "75 9th Ave"
+      },
+      {
+        "name": "STK Steakhouse",
+        "address": "412 W 15th St"
+      },
+      {
+        "name": "Mēdüzā Mediterrania",
+        "address": "657 Hudson St"
+      }
+    ],
+    "fetched_at": "2026-12-13T07:43:49.252Z"
+  }
+}

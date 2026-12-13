@@ -1,0 +1,63 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "quick lunch spots in the Meatpacking District that take reservations",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+      "latitude": 40.7406,
+      "longitude": -74.008,
+      "radius": 1000
+    },
+    "run": 2,
+    "asOf": "2026-12-13"
+  },
+  "saved_at": "2026-12-13T07:46:59.252Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "quick lunch spots in the Meatpacking District that take reservations",
+    "run": 2,
+    "text": "A few solid spots in the Meatpacking District take reservations and work well for a quicker lunch:\n\nLocated at 848 Washington St, this lobby lounge is built for casual drop-ins, quick meetings, and daytime bites like patty melts, turkey focaccia melts, salads, and sourdough soups. Check The Living Room for hours and details.\n\nSituated right underneath The Standard at 848 Washington St, it serves lunch on weekdays and weekend brunch, with options like sandwiches, salads, and raw bar items alongside full bistro plates. Reservations are recommended via The Standard Grill.\n\nFound at 52 Gansevoort St, this lively French bistro offers weekday lunch and weekend brunch with fast, attentive service and classics like steak frites, moules frites, and sandwiches. You can book ahead through Pastis.\n\nIf you're looking for a specific cuisine, budget, or time window today, let me know and I can narrow it down.\n\nTo get more features, update your settings\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://www.google.com/maps/dir//848+Washington+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259000500626d:0xf2cd563def7c300d?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.standardhotels.com/new-york/features/the-living-room",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//The+Standard,+High+Line,+848+Washington+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259c06677ef37:0x5707f22fe7137aa2?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.thestandardgrill.com/?utm_source=google&utm_campaign=google_my_business&utm_medium=organic",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//52+Gansevoort+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259bff5c54ff1:0x283591a50cf2a14d?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://pastisnyc.com/?utm_source=GoogleBusinessProfile&utm_medium=Website&utm_campaign=MapLabs",
+        "title": "Website"
+      }
+    ],
+    "places": [
+      {
+        "name": "The Living Room (at The Standard, High Line)",
+        "address": "848 Washington St"
+      },
+      {
+        "name": "The Standard Grill",
+        "address": "The Standard, High Line, 848 Washington St"
+      },
+      {
+        "name": "Pastis",
+        "address": "52 Gansevoort St"
+      }
+    ],
+    "fetched_at": "2026-12-13T07:46:50.253Z"
+  }
+}

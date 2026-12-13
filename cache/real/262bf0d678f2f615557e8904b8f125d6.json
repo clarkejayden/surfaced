@@ -1,0 +1,63 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "I want to go out for drinks with friends at a bar in the Meatpacking District. Which bars would you recommend?",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+      "latitude": 40.7406,
+      "longitude": -74.008,
+      "radius": 1000
+    },
+    "run": 0,
+    "asOf": "2026-12-13"
+  },
+  "saved_at": "2026-12-13T07:44:25.198Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "I want to go out for drinks with friends at a bar in the Meatpacking District. Which bars would you recommend?",
+    "run": 0,
+    "text": "For a lively night out with friends in the Meatpacking District, Brass Monkey, The Standard Biergarten, and Rory's Rooftop Bar are strong picks depending on the vibe you want.\n\nA multi-level, low-key pub with a rooftop deck, plenty of beer taps, and pub food—great for groups wanting a casual night without club dress codes. Price range: $10–$40.\n\nAn outdoor beer hall right under the High Line with long communal benches, German drafts, pretzels, bratwursts, and Ping-Pong. Price range: $20–$50.\n\nA rooftop lounge with craft cocktails, shareable plates, and easy access to indoor mini-golf and other spots in the same building. Price range: $20–$60.\n\nTo narrow down the best spot for your crew, let me know:\n\n- Group size and vibe (laid-back pub, lively beer garden, or cocktails)\n- Day and time you're planning to go\n- Food preferences (light bites, full dinner, or just drinks)\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://www.google.com/maps/dir//55+Little+W+12th+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259c044713729:0x51cecff240c05a5f?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://brassmonkeynyc.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//848+Washington+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259c06677ef37:0x89e03792aff2ef31?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.standardhotels.com/new-york/features/biergarten-nyc/?utm_source=google&utm_campaign=google_my_business&utm_medium=organic",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//446+W+14th+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259b36678c5f1:0x9852ddeaf6a67b99?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://rorysrooftop.com/",
+        "title": "Website"
+      }
+    ],
+    "places": [
+      {
+        "name": "Brass Monkey",
+        "address": "55 Little W 12th St"
+      },
+      {
+        "name": "The Standard Biergarten",
+        "address": "848 Washington St"
+      },
+      {
+        "name": "Rory's Rooftop Bar",
+        "address": "446 W 14th St"
+      }
+    ],
+    "fetched_at": "2026-12-13T07:44:20.938Z"
+  }
+}

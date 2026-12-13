@@ -1,0 +1,63 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "restaurants for a group of 8 in the Meatpacking District open late",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+      "latitude": 40.7406,
+      "longitude": -74.008,
+      "radius": 1000
+    },
+    "run": 1,
+    "asOf": "2026-12-13"
+  },
+  "saved_at": "2026-12-13T07:45:07.479Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "restaurants for a group of 8 in the Meatpacking District open late",
+    "run": 1,
+    "text": "Here are a few Meatpacking District spots that work well for a group of 8 and stay open later into the evening:\n\nBrass Monkey — A laid-back, multi-level pub at 55 Little W 12th St with American bar fare like burgers, wings, and nachos, plus a big beer and cocktail list. It stays open until 2 AM on Sundays through Tuesdays, 3 AM Wednesdays and Thursdays, and 4 AM Fridays and Saturdays. Walk-ins are welcome for groups, though weekend group reservations aren't taken.\n\nPastis — A lively French brasserie at 52 Gansevoort St known for steak frites, moules frites, and a bustling scene. Dinner runs until 11 PM Sunday through Thursday and midnight on Fridays and Saturdays, with group dining options available.\n\nThe Standard Grill — Located under The Standard at 848 Washington St, serving New American plates, steaks, and raw bar items daily until 11 PM, with private and semi-private spaces for groups.\n\nLet me know what day, time, or vibe you're aiming for if you'd like help narrowing it down or checking availability!\n\nTo get more features, update your settings\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://www.google.com/maps/dir//55+Little+W+12th+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259c044713729:0x51cecff240c05a5f?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://brassmonkeynyc.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//52+Gansevoort+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259bff5c54ff1:0x283591a50cf2a14d?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://pastisnyc.com/?utm_source=GoogleBusinessProfile&utm_medium=Website&utm_campaign=MapLabs",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//The+Standard,+High+Line,+848+Washington+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259c06677ef37:0x5707f22fe7137aa2?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.thestandardgrill.com/?utm_source=google&utm_campaign=google_my_business&utm_medium=organic",
+        "title": "Website"
+      }
+    ],
+    "places": [
+      {
+        "name": "Brass Monkey",
+        "address": "· Closes 4 AM"
+      },
+      {
+        "name": "Pastis",
+        "address": "· Opens 10 AM"
+      },
+      {
+        "name": "The Standard Grill",
+        "address": "· Opens 7 AM"
+      }
+    ],
+    "fetched_at": "2026-12-13T07:45:02.094Z"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "I'm a student on a budget and want somewhere cheap to eat in the Meatpacking District with good vegetarian options. Any recommendations?",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+      "latitude": 40.7406,
+      "longitude": -74.008,
+      "radius": 1000
+    },
+    "run": 0,
+    "asOf": "2026-12-13"
+  },
+  "saved_at": "2026-12-13T07:43:41.029Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "I'm a student on a budget and want somewhere cheap to eat in the Meatpacking District with good vegetarian options. Any recommendations?",
+    "run": 0,
+    "text": "For budget-friendly vegetarian food right next to the Meatpacking District, head to Chelsea Market or take a short walk toward Washington Square Park . The Meatpacking District itself skews pricey, so nearby stalls and carts give you the best value without losing out on flavor.\n\n- Eat Offbeat Shawarma & Co (25 11th Ave, Kiosk 12): Located right by Chelsea Market, this spot offers home-style global dishes with clearly marked vegetarian and vegan options like falafel, hummus, baba ghannouj, and eggplant curry. Many items sit comfortably in the budget-friendly range compared to other market stalls.\n- Very Fresh Noodles (409 W 15th St, inside Chelsea Market): A lively counter stall famous for hand-pulled biangbiang noodles made to order. They serve filling vegan bowls—including spicy vegan dan dan noodles and spicy vegan noodles with mock duck and shiitake mushrooms—usually around $16.75 to $17.50, plus smaller veggie sides like smashed cucumbers.\n- NY Dosas (50 Washington Square S): If you don't mind a quick walk or subway hop east of the district, this iconic food cart serves 100% vegan South Indian dosas, uthappams, and samosas for roughly $8 to $11 for main platters and around $3 for snacks. Expect a line during peak lunch hours (open Monday–Saturday, 11 AM–3 PM) and bring cash or peer-to-peer payment apps.\n\nIf you share your target budget per meal and preferred spice or cuisine style, I can narrow down the best spots and nearby quick bites.\n\nTo get more features, update your settings\n\nAI can make mistakes, so double-check responses",
+    "citations": [],
+    "places": [],
+    "fetched_at": "2026-12-13T07:43:36.598Z"
+  }
+}

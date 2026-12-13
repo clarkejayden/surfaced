@@ -1,0 +1,75 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "date night restaurants in the Meatpacking District that take reservations",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+      "latitude": 40.7406,
+      "longitude": -74.008,
+      "radius": 1000
+    },
+    "run": 0,
+    "asOf": "2026-12-13"
+  },
+  "saved_at": "2026-12-13T07:43:18.716Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "date night restaurants in the Meatpacking District that take reservations",
+    "run": 0,
+    "text": "Great date night spots in the Meatpacking District that take reservations include:\n\nA cozy, intimate Italian spot on Hudson Street known for fresh homemade pasta and theatrical tableside touches like tiramisu and cheese-wheel pastas. Check the Osteria Nonnino website to book ahead, especially for weekend evenings.\n\nPerched atop the RH New York design gallery, this glass-enclosed atrium and terrace features crystal chandeliers, greenery, and American classics. Reservations are strongly recommended well in advance via the RH Rooftop Restaurant page.\n\nA refined, quieter option on 10th Avenue serving elevated regional Korean dishes and Seoul-inspired cocktails in a modern space with river and park views. Dinner reservations are recommended through the Genesis House website.\n\nA lively, upscale venue on 9th Avenue with a newly refreshed dining room and rooftop lounge, offering shareable seafood, sushi, and steaks. Book tables on the Catch NYC website.\n\nTo get more features, update your settings\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://www.google.com/maps/dir//637+Hudson+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c2593ffb8575bb:0x595f97d975458948?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://www.osterianonnino.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//9+9th+Ave,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259f337272b95:0x813d03ddbc95800f?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://www.rh.com/newyork/restaurant",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//40A+10th+Ave,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259c390fd573f:0x21fc704b83214e60?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.genesishouse.com/us/en/nyc/index.html",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//21+9th+Ave,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259bf8beb1109:0xc0125ca4bb571bb5?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.catchrestaurants.com/location/catch-nyc/",
+        "title": "Website"
+      }
+    ],
+    "places": [
+      {
+        "name": "Osteria Nonnino",
+        "address": "637 Hudson St"
+      },
+      {
+        "name": "RH Rooftop Restaurant",
+        "address": "9 9th Ave"
+      },
+      {
+        "name": "Genesis House",
+        "address": "40A 10th Ave"
+      },
+      {
+        "name": "Catch",
+        "address": "21 9th Ave"
+      }
+    ],
+    "fetched_at": "2026-12-13T07:43:12.599Z"
+  }
+}

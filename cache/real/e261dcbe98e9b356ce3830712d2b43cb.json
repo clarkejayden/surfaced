@@ -1,0 +1,59 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "I want to go out for drinks with friends at a bar in the Meatpacking District that's quiet enough to have a conversation. Which bars would you recommend?",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+      "latitude": 40.7406,
+      "longitude": -74.008,
+      "radius": 1000
+    },
+    "run": 1,
+    "asOf": "2026-12-13"
+  },
+  "saved_at": "2026-12-13T07:45:56.314Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "I want to go out for drinks with friends at a bar in the Meatpacking District that's quiet enough to have a conversation. Which bars would you recommend?",
+    "run": 1,
+    "text": "Finding a quiet spot in the Meatpacking District can be tricky since the area is known for high-energy nightlife, so looking right on the edge of the neighborhood gives you a much better shot at actually hearing your friends.\n\nThe Otheroom is a dark, candlelit hideaway right nearby on Perry Street with a relaxed vibe, large seating in the back, and solid beer, wine, and cocktail options. Reviewers frequently call it a great spot for a quiet drink and conversation without shouting over loud music.\n\nCommon Ground Bar sits right on Gansevoort Street in the Meatpacking District. It has a cozy café-bar feel with cocktails, draft beers, and happy hour specials, and it stays much calmer during earlier hours and weekdays before late-night crowds or DJs pick up.\n\nSeirēn is just north near 16th Street in Chelsea. It offers a dimly lit, intimate setting with creative cocktails, sherry/vermouth pours, and Spanish-inspired tapas or conservas if your group wants snacks.\n\nTo narrow this down for your group, let me know:\n\n- Approximate group size\n- Day of the week and time of day you plan to go\n- Drink or food preferences (cocktails, wine/beer, or snacks/tapas)\n\nSharing those details lets me pinpoint which spot will be calmest and easiest to get a table at.\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://www.google.com/maps/dir//143+Perry+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259eb69f2f8c1:0xe4a4a0af51c4354c?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//63+Gansevoort+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259c011c808af:0xad6cc888adc3a816?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://commongroundnyc.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//94+7th+Ave,+New+York,+NY+10011/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c2595cc582333b:0x85e168e696c0dcad?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.seirennyc.com/",
+        "title": "Website"
+      }
+    ],
+    "places": [
+      {
+        "name": "The Otheroom",
+        "address": "143 Perry St"
+      },
+      {
+        "name": "Common Ground Bar",
+        "address": "63 Gansevoort St"
+      },
+      {
+        "name": "Seirēn",
+        "address": "94 7th Ave"
+      }
+    ],
+    "fetched_at": "2026-12-13T07:45:50.881Z"
+  }
+}

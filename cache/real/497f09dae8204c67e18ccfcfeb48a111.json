@@ -1,0 +1,63 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "date night restaurants in the Meatpacking District open late",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+      "latitude": 40.7406,
+      "longitude": -74.008,
+      "radius": 1000
+    },
+    "run": 0,
+    "asOf": "2026-12-13"
+  },
+  "saved_at": "2026-12-13T07:43:18.803Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "date night restaurants in the Meatpacking District open late",
+    "run": 0,
+    "text": "Top late-night date night restaurants in the Meatpacking District include Sirrah and Pastis (with Common Ground Bar nearby for a casual late-night drink and bite).\n\nA moody, maximalist French steakhouse with velvet drapes, chandeliers, and a music-driven supper club feel. Known for dry-aged steaks, unlimited beef-tallow fries, martinis, and wine pours; open until 1:00 AM on Thursdays–Saturdays and 10:00 PM on Sundays–Wednesdays. Check tables and menus on Sirrah's website.\n\nA lively, classic Parisian bistro offering steak frites, moules frites, French onion soup, and cocktails in a warm, buzzing room. Open until 12:00 AM on Fridays–Saturdays and 11:00 PM on Sundays–Thursdays. Book or browse on Pastis's website.\n\nBetter for a casual, high-energy late-night stop than a quiet romantic dinner, serving cocktails, beer, and light bites until 4:00 AM on Fridays–Saturdays and 2:00 AM on Thursdays (earlier closes Sunday–Wednesday). More details are on Common Ground NYC's website.\n\nTo help narrow down the best spot, let me know:\n\n- Day of the week and approximate time you plan to go\n- Preferred vibe (intimate and romantic vs. lively and upbeat)\n- Approximate budget per person\n\nTo get more features, update your settings\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://www.google.com/maps/dir//1+Little+W+12th+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259e78625555d:0xc21dc75b1665c154?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://sirrahny.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//52+Gansevoort+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259bff5c54ff1:0x283591a50cf2a14d?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://pastisnyc.com/?utm_source=GoogleBusinessProfile&utm_medium=Website&utm_campaign=MapLabs",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//63+Gansevoort+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259c011c808af:0xad6cc888adc3a816?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://commongroundnyc.com/",
+        "title": "Website"
+      }
+    ],
+    "places": [
+      {
+        "name": "Sirrah",
+        "address": "· Opens 12 PM"
+      },
+      {
+        "name": "Pastis",
+        "address": "· Opens 10 AM"
+      },
+      {
+        "name": "Common Ground Bar",
+        "address": "· Closes 4 AM"
+      }
+    ],
+    "fetched_at": "2026-12-13T07:43:12.597Z"
+  }
+}

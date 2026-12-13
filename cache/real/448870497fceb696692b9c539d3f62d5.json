@@ -1,0 +1,115 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "date night restaurants in the Meatpacking District",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+      "latitude": 40.7406,
+      "longitude": -74.008,
+      "radius": 1000
+    },
+    "run": 1,
+    "asOf": "2026-12-13"
+  },
+  "saved_at": "2026-12-13T07:44:38.314Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "date night restaurants in the Meatpacking District",
+    "run": 1,
+    "text": "Here are top date night spots in and right around the Meatpacking District, grouped by vibe:\n\n#### Intimate & Upscale\n\nCozy, dimly lit bistro with dark wood paneling, booth seating, and a fireplace. 4.3 ★ (191 reviews), $100+ per person. Standouts include Caviar Spaghetti (To Share) ($98), Lobster Pasta ($46), and creative cocktails. Open Tue–Wed 5–10 PM, Thu 5 PM–2 AM, Fri–Sat 5 PM–3 AM, Sun 2–10 PM.\n\nJewel-box setting with Italian marble floors, velvet seating, and chandeliers for a glamorous, low-key night. 4.7 ★ (39 reviews), $100+ per person. Focuses on Champagne, Petrossian caviar, and classic pairings. Open Mon–Thu & Sun 6–10 PM, Fri–Sat 6–11 PM.\n\nElevated Meatpacking spot offering a four-course prix-fixe menu. 4.7 ★ (404 reviews), $100+ per person. Open Mon–Wed 5–10 PM, Thu–Fri 5 PM–1 AM, Sat 12 PM–1 AM, Sun 12–10 PM.\n\n#### Cozy Italian & Wine\n\nWarm Tuscan-style wine bar and restaurant with exposed brick, green velvet banquettes, and candlelit tables. 4.6 ★ (443 reviews), $30–90 per person. Known for Felice Carbonara, Tagliata di Manzo ($56), and Italian wines. Open Mon 5–10 PM, Tue–Wed 12–10 PM, Thu–Fri 12–11 PM, Sat 11 AM–11 PM, Sun 11 AM–10 PM.\n\nIntimate spot right where the West Village meets Meatpacking with house-made pasta and tableside touches. 4.8 ★ (6,346 reviews), $40–100 per person. Highlights include Bucatini Cacio e Pepe tossed tableside in a cheese wheel and tableside tiramisu. Open Mon–Thu 4–10 PM, Fri 4–11 PM, Sat 12–11 PM, Sun 12–10 PM.\n\n#### Lively Classics & Buzzing Rooms\n\nClassic, bustling French bistro in the heart of Meatpacking that works well when you want energy and a lively room. 4.6 ★ (3,413 reviews), $30–90 per person. Open for dinner Mon–Thu & Sun 5–11 PM, Fri–Sat 5 PM–12 AM.\n\nEnergetic four-story townhouse space with exposed brick and booth seating. 4.2 ★ (1,688 reviews), $30–90 per person. Known for thin-crust pizzas, Lobster Ravioli ($29), and cocktails. Open Mon–Wed 11:30 AM–10 PM, Thu–Fri 11:30 AM–11 PM, Sat 11 AM–11 PM, Sun 11 AM–10 PM.\n\n| Restaurant | Rating | Typical Price / Person | Vibe |\n| --- | --- | --- | --- |\n| Chelsea Living Room | 4.3 ★ | $100+ | Intimate lounge & bistro |\n| The Champagne & Caviar Bar | 4.7 ★ | $100+ | Glamorous & quiet |\n| Sirrah | 4.7 ★ | $100+ | Upscale prix-fixe |\n| Felice on Hudson | 4.6 ★ | $30–90 | Cozy Tuscan wine bar |\n| Osteria Nonnino | 4.8 ★ | $40–100 | Romantic & theatrical pasta |\n| Pastis | 4.6 ★ | $30–90 | Lively French bistro |\n| Serafina Meatpacking | 4.2 ★ | $30–90 | Trendy & energetic |\n\nIntimate & Upscale\n\nCozy Italian & Wine\n\nLively Classics & Buzzing Rooms\n\nShare your:\n\n- Target budget per person\n- Cuisine or drink preferences (wine bar, cocktails, pasta, tasting menu)\n- Preferred vibe (quiet and romantic vs. lively and buzzy)\n\nI can narrow these down to the best fit and help check reservation availability if you give me a date and party size.\n\nTo get more features, update your settings\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://www.opentable.com/features/best-romantic-restaurants-meatpacking-district-ny",
+        "title": "Best Romantic Restaurants in Meatpacking District - OpenTable"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//243+W+14th+St,+New+York,+NY+10011/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25900ef3d490f:0x3f64ec858a3d8440?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.chelsealivingroomnyc.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//55+Gansevoort+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259e1d0e7d993:0x3fa6c9f7520254e8?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://rhguesthouse.com/champagnecaviarbar",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//1+Little+W+12th+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259e78625555d:0xc21dc75b1665c154?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://sirrahny.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//615+Hudson+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25932896b79cb:0x18de14309e1cd173?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.felicerestaurants.com/felice-hudson/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//637+Hudson+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c2593ffb8575bb:0x595f97d975458948?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://www.osterianonnino.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//52+Gansevoort+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259bff5c54ff1:0x283591a50cf2a14d?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://request.usestring.ai/v1/search/link/v1.eyJwIjoiL2dvdG8_dXJsPUNBRVNtZ0VCeENKRjFfVGdlNWlrcFAzXzFfeEh3b0tsTzR1ZlgxVkVycjMteFFfcjZwcTN4X0pvcG14NTlBOTVFdkF2Rm52TExVRkRDbnp5V3p6MDVUZFlWeFNDeTVkcEx1RUU4TFpRMC16c2JGbmxPMEZaZVdBaFhuMFZjam5KTi0zNUluM25LdWt6VGJBWmhwLWNxaTJOZllIRGJOOUlxS0w0dVh0ZWxRdGNYQkUzT3JCMEN4YlFQZWpQQ1ZTV2FVRU80NVBrSVFpUE5VTFJZNldJIiwiYyI6InVzIiwidCI6MTc5NzE0Nzg3M30.U_CF4hALuYPj3EH2Wci5ig",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//7+9th+Ave,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259c0099e6e47:0xf411458d82f39bb5?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.serafinarestaurant.com/meatpacking",
+        "title": "Website"
+      }
+    ],
+    "places": [
+      {
+        "name": "Chelsea Living Room",
+        "address": "243 W 14th St"
+      },
+      {
+        "name": "The Champagne & Caviar Bar at RH Guesthouse New York",
+        "address": "55 Gansevoort St"
+      },
+      {
+        "name": "Sirrah",
+        "address": "1 Little W 12th St"
+      },
+      {
+        "name": "Felice on Hudson",
+        "address": "615 Hudson St"
+      },
+      {
+        "name": "Osteria Nonnino",
+        "address": "637 Hudson St"
+      },
+      {
+        "name": "Pastis",
+        "address": "52 Gansevoort St"
+      },
+      {
+        "name": "Serafina Meatpacking",
+        "address": "7 9th Ave"
+      }
+    ],
+    "fetched_at": "2026-12-13T07:44:27.727Z"
+  }
+}

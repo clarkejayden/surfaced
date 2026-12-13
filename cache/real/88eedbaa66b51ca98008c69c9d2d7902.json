@@ -1,0 +1,75 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "I'm looking for a good date night restaurant in the Meatpacking District. Where would you suggest?",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+      "latitude": 40.7406,
+      "longitude": -74.008,
+      "radius": 1000
+    },
+    "run": 2,
+    "asOf": "2026-12-13"
+  },
+  "saved_at": "2026-12-13T07:46:09.562Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "I'm looking for a good date night restaurant in the Meatpacking District. Where would you suggest?",
+    "run": 2,
+    "text": "For a memorable date night in and around the Meatpacking District, The Dining Room at RH Guesthouse New York is a top pick for upscale romance, while Osteria Nonnino and Mēdüzā Mediterrania New York offer great alternatives depending on the vibe you want.\n\n### Top Picks for Date Night\n\nIntimate and candlelit inside a restored 1887 loft on Gansevoort Street, featuring live-fire cooking, wagyu steak, and caviar service. Book directly through RH Guesthouse and consider a drink at the subterranean Champagne and Caviar Bar.\n\nCozy, old-school Italian energy right where Hudson Street meets the Meatpacking District, known for handmade pasta and theatrical tableside cacio e pepe in a cheese wheel. Check out Osteria Nonnino for reservations and menus.\n\nStylish, dimly lit Mediterranean dining with lush greenery, a lively crowd, and live music like roaming violinists. Visit Mēdüzā Mediterrania to book a table, especially for peak evening hours.\n\nMoody, candlelit Spanish dining just north of the district on 9th Avenue with tapas, paella, and a fireplace. Explore menus and table availability on Salinas Restaurant.\n\nTo narrow down the best spot for your night, let me know your:\n\n- Preferred vibe (quiet and candlelit vs. lively with music)\n- Approximate budget per person\n- Dietary preferences or favorite cuisines\n\nI can tailor the recommendation and suggest specific dishes to order.\n\nTo get more features, update your settings\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://www.google.com/maps/dir//55+Gansevoort+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259baaaa4d065:0x3732606948317214?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://rhguesthouse.com/diningroom",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//637+Hudson+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c2593ffb8575bb:0x595f97d975458948?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://www.osterianonnino.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//657+Hudson+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259220ba10179:0xaa90d62ae42cb2a6?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://restaurants.meduza33.com/en/meduza-mediterranean-cuisine/657-hudson-st-new-york/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//136+9th+Ave,+New+York,+NY+10011/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259b92fa3c71d:0xb8dbc9965cf2d536?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://www.salinasnyc.com/",
+        "title": "Website"
+      }
+    ],
+    "places": [
+      {
+        "name": "The Dining Room at RH Guesthouse New York",
+        "address": "55 Gansevoort St"
+      },
+      {
+        "name": "Osteria Nonnino",
+        "address": "637 Hudson St"
+      },
+      {
+        "name": "Mēdüzā Mediterrania New York",
+        "address": "657 Hudson St"
+      },
+      {
+        "name": "Salinas Restaurant",
+        "address": "136 9th Ave"
+      }
+    ],
+    "fetched_at": "2026-12-13T07:46:03.078Z"
+  }
+}

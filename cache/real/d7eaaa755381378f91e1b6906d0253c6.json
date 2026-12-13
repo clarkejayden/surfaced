@@ -1,0 +1,63 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "cheap eats in the Meatpacking District",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+      "latitude": 40.7406,
+      "longitude": -74.008,
+      "radius": 1000
+    },
+    "run": 0,
+    "asOf": "2026-12-13"
+  },
+  "saved_at": "2026-12-13T07:43:31.529Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "cheap eats in the Meatpacking District",
+    "run": 0,
+    "text": "You can find solid budget-friendly spots around the Meatpacking District—especially in Chelsea Market and the immediately adjacent streets—for roughly $12–$19 per meal .\n\nLocated at 75 9th Ave inside Chelsea Market (open daily 11 AM–9 PM). It serves Japanese-Mexican street food mashups with individual tacos around $5.75 and bento boxes (two tacos plus a side) around $12.40. Check out the Takumi Taco website for menu options.\n\nLocated at 239 W 15th St just north of the district (open daily 10 AM–5 PM). It offers made-to-order French baguette sandwiches (around $12–$19) and $7 crepes in a cozy counter spot with limited seating. Browse options on the La Sandwicherie NYC website.\n\nLocated at 119 MacDougal St in Greenwich Village (a short walk or transit hop south; open late daily). A longtime NYC staple for filling falafel, shawarma, and hummus pitas typically running around $8–$12.50, mostly geared toward quick bites and takeout. See hours and locations on the Mamoun's Falafel website.\n\nTo help narrow down the best spot, let me know:\n\n- Meal & timing (lunch, afternoon snack, or late-night bite)\n- Dietary preferences (vegetarian, vegan, gluten-free, halal)\n- Willingness to walk (staying right in Meatpacking/Chelsea Market vs. heading into the West Village)\n\nTo get more features, update your settings\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://www.google.com/maps/dir//75+9th+Ave,+New+York,+NY+10011/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259bf5cc935ab:0x14374b11034f050?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://takumitaco.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//239+W+15th+St,+New+York,+NY+10011/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259f2e5a9ae49:0x32ba076e8331b6c6?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.lasandwicherienyc.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//119+MacDougal+St,+New+York,+NY+10012/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25991817682af:0xb8bb91865f939e8c?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.mamouns.com/location/mamouns-greenwich-village-nyc/",
+        "title": "Website"
+      }
+    ],
+    "places": [
+      {
+        "name": "Takumi Taco",
+        "address": "75 9th Ave"
+      },
+      {
+        "name": "La Sandwicherie Chelsea",
+        "address": "239 W 15th St"
+      },
+      {
+        "name": "Mamoun's Falafel",
+        "address": "119 MacDougal St"
+      }
+    ],
+    "fetched_at": "2026-12-13T07:43:26.319Z"
+  }
+}

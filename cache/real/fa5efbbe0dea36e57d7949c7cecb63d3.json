@@ -1,0 +1,55 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "I'm a student on a budget and want somewhere cheap to eat in the Meatpacking District that's quiet enough to have a conversation. Any recommendations?",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+      "latitude": 40.7406,
+      "longitude": -74.008,
+      "radius": 1000
+    },
+    "run": 1,
+    "asOf": "2026-12-13"
+  },
+  "saved_at": "2026-12-13T07:45:02.092Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "I'm a student on a budget and want somewhere cheap to eat in the Meatpacking District that's quiet enough to have a conversation. Any recommendations?",
+    "run": 1,
+    "text": "You can find solid, budget-friendly spots around the Meatpacking District in NYC that won't drown out a conversation, especially if you go outside peak dinner and weekend rush hours.\n\nSIMÒ PIZZA - MEATPACKING (90-92 Gansevoort St): A low-key spot with indoor seating and patio tables near the Whitney Museum, offering Neapolitan-style pizzas and salads mostly in the $17–$20 range.\n\nFeast on Us (645 Hudson St # A): A casual lunch spot (open Mon–Fri, 11:30 AM–3 PM) with a rotating menu of sandwiches, wraps, and healthy meals at reasonable prices.\n\nSkip bustling food halls like Chelsea Market or high-energy nightlife spots if you want a quiet chat—stick to smaller dining rooms or off-peak afternoon hours instead. You can also browse more budget listings on Yelp's Affordable Restaurants near Meatpacking District to compare menus and hours.\n\nIf you share a bit more detail, I can narrow these down for you:\n\n- Time of day you plan to go (lunch, afternoon, or dinner)\n- Target budget per person\n- Food preferences or dietary needs\n\nTo get more features, update your settings\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://www.yelp.com/search?find_desc=Affordable+Restaurants&find_loc=Meatpacking+District%2C+Manhattan%2C+NY",
+        "title": "Best Affordable Restaurants near Meatpacking District, Manhattan, NY"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//90-92+Gansevoort+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25905b0f252f9:0x194beeb43d09013?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://simopizza.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//645+Hudson+St+%23+A,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259bfe5804bbf:0xc48e3f95f37a1e1a?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.feastonus.com/",
+        "title": "Website"
+      }
+    ],
+    "places": [
+      {
+        "name": "SIMÒ PIZZA - MEATPACKING",
+        "address": "90-92 Gansevoort St"
+      },
+      {
+        "name": "Feast on Us",
+        "address": "645 Hudson St # A"
+      }
+    ],
+    "fetched_at": "2026-12-13T07:44:57.621Z"
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "I need a restaurant for a group dinner of about 8 people in the Meatpacking District. What are my best options?",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+      "latitude": 40.7406,
+      "longitude": -74.008,
+      "radius": 1000
+    },
+    "run": 0,
+    "asOf": "2026-12-13"
+  },
+  "saved_at": "2026-12-13T07:43:56.156Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "I need a restaurant for a group dinner of about 8 people in the Meatpacking District. What are my best options?",
+    "run": 0,
+    "text": "For a group of about 8 in the Meatpacking District, Buddakan, The Standard Grill, Catch, and Serafina Meatpacking stand out for their space, shareable menus, and group-friendly setups.\n\nBuddakan (75 9th Ave): A dramatic, high-ceilinged spot known for a massive communal table and shareable modern Asian plates like edamame dumplings, oxtail dumplings, and lobster fried rice. It is a top pick on OpenTable's Meatpacking group dining guide for big celebrations and lively nights out, though expect upscale pricing ($100+ per person with drinks) and busy dining rooms. Check availability or book directly through Buddakan NYC.\n\nThe Standard Grill (848 Washington St): Located right beneath The Standard, High Line, this clubby American bistro offers steaks, raw bar options, and a spacious layout that handles group dinners well (note that a suggested 20% gratuity applies to parties of 8 or more). Entrées typically run $29–$52, and the atmosphere leans energetic and buzzy. You can view details and reserve through The Standard Grill.\n\nCatch (21 9th Ave): A sleek, tri-level venue built around shareable seafood, sushi, and steaks, with a lively scene and rooftop space. Standard dishes often range from $31–$50+, averaging around $100+ per person with drinks and shared plates, and service can feel tight or busy during peak hours. See hours and booking options on Catch NYC.\n\nSerafina Meatpacking (7 9th Ave): A more laid-back, crowd-pleasing option across a four-story townhouse with thin-crust pizzas, pasta, and a 20% recommended gratuity for parties of 6 or more. Reviewers frequently highlight that larger parties can be comfortably seated upstairs with reasonable overall tabs compared to pricier nightlife spots. Check menus and seating at Serafina Meatpacking.\n\nShare a few quick details so I can narrow this down to the best fit:\n\n- Vibe & budget (lively scene vs. relaxed, or target spend per person)\n- Preferred cuisine (steakhouse/American, seafood/sushi, Asian, or Italian)\n- Target date or time (so we can check group seating dynamics)\n\nTo get more features, update your settings\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://www.opentable.com/features/best-restaurants-for-groups-meatpacking-district-ny",
+        "title": "56 Best Restaurants for Groups in Meatpacking District | OpenTable"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//75+9th+Ave,+New+York,+NY+10011/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259bf3e57060b:0x4f1608274f5e6fe6?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.buddakannyc.com/?utm_source=GoogleBusinessProfile&utm_medium=Website&utm_campaign=MapLabs",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//The+Standard,+High+Line,+848+Washington+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259c06677ef37:0x5707f22fe7137aa2?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.thestandardgrill.com/?utm_source=google&utm_campaign=google_my_business&utm_medium=organic",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//21+9th+Ave,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259bf8beb1109:0xc0125ca4bb571bb5?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.catchrestaurants.com/location/catch-nyc/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//7+9th+Ave,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259c0099e6e47:0xf411458d82f39bb5?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.serafinarestaurant.com/meatpacking",
+        "title": "Website"
+      }
+    ],
+    "places": [
+      {
+        "name": "Buddakan",
+        "address": "75 9th Ave"
+      },
+      {
+        "name": "The Standard Grill",
+        "address": "The Standard, High Line, 848 Washington St"
+      },
+      {
+        "name": "Catch",
+        "address": "21 9th Ave"
+      },
+      {
+        "name": "Serafina Meatpacking",
+        "address": "7 9th Ave"
+      }
+    ],
+    "fetched_at": "2026-12-13T07:43:47.910Z"
+  }
+}

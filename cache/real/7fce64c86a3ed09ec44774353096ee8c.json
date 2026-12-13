@@ -1,0 +1,63 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "quick lunch spots in the Meatpacking District with vegetarian options",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+      "latitude": 40.7406,
+      "longitude": -74.008,
+      "radius": 1000
+    },
+    "run": 0,
+    "asOf": "2026-12-13"
+  },
+  "saved_at": "2026-12-13T07:44:07.896Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "quick lunch spots in the Meatpacking District with vegetarian options",
+    "run": 0,
+    "text": "Here are quick lunch spots in and right around the Meatpacking District with strong vegetarian options:\n\nCounter-service spot known for stuffed pitas and roasted veggies, including wild mushroom pita, falafel burger, and whole roasted baby cauliflower. Open daily starting at 11 AM.\n\nFast-casual, allergen-friendly eatery offering customizable veggie bowls (like the Quinoa Veggie Power Bowl or Roasted Veggies & Tzatziki Bowl) and grab-and-go items. Open Mon–Fri from 9 AM and Sat–Sun from 10 AM.\n\nFast-moving street-style taqueria serving nopal (grilled cactus) tacos, quesadillas, and mulas alongside chips and guacamole. Open daily from 11 AM (with breakfast 8–11 AM on weekdays), though indoor seating is standing-room only.\n\nTo narrow down the best spot for you today, let me know:\n\n- Sit-down vs. grab-and-go preference\n- Dietary extras (like vegan, gluten-free, or higher protein)\n- Budget or walking distance limit\n\nTo get more features, update your settings\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://www.google.com/maps/dir//435+W+15th+St,+New+York,+NY+10011/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259bf5c1654f1:0xfe3413ce38f637bf?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://miznonusa.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//361+W+17th+St,+New+York,+NY+10011/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c2597b417d095d:0xf715c6a6e4f1d746?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.locanut.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//75+9th+Ave,+New+York,+NY+10011/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25b5ac3fc353f:0xfe04b102174ebfc0?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.lostacos1.com/location/los-tacos-chelsea-market/",
+        "title": "Website"
+      }
+    ],
+    "places": [
+      {
+        "name": "Miznon",
+        "address": "435 W 15th St"
+      },
+      {
+        "name": "Locanut",
+        "address": "361 W 17th St"
+      },
+      {
+        "name": "LOS TACOS No.1",
+        "address": "75 9th Ave"
+      }
+    ],
+    "fetched_at": "2026-12-13T07:44:02.425Z"
+  }
+}

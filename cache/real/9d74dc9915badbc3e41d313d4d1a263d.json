@@ -1,0 +1,75 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "I'm a student on a budget and want somewhere cheap to eat in the Meatpacking District. Any recommendations?",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+      "latitude": 40.7406,
+      "longitude": -74.008,
+      "radius": 1000
+    },
+    "run": 1,
+    "asOf": "2026-12-13"
+  },
+  "saved_at": "2026-12-13T07:44:56.525Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "I'm a student on a budget and want somewhere cheap to eat in the Meatpacking District. Any recommendations?",
+    "run": 1,
+    "text": "For a student budget in and around the Meatpacking District, Los Mariscos (409 W 15th St) is one of the best deals right in the neighborhood, with tacos starting around $4.95–$6.25.\n\nHere are a few solid, affordable options nearby:\n\nCounter-serve Mexican seafood spot tucked right by Chelsea Market with fish and shrimp tacos around $4.95–$6.25 and ceviches around $5.75–$7.75. Open late (11 AM–10 PM Sun–Wed, until 11 PM Thu, until 12 AM Fri–Sat).\n\nLocated at 820 Washington St right near the High Line. Cheeseburgers are around $10.39 and chicken bites around $7.49, making it a reliable quick bite if you stick to single items rather than full combos. Open daily from 10 AM (until 10 PM Sun–Thu, 12 AM Fri–Sat).\n\nA short walk or quick subway hop away at 119 MacDougal St in Greenwich Village, famous for filling falafel and shawarma sandwiches usually in the $8–$12.50 range. Great for late-night study breaks or nights out, staying open past midnight every day.\n\nA cash-only old-school diner slightly north in Chelsea (124 W 25th St) serving classic breakfast and wraps/sandwiches around $7–$12 with generous portions. Best for morning or early afternoon since it closes at 2 PM daily.\n\nIf you share a bit more about what you're looking for, I can narrow this down:\n\n- Target spend per meal (e.g., under $10 or closer to $15)\n- Dietary preferences (vegetarian, vegan, halal, gluten-free)\n- Time of day you usually eat around there (breakfast, lunch, dinner, or late night)\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://www.google.com/maps/dir//409+W+15th+St,+New+York,+NY+10011/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259bf68f0e5f9:0xfe6d36e788729964?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.losmariscos1.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//820+Washington+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259be2d461dc7:0xb668445cb228a55e?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://shakeshack.com/?utm_source=google&utm_medium=listing",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//119+MacDougal+St,+New+York,+NY+10012/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25991817682af:0xb8bb91865f939e8c?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.mamouns.com/location/mamouns-greenwich-village-nyc/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//124+W+25th+St,+New+York,+NY+10001/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259a51913777d:0x7cabcce641c1dcdf?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://johnysluncheonette.com/",
+        "title": "Website"
+      }
+    ],
+    "places": [
+      {
+        "name": "Los Mariscos",
+        "address": "409 W 15th St"
+      },
+      {
+        "name": "Shake Shack Meatpacking District",
+        "address": "820 Washington St"
+      },
+      {
+        "name": "Mamoun's Falafel",
+        "address": "119 MacDougal St"
+      },
+      {
+        "name": "Johny's Luncheonette",
+        "address": "124 W 25th St"
+      }
+    ],
+    "fetched_at": "2026-12-13T07:44:51.480Z"
+  }
+}

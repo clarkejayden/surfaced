@@ -1,0 +1,75 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "I want to go out for drinks with friends at a bar in the Meatpacking District that's open late. Which bars would you recommend?",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+      "latitude": 40.7406,
+      "longitude": -74.008,
+      "radius": 1000
+    },
+    "run": 0,
+    "asOf": "2026-12-13"
+  },
+  "saved_at": "2026-12-13T07:44:27.725Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "I want to go out for drinks with friends at a bar in the Meatpacking District that's open late. Which bars would you recommend?",
+    "run": 0,
+    "text": "Here are a few solid late-night spots in and around the Meatpacking District for drinks with friends, depending on the vibe you want:\n\nBrass Monkey — A laid-back, three-story pub on Little W 12th St with plenty of beer options, classic pub food, and a rooftop deck when weather permits. Open until 2 AM on Sundays, Mondays, and Tuesdays, 3 AM on Wednesdays and Thursdays, and 4 AM on Fridays and Saturdays.\n\nA tucked-away spot on W 15th St with a cozy, cellar-like feel and a wide drink menu. Open until midnight Sunday through Thursday, and until 3 AM on Fridays and Saturdays.\n\nLocated at The Standard on Washington St, this rooftop lounge and dance spot is built for a high-energy, late-night scene with skyline views. Open until midnight on Sundays and until 4 AM Wednesday through Saturday.\n\nAn intimate cocktail lounge on W 12th St suited for a more relaxed, low-key drink. Open until midnight Sunday through Wednesday and until 1 AM Thursday through Saturday.\n\nWhat kind of atmosphere are you looking for—casual pub, cocktail lounge, or dancing—and which night of the week are you planning to go?\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://www.google.com/maps/dir//55+Little+W+12th+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259c044713729:0x51cecff240c05a5f?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://brassmonkeynyc.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//425+W+15th+St,+New+York,+NY+10011/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259bf605766c3:0xe59082d159b965?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://www.thetippler.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//The+Standard,+High+Line,+848+Washington+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259c06677ef37:0xa4ce5b3f2e1e2aa7?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.lebainnewyork.com/?utm_source=google&utm_campaign=google_my_business&utm_medium=organic",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//285+W+12th+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c2594dd082f3d5:0x39066a8ad806ac69?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://www.dnd-nyc.com/",
+        "title": "Website"
+      }
+    ],
+    "places": [
+      {
+        "name": "Brass Monkey",
+        "address": "55 Little W 12th St"
+      },
+      {
+        "name": "The Tippler",
+        "address": "425 W 15th St"
+      },
+      {
+        "name": "Le Bain",
+        "address": "The Standard, High Line, 848 Washington St"
+      },
+      {
+        "name": "Do Not Disturb",
+        "address": "285 W 12th St"
+      }
+    ],
+    "fetched_at": "2026-12-13T07:44:21.407Z"
+  }
+}

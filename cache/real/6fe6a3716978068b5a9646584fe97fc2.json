@@ -1,0 +1,87 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "I want to go out for drinks with friends at a bar in the Meatpacking District. Which bars would you recommend?",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+      "latitude": 40.7406,
+      "longitude": -74.008,
+      "radius": 1000
+    },
+    "run": 1,
+    "asOf": "2026-12-13"
+  },
+  "saved_at": "2026-12-13T07:45:49.904Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "I want to go out for drinks with friends at a bar in the Meatpacking District. Which bars would you recommend?",
+    "run": 1,
+    "text": " Brass Monkey is a great place to start for a laid-back group hangout with plenty of beer options and a multi-level layout in the Meatpacking District.\n\nA casual, three-story pub with multiple bars, pub food, and a wide draft and bottle selection. It is more relaxed than many nearby spots and stays open until 2:00 AM–4:00 AM depending on the day.\n\nLocated under the High Line, this lively beer garden serves German drafts, pretzels, sausages, and Ping-Pong. Expect a bustling, social crowd, especially on weekends.\n\nA well-rated cocktail speakeasy on the edge of the area if your group wants creative drinks and a slightly more intimate setting.\n\nA neighborhood staple with a casual bar and back room, strong drinks, and a daily happy hour from 4:00 PM to 7:00 PM.\n\nA good pick if you want skyline views, cocktails, and a more dressed-up atmosphere.\n\nTo help narrow this down, let me know:\n\n- Preferred vibe (casual pub, lively beer garden, speakeasy cocktails, or upscale lounge)\n- Approximate group size and time of day you plan to go\n- Any drink or food preferences\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://www.google.com/maps/dir//55+Little+W+12th+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259c044713729:0x51cecff240c05a5f?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://brassmonkeynyc.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//848+Washington+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259c06677ef37:0x89e03792aff2ef31?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.standardhotels.com/new-york/features/biergarten-nyc/?utm_source=google&utm_campaign=google_my_business&utm_medium=organic",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//285+W+12th+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c2594dd082f3d5:0x39066a8ad806ac69?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://www.dnd-nyc.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//52+8th+Ave,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259be2b4a4b71:0x873e90b80c527de2?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.artbar.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//The+Standard,+High+Line,+848+Washington+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259c067e6ab05:0x8da17043f7877003?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.thestandardevents.com/high-line#boom",
+        "title": "Website"
+      }
+    ],
+    "places": [
+      {
+        "name": "Brass Monkey",
+        "address": "55 Little W 12th St"
+      },
+      {
+        "name": "The Standard Biergarten",
+        "address": "848 Washington St"
+      },
+      {
+        "name": "Do Not Disturb",
+        "address": "285 W 12th St"
+      },
+      {
+        "name": "Art Bar",
+        "address": "52 8th Ave"
+      },
+      {
+        "name": "BOOM",
+        "address": "The Standard, High Line, 848 Washington St"
+      }
+    ],
+    "fetched_at": "2026-12-13T07:45:44.708Z"
+  }
+}

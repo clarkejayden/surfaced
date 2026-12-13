@@ -1,0 +1,55 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "cheap eats in the Meatpacking District open late",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+      "latitude": 40.7406,
+      "longitude": -74.008,
+      "radius": 1000
+    },
+    "run": 2,
+    "asOf": "2026-12-13"
+  },
+  "saved_at": "2026-12-13T07:46:24.432Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "cheap eats in the Meatpacking District open late",
+    "run": 2,
+    "text": "True late-night budget eats right inside the Meatpacking District are tough to find after midnight, since most spots in the neighborhood lean upscale or close by 10:00 PM . Your best nearby budget options include:\n\nServes relatively budget-friendly Neapolitan pizza ($10–$20 range) right by the High Line, though it closes at 10:00 PM rather than running past midnight. Check SIMÒ PIZZA for menu options.\n\nLocated nearby in Greenwich Village (about a 20–25 minute walk or short ride), it offers cheap, filling falafel and shawarma wraps and is open late (until 1:00 AM on Sundays, 2:00 AM Mon–Wed, 3:00 AM Thu, and 4:00 AM Fri–Sat). See hours and takeout details on Mamoun's Falafel.\n\nNeighborhood bar food\n\nCasual bars around the area—like Brass Monkey—serve bar bites into the night, though tabs can climb quickly compared to street food or slice shops. Browse late-night listings on Tripadvisor Late Night Restaurants.\n\nIf you tell me:\n\n- How late you're planning to eat (before 10:00 PM vs. past midnight)\n- How far you're willing to walk or take transit outside the Meatpacking District\n- Your target budget per person\n\nI can pinpoint specific open options that fit your timing and wallet.\n\nTo get more features, update your settings\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://www.tripadvisor.com/Restaurants-g60763-zfn7212958-zfp8-New_York_City_New_York.html",
+        "title": "Late Night Restaurants in Meatpacking District - Tripadvisor"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//90-92+Gansevoort+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25905b0f252f9:0x194beeb43d09013?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://simopizza.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//119+MacDougal+St,+New+York,+NY+10012/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25991817682af:0xb8bb91865f939e8c?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://request.usestring.ai/v1/search/link/v1.eyJwIjoiL2dvdG8_dXJsPUNBRVNlZ0hFSWtYWERkdWlyUllMQmFTcnlWR2dxUWw3eUxQQzRGcjZYc2lEZy00MEVXeGJaeU51UHI3bUFHMkxkN3hjbFgycjhOT0I2TE9tSlUxQnVYWnlnbnhZOHctZXBEcDZ4U3E4MnZ0cmRhR0YwOXF2Z2JUNG5ucFhISVJWQkJPSm04LW85RU5BdHVSMzZSeEFJWEhQdXFHT001TkZPRVhaRTc1diIsImMiOiJ1cyIsInQiOjE3OTcxNDc5Nzl9.Qxy9R6KnjWUvyKm63cBQhQ",
+        "title": "Website"
+      }
+    ],
+    "places": [
+      {
+        "name": "SIMÒ PIZZA - MEATPACKING",
+        "address": "90-92 Gansevoort St"
+      },
+      {
+        "name": "Mamoun's Falafel",
+        "address": "119 MacDougal St"
+      }
+    ],
+    "fetched_at": "2026-12-13T07:46:14.259Z"
+  }
+}

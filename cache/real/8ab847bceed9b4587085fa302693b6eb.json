@@ -1,0 +1,63 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "I'm a student on a budget and want somewhere cheap to eat in the Meatpacking District that's quiet enough to have a conversation. Any recommendations?",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+      "latitude": 40.7406,
+      "longitude": -74.008,
+      "radius": 1000
+    },
+    "run": 0,
+    "asOf": "2026-12-13"
+  },
+  "saved_at": "2026-12-13T07:43:43.855Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "I'm a student on a budget and want somewhere cheap to eat in the Meatpacking District that's quiet enough to have a conversation. Any recommendations?",
+    "run": 0,
+    "text": "True ultra-cheap eats are rare right inside the Meatpacking District, so your best bet is stepping a few blocks east into the West Village or Greenwich Village for low-key spots where you can actually hear each other talk.\n\nTavern On Jane (31 8th Ave, West Village) — A classic, unpretentious neighborhood pub just north of the district with exposed brick and cozy dining rooms. Sandwiches, chili, and sides run reasonably priced compared to Meatpacking prices, though music and crowd noise can pick up during peak weekend and late-night hours.\n\nTravelers Poets & Friends (457 6th Ave, West Village/Greenwich Village) — A relaxed Italian café, bakery, and bistro with a casual front seating area and a full-service back space. Reviewers highlight it as noticeably quieter than most nearby spots and great for catching up over coffee, pastries, or pasta.\n\nJoe Jr. (167 3rd Ave, Gramercy/Union Square) — A bit farther east, this old-school diner is a longtime student and budget favorite for hearty burgers, breakfast platters, and soups in the $10–$20 range. It has a laid-back, homelike feel, though space is tight with just a few booths and counter stools.\n\nAim for weekday lunches, early dinners, or off-peak hours for the quietest tables and easiest seating.\n\nIf you share your target budget per meal, time of day you plan to go, and food preferences (like vegetarian, diner food, or quick bites), I can narrow this down to the best fit.\n\nTo get more features, update your settings\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://www.google.com/maps/dir//31+8th+Ave,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259957d5092bd:0x6e0cd41bbb63ea30?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://tavernonjane.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//457+6th+Ave,+New+York,+NY+10011/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c2595291d8a30f:0x1433903715b455d?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.travelerspoetsandfriends.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//167+3rd+Ave,+New+York,+NY+10003/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c2599f759a9091:0xc48959af56e611b9?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://joejr.site/",
+        "title": "Website"
+      }
+    ],
+    "places": [
+      {
+        "name": "Tavern On Jane",
+        "address": "31 8th Ave"
+      },
+      {
+        "name": "Travelers Poets & Friends",
+        "address": "457 6th Ave"
+      },
+      {
+        "name": "Joe Jr.",
+        "address": "Midtown Manhattan"
+      }
+    ],
+    "fetched_at": "2026-12-13T07:43:38.320Z"
+  }
+}

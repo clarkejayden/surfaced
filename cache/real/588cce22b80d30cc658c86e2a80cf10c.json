@@ -1,0 +1,91 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "bars in the Meatpacking District quiet enough to talk",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+      "latitude": 40.7406,
+      "longitude": -74.008,
+      "radius": 1000
+    },
+    "run": 1,
+    "asOf": "2026-12-13"
+  },
+  "saved_at": "2026-12-13T07:45:51.798Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "bars in the Meatpacking District quiet enough to talk",
+    "run": 1,
+    "text": "For a spot in or right next to the Meatpacking District where you don't have to shout over loud music or club crowds, aim for hotel lounges, subterranean bars , or tucked-away spots just across the neighborhood lines:\n\nTucked beneath Chelsea Market on the edge of the Meatpacking District, this rustic-chic spot stays relatively low-key during early evening hours compared to surrounding nightlife.\n\nEnter through the coffee shop up front into a dark, intimate back room focused on gin cocktails and cozy booths rather than dance floors.\n\nJust south in the West Village, this downstairs lounge leans into a dark, warm, conversational setting.\n\nA laid-back West Village staple a short walk from the Meatpacking District with booths and a relaxed neighborhood feel.\n\nLocated slightly north in Chelsea, this dimly lit cocktail spot pairs coastal-inspired drinks with small plates and conservas in an intimate setting.\n\nTip: Even quieter lounges in this area can get lively on Friday and Saturday nights, so arriving earlier in the evening or going on a weeknight gives you the best shot at easy conversation. You can browse additional local options and user notes on the Yelp Meatpacking District Quiet Bars Guide.\n\nTo help narrow this down, share:\n\n- Day of the week and rough time of day you plan to go\n- Drink style and budget (casual beers/wine vs. craft cocktails)\n- Group size or vibe (date night, catching up with a friend, small group)\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://m.yelp.com/search?find_desc=Quiet+Bar+Conversation&find_loc=Meatpacking+District%2C+Manhattan%2C+NY",
+        "title": "Best Quiet Bar Conversation near Meatpacking District, Manhattan, NY"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//425+W+15th+St,+New+York,+NY+10011/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259bf605766c3:0xe59082d159b965?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://www.thetippler.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//132+9th+Ave,+New+York,+NY+10011/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259b928d13971:0xc72bdd5b757c64f?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://www.bathtubginnyc.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//285+W+12th+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c2594dd082f3d5:0x39066a8ad806ac69?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://www.dnd-nyc.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//52+8th+Ave,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259be2b4a4b71:0x873e90b80c527de2?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.artbar.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//94+7th+Ave,+New+York,+NY+10011/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c2595cc582333b:0x85e168e696c0dcad?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.seirennyc.com/",
+        "title": "Website"
+      }
+    ],
+    "places": [
+      {
+        "name": "The Tippler",
+        "address": "425 W 15th St"
+      },
+      {
+        "name": "Bathtub Gin",
+        "address": "132 9th Ave"
+      },
+      {
+        "name": "Do Not Disturb",
+        "address": "285 W 12th St"
+      },
+      {
+        "name": "Art Bar",
+        "address": "52 8th Ave"
+      },
+      {
+        "name": "Seirēn",
+        "address": "94 7th Ave"
+      }
+    ],
+    "fetched_at": "2026-12-13T07:45:44.651Z"
+  }
+}

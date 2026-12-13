@@ -1,0 +1,63 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "I need a restaurant for a group dinner of about 8 people in the Meatpacking District with good vegetarian options. What are my best options?",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+      "latitude": 40.7406,
+      "longitude": -74.008,
+      "radius": 1000
+    },
+    "run": 0,
+    "asOf": "2026-12-13"
+  },
+  "saved_at": "2026-12-13T07:43:56.366Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "I need a restaurant for a group dinner of about 8 people in the Meatpacking District with good vegetarian options. What are my best options?",
+    "run": 0,
+    "text": "For a group of around 8 in or just steps from the Meatpacking District with strong vegetarian choices, SAPPEISAN and Chama Mama are great fits, while Wild is a strong nearby option in the West Village if you have gluten-free or mixed dietary needs.\n\nHigh-energy Isan Thai spot with shareable plates, skewers, and a dedicated plant-forward menu section. Highlights include Fried Enoki Mushroom and Laab Mushroom. It also has a private dining room for up to 10 guests (minimum spend or prix fixe options apply for groups).\n\nLaid-back Georgian restaurant featuring shareable breads, stews, and appetizers. Vegetarian standouts include Seasonal Khachapuri, Eggplant Pkhali, and Pan Fried Potato Khinkali. Parties of up to 9 can book online, though large groups may be subject to prix fixe policies.\n\nCozy farmhouse-chic spot with creative pizzas and pastas, plus plenty of vegetarian and vegan dishes—including Butternut Squash Ravioli and Poached Truffle White Pizza—in a 100% gluten-free kitchen.\n\nTo help narrow this down or check specific details, tell me:\n\n- Preferred vibe and budget (lively vs. cozy, casual vs. upscale)\n- Date and time for dinner\n\nI can check availability or help you pick the best fit for your group.\n\nTo get more features, update your settings\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://www.google.com/maps/dir//240+W+14th+St,+New+York,+NY+10011/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c2597db0087787:0xe5ceecfa9801c9a6?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://sappeisan.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//149+W+14th+St,+New+York,+NY+10011/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c2598e3b7c88a7:0xc357210d86999e89?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://chamamama.com/chelsea?utm_source=gmb&utm_medium=organic&utm_campaign=local&utm_id=gmb-chelsea",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//535+Hudson+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25994b4f25379:0xfc3ba7dd257e3760?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.wildrestaurantnyc.com/",
+        "title": "Website"
+      }
+    ],
+    "places": [
+      {
+        "name": "SAPPEISAN",
+        "address": "240 W 14th St"
+      },
+      {
+        "name": "Chama Mama",
+        "address": "149 W 14th St"
+      },
+      {
+        "name": "Wild",
+        "address": "535 Hudson St"
+      }
+    ],
+    "fetched_at": "2026-12-13T07:43:50.460Z"
+  }
+}

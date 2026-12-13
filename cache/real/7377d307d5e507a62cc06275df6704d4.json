@@ -1,0 +1,75 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "I'm a student on a budget and want somewhere cheap to eat in the Meatpacking District. Any recommendations?",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+      "latitude": 40.7406,
+      "longitude": -74.008,
+      "radius": 1000
+    },
+    "run": 0,
+    "asOf": "2026-12-13"
+  },
+  "saved_at": "2026-12-13T07:43:38.318Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "I'm a student on a budget and want somewhere cheap to eat in the Meatpacking District. Any recommendations?",
+    "run": 0,
+    "text": "For budget-friendly eats right around the Meatpacking District, check out Los Mariscos (tacos around $5–$6), Shake Shack (bundles and snacks under $8), and nearby old-school spots like La Bonbonniere .\n\nTucked right by Chelsea Market at 409 W 15th St. You can grab individual fish or shrimp tacos around $5–$6 and ceviches for under $8 without breaking the bank. Check out their menu on the Los Mariscos website.\n\nLocated under the High Line at 820 Washington St. If you skip a full combo, you can grab a Fry and Coke bundle around $5.69, a hot dog around $6.69, or chicken bites around $7.49. More info is on the Shake Shack website.\n\nJust down the edge of the Meatpacking District / West Village at 28 8th Ave. It's a classic, cash-only luncheonette where most breakfast and lunch plates stay affordable (many under $15, with sandwiches and breakfast plates often around $6.50–$11). Follow updates on La Bonbonniere's Instagram.\n\nA bit further into the West Village at 510 6th Ave, great for cheap bagels, beef patties around $3.95, tacos around $4.50, or sandwiches around $9–$11. Browse options on the Bagel Buffet website.\n\nIf you tell me your per-meal budget and preferred mealtime (breakfast, lunch, late night), I can narrow this down to the best value picks that fit your schedule.\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://www.google.com/maps/dir//409+W+15th+St,+New+York,+NY+10011/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259bf68f0e5f9:0xfe6d36e788729964?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.losmariscos1.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//820+Washington+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259be2d461dc7:0xb668445cb228a55e?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://shakeshack.com/?utm_source=google&utm_medium=listing",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//28+8th+Ave,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259956566538f:0x4a57834c467abb67?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://www.instagram.com/labonbonnierenyc",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//510+6th+Ave,+New+York,+NY+10011/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25997ce08977b:0x2423d05fb66310c?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://www.bagelbuffetnyc.com/",
+        "title": "Website"
+      }
+    ],
+    "places": [
+      {
+        "name": "Los Mariscos",
+        "address": "409 W 15th St"
+      },
+      {
+        "name": "Shake Shack Meatpacking District",
+        "address": "820 Washington St"
+      },
+      {
+        "name": "La Bonbonniere",
+        "address": "28 8th Ave"
+      },
+      {
+        "name": "Bagel Buffet",
+        "address": "510 6th Ave"
+      }
+    ],
+    "fetched_at": "2026-12-13T07:43:33.103Z"
+  }
+}

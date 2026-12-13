@@ -1,0 +1,25 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "quick lunch spots in the Meatpacking District quiet enough to talk",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+      "latitude": 40.7406,
+      "longitude": -74.008,
+      "radius": 1000
+    },
+    "run": 2,
+    "asOf": "2026-12-13"
+  },
+  "saved_at": "2026-12-13T07:46:55.867Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "quick lunch spots in the Meatpacking District quiet enough to talk",
+    "run": 2,
+    "text": "For a quick, conversation-friendly lunch around the Meatpacking District (and right on its West Village border), try these low-key spots:\n\n- Feast on Us (645 Hudson St # A): A cozy, casual weekday lunch spot with rotating sandwiches, wraps, salads, and hearty plates like grilled sea bass ($10–$20). Open Mon–Fri, 11:30 AM–3:00 PM.\n- The Living Room (848 Washington St): Located off the main entrance of The Standard, High Line, this relaxed lobby lounge works well for coffee, a quick bite (like a smash burger or tuna melt), or an easy daytime catch-up without heavy noise. Open daily from 11:00 AM.\n- Cafe Luna West Village (628 Hudson St): A laid-back café near the Meatpacking/West Village border serving sandwiches, salads, soup-and-half-sandwich combos, and plenty of vegan and gluten-free options ($20–$30). Open daily, starting at 8:00 AM weekdays and 9:00 AM weekends.\n- Travelers Poets & Friends (457 6th Ave): A bit further east near Greenwich Village, offering made-to-order Italian sandwiches on focaccia, house-made pastas, and manageable acoustics for chatting ($20–$60). Open daily from 8:00 AM weekdays and 9:00 AM weekends.\n\nIf you share which day of the week you're going and any food preferences or budget, I can narrow down the best fit and double-check exact hours.\n\nTo get more features, update your settings\n\nAI can make mistakes, so double-check responses",
+    "citations": [],
+    "places": [],
+    "fetched_at": "2026-12-13T07:46:51.448Z"
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "bars in the Meatpacking District quiet enough to talk",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+      "latitude": 40.7406,
+      "longitude": -74.008,
+      "radius": 1000
+    },
+    "run": 2,
+    "asOf": "2026-12-13"
+  },
+  "saved_at": "2026-12-13T07:47:11.765Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "bars in the Meatpacking District quiet enough to talk",
+    "run": 2,
+    "text": "The Meatpacking District leans heavily into high-energy clubs and loud lounges, so your best bets for actually hearing each other talk are tucked on its quiet edges or just across the border in the West Village .\n\nEntwine Cocktail Bar (765 Washington St): Right on the northern edge of the Meatpacking/West Village border, this cozy spot has a subterranean speakeasy-style space downstairs with comfy couches, low lighting, and cocktails.\n\nThe Otheroom (143 Perry St): A short walk into the West Village with a dimly lit, candlelit hideaway feel, back couch seating, and music kept low enough for easy conversation.\n\nLittle Branch (20 7th Ave S): A snug, classic cocktail basement nearby that enforces a calmer, more grown-up speakeasy mood—though it can get buzzy on peak nights.\n\nIf you share your rough time of day, group size, and drink vibe (cocktails, wine, or beer), I can help narrow down the best spot and timing so you don't run into a crowd.\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://www.google.com/maps/dir//765+Washington+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259eac1e0defb:0xbb97640ea8e00df6?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://www.entwinenyc.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//143+Perry+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259eb69f2f8c1:0xe4a4a0af51c4354c?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//20+7th+Ave+S,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25992e9f28e8d:0xe297f8f503425e5c?entry=s",
+        "title": "Directions"
+      }
+    ],
+    "places": [
+      {
+        "name": "Entwine Cocktail Bar",
+        "address": "765 Washington St"
+      },
+      {
+        "name": "The Otheroom",
+        "address": "143 Perry St"
+      },
+      {
+        "name": "Little Branch",
+        "address": "20 7th Ave S"
+      }
+    ],
+    "fetched_at": "2026-12-13T07:47:06.593Z"
+  }
+}

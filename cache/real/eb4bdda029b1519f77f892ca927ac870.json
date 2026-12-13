@@ -1,0 +1,34 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "I'm a student on a budget and want somewhere cheap to eat in the Meatpacking District with good vegetarian options. Any recommendations?",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+      "latitude": 40.7406,
+      "longitude": -74.008,
+      "radius": 1000
+    },
+    "run": 2,
+    "asOf": "2026-12-13"
+  },
+  "saved_at": "2026-12-13T07:46:26.043Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "I'm a student on a budget and want somewhere cheap to eat in the Meatpacking District with good vegetarian options. Any recommendations?",
+    "run": 2,
+    "text": "The Meatpacking District in Manhattan skews pricey, so your best bet on a student budget is Chelsea Market right at the northern edge (75 Ninth Ave) or nearby casual spots . You can get filling vegetarian meals without paying full sit-down restaurant prices.\n\nCheck out these wallet-friendly vegetarian options in and around the Meatpacking District:\n\n- Miznon (Chelsea Market): Israeli street-food pitas and roasted veggie sides. The stuffed pitas are hearty enough to count as a full meal without blowing your budget.\n- Very Fresh Noodles (Chelsea Market): Hand-pulled noodle bowls that hit the spot when you want something warm and filling.\n- Los Tacos No. 1 (Chelsea Market): Famous for quick tacos. Grab the nopal (cactus) taco—just double-check with the staff on prep if you're strict about cross-contact with meat.\n- Chote Miya (Chelsea Market): Indian street snacks like pani puri, pav bhaji, and parathas that are great for mixing and matching on a budget.\n- Seed + Mill (Chelsea Market): Not a meal, but an easy, plant-based treat stop if you want tahini soft-serve or halva.\n\nFor a full breakdown of stalls, hours, and tips on navigating cross-contact at the counters, check out the My Tasty Curry Chelsea Market Vegetarian Guide. If you're willing to walk a bit further east or south toward Greenwich Village or Chinatown, you'll find even more classic budget vegetarian staples.\n\nTo help you narrow it down, share your:\n\n- Target budget per meal (e.g., under $15 or under $20)\n- Willingness to walk a few extra blocks toward the West Village or Chelsea\n- Dietary preferences (strictly vegan, halal/kosher, or gluten-free)\n\nTo get more features, update your settings\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://mytastycurry.com/what-to-eat-at-chelsea-market-nyc/",
+        "title": "What to Eat at Chelsea Market NYC: Best Vegetarian Food"
+      },
+      {
+        "url": "https://m.yelp.com/search?find_desc=Cheap+Vegetarian&find_loc=New+York%2C+NY",
+        "title": "TOP 10 BEST Cheap Vegetarian in New York, NY - (2026 Guide)"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-13T07:46:20.058Z"
+  }
+}

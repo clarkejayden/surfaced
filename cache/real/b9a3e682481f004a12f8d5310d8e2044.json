@@ -1,0 +1,63 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "cheap eats in the Meatpacking District with vegetarian options",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+      "latitude": 40.7406,
+      "longitude": -74.008,
+      "radius": 1000
+    },
+    "run": 2,
+    "asOf": "2026-12-13"
+  },
+  "saved_at": "2026-12-13T07:46:19.981Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "cheap eats in the Meatpacking District with vegetarian options",
+    "run": 2,
+    "text": "You can grab a solid, budget-friendly vegetarian bite around the Meatpacking District—especially right next door in Chelsea Market—for around $5 to $20 .\n\nKnown for fast, street-style Mexican food with grilled cactus (nopal) tacos, nopal quesadillas, nopal plates with beans and cheese, and chips with guacamole or salsa, generally running around $4 to $10 per item. Expect a line at peak times and standing/shared market seating. Check the LOS TACOS No.1 Chelsea Market page for hours and menu details.\n\nA casual spot in the market area serving global home-style dishes, rice boxes, and plant-based/vegetarian sides and mains in the $10–$20 range. Visit the Eat Offbeat website to see current offerings and hours.\n\nGood if you want a customizable, veggie-heavy grain or salad bowl around $10–$20.\n\nTo narrow down the best spot for you, let me know:\n\n- Whether you want vegan or vegetarian (dairy/eggs okay) options\n- Sit-down seating vs. quick grab-and-go\n- Your target budget per person\n\nTo get more features, update your settings\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://www.google.com/maps/dir//75+9th+Ave,+New+York,+NY+10011/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25b5ac3fc353f:0xfe04b102174ebfc0?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.lostacos1.com/location/los-tacos-chelsea-market/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//25+11th+Ave+Kiosk+12,+New+York,+NY+10011/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c2595c797e9f33:0x3c4c73a7a9bd53af?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.eatoffbeat.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//275+7th+Ave,+New+York,+NY+10001/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25937b9742fed:0x2f71b11143ee2875?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.diginn.com/",
+        "title": "Website"
+      }
+    ],
+    "places": [
+      {
+        "name": "LOS TACOS No.1",
+        "address": "75 9th Ave"
+      },
+      {
+        "name": "Eat Offbeat Shawarma & Co",
+        "address": "25 11th Ave Kiosk 12"
+      },
+      {
+        "name": "Dig Inn",
+        "address": "275 7th Ave"
+      }
+    ],
+    "fetched_at": "2026-12-13T07:46:14.583Z"
+  }
+}

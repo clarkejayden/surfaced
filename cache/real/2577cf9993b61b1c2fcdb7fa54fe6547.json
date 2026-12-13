@@ -1,0 +1,67 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "Where can I grab a quick lunch in the Meatpacking District that's quiet enough to have a conversation. Give me a few options.",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+      "latitude": 40.7406,
+      "longitude": -74.008,
+      "radius": 1000
+    },
+    "run": 1,
+    "asOf": "2026-12-13"
+  },
+  "saved_at": "2026-12-13T07:45:44.649Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "Where can I grab a quick lunch in the Meatpacking District that's quiet enough to have a conversation. Give me a few options.",
+    "run": 1,
+    "text": "For a quick, conversation-friendly lunch in and around the Meatpacking District, Genesis House, Tartine, and Tavern On Jane stand out for their quieter vibes and fast service.\n\nWhile the Meatpacking District itself leans lively and high-energy, stepping just inside a calm space like Genesis House or tucking into the adjacent West Village gives you plenty of room to actually hear each other.\n\n#### Top Picks for a Quiet Lunch\n\n- Why it works: Described by guests as a quiet, minimalist oasis with fast service and elevated Korean lunch sets (bansang with rice, soup, kimchi, banchan, and mains like Eonyang-style bulgogi or braised beef short ribs). There is also a serene tea pavilion setup.\n- Good to know: Open Tuesday–Sunday, 11:00 AM–9:00 PM (closed Mondays); typical range is $50–$100.\n\n- Why it works: A tiny, unpretentious French bistro tucked on a quiet corner just south of the Meatpacking District. Reviewers highlight its relaxed atmosphere, quick bites, and attentive service—great for a casual midday catch-up.\n- Good to know: Lunch runs Monday–Friday, 11:00 AM–4:00 PM (weekend brunch 10:00 AM–4:00 PM); typical range is $20–$50, and it doesn't take reservations.\n\n- Why it works: A laid-back neighborhood spot offering quick bites, burgers, sandwiches, and pasta with a subdued feel during lunch hours—plus a secluded back room if you want extra privacy.\n- Good to know: Open daily for lunch/midday (Monday & Sunday kitchen from 11:00 AM, Tuesday–Saturday from 12:00 PM); typical range is $20–$30. (Note: It can get livelier when busy, so going slightly off-peak helps).\n\n#### Quick Comparison\n\n| Spot | Neighborhood | Typical Price | Lunch Hours | Best For |\n| --- | --- | --- | --- | --- |\n| Genesis House | Meatpacking District | $50–$100 | Tue–Sun, 11:00 AM+ | Calm, modern setting & Korean bansang sets |\n| Tartine | West Village | $20–$50 | Mon–Fri, 11:00 AM–4:00 PM | Cozy bistro corner & quick French plates |\n| Tavern On Jane | West Village | $20–$30 | Daily, 11:00 AM / 12:00 PM+ | Casual burgers, sandwiches & a secluded back room |\n\nIf you share a bit more about what you're looking for, I can narrow this down further:\n\n- Day of the week and target lunch time (some spots close or shift hours)\n- Dietary preferences or budget cap\n- Whether you want strictly inside the Meatpacking District or within a short walk\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://www.yelp.com/search?find_desc=Trendy+Quiet+Restaurants&find_loc=Meatpacking+District%2C+Manhattan%2C+NY",
+        "title": "Meatpacking District, Manhattan, NY"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//40A+10th+Ave,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259c390fd573f:0x21fc704b83214e60?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.genesishouse.com/us/en/nyc/index.html",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//253+W+11th+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25995a88b3295:0x18dab5a9dad2641f?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://tartine.nyc/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//31+8th+Ave,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259957d5092bd:0x6e0cd41bbb63ea30?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://tavernonjane.com/",
+        "title": "Website"
+      }
+    ],
+    "places": [
+      {
+        "name": "Genesis House",
+        "address": "40A 10th Ave"
+      },
+      {
+        "name": "Tartine",
+        "address": "253 W 11th St"
+      },
+      {
+        "name": "Tavern On Jane",
+        "address": "31 8th Ave"
+      }
+    ],
+    "fetched_at": "2026-12-13T07:45:36.424Z"
+  }
+}

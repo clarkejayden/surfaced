@@ -1,0 +1,63 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "I'm a student on a budget and want somewhere cheap to eat in the Meatpacking District that's open late. Any recommendations?",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+      "latitude": 40.7406,
+      "longitude": -74.008,
+      "radius": 1000
+    },
+    "run": 2,
+    "asOf": "2026-12-13"
+  },
+  "saved_at": "2026-12-13T07:46:25.116Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "I'm a student on a budget and want somewhere cheap to eat in the Meatpacking District that's open late. Any recommendations?",
+    "run": 2,
+    "text": "The Meatpacking District in Manhattan skews pricey late at night, so your best budget options are right on the edge of the neighborhood or a short walk north:\n\nGreat for cheap slices ($1–$10 range) and open late on weekends (until 5 AM Thu–Sat; until 10 PM Sun–Wed).\n\nOpen 24 hours with Cuban sandwiches, coffee, and plates in the $20–$30 range—more than a slice, but solid value for a full sit-down meal any hour.\n\nOpen 24 hours with budget combos like two Sabrett hot dogs and a drink around $14–$15, plus burgers, fries, and tropical drinks.\n\nIf you're willing to walk or hop the subway into the West Village or Greenwich Village, places like Thelewala (112 MacDougal St, open until 3 AM) also offer late-night street food in the $10–$20 range.\n\nTo help narrow this down, tell me:\n\n- Your target spend per meal (under $10, $10–$20, or up to $25)\n- How far you're willing to walk or take the subway outside the Meatpacking District\n- Any food preferences or restrictions\n\nI can filter these options to match what you're in the mood for right now.\n\nTo get more features, update your settings\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://www.tripadvisor.com/Restaurants-g60763-zfn7212958-zfp8-New_York_City_New_York.html",
+        "title": "Late Night Restaurants in Meatpacking District"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//110+9th+Ave,+New+York,+NY+10011/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259bed5e36061:0x99a5240435fb9ac4?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://orderstellaspizzameny.com/?utm_source=gbp",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//207+W+14th+St,+New+York,+NY+10011/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259bde7aeae67:0x208885887e95659c?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://ilovecoppelia.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//171+W+23rd+St+Frnt+1,+New+York,+NY+10011/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259bb2edf7537:0xfa67dd84ac84833c?entry=s",
+        "title": "Directions"
+      }
+    ],
+    "places": [
+      {
+        "name": "Stella's Pizza",
+        "address": "110 9th Ave"
+      },
+      {
+        "name": "Coppelia",
+        "address": "207 W 14th St"
+      },
+      {
+        "name": "Chelsea Papaya",
+        "address": "171 W 23rd St Frnt 1"
+      }
+    ],
+    "fetched_at": "2026-12-13T07:46:19.982Z"
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "I'm looking for a good date night restaurant in the Meatpacking District that takes reservations. Where would you suggest?",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+      "latitude": 40.7406,
+      "longitude": -74.008,
+      "radius": 1000
+    },
+    "run": 2,
+    "asOf": "2026-12-13"
+  },
+  "saved_at": "2026-12-13T07:46:14.256Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "I'm looking for a good date night restaurant in the Meatpacking District that takes reservations. Where would you suggest?",
+    "run": 2,
+    "text": "Felice on Hudson, Salinas Restaurant, and Estelle's are strong date night picks in and right around the Meatpacking District that take reservations.\n\nFelice on Hudson (615 Hudson St): Cozy, candlelit Tuscan spot with brick walls, green velvet banquettes, and handmade pastas like carbonara. Great if you want a quieter, classic romantic vibe with a big Italian wine list.\n\nSalinas Restaurant (136 9th Ave): Moody, low-lit Spanish Mediterranean dining room with a fireplace, glass-roofed garden, tapas, and paella for two. Ideal if you want something lively and romantic with shared plates.\n\nEstelle's (18 9th Ave): Contemporary American spot right on Gansevoort Plaza serving comfort classics like hanger steak frites, duck fat tots, and craft cocktails. A good fit if you want classic Meatpacking energy and drinks that can stretch into the night.\n\nSerafina Meatpacking (7 9th Ave): Multi-level townhouse spot with exposed brick, thin-crust pizzas, and homemade pastas if you want a casual, bustling Italian dinner.\n\nTell me about your ideal:\n\n- Vibe (quiet and candlelit, lively and upscale, or casual and fun)\n- Food & drink style (Italian, Spanish tapas, American classics, wine-focused, or cocktails)\n- Target date or time\n\nI can help narrow down the best fit and check reservation availability for your plans.\n\nTo get more features, update your settings\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://www.google.com/maps/dir//615+Hudson+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25932896b79cb:0x18de14309e1cd173?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.felicerestaurants.com/felice-hudson/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//136+9th+Ave,+New+York,+NY+10011/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259b92fa3c71d:0xb8dbc9965cf2d536?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://www.salinasnyc.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//18+9th+Ave,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259c3717e62ab:0x4db6f5084aedd923?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://estellesnyc.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//7+9th+Ave,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259c0099e6e47:0xf411458d82f39bb5?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.serafinarestaurant.com/meatpacking",
+        "title": "Website"
+      }
+    ],
+    "places": [
+      {
+        "name": "Felice on Hudson",
+        "address": "615 Hudson St"
+      },
+      {
+        "name": "Salinas Restaurant",
+        "address": "136 9th Ave"
+      },
+      {
+        "name": "Estelle's",
+        "address": "18 9th Ave"
+      },
+      {
+        "name": "Serafina Meatpacking",
+        "address": "7 9th Ave"
+      }
+    ],
+    "fetched_at": "2026-12-13T07:46:08.301Z"
+  }
+}

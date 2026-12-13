@@ -1,0 +1,67 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "I'm a student on a budget and want somewhere cheap to eat in the Meatpacking District that takes reservations. Any recommendations?",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+      "latitude": 40.7406,
+      "longitude": -74.008,
+      "radius": 1000
+    },
+    "run": 2,
+    "asOf": "2026-12-13"
+  },
+  "saved_at": "2026-12-13T07:46:30.820Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "I'm a student on a budget and want somewhere cheap to eat in the Meatpacking District that takes reservations. Any recommendations?",
+    "run": 2,
+    "text": "For a student budget in NYC's Meatpacking District, SIMÒ PIZZA - MEATPACKING is one of your best bets that accepts reservations and stays in the $10–$20 range. Many of the other budget-friendly spots nearby (like Los Tacos No. 1 or Los Mariscos) are counter-serve or walk-in only.\n\nLow-key spot near the High Line serving Neapolitan-style pizza, salads, and vegan/gluten-free options. Check out SIMÒ PIZZA for menu details and booking.\n\nContemporary American comfort food with some lower-priced brunch/lunch mains starting around $20–$22 (like honey butter pancakes, shakshuka, or a farm omelette), though dinner entrees run higher ($26+). Browse the Estelle's Menus to see if the timing fits your budget.\n\nCasual weekday lunch spot (Mon–Fri, 11:30 AM–3 PM) with generous portions and rotating sandwiches, wraps, and salads typically in the $10–$20 range. Visit Feast on Us for hours and contact info.\n\nIf you share a bit more about what you're looking for, I can narrow down the options:\n\n- Meal time & day (weekday lunch, brunch, or dinner)\n- Target spend per person (e.g., under $15 or around $20–$25)\n- Dietary needs (vegetarian, vegan, gluten-free, halal)\n\nTo get more features, update your settings\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://www.estellesnyc.com/menus/",
+        "title": "Menus | Estelle's in New York, NY"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//90-92+Gansevoort+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25905b0f252f9:0x194beeb43d09013?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://simopizza.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//18+9th+Ave,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259c3717e62ab:0x4db6f5084aedd923?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://estellesnyc.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//645+Hudson+St+%23+A,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259bfe5804bbf:0xc48e3f95f37a1e1a?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.feastonus.com/",
+        "title": "Website"
+      }
+    ],
+    "places": [
+      {
+        "name": "SIMÒ PIZZA - MEATPACKING",
+        "address": "90-92 Gansevoort St"
+      },
+      {
+        "name": "Estelle's",
+        "address": "18 9th Ave"
+      },
+      {
+        "name": "Feast on Us",
+        "address": "645 Hudson St # A"
+      }
+    ],
+    "fetched_at": "2026-12-13T07:46:24.435Z"
+  }
+}

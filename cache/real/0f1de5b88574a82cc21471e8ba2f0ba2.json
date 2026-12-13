@@ -1,0 +1,67 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "I'm looking for a good date night restaurant in the Meatpacking District with good vegetarian options. Where would you suggest?",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+      "latitude": 40.7406,
+      "longitude": -74.008,
+      "radius": 1000
+    },
+    "run": 2,
+    "asOf": "2026-12-13"
+  },
+  "saved_at": "2026-12-13T07:46:15.278Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "I'm looking for a good date night restaurant in the Meatpacking District with good vegetarian options. Where would you suggest?",
+    "run": 2,
+    "text": "For a date night with great vegetarian options right around the Meatpacking District and neighboring West Village/Chelsea, Shukette is a top choice for lively, shareable Eastern Mediterranean plates, while The Mary Lane and Osteria 57 offer cozier, more classic date-night atmospheres.\n\n#### Top Picks for Date Night & Vegetarian Dishes\n\n##### Lively & Vegetable-Forward\n\n- Why it works for date night: High-energy, trendy, and fun, with a bustling chef's counter around an open charcoal kitchen and a strong wine and cocktail list.\n- Vegetarian highlights: Vegetables are a focal point rather than an afterthought, with standout dishes like Roasted Cauliflower ($18 with tahini and medjool date), Kataifi Wrapped Halloumi ($16), house-baked Frena Bread with dips like Beet Tzatziki ($12), and The Mic Drop Tahini Soft Serve for dessert.\n- Price & hours: Typically $50–$100 per person; open Mon–Sat 5:00 PM–11:00 PM and Sun 4:00 PM–10:00 PM (reservations recommended).\n\n##### Cozy & Romantic\n\n- Why it works for date night: Warm, intimate, and tucked on a quiet cobblestone corner with great cocktails, wine, and a welcoming neighborhood feel.\n- Vegetarian highlights: Market-driven New American menu featuring King Trumpet Mushroom Tartare, Maitake ($38), Ricotta Cavatelli ($26), and desserts like Olive Oil-Almond Cake.\n- Price & hours: Typically $40–$100 per person; dinner runs Tue–Sun starting at 4:00 PM (closed Mondays; reservations recommended).\n\n- Why it works for date night: Dimly lit, rustic, and romantic with plush booths, cocktails, and a solid wine list—plus a vegetarian and seafood menu that makes vegetarian dining effortless.\n- Vegetarian highlights: Crispy Cauliflower ($22), Paccheri Pomodoro Burrata ($25), Spaghetti Cacio e Pepe ($26), Grilled Maitake ($32), and Tiramisu.\n- Price & hours: Typically $30–$90 per person; open for dinner daily (Mon–Thu & Sun 5:00 PM–10:00 PM, Fri–Sat 5:00 PM–10:30 PM, plus lunch/brunch hours).\n\n#### Quick Comparison\n\n| Restaurant | Neighborhood | Typical Price / Person | Vibe |\n| --- | --- | --- | --- |\n| Shukette | Chelsea (near Meatpacking) | $50–$100 | Lively, trendy, open-kitchen energy |\n| The Mary Lane | West Village | $40–$100 | Cozy, warm, romantic corner spot |\n| Osteria 57 | Greenwich / West Village | $30–$90 | Intimate, rustic Italian, dimly lit |\n\nIf you share a bit more about what you're looking for, I can narrow this down or check availability:\n\n- Preferred vibe (quiet & intimate vs. loud & buzzing)\n- Dietary needs (strictly vegetarian, vegan-friendly, or gluten-free)\n- Target night & time for dinner\n\nTo get more features, update your settings\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://www.yelp.com/search?find_desc=Vegetarian+Friendly&find_loc=Brooklyn%2C+NY",
+        "title": "Vegetarian Friendly Brooklyn, NY - Yelp"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//230+9th+Ave,+New+York,+NY+10001/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259a8a3d9a6b9:0xa91f343a1ae86384?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://www.shukettenyc.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//99+Bank+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c2596adc65fabd:0xfcbb8a5e97323af4?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.themarylanenyc.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//453+6th+Ave,+New+York,+NY+10011/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25996fc4503e7:0x9760794f08ff7774?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://www.osteria57.com/",
+        "title": "Website"
+      }
+    ],
+    "places": [
+      {
+        "name": "Shukette",
+        "address": "230 9th Ave"
+      },
+      {
+        "name": "The Mary Lane",
+        "address": "99 Bank St"
+      },
+      {
+        "name": "Osteria 57",
+        "address": "453 6th Ave"
+      }
+    ],
+    "fetched_at": "2026-12-13T07:46:07.387Z"
+  }
+}

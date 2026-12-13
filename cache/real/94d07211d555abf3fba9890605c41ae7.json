@@ -1,0 +1,99 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "I need a restaurant for a group dinner of about 8 people in the Meatpacking District that takes reservations. What are my best options?",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+      "latitude": 40.7406,
+      "longitude": -74.008,
+      "radius": 1000
+    },
+    "run": 0,
+    "asOf": "2026-12-13"
+  },
+  "saved_at": "2026-12-13T07:44:04.152Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "I need a restaurant for a group dinner of about 8 people in the Meatpacking District that takes reservations. What are my best options?",
+    "run": 0,
+    "text": "For a group of around 8 in or right next to the Meatpacking District, these spots offer strong menus and space for larger tables:\n\nA lively, classic French bistro with a big dining room and plenty of energy for a group of eight. Go for steak frites, raw bar items, and cocktails, and book well ahead since tables fill up fast.\n\nA stylish French steakhouse with a moody, supper-club feel and semi-private space for larger parties. Their prix fixe dinner—featuring steaks, branzino, and unlimited fries—works especially well when you're trying to keep ordering simple for a crowd.\n\nA spacious, dramatic Asian restaurant right on the edge of the district with long tables and shareable plates like edamame dumplings, crispy duck, and lo mein. Great if your group wants a big night-out vibe and dishes to pass around.\n\nAn easygoing, bustling American bistro under the High Line that handles group dinners comfortably. The menu covers a lot of ground—steaks, burgers, seafood, and hearty sides—so picky eaters won't struggle.\n\nA lively Italian spot with thin-crust pizzas, pastas, and group-friendly seating options. It's a reliable, crowd-pleasing fallback when everyone wants something familiar and shareable.\n\nJust south in the West Village, this is a favorite for pasta and wine with dedicated group/private dining options. Online booking typically caps around standard party sizes or requires calling directly for 6–8 guests, so plan to call ahead.\n\nTo help narrow down the best fit, share:\n\n- Your target budget per person\n- The vibe you want (lively scene, classic bistro, laid-back pub, etc.)\n- Any dietary needs in the group\n\nTo get more features, update your settings\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://www.google.com/maps/dir//52+Gansevoort+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259bff5c54ff1:0x283591a50cf2a14d?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://pastisnyc.com/?utm_source=GoogleBusinessProfile&utm_medium=Website&utm_campaign=MapLabs",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//1+Little+W+12th+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259e78625555d:0xc21dc75b1665c154?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://sirrahny.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//75+9th+Ave,+New+York,+NY+10011/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259bf3e57060b:0x4f1608274f5e6fe6?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.buddakannyc.com/?utm_source=GoogleBusinessProfile&utm_medium=Website&utm_campaign=MapLabs",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//The+Standard,+High+Line,+848+Washington+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259c06677ef37:0x5707f22fe7137aa2?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.thestandardgrill.com/?utm_source=google&utm_campaign=google_my_business&utm_medium=organic",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//7+9th+Ave,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259c0099e6e47:0xf411458d82f39bb5?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.serafinarestaurant.com/meatpacking",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//228+W+10th+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25994a2220ac7:0xb5043ebd59fcdcb6?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://lartusi.com/",
+        "title": "Website"
+      }
+    ],
+    "places": [
+      {
+        "name": "Pastis",
+        "address": "52 Gansevoort St"
+      },
+      {
+        "name": "Sirrah",
+        "address": "1 Little W 12th St"
+      },
+      {
+        "name": "Buddakan",
+        "address": "75 9th Ave"
+      },
+      {
+        "name": "The Standard Grill",
+        "address": "The Standard, High Line, 848 Washington St"
+      },
+      {
+        "name": "Serafina Meatpacking",
+        "address": "7 9th Ave"
+      },
+      {
+        "name": "L'Artusi",
+        "address": "228 W 10th St"
+      }
+    ],
+    "fetched_at": "2026-12-13T07:43:56.159Z"
+  }
+}

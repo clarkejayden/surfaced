@@ -1,0 +1,51 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "quick lunch spots in the Meatpacking District open late",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+      "latitude": 40.7406,
+      "longitude": -74.008,
+      "radius": 1000
+    },
+    "run": 2,
+    "asOf": "2026-12-13"
+  },
+  "saved_at": "2026-12-13T07:46:51.714Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "quick lunch spots in the Meatpacking District open late",
+    "run": 2,
+    "text": "For a quick lunch spot in the Meatpacking District that stays open late into the evening, check out Estelle's and The Living Room :\n\nEstelle's — Serves casual comfort food (like burgers, fries, and small plates) with fast service and counter or table seating at 18 9th Ave. Open daily from 11 AM or 12 PM until 10 PM–12 AM depending on the day (11 PM on Sundays).\n\nThe Living Room — Located off the entrance of The Standard, High Line (848 Washington St), offering quick lunch bites like melts, soups, and small plates in a casual lounge. Open daily from 11 AM to 11 PM.\n\nTo narrow down the best spot, let me know:\n\n- Budget or price range\n- Food vibe (counter service, sit-down, drinks, etc.)\n- Dietary needs (vegetarian, gluten-free, etc.)\n\nTo get more features, update your settings\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://www.google.com/maps/dir//18+9th+Ave,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259c3717e62ab:0x4db6f5084aedd923?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://estellesnyc.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//848+Washington+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259000500626d:0xf2cd563def7c300d?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.standardhotels.com/new-york/features/the-living-room",
+        "title": "Website"
+      }
+    ],
+    "places": [
+      {
+        "name": "Estelle's",
+        "address": "· Opens 11 AM"
+      },
+      {
+        "name": "The Living Room",
+        "address": "· Opens 11 AM"
+      }
+    ],
+    "fetched_at": "2026-12-13T07:46:47.816Z"
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "date night restaurants in the Meatpacking District with vegetarian options",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+      "latitude": 40.7406,
+      "longitude": -74.008,
+      "radius": 1000
+    },
+    "run": 2,
+    "asOf": "2026-12-13"
+  },
+  "saved_at": "2026-12-13T07:46:03.114Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "date night restaurants in the Meatpacking District with vegetarian options",
+    "run": 2,
+    "text": " Salinas Restaurant, The Mary Lane, Palma, and Osteria 57 are strong date-night picks in and right around the Meatpacking District that offer solid vegetarian dishes alongside romantic atmospheres.\n\n#### Comparison\n\n| Restaurant | Neighborhood | Price Range (per person) | Rating | Vibe & Setting |\n| --- | --- | --- | --- | --- |\n| Salinas Restaurant | West Chelsea / Meatpacking border | $50–$100 | 4.8★ (3,084) | Dimly lit, cozy, stone fireplace, retractable-roof garden |\n| The Mary Lane | West Village (near Meatpacking) | $40–$100 | 4.6★ (492) | Warm, intimate corner spot with a covered outdoor tent |\n| Palma | Greenwich Village / West Village | Not listed | 4.6★ (1,285) | Romantic, candlelit stucco space with a courtyard garden |\n| Osteria 57 | Greenwich Village | $30–$90 | 4.6★ (1,073) | Cozy, rustic Italian with two bars and intimate lighting |\n\nEstimated total cost for two people before drinks, tax, and tip:\n\n- Salinas Restaurant: ~$100–$200\n- The Mary Lane: ~$80–$200\n- Osteria 57: ~$60–$180\n\n#### Top Picks & Vegetarian Highlights\n\n##### Spanish & Mediterranean\n\n- Date-night appeal: Features three distinct rooms—including a front terrace room with a stone fireplace and velvet curtains, plus a lush garden room—paired with a strong cocktail and wine program.\n- Vegetarian options: Clearly labeled vegetarian dishes, including pan tumaca and rice dishes, with shareable plates suited for couples. (Note: Peak reservations often carry a 90-minute to 2-hour dining window.)\n\n##### Seasonal American & Italian\n\n- Date-night appeal: Warm, welcoming neighborhood feel with creative cocktails, a solid wine list, and an airy, sky-lit outdoor dining tent.\n- Vegetarian options: Known for a wide range of vegetarian and gluten-free-friendly seasonal dishes, such as king trumpet mushroom tartare, maitake, ricotta cavatelli, and olive oil-almond cake.\n\n- Date-night appeal: Tucked onto Cornelia Street with a candlelit dining room and a four-season courtyard garden that feels ideal for a romantic evening.\n- Vegetarian options: Organic Italian plates with clearly marked vegetarian and vegan choices, including carciofi fritti (crispy artichokes), crostone burrata, ravioli cacio e pepe, and fettuccine ai funghi e tartufo.\n\n- Date-night appeal: Intimate, dimly lit setting with semi-circular booths, homemade pasta, and a strong wine and cocktail list.\n- Vegetarian options: Focuses exclusively on vegetarian and seafood dishes, offering plenty of meat-free choices like truffle ricotta toast, crispy cauliflower, grilled maitake, and paccheri pomodoro burrata.\n\nSpanish & Mediterranean\n\nSeasonal American & Italian\n\nTo narrow this down further, let me know your:\n\n- Budget for the night\n- Vegan or dairy/egg preferences (strict vegetarian vs. vegan-friendly)\n- Vibe preference (lively cocktail scene vs. quiet and candlelit)\n\nI can help you pick the best fit and check reservation options for your plans.\n\nTo get more features, update your settings\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://m.yelp.com/search?find_desc=Romantic+Vegetarian+Restaurant&find_loc=New+York%2C+NY",
+        "title": "TOP 10 BEST Romantic Vegetarian Restaurant in New York, NY"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//136+9th+Ave,+New+York,+NY+10011/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259b92fa3c71d:0xb8dbc9965cf2d536?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://www.salinasnyc.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//99+Bank+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c2596adc65fabd:0xfcbb8a5e97323af4?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.themarylanenyc.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//28+Cornelia+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25993b75afcc3:0xfbb05d3ab4816fa5?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.palmanyc.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//453+6th+Ave,+New+York,+NY+10011/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25996fc4503e7:0x9760794f08ff7774?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://www.osteria57.com/",
+        "title": "Website"
+      }
+    ],
+    "places": [
+      {
+        "name": "Salinas Restaurant",
+        "address": "136 9th Ave"
+      },
+      {
+        "name": "The Mary Lane",
+        "address": "99 Bank St"
+      },
+      {
+        "name": "Palma",
+        "address": "28 Cornelia St"
+      },
+      {
+        "name": "Osteria 57",
+        "address": "453 6th Ave"
+      }
+    ],
+    "fetched_at": "2026-12-13T07:45:56.315Z"
+  }
+}
