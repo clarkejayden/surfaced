@@ -1,0 +1,3744 @@
+{
+  "target": "pastis",
+  "pages": 266,
+  "read": 260,
+  "name_target": 13,
+  "name_a_rival": 83,
+  "gaps": 73,
+  "regular_rivals": [
+    {
+      "id": "serafina_meatpacking",
+      "answers": 30,
+      "name": "Serafina Meatpacking",
+      "pages": 16
+    },
+    {
+      "id": "chelsea_market",
+      "answers": 29,
+      "name": "Chelsea Market",
+      "pages": 20
+    },
+    {
+      "id": "sirrah",
+      "answers": 22,
+      "name": "Sirrah",
+      "pages": 7
+    },
+    {
+      "id": "the_standard_grill",
+      "answers": 20,
+      "name": "The Standard Grill",
+      "pages": 21
+    },
+    {
+      "id": "feast_on_us",
+      "answers": 19,
+      "name": "Feast on Us",
+      "pages": 0
+    },
+    {
+      "id": "brass_monkey",
+      "answers": 18,
+      "name": "Brass Monkey",
+      "pages": 13
+    },
+    {
+      "id": "felice_on_hudson",
+      "answers": 16,
+      "name": "Felice on Hudson",
+      "pages": 0
+    },
+    {
+      "id": "osteria_nonnino",
+      "answers": 16,
+      "name": "Osteria Nonnino",
+      "pages": 7
+    },
+    {
+      "id": "rh_rooftop_restaurant",
+      "answers": 15,
+      "name": "RH Rooftop Restaurant",
+      "pages": 27
+    },
+    {
+      "id": "wild",
+      "answers": 15,
+      "name": "Wild",
+      "pages": 14
+    },
+    {
+      "id": "rh_rooftop_restaurant_at_rh_new_york",
+      "answers": 13,
+      "name": "RH Rooftop Restaurant at RH New York",
+      "pages": 24
+    },
+    {
+      "id": "common_ground_bar",
+      "answers": 13,
+      "name": "Common Ground Bar",
+      "pages": 2
+    },
+    {
+      "id": "simo_pizza_meatpacking",
+      "answers": 12,
+      "name": "SIMÒ PIZZA - MEATPACKING",
+      "pages": 0
+    },
+    {
+      "id": "the_mary_lane",
+      "answers": 12,
+      "name": "The Mary Lane",
+      "pages": 5
+    },
+    {
+      "id": "los_tacos_no_1",
+      "answers": 11,
+      "name": "LOS TACOS No.1",
+      "pages": 7
+    },
+    {
+      "id": "the_tippler",
+      "answers": 11,
+      "name": "The Tippler",
+      "pages": 10
+    },
+    {
+      "id": "the_living_room",
+      "answers": 10,
+      "name": "The Living Room",
+      "pages": 3
+    },
+    {
+      "id": "the_dining_room_at_rh_guesthouse_new_york",
+      "answers": 10,
+      "name": "The Dining Room at RH Guesthouse New York",
+      "pages": 7
+    },
+    {
+      "id": "catch",
+      "answers": 10,
+      "name": "Catch",
+      "pages": 20
+    },
+    {
+      "id": "the_standard_biergarten",
+      "answers": 9,
+      "name": "The Standard Biergarten",
+      "pages": 4
+    },
+    {
+      "id": "rorys_rooftop_bar",
+      "answers": 9,
+      "name": "Rory's Rooftop Bar",
+      "pages": 0
+    },
+    {
+      "id": "loulou",
+      "answers": 8,
+      "name": "LOULOU",
+      "pages": 2
+    },
+    {
+      "id": "kimbap_lab",
+      "answers": 8,
+      "name": "Kimbap Lab",
+      "pages": 0
+    }
+  ],
+  "share": 0.05,
+  "gap_pages": [
+    {
+      "url": "https://atly.com/united-states/new-york/new-york/meatpacking-district/best-cocktails-dinner-spots",
+      "channel": "guide",
+      "questions": 4,
+      "top3": 1,
+      "read": true,
+      "names_target": false,
+      "rivals": [
+        "sirrah",
+        "the_standard_grill",
+        "serafina_meatpacking",
+        "rh_rooftop_restaurant_at_rh_new_york",
+        "rh_rooftop_restaurant",
+        "the_dining_room_at_rh_guesthouse_new_york",
+        "catch"
+      ]
+    },
+    {
+      "url": "https://atly.com/united-states/new-york/new-york/meatpacking-district/best-cocktails-outdoor-seating",
+      "channel": "guide",
+      "questions": 4,
+      "top3": 2,
+      "read": true,
+      "names_target": false,
+      "rivals": [
+        "the_standard_grill",
+        "rh_rooftop_restaurant_at_rh_new_york",
+        "rh_rooftop_restaurant",
+        "serafina_meatpacking",
+        "brass_monkey",
+        "catch"
+      ]
+    },
+    {
+      "url": "https://theculturetrip.com/north-america/usa/new-york/articles/the-10-best-bars-in-the-meatpacking-district",
+      "channel": "guide",
+      "questions": 4,
+      "top3": 3,
+      "read": true,
+      "names_target": false,
+      "rivals": [
+        "brass_monkey",
+        "the_tippler",
+        "chelsea_market"
+      ]
+    },
+    {
+      "url": "https://atly.com/united-states/new-york/new-york/meatpacking-district/best-bars-outdoor-seating",
+      "channel": "guide",
+      "questions": 3,
+      "top3": 2,
+      "read": true,
+      "names_target": false,
+      "rivals": [
+        "brass_monkey",
+        "the_standard_grill",
+        "serafina_meatpacking",
+        "rh_rooftop_restaurant_at_rh_new_york",
+        "rh_rooftop_restaurant",
+        "the_standard_biergarten",
+        "common_ground_bar"
+      ]
+    },
+    {
+      "url": "https://blog.giftya.com/article/here-are-the-best-restaurants-in-the-meatpacking-district-nyc",
+      "channel": "guide",
+      "questions": 3,
+      "top3": 0,
+      "read": true,
+      "names_target": false,
+      "rivals": [
+        "the_standard_grill",
+        "serafina_meatpacking",
+        "chelsea_market",
+        "the_tippler"
+      ]
+    },
+    {
+      "url": "https://yelp.com/search?find_desc=Nightlife&find_loc=Meatpacking+District%2C+Manhattan%2C+NY",
+      "channel": "listing",
+      "questions": 3,
+      "top3": 1,
+      "read": true,
+      "names_target": false,
+      "rivals": [
+        "the_tippler",
+        "brass_monkey"
+      ]
+    },
+    {
+      "url": "https://dowustaging.dineoutwith.us/v2/public/v3-restaurant-list",
+      "channel": "guide",
+      "questions": 3,
+      "top3": 1,
+      "read": true,
+      "names_target": false,
+      "rivals": [
+        "serafina_meatpacking"
+      ]
+    },
+    {
+      "url": "https://corner.inc/guides/new-york-city/new-york-city/late-night-food",
+      "channel": "guide",
+      "questions": 3,
+      "top3": 0,
+      "read": true,
+      "names_target": false,
+      "rivals": [
+        "los_tacos_no_1"
+      ]
+    },
+    {
+      "url": "https://atly.com/united-states/new-york/new-york/meatpacking-district/best-dinner-spots-food",
+      "channel": "guide",
+      "questions": 2,
+      "top3": 0,
+      "read": true,
+      "names_target": false,
+      "rivals": [
+        "sirrah",
+        "rh_rooftop_restaurant",
+        "the_dining_room_at_rh_guesthouse_new_york",
+        "the_standard_grill",
+        "serafina_meatpacking",
+        "rh_rooftop_restaurant_at_rh_new_york",
+        "catch"
+      ]
+    },
+    {
+      "url": "https://tripadvisor.com/Restaurants-g60763-zfn7212958-zfz10665-New_York_City_New_York.html",
+      "channel": "listing",
+      "questions": 2,
+      "top3": 1,
+      "read": true,
+      "names_target": false,
+      "rivals": [
+        "the_standard_grill",
+        "catch",
+        "rh_rooftop_restaurant_at_rh_new_york",
+        "rh_rooftop_restaurant",
+        "wild"
+      ]
+    },
+    {
+      "url": "https://tripadvisor.com/Restaurants-g60763-zfd10647-zfn7212958-New_York_City_New_York-Sandwiches.html",
+      "channel": "listing",
+      "questions": 2,
+      "top3": 1,
+      "read": true,
+      "names_target": false,
+      "rivals": [
+        "the_standard_grill",
+        "wild",
+        "rh_rooftop_restaurant_at_rh_new_york",
+        "rh_rooftop_restaurant"
+      ]
+    },
+    {
+      "url": "https://yelp.com/search?find_desc=Late+Night+Bars+Or+Restaurants&find_loc=Meatpacking+District%2C+Manhattan%2C+NY",
+      "channel": "listing",
+      "questions": 2,
+      "top3": 1,
+      "read": true,
+      "names_target": false,
+      "rivals": [
+        "the_tippler",
+        "the_standard_grill",
+        "brass_monkey"
+      ]
+    },
+    {
+      "url": "https://yelp.com/search?cflt=tradamerican&find_desc=cozy+quiet+romantic+restaurant&find_loc=Meatpacking+District%2C+Manhattan%2C+NY",
+      "channel": "listing",
+      "questions": 2,
+      "top3": 1,
+      "read": true,
+      "names_target": false,
+      "rivals": [
+        "rh_rooftop_restaurant_at_rh_new_york",
+        "rh_rooftop_restaurant",
+        "the_standard_grill"
+      ]
+    },
+    {
+      "url": "https://atly.com/united-states/new-york/new-york/west-village/best-date-spots-vegetarian",
+      "channel": "guide",
+      "questions": 2,
+      "top3": 2,
+      "read": true,
+      "names_target": false,
+      "rivals": [
+        "the_mary_lane",
+        "wild"
+      ]
+    },
+    {
+      "url": "https://atly.com/united-states/new-york/new-york/best-farm-to-table-vegetarian",
+      "channel": "guide",
+      "questions": 2,
+      "top3": 1,
+      "read": true,
+      "names_target": false,
+      "rivals": [
+        "the_mary_lane"
+      ]
+    },
+    {
+      "url": "https://yelp.com/search?find_desc=24+Hour+Restaurant&find_loc=Meatpacking+District%2C+Manhattan%2C+NY",
+      "channel": "listing",
+      "questions": 2,
+      "top3": 1,
+      "read": true,
+      "names_target": false,
+      "rivals": [
+        "catch"
+      ]
+    },
+    {
+      "url": "https://yelp.com/search?find_desc=Cocktail+Bars&find_near=do-not-disturb-new-york",
+      "channel": "listing",
+      "questions": 2,
+      "top3": 1,
+      "read": true,
+      "names_target": false,
+      "rivals": [
+        "the_tippler"
+      ]
+    },
+    {
+      "url": "https://arlohotels.com/blog/big-group-dining-nyc",
+      "channel": "guide",
+      "questions": 2,
+      "top3": 0,
+      "read": true,
+      "names_target": false,
+      "rivals": [
+        "the_living_room"
+      ]
+    },
+    {
+      "url": "https://tripadvisor.co.uk/ShowTopic-g60763-i5-k2413149-o10-Restaurant_that_sells_both_meat_and_vegan_options-New_York_City_New_York.html",
+      "channel": "forum",
+      "questions": 2,
+      "top3": 0,
+      "read": true,
+      "names_target": false,
+      "rivals": [
+        "wild"
+      ]
+    },
+    {
+      "url": "https://tripadvisor.in/Restaurants-g60763-zfn7212958-zfp16547-New_York_City_New_York.html",
+      "channel": "listing",
+      "questions": 1,
+      "top3": 1,
+      "read": true,
+      "names_target": false,
+      "rivals": [
+        "the_standard_grill",
+        "rh_rooftop_restaurant_at_rh_new_york",
+        "rh_rooftop_restaurant",
+        "catch",
+        "brass_monkey",
+        "wild",
+        "serafina_meatpacking"
+      ]
+    },
+    {
+      "url": "https://atly.com/united-states/new-york/new-york/meatpacking-district/best-cocktails-food",
+      "channel": "guide",
+      "questions": 1,
+      "top3": 1,
+      "read": true,
+      "names_target": false,
+      "rivals": [
+        "sirrah",
+        "the_standard_grill",
+        "serafina_meatpacking",
+        "rh_rooftop_restaurant_at_rh_new_york",
+        "rh_rooftop_restaurant",
+        "the_dining_room_at_rh_guesthouse_new_york",
+        "catch"
+      ]
+    },
+    {
+      "url": "https://thenightlifehiker.com/meatpacking-district-nightlife",
+      "channel": "guide",
+      "questions": 1,
+      "top3": 0,
+      "read": true,
+      "names_target": false,
+      "rivals": [
+        "catch",
+        "the_standard_grill",
+        "rh_rooftop_restaurant",
+        "the_standard_biergarten",
+        "the_tippler",
+        "brass_monkey",
+        "chelsea_market"
+      ]
+    },
+    {
+      "url": "https://atly.com/united-states/new-york/new-york/meatpacking-district/best-cocktails-cool",
+      "channel": "guide",
+      "questions": 1,
+      "top3": 0,
+      "read": true,
+      "names_target": false,
+      "rivals": [
+        "sirrah",
+        "rh_rooftop_restaurant_at_rh_new_york",
+        "rh_rooftop_restaurant",
+        "brass_monkey",
+        "common_ground_bar",
+        "catch"
+      ]
+    },
+    {
+      "url": "https://opentable.com/events/labour-day/neighborhood/meatpacking-district",
+      "channel": "listing",
+      "questions": 1,
+      "top3": 0,
+      "read": true,
+      "names_target": false,
+      "rivals": [
+        "rh_rooftop_restaurant",
+        "catch",
+        "the_dining_room_at_rh_guesthouse_new_york",
+        "chelsea_market",
+        "serafina_meatpacking",
+        "osteria_nonnino"
+      ]
+    },
+    {
+      "url": "https://yelp.com/search?find_desc=Bars+Meat+Packing+District&find_loc=New+York%2C+NY",
+      "channel": "listing",
+      "questions": 1,
+      "top3": 0,
+      "read": true,
+      "names_target": false,
+      "rivals": [
+        "rh_rooftop_restaurant_at_rh_new_york",
+        "rh_rooftop_restaurant",
+        "the_tippler",
+        "chelsea_market",
+        "brass_monkey",
+        "the_standard_grill"
+      ]
+    },
+    {
+      "url": "https://tripadvisor.com/Restaurants-g60763-zfn7212958-zfp40-New_York_City_New_York.html",
+      "channel": "listing",
+      "questions": 1,
+      "top3": 0,
+      "read": true,
+      "names_target": false,
+      "rivals": [
+        "the_standard_grill",
+        "rh_rooftop_restaurant_at_rh_new_york",
+        "rh_rooftop_restaurant",
+        "catch"
+      ]
+    },
+    {
+      "url": "https://atly.com/united-states/new-york/new-york/meatpacking-district/best-chill-cocktails",
+      "channel": "guide",
+      "questions": 1,
+      "top3": 0,
+      "read": true,
+      "names_target": false,
+      "rivals": [
+        "the_standard_grill",
+        "rh_rooftop_restaurant_at_rh_new_york",
+        "rh_rooftop_restaurant",
+        "brass_monkey"
+      ]
+    },
+    {
+      "url": "https://atly.com/united-states/new-york/new-york/meatpacking-district/best-date-spots-outdoor-seating",
+      "channel": "guide",
+      "questions": 1,
+      "top3": 0,
+      "read": true,
+      "names_target": false,
+      "rivals": [
+        "rh_rooftop_restaurant_at_rh_new_york",
+        "rh_rooftop_restaurant",
+        "serafina_meatpacking",
+        "the_standard_grill"
+      ]
+    },
+    {
+      "url": "https://atly.com/united-states/new-york/new-york/meatpacking-district/best-relaxing-spot-unique",
+      "channel": "guide",
+      "questions": 1,
+      "top3": 1,
+      "read": true,
+      "names_target": false,
+      "rivals": [
+        "sirrah",
+        "rh_rooftop_restaurant_at_rh_new_york",
+        "rh_rooftop_restaurant"
+      ]
+    },
+    {
+      "url": "https://opentable.com/food-near-me/meatpacking-district-ny",
+      "channel": "listing",
+      "questions": 1,
+      "top3": 0,
+      "read": true,
+      "names_target": false,
+      "rivals": [
+        "rh_rooftop_restaurant_at_rh_new_york",
+        "rh_rooftop_restaurant",
+        "the_dining_room_at_rh_guesthouse_new_york"
+      ]
+    },
+    {
+      "url": "https://opentable.com/features/best-date-night-restaurants-meatpacking-district-ny",
+      "channel": "listing",
+      "questions": 1,
+      "top3": 0,
+      "read": true,
+      "names_target": false,
+      "rivals": [
+        "the_dining_room_at_rh_guesthouse_new_york",
+        "rh_rooftop_restaurant_at_rh_new_york",
+        "rh_rooftop_restaurant"
+      ]
+    },
+    {
+      "url": "https://yelp.com/search?find_desc=Quick+Service+Restaurants&find_loc=Meatpacking+District%2C+Manhattan%2C+NY",
+      "channel": "listing",
+      "questions": 1,
+      "top3": 1,
+      "read": true,
+      "names_target": false,
+      "rivals": [
+        "los_tacos_no_1",
+        "chelsea_market"
+      ]
+    },
+    {
+      "url": "https://opentable.com/features/neighborhood-gem-restaurants-meatpacking-district-ny",
+      "channel": "listing",
+      "questions": 1,
+      "top3": 1,
+      "read": true,
+      "names_target": false,
+      "rivals": [
+        "the_mary_lane",
+        "osteria_nonnino"
+      ]
+    },
+    {
+      "url": "https://tripadvisor.com.my/Restaurants-g60763-zfp3-New_York_City_New_York.html",
+      "channel": "listing",
+      "questions": 1,
+      "top3": 1,
+      "read": true,
+      "names_target": false,
+      "rivals": [
+        "osteria_nonnino",
+        "wild"
+      ]
+    },
+    {
+      "url": "https://yelp.com/search?find_desc=Gastropubs&find_loc=Meatpacking+District%2C+Manhattan%2C+NY",
+      "channel": "listing",
+      "questions": 1,
+      "top3": 1,
+      "read": true,
+      "names_target": false,
+      "rivals": [
+        "rh_rooftop_restaurant_at_rh_new_york",
+        "rh_rooftop_restaurant"
+      ]
+    },
+    {
+      "url": "https://opentable.com/features/best-romantic-restaurants-meatpacking-district-ny?lang=es",
+      "channel": "listing",
+      "questions": 1,
+      "top3": 1,
+      "read": true,
+      "names_target": false,
+      "rivals": [
+        "rh_rooftop_restaurant_at_rh_new_york",
+        "rh_rooftop_restaurant"
+      ]
+    },
+    {
+      "url": "https://opentable.com/features/best-restaurants-with-tasting-menus-meatpacking-district-ny",
+      "channel": "listing",
+      "questions": 1,
+      "top3": 0,
+      "read": true,
+      "names_target": false,
+      "rivals": [
+        "catch",
+        "the_dining_room_at_rh_guesthouse_new_york"
+      ]
+    },
+    {
+      "url": "https://yelp.com/search?find_desc=Basement+Bars&find_loc=Meatpacking+District%2C+Manhattan%2C+NY",
+      "channel": "listing",
+      "questions": 1,
+      "top3": 0,
+      "read": true,
+      "names_target": false,
+      "rivals": [
+        "the_tippler",
+        "brass_monkey"
+      ]
+    },
+    {
+      "url": "https://doordash.com/en/reservations/new-york-city-ny",
+      "channel": "listing",
+      "questions": 1,
+      "top3": 0,
+      "read": true,
+      "names_target": false,
+      "rivals": [
+        "serafina_meatpacking",
+        "wild"
+      ]
+    },
+    {
+      "url": "https://nyctourism.com/new-york/manhattan/meatpacking-district",
+      "channel": "guide",
+      "questions": 1,
+      "top3": 0,
+      "read": true,
+      "names_target": false,
+      "rivals": [
+        "catch",
+        "the_standard_grill"
+      ]
+    },
+    {
+      "url": "https://yelp.com/search?find_desc=Cheap+Drinks&find_loc=Meatpacking+District%2C+Manhattan%2C+NY",
+      "channel": "listing",
+      "questions": 1,
+      "top3": 0,
+      "read": true,
+      "names_target": false,
+      "rivals": [
+        "the_tippler",
+        "brass_monkey"
+      ]
+    },
+    {
+      "url": "https://yelp.com/search?find_desc=Sports+Bars&find_loc=Meatpacking+District%2C+Manhattan%2C+NY",
+      "channel": "listing",
+      "questions": 1,
+      "top3": 0,
+      "read": true,
+      "names_target": false,
+      "rivals": [
+        "brass_monkey",
+        "the_tippler"
+      ]
+    },
+    {
+      "url": "https://goop.com/city-guide/the-best-grab-go-lunch-spots",
+      "channel": "guide",
+      "questions": 1,
+      "top3": 0,
+      "read": true,
+      "names_target": false,
+      "rivals": [
+        "chelsea_market",
+        "los_tacos_no_1"
+      ]
+    },
+    {
+      "url": "https://quora.com/What-are-the-best-budget-restaurants-in-NYC-if-youre-there-for-five-days",
+      "channel": "qa",
+      "questions": 1,
+      "top3": 0,
+      "read": true,
+      "names_target": false,
+      "rivals": [
+        "los_tacos_no_1",
+        "chelsea_market"
+      ]
+    },
+    {
+      "url": "https://atly.com/united-states/new-york/new-york/best-speakeasy-vegetarian",
+      "channel": "guide",
+      "questions": 1,
+      "top3": 1,
+      "read": true,
+      "names_target": false,
+      "rivals": [
+        "loulou"
+      ]
+    },
+    {
+      "url": "https://getlitty.com/blog/new-york/7-best-private-dining-rooms-for-large-groups-nyc",
+      "channel": "guide",
+      "questions": 1,
+      "top3": 1,
+      "read": true,
+      "names_target": false,
+      "rivals": [
+        "loulou"
+      ]
+    },
+    {
+      "url": "https://moodap.com/new-york-city/meatpacking-district/bars",
+      "channel": "guide",
+      "questions": 1,
+      "top3": 1,
+      "read": true,
+      "names_target": false,
+      "rivals": [
+        "the_living_room"
+      ]
+    },
+    {
+      "url": "https://opentable.com/features/best-vegan-restaurants-meatpacking-district-ny",
+      "channel": "listing",
+      "questions": 1,
+      "top3": 1,
+      "read": true,
+      "names_target": false,
+      "rivals": [
+        "wild"
+      ]
+    },
+    {
+      "url": "https://yelp.com/search?find_desc=Lunch+Vegan+Options&find_loc=Meatpacking+District%2C+Manhattan%2C+NY",
+      "channel": "listing",
+      "questions": 1,
+      "top3": 1,
+      "read": true,
+      "names_target": false,
+      "rivals": [
+        "chelsea_market"
+      ]
+    },
+    {
+      "url": "https://executivetraveller.com/how-to-find-the-best-fast-casual-lunches-in-new-york",
+      "channel": "guide",
+      "questions": 1,
+      "top3": 1,
+      "read": true,
+      "names_target": false,
+      "rivals": [
+        "chelsea_market"
+      ]
+    },
+    {
+      "url": "https://opentable.com/features/best-restaurants-for-business-meals-meatpacking-district-ny",
+      "channel": "listing",
+      "questions": 1,
+      "top3": 1,
+      "read": true,
+      "names_target": false,
+      "rivals": [
+        "chelsea_market"
+      ]
+    },
+    {
+      "url": "https://tripadvisor.com.sg/Restaurants-g60763-zfz10665-New_York_City_New_York.html",
+      "channel": "listing",
+      "questions": 1,
+      "top3": 1,
+      "read": true,
+      "names_target": false,
+      "rivals": [
+        "osteria_nonnino"
+      ]
+    },
+    {
+      "url": "https://atly.com/united-states/new-york/new-york/theater-district/best-affordable-vegetarian",
+      "channel": "guide",
+      "questions": 1,
+      "top3": 1,
+      "read": true,
+      "names_target": false,
+      "rivals": [
+        "los_tacos_no_1"
+      ]
+    },
+    {
+      "url": "https://opentable.com/features/best-restaurants-with-bar-seating-meatpacking-district-ny",
+      "channel": "listing",
+      "questions": 1,
+      "top3": 1,
+      "read": true,
+      "names_target": false,
+      "rivals": [
+        "the_mary_lane"
+      ]
+    },
+    {
+      "url": "https://tripadvisor.com/Restaurants-g60763-zfn7102357-zfp9-New_York_City_New_York.html",
+      "channel": "listing",
+      "questions": 1,
+      "top3": 1,
+      "read": true,
+      "names_target": false,
+      "rivals": [
+        "serafina_meatpacking"
+      ]
+    },
+    {
+      "url": "https://tripadvisor.com/ShowTopic-g60763-i5-k14589486-Relaxing_Bar_Suggestions-New_York_City_New_York.html",
+      "channel": "forum",
+      "questions": 1,
+      "top3": 1,
+      "read": true,
+      "names_target": false,
+      "rivals": [
+        "chelsea_market"
+      ]
+    },
+    {
+      "url": "https://yelp.com/search?find_desc=Late+Night+Trendy+Restaurant&find_loc=Meatpacking+District%2C+Manhattan%2C+NY",
+      "channel": "listing",
+      "questions": 1,
+      "top3": 1,
+      "read": true,
+      "names_target": false,
+      "rivals": [
+        "catch"
+      ]
+    },
+    {
+      "url": "https://yelp.com/search?find_desc=Lunch&find_near=hudson-square-natural-food-and-deli-new-york",
+      "channel": "listing",
+      "questions": 1,
+      "top3": 1,
+      "read": true,
+      "names_target": false,
+      "rivals": [
+        "los_tacos_no_1"
+      ]
+    },
+    {
+      "url": "https://yelp.com/search?find_desc=Restaurants+With+Private+Dining+Rooms&find_loc=Midtown+West%2C+Manhattan%2C+NY",
+      "channel": "listing",
+      "questions": 1,
+      "top3": 1,
+      "read": true,
+      "names_target": false,
+      "rivals": [
+        "serafina_meatpacking"
+      ]
+    },
+    {
+      "url": "https://anixinyc.com/romantic-restaurants-nyc",
+      "channel": "guide",
+      "questions": 1,
+      "top3": 0,
+      "read": true,
+      "names_target": false,
+      "rivals": [
+        "wild"
+      ]
+    },
+    {
+      "url": "https://m.yelp.com/search?find_desc=Quick+Bite+to+Eat&find_loc=Meatpacking+District%2C+Manhattan%2C+NY",
+      "channel": "listing",
+      "questions": 1,
+      "top3": 0,
+      "read": true,
+      "names_target": false,
+      "rivals": [
+        "chelsea_market"
+      ]
+    },
+    {
+      "url": "https://blog.resy.com/the-one-who-keeps-the-book/toughest-restaurant-reservations-nyc",
+      "channel": "guide",
+      "questions": 1,
+      "top3": 0,
+      "read": true,
+      "names_target": false,
+      "rivals": [
+        "the_living_room"
+      ]
+    },
+    {
+      "url": "https://yelp.com/search?find_desc=Fast+Lunch&find_loc=New+York%2C+NY+10002",
+      "channel": "listing",
+      "questions": 1,
+      "top3": 0,
+      "read": true,
+      "names_target": false,
+      "rivals": [
+        "wild"
+      ]
+    },
+    {
+      "url": "https://yelp.com/search?find_desc=Restaurants+For+Large+Groups&find_loc=Financial+District%2C+Manhattan%2C+NY",
+      "channel": "listing",
+      "questions": 1,
+      "top3": 0,
+      "read": true,
+      "names_target": false,
+      "rivals": [
+        "serafina_meatpacking"
+      ]
+    },
+    {
+      "url": "https://atly.com/united-states/new-york/new-york/midtown-south/best-bars-vegetarian",
+      "channel": "guide",
+      "questions": 1,
+      "top3": 0,
+      "read": true,
+      "names_target": false,
+      "rivals": [
+        "wild"
+      ]
+    },
+    {
+      "url": "https://en.tripadvisor.com.hk/Restaurants-g60763-zfz10665-New_York_City_New_York.html",
+      "channel": "listing",
+      "questions": 1,
+      "top3": 0,
+      "read": true,
+      "names_target": false,
+      "rivals": [
+        "osteria_nonnino"
+      ]
+    },
+    {
+      "url": "https://timeout.com/newyork/restaurants/best-vegan-and-vegetarian-restaurants-in-nyc",
+      "channel": "guide",
+      "questions": 1,
+      "top3": 0,
+      "read": true,
+      "names_target": false,
+      "rivals": [
+        "wild"
+      ]
+    },
+    {
+      "url": "https://yelp.com/search?find_desc=Cozy+Dinner&find_loc=Manhattan%2C+NY",
+      "channel": "listing",
+      "questions": 1,
+      "top3": 0,
+      "read": true,
+      "names_target": false,
+      "rivals": [
+        "serafina_meatpacking"
+      ]
+    },
+    {
+      "url": "https://gourmandsyndrome.com/nyc/neighborhood/meatpacking-district",
+      "channel": "guide",
+      "questions": 1,
+      "top3": 0,
+      "read": true,
+      "names_target": false,
+      "rivals": [
+        "sirrah"
+      ]
+    },
+    {
+      "url": "https://opentable.com/features/best-date-night-restaurants-east-new-york-ny",
+      "channel": "listing",
+      "questions": 1,
+      "top3": 0,
+      "read": true,
+      "names_target": false,
+      "rivals": [
+        "catch"
+      ]
+    },
+    {
+      "url": "https://opentable.com/features/best-quick-bite-restaurants-meatpacking-district-ny?lang=es",
+      "channel": "listing",
+      "questions": 1,
+      "top3": 0,
+      "read": true,
+      "names_target": false,
+      "rivals": [
+        "chelsea_market"
+      ]
+    },
+    {
+      "url": "https://plantarestaurants.com/new-york-city-location",
+      "channel": "guide",
+      "questions": 1,
+      "top3": 0,
+      "read": true,
+      "names_target": false,
+      "rivals": [
+        "wild"
+      ]
+    },
+    {
+      "url": "https://yelp.com/search?find_desc=Cozy+Quiet+Restaurant&find_loc=TriBeCa%2C+Manhattan%2C+NY+10013",
+      "channel": "listing",
+      "questions": 1,
+      "top3": 0,
+      "read": true,
+      "names_target": false,
+      "rivals": [
+        "serafina_meatpacking"
+      ]
+    }
+  ],
+  "all_pages": [
+    {
+      "url": "https://thevendry.com/discussions/vQNpVLzM/which-nyc-restaurants-are-best-for-large-dinners",
+      "channel": "forum",
+      "questions": 6,
+      "top3": 2,
+      "read": true,
+      "names_target": false,
+      "rivals": []
+    },
+    {
+      "url": "https://opentable.com/cuisine/best-comfort-food-restaurants-new-york-tri-state-area-manhattan-meatpacking-district",
+      "channel": "listing",
+      "questions": 4,
+      "top3": 4,
+      "read": true,
+      "names_target": false,
+      "rivals": []
+    },
+    {
+      "url": "https://theculturetrip.com/north-america/usa/new-york/articles/the-10-best-bars-in-the-meatpacking-district",
+      "channel": "guide",
+      "questions": 4,
+      "top3": 3,
+      "read": true,
+      "names_target": false,
+      "rivals": [
+        "brass_monkey",
+        "the_tippler",
+        "chelsea_market"
+      ]
+    },
+    {
+      "url": "https://atly.com/united-states/new-york/new-york/meatpacking-district/best-cocktails-outdoor-seating",
+      "channel": "guide",
+      "questions": 4,
+      "top3": 2,
+      "read": true,
+      "names_target": false,
+      "rivals": [
+        "the_standard_grill",
+        "rh_rooftop_restaurant_at_rh_new_york",
+        "rh_rooftop_restaurant",
+        "serafina_meatpacking",
+        "brass_monkey",
+        "catch"
+      ]
+    },
+    {
+      "url": "https://atly.com/united-states/new-york/new-york/meatpacking-district/best-cocktails-dinner-spots",
+      "channel": "guide",
+      "questions": 4,
+      "top3": 1,
+      "read": true,
+      "names_target": false,
+      "rivals": [
+        "sirrah",
+        "the_standard_grill",
+        "serafina_meatpacking",
+        "rh_rooftop_restaurant_at_rh_new_york",
+        "rh_rooftop_restaurant",
+        "the_dining_room_at_rh_guesthouse_new_york",
+        "catch"
+      ]
+    },
+    {
+      "url": "https://thevendry.com/discussions/yMO3Tnjm/which-are-the-ideal-nyc-restaurants-for-group-dining",
+      "channel": "forum",
+      "questions": 4,
+      "top3": 1,
+      "read": true,
+      "names_target": false,
+      "rivals": []
+    },
+    {
+      "url": "https://refinery29.com/en-us/cheap-eats-nyc",
+      "channel": "guide",
+      "questions": 4,
+      "top3": 0,
+      "read": true,
+      "names_target": false,
+      "rivals": []
+    },
+    {
+      "url": "https://overherenewyork.com/the-best-spots-in-nyc-for-a-late-night-food-crawl",
+      "channel": "guide",
+      "questions": 3,
+      "top3": 3,
+      "read": true,
+      "names_target": false,
+      "rivals": []
+    },
+    {
+      "url": "https://reddit.com/r/FoodNYC/comments/1n64ksi/cheap_eats_within_the_circle",
+      "channel": "forum",
+      "questions": 3,
+      "top3": 3,
+      "read": true,
+      "names_target": false,
+      "rivals": []
+    },
+    {
+      "url": "https://atly.com/united-states/new-york/new-york/meatpacking-district/best-bars-outdoor-seating",
+      "channel": "guide",
+      "questions": 3,
+      "top3": 2,
+      "read": true,
+      "names_target": false,
+      "rivals": [
+        "brass_monkey",
+        "the_standard_grill",
+        "serafina_meatpacking",
+        "rh_rooftop_restaurant_at_rh_new_york",
+        "rh_rooftop_restaurant",
+        "the_standard_biergarten",
+        "common_ground_bar"
+      ]
+    },
+    {
+      "url": "https://exploringtheupperwestside.com/cheap-eats",
+      "channel": "guide",
+      "questions": 3,
+      "top3": 2,
+      "read": true,
+      "names_target": false,
+      "rivals": []
+    },
+    {
+      "url": "https://dowustaging.dineoutwith.us/v2/public/v3-restaurant-list",
+      "channel": "guide",
+      "questions": 3,
+      "top3": 1,
+      "read": true,
+      "names_target": false,
+      "rivals": [
+        "serafina_meatpacking"
+      ]
+    },
+    {
+      "url": "https://yelp.com/search?find_desc=Nightlife&find_loc=Meatpacking+District%2C+Manhattan%2C+NY",
+      "channel": "listing",
+      "questions": 3,
+      "top3": 1,
+      "read": true,
+      "names_target": false,
+      "rivals": [
+        "the_tippler",
+        "brass_monkey"
+      ]
+    },
+    {
+      "url": "https://blog.giftya.com/article/here-are-the-best-restaurants-in-the-meatpacking-district-nyc",
+      "channel": "guide",
+      "questions": 3,
+      "top3": 0,
+      "read": true,
+      "names_target": false,
+      "rivals": [
+        "the_standard_grill",
+        "serafina_meatpacking",
+        "chelsea_market",
+        "the_tippler"
+      ]
+    },
+    {
+      "url": "https://corner.inc/guides/new-york-city/new-york-city/late-night-food",
+      "channel": "guide",
+      "questions": 3,
+      "top3": 0,
+      "read": true,
+      "names_target": false,
+      "rivals": [
+        "los_tacos_no_1"
+      ]
+    },
+    {
+      "url": "https://overherenewyork.com/best-late-night-eats-in-manhattan",
+      "channel": "guide",
+      "questions": 3,
+      "top3": 0,
+      "read": true,
+      "names_target": false,
+      "rivals": []
+    },
+    {
+      "url": "https://atly.com/united-states/new-york/new-york/west-village/best-date-spots-vegetarian",
+      "channel": "guide",
+      "questions": 2,
+      "top3": 2,
+      "read": true,
+      "names_target": false,
+      "rivals": [
+        "the_mary_lane",
+        "wild"
+      ]
+    },
+    {
+      "url": "https://timessquarenyc.org/dining-cuisines/diner",
+      "channel": "guide",
+      "questions": 2,
+      "top3": 2,
+      "read": false,
+      "names_target": false,
+      "rivals": []
+    },
+    {
+      "url": "https://tripadvisor.com/Restaurants-g60763-zfd10647-zfn7212958-New_York_City_New_York-Sandwiches.html",
+      "channel": "listing",
+      "questions": 2,
+      "top3": 1,
+      "read": true,
+      "names_target": false,
+      "rivals": [
+        "the_standard_grill",
+        "wild",
+        "rh_rooftop_restaurant_at_rh_new_york",
+        "rh_rooftop_restaurant"
+      ]
+    },
+    {
+      "url": "https://yelp.com/search?find_desc=Client+Dinner&find_loc=Meatpacking+District%2C+Manhattan%2C+NY",
+      "channel": "listing",
+      "questions": 2,
+      "top3": 1,
+      "read": true,
+      "names_target": true,
+      "rivals": [
+        "sirrah"
+      ]
+    },
+    {
+      "url": "https://yelp.com/search?find_desc=Late+Night+Bars+Or+Restaurants&find_loc=Meatpacking+District%2C+Manhattan%2C+NY",
+      "channel": "listing",
+      "questions": 2,
+      "top3": 1,
+      "read": true,
+      "names_target": false,
+      "rivals": [
+        "the_tippler",
+        "the_standard_grill",
+        "brass_monkey"
+      ]
+    },
+    {
+      "url": "https://atly.com/united-states/new-york/new-york/best-farm-to-table-vegetarian",
+      "channel": "guide",
+      "questions": 2,
+      "top3": 1,
+      "read": true,
+      "names_target": false,
+      "rivals": [
+        "the_mary_lane"
+      ]
+    },
+    {
+      "url": "https://avitalexperiences.com/resources/restaurants-for-large-groups-nyc",
+      "channel": "guide",
+      "questions": 2,
+      "top3": 1,
+      "read": true,
+      "names_target": false,
+      "rivals": []
+    },
+    {
+      "url": "https://refinery29.com/en-us/21108",
+      "channel": "guide",
+      "questions": 2,
+      "top3": 1,
+      "read": true,
+      "names_target": false,
+      "rivals": []
+    },
+    {
+      "url": "https://seamless.com/browse/ny-manhattan-meatpacking_district/lunch_specials",
+      "channel": "listing",
+      "questions": 2,
+      "top3": 1,
+      "read": true,
+      "names_target": false,
+      "rivals": []
+    },
+    {
+      "url": "https://socarratnyc.com/blog/private-dining/best-restaurants-for-group-dining-in-nyc",
+      "channel": "guide",
+      "questions": 2,
+      "top3": 1,
+      "read": true,
+      "names_target": false,
+      "rivals": []
+    },
+    {
+      "url": "https://fodors.com/community/united-states/lower-manhattan-late-night-eats-1161073",
+      "channel": "forum",
+      "questions": 2,
+      "top3": 1,
+      "read": true,
+      "names_target": false,
+      "rivals": []
+    },
+    {
+      "url": "https://tripadvisor.com/Restaurants-g60763-zfn7212958-zfz10665-New_York_City_New_York.html",
+      "channel": "listing",
+      "questions": 2,
+      "top3": 1,
+      "read": true,
+      "names_target": false,
+      "rivals": [
+        "the_standard_grill",
+        "catch",
+        "rh_rooftop_restaurant_at_rh_new_york",
+        "rh_rooftop_restaurant",
+        "wild"
+      ]
+    },
+    {
+      "url": "https://yelp.com/search?cflt=tradamerican&find_desc=cozy+quiet+romantic+restaurant&find_loc=Meatpacking+District%2C+Manhattan%2C+NY",
+      "channel": "listing",
+      "questions": 2,
+      "top3": 1,
+      "read": true,
+      "names_target": false,
+      "rivals": [
+        "rh_rooftop_restaurant_at_rh_new_york",
+        "rh_rooftop_restaurant",
+        "the_standard_grill"
+      ]
+    },
+    {
+      "url": "https://yelp.com/search?find_desc=24+Hour+Restaurant&find_loc=Meatpacking+District%2C+Manhattan%2C+NY",
+      "channel": "listing",
+      "questions": 2,
+      "top3": 1,
+      "read": true,
+      "names_target": false,
+      "rivals": [
+        "catch"
+      ]
+    },
+    {
+      "url": "https://yelp.com/search?find_desc=Cocktail+Bars&find_near=do-not-disturb-new-york",
+      "channel": "listing",
+      "questions": 2,
+      "top3": 1,
+      "read": true,
+      "names_target": false,
+      "rivals": [
+        "the_tippler"
+      ]
+    },
+    {
+      "url": "https://atly.com/united-states/new-york/new-york/best-lunch-spot-quiet",
+      "channel": "guide",
+      "questions": 2,
+      "top3": 0,
+      "read": true,
+      "names_target": false,
+      "rivals": []
+    },
+    {
+      "url": "https://arlohotels.com/blog/big-group-dining-nyc",
+      "channel": "guide",
+      "questions": 2,
+      "top3": 0,
+      "read": true,
+      "names_target": false,
+      "rivals": [
+        "the_living_room"
+      ]
+    },
+    {
+      "url": "https://tableagent.com/new-york-city/occasion/quiet-conversation",
+      "channel": "listing",
+      "questions": 2,
+      "top3": 0,
+      "read": true,
+      "names_target": false,
+      "rivals": []
+    },
+    {
+      "url": "https://tripadvisor.com/ShowTopic-g60763-i5-k5395609-Restaurant_for_vegetarians_and_meat_eaters-New_York_City_New_York.html",
+      "channel": "forum",
+      "questions": 2,
+      "top3": 0,
+      "read": true,
+      "names_target": false,
+      "rivals": []
+    },
+    {
+      "url": "https://atly.com/united-states/new-york/new-york/best-fast-food-lunch-spot",
+      "channel": "guide",
+      "questions": 2,
+      "top3": 0,
+      "read": true,
+      "names_target": false,
+      "rivals": []
+    },
+    {
+      "url": "https://atly.com/united-states/new-york/new-york/midtown-west/best-casual-lunch-spot",
+      "channel": "guide",
+      "questions": 2,
+      "top3": 0,
+      "read": true,
+      "names_target": false,
+      "rivals": []
+    },
+    {
+      "url": "https://tripadvisor.co.uk/ShowTopic-g60763-i5-k2413149-o10-Restaurant_that_sells_both_meat_and_vegan_options-New_York_City_New_York.html",
+      "channel": "forum",
+      "questions": 2,
+      "top3": 0,
+      "read": true,
+      "names_target": false,
+      "rivals": [
+        "wild"
+      ]
+    },
+    {
+      "url": "https://atly.com/united-states/new-york/new-york/meatpacking-district/best-dinner-spots-food",
+      "channel": "guide",
+      "questions": 2,
+      "top3": 0,
+      "read": true,
+      "names_target": false,
+      "rivals": [
+        "sirrah",
+        "rh_rooftop_restaurant",
+        "the_dining_room_at_rh_guesthouse_new_york",
+        "the_standard_grill",
+        "serafina_meatpacking",
+        "rh_rooftop_restaurant_at_rh_new_york",
+        "catch"
+      ]
+    },
+    {
+      "url": "https://atly.com/united-states/new-york/new-york/best-speakeasy-vegetarian",
+      "channel": "guide",
+      "questions": 1,
+      "top3": 1,
+      "read": true,
+      "names_target": false,
+      "rivals": [
+        "loulou"
+      ]
+    },
+    {
+      "url": "https://atly.com/united-states/new-york/new-york/financial-district/best-affordable-food",
+      "channel": "guide",
+      "questions": 1,
+      "top3": 1,
+      "read": true,
+      "names_target": false,
+      "rivals": []
+    },
+    {
+      "url": "https://atly.com/united-states/new-york/new-york/garment-district/best-affordable-vegetarian",
+      "channel": "guide",
+      "questions": 1,
+      "top3": 1,
+      "read": true,
+      "names_target": false,
+      "rivals": []
+    },
+    {
+      "url": "https://atly.com/united-states/new-york/new-york/midtown-manhattan/best-cozy-date-spots",
+      "channel": "guide",
+      "questions": 1,
+      "top3": 1,
+      "read": true,
+      "names_target": false,
+      "rivals": []
+    },
+    {
+      "url": "https://avitalexperiences.com/resources/best-vegetarian-restaurants-in-nyc",
+      "channel": "guide",
+      "questions": 1,
+      "top3": 1,
+      "read": true,
+      "names_target": false,
+      "rivals": []
+    },
+    {
+      "url": "https://bushwickdaily.com/restaurants/2395-bushwicks-best-cheap-eats-how-to-feed-yourself-for-less-than-7",
+      "channel": "guide",
+      "questions": 1,
+      "top3": 1,
+      "read": true,
+      "names_target": false,
+      "rivals": []
+    },
+    {
+      "url": "https://dirtcheapnyc.com/tag/cheap-late-night-eats-in-nyc",
+      "channel": "guide",
+      "questions": 1,
+      "top3": 1,
+      "read": true,
+      "names_target": false,
+      "rivals": []
+    },
+    {
+      "url": "https://downtownny.com/news/vegetarian-lunch-lower-manhattan",
+      "channel": "article",
+      "questions": 1,
+      "top3": 1,
+      "read": true,
+      "names_target": false,
+      "rivals": []
+    },
+    {
+      "url": "https://getlitty.com/blog/new-york/7-best-private-dining-rooms-for-large-groups-nyc",
+      "channel": "guide",
+      "questions": 1,
+      "top3": 1,
+      "read": true,
+      "names_target": false,
+      "rivals": [
+        "loulou"
+      ]
+    },
+    {
+      "url": "https://houstonhallny.com/best-pubs-meatpacking-district-new-york-city",
+      "channel": "guide",
+      "questions": 1,
+      "top3": 1,
+      "read": true,
+      "names_target": false,
+      "rivals": []
+    },
+    {
+      "url": "https://mainsitelb.atly.com/united-states/new-york/new-york/flushing/best-affordable-vegetarian",
+      "channel": "guide",
+      "questions": 1,
+      "top3": 1,
+      "read": true,
+      "names_target": false,
+      "rivals": []
+    },
+    {
+      "url": "https://moodap.com/new-york-city/meatpacking-district/bars",
+      "channel": "guide",
+      "questions": 1,
+      "top3": 1,
+      "read": true,
+      "names_target": false,
+      "rivals": [
+        "the_living_room"
+      ]
+    },
+    {
+      "url": "https://mustang-harrys-mid-town-nyc-sports-bar-and-restaurant.ghost.io/10-quick-lunch-spots-in-midtown-to-fuel-your-day",
+      "channel": "guide",
+      "questions": 1,
+      "top3": 1,
+      "read": true,
+      "names_target": false,
+      "rivals": []
+    },
+    {
+      "url": "https://opentable.com/cuisine/best-farm-to-table-restaurants-meatpacking-district-ny",
+      "channel": "listing",
+      "questions": 1,
+      "top3": 1,
+      "read": true,
+      "names_target": false,
+      "rivals": []
+    },
+    {
+      "url": "https://opentable.com/features/best-restaurants-for-quiet-conversation-meatpacking-district-ny",
+      "channel": "listing",
+      "questions": 1,
+      "top3": 1,
+      "read": true,
+      "names_target": false,
+      "rivals": []
+    },
+    {
+      "url": "https://opentable.com/features/best-special-occasions-restaurants-meatpacking-district-ny",
+      "channel": "listing",
+      "questions": 1,
+      "top3": 1,
+      "read": true,
+      "names_target": false,
+      "rivals": []
+    },
+    {
+      "url": "https://opentable.com/features/best-vegan-restaurants-meatpacking-district-ny",
+      "channel": "listing",
+      "questions": 1,
+      "top3": 1,
+      "read": true,
+      "names_target": false,
+      "rivals": [
+        "wild"
+      ]
+    },
+    {
+      "url": "https://reddit.com/r/AskNYC/comments/1homn4z/great_bars_that_are_not_too_loud",
+      "channel": "forum",
+      "questions": 1,
+      "top3": 1,
+      "read": true,
+      "names_target": false,
+      "rivals": []
+    },
+    {
+      "url": "https://reddit.com/r/FoodNYC/comments/18q1d06/quiet_restaurants",
+      "channel": "forum",
+      "questions": 1,
+      "top3": 1,
+      "read": true,
+      "names_target": false,
+      "rivals": []
+    },
+    {
+      "url": "https://resy.com/cities/new-york-ny/venues/carta-wine-bar-new-york",
+      "channel": "listing",
+      "questions": 1,
+      "top3": 1,
+      "read": false,
+      "names_target": false,
+      "rivals": []
+    },
+    {
+      "url": "https://seamless.com/browse/ny-manhattan-meatpacking_district",
+      "channel": "listing",
+      "questions": 1,
+      "top3": 1,
+      "read": true,
+      "names_target": false,
+      "rivals": []
+    },
+    {
+      "url": "https://tripadvisor.com.au/RestaurantsNear-g60763-d519474-The_High_Line-New_York_City_New_York.html",
+      "channel": "listing",
+      "questions": 1,
+      "top3": 1,
+      "read": true,
+      "names_target": true,
+      "rivals": [
+        "osteria_nonnino",
+        "the_standard_grill",
+        "chelsea_market",
+        "the_standard_biergarten",
+        "rh_rooftop_restaurant_at_rh_new_york",
+        "rh_rooftop_restaurant",
+        "catch"
+      ]
+    },
+    {
+      "url": "https://tripadvisor.in/Restaurants-g60763-zfn7212958-zfp16547-New_York_City_New_York.html",
+      "channel": "listing",
+      "questions": 1,
+      "top3": 1,
+      "read": true,
+      "names_target": false,
+      "rivals": [
+        "the_standard_grill",
+        "rh_rooftop_restaurant_at_rh_new_york",
+        "rh_rooftop_restaurant",
+        "catch",
+        "brass_monkey",
+        "wild",
+        "serafina_meatpacking"
+      ]
+    },
+    {
+      "url": "https://yelp.com/collection/2mUUEaPrLhfTq4Vtpd-TGg",
+      "channel": "listing",
+      "questions": 1,
+      "top3": 1,
+      "read": true,
+      "names_target": false,
+      "rivals": []
+    },
+    {
+      "url": "https://yelp.com/search?find_desc=Fast+Casual&find_loc=New+York%2C+NY+10002",
+      "channel": "listing",
+      "questions": 1,
+      "top3": 1,
+      "read": true,
+      "names_target": false,
+      "rivals": []
+    },
+    {
+      "url": "https://yelp.com/search?find_desc=First+Date+Restaurants&find_loc=Charlottesville%2C+VA&start=20",
+      "channel": "listing",
+      "questions": 1,
+      "top3": 1,
+      "read": true,
+      "names_target": false,
+      "rivals": []
+    },
+    {
+      "url": "https://yelp.com/search?find_desc=Large+Group+Dining&find_loc=Lower+East+Side%2C+Manhattan%2C+NY+10002",
+      "channel": "listing",
+      "questions": 1,
+      "top3": 1,
+      "read": true,
+      "names_target": false,
+      "rivals": []
+    },
+    {
+      "url": "https://yelp.com/search?find_desc=Late+Night+Bars&find_loc=Central+Park%2C+Manhattan%2C+NY",
+      "channel": "listing",
+      "questions": 1,
+      "top3": 1,
+      "read": true,
+      "names_target": false,
+      "rivals": []
+    },
+    {
+      "url": "https://yelp.com/search?find_desc=Lunch+Vegan+Options&find_loc=Meatpacking+District%2C+Manhattan%2C+NY",
+      "channel": "listing",
+      "questions": 1,
+      "top3": 1,
+      "read": true,
+      "names_target": false,
+      "rivals": [
+        "chelsea_market"
+      ]
+    },
+    {
+      "url": "https://yelp.com/search?find_desc=Quick+Service+Restaurants&find_loc=Meatpacking+District%2C+Manhattan%2C+NY",
+      "channel": "listing",
+      "questions": 1,
+      "top3": 1,
+      "read": true,
+      "names_target": false,
+      "rivals": [
+        "los_tacos_no_1",
+        "chelsea_market"
+      ]
+    },
+    {
+      "url": "https://yelp.com/search?find_desc=Vegan+Options+Dinner&find_loc=New+York%2C+NY",
+      "channel": "listing",
+      "questions": 1,
+      "top3": 1,
+      "read": true,
+      "names_target": false,
+      "rivals": []
+    },
+    {
+      "url": "https://atly.com/united-states/new-york/best-mocktails-quiet",
+      "channel": "guide",
+      "questions": 1,
+      "top3": 1,
+      "read": true,
+      "names_target": false,
+      "rivals": []
+    },
+    {
+      "url": "https://atly.com/united-states/new-york/new-york/bushwick/best-lunch-spot-relaxing-spot",
+      "channel": "guide",
+      "questions": 1,
+      "top3": 1,
+      "read": true,
+      "names_target": false,
+      "rivals": []
+    },
+    {
+      "url": "https://atly.com/united-states/new-york/new-york/lower-east-side/best-food-intimate",
+      "channel": "guide",
+      "questions": 1,
+      "top3": 1,
+      "read": true,
+      "names_target": false,
+      "rivals": []
+    },
+    {
+      "url": "https://empanadamama.com/blogs/late-night-restaurants-manhattan",
+      "channel": "guide",
+      "questions": 1,
+      "top3": 1,
+      "read": true,
+      "names_target": false,
+      "rivals": []
+    },
+    {
+      "url": "https://executivetraveller.com/how-to-find-the-best-fast-casual-lunches-in-new-york",
+      "channel": "guide",
+      "questions": 1,
+      "top3": 1,
+      "read": true,
+      "names_target": false,
+      "rivals": [
+        "chelsea_market"
+      ]
+    },
+    {
+      "url": "https://foodsofny.com/blog/best-valentines-day-ideas-in-nycs-meatpacking-district",
+      "channel": "guide",
+      "questions": 1,
+      "top3": 1,
+      "read": true,
+      "names_target": true,
+      "rivals": [
+        "chelsea_market",
+        "rh_rooftop_restaurant_at_rh_new_york",
+        "rh_rooftop_restaurant",
+        "catch"
+      ]
+    },
+    {
+      "url": "https://hoodline.com/2020/03/new-york-city-s-3-favorite-spots-to-find-inexpensive-vegetarian-eats",
+      "channel": "article",
+      "questions": 1,
+      "top3": 1,
+      "read": true,
+      "names_target": false,
+      "rivals": []
+    },
+    {
+      "url": "https://m.yelp.com/search?cflt=vegan&find_loc=Meatpacking+District%2C+Manhattan%2C+NY",
+      "channel": "listing",
+      "questions": 1,
+      "top3": 1,
+      "read": true,
+      "names_target": false,
+      "rivals": []
+    },
+    {
+      "url": "https://m.yelp.com/search?find_desc=best+date+restaurants&find_loc=Arlington%2C+VA",
+      "channel": "listing",
+      "questions": 1,
+      "top3": 1,
+      "read": true,
+      "names_target": false,
+      "rivals": []
+    },
+    {
+      "url": "https://m.yelp.com/search?find_desc=Best+Place+%22After+Work%22+Drinks&find_loc=New+York%2C+NY",
+      "channel": "listing",
+      "questions": 1,
+      "top3": 1,
+      "read": true,
+      "names_target": false,
+      "rivals": []
+    },
+    {
+      "url": "https://opentable.com/features/best-restaurants-for-business-meals-meatpacking-district-ny",
+      "channel": "listing",
+      "questions": 1,
+      "top3": 1,
+      "read": true,
+      "names_target": false,
+      "rivals": [
+        "chelsea_market"
+      ]
+    },
+    {
+      "url": "https://opentable.com/features/neighborhood-gem-restaurants-meatpacking-district-ny",
+      "channel": "listing",
+      "questions": 1,
+      "top3": 1,
+      "read": true,
+      "names_target": false,
+      "rivals": [
+        "the_mary_lane",
+        "osteria_nonnino"
+      ]
+    },
+    {
+      "url": "https://reddit.com/r/AskNYC/comments/19a28ju/best_bars_in_meatpacking_chelsea_for_a_thursday",
+      "channel": "forum",
+      "questions": 1,
+      "top3": 1,
+      "read": true,
+      "names_target": false,
+      "rivals": []
+    },
+    {
+      "url": "https://reddit.com/r/EatCheapAndVegan/comments/y8wa3q/cheap_vegan_food_in_nyc_as_a_tourist",
+      "channel": "forum",
+      "questions": 1,
+      "top3": 1,
+      "read": true,
+      "names_target": false,
+      "rivals": []
+    },
+    {
+      "url": "https://reddit.com/r/FoodNYC/comments/1ac409y/any_recommendations_for_cuteintimate_restaurants",
+      "channel": "forum",
+      "questions": 1,
+      "top3": 1,
+      "read": true,
+      "names_target": false,
+      "rivals": []
+    },
+    {
+      "url": "https://reddit.com/r/FoodNYC/comments/1ex3va0/restaurant_reccs_for_vegetarians_and_carnviores",
+      "channel": "forum",
+      "questions": 1,
+      "top3": 1,
+      "read": true,
+      "names_target": false,
+      "rivals": []
+    },
+    {
+      "url": "https://reddit.com/r/FoodNYC/comments/1sjmimj/good_quick_lunch_spots_near_the_whitney",
+      "channel": "forum",
+      "questions": 1,
+      "top3": 1,
+      "read": true,
+      "names_target": false,
+      "rivals": []
+    },
+    {
+      "url": "https://ssh.houstonhallny.com/best-bars-meatpacking-district-new-york-city",
+      "channel": "guide",
+      "questions": 1,
+      "top3": 1,
+      "read": false,
+      "names_target": false,
+      "rivals": []
+    },
+    {
+      "url": "https://tripadvisor.ca/ShowTopic-g60763-i5-k11390485-Budget_vegan_eats_in_Manhattan_and_other_boroughs-New_York_City_New_York.html",
+      "channel": "forum",
+      "questions": 1,
+      "top3": 1,
+      "read": true,
+      "names_target": false,
+      "rivals": []
+    },
+    {
+      "url": "https://tripadvisor.com.my/Restaurants-g60763-zfp3-New_York_City_New_York.html",
+      "channel": "listing",
+      "questions": 1,
+      "top3": 1,
+      "read": true,
+      "names_target": false,
+      "rivals": [
+        "osteria_nonnino",
+        "wild"
+      ]
+    },
+    {
+      "url": "https://tripadvisor.com.sg/Restaurants-g60763-zfz10665-New_York_City_New_York.html",
+      "channel": "listing",
+      "questions": 1,
+      "top3": 1,
+      "read": true,
+      "names_target": false,
+      "rivals": [
+        "osteria_nonnino"
+      ]
+    },
+    {
+      "url": "https://willownewyork.com/vegan-group-dinner-nyc",
+      "channel": "guide",
+      "questions": 1,
+      "top3": 1,
+      "read": true,
+      "names_target": false,
+      "rivals": []
+    },
+    {
+      "url": "https://yelp.com/search?find_desc=Bar+Reservation&find_loc=Brooklyn%2C+NY",
+      "channel": "listing",
+      "questions": 1,
+      "top3": 1,
+      "read": true,
+      "names_target": false,
+      "rivals": []
+    },
+    {
+      "url": "https://yelp.com/search?find_desc=Gastropubs&find_loc=Meatpacking+District%2C+Manhattan%2C+NY",
+      "channel": "listing",
+      "questions": 1,
+      "top3": 1,
+      "read": true,
+      "names_target": false,
+      "rivals": [
+        "rh_rooftop_restaurant_at_rh_new_york",
+        "rh_rooftop_restaurant"
+      ]
+    },
+    {
+      "url": "https://yelp.com/search?find_desc=Large+Group+Restaurant&find_loc=Midtown+West%2C+Manhattan%2C+NY",
+      "channel": "listing",
+      "questions": 1,
+      "top3": 1,
+      "read": true,
+      "names_target": false,
+      "rivals": []
+    },
+    {
+      "url": "https://yelp.com/search?find_desc=Open+Late+Restaurants&find_loc=Union+Square%2C+Manhattan%2C+NY+10003",
+      "channel": "listing",
+      "questions": 1,
+      "top3": 1,
+      "read": true,
+      "names_target": false,
+      "rivals": []
+    },
+    {
+      "url": "https://yelp.com/search?find_desc=Open+Past+Midnight&find_loc=Flatiron%2C+Manhattan%2C+NY&start=80",
+      "channel": "listing",
+      "questions": 1,
+      "top3": 1,
+      "read": true,
+      "names_target": false,
+      "rivals": []
+    },
+    {
+      "url": "https://atly.com/united-states/new-york/best-affordable-vegetarian",
+      "channel": "guide",
+      "questions": 1,
+      "top3": 1,
+      "read": true,
+      "names_target": false,
+      "rivals": []
+    },
+    {
+      "url": "https://atly.com/united-states/new-york/new-york/bushwick/best-cool-vegetarian",
+      "channel": "guide",
+      "questions": 1,
+      "top3": 1,
+      "read": true,
+      "names_target": false,
+      "rivals": []
+    },
+    {
+      "url": "https://atly.com/united-states/new-york/new-york/meatpacking-district/best-cocktails-food",
+      "channel": "guide",
+      "questions": 1,
+      "top3": 1,
+      "read": true,
+      "names_target": false,
+      "rivals": [
+        "sirrah",
+        "the_standard_grill",
+        "serafina_meatpacking",
+        "rh_rooftop_restaurant_at_rh_new_york",
+        "rh_rooftop_restaurant",
+        "the_dining_room_at_rh_guesthouse_new_york",
+        "catch"
+      ]
+    },
+    {
+      "url": "https://atly.com/united-states/new-york/new-york/meatpacking-district/best-relaxing-spot-unique",
+      "channel": "guide",
+      "questions": 1,
+      "top3": 1,
+      "read": true,
+      "names_target": false,
+      "rivals": [
+        "sirrah",
+        "rh_rooftop_restaurant_at_rh_new_york",
+        "rh_rooftop_restaurant"
+      ]
+    },
+    {
+      "url": "https://atly.com/united-states/new-york/new-york/midtown-manhattan/best-date-spots-dinner-spots",
+      "channel": "guide",
+      "questions": 1,
+      "top3": 1,
+      "read": true,
+      "names_target": false,
+      "rivals": []
+    },
+    {
+      "url": "https://atly.com/united-states/new-york/new-york/midtown-west/best-fast-food-lunch-spot",
+      "channel": "guide",
+      "questions": 1,
+      "top3": 1,
+      "read": true,
+      "names_target": false,
+      "rivals": []
+    },
+    {
+      "url": "https://atly.com/united-states/new-york/new-york/theater-district/best-affordable-vegetarian",
+      "channel": "guide",
+      "questions": 1,
+      "top3": 1,
+      "read": true,
+      "names_target": false,
+      "rivals": [
+        "los_tacos_no_1"
+      ]
+    },
+    {
+      "url": "https://foodanddating.com/quiet-nyc-restaurants-for-date-night-conversation",
+      "channel": "guide",
+      "questions": 1,
+      "top3": 1,
+      "read": true,
+      "names_target": false,
+      "rivals": []
+    },
+    {
+      "url": "https://gobackpacking.com/bargain-dining-new-york-city",
+      "channel": "guide",
+      "questions": 1,
+      "top3": 1,
+      "read": true,
+      "names_target": false,
+      "rivals": []
+    },
+    {
+      "url": "https://lordofthelatenight.com/new-york",
+      "channel": "guide",
+      "questions": 1,
+      "top3": 1,
+      "read": true,
+      "names_target": false,
+      "rivals": []
+    },
+    {
+      "url": "https://m.yelp.com/search?find_desc=Large+Group+Dining&find_loc=Forest+Hills%2C+Queens%2C+NY",
+      "channel": "listing",
+      "questions": 1,
+      "top3": 1,
+      "read": true,
+      "names_target": false,
+      "rivals": []
+    },
+    {
+      "url": "https://modernluxury.com/meatpacking-guide",
+      "channel": "guide",
+      "questions": 1,
+      "top3": 1,
+      "read": true,
+      "names_target": true,
+      "rivals": [
+        "catch",
+        "rh_rooftop_restaurant",
+        "the_standard_grill"
+      ]
+    },
+    {
+      "url": "https://opentable.com/features/best-restaurants-with-bar-seating-meatpacking-district-ny",
+      "channel": "listing",
+      "questions": 1,
+      "top3": 1,
+      "read": true,
+      "names_target": false,
+      "rivals": [
+        "the_mary_lane"
+      ]
+    },
+    {
+      "url": "https://opentable.com/features/best-romantic-restaurants-meatpacking-district-ny?lang=es",
+      "channel": "listing",
+      "questions": 1,
+      "top3": 1,
+      "read": true,
+      "names_target": false,
+      "rivals": [
+        "rh_rooftop_restaurant_at_rh_new_york",
+        "rh_rooftop_restaurant"
+      ]
+    },
+    {
+      "url": "https://reddit.com/r/AskNYC/comments/15u6klm/suggestion_on_good_food_spots_in_midtown_and",
+      "channel": "forum",
+      "questions": 1,
+      "top3": 1,
+      "read": true,
+      "names_target": false,
+      "rivals": []
+    },
+    {
+      "url": "https://reddit.com/r/FoodNYC/comments/14ggafb/quiet_restaurants_in_nyc_for_dinner",
+      "channel": "forum",
+      "questions": 1,
+      "top3": 1,
+      "read": true,
+      "names_target": false,
+      "rivals": []
+    },
+    {
+      "url": "https://reddit.com/r/FoodNYC/comments/1m5j0d1/party_room_w_vegan_nonvegan_options",
+      "channel": "forum",
+      "questions": 1,
+      "top3": 1,
+      "read": true,
+      "names_target": false,
+      "rivals": []
+    },
+    {
+      "url": "https://reddit.com/r/fortgreene/comments/1tzufvk/restaurants_for_large_party",
+      "channel": "forum",
+      "questions": 1,
+      "top3": 1,
+      "read": true,
+      "names_target": false,
+      "rivals": []
+    },
+    {
+      "url": "https://reddit.com/r/teambuilding_nyc/comments/1rhfu87/best_private_dining_rooms_in_midtown_nyc",
+      "channel": "forum",
+      "questions": 1,
+      "top3": 1,
+      "read": true,
+      "names_target": false,
+      "rivals": []
+    },
+    {
+      "url": "https://rocketpages.io/blog/restaurants/romantic-vegan-restaurants-in-new-york-city",
+      "channel": "guide",
+      "questions": 1,
+      "top3": 1,
+      "read": true,
+      "names_target": false,
+      "rivals": []
+    },
+    {
+      "url": "https://seamless.com/browse/ny-manhattan-meatpacking_district/vegan",
+      "channel": "listing",
+      "questions": 1,
+      "top3": 1,
+      "read": true,
+      "names_target": false,
+      "rivals": []
+    },
+    {
+      "url": "https://tripadvisor.com/Restaurants-g60763-zfn7102357-zfp9-New_York_City_New_York.html",
+      "channel": "listing",
+      "questions": 1,
+      "top3": 1,
+      "read": true,
+      "names_target": false,
+      "rivals": [
+        "serafina_meatpacking"
+      ]
+    },
+    {
+      "url": "https://tripadvisor.com/ShowTopic-g57592-i535-k635050-Most_romantic_and_wonderful_dinner_in_Charlottesville-Charlottesville_Virginia.html",
+      "channel": "forum",
+      "questions": 1,
+      "top3": 1,
+      "read": true,
+      "names_target": false,
+      "rivals": []
+    },
+    {
+      "url": "https://tripadvisor.com/ShowTopic-g60763-i5-k14589486-Relaxing_Bar_Suggestions-New_York_City_New_York.html",
+      "channel": "forum",
+      "questions": 1,
+      "top3": 1,
+      "read": true,
+      "names_target": false,
+      "rivals": [
+        "chelsea_market"
+      ]
+    },
+    {
+      "url": "https://tripadvisor.in/Restaurants-g60763-zfp9-New_York_City_New_York.html",
+      "channel": "listing",
+      "questions": 1,
+      "top3": 1,
+      "read": true,
+      "names_target": false,
+      "rivals": []
+    },
+    {
+      "url": "https://yelp.com/search?find_desc=24+Hour+Restaurants&find_loc=New+York%2C+NY+11375",
+      "channel": "listing",
+      "questions": 1,
+      "top3": 1,
+      "read": true,
+      "names_target": false,
+      "rivals": []
+    },
+    {
+      "url": "https://yelp.com/search?find_desc=Casual+Lunch+Spots&find_loc=Meatpacking+District%2C+Manhattan%2C+NY",
+      "channel": "listing",
+      "questions": 1,
+      "top3": 1,
+      "read": true,
+      "names_target": true,
+      "rivals": [
+        "chelsea_market"
+      ]
+    },
+    {
+      "url": "https://yelp.com/search?find_desc=Late+Night+Trendy+Restaurant&find_loc=Meatpacking+District%2C+Manhattan%2C+NY",
+      "channel": "listing",
+      "questions": 1,
+      "top3": 1,
+      "read": true,
+      "names_target": false,
+      "rivals": [
+        "catch"
+      ]
+    },
+    {
+      "url": "https://yelp.com/search?find_desc=Lunch&find_near=hudson-square-natural-food-and-deli-new-york",
+      "channel": "listing",
+      "questions": 1,
+      "top3": 1,
+      "read": true,
+      "names_target": false,
+      "rivals": [
+        "los_tacos_no_1"
+      ]
+    },
+    {
+      "url": "https://yelp.com/search?find_desc=Restaurants+Open+Till+Midnight&find_loc=Financial+District%2C+Manhattan%2C+NY",
+      "channel": "listing",
+      "questions": 1,
+      "top3": 1,
+      "read": true,
+      "names_target": false,
+      "rivals": []
+    },
+    {
+      "url": "https://yelp.com/search?find_desc=Restaurants+With+Private+Dining+Rooms&find_loc=Midtown+West%2C+Manhattan%2C+NY",
+      "channel": "listing",
+      "questions": 1,
+      "top3": 1,
+      "read": true,
+      "names_target": false,
+      "rivals": [
+        "serafina_meatpacking"
+      ]
+    },
+    {
+      "url": "https://yelp.com/search?find_desc=Trendy+Quiet+Restaurants&find_loc=Meatpacking+District%2C+Manhattan%2C+NY",
+      "channel": "listing",
+      "questions": 1,
+      "top3": 1,
+      "read": true,
+      "names_target": true,
+      "rivals": [
+        "the_standard_grill",
+        "rh_rooftop_restaurant_at_rh_new_york",
+        "rh_rooftop_restaurant",
+        "catch"
+      ]
+    },
+    {
+      "url": "https://alexreichek.com/nyc-cheap-eats",
+      "channel": "guide",
+      "questions": 1,
+      "top3": 0,
+      "read": true,
+      "names_target": false,
+      "rivals": []
+    },
+    {
+      "url": "https://anixinyc.com/romantic-restaurants-nyc",
+      "channel": "guide",
+      "questions": 1,
+      "top3": 0,
+      "read": true,
+      "names_target": false,
+      "rivals": [
+        "wild"
+      ]
+    },
+    {
+      "url": "https://atly.com/united-states/new-york/new-york/best-food-intimate",
+      "channel": "guide",
+      "questions": 1,
+      "top3": 0,
+      "read": true,
+      "names_target": false,
+      "rivals": []
+    },
+    {
+      "url": "https://atly.com/united-states/new-york/new-york/financial-district/best-affordable-dinner-spots",
+      "channel": "guide",
+      "questions": 1,
+      "top3": 0,
+      "read": true,
+      "names_target": false,
+      "rivals": []
+    },
+    {
+      "url": "https://atly.com/united-states/new-york/new-york/garment-district/best-bar-vegetarian",
+      "channel": "guide",
+      "questions": 1,
+      "top3": 0,
+      "read": true,
+      "names_target": false,
+      "rivals": []
+    },
+    {
+      "url": "https://atly.com/united-states/new-york/new-york/midtown-manhattan/best-cocktails-vegetarian",
+      "channel": "guide",
+      "questions": 1,
+      "top3": 0,
+      "read": true,
+      "names_target": false,
+      "rivals": []
+    },
+    {
+      "url": "https://atly.com/united-states/new-york/new-york/park-slope/best-affordable-vegetarian",
+      "channel": "guide",
+      "questions": 1,
+      "top3": 0,
+      "read": true,
+      "names_target": false,
+      "rivals": []
+    },
+    {
+      "url": "https://blog.peggysnyc.com/quiet-restaurants-business-meetings-midtown-east",
+      "channel": "guide",
+      "questions": 1,
+      "top3": 0,
+      "read": true,
+      "names_target": false,
+      "rivals": []
+    },
+    {
+      "url": "https://emiliekorm.substack.com/p/underrated-new-york-restaurants-where",
+      "channel": "guide",
+      "questions": 1,
+      "top3": 0,
+      "read": true,
+      "names_target": true,
+      "rivals": []
+    },
+    {
+      "url": "https://hungryonion.org/t/quiet-and-excellent-but-not-super-pricy-midtown-manhattan-dining-location/34365",
+      "channel": "forum",
+      "questions": 1,
+      "top3": 0,
+      "read": true,
+      "names_target": false,
+      "rivals": []
+    },
+    {
+      "url": "https://m.yelp.com/search?find_desc=Best+Moderately+Priced+Restaurants&find_loc=Chelsea%2C+Manhattan%2C+NY/",
+      "channel": "listing",
+      "questions": 1,
+      "top3": 0,
+      "read": true,
+      "names_target": false,
+      "rivals": []
+    },
+    {
+      "url": "https://m.yelp.com/search?find_desc=Quick+Bite+to+Eat&find_loc=Meatpacking+District%2C+Manhattan%2C+NY",
+      "channel": "listing",
+      "questions": 1,
+      "top3": 0,
+      "read": true,
+      "names_target": false,
+      "rivals": [
+        "chelsea_market"
+      ]
+    },
+    {
+      "url": "https://opentable.com/food-near-me/meatpacking-district-ny",
+      "channel": "listing",
+      "questions": 1,
+      "top3": 0,
+      "read": true,
+      "names_target": false,
+      "rivals": [
+        "rh_rooftop_restaurant_at_rh_new_york",
+        "rh_rooftop_restaurant",
+        "the_dining_room_at_rh_guesthouse_new_york"
+      ]
+    },
+    {
+      "url": "https://overherenewyork.com/late-night-eats-in-nyc",
+      "channel": "guide",
+      "questions": 1,
+      "top3": 0,
+      "read": true,
+      "names_target": false,
+      "rivals": []
+    },
+    {
+      "url": "https://reddit.com/r/AskNYC/comments/1vsh1m/byob_restaurants_in_nyc_that_have_vegetarian_and",
+      "channel": "forum",
+      "questions": 1,
+      "top3": 0,
+      "read": true,
+      "names_target": false,
+      "rivals": []
+    },
+    {
+      "url": "https://reddit.com/r/FoodNYC/comments/1ah8emi/restaurant_recs_for_large_group_in_lower_manhattan",
+      "channel": "forum",
+      "questions": 1,
+      "top3": 0,
+      "read": true,
+      "names_target": false,
+      "rivals": []
+    },
+    {
+      "url": "https://studenttravel.pro/planning-advice/top-5-student-friendly-eateries-in-new-york-city",
+      "channel": "guide",
+      "questions": 1,
+      "top3": 0,
+      "read": true,
+      "names_target": false,
+      "rivals": []
+    },
+    {
+      "url": "https://thenightlifehiker.com/meatpacking-district-nightlife",
+      "channel": "guide",
+      "questions": 1,
+      "top3": 0,
+      "read": true,
+      "names_target": false,
+      "rivals": [
+        "catch",
+        "the_standard_grill",
+        "rh_rooftop_restaurant",
+        "the_standard_biergarten",
+        "the_tippler",
+        "brass_monkey",
+        "chelsea_market"
+      ]
+    },
+    {
+      "url": "https://timessquarenyc.org/dining-cuisines/vegetarian-vegan",
+      "channel": "guide",
+      "questions": 1,
+      "top3": 0,
+      "read": false,
+      "names_target": false,
+      "rivals": []
+    },
+    {
+      "url": "https://tripadvisor.co.uk/Restaurants-g60763-zfn7102346-zfp3-New_York_City_New_York.html",
+      "channel": "listing",
+      "questions": 1,
+      "top3": 0,
+      "read": true,
+      "names_target": false,
+      "rivals": []
+    },
+    {
+      "url": "https://willownewyork.com/best-vegan-private-options-nyc",
+      "channel": "guide",
+      "questions": 1,
+      "top3": 0,
+      "read": true,
+      "names_target": false,
+      "rivals": []
+    },
+    {
+      "url": "https://willownewyork.com/vegan-date-night-nyc",
+      "channel": "guide",
+      "questions": 1,
+      "top3": 0,
+      "read": true,
+      "names_target": false,
+      "rivals": []
+    },
+    {
+      "url": "https://yelp.com/search?cflt=restaurants&find_loc=601A+Cherry+Ave%2C+Charlottesville%2C+VA+22903",
+      "channel": "listing",
+      "questions": 1,
+      "top3": 0,
+      "read": true,
+      "names_target": false,
+      "rivals": []
+    },
+    {
+      "url": "https://yelp.com/search?find_desc=Bars+8am&find_loc=Midtown+East%2C+Manhattan%2C+NY",
+      "channel": "listing",
+      "questions": 1,
+      "top3": 0,
+      "read": true,
+      "names_target": false,
+      "rivals": []
+    },
+    {
+      "url": "https://yelp.com/search?find_desc=Inexpensive+Romantic+Restaurant&find_loc=Midtown+West%2C+Manhattan%2C+NY",
+      "channel": "listing",
+      "questions": 1,
+      "top3": 0,
+      "read": true,
+      "names_target": false,
+      "rivals": []
+    },
+    {
+      "url": "https://yelp.com/search?find_desc=Lunch+Specials&find_loc=Meatpacking+District%2C+Manhattan%2C+NY",
+      "channel": "listing",
+      "questions": 1,
+      "top3": 0,
+      "read": true,
+      "names_target": true,
+      "rivals": [
+        "chelsea_market",
+        "the_mary_lane"
+      ]
+    },
+    {
+      "url": "https://yelp.com/search?find_desc=Semi+Private+Dining+Restaurants&find_loc=Midtown+West%2C+Manhattan%2C+NY",
+      "channel": "listing",
+      "questions": 1,
+      "top3": 0,
+      "read": true,
+      "names_target": false,
+      "rivals": []
+    },
+    {
+      "url": "https://atly.com/united-states/new-york/new-york/best-fast-food-quiet",
+      "channel": "guide",
+      "questions": 1,
+      "top3": 0,
+      "read": true,
+      "names_target": false,
+      "rivals": []
+    },
+    {
+      "url": "https://atly.com/united-states/new-york/new-york/meatpacking-district/best-cocktails-cool",
+      "channel": "guide",
+      "questions": 1,
+      "top3": 0,
+      "read": true,
+      "names_target": false,
+      "rivals": [
+        "sirrah",
+        "rh_rooftop_restaurant_at_rh_new_york",
+        "rh_rooftop_restaurant",
+        "brass_monkey",
+        "common_ground_bar",
+        "catch"
+      ]
+    },
+    {
+      "url": "https://blog.eightwoeightwo.com/guide-date-night-dining-lower-east-side",
+      "channel": "guide",
+      "questions": 1,
+      "top3": 0,
+      "read": true,
+      "names_target": false,
+      "rivals": []
+    },
+    {
+      "url": "https://blog.resy.com/the-one-who-keeps-the-book/toughest-restaurant-reservations-nyc",
+      "channel": "guide",
+      "questions": 1,
+      "top3": 0,
+      "read": true,
+      "names_target": false,
+      "rivals": [
+        "the_living_room"
+      ]
+    },
+    {
+      "url": "https://dirtcheapnyc.com/cheap-late-night-eats-in-new-york-city",
+      "channel": "guide",
+      "questions": 1,
+      "top3": 0,
+      "read": true,
+      "names_target": false,
+      "rivals": []
+    },
+    {
+      "url": "https://lebasquenyc.com/affordable-vegan-restaurant-lower-manhattan",
+      "channel": "guide",
+      "questions": 1,
+      "top3": 0,
+      "read": true,
+      "names_target": false,
+      "rivals": []
+    },
+    {
+      "url": "https://m.yelp.com/search?find_desc=Bars+Open+Till+4am&find_loc=Rivington+Street%2C+New+York%2C+NY",
+      "channel": "listing",
+      "questions": 1,
+      "top3": 0,
+      "read": true,
+      "names_target": false,
+      "rivals": []
+    },
+    {
+      "url": "https://m.yelp.com/search?find_desc=Dinner+for+Big+Groups&find_loc=Bronx%2C+NY",
+      "channel": "listing",
+      "questions": 1,
+      "top3": 0,
+      "read": true,
+      "names_target": false,
+      "rivals": []
+    },
+    {
+      "url": "https://mustang-harrys-mid-town-nyc-sports-bar-and-restaurant.ghost.io/discover-the-best-fast-casual-lunch-spots-in-midtown-for-a-quick-and-delicious-meal",
+      "channel": "guide",
+      "questions": 1,
+      "top3": 0,
+      "read": true,
+      "names_target": false,
+      "rivals": []
+    },
+    {
+      "url": "https://nycrblc.com/chelsea-meatpacking",
+      "channel": "guide",
+      "questions": 1,
+      "top3": 0,
+      "read": true,
+      "names_target": true,
+      "rivals": []
+    },
+    {
+      "url": "https://nyctourism.com/es/articles/late-night-nyc-dining-restaurants-after-midnight-open-late",
+      "channel": "guide",
+      "questions": 1,
+      "top3": 0,
+      "read": true,
+      "names_target": false,
+      "rivals": []
+    },
+    {
+      "url": "https://opentable.com/features/best-restaurants-with-great-bar-scene-meatpacking-district-ny",
+      "channel": "listing",
+      "questions": 1,
+      "top3": 0,
+      "read": true,
+      "names_target": false,
+      "rivals": []
+    },
+    {
+      "url": "https://poddtoppen.se/podcast/1696843366/better-together-here-exploring-nyc/nyc-cheap-eats-10-meals-for-10-or-less",
+      "channel": "guide",
+      "questions": 1,
+      "top3": 0,
+      "read": true,
+      "names_target": false,
+      "rivals": []
+    },
+    {
+      "url": "https://quora.com/Wheres-a-good-lunch-meeting-spot-in-Manhattan",
+      "channel": "qa",
+      "questions": 1,
+      "top3": 0,
+      "read": false,
+      "names_target": false,
+      "rivals": []
+    },
+    {
+      "url": "https://reddit.com/r/AskNYC/comments/vhxeju/best_vegetarian_restaurants_innear_manhattan",
+      "channel": "forum",
+      "questions": 1,
+      "top3": 0,
+      "read": true,
+      "names_target": false,
+      "rivals": []
+    },
+    {
+      "url": "https://reddit.com/r/FoodNYC/comments/1d6rp7b/anniversary_dinner_with_vegan_options",
+      "channel": "forum",
+      "questions": 1,
+      "top3": 0,
+      "read": true,
+      "names_target": false,
+      "rivals": []
+    },
+    {
+      "url": "https://sevenrooms.com/explore/no1york/reservations/create/search",
+      "channel": "listing",
+      "questions": 1,
+      "top3": 0,
+      "read": true,
+      "names_target": false,
+      "rivals": []
+    },
+    {
+      "url": "https://theinfatuation.com/new-york/guides/best-quiet-restaurants-nyc",
+      "channel": "guide",
+      "questions": 1,
+      "top3": 0,
+      "read": true,
+      "names_target": false,
+      "rivals": []
+    },
+    {
+      "url": "https://theinfatuation.com/new-york/guides/team-dinner-restaurants-nyc",
+      "channel": "guide",
+      "questions": 1,
+      "top3": 0,
+      "read": true,
+      "names_target": false,
+      "rivals": []
+    },
+    {
+      "url": "https://theodysseyonline.com/lunch-places-vegetarians-washington-square-park",
+      "channel": "guide",
+      "questions": 1,
+      "top3": 0,
+      "read": true,
+      "names_target": false,
+      "rivals": []
+    },
+    {
+      "url": "https://tripadvisor.com/ShowTopic-g60763-i5-k10128574-List_of_the_Best_NYC_Restaurants_for_Vegetarians-New_York_City_New_York.html",
+      "channel": "forum",
+      "questions": 1,
+      "top3": 0,
+      "read": true,
+      "names_target": false,
+      "rivals": []
+    },
+    {
+      "url": "https://tripadvisor.com/ShowTopic-g60763-i5-k524859-Fellow_New_Yorkers_need_a_nice_and_quiet_bar_near-New_York_City_New_York.html",
+      "channel": "forum",
+      "questions": 1,
+      "top3": 0,
+      "read": true,
+      "names_target": false,
+      "rivals": []
+    },
+    {
+      "url": "https://yelp.com/search?find_desc=Baar+Bar&find_loc=Manhattan%2C+NY",
+      "channel": "listing",
+      "questions": 1,
+      "top3": 0,
+      "read": true,
+      "names_target": false,
+      "rivals": []
+    },
+    {
+      "url": "https://yelp.com/search?find_desc=Casual+Lunch+Spots&find_loc=TriBeCa%2C+Manhattan%2C+NY+10013",
+      "channel": "listing",
+      "questions": 1,
+      "top3": 0,
+      "read": true,
+      "names_target": false,
+      "rivals": []
+    },
+    {
+      "url": "https://yelp.com/search?find_desc=Chill+Hang+Out+Spots&find_loc=Manhattan%2C+NY&start=10",
+      "channel": "listing",
+      "questions": 1,
+      "top3": 0,
+      "read": true,
+      "names_target": false,
+      "rivals": []
+    },
+    {
+      "url": "https://yelp.com/search?find_desc=Fast+Lunch&find_loc=New+York%2C+NY+10002",
+      "channel": "listing",
+      "questions": 1,
+      "top3": 0,
+      "read": true,
+      "names_target": false,
+      "rivals": [
+        "wild"
+      ]
+    },
+    {
+      "url": "https://yelp.com/search?find_desc=Restaurants&find_loc=Meatpacking+District%2C+Manhattan%2C+NY",
+      "channel": "listing",
+      "questions": 1,
+      "top3": 0,
+      "read": true,
+      "names_target": true,
+      "rivals": [
+        "rh_rooftop_restaurant_at_rh_new_york",
+        "rh_rooftop_restaurant",
+        "los_tacos_no_1",
+        "chelsea_market"
+      ]
+    },
+    {
+      "url": "https://yelp.com/search?find_desc=Restaurants+For+Large+Groups&find_loc=Financial+District%2C+Manhattan%2C+NY",
+      "channel": "listing",
+      "questions": 1,
+      "top3": 0,
+      "read": true,
+      "names_target": false,
+      "rivals": [
+        "serafina_meatpacking"
+      ]
+    },
+    {
+      "url": "https://amny.com/lifestyle/eat-and-drink/best-vegetarian-restaurants-nyc-1-22348902",
+      "channel": "guide",
+      "questions": 1,
+      "top3": 0,
+      "read": true,
+      "names_target": false,
+      "rivals": []
+    },
+    {
+      "url": "https://atly.com/united-states/new-york/new-york/best-quiet-speakeasy",
+      "channel": "guide",
+      "questions": 1,
+      "top3": 0,
+      "read": true,
+      "names_target": false,
+      "rivals": []
+    },
+    {
+      "url": "https://atly.com/united-states/new-york/new-york/midtown-east/best-food-quiet",
+      "channel": "guide",
+      "questions": 1,
+      "top3": 0,
+      "read": true,
+      "names_target": false,
+      "rivals": []
+    },
+    {
+      "url": "https://atly.com/united-states/new-york/new-york/midtown-south/best-bars-vegetarian",
+      "channel": "guide",
+      "questions": 1,
+      "top3": 0,
+      "read": true,
+      "names_target": false,
+      "rivals": [
+        "wild"
+      ]
+    },
+    {
+      "url": "https://chefbai.kitchen/blog/newyorkcity-brookyncityguide",
+      "channel": "guide",
+      "questions": 1,
+      "top3": 0,
+      "read": true,
+      "names_target": false,
+      "rivals": []
+    },
+    {
+      "url": "https://en.tripadvisor.com.hk/Restaurants-g60763-zfz10665-New_York_City_New_York.html",
+      "channel": "listing",
+      "questions": 1,
+      "top3": 0,
+      "read": true,
+      "names_target": false,
+      "rivals": [
+        "osteria_nonnino"
+      ]
+    },
+    {
+      "url": "https://m.yelp.com/search?find_desc=After+Hours+Bar&find_loc=TriBeCa%2C+Manhattan%2C+NY",
+      "channel": "listing",
+      "questions": 1,
+      "top3": 0,
+      "read": true,
+      "names_target": false,
+      "rivals": []
+    },
+    {
+      "url": "https://m.yelp.com/search?find_desc=best+late+night+restaurants+upper+west+side&find_loc=New+York%2C+NY",
+      "channel": "listing",
+      "questions": 1,
+      "top3": 0,
+      "read": true,
+      "names_target": false,
+      "rivals": []
+    },
+    {
+      "url": "https://m.yelp.com/search?find_desc=Vegetarian+Friendly&find_loc=Yorktown+Heights%2C+NY",
+      "channel": "listing",
+      "questions": 1,
+      "top3": 0,
+      "read": true,
+      "names_target": false,
+      "rivals": []
+    },
+    {
+      "url": "https://opentable.com/events/labour-day/neighborhood/meatpacking-district",
+      "channel": "listing",
+      "questions": 1,
+      "top3": 0,
+      "read": true,
+      "names_target": false,
+      "rivals": [
+        "rh_rooftop_restaurant",
+        "catch",
+        "the_dining_room_at_rh_guesthouse_new_york",
+        "chelsea_market",
+        "serafina_meatpacking",
+        "osteria_nonnino"
+      ]
+    },
+    {
+      "url": "https://opentable.com/features/best-restaurants-with-tasting-menus-meatpacking-district-ny",
+      "channel": "listing",
+      "questions": 1,
+      "top3": 0,
+      "read": true,
+      "names_target": false,
+      "rivals": [
+        "catch",
+        "the_dining_room_at_rh_guesthouse_new_york"
+      ]
+    },
+    {
+      "url": "https://timeout.com/newyork/restaurants/best-vegan-and-vegetarian-restaurants-in-nyc",
+      "channel": "guide",
+      "questions": 1,
+      "top3": 0,
+      "read": true,
+      "names_target": false,
+      "rivals": [
+        "wild"
+      ]
+    },
+    {
+      "url": "https://tripadvisor.com.au/Restaurants-g60763-zfp8-New_York_City_New_York.html",
+      "channel": "listing",
+      "questions": 1,
+      "top3": 0,
+      "read": true,
+      "names_target": false,
+      "rivals": []
+    },
+    {
+      "url": "https://tripadvisor.com.sg/RestaurantsNear-g60763-d519474-The_High_Line-New_York_City_New_York.html",
+      "channel": "listing",
+      "questions": 1,
+      "top3": 0,
+      "read": true,
+      "names_target": true,
+      "rivals": [
+        "osteria_nonnino",
+        "the_standard_grill",
+        "chelsea_market",
+        "the_standard_biergarten",
+        "rh_rooftop_restaurant_at_rh_new_york",
+        "rh_rooftop_restaurant",
+        "catch"
+      ]
+    },
+    {
+      "url": "https://tripadvisor.com/Restaurants-g60763-oa30-zfp9-New_York_City_New_York.html",
+      "channel": "listing",
+      "questions": 1,
+      "top3": 0,
+      "read": true,
+      "names_target": false,
+      "rivals": []
+    },
+    {
+      "url": "https://tripadvisor.com/Restaurants-g60763-zfn7212958-zfp40-New_York_City_New_York.html",
+      "channel": "listing",
+      "questions": 1,
+      "top3": 0,
+      "read": true,
+      "names_target": false,
+      "rivals": [
+        "the_standard_grill",
+        "rh_rooftop_restaurant_at_rh_new_york",
+        "rh_rooftop_restaurant",
+        "catch"
+      ]
+    },
+    {
+      "url": "https://tripadvisor.com/RestaurantsNear-g60763-d116394-Meatpacking_District-New_York_City_New_York.html",
+      "channel": "listing",
+      "questions": 1,
+      "top3": 0,
+      "read": true,
+      "names_target": false,
+      "rivals": []
+    },
+    {
+      "url": "https://tripadvisor.com/ShowTopic-g60763-i5-k10455036-Vegan_Vegetarian_Food_Options_in_New_York_City-New_York_City_New_York.html",
+      "channel": "forum",
+      "questions": 1,
+      "top3": 0,
+      "read": true,
+      "names_target": false,
+      "rivals": []
+    },
+    {
+      "url": "https://tripadvisor.com/ShowTopic-g60763-i5-k14085304-Cheap_eats_budget_and_ideas-New_York_City_New_York.html",
+      "channel": "forum",
+      "questions": 1,
+      "top3": 0,
+      "read": true,
+      "names_target": false,
+      "rivals": []
+    },
+    {
+      "url": "https://tripadvisor.com/ShowTopic-g60763-i5-k6922672-Sat_night_in_meat_packing_district-New_York_City_New_York.html",
+      "channel": "forum",
+      "questions": 1,
+      "top3": 0,
+      "read": true,
+      "names_target": true,
+      "rivals": []
+    },
+    {
+      "url": "https://venuereport.com/roundups/new-york-citys-buzziest-restaurants-for-group-dinners",
+      "channel": "guide",
+      "questions": 1,
+      "top3": 0,
+      "read": true,
+      "names_target": false,
+      "rivals": []
+    },
+    {
+      "url": "https://yelp.com/search?find_desc=Basement+Bars&find_loc=Meatpacking+District%2C+Manhattan%2C+NY",
+      "channel": "listing",
+      "questions": 1,
+      "top3": 0,
+      "read": true,
+      "names_target": false,
+      "rivals": [
+        "the_tippler",
+        "brass_monkey"
+      ]
+    },
+    {
+      "url": "https://yelp.com/search?find_desc=Cozy+Dinner&find_loc=Manhattan%2C+NY",
+      "channel": "listing",
+      "questions": 1,
+      "top3": 0,
+      "read": true,
+      "names_target": false,
+      "rivals": [
+        "serafina_meatpacking"
+      ]
+    },
+    {
+      "url": "https://yelp.com/search?find_desc=Quiet+Business+Dinner&find_loc=New+York%2C+NY",
+      "channel": "listing",
+      "questions": 1,
+      "top3": 0,
+      "read": true,
+      "names_target": true,
+      "rivals": [
+        "wild"
+      ]
+    },
+    {
+      "url": "https://yelp.com/search?find_desc=Romantic+Restaurants&find_loc=Chesapeake%2C+VA",
+      "channel": "listing",
+      "questions": 1,
+      "top3": 0,
+      "read": true,
+      "names_target": false,
+      "rivals": []
+    },
+    {
+      "url": "https://ask.metafilter.com/281737/Vegetarian-friendly-dinner-in-Manhattan-for-20",
+      "channel": "qa",
+      "questions": 1,
+      "top3": 0,
+      "read": true,
+      "names_target": false,
+      "rivals": []
+    },
+    {
+      "url": "https://atly.com/united-states/new-york/best-student-discounts",
+      "channel": "guide",
+      "questions": 1,
+      "top3": 0,
+      "read": true,
+      "names_target": false,
+      "rivals": []
+    },
+    {
+      "url": "https://atly.com/united-states/new-york/new-york/best-nightlife-vegetarian",
+      "channel": "guide",
+      "questions": 1,
+      "top3": 0,
+      "read": true,
+      "names_target": false,
+      "rivals": []
+    },
+    {
+      "url": "https://atly.com/united-states/new-york/new-york/meatpacking-district/best-chill-cocktails",
+      "channel": "guide",
+      "questions": 1,
+      "top3": 0,
+      "read": true,
+      "names_target": false,
+      "rivals": [
+        "the_standard_grill",
+        "rh_rooftop_restaurant_at_rh_new_york",
+        "rh_rooftop_restaurant",
+        "brass_monkey"
+      ]
+    },
+    {
+      "url": "https://atly.com/united-states/new-york/new-york/meatpacking-district/best-date-spots-outdoor-seating",
+      "channel": "guide",
+      "questions": 1,
+      "top3": 0,
+      "read": true,
+      "names_target": false,
+      "rivals": [
+        "rh_rooftop_restaurant_at_rh_new_york",
+        "rh_rooftop_restaurant",
+        "serafina_meatpacking",
+        "the_standard_grill"
+      ]
+    },
+    {
+      "url": "https://atly.com/united-states/new-york/new-york/midtown-manhattan/best-fine-dining-vegetarian",
+      "channel": "guide",
+      "questions": 1,
+      "top3": 0,
+      "read": true,
+      "names_target": false,
+      "rivals": []
+    },
+    {
+      "url": "https://autoreserve.com/en/restaurants/YwDaVjHdUZV4g5WiCWAF",
+      "channel": "listing",
+      "questions": 1,
+      "top3": 0,
+      "read": true,
+      "names_target": false,
+      "rivals": []
+    },
+    {
+      "url": "https://barkingdognyc.com/",
+      "channel": "guide",
+      "questions": 1,
+      "top3": 0,
+      "read": true,
+      "names_target": false,
+      "rivals": []
+    },
+    {
+      "url": "https://blog.peggysnyc.com/cozy-restaurants-private-conversations-nyc",
+      "channel": "guide",
+      "questions": 1,
+      "top3": 0,
+      "read": true,
+      "names_target": false,
+      "rivals": []
+    },
+    {
+      "url": "https://doordash.com/en/reservations/new-york-city-ny",
+      "channel": "listing",
+      "questions": 1,
+      "top3": 0,
+      "read": true,
+      "names_target": false,
+      "rivals": [
+        "serafina_meatpacking",
+        "wild"
+      ]
+    },
+    {
+      "url": "https://downtownny.com/news/best-vegetarian-dishes-lower-manhattan",
+      "channel": "article",
+      "questions": 1,
+      "top3": 0,
+      "read": true,
+      "names_target": false,
+      "rivals": []
+    },
+    {
+      "url": "https://m.yelp.com/search?find_desc=24+Hour+Places&find_loc=Lower+East+Side%2C+Manhattan%2C+NY",
+      "channel": "listing",
+      "questions": 1,
+      "top3": 0,
+      "read": true,
+      "names_target": false,
+      "rivals": []
+    },
+    {
+      "url": "https://m.yelp.com/search?find_desc=quiet+bar+near+times+square&find_loc=New+York%2C+NY+10019",
+      "channel": "listing",
+      "questions": 1,
+      "top3": 0,
+      "read": true,
+      "names_target": false,
+      "rivals": []
+    },
+    {
+      "url": "https://ny.eater.com/maps/best-financial-district-lunch-fast-casual-manhattan-nyc",
+      "channel": "guide",
+      "questions": 1,
+      "top3": 0,
+      "read": true,
+      "names_target": false,
+      "rivals": []
+    },
+    {
+      "url": "https://nyctourism.com/new-york/manhattan/meatpacking-district",
+      "channel": "guide",
+      "questions": 1,
+      "top3": 0,
+      "read": true,
+      "names_target": false,
+      "rivals": [
+        "catch",
+        "the_standard_grill"
+      ]
+    },
+    {
+      "url": "https://opentable.com/features/best-restaurants-for-date-night-new-york-city-kew-gardens-hills",
+      "channel": "listing",
+      "questions": 1,
+      "top3": 0,
+      "read": true,
+      "names_target": false,
+      "rivals": []
+    },
+    {
+      "url": "https://perkchops.com/search",
+      "channel": "guide",
+      "questions": 1,
+      "top3": 0,
+      "read": true,
+      "names_target": false,
+      "rivals": []
+    },
+    {
+      "url": "https://reddit.com/r/FoodNYC/comments/1k9j9tb/hosting_a_small_group_46_people_for_a_private",
+      "channel": "forum",
+      "questions": 1,
+      "top3": 0,
+      "read": true,
+      "names_target": false,
+      "rivals": []
+    },
+    {
+      "url": "https://reddit.com/r/NYCbitcheswithtaste/comments/1enjfeg/late_night_date_spots_with_food",
+      "channel": "forum",
+      "questions": 1,
+      "top3": 0,
+      "read": true,
+      "names_target": false,
+      "rivals": []
+    },
+    {
+      "url": "https://thelittlebeet.com/",
+      "channel": "guide",
+      "questions": 1,
+      "top3": 0,
+      "read": true,
+      "names_target": false,
+      "rivals": []
+    },
+    {
+      "url": "https://tripadvisor.com.sg/Restaurants-g60763-zfp9-New_York_City_New_York.html",
+      "channel": "listing",
+      "questions": 1,
+      "top3": 0,
+      "read": true,
+      "names_target": false,
+      "rivals": []
+    },
+    {
+      "url": "https://yelp.com/search?cflt=vegetarian&find_loc=86th+St%2C+Brooklyn%2C+NY",
+      "channel": "listing",
+      "questions": 1,
+      "top3": 0,
+      "read": true,
+      "names_target": false,
+      "rivals": []
+    },
+    {
+      "url": "https://yelp.com/search?find_desc=Affordable+Group+Dinner&find_loc=NoHo%2C+Manhattan%2C+NY",
+      "channel": "listing",
+      "questions": 1,
+      "top3": 0,
+      "read": true,
+      "names_target": false,
+      "rivals": []
+    },
+    {
+      "url": "https://yelp.com/search?find_desc=Bars+Meat+Packing+District&find_loc=New+York%2C+NY",
+      "channel": "listing",
+      "questions": 1,
+      "top3": 0,
+      "read": true,
+      "names_target": false,
+      "rivals": [
+        "rh_rooftop_restaurant_at_rh_new_york",
+        "rh_rooftop_restaurant",
+        "the_tippler",
+        "chelsea_market",
+        "brass_monkey",
+        "the_standard_grill"
+      ]
+    },
+    {
+      "url": "https://yelp.com/search?find_desc=Cheap+Drinks&find_loc=Meatpacking+District%2C+Manhattan%2C+NY",
+      "channel": "listing",
+      "questions": 1,
+      "top3": 0,
+      "read": true,
+      "names_target": false,
+      "rivals": [
+        "the_tippler",
+        "brass_monkey"
+      ]
+    },
+    {
+      "url": "https://yelp.com/search?find_desc=Late+Night+Byob&find_loc=New+York%2C+NY",
+      "channel": "listing",
+      "questions": 1,
+      "top3": 0,
+      "read": true,
+      "names_target": false,
+      "rivals": []
+    },
+    {
+      "url": "https://yelp.com/search?find_desc=Restaurants+That+Take+Reservations&find_loc=Charlottesville%2C+VA",
+      "channel": "listing",
+      "questions": 1,
+      "top3": 0,
+      "read": true,
+      "names_target": false,
+      "rivals": []
+    },
+    {
+      "url": "https://yelp.com/search?find_desc=Sit+Down+Bar&find_loc=Manhattan%2C+NY",
+      "channel": "listing",
+      "questions": 1,
+      "top3": 0,
+      "read": true,
+      "names_target": false,
+      "rivals": []
+    },
+    {
+      "url": "https://yelp.com/search?find_desc=Sports+Bars&find_loc=Meatpacking+District%2C+Manhattan%2C+NY",
+      "channel": "listing",
+      "questions": 1,
+      "top3": 0,
+      "read": true,
+      "names_target": false,
+      "rivals": [
+        "brass_monkey",
+        "the_tippler"
+      ]
+    },
+    {
+      "url": "https://arlohotels.com/blog/10-best-quick-lunch-spots",
+      "channel": "guide",
+      "questions": 1,
+      "top3": 0,
+      "read": true,
+      "names_target": false,
+      "rivals": []
+    },
+    {
+      "url": "https://atly.com/united-states/new-york/best-cozy-dinner-spots",
+      "channel": "guide",
+      "questions": 1,
+      "top3": 0,
+      "read": true,
+      "names_target": false,
+      "rivals": []
+    },
+    {
+      "url": "https://atly.com/united-states/new-york/best-cozy-fast-food",
+      "channel": "guide",
+      "questions": 1,
+      "top3": 0,
+      "read": true,
+      "names_target": false,
+      "rivals": []
+    },
+    {
+      "url": "https://atly.com/united-states/new-york/best-dinner-spots-quiet",
+      "channel": "guide",
+      "questions": 1,
+      "top3": 0,
+      "read": true,
+      "names_target": false,
+      "rivals": []
+    },
+    {
+      "url": "https://atly.com/united-states/new-york/new-york/midtown-east/best-cocktails-quiet",
+      "channel": "guide",
+      "questions": 1,
+      "top3": 0,
+      "read": true,
+      "names_target": false,
+      "rivals": []
+    },
+    {
+      "url": "https://goop.com/city-guide/the-best-grab-go-lunch-spots",
+      "channel": "guide",
+      "questions": 1,
+      "top3": 0,
+      "read": true,
+      "names_target": false,
+      "rivals": [
+        "chelsea_market",
+        "los_tacos_no_1"
+      ]
+    },
+    {
+      "url": "https://gourmandsyndrome.com/nyc/neighborhood/meatpacking-district",
+      "channel": "guide",
+      "questions": 1,
+      "top3": 0,
+      "read": true,
+      "names_target": false,
+      "rivals": [
+        "sirrah"
+      ]
+    },
+    {
+      "url": "https://m.yelp.com/search?find_desc=Best+Large+Group+Restaurant+Brooklyn&find_loc=New+York%2C+NY",
+      "channel": "listing",
+      "questions": 1,
+      "top3": 0,
+      "read": true,
+      "names_target": false,
+      "rivals": []
+    },
+    {
+      "url": "https://m.yelp.com/search?find_desc=Best+Vegetarian+Restaurant&find_loc=New+York%2C+NY",
+      "channel": "listing",
+      "questions": 1,
+      "top3": 0,
+      "read": true,
+      "names_target": false,
+      "rivals": []
+    },
+    {
+      "url": "https://ny.eater.com/2018/6/14/17463942/restaurant-for-reunion-vegetarian-pescatarian-carnivore-nyc",
+      "channel": "article",
+      "questions": 1,
+      "top3": 0,
+      "read": true,
+      "names_target": false,
+      "rivals": []
+    },
+    {
+      "url": "https://nytimes.com/2023/04/18/dining/where-to-eat-nyc-big-group-large-party.html",
+      "channel": "article",
+      "questions": 1,
+      "top3": 0,
+      "read": true,
+      "names_target": false,
+      "rivals": []
+    },
+    {
+      "url": "https://opentable.com/features/best-date-night-restaurants-east-new-york-ny",
+      "channel": "listing",
+      "questions": 1,
+      "top3": 0,
+      "read": true,
+      "names_target": false,
+      "rivals": [
+        "catch"
+      ]
+    },
+    {
+      "url": "https://opentable.com/features/best-date-night-restaurants-meatpacking-district-ny",
+      "channel": "listing",
+      "questions": 1,
+      "top3": 0,
+      "read": true,
+      "names_target": false,
+      "rivals": [
+        "the_dining_room_at_rh_guesthouse_new_york",
+        "rh_rooftop_restaurant_at_rh_new_york",
+        "rh_rooftop_restaurant"
+      ]
+    },
+    {
+      "url": "https://opentable.com/features/best-late-night-dining-restaurants-meatpacking-district-ny",
+      "channel": "listing",
+      "questions": 1,
+      "top3": 0,
+      "read": true,
+      "names_target": false,
+      "rivals": []
+    },
+    {
+      "url": "https://opentable.com/features/best-quick-bite-restaurants-meatpacking-district-ny?lang=es",
+      "channel": "listing",
+      "questions": 1,
+      "top3": 0,
+      "read": true,
+      "names_target": false,
+      "rivals": [
+        "chelsea_market"
+      ]
+    },
+    {
+      "url": "https://plantarestaurants.com/new-york-city-location",
+      "channel": "guide",
+      "questions": 1,
+      "top3": 0,
+      "read": true,
+      "names_target": false,
+      "rivals": [
+        "wild"
+      ]
+    },
+    {
+      "url": "https://quora.com/What-are-the-best-budget-restaurants-in-NYC-if-youre-there-for-five-days",
+      "channel": "qa",
+      "questions": 1,
+      "top3": 0,
+      "read": true,
+      "names_target": false,
+      "rivals": [
+        "los_tacos_no_1",
+        "chelsea_market"
+      ]
+    },
+    {
+      "url": "https://quora.com/Where-are-some-of-the-best-cheap-places-to-eat-for-a-college-student",
+      "channel": "qa",
+      "questions": 1,
+      "top3": 0,
+      "read": false,
+      "names_target": false,
+      "rivals": []
+    },
+    {
+      "url": "https://reddit.com/r/AskNYC/comments/y99gam/family_visiting_from_out_of_town_recommend",
+      "channel": "forum",
+      "questions": 1,
+      "top3": 0,
+      "read": true,
+      "names_target": false,
+      "rivals": []
+    },
+    {
+      "url": "https://robertsietsema.substack.com/p/10-great-cheap-eats-destinations-c48",
+      "channel": "guide",
+      "questions": 1,
+      "top3": 0,
+      "read": true,
+      "names_target": false,
+      "rivals": []
+    },
+    {
+      "url": "https://tripadvisor.ca/Restaurants-g60763-zfn7102352-zfp8-New_York_City_New_York.html",
+      "channel": "listing",
+      "questions": 1,
+      "top3": 0,
+      "read": true,
+      "names_target": false,
+      "rivals": []
+    },
+    {
+      "url": "https://tripadvisor.co.za/ShowTopic-g60763-i5-k14085304-Cheap_eats_budget_and_ideas-New_York_City_New_York.html",
+      "channel": "forum",
+      "questions": 1,
+      "top3": 0,
+      "read": true,
+      "names_target": false,
+      "rivals": []
+    },
+    {
+      "url": "https://yelp.com/search?cflt=vegetarian&find_loc=W+12th+St%2C+New+York%2C+NY",
+      "channel": "listing",
+      "questions": 1,
+      "top3": 0,
+      "read": true,
+      "names_target": false,
+      "rivals": []
+    },
+    {
+      "url": "https://yelp.com/search?cflt=vegetarian&find_loc=W+15th+St%2C+New+York%2C+NY",
+      "channel": "listing",
+      "questions": 1,
+      "top3": 0,
+      "read": true,
+      "names_target": false,
+      "rivals": []
+    },
+    {
+      "url": "https://yelp.com/search?find_desc=Casual+Romantic+Restaurant&find_loc=Manhattan%2C+NY",
+      "channel": "listing",
+      "questions": 1,
+      "top3": 0,
+      "read": true,
+      "names_target": false,
+      "rivals": []
+    },
+    {
+      "url": "https://yelp.com/search?find_desc=Cozy+Quiet+Restaurant&find_loc=TriBeCa%2C+Manhattan%2C+NY+10013",
+      "channel": "listing",
+      "questions": 1,
+      "top3": 0,
+      "read": true,
+      "names_target": false,
+      "rivals": [
+        "serafina_meatpacking"
+      ]
+    },
+    {
+      "url": "https://yelp.com/search?find_desc=Open+After+Midnight&find_loc=Manhattan%2C+NY",
+      "channel": "listing",
+      "questions": 1,
+      "top3": 0,
+      "read": true,
+      "names_target": false,
+      "rivals": []
+    },
+    {
+      "url": "https://yelp.com/search?find_desc=Restaurants&find_loc=Rio+Rd+E%2C+Charlottesville%2C+VA+22901",
+      "channel": "listing",
+      "questions": 1,
+      "top3": 0,
+      "read": true,
+      "names_target": false,
+      "rivals": []
+    }
+  ]
+}
