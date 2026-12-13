@@ -71,7 +71,7 @@ export function Monitor({ d, refresh }: { d: DashboardData; refresh: number }) {
         </p>
       )}
 
-      {m && <Trend points={m.points} />}
+      {m && <Trend points={m.points} next={m.watching ? m.next_check : null} />}
 
       {m && m.compared && (
         <div className="mo-alerts">
@@ -91,15 +91,29 @@ export function Monitor({ d, refresh }: { d: DashboardData; refresh: number }) {
           )}
         </div>
       )}
-      {m && m.points.length < 2 && <p className="fine">Alerts start once there are two checks to compare. Run a re-check, or turn on weekly checks.</p>}
+      {m && m.points.length < 2 && !m.watching && <p className="fine">Alerts start once there are two checks to compare. Run a re-check, or turn on weekly checks.</p>}
     </section>
   );
 }
 
-/** How many questions name you, check by check. */
-function Trend({ points }: { points: MonitorInfo["points"] }) {
+/** How many questions name you, check by check. One check isn't a trend: it's a line saying so. */
+function Trend({ points, next }: { points: MonitorInfo["points"]; next: string | null }) {
   const shown = points.filter((p) => p.rate !== null);
   if (!shown.length) return null;
+  if (shown.length === 1) {
+    const p = shown[0]!;
+    return (
+      <p className="mo-first">
+        <b className="num">
+          {p.named}/{p.questions}
+        </b>
+        <span>
+          First check, {day(p.created_at)}: AI named you for {p.named} of {p.questions} questions.{" "}
+          {next ? `Your next check on ${day(next)} starts the trend, and alerts begin then.` : "Run a re-check, or watch weekly, to see a trend and get alerts."}
+        </span>
+      </p>
+    );
+  }
   const w = 560;
   const h = 90;
   const x = (i: number) => (shown.length === 1 ? w / 2 : 24 + (i * (w - 48)) / (shown.length - 1));

@@ -38,7 +38,8 @@ export function verdict(rate: number | null): { word: string; line: string } {
 // Icons: simple line icons on a 24px grid, drawn here.
 
 export const ICON: Record<string, string> = {
-  spark: '<path d="M12 3v4M12 17v4M3 12h4M17 12h4M6.3 6.3l2.5 2.5M15.2 15.2l2.5 2.5M6.3 17.7l2.5-2.5M15.2 8.8l2.5-2.5"/>',
+  // A four-point sparkle (the old eight rays read as a loading spinner).
+  spark: '<path d="M12 3.5l1.9 5.6 5.6 1.9-5.6 1.9L12 18.5l-1.9-5.6L4.5 11l5.6-1.9z" stroke-linejoin="round"/><path d="M18.5 3.5v3M17 5h3"/>',
   chat: '<path d="M4 5h16v11H9l-5 4z"/>',
   link: '<path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/>',
   rank: '<path d="M5 20V10M12 20V4M19 20v-7"/>',

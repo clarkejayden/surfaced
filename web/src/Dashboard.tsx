@@ -136,7 +136,7 @@ export function Dashboard({ d, onHome, onOpen }: { d: DashboardData; onHome: () 
             </header>
           )}
           <section className="tiles">
-            <Tile href="answers" label="Recommended" value={<span className="num">{v.mention.count}</span>} sub={`of ${v.mention.of} AI answers`} cls="me" />
+            <Tile href="answers" label="Answers naming you" value={<span className="num">{v.mention.count}</span>} sub={`of ${v.mention.of} AI answers`} cls="me" />
             <Tile href="rank" label="Most recommended nearby" value={top ? top.name : "–"} sub={top ? `in ${top.count} of ${top.of} answers` : ""} />
             <Tile href="rank" label="Your place nearby" value={myPos ? <span className="num">#{myPos}</span> : "–"} sub={`of ${d.ladder.length} places named`} />
             {v.engines.length === 1 ? (
@@ -451,7 +451,8 @@ function Reason({ i }: { i: Insight }) {
           <p className="r-ev">
             {ev.quote ? `“${ev.quote.length > 120 ? `${ev.quote.slice(0, 117)}…` : ev.quote}” · ` : ""}
             <a href={ev.url} target="_blank" rel="noopener">
-              {ev.title ?? host(ev.url)}
+              {/* A page titled just "Website" or "Home" says nothing: show where it is instead. */}
+              {ev.title && !/^(website|home( ?page)?|untitled|index)$/i.test(ev.title.trim()) ? ev.title : host(ev.url)}
             </a>
           </p>
         )}
