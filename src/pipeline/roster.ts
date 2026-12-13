@@ -147,6 +147,30 @@ const NOT_NAMES =
 const SECTION_WORDS = /\b(spots|comparison|options|picks|recommendations|alternatives|places to|where to)\b/i;
 
 /**
+ * Topic words that label a category, not a business ("Arts", "Finance",
+ * "Academic & Career", "Business School"). A candidate made only of these
+ * (plus "&", "and", "or", "for", commas) is a heading: as a rival it would
+ * match every answer that uses the word.
+ */
+const GENERIC_WORDS = new Set(
+  `academic academics activities activity advocacy app apps art arts athletics business career careers
+  clubs club community conversation creative creativity culture cultural debate discussion events event
+  finance financial food fun games graduate graduates hobbies hobby identity ideas interest interests
+  investing low-key media music networking people performance performances performing pre-professional
+  professional publications recreation religious school schools science service skills special sports
+  stem student students tech technology theater theatre undergraduate undergraduates website websites
+  wellness workshops writing chess consulting`.split(/\s+/),
+);
+const CONNECTORS = new Set(["&", "and", "or", "for", "the", "a", ""]);
+const isGenericLabel = (name: string) => {
+  const words = name.toLowerCase().split(/[\s,/]+/).filter((w) => !CONNECTORS.has(w));
+  return words.length > 0 && words.every((w) => GENERIC_WORDS.has(w));
+};
+
+/** "Monday, December 14", "Dec. 18", "Thursday–Friday, December 17–18": dates, not names. */
+const DATE_LABEL = /^(?:(?:mon|tues|wednes|thurs|fri|satur|sun)day\b|(?:jan|feb|mar|apr|may|jun|jul|aug|sep|sept|oct|nov|dec)[a-z]*\.?\s+\d)/i;
+
+/**
  * Business names an answer lists without us knowing them yet: bold text that
  * opens a list item or forms a heading, e.g. "- **Pastis** – French bistro".
  * Heuristic, so callers only add these to the roster, never score them alone.
@@ -157,6 +181,9 @@ export function extractCandidateNames(markdown: string): string[] {
     if (!raw) return undefined;
     const name = raw.trim().replace(/[:–—-]+$/, "").trim().replace(/^\d+[.)]\s*/, "");
     if (!name || NOT_NAMES.test(name) || SECTION_WORDS.test(name) || name.endsWith("?")) return undefined;
+    // "Start with LionHub." is advice; a name doesn't end in a full stop.
+    if (/[^.]\.$/.test(name) && !/\b[A-Z][a-z]?\.$/.test(name)) return undefined;
+    if (isGenericLabel(name) || DATE_LABEL.test(name)) return undefined;
     if (name.split(/\s+/).length > 6 || !/^[A-Z0-9'"“‘(]/.test(name)) return undefined;
     return name;
   };

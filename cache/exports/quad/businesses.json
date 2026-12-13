@@ -81,186 +81,6 @@
     }
   },
   {
-    "id": "academic_and_skill_building",
-    "name": "Academic & Skill-Building",
-    "aliases": [],
-    "domains": []
-  },
-  {
-    "id": "campus_life_and_semester_wrap_up",
-    "name": "Campus Life & Semester Wrap-Up",
-    "aliases": [],
-    "domains": []
-  },
-  {
-    "id": "active_student_clubs_and_typical_programming",
-    "name": "Active Student Clubs & Typical Programming",
-    "aliases": [],
-    "domains": []
-  },
-  {
-    "id": "best_ways_to_find_club_events",
-    "name": "Best Ways to Find Club Events",
-    "aliases": [],
-    "domains": []
-  },
-  {
-    "id": "uptown_vocal_final_concert",
-    "name": "Uptown Vocal Final Concert",
-    "aliases": [],
-    "domains": []
-  },
-  {
-    "id": "posada_navidena",
-    "name": "Posada Navideña",
-    "aliases": [],
-    "domains": []
-  },
-  {
-    "id": "holiday_treat_sale",
-    "name": "Holiday Treat Sale",
-    "aliases": [],
-    "domains": []
-  },
-  {
-    "id": "hot_choco_night",
-    "name": "Hot Choco Night",
-    "aliases": [],
-    "domains": []
-  },
-  {
-    "id": "clothing_swap",
-    "name": "Clothing Swap",
-    "aliases": [],
-    "domains": []
-  },
-  {
-    "id": "campus_event_platforms",
-    "name": "Campus Event Platforms",
-    "aliases": [],
-    "domains": []
-  },
-  {
-    "id": "sunday_december_13",
-    "name": "Sunday, December 13",
-    "aliases": [],
-    "domains": []
-  },
-  {
-    "id": "monday_december_14_12_30_3_p_m",
-    "name": "Monday, December 14, 12:30–3 p.m.",
-    "aliases": [],
-    "domains": []
-  },
-  {
-    "id": "monday_december_14",
-    "name": "Monday, December 14",
-    "aliases": [],
-    "domains": []
-  },
-  {
-    "id": "monday_december_14_8_30_p_m",
-    "name": "Monday, December 14, 8:30 p.m.",
-    "aliases": [],
-    "domains": []
-  },
-  {
-    "id": "tuesday_december_15_2_9_p_m",
-    "name": "Tuesday, December 15, 2–9 p.m.",
-    "aliases": [],
-    "domains": []
-  },
-  {
-    "id": "quick_results_from_the_web",
-    "name": "Quick results from the web",
-    "aliases": [],
-    "domains": []
-  },
-  {
-    "id": "academic_and_career",
-    "name": "Academic & Career",
-    "aliases": [],
-    "domains": []
-  },
-  {
-    "id": "arts_music_and_performing_arts",
-    "name": "Arts, Music & Performing Arts",
-    "aliases": [],
-    "domains": []
-  },
-  {
-    "id": "athletics_and_recreation",
-    "name": "Athletics & Recreation",
-    "aliases": [],
-    "domains": []
-  },
-  {
-    "id": "cultural_identity_and_service",
-    "name": "Cultural, Identity & Service",
-    "aliases": [],
-    "domains": []
-  },
-  {
-    "id": "club_pages_and_social_media",
-    "name": "Club pages and social media",
-    "aliases": [],
-    "domains": []
-  },
-  {
-    "id": "columbias_university_events_calendar",
-    "name": "Columbia’s university events calendar",
-    "aliases": [],
-    "domains": []
-  },
-  {
-    "id": "activities_day",
-    "name": "Activities Day",
-    "aliases": [],
-    "domains": []
-  },
-  {
-    "id": "upcoming_event",
-    "name": "Upcoming event",
-    "aliases": [],
-    "domains": []
-  },
-  {
-    "id": "consulting",
-    "name": "Consulting",
-    "aliases": [],
-    "domains": []
-  },
-  {
-    "id": "undergraduate_finance",
-    "name": "Undergraduate finance",
-    "aliases": [],
-    "domains": []
-  },
-  {
-    "id": "finance_workshop_not_club_run",
-    "name": "Finance workshop, not club-run",
-    "aliases": [],
-    "domains": []
-  },
-  {
-    "id": "lionhub",
-    "name": "LionHub",
-    "aliases": [],
-    "domains": []
-  },
-  {
-    "id": "wat2dos_columbia_events_page",
-    "name": "Wat2Do’s Columbia events page",
-    "aliases": [],
-    "domains": []
-  },
-  {
-    "id": "university_lifes_events_calendar",
-    "name": "University Life’s events calendar",
-    "aliases": [],
-    "domains": []
-  },
-  {
     "id": "gospel_choir_final_concert",
     "name": "Gospel Choir Final Concert",
     "aliases": [],
@@ -269,6 +89,12 @@
   {
     "id": "frida_screening",
     "name": "Frida screening",
+    "aliases": [],
+    "domains": []
+  },
+  {
+    "id": "posada_navidena",
+    "name": "Posada Navideña",
     "aliases": [],
     "domains": []
   },
@@ -297,6 +123,108 @@
     "domains": []
   },
   {
+    "id": "uptown_vocal_final_concert",
+    "name": "Uptown Vocal Final Concert",
+    "aliases": [],
+    "domains": []
+  },
+  {
+    "id": "holiday_treat_sale",
+    "name": "Holiday Treat Sale",
+    "aliases": [],
+    "domains": []
+  },
+  {
+    "id": "hot_choco_night",
+    "name": "Hot Choco Night",
+    "aliases": [],
+    "domains": []
+  },
+  {
+    "id": "clothing_swap",
+    "name": "Clothing Swap",
+    "aliases": [],
+    "domains": []
+  },
+  {
+    "id": "upcoming_event",
+    "name": "Upcoming event",
+    "aliases": [],
+    "domains": []
+  },
+  {
+    "id": "more_events_to_watch",
+    "name": "More events to watch",
+    "aliases": [],
+    "domains": []
+  },
+  {
+    "id": "finance_workshop_not_club_run",
+    "name": "Finance workshop, not club-run",
+    "aliases": [],
+    "domains": []
+  },
+  {
+    "id": "academic_and_skill_building",
+    "name": "Academic & Skill-Building",
+    "aliases": [],
+    "domains": []
+  },
+  {
+    "id": "campus_life_and_semester_wrap_up",
+    "name": "Campus Life & Semester Wrap-Up",
+    "aliases": [],
+    "domains": []
+  },
+  {
+    "id": "active_student_clubs_and_typical_programming",
+    "name": "Active Student Clubs & Typical Programming",
+    "aliases": [],
+    "domains": []
+  },
+  {
+    "id": "best_ways_to_find_club_events",
+    "name": "Best Ways to Find Club Events",
+    "aliases": [],
+    "domains": []
+  },
+  {
+    "id": "lionhub",
+    "name": "LionHub",
+    "aliases": [],
+    "domains": []
+  },
+  {
+    "id": "wat2dos_columbia_events_page",
+    "name": "Wat2Do’s Columbia events page",
+    "aliases": [],
+    "domains": []
+  },
+  {
+    "id": "university_lifes_events_calendar",
+    "name": "University Life’s events calendar",
+    "aliases": [],
+    "domains": []
+  },
+  {
+    "id": "club_pages_and_social_media",
+    "name": "Club pages and social media",
+    "aliases": [],
+    "domains": []
+  },
+  {
+    "id": "columbias_university_events_calendar",
+    "name": "Columbia’s university events calendar",
+    "aliases": [],
+    "domains": []
+  },
+  {
+    "id": "activities_day",
+    "name": "Activities Day",
+    "aliases": [],
+    "domains": []
+  },
+  {
     "id": "student_group_lists",
     "name": "Student group lists",
     "aliases": [],
@@ -305,6 +233,12 @@
   {
     "id": "club_social_media_and_mailing_lists",
     "name": "Club social media and mailing lists",
+    "aliases": [],
+    "domains": []
+  },
+  {
+    "id": "campus_event_platforms",
+    "name": "Campus Event Platforms",
     "aliases": [],
     "domains": []
   },
@@ -335,14 +269,8 @@
     "domains": []
   },
   {
-    "id": "consulting_clubs",
-    "name": "Consulting Clubs",
-    "aliases": [],
-    "domains": []
-  },
-  {
-    "id": "finance_clubs",
-    "name": "Finance Clubs",
+    "id": "quick_results_from_the_web",
+    "name": "Quick results from the web",
     "aliases": [],
     "domains": []
   },
@@ -353,130 +281,8 @@
     "domains": []
   },
   {
-    "id": "business_and_careers",
-    "name": "Business and careers",
-    "aliases": [],
-    "domains": []
-  },
-  {
-    "id": "writing_and_discussion",
-    "name": "Writing and discussion",
-    "aliases": [],
-    "domains": []
-  },
-  {
-    "id": "performing_arts",
-    "name": "Performing arts",
-    "aliases": [],
-    "domains": []
-  },
-  {
     "id": "hobbies_and_meeting_people",
     "name": "Hobbies and meeting people",
-    "aliases": [],
-    "domains": []
-  },
-  {
-    "id": "cultural_community",
-    "name": "Cultural community",
-    "aliases": [],
-    "domains": []
-  },
-  {
-    "id": "academic_career_and_pre_professional",
-    "name": "Academic, Career & Pre-Professional",
-    "aliases": [],
-    "domains": []
-  },
-  {
-    "id": "athletics_recreation_and_club_sports",
-    "name": "Athletics, Recreation & Club Sports",
-    "aliases": [],
-    "domains": []
-  },
-  {
-    "id": "cultural_identity_religious_and_advocacy",
-    "name": "Cultural, Identity, Religious & Advocacy",
-    "aliases": [],
-    "domains": []
-  },
-  {
-    "id": "arts_music_media_and_performance",
-    "name": "Arts, Music, Media & Performance",
-    "aliases": [],
-    "domains": []
-  },
-  {
-    "id": "hobby_food_and_special_interest",
-    "name": "Hobby, Food & Special Interest",
-    "aliases": [],
-    "domains": []
-  },
-  {
-    "id": "notable_clubs_to_look_for",
-    "name": "Notable Clubs to Look For",
-    "aliases": [],
-    "domains": []
-  },
-  {
-    "id": "smart_ways_to_explore_and_join",
-    "name": "Smart Ways to Explore and Join",
-    "aliases": [],
-    "domains": []
-  },
-  {
-    "id": "timing_tip_for_this_week",
-    "name": "Timing Tip for This Week",
-    "aliases": [],
-    "domains": []
-  },
-  {
-    "id": "browse_by_interest",
-    "name": "Browse by interest",
-    "aliases": [],
-    "domains": []
-  },
-  {
-    "id": "attend_an_event_or_reach_out",
-    "name": "Attend an event or reach out",
-    "aliases": [],
-    "domains": []
-  },
-  {
-    "id": "visit_an_activities_fair",
-    "name": "Visit an activities fair",
-    "aliases": [],
-    "domains": []
-  },
-  {
-    "id": "check_your_schools_listings_too",
-    "name": "Check your school’s listings too",
-    "aliases": [],
-    "domains": []
-  },
-  {
-    "id": "clubs_worth_checking_out",
-    "name": "Clubs worth checking out",
-    "aliases": [],
-    "domains": []
-  },
-  {
-    "id": "columbia_organization_of_rising_entrepreneurs_core",
-    "name": "Columbia Organization of Rising Entrepreneurs (CORE)",
-    "aliases": [
-      "Columbia Organization of Rising Entrepreneurs"
-    ],
-    "domains": []
-  },
-  {
-    "id": "philolexian_society_or_quiz_bowl",
-    "name": "Philolexian Society or Quiz Bowl",
-    "aliases": [],
-    "domains": []
-  },
-  {
-    "id": "how_to_get_started",
-    "name": "How to get started",
     "aliases": [],
     "domains": []
   },
@@ -517,68 +323,28 @@
     "domains": []
   },
   {
-    "id": "start_with_lionhub",
-    "name": "Start with LionHub.",
+    "id": "clubs_worth_checking_out",
+    "name": "Clubs worth checking out",
     "aliases": [],
     "domains": []
   },
   {
-    "id": "try_a_few_introductory_events",
-    "name": "Try a few introductory events.",
+    "id": "columbia_organization_of_rising_entrepreneurs_core",
+    "name": "Columbia Organization of Rising Entrepreneurs (CORE)",
+    "aliases": [
+      "Columbia Organization of Rising Entrepreneurs"
+    ],
+    "domains": []
+  },
+  {
+    "id": "philolexian_society_or_quiz_bowl",
+    "name": "Philolexian Society or Quiz Bowl",
     "aliases": [],
     "domains": []
   },
   {
-    "id": "finance",
-    "name": "Finance",
-    "aliases": [],
-    "domains": []
-  },
-  {
-    "id": "how_recruitment_typically_works_at_columbia",
-    "name": "How Recruitment Typically Works at Columbia",
-    "aliases": [],
-    "domains": []
-  },
-  {
-    "id": "shortlist_a_few_clubs",
-    "name": "Shortlist a few clubs",
-    "aliases": [],
-    "domains": []
-  },
-  {
-    "id": "check_lionlinks_events_calendar",
-    "name": "Check LionLink’s events calendar",
-    "aliases": [],
-    "domains": []
-  },
-  {
-    "id": "contact_the_clubs_directly",
-    "name": "Contact the clubs directly",
-    "aliases": [],
-    "domains": []
-  },
-  {
-    "id": "december_14",
-    "name": "December 14",
-    "aliases": [],
-    "domains": []
-  },
-  {
-    "id": "december_16",
-    "name": "December 16",
-    "aliases": [],
-    "domains": []
-  },
-  {
-    "id": "december_18_at_11_59_p_m",
-    "name": "December 18 at 11:59 p.m.",
-    "aliases": [],
-    "domains": []
-  },
-  {
-    "id": "december_28_at_11_59_p_m",
-    "name": "December 28 at 11:59 p.m.",
+    "id": "how_to_get_started",
+    "name": "How to get started",
     "aliases": [],
     "domains": []
   },
@@ -631,20 +397,74 @@
     "domains": []
   },
   {
+    "id": "browse_by_interest",
+    "name": "Browse by interest",
+    "aliases": [],
+    "domains": []
+  },
+  {
+    "id": "attend_an_event_or_reach_out",
+    "name": "Attend an event or reach out",
+    "aliases": [],
+    "domains": []
+  },
+  {
+    "id": "visit_an_activities_fair",
+    "name": "Visit an activities fair",
+    "aliases": [],
+    "domains": []
+  },
+  {
+    "id": "check_your_schools_listings_too",
+    "name": "Check your school’s listings too",
+    "aliases": [],
+    "domains": []
+  },
+  {
+    "id": "timing_tip_for_this_week",
+    "name": "Timing Tip for This Week",
+    "aliases": [],
+    "domains": []
+  },
+  {
+    "id": "shortlist_a_few_clubs",
+    "name": "Shortlist a few clubs",
+    "aliases": [],
+    "domains": []
+  },
+  {
+    "id": "check_lionlinks_events_calendar",
+    "name": "Check LionLink’s events calendar",
+    "aliases": [],
+    "domains": []
+  },
+  {
+    "id": "contact_the_clubs_directly",
+    "name": "Contact the clubs directly",
+    "aliases": [],
+    "domains": []
+  },
+  {
+    "id": "notable_clubs_to_look_for",
+    "name": "Notable Clubs to Look For",
+    "aliases": [],
+    "domains": []
+  },
+  {
+    "id": "smart_ways_to_explore_and_join",
+    "name": "Smart Ways to Explore and Join",
+    "aliases": [],
+    "domains": []
+  },
+  {
     "id": "joining_existing_clubs",
     "name": "Joining Existing Clubs",
     "aliases": [],
     "domains": []
   },
   {
-    "id": "practical_way_to_keep_track",
-    "name": "Practical Way to Keep Track",
-    "aliases": [],
-    "domains": []
-  },
-  {
-    "id": "december_10",
-    "name": "December 10",
+    "id": "how_recruitment_typically_works_at_columbia",
+    "name": "How Recruitment Typically Works at Columbia",
     "aliases": [],
     "domains": []
   },
@@ -673,6 +493,12 @@
     "domains": []
   },
   {
+    "id": "practical_way_to_keep_track",
+    "name": "Practical Way to Keep Track",
+    "aliases": [],
+    "domains": []
+  },
+  {
     "id": "sps_engage_school_of_professional_studies",
     "name": "SPS Engage (School of Professional Studies)",
     "aliases": [
@@ -693,62 +519,8 @@
     "domains": []
   },
   {
-    "id": "columbia_greenmarket",
-    "name": "Columbia Greenmarket",
-    "aliases": [],
-    "domains": []
-  },
-  {
-    "id": "columbia_university_libraries",
-    "name": "Columbia University Libraries",
-    "aliases": [],
-    "domains": []
-  },
-  {
-    "id": "theater_and_performance",
-    "name": "Theater & Performance",
-    "aliases": [],
-    "domains": []
-  },
-  {
     "id": "more_listings_and_info",
     "name": "More Listings & Info",
-    "aliases": [],
-    "domains": []
-  },
-  {
-    "id": "alfred_lerner_hall",
-    "name": "Alfred Lerner Hall",
-    "aliases": [],
-    "domains": []
-  },
-  {
-    "id": "butler_library",
-    "name": "Butler Library",
-    "aliases": [],
-    "domains": []
-  },
-  {
-    "id": "undergraduate_clubs_and_hands_on_work",
-    "name": "Undergraduate Clubs & Hands-On Work",
-    "aliases": [],
-    "domains": []
-  },
-  {
-    "id": "graduate_and_business_school_activities",
-    "name": "Graduate & Business School Activities",
-    "aliases": [],
-    "domains": []
-  },
-  {
-    "id": "career_and_networking_events",
-    "name": "Career & Networking Events",
-    "aliases": [],
-    "domains": []
-  },
-  {
-    "id": "ways_to_find_campus_happenings",
-    "name": "Ways to Find Campus Happenings",
     "aliases": [],
     "domains": []
   },
@@ -789,24 +561,6 @@
     "domains": []
   },
   {
-    "id": "official_calendars_and_digest_emails",
-    "name": "Official Calendars & Digest Emails",
-    "aliases": [],
-    "domains": []
-  },
-  {
-    "id": "clubs_activities_fairs_and_student_groups",
-    "name": "Clubs, Activities Fairs & Student Groups",
-    "aliases": [],
-    "domains": []
-  },
-  {
-    "id": "campus_hubs_and_residential_spaces",
-    "name": "Campus Hubs & Residential Spaces",
-    "aliases": [],
-    "domains": []
-  },
-  {
     "id": "jazz_and_world_music_festival",
     "name": "Jazz and World Music Festival",
     "aliases": [],
@@ -843,6 +597,60 @@
     "domains": []
   },
   {
+    "id": "alfred_lerner_hall",
+    "name": "Alfred Lerner Hall",
+    "aliases": [],
+    "domains": []
+  },
+  {
+    "id": "butler_library",
+    "name": "Butler Library",
+    "aliases": [],
+    "domains": []
+  },
+  {
+    "id": "undergraduate_clubs_and_hands_on_work",
+    "name": "Undergraduate Clubs & Hands-On Work",
+    "aliases": [],
+    "domains": []
+  },
+  {
+    "id": "global_research_and_consulting_group",
+    "name": "Global Research and Consulting Group",
+    "aliases": [],
+    "domains": []
+  },
+  {
+    "id": "columbia_business_school_clubs",
+    "name": "Columbia Business School clubs",
+    "aliases": [],
+    "domains": []
+  },
+  {
+    "id": "a_good_way_to_start",
+    "name": "A good way to start",
+    "aliases": [],
+    "domains": []
+  },
+  {
+    "id": "columbia_greenmarket",
+    "name": "Columbia Greenmarket",
+    "aliases": [],
+    "domains": []
+  },
+  {
+    "id": "columbia_university_libraries",
+    "name": "Columbia University Libraries",
+    "aliases": [],
+    "domains": []
+  },
+  {
+    "id": "ways_to_find_campus_happenings",
+    "name": "Ways to Find Campus Happenings",
+    "aliases": [],
+    "domains": []
+  },
+  {
     "id": "university_events_calendar",
     "name": "University Events Calendar",
     "aliases": [],
@@ -867,88 +675,20 @@
     "domains": []
   },
   {
-    "id": "upcoming_student_organization_events_teachers_college",
-    "name": "Upcoming Student Organization Events (Teachers College)",
-    "aliases": [
-      "Upcoming Student Organization Events"
-    ],
-    "domains": []
-  },
-  {
-    "id": "global_research_and_consulting_group",
-    "name": "Global Research and Consulting Group",
+    "id": "official_calendars_and_digest_emails",
+    "name": "Official Calendars & Digest Emails",
     "aliases": [],
     "domains": []
   },
   {
-    "id": "columbia_business_school_clubs",
-    "name": "Columbia Business School clubs",
+    "id": "clubs_activities_fairs_and_student_groups",
+    "name": "Clubs, Activities Fairs & Student Groups",
     "aliases": [],
     "domains": []
   },
   {
-    "id": "a_good_way_to_start",
-    "name": "A good way to start",
-    "aliases": [],
-    "domains": []
-  },
-  {
-    "id": "try_a_few_student_clubs",
-    "name": "Try a few student clubs.",
-    "aliases": [],
-    "domains": []
-  },
-  {
-    "id": "hang_out_on_low_steps",
-    "name": "Hang out on Low Steps.",
-    "aliases": [],
-    "domains": []
-  },
-  {
-    "id": "see_a_student_performance",
-    "name": "See a student performance.",
-    "aliases": [],
-    "domains": []
-  },
-  {
-    "id": "go_to_a_basketball_game",
-    "name": "Go to a basketball game.",
-    "aliases": [],
-    "domains": []
-  },
-  {
-    "id": "find_your_favorite_study_spot",
-    "name": "Find your favorite study spot.",
-    "aliases": [],
-    "domains": []
-  },
-  {
-    "id": "check_out_the_makerspace",
-    "name": "Check out the Makerspace.",
-    "aliases": [],
-    "domains": []
-  },
-  {
-    "id": "watch_for_campus_traditions",
-    "name": "Watch for campus traditions.",
-    "aliases": [],
-    "domains": []
-  },
-  {
-    "id": "go_to_residence_hall_events",
-    "name": "Go to residence hall events.",
-    "aliases": [],
-    "domains": []
-  },
-  {
-    "id": "saturday_december_12",
-    "name": "Saturday, December 12",
-    "aliases": [],
-    "domains": []
-  },
-  {
-    "id": "thursday_friday_december_17_18",
-    "name": "Thursday–Friday, December 17–18",
+    "id": "campus_hubs_and_residential_spaces",
+    "name": "Campus Hubs & Residential Spaces",
     "aliases": [],
     "domains": []
   },
@@ -977,21 +717,11 @@
     "domains": []
   },
   {
-    "id": "campus_community_and_wellness",
-    "name": "Campus Community & Wellness",
-    "aliases": [],
-    "domains": []
-  },
-  {
-    "id": "arts_culture_and_roundtables",
-    "name": "Arts, Culture & Roundtables",
-    "aliases": [],
-    "domains": []
-  },
-  {
-    "id": "skills_and_workshops",
-    "name": "Skills & Workshops",
-    "aliases": [],
+    "id": "upcoming_student_organization_events_teachers_college",
+    "name": "Upcoming Student Organization Events (Teachers College)",
+    "aliases": [
+      "Upcoming Student Organization Events"
+    ],
     "domains": []
   },
   {
@@ -1001,44 +731,14 @@
     "domains": []
   },
   {
-    "id": "cu_sign",
-    "name": "CU Sign",
+    "id": "campus_community_and_wellness",
+    "name": "Campus Community & Wellness",
     "aliases": [],
     "domains": []
   },
   {
-    "id": "columbia_university_gaming_group",
-    "name": "Columbia University Gaming Group",
-    "aliases": [],
-    "domains": []
-  },
-  {
-    "id": "check_lionshares_events_tab",
-    "name": "Check LionSHARE’s Events tab.",
-    "aliases": [],
-    "domains": []
-  },
-  {
-    "id": "follow_relevant_student_clubs",
-    "name": "Follow relevant student clubs.",
-    "aliases": [],
-    "domains": []
-  },
-  {
-    "id": "use_your_schools_own_channels_too",
-    "name": "Use your school’s own channels, too.",
-    "aliases": [],
-    "domains": []
-  },
-  {
-    "id": "graduate_and_business_school_events",
-    "name": "Graduate & Business School Events",
-    "aliases": [],
-    "domains": []
-  },
-  {
-    "id": "undergraduate_clubs_and_student_engagement",
-    "name": "Undergraduate Clubs & Student Engagement",
+    "id": "arts_culture_and_roundtables",
+    "name": "Arts, Culture & Roundtables",
     "aliases": [],
     "domains": []
   },
@@ -1055,38 +755,32 @@
     "domains": []
   },
   {
-    "id": "academic_and_pre_professional",
-    "name": "Academic & Pre-Professional",
+    "id": "cu_sign",
+    "name": "CU Sign",
     "aliases": [],
     "domains": []
   },
   {
-    "id": "publications_and_media",
-    "name": "Publications & Media",
-    "aliases": [],
-    "domains": []
-  },
-  {
-    "id": "cultural_and_identity_groups",
-    "name": "Cultural & Identity Groups",
-    "aliases": [],
-    "domains": []
-  },
-  {
-    "id": "sports_and_recreation",
-    "name": "Sports & Recreation",
-    "aliases": [],
-    "domains": []
-  },
-  {
-    "id": "special_interests_and_service",
-    "name": "Special Interests & Service",
+    "id": "columbia_university_gaming_group",
+    "name": "Columbia University Gaming Group",
     "aliases": [],
     "domains": []
   },
   {
     "id": "columbias_university_life_calendar",
     "name": "Columbia’s University Life calendar",
+    "aliases": [],
+    "domains": []
+  },
+  {
+    "id": "undergraduate_clubs_and_student_engagement",
+    "name": "Undergraduate Clubs & Student Engagement",
+    "aliases": [],
+    "domains": []
+  },
+  {
+    "id": "more_career_events",
+    "name": "More career events",
     "aliases": [],
     "domains": []
   },
@@ -1103,44 +797,8 @@
     "domains": []
   },
   {
-    "id": "finance_and_investing_clubs",
-    "name": "Finance & Investing Clubs",
-    "aliases": [],
-    "domains": []
-  },
-  {
-    "id": "broader_business_and_economics_organizations",
-    "name": "Broader Business & Economics Organizations",
-    "aliases": [],
-    "domains": []
-  },
-  {
-    "id": "undergraduate_clubs",
-    "name": "Undergraduate clubs",
-    "aliases": [],
-    "domains": []
-  },
-  {
-    "id": "graduate_consulting",
-    "name": "Graduate consulting",
-    "aliases": [],
-    "domains": []
-  },
-  {
-    "id": "business_school",
-    "name": "Business School",
-    "aliases": [],
-    "domains": []
-  },
-  {
-    "id": "more_career_events",
-    "name": "More career events",
-    "aliases": [],
-    "domains": []
-  },
-  {
-    "id": "arts_media_and_hobby_clubs",
-    "name": "Arts, Media & Hobby Clubs",
+    "id": "cultural_and_identity_groups",
+    "name": "Cultural & Identity Groups",
     "aliases": [],
     "domains": []
   },
@@ -1151,32 +809,8 @@
     "domains": []
   },
   {
-    "id": "tech_and_science",
-    "name": "Tech and science",
-    "aliases": [],
-    "domains": []
-  },
-  {
-    "id": "culture_and_community",
-    "name": "Culture and community",
-    "aliases": [],
-    "domains": []
-  },
-  {
-    "id": "arts",
-    "name": "Arts",
-    "aliases": [],
-    "domains": []
-  },
-  {
     "id": "for_low_pressure_fun",
     "name": "For low-pressure fun",
-    "aliases": [],
-    "domains": []
-  },
-  {
-    "id": "for_conversation_and_creativity",
-    "name": "For conversation and creativity",
     "aliases": [],
     "domains": []
   },
@@ -1187,50 +821,14 @@
     "domains": []
   },
   {
-    "id": "for_arts_and_performance",
-    "name": "For arts and performance",
-    "aliases": [],
-    "domains": []
-  },
-  {
     "id": "for_finding_community",
     "name": "For finding community",
     "aliases": [],
     "domains": []
   },
   {
-    "id": "for_service",
-    "name": "For service",
-    "aliases": [],
-    "domains": []
-  },
-  {
-    "id": "ways_to_find_clubs",
-    "name": "Ways to Find Clubs",
-    "aliases": [],
-    "domains": []
-  },
-  {
-    "id": "examples_listed_in_columbias_directory",
-    "name": "Examples Listed in Columbia's Directory",
-    "aliases": [],
-    "domains": []
-  },
-  {
-    "id": "games_and_hobbies",
-    "name": "Games and hobbies",
-    "aliases": [],
-    "domains": []
-  },
-  {
-    "id": "academic_and_professional",
-    "name": "Academic and professional",
-    "aliases": [],
-    "domains": []
-  },
-  {
-    "id": "culture",
-    "name": "Culture",
+    "id": "broader_business_and_economics_organizations",
+    "name": "Broader Business & Economics Organizations",
     "aliases": [],
     "domains": []
   },
@@ -1255,38 +853,20 @@
     "domains": []
   },
   {
-    "id": "search_the_lionhub_groups_directory",
-    "name": "Search the LionHub groups directory.",
+    "id": "ways_to_find_clubs",
+    "name": "Ways to Find Clubs",
     "aliases": [],
     "domains": []
   },
   {
-    "id": "joining_existing_student_clubs",
-    "name": "Joining Existing Student Clubs",
+    "id": "examples_listed_in_columbias_directory",
+    "name": "Examples Listed in Columbia's Directory",
     "aliases": [],
     "domains": []
   },
   {
-    "id": "how_club_deadlines_work_by_category",
-    "name": "How Club Deadlines Work by Category",
-    "aliases": [],
-    "domains": []
-  },
-  {
-    "id": "what_to_do_next",
-    "name": "What to Do Next",
-    "aliases": [],
-    "domains": []
-  },
-  {
-    "id": "typical_semester_recruitment_cycles",
-    "name": "Typical Semester Recruitment Cycles",
-    "aliases": [],
-    "domains": []
-  },
-  {
-    "id": "how_to_check_exact_club_dates",
-    "name": "How to Check Exact Club Dates",
+    "id": "if_youre_an_undergraduate",
+    "name": "If you’re an undergraduate",
     "aliases": [],
     "domains": []
   },
@@ -1311,26 +891,20 @@
     "domains": []
   },
   {
-    "id": "if_youre_an_undergraduate",
-    "name": "If you’re an undergraduate",
+    "id": "joining_existing_student_clubs",
+    "name": "Joining Existing Student Clubs",
     "aliases": [],
     "domains": []
   },
   {
-    "id": "check_how_each_club_recruits",
-    "name": "Check how each club recruits.",
+    "id": "how_club_deadlines_work_by_category",
+    "name": "How Club Deadlines Work by Category",
     "aliases": [],
     "domains": []
   },
   {
-    "id": "meet_people_at_an_activities_fair",
-    "name": "Meet people at an activities fair.",
-    "aliases": [],
-    "domains": []
-  },
-  {
-    "id": "quick_way_to_stay_organized",
-    "name": "Quick Way to Stay Organized",
+    "id": "what_to_do_next",
+    "name": "What to Do Next",
     "aliases": [],
     "domains": []
   },
@@ -1347,20 +921,14 @@
     "domains": []
   },
   {
-    "id": "dec_18",
-    "name": "Dec. 18",
+    "id": "typical_semester_recruitment_cycles",
+    "name": "Typical Semester Recruitment Cycles",
     "aliases": [],
     "domains": []
   },
   {
-    "id": "dec_20",
-    "name": "Dec. 20",
-    "aliases": [],
-    "domains": []
-  },
-  {
-    "id": "dec_28",
-    "name": "Dec. 28",
+    "id": "how_to_check_exact_club_dates",
+    "name": "How to Check Exact Club Dates",
     "aliases": [],
     "domains": []
   },
@@ -1389,6 +957,12 @@
     "domains": []
   },
   {
+    "id": "quick_way_to_stay_organized",
+    "name": "Quick Way to Stay Organized",
+    "aliases": [],
+    "domains": []
+  },
+  {
     "id": "columbia_business_school",
     "name": "Columbia Business School",
     "aliases": [],
@@ -1401,80 +975,8 @@
     "domains": []
   },
   {
-    "id": "each_clubs_website_and_social_media",
-    "name": "Each club’s website and social media.",
-    "aliases": [],
-    "domains": []
-  },
-  {
-    "id": "club_mailing_lists_and_information_sessions",
-    "name": "Club mailing lists and information sessions.",
-    "aliases": [],
-    "domains": []
-  },
-  {
     "id": "wallach_art_gallery",
     "name": "Wallach Art Gallery",
-    "aliases": [],
-    "domains": []
-  },
-  {
-    "id": "hands_on_consulting_and_finance_experience",
-    "name": "Hands-On Consulting & Finance Experience",
-    "aliases": [],
-    "domains": []
-  },
-  {
-    "id": "talks_conferences_and_career_events",
-    "name": "Talks, Conferences & Career Events",
-    "aliases": [],
-    "domains": []
-  },
-  {
-    "id": "campus_traditions_and_big_events",
-    "name": "Campus Traditions & Big Events",
-    "aliases": [],
-    "domains": []
-  },
-  {
-    "id": "clubs_hubs_and_everyday_hangouts",
-    "name": "Clubs, Hubs & Everyday Hangouts",
-    "aliases": [],
-    "domains": []
-  },
-  {
-    "id": "columbia_university_bookstore",
-    "name": "Columbia University Bookstore",
-    "aliases": [],
-    "domains": []
-  },
-  {
-    "id": "the_forum",
-    "name": "The Forum",
-    "aliases": [],
-    "domains": []
-  },
-  {
-    "id": "explore_the_campus_architecture",
-    "name": "Explore the campus architecture.",
-    "aliases": [],
-    "domains": []
-  },
-  {
-    "id": "catch_live_music_at_postcrypt_coffeehouse",
-    "name": "Catch live music at Postcrypt Coffeehouse.",
-    "aliases": [],
-    "domains": []
-  },
-  {
-    "id": "relax_in_lerner_hall",
-    "name": "Relax in Lerner Hall.",
-    "aliases": [],
-    "domains": []
-  },
-  {
-    "id": "find_a_talk_or_performance",
-    "name": "Find a talk or performance.",
     "aliases": [],
     "domains": []
   },
@@ -1505,28 +1007,26 @@
     "domains": []
   },
   {
-    "id": "key_calendars_and_hubs",
-    "name": "Key Calendars and Hubs",
+    "id": "campus_traditions_and_big_events",
+    "name": "Campus Traditions & Big Events",
     "aliases": [],
     "domains": []
   },
   {
-    "id": "ways_to_stay_in_the_loop",
-    "name": "Ways to Stay in the Loop",
+    "id": "clubs_hubs_and_everyday_hangouts",
+    "name": "Clubs, Hubs & Everyday Hangouts",
     "aliases": [],
     "domains": []
   },
   {
-    "id": "the_forum_at_columbia_university",
-    "name": "The Forum at Columbia University",
-    "aliases": [
-      "Forum at Columbia University"
-    ],
+    "id": "hands_on_consulting_and_finance_experience",
+    "name": "Hands-On Consulting & Finance Experience",
+    "aliases": [],
     "domains": []
   },
   {
-    "id": "miller_theatre",
-    "name": "Miller Theatre",
+    "id": "talks_conferences_and_career_events",
+    "name": "Talks, Conferences & Career Events",
     "aliases": [],
     "domains": []
   },
@@ -1537,50 +1037,8 @@
     "domains": []
   },
   {
-    "id": "try_a_few_club_meetings",
-    "name": "Try a few club meetings.",
-    "aliases": [],
-    "domains": []
-  },
-  {
-    "id": "hang_out_in_lerner_hall",
-    "name": "Hang out in Lerner Hall.",
-    "aliases": [],
-    "domains": []
-  },
-  {
-    "id": "try_dodge_fitness_center",
-    "name": "Try Dodge Fitness Center.",
-    "aliases": [],
-    "domains": []
-  },
-  {
-    "id": "explore_the_libraries",
-    "name": "Explore the libraries.",
-    "aliases": [],
-    "domains": []
-  },
-  {
-    "id": "look_for_campus_wide_events",
-    "name": "Look for campus-wide events.",
-    "aliases": [],
-    "domains": []
-  },
-  {
-    "id": "columbia_university_events_calendar",
-    "name": "Columbia University Events Calendar",
-    "aliases": [],
-    "domains": []
-  },
-  {
-    "id": "university_life",
-    "name": "University Life",
-    "aliases": [],
-    "domains": []
-  },
-  {
-    "id": "arts_at_columbia",
-    "name": "Arts at Columbia",
+    "id": "for_a_fun_break",
+    "name": "For a fun break",
     "aliases": [],
     "domains": []
   },
@@ -1615,20 +1073,38 @@
     "domains": []
   },
   {
+    "id": "columbia_university_bookstore",
+    "name": "Columbia University Bookstore",
+    "aliases": [],
+    "domains": []
+  },
+  {
+    "id": "the_forum",
+    "name": "The Forum",
+    "aliases": [],
+    "domains": []
+  },
+  {
+    "id": "columbia_university_events_calendar",
+    "name": "Columbia University Events Calendar",
+    "aliases": [],
+    "domains": []
+  },
+  {
+    "id": "university_life",
+    "name": "University Life",
+    "aliases": [],
+    "domains": []
+  },
+  {
+    "id": "arts_at_columbia",
+    "name": "Arts at Columbia",
+    "aliases": [],
+    "domains": []
+  },
+  {
     "id": "free_jazz_and_world_music",
     "name": "Free jazz and world music",
-    "aliases": [],
-    "domains": []
-  },
-  {
-    "id": "student_theater",
-    "name": "Student theater",
-    "aliases": [],
-    "domains": []
-  },
-  {
-    "id": "upcoming_student_organization_and_campus_events",
-    "name": "Upcoming Student Organization & Campus Events",
     "aliases": [],
     "domains": []
   },
@@ -1651,6 +1127,38 @@
     "domains": []
   },
   {
+    "id": "key_calendars_and_hubs",
+    "name": "Key Calendars and Hubs",
+    "aliases": [],
+    "domains": []
+  },
+  {
+    "id": "ways_to_stay_in_the_loop",
+    "name": "Ways to Stay in the Loop",
+    "aliases": [],
+    "domains": []
+  },
+  {
+    "id": "the_forum_at_columbia_university",
+    "name": "The Forum at Columbia University",
+    "aliases": [
+      "Forum at Columbia University"
+    ],
+    "domains": []
+  },
+  {
+    "id": "miller_theatre",
+    "name": "Miller Theatre",
+    "aliases": [],
+    "domains": []
+  },
+  {
+    "id": "upcoming_student_organization_and_campus_events",
+    "name": "Upcoming Student Organization & Campus Events",
+    "aliases": [],
+    "domains": []
+  },
+  {
     "id": "ways_first_years_find_and_join_events",
     "name": "Ways First-Years Find & Join Events",
     "aliases": [],
@@ -1663,30 +1171,6 @@
     "domains": []
   },
   {
-    "id": "check_your_career_platform",
-    "name": "Check your career platform.",
-    "aliases": [],
-    "domains": []
-  },
-  {
-    "id": "undergraduates",
-    "name": "Undergraduates",
-    "aliases": [],
-    "domains": []
-  },
-  {
-    "id": "graduate_students",
-    "name": "Graduate students",
-    "aliases": [],
-    "domains": []
-  },
-  {
-    "id": "check_your_schools_event_hub",
-    "name": "Check your school’s event hub.",
-    "aliases": [],
-    "domains": []
-  },
-  {
     "id": "key_clubs_and_event_hubs",
     "name": "Key Clubs & Event Hubs",
     "aliases": [],
@@ -1695,24 +1179,6 @@
   {
     "id": "christmas_movie_night_and_cookie_decorating",
     "name": "Christmas Movie Night & Cookie Decorating",
-    "aliases": [],
-    "domains": []
-  },
-  {
-    "id": "club_instagram_accounts_and_mailing_lists",
-    "name": "Club Instagram accounts and mailing lists",
-    "aliases": [],
-    "domains": []
-  },
-  {
-    "id": "club_mailing_lists_and_social_media",
-    "name": "Club mailing lists and social media",
-    "aliases": [],
-    "domains": []
-  },
-  {
-    "id": "wat2do_columbia",
-    "name": "Wat2Do Columbia",
     "aliases": [],
     "domains": []
   },
@@ -1735,74 +1201,20 @@
     "domains": []
   },
   {
-    "id": "pre_professional_and_stem",
-    "name": "Pre-Professional & STEM",
+    "id": "club_instagram_accounts_and_mailing_lists",
+    "name": "Club Instagram accounts and mailing lists",
     "aliases": [],
     "domains": []
   },
   {
-    "id": "community_service_and_advocacy",
-    "name": "Community Service & Advocacy",
+    "id": "wat2do_columbia",
+    "name": "Wat2Do Columbia",
     "aliases": [],
     "domains": []
   },
   {
-    "id": "arts_media_and_recreation",
-    "name": "Arts, Media & Recreation",
-    "aliases": [],
-    "domains": []
-  },
-  {
-    "id": "debate_and_ideas",
-    "name": "Debate and ideas",
-    "aliases": [],
-    "domains": []
-  },
-  {
-    "id": "creative_and_performing_arts",
-    "name": "Creative and performing arts",
-    "aliases": [],
-    "domains": []
-  },
-  {
-    "id": "low_key_hobbies",
-    "name": "Low-key hobbies",
-    "aliases": [],
-    "domains": []
-  },
-  {
-    "id": "career_interests",
-    "name": "Career interests",
-    "aliases": [],
-    "domains": []
-  },
-  {
-    "id": "academic",
-    "name": "Academic",
-    "aliases": [],
-    "domains": []
-  },
-  {
-    "id": "pre_professional",
-    "name": "Pre-Professional",
-    "aliases": [],
-    "domains": []
-  },
-  {
-    "id": "for_club_events",
-    "name": "For club events",
-    "aliases": [],
-    "domains": []
-  },
-  {
-    "id": "for_graduate_consulting",
-    "name": "For graduate consulting",
-    "aliases": [],
-    "domains": []
-  },
-  {
-    "id": "for_business_school_students",
-    "name": "For Business School students",
+    "id": "club_mailing_lists_and_social_media",
+    "name": "Club mailing lists and social media",
     "aliases": [],
     "domains": []
   },
@@ -1825,44 +1237,8 @@
     "domains": []
   },
   {
-    "id": "chess",
-    "name": "Chess",
-    "aliases": [],
-    "domains": []
-  },
-  {
-    "id": "best_ways_to_find_clubs",
-    "name": "Best Ways to Find Clubs",
-    "aliases": [],
-    "domains": []
-  },
-  {
-    "id": "examples_to_look_into",
-    "name": "Examples to Look Into",
-    "aliases": [],
-    "domains": []
-  },
-  {
-    "id": "check_out_an_activities_fair",
-    "name": "Check out an activities fair.",
-    "aliases": [],
-    "domains": []
-  },
-  {
     "id": "if_youre_a_graduate_student",
     "name": "If you’re a graduate student",
-    "aliases": [],
-    "domains": []
-  },
-  {
-    "id": "start_with_columbias_lionhub_club_directory",
-    "name": "Start with Columbia’s LionHub club directory.",
-    "aliases": [],
-    "domains": []
-  },
-  {
-    "id": "try_a_few_meetings_before_committing",
-    "name": "Try a few meetings before committing.",
     "aliases": [],
     "domains": []
   },
@@ -1879,8 +1255,14 @@
     "domains": []
   },
   {
-    "id": "contact_the_groups_that_interest_you",
-    "name": "Contact the groups that interest you.",
+    "id": "best_ways_to_find_clubs",
+    "name": "Best Ways to Find Clubs",
+    "aliases": [],
+    "domains": []
+  },
+  {
+    "id": "examples_to_look_into",
+    "name": "Examples to Look Into",
     "aliases": [],
     "domains": []
   },
@@ -1897,6 +1279,12 @@
     "domains": []
   },
   {
+    "id": "columbia_undergraduate_law_review",
+    "name": "Columbia Undergraduate Law Review",
+    "aliases": [],
+    "domains": []
+  },
+  {
     "id": "how_deadlines_and_recruiting_typically_work",
     "name": "How Deadlines & Recruiting Typically Work",
     "aliases": [],
@@ -1909,43 +1297,15 @@
     "domains": []
   },
   {
-    "id": "other_key_application_timelines",
-    "name": "Other Key Application Timelines",
-    "aliases": [],
-    "domains": []
-  },
-  {
-    "id": "columbia_undergraduate_law_review",
-    "name": "Columbia Undergraduate Law Review",
-    "aliases": [],
-    "domains": []
-  },
-  {
-    "id": "practical_tips_for_tracking_deadlines",
-    "name": "Practical Tips for Tracking Deadlines",
-    "aliases": [],
-    "domains": []
-  },
-  {
     "id": "wat2do",
     "name": "Wat2Do",
     "aliases": [],
     "domains": []
   },
   {
-    "id": "the_clubs_officers",
-    "name": "The club’s officers.",
-    "aliases": [
-      "club’s officers."
-    ],
-    "domains": []
-  },
-  {
-    "id": "the_student_group_events_calendar",
-    "name": "The student-group events calendar.",
-    "aliases": [
-      "student-group events calendar."
-    ],
+    "id": "other_key_application_timelines",
+    "name": "Other Key Application Timelines",
+    "aliases": [],
     "domains": []
   },
   {
@@ -1961,26 +1321,8 @@
     "domains": []
   },
   {
-    "id": "each_clubs_website_and_instagram",
-    "name": "Each club’s website and Instagram.",
-    "aliases": [],
-    "domains": []
-  },
-  {
-    "id": "club_mailing_lists_and_info_sessions",
-    "name": "Club mailing lists and info sessions.",
-    "aliases": [],
-    "domains": []
-  },
-  {
-    "id": "activities_fairs",
-    "name": "Activities fairs.",
-    "aliases": [],
-    "domains": []
-  },
-  {
-    "id": "dedicated_school_apps_and_calendars",
-    "name": "Dedicated School Apps & Calendars",
+    "id": "practical_tips_for_tracking_deadlines",
+    "name": "Practical Tips for Tracking Deadlines",
     "aliases": [],
     "domains": []
   },
@@ -1997,44 +1339,8 @@
     "domains": []
   },
   {
-    "id": "website",
-    "name": "Website",
-    "aliases": [],
-    "domains": []
-  },
-  {
-    "id": "app",
-    "name": "App",
-    "aliases": [],
-    "domains": []
-  },
-  {
-    "id": "consulting_activities",
-    "name": "Consulting Activities",
-    "aliases": [],
-    "domains": []
-  },
-  {
-    "id": "finance_activities",
-    "name": "Finance Activities",
-    "aliases": [],
-    "domains": []
-  },
-  {
-    "id": "talks_and_campus_events",
-    "name": "Talks & Campus Events",
-    "aliases": [],
-    "domains": []
-  },
-  {
-    "id": "orientation_and_campus_kickoffs",
-    "name": "Orientation & Campus Kickoffs",
-    "aliases": [],
-    "domains": []
-  },
-  {
-    "id": "arts_culture_and_campus_events",
-    "name": "Arts, Culture & Campus Events",
+    "id": "dedicated_school_apps_and_calendars",
+    "name": "Dedicated School Apps & Calendars",
     "aliases": [],
     "domains": []
   },
@@ -2063,80 +1369,26 @@
     "domains": []
   },
   {
-    "id": "landmarks_and_outdoor_spaces",
-    "name": "Landmarks & Outdoor Spaces",
-    "aliases": [],
-    "domains": []
-  },
-  {
-    "id": "art_culture_and_events",
-    "name": "Art, Culture & Events",
-    "aliases": [],
-    "domains": []
-  },
-  {
-    "id": "tours_shopping_and_quick_stops",
-    "name": "Tours, Shopping & Quick Stops",
-    "aliases": [],
-    "domains": []
-  },
-  {
     "id": "jazz_and_contemporary_music_festival",
     "name": "Jazz and contemporary music festival",
     "aliases": [],
     "domains": []
   },
   {
-    "id": "arts_initiative",
-    "name": "Arts Initiative",
+    "id": "orientation_and_campus_kickoffs",
+    "name": "Orientation & Campus Kickoffs",
     "aliases": [],
     "domains": []
   },
   {
-    "id": "try_a_club_meeting",
-    "name": "Try a club meeting.",
+    "id": "arts_culture_and_campus_events",
+    "name": "Arts, Culture & Campus Events",
     "aliases": [],
     "domains": []
   },
   {
-    "id": "go_to_a_social_event",
-    "name": "Go to a social event.",
-    "aliases": [],
-    "domains": []
-  },
-  {
-    "id": "cheer_at_a_home_game",
-    "name": "Cheer at a home game.",
-    "aliases": [],
-    "domains": []
-  },
-  {
-    "id": "make_a_campus_tradition_of_it",
-    "name": "Make a campus tradition of it.",
-    "aliases": [],
-    "domains": []
-  },
-  {
-    "id": "explore_the_arts",
-    "name": "Explore the arts.",
-    "aliases": [],
-    "domains": []
-  },
-  {
-    "id": "keep_it_casual",
-    "name": "Keep it casual.",
-    "aliases": [],
-    "domains": []
-  },
-  {
-    "id": "levien_gymnasium",
-    "name": "Levien Gymnasium",
-    "aliases": [],
-    "domains": []
-  },
-  {
-    "id": "columbia_university_visitors_center",
-    "name": "Columbia University Visitors Center",
+    "id": "talks_and_campus_events",
+    "name": "Talks & Campus Events",
     "aliases": [],
     "domains": []
   },
@@ -2159,8 +1411,20 @@
     "domains": []
   },
   {
-    "id": "monday_december_14_7_8_p_m",
-    "name": "Monday, December 14, 7–8 p.m.",
+    "id": "landmarks_and_outdoor_spaces",
+    "name": "Landmarks & Outdoor Spaces",
+    "aliases": [],
+    "domains": []
+  },
+  {
+    "id": "tours_shopping_and_quick_stops",
+    "name": "Tours, Shopping & Quick Stops",
+    "aliases": [],
+    "domains": []
+  },
+  {
+    "id": "arts_initiative",
+    "name": "Arts Initiative",
     "aliases": [],
     "domains": []
   },
@@ -2177,14 +1441,14 @@
     "domains": []
   },
   {
-    "id": "browse_student_organizations",
-    "name": "Browse student organizations.",
+    "id": "levien_gymnasium",
+    "name": "Levien Gymnasium",
     "aliases": [],
     "domains": []
   },
   {
-    "id": "use_your_schools_own_platform_too",
-    "name": "Use your school’s own platform, too.",
+    "id": "columbia_university_visitors_center",
+    "name": "Columbia University Visitors Center",
     "aliases": [],
     "domains": []
   }
