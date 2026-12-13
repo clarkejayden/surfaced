@@ -79,6 +79,13 @@ export async function runOnboarding(opts: RunOptions): Promise<DashboardData> {
   if (opts.ask && !opts.profile && !profileFor(opts.business).business) {
     const id = await identifyBusiness({ business: opts.business, website: opts.website }, { note: (m, a) => emit("scrape", m, a), ask: opts.ask });
     typed = { business: id.business, website: id.website, profile: id.profile, grid: id.grid };
+    if (id.grid) {
+      emit("scrape", `Wrote ${id.grid.prompts.length} questions guests ask ${id.grid.area.short}`, {
+        kind: "questions",
+        area: id.grid.area.short.replace(/^in\s+/, ""),
+        items: id.grid.prompts.map((p) => p.text),
+      } satisfies Activity);
+    }
   }
   const profile = withGrid(profileFor(typed.business, typed.profile), typed.grid);
   const area = await loadArea(profile.area);

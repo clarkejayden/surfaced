@@ -99,6 +99,11 @@ async function replaySample(runId: string): Promise<DashboardData> {
     await sleep(ms);
   };
   await say("scrape", `Looking up ${data.business.name} near ${data.area}… (sample data)`);
+  await say("scrape", `Wrote ${Math.min(10, data.prompts.length)} questions guests ask (sample data)`, 600, {
+    kind: "questions",
+    area: data.area,
+    items: data.prompts.slice(0, 10).map((p) => p.text),
+  } satisfies Activity);
   const me = data.business.name;
   const rivals = data.ladder.map((r) => r.name).filter((n) => n !== me);
   await say("scrape", `Found ${me} at ${data.business.address}, rated ${data.business.rating}`, 700, {
