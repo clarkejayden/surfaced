@@ -99,7 +99,7 @@ export function ReportHeader({ d, eyebrow, extra, actions }: { d: DashboardData;
           </div>
           {d.map && (
             <div className="rh-map">
-              <CompetitorMap map={d.map} height={260} labels={5} highlight={d.ladder.filter((l) => !l.is_target).map((l) => l.name)} />
+              <CompetitorMap map={d.map} height={340} labels={10} highlight={d.ladder.filter((l) => !l.is_target).map((l) => l.name)} />
             </div>
           )}
         </div>

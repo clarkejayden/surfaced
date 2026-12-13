@@ -637,9 +637,14 @@ img { max-width: 100%; }
 /* Competitor map (CompetitorMap.tsx): light tiles, your pin, rival pins dropping in. */
 .cmap { position: relative; overflow: hidden; border-radius: 16px; background: #f2f1ee; isolation: isolate; }
 .cmap-tile { position: absolute; width: 256px; height: 256px; user-select: none; pointer-events: none; filter: grayscale(1) contrast(0.85) brightness(1.1); opacity: 0.9; }
-.cmap-pin { position: absolute; transform: translate(-50%, -50%); display: flex; align-items: center; gap: 6px; animation: cmap-drop 420ms cubic-bezier(.2,.9,.3,1.3) both; z-index: 1; }
+.cmap-pin { position: absolute; transform: translate(-50%, -50%); display: grid; place-items: center; animation: cmap-drop 420ms cubic-bezier(.2,.9,.3,1.3) both; z-index: 1; }
+.cmap-pin span { position: absolute; }
+.cmap-pin .l-right { left: calc(100% + 4px); top: 50%; transform: translateY(-50%); }
+.cmap-pin .l-left { right: calc(100% + 4px); top: 50%; transform: translateY(-50%); }
+.cmap-pin .l-above { bottom: calc(100% + 4px); left: 50%; transform: translateX(-50%); }
+.cmap-pin .l-below { top: calc(100% + 4px); left: 50%; transform: translateX(-50%); }
 .cmap-pin i { width: 12px; height: 12px; border-radius: 50%; background: #fff; border: 3px solid var(--ink-2, #555); box-shadow: 0 1px 4px rgba(0,0,0,.25); flex: none; }
-.cmap-pin span { font-size: 11px; line-height: 1; padding: 4px 7px; border-radius: 999px; background: rgba(255,255,255,.95); box-shadow: 0 1px 6px rgba(0,0,0,.12); white-space: nowrap; color: var(--ink, #111); }
+.cmap-pin span { font-size: 11px; line-height: 12px; height: 20px; box-sizing: border-box; padding: 4px 7px; border-radius: 999px; background: rgba(255,255,255,.95); box-shadow: 0 1px 6px rgba(0,0,0,.12); white-space: nowrap; color: var(--ink, #111); }
 .cmap-pin span em { font-style: normal; color: var(--ink-3, #888); }
 .cmap-pin.you { z-index: 2; }
 .cmap-pin.you i { width: 18px; height: 18px; border-color: var(--you, #6d5cff); background: var(--you, #6d5cff); box-shadow: 0 0 0 6px color-mix(in srgb, var(--you, #6d5cff) 22%, transparent); }
@@ -745,3 +750,4 @@ img { max-width: 100%; }
 .cmap-key { position: absolute; left: 10px; top: 10px; display: flex; gap: 10px; font-size: 11px; background: rgba(255,255,255,.9); padding: 5px 9px; border-radius: 999px; box-shadow: 0 1px 6px rgba(0,0,0,.1); z-index: 3; color: var(--ink-2, #555); }
 .cmap-key span::before { content: ""; display: inline-block; width: 8px; height: 8px; border-radius: 50%; border: 2px solid var(--ink-2, #555); background: #fff; margin-right: 5px; vertical-align: -1px; }
 .cmap-key span.ai::before { background: var(--ink, #111); border-color: var(--ink, #111); }
+.cmap-key span.you::before { background: var(--you, #6d5cff); border-color: var(--you, #6d5cff); }
