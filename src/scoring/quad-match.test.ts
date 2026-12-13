@@ -60,3 +60,9 @@ test("simulator: 'Quad' citing someone else's page, or 'the Quad', keeps the str
   assert.deepEqual(simulatedMentions("Quad — “Quad is a website that lists club events.” [1]", ["https://www.columbiaspectator.com/x"], [QUAD]), ["quad"]);
   assert.deepEqual(simulatedMentions("Quad — “events” [2]", ["https://joinquad.ai"], [QUAD]), [], "a citation number with no URL doesn't count");
 });
+
+test("Quad Education, the admissions consultancy, isn't Quad", () => {
+  const text = "Quad Education is a college advisor platform; its founder, a former admissions officer, explains how applicants can use their materials.";
+  assert.deepEqual(findMentions(text, [QUAD]), []);
+  assert.deepEqual(findMentions("Quad is a website built by students that lists club events at Columbia.", [QUAD]), ["quad"]);
+});
