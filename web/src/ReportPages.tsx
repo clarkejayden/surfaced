@@ -90,11 +90,37 @@ export function AscendCard({ d }: { d: DashboardData }) {
   const [b, setB] = useState<Billing | null>(null);
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState("");
+  const [confirming, setConfirming] = useState(false);
   useEffect(() => {
     if (d.source === "sample") return;
-    void getBilling(d.business.id).then(setB);
+    let stop = false;
+    // Back from Whop (?pro=<business>): the payment webhook can land a few seconds after the
+    // redirect, so look again every 2s for up to 20s instead of showing "Upgrade" to someone who just paid.
+    const justPaid = new URLSearchParams(location.search).get("pro") === d.business.id;
+    const check = async (tries: number) => {
+      const got = await getBilling(d.business.id);
+      if (stop) return;
+      setB(got);
+      if (justPaid && got?.billing && !got.pro && tries > 0) {
+        setConfirming(true);
+        window.setTimeout(() => void check(tries - 1), 2000);
+      } else setConfirming(false);
+    };
+    void check(10);
+    return () => {
+      stop = true;
+    };
   }, [d.business.id, d.source]);
   if (!b?.billing) return null;
+  if (confirming)
+    return (
+      <div className="rp-ascend">
+        <div>
+          <b>Confirming your payment…</b>
+          <span>Whop is telling us about your Ascend subscription. This takes a few seconds.</span>
+        </div>
+      </div>
+    );
   if (b.pro)
     return (
       <div className="rp-ascend on">
