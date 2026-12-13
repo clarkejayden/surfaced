@@ -62,12 +62,14 @@ export function CompetitorMap({ map, height = 360, labels = 6, highlight }: { ma
   const anyAi = aiPicks.length > 0;
   const text = (p: MapPlace) => `${p.name}${p.rating ? ` ${p.rating}★` : ""}`;
   const sides = placeLabels(
+    // When there are AI picks, nearby-only pins are "soft": a name from AI's picks may cover one when it's crowded.
     [...(you ? [{ p: you, dot: 18, bold: true }] : []), ...order.map((p) => ({ p, dot: p.ai ? 14 : 12, bold: !!p.ai }))].map(({ p, dot, bold }) => ({
       id: p.name,
       ...xy(at(p)),
       w: labelWidth(text(p), bold),
       h: 20,
       dot,
+      soft: anyAi && p !== you && !p.ai,
     })),
     width,
     height,

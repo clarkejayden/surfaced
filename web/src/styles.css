@@ -751,6 +751,9 @@ img { max-width: 100%; }
 .cmap-key span::before { content: ""; display: inline-block; width: 8px; height: 8px; border-radius: 50%; border: 2px solid var(--ink-2, #555); background: #fff; margin-right: 5px; vertical-align: -1px; }
 .cmap-key span.ai::before { background: var(--ink, #111); border-color: var(--ink, #111); }
 .cmap-key span.you::before { background: var(--you, #6d5cff); border-color: var(--you, #6d5cff); }
+/* AI's picks (and their names) sit above nearby-only pins, which their names may cover when crowded. */
+.cmap-pin.ai { z-index: 2; }
+.cmap-pin.you { z-index: 3; }
 
 /* The questions written for the business, appearing one by one while it's being found (Checking.tsx). */
 .stage-questions { width: min(640px, 100%); margin: 0 auto; text-align: left; }
