@@ -1,0 +1,33 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "clubs to join at Columbia",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 0
+  },
+  "saved_at": "2026-12-12T23:39:32.970Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "clubs to join at Columbia",
+    "run": 0,
+    "text": "#### Quick results from the web:\n\nColumbia University·https://undergrad.admissions.columbia.edu\n\nThe Columbia community draws inspiration from a city and a neighborhood in constant motion—and a campus alive with opportunity. You'll tap into the energy and ideas inspired by more than 500 student c\n\nColumbia University·https://undergrad.admissions.columbia.edu\n\nStudent Government and Advisory Boards. Activities Board at Columbia (ABC) · Columbia College Student Council (CCSC) · Engineering Student Council (ESC) · Student Government and Advisory Boards. Activ\n\nWith more than 500 student clubs and organizations at Columbia University —including 80+ arts and performance opportunities and 50+ social justice and service initiatives—there are plenty of ways to get involved on campus and around New York City. You can browse the full directory on the Columbia Undergraduate Admissions Student Groups page.\n\n#### Academic & Career\n\n- Alexander Hamilton Society: Foreign policy and national security discussions and debates.\n- American Institute of Aeronautics and Astronautics (AIAA): Engineering and aerospace projects and community.\n- Society of Women Engineers: Networking, professional development, and mentorship (including a mentorship committee).\n- Investment Clubs & Philosophy Journals: Student-run finance groups and academic publications exploring ideas outside of class.\n\n#### Arts, Music & Performing Arts\n\n- Musical Groups: Options like the Bach Society, Barnard/Columbia Flute Choir, and Classical Performers.\n- Theater & Performance: Groups such as the Barnard Columbia Ancient Drama Group, alongside dozens of other performance ensembles.\n\n#### Athletics & Recreation\n\n- Intramural & Club Sports: Leagues and tournaments like 5v5 Basketball League, 7v7 Outdoor Soccer League, and 3v3 Basketball Tournament, plus club/martial arts options like Aikido and Archery.\n\n#### Cultural, Identity & Service\n\n- Cultural & Identity Groups: Communities such as the African Students Association, Native American Council, Columbia Queer Alliance (CQA), and Columbia Mentoring Initiative.\n- Service & Faith: Large-scale student service like Columbia Community Impact (which runs a food pantry serving tens of thousands of people), alongside religious and spiritual groups like the Muslim Students Association (MSA), Chabad Student Network, Columbia Catholic Ministry, InterVarsity Christian Fellowship, and Atheist and Agnostic Students Society.\n- Culinary & Lifestyle: Student culinary societies and hobby groups taking advantage of NYC.\n\nTo narrow this down to clubs you'll actually want to join, share a few details:\n\n- Your main interests or major (e.g., engineering, theater, pre-law, sports, community service)\n- Whether you're looking for casual/social hangouts or career/project-focused teams\n- Whether you're an undergrad or grad student (so I can point you toward the right fit)\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://undergrad.admissions.columbia.edu/life/here/clubs",
+        "title": "Clubs & Organizations | Columbia Undergraduate Admissions"
+      },
+      {
+        "url": "https://undergrad.admissions.columbia.edu/life/here/clubs/listings",
+        "title": "Student Groups - Columbia Undergraduate Admissions"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-12T23:39:29.780Z"
+  }
+}

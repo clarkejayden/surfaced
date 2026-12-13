@@ -1,0 +1,41 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "I want an app or website that shows student club events at Columbia in consulting or finance. Is there one you'd recommend?",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 2
+  },
+  "saved_at": "2026-12-12T23:43:18.859Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "I want an app or website that shows student club events at Columbia in consulting or finance. Is there one you'd recommend?",
+    "run": 2,
+    "text": "The best place to track consulting and finance club events at Columbia University in New York City is CampusGroups , which serves as the primary campus event and student organization hub across Columbia.\n\nHow to use it effectively depends on your school and goals:\n\n- Columbia University CampusGroups: Log into the Columbia University CampusGroups Portal to browse university-wide student life events and filter by organization or topic.\n- Columbia Business School (CBS) Clubs: Check out CBS Student Clubs for details on over 80 clubs—including career and professional organizations—and their CampusGroups directories (note that CBS club membership is generally limited to CBS students).\n- School-Specific Portals: If you are in a graduate program like SIPA, use school-specific views like the Columbia SIPA CampusGroups Events List to filter events by category (such as career workshops, information sessions, or mock interviews) and sync calendars.\n\nIf you share your:\n\n- Affiliation (undergraduate, CBS MBA/MS, or another Columbia school)\n- Focus area (consulting, finance, or both)\n- Preferred format (web browser or mobile app)\n\nI can point you to the most relevant portal and club groups for your situation.\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://columbiaigb.campusgroups.com/home_login",
+        "title": "Login - Columbia University - CampusGroups"
+      },
+      {
+        "url": "https://students.business.columbia.edu/office-of-student-affairs/student-life-and-engagement/student-clubs",
+        "title": "Student Clubs - CBS Students - Columbia University"
+      },
+      {
+        "url": "https://sipa.campusgroups.com/events",
+        "title": "Events List - Columbia University - CampusGroups"
+      },
+      {
+        "url": "https://www.campusgroups.com/home_login",
+        "title": "CampusGroups"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-12T23:43:14.823Z"
+  }
+}

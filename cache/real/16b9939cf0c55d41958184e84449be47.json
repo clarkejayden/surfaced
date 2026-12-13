@@ -1,0 +1,41 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "app for finding campus events at Columbia for first-years",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 2
+  },
+  "saved_at": "2026-12-12T23:43:12.018Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "app for finding campus events at Columbia for first-years",
+    "run": 2,
+    "text": "Columbia University does not run a single universal first-year events app across all undergraduate schools, so how you find events depends on your school and timing. You can browse campus-wide happenings through Columbia University Life and check school-specific platforms like Columbia SPS Engage (if you are in the School of Professional Studies) or the CBS CampusGroups App (if you are at Columbia Business School) .\n\nWays to find and track events at Columbia (in New York, NY) include:\n\n- Columbia University Life updates: Weekly roundups from University Life highlight free, university-wide mixers, resource fairs, wellness sessions, and social events open to all students.\n- School-specific CampusGroups platforms: Certain schools use CampusGroups web portals and mobile apps—such as Columbia SPS Engage—to browse events, RSVP, sync calendars, and connect with student organizations using your Columbia UNI.\n- NSOP and orientation schedules: Incoming first-year students in Columbia College and Columbia Engineering get schedules and updates through the Columbia College and Columbia Engineering Orientation Program.\n- Lion Safe app: Available on iOS and Android from Columbia Public Safety, this app is mainly for safety alerts, shuttle info, and campus maps rather than social event listings, though it's a staple to have on your phone from day one.\n\nIf you share your Columbia school (such as Columbia College, Columbia Engineering, or SPS) and what kinds of events you're looking for (orientation, clubs, social mixers, or study breaks), I can point you toward the most relevant calendars and listings.\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://www.cc-seas.columbia.edu/orientation/leadership/committee/app",
+        "title": "2027 New Student Orientation Program Committee Member ..."
+      },
+      {
+        "url": "https://universitylife.columbia.edu/news/university-life-weekly-get-ready-welcome-week",
+        "title": "University Life Weekly: Get ready for Welcome Week"
+      },
+      {
+        "url": "https://sps.columbia.edu/about-sps-engage",
+        "title": "Student Life SPS Engage"
+      },
+      {
+        "url": "https://play.google.com/store/apps/details?id=com.novalsys.cbs&hl=en_US",
+        "title": "CBS CampusGroups App"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-12T23:43:06.618Z"
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "key": {
+    "v": 2,
+    "engine": "chatgpt",
+    "query": "things to do on campus at Columbia this week",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 1,
+    "model": "gpt-6.1-terra",
+    "stringChatGpt": false
+  },
+  "saved_at": "2026-12-12T23:42:09.281Z",
+  "value": {
+    "engine": "chatgpt",
+    "query": "things to do on campus at Columbia this week",
+    "run": 1,
+    "text": "Here are some Columbia campus picks **starting tonight, Saturday, December 12**, plus a few for the coming week:\n\n### This weekend\n\n- **Student theater: *John Proctor Is the Villain*** — Tonight at **8 p.m.** or Sunday at **2 p.m.** at the Lenfest Center for the Arts, 615 W. 129th St. It’s performed by Columbia’s MFA acting cohort. Check ticket availability before going. ([bwog.com](https://bwog.com/2026/12/where-art-thou-student-plays-edition/))\n- **Musical: *Dogfight*** — Columbia Musical Theatre Society performs tonight and Sunday at **7 p.m.** in Lerner Hall’s Roone Arledge Auditorium. ([bwog.com](https://bwog.com/2026/12/where-art-thou-student-plays-edition/))\n- **Late-night sketch comedy** — Latenite’s student-written *Prank Show* is tonight at **11 p.m.** in Lerner Hall’s Black Box. ([bwog.com](https://bwog.com/2026/12/where-art-thou-student-plays-edition/))\n\n### Coming week\n\n- **Poetry reading with Rae Armantrout** — Monday, December 14, **7–8:30 p.m.**, at Lenfest. Free tickets can be reserved; seating is first come, first served, so arrive early. ([weslpress.org](https://www.weslpress.org/events/the-wolf-reading-series-with-rae-armantrout/?utm_source=openai))\n- **The Play of Herod** — Tuesday, December 15, **6 p.m.**, at St. Paul’s Chapel. A free performance of a 12th-century music drama. ([religiouslife.columbia.edu](https://religiouslife.columbia.edu/sacred-music))\n- **Student composers concert** — Wednesday, December 16, **7 p.m.** PinkNoise presents works by Columbia’s undergraduate composition class at St. Paul’s Chapel. ([religiouslife.columbia.edu](https://religiouslife.columbia.edu/sacred-music))\n- **Holiday market** — Thursday and Friday, December 17–18, **1–6 p.m.**, at the Forum, 601 W. 125th St. Browse local makers, gifts and seasonal treats. ([visit.columbia.edu](https://visit.columbia.edu/events/holiday-market-lee-c-bollinger-forum?utm_source=openai))\n\n**Campus access:** Columbia says the Morningside campus is closed to the general public. For the chapel concerts, visitors without campus access must register by **11 a.m. the day before**; people who already have access don’t need to register for entry. Check individual event listings for other ticket or access requirements. ([religiouslife.columbia.edu](https://religiouslife.columbia.edu/sacred-music))",
+    "citations": [
+      {
+        "url": "https://bwog.com/2026/12/where-art-thou-student-plays-edition/",
+        "title": "Where Art Thou: Student Plays Edition – Bwog",
+        "snippet": "([bwog.com](https://bwog.com/2026/12/where-art-thou-student-plays-edition/))"
+      },
+      {
+        "url": "https://bwog.com/2026/12/where-art-thou-student-plays-edition/",
+        "title": "Where Art Thou: Student Plays Edition – Bwog",
+        "snippet": "([bwog.com](https://bwog.com/2026/12/where-art-thou-student-plays-edition/))"
+      },
+      {
+        "url": "https://bwog.com/2026/12/where-art-thou-student-plays-edition/",
+        "title": "Where Art Thou: Student Plays Edition – Bwog",
+        "snippet": "([bwog.com](https://bwog.com/2026/12/where-art-thou-student-plays-edition/))"
+      },
+      {
+        "url": "https://www.weslpress.org/events/the-wolf-reading-series-with-rae-armantrout/",
+        "title": "The Wolf Reading Series with Rae Armantrout - Wesleyan University Press",
+        "snippet": "([weslpress.org](https://www.weslpress.org/events/the-wolf-reading-series-with-rae-armantrout/?utm_source=openai))"
+      },
+      {
+        "url": "https://religiouslife.columbia.edu/sacred-music",
+        "title": "Sacred Music — Fall 2026 | Religious Life",
+        "snippet": "([religiouslife.columbia.edu](https://religiouslife.columbia.edu/sacred-music))"
+      },
+      {
+        "url": "https://religiouslife.columbia.edu/sacred-music",
+        "title": "Sacred Music — Fall 2026 | Religious Life",
+        "snippet": "([religiouslife.columbia.edu](https://religiouslife.columbia.edu/sacred-music))"
+      },
+      {
+        "url": "https://visit.columbia.edu/events/holiday-market-lee-c-bollinger-forum",
+        "title": "Holiday Market at The Lee C. Bollinger Forum | Visitors Center",
+        "snippet": "([visit.columbia.edu](https://visit.columbia.edu/events/holiday-market-lee-c-bollinger-forum?utm_source=openai))"
+      },
+      {
+        "url": "https://religiouslife.columbia.edu/sacred-music",
+        "title": "Sacred Music — Fall 2026 | Religious Life",
+        "snippet": "([religiouslife.columbia.edu](https://religiouslife.columbia.edu/sacred-music))"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-12T23:41:48.947Z"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "key": {
+    "v": 2,
+    "engine": "chatgpt",
+    "query": "I'm trying to keep track of club application deadlines at Columbia, ideally all in one place. Where can I check them?",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 0,
+    "model": "gpt-6.1-terra",
+    "stringChatGpt": false
+  },
+  "saved_at": "2026-12-12T23:40:18.372Z",
+  "value": {
+    "engine": "chatgpt",
+    "query": "I'm trying to keep track of club application deadlines at Columbia, ideally all in one place. Where can I check them?",
+    "run": 0,
+    "text": "**Start with Columbia’s student organization directory on LionHub.** You can search for clubs, open their pages, and use the listed website or contact information to ask about applications. ([lionhub.columbia.edu](https://lionhub.columbia.edu/club_signup?utm_source=openai))\n\nI couldn’t verify a single **complete, current calendar of club application deadlines**. LionHub is a directory rather than a guaranteed deadline tracker, so it’s worth checking each club’s website, social media, or mailing list and putting the dates you find in your own calendar.\n\nFor another centralized discovery tool, *Columbia Spectator* created **LionClubs**, which was designed to let students filter for clubs accepting applications. Its description is from 2021, though, so I can’t confirm that its listings are currently maintained. ([columbiaspectator.com](https://www.columbiaspectator.com/spectrum/2021/06/08/lionclubs-columbias-new-go-to-streamlined-club-database/?utm_source=openai))",
+    "citations": [
+      {
+        "url": "https://lionhub.columbia.edu/club_signup",
+        "title": "Columbia",
+        "snippet": "([lionhub.columbia.edu](https://lionhub.columbia.edu/club_signup?utm_source=openai))"
+      },
+      {
+        "url": "https://www.columbiaspectator.com/spectrum/2021/06/08/lionclubs-columbias-new-go-to-streamlined-club-database/",
+        "title": "LionClubs: Columbia’s new go-to streamlined club database - Columbia Spectator",
+        "snippet": "([columbiaspectator.com](https://www.columbiaspectator.com/spectrum/2021/06/08/lionclubs-columbias-new-go-to-streamlined-club-database/?utm_source=openai))"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-12T23:40:03.360Z"
+  }
+}

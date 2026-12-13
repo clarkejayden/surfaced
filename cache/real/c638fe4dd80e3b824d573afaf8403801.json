@@ -1,0 +1,33 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "I want to find student clubs to join at Columbia. What's the best way to find them?",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 0
+  },
+  "saved_at": "2026-12-12T23:39:42.244Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "I want to find student clubs to join at Columbia. What's the best way to find them?",
+    "run": 0,
+    "text": "The best way to find clubs at Columbia is to browse the Columbia Undergraduate Admissions Student Groups Directory to see what's out there, then hit up semester club fairs and reach out to groups that catch your eye.\n\n- Browse by category: Filter listings by Academic, Athletics, Cultural, Identity-Based, Media and Publications, Musical, Performing Arts, or Greek life to narrow down your interests.\n- Check individual club pages: Many recognized groups host sites through Columbia Student Groups where you can read about meetings, recruitment, and events.\n- Attend semester activities fairs: Walk the tables at the start of the fall and spring semesters to chat with current members in person and sign up for mailing lists.\n- Ask your dorm or program peers: Upperclassmen, RAs, and classmates often point out niche or low-key clubs that aren't always obvious from a list.\n\nIf you share what you're looking for, I can help narrow down options:\n\n- Interests or major (pre-law, theater, sports, coding, cultural groups, etc.)\n- Undergraduate vs. graduate program\n- Time commitment (casual hangout vs. competitive team or leadership)\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://undergrad.admissions.columbia.edu/life/here/clubs/listings",
+        "title": "Student Groups - Columbia Undergraduate Admissions"
+      },
+      {
+        "url": "https://studentgroups.columbia.edu/",
+        "title": "Student Groups"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-12T23:39:38.568Z"
+  }
+}

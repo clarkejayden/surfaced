@@ -1,0 +1,52 @@
+{
+  "key": {
+    "v": 2,
+    "engine": "chatgpt",
+    "query": "I'm looking for things to do on campus at Columbia. How do I find out what's going on?",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 0,
+    "model": "gpt-6.1-terra",
+    "stringChatGpt": false
+  },
+  "saved_at": "2026-12-12T23:40:39.360Z",
+  "value": {
+    "engine": "chatgpt",
+    "query": "I'm looking for things to do on campus at Columbia. How do I find out what's going on?",
+    "run": 0,
+    "text": "A good place to start is Columbia’s **University Events Calendar**, then check student-group and arts listings for things that match your interests.\n\n- **University Events Calendar:** Columbia’s main listing for events across schools and departments. ([cuit.columbia.edu](https://www.cuit.columbia.edu/event-calendar-service?utm_source=openai))\n- **LionLink:** Browse student organizations and their upcoming events—a useful option if you’d like to meet people or find a club. ([gs.columbia.edu](https://www.gs.columbia.edu/content/student-organizations?utm_source=openai))\n- **Arts Initiative calendar:** Look for performances, exhibitions, and student productions. Check the location, since it includes both campus and NYC events. ([artsinitiative.columbia.edu](https://artsinitiative.columbia.edu/events/?utm_source=openai))\n- **University Life Weekly:** Check the newsletter archive for a roundup of events and opportunities around campus. ([universitylife.columbia.edu](https://universitylife.columbia.edu/content/university-life-weekly-newsletters?utm_source=openai))\n\nBefore going, check the listing for registration, ticketing, and whether it’s open to you. You can also look for flyers around campus and follow groups you like for updates. ([health.columbia.edu](https://www.health.columbia.edu/content/friendships?utm_source=openai))\n\nAre you looking for something specific—like social events, talks, performances, or sports?",
+    "citations": [
+      {
+        "url": "https://www.cuit.columbia.edu/event-calendar-service",
+        "title": "Event Calendar Service | Columbia University Information Technology",
+        "snippet": "([cuit.columbia.edu](https://www.cuit.columbia.edu/event-calendar-service?utm_source=openai))"
+      },
+      {
+        "url": "https://www.gs.columbia.edu/content/student-organizations",
+        "title": "Student Organizations | School of General Studies",
+        "snippet": "([gs.columbia.edu](https://www.gs.columbia.edu/content/student-organizations?utm_source=openai))"
+      },
+      {
+        "url": "https://artsinitiative.columbia.edu/events/",
+        "title": "Events Calendar - Arts Initiative at Columbia University",
+        "snippet": "([artsinitiative.columbia.edu](https://artsinitiative.columbia.edu/events/?utm_source=openai))"
+      },
+      {
+        "url": "https://universitylife.columbia.edu/content/university-life-weekly-newsletters",
+        "title": "University Life Weekly Newsletters | University Life",
+        "snippet": "([universitylife.columbia.edu](https://universitylife.columbia.edu/content/university-life-weekly-newsletters?utm_source=openai))"
+      },
+      {
+        "url": "https://www.health.columbia.edu/content/friendships",
+        "title": "Friendships | Columbia Health",
+        "snippet": "([health.columbia.edu](https://www.health.columbia.edu/content/friendships?utm_source=openai))"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-12T23:40:26.726Z"
+  }
+}

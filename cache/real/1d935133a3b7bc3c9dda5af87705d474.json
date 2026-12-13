@@ -1,0 +1,57 @@
+{
+  "key": {
+    "v": 2,
+    "engine": "chatgpt",
+    "query": "I'm looking for things to do on campus at Columbia this week. How do I find out what's going on?",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 1,
+    "model": "gpt-6.1-terra",
+    "stringChatGpt": false
+  },
+  "saved_at": "2026-12-12T23:42:13.130Z",
+  "value": {
+    "engine": "chatgpt",
+    "query": "I'm looking for things to do on campus at Columbia this week. How do I find out what's going on?",
+    "run": 1,
+    "text": "A good place to start is Columbia’s **University Events Calendar**, then check **LionLink** for student-run activities. Since it’s Saturday, December 12, I’d look at this weekend first:\n\n- **Free jazz and world music:** Saturday, December 12, starting at 3 p.m. in Lerner Hall’s Wang Pavilion. Non-Columbia ID holders need to register. ([visit.columbia.edu](https://visit.columbia.edu/events/fall-jazz-and-world-music-festival-free-concerts?utm_source=openai))\n- **Holiday choral concert:** Saturday, December 12, 6–8 p.m. at St. Paul’s Chapel. It’s free and open to the public. ([barnard.edu](https://barnard.edu/events/holiday-choral-concert?utm_source=openai))\n- **Student theater:** *John Proctor is the Villain* runs through Sunday, December 13, at the Lenfest Center for the Arts. ([lenfest.arts.columbia.edu](https://www.lenfest.arts.columbia.edu/calendar?utm_source=openai))\n\nFor more options:\n\n- **University Events Calendar:** Columbia’s main university-wide listing. Look for events by date and check their locations and admission details. ([cuit.columbia.edu](https://www.cuit.columbia.edu/event-calendar-service?utm_source=openai))\n- **LionLink:** Browse student organizations and their upcoming events; it’s especially useful for club activities. ([gs.columbia.edu](https://www.gs.columbia.edu/content/student-organizations?utm_source=openai))\n- **Arts Initiative calendar:** A good source for performances and exhibitions, both on campus and around NYC. ([artsinitiative.columbia.edu](https://artsinitiative.columbia.edu/events/?utm_source=openai))\n\nCheck each listing before you go for registration, tickets, and campus-access requirements. Are you looking for student social events, arts and performances, talks—or a bit of everything?",
+    "citations": [
+      {
+        "url": "https://visit.columbia.edu/events/fall-jazz-and-world-music-festival-free-concerts",
+        "title": "Fall Jazz and World Music Festival (Free Concerts) | Visitors Center",
+        "snippet": "([visit.columbia.edu](https://visit.columbia.edu/events/fall-jazz-and-world-music-festival-free-concerts?utm_source=openai))"
+      },
+      {
+        "url": "https://barnard.edu/events/holiday-choral-concert",
+        "title": "Holiday Choral Concert | Barnard College",
+        "snippet": "([barnard.edu](https://barnard.edu/events/holiday-choral-concert?utm_source=openai))"
+      },
+      {
+        "url": "https://www.lenfest.arts.columbia.edu/calendar",
+        "title": "Events Calendar — Lenfest Center for the Arts",
+        "snippet": "([lenfest.arts.columbia.edu](https://www.lenfest.arts.columbia.edu/calendar?utm_source=openai))"
+      },
+      {
+        "url": "https://www.cuit.columbia.edu/event-calendar-service",
+        "title": "Event Calendar Service | Columbia University Information Technology",
+        "snippet": "([cuit.columbia.edu](https://www.cuit.columbia.edu/event-calendar-service?utm_source=openai))"
+      },
+      {
+        "url": "https://www.gs.columbia.edu/content/student-organizations",
+        "title": "Student Organizations | School of General Studies",
+        "snippet": "([gs.columbia.edu](https://www.gs.columbia.edu/content/student-organizations?utm_source=openai))"
+      },
+      {
+        "url": "https://artsinitiative.columbia.edu/events/",
+        "title": "Events Calendar - Arts Initiative at Columbia University",
+        "snippet": "([artsinitiative.columbia.edu](https://artsinitiative.columbia.edu/events/?utm_source=openai))"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-12T23:41:58.913Z"
+  }
+}

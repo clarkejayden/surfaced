@@ -1,0 +1,37 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "I want to find student clubs to join at Columbia in consulting or finance. What's the best way to find them?",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 1
+  },
+  "saved_at": "2026-12-12T23:41:15.031Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "I want to find student clubs to join at Columbia in consulting or finance. What's the best way to find them?",
+    "run": 1,
+    "text": "Start with Columbia's official student organization listings and check group-specific sites to spot consulting and finance clubs.\n\n### Ways to Find Clubs\n\n- Official directory: Browse the Columbia Undergraduate Admissions Student Organizations Directory to see active business, economics, finance, and consulting groups.\n- Graduate consulting: Check the Columbia Graduate Consulting Club if you are a graduate student, post-doc, or alum looking for case prep, workshops, and pro-bono projects.\n- Undergraduate consulting: Look into the Columbia Undergraduate Consulting Club for case workshops, networking, and client projects.\n\n### Examples Listed in Columbia's Directory\n\n- Columbia Financial Investment Group (CFIG): Listed under Columbia's undergraduate student organizations for finance and investing interests.\n- Columbia Global Research and Consulting Group: Listed in the undergraduate student organizations directory for research and consulting work.\n- Columbia Venture Partners: Listed among business and venture-focused student organizations.\n- Columbia Economics Review: Listed in the directory for economics-focused students.\n\nIf you share your academic level (undergraduate or graduate) and preferred focus (consulting, investing/finance, or both), I can narrow down specific clubs and next steps for joining.\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://undergrad.admissions.columbia.edu/studentgroup/columbia-undergraduate-consulting-club",
+        "title": "Columbia Undergraduate Consulting Club"
+      },
+      {
+        "url": "https://undergrad.admissions.columbia.edu/life/here/clubs/listings",
+        "title": "Student Groups - Columbia Undergraduate Admissions"
+      },
+      {
+        "url": "https://consulting.studentgroups.columbia.edu/",
+        "title": "Columbia Graduate Consulting Club"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-12T23:41:11.424Z"
+  }
+}

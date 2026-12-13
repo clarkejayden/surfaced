@@ -1,0 +1,41 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "club application deadlines at Columbia in consulting or finance",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 1
+  },
+  "saved_at": "2026-12-12T23:41:23.660Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "club application deadlines at Columbia in consulting or finance",
+    "run": 1,
+    "text": "Columbia student consulting and finance clubs recruit each semester (typically early fall and late January/February), rather than following a single university-wide application date. Exact deadlines vary by organization and are posted on each club's site or Columbia's student organization portals .\n\n### Typical Semester Recruitment Cycles\n\n- Fall Semester — Usually runs in September right after classes start and the Activities Fair, with info sessions, coffee chats, and applications due in mid-to-late September.\n- Spring Semester — Usually runs in late January through February as the spring term begins.\n- Firm & Job Recruiting vs. Club Recruiting — Employer recruiting follows separate timelines (for example, consulting and front-office finance internships/roles have specific firm deadlines tracked by Columbia Career Education and The Essential Guide to Recruiting 2026).\n\n### How to Check Exact Club Dates\n\n- Individual Club Pages — Check the specific consulting or finance club you want to join (such as undergraduate consulting/finance groups or graduate clubs like the Columbia Graduate Consulting Club) for current application links and deadlines.\n- School & Career Portals — Use Columbia Career Education, LionSHARE, or Columbia Business School student club resources (such as CBS Students for new club registration windows) to track announcements.\n\nTo narrow down exact club options and timelines, share your:\n\n- Academic level (undergraduate or graduate/CBS)\n- Target track (consulting, investment banking/finance, or both)\n- Current semester focus (preparing for spring recruitment or planning ahead for fall)\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://www.instagram.com/p/DTI6zaoEdXh/?hl=af",
+        "title": "CGCC Board Recruitment for Spring 2026 The Columbia Graduate ..."
+      },
+      {
+        "url": "https://www.careereducation.columbia.edu/news/essential-guide-recruiting-2026-2027-understanding-timelines-across-industries",
+        "title": "The Essential Guide to Recruiting 2026"
+      },
+      {
+        "url": "https://www.careereducation.columbia.edu/news/consulting-recruiting-summer-2027-what-you-need-know",
+        "title": "Consulting Recruiting Summer 2027: What You Need to Know"
+      },
+      {
+        "url": "https://students.business.columbia.edu/osa/sle/student-clubs/new-club-process",
+        "title": "Columbia University"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-12T23:41:19.118Z"
+  }
+}

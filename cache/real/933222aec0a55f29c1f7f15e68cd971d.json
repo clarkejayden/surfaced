@@ -1,0 +1,29 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "club application deadlines at Columbia",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 0
+  },
+  "saved_at": "2026-12-12T23:39:51.930Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "club application deadlines at Columbia",
+    "run": 0,
+    "text": " Columbia University does not have a single university-wide deadline for joining clubs , as recruitment timelines depend on your school, whether you are joining an existing club or starting a new one, and the type of organization.\n\n- Joining existing undergraduate clubs: Most pre-professional, cultural, media, and service clubs hold recruitment right at the start of the fall and spring semesters (typically the first few weeks of classes) via info sessions, application forms, and interviews. Many recreational, affinity, and activist groups operate on rolling admission.\n- Starting a new Columbia Business School (CBS) club: For the 2026–2027 academic year, the spring application window for first-year applicants opens January 29, 2027, requires meetings and endorsements by February 26, 2027, and closes March 26, 2027, per the CBS New Club Application Process.\n\nTo point you to the exact dates and requirements, let me know:\n\n- Your school or program (e.g., Columbia College, SEAS, GS, CBS, or another graduate school)\n- Goal type (joining an existing club or founding a new one)\n- Club focus (pre-professional, arts/media, cultural, athletic, etc.)\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://students.business.columbia.edu/osa/sle/student-clubs/new-club-process",
+        "title": "New Club Application Process - CBS Students - Columbia University"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-12T23:39:48.445Z"
+  }
+}

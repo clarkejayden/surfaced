@@ -1,0 +1,62 @@
+{
+  "key": {
+    "v": 2,
+    "engine": "chatgpt",
+    "query": "things to do on campus at Columbia in consulting or finance",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 0,
+    "model": "gpt-6.1-terra",
+    "stringChatGpt": false
+  },
+  "saved_at": "2026-12-12T23:40:40.976Z",
+  "value": {
+    "engine": "chatgpt",
+    "query": "things to do on campus at Columbia in consulting or finance",
+    "run": 0,
+    "text": "If you mean **Columbia University in NYC**, there are several ways to explore consulting and finance on campus—even if you’re just starting out.\n\n### Consulting\n\n- **Columbia Consulting Group:** Look into client projects, case-interview practice, workshops and speaker events. ([columbiaconsulting.studentgroups.columbia.edu](https://columbiaconsulting.studentgroups.columbia.edu/content/about?utm_source=openai))\n- **Global Research and Consulting Group:** A good option if you’re interested in social impact. Undergraduate teams do research and strategy work for mission-driven organizations; the group says it recruits at the start of each semester. ([columbiagrc.com](https://columbiagrc.com/?utm_source=openai))\n- **Columbia Graduate Consulting Club:** For graduate students, postdocs and alumni, it offers case practice, pro bono projects and professional events. Some events are open to nonmembers. ([consulting.studentgroups.columbia.edu](https://consulting.studentgroups.columbia.edu/?utm_source=openai))\n\n### Finance\n\n- **Columbia Financial Investment Group (CFIG):** Attend speaker events and learn about finance careers and markets. You don’t have to join its operating committee to attend events; its newsletter is a way to find them. ([cfig-columbia.com](https://www.cfig-columbia.com/faq?utm_source=openai))\n- **Columbia Undergraduate Wealth Management Club:** Explore investment management, private banking and financial planning through research, presentations and events. ([columbiawm.org](https://columbiawm.org/?utm_source=openai))\n- **Columbia Business School clubs:** If you’re at CBS, look at the Investment Banking Club, Columbia Student Investment Management Association and other industry groups. Check eligibility before joining. ([students.business.columbia.edu](https://students.business.columbia.edu/office-of-student-affairs/student-life-and-engagement/student-clubs?utm_source=openai))\n\n### A good way to start\n\n1. Sign up for **CFIG’s newsletter** and attend a speaker event.\n2. Try a **case practice session** or apply for a consulting project.\n3. Check **LionSHARE** for employer events and book a career-advising appointment if your school is served by the Center for Career Education. ([careereducation.columbia.edu](https://www.careereducation.columbia.edu/sites/default/files/DYNS%20Single%20Page%20PDF%20Form.pdf?utm_source=openai#page=90))\n4. For experience you can build independently, prepare a short **stock pitch** or practice a consulting case with a friend.\n\nAre you an **undergraduate, graduate student, or visitor**? And are you looking for clubs to join or events happening soon? I can narrow the list down.",
+    "citations": [
+      {
+        "url": "https://columbiaconsulting.studentgroups.columbia.edu/content/about",
+        "title": "About | Columbia Consulting Group",
+        "snippet": "([columbiaconsulting.studentgroups.columbia.edu](https://columbiaconsulting.studentgroups.columbia.edu/content/about?utm_source=openai))"
+      },
+      {
+        "url": "https://columbiagrc.com/",
+        "title": "Columbia Global Research & Consulting Group",
+        "snippet": "([columbiagrc.com](https://columbiagrc.com/?utm_source=openai))"
+      },
+      {
+        "url": "https://consulting.studentgroups.columbia.edu/",
+        "title": "Columbia Graduate Consulting Club",
+        "snippet": "([consulting.studentgroups.columbia.edu](https://consulting.studentgroups.columbia.edu/?utm_source=openai))"
+      },
+      {
+        "url": "https://www.cfig-columbia.com/faq",
+        "title": "FAQ — Columbia Financial Investment Group",
+        "snippet": "([cfig-columbia.com](https://www.cfig-columbia.com/faq?utm_source=openai))"
+      },
+      {
+        "url": "https://columbiawm.org/",
+        "title": "Columbia Undergraduate Wealth Management Club",
+        "snippet": "([columbiawm.org](https://columbiawm.org/?utm_source=openai))"
+      },
+      {
+        "url": "https://students.business.columbia.edu/office-of-student-affairs/student-life-and-engagement/student-clubs",
+        "title": "Student Clubs | Students",
+        "snippet": "([students.business.columbia.edu](https://students.business.columbia.edu/office-of-student-affairs/student-life-and-engagement/student-clubs?utm_source=openai))"
+      },
+      {
+        "url": "https://www.careereducation.columbia.edu/sites/default/files/DYNS%20Single%20Page%20PDF%20Form.pdf#page=90",
+        "title": "COLUMBIA UNIVERSITY CENTER FOR",
+        "snippet": "([careereducation.columbia.edu](https://www.careereducation.columbia.edu/sites/default/files/DYNS%20Single%20Page%20PDF%20Form.pdf?utm_source=openai#page=90))"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-12T23:40:25.335Z"
+  }
+}

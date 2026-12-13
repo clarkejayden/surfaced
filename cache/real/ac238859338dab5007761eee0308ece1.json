@@ -1,0 +1,29 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "clubs to join at Columbia in consulting or finance",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 2
+  },
+  "saved_at": "2026-12-12T23:42:35.956Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "clubs to join at Columbia in consulting or finance",
+    "run": 2,
+    "text": "Columbia University in New York City offers several prominent student clubs for consulting and finance, ranging from student-run investment funds to hands-on client consulting groups . You can explore club overviews and recruiting details in the Columbia Spectator Guide to Preprofessional Clubs.\n\n#### Consulting Clubs\n\n- Columbia Consulting Group: Focuses on real-world consulting engagements for startups and established businesses, alongside training sessions, mentorship, and case competitions.\n- Global Research and Consulting Group: Centers on consulting and research projects for nonprofits and social enterprises.\n\n#### Finance Clubs\n\n- Investment Funds: Lion Fund, 116th Partners, Paragon Global Investments, and Morningside Investments give members hands-on experience pitching ideas and managing portfolios.\n- Networking, Mentorship & Business Societies: Columbia Financial Investment Group, Columbia Alpha Partners, Alpha Kappa Psi, Columbia Women's Business Society, and Scholars of Finance combine peer networking and mentorship with workshops on financial modeling, resume reviews, career panels, and case competitions.\n- Specialty Finance & Entrepreneurship: Columbia Quant Group focuses on quantitative trading and finance, Columbia Venture Partners covers venture capital and early-stage investing, and Columbia Organization of Rising Entrepreneurs bridges startups, innovation, and finance.\n\nIf you share your class year or background, your preferred track (consulting, investment banking/funds, quant, or VC/startups), and whether you want hands-on project/portfolio work or networking and workshops, I can help narrow down the best fit.\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://www.columbiaspectator.com/spectrum/2024/09/25/guide-to-preprofessional-clubs-on-campus/",
+        "title": "Guide to preprofessional clubs on campus - Columbia Spectator"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-12T23:42:32.549Z"
+  }
+}

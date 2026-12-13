@@ -1,0 +1,33 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "app for finding campus events at Columbia all in one place",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 1
+  },
+  "saved_at": "2026-12-12T23:41:41.993Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "app for finding campus events at Columbia all in one place",
+    "run": 1,
+    "text": "For Columbia University campus events, there isn't a single app for the entire university —different schools use their own hubs. The main apps to check depending on your program include:\n\n- Columbia LionHub: Built for Columbia undergraduates to browse campus events, join student organizations, and connect with other students on Apple's App Store.\n- SPS Engage: The hub for School of Professional Studies students to find in-person and virtual events, RSVP, buy tickets, and browse clubs, detailed on the Columbia School of Professional Studies SPS Engage page.\n\nIf you share your school or program (undergrad, SPS, business, etc.) and device type (iOS or Android), I can help point you to the exact app or calendar that fits best.\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://sps.columbia.edu/about-sps-engage",
+        "title": "Student Life SPS Engage"
+      },
+      {
+        "url": "https://apps.apple.com/us/app/columbia-lionhub/id6789559102?l=zh-Hans-CN",
+        "title": "Columbia LionHub - App Store"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-12T23:41:38.103Z"
+  }
+}

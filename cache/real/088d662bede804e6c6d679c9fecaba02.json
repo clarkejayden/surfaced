@@ -1,0 +1,37 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "I'm looking for things to do on campus at Columbia. How do I find out what's going on?",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 2
+  },
+  "saved_at": "2026-12-12T23:43:30.195Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "I'm looking for things to do on campus at Columbia. How do I find out what's going on?",
+    "run": 2,
+    "text": "To see what's happening on Columbia University's campus in New York City, check the Columbia Visitors Center Highlights for campus spots and programming .\n\nWays to find events and things to do on campus:\n\n- Arts & Performances: Check schedules for Miller Theatre for new music and concerts, and the Lenfest Center for the Arts on the Manhattanville campus for film, theater, and visual arts. Upcoming examples include a jazz concert with Craig Taborn on February 6, 2027.\n- Galleries & Outdoor Art: Visit the Miriam and Ira D. Wallach Art Gallery or walk around campus to see public outdoor sculptures like Greg Wyatt's Scholars' Lion.\n- Talks & Conferences: Look out for university lectures and public programs, such as the Columbia Climate School's Signature Speaker Series featuring Kim Stanley Robinson on January 20, 2027, or conferences like CMUNCE in mid-January 2027.\n- Campus Landmarks & Spots: Stop by St. Paul's Chapel for concerts and services, browse the University Bookstore, or explore the surrounding Morningside Heights Neighborhood.\n\nIf you share a bit more about what you're looking for, I can help narrow down options:\n\n- Date or timeframe (today, this week, or a future visit)\n- Visitor vs. student status (since campus access and event tickets can differ)\n- Interests (live music, art galleries, lectures, or casual walks)\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://visit.columbia.edu/content/explore-highlights",
+        "title": "Explore the Highlights - Visitors Center"
+      },
+      {
+        "url": "https://seatgeek.com/craig-taborn-tickets/new-york-new-york-columbia-university-2027-02-06-7-30-pm/concert/18796081?gclsrc=%7BGOOGLE-ADS-CLICK-SOURCE%7D&refob=mta&ref_price=988.00",
+        "title": "Craig Taborn"
+      },
+      {
+        "url": "https://www.climate.columbia.edu/events/signature-speaker-series-kim-stanley-robinson",
+        "title": "Signature Speaker Series: Kim Stanley Robinson"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-12T23:43:25.536Z"
+  }
+}

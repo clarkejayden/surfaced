@@ -1,0 +1,47 @@
+{
+  "key": {
+    "v": 2,
+    "engine": "chatgpt",
+    "query": "I want to find student clubs to join at Columbia in consulting or finance. What's the best way to find them?",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 0,
+    "model": "gpt-6.1-terra",
+    "stringChatGpt": false
+  },
+  "saved_at": "2026-12-12T23:39:54.224Z",
+  "value": {
+    "engine": "chatgpt",
+    "query": "I want to find student clubs to join at Columbia in consulting or finance. What's the best way to find them?",
+    "run": 0,
+    "text": "The best starting point is **Columbia’s LionHub club directory**: search for “consulting,” “finance,” “investment,” and “quant,” then check each group’s profile for its activities and contact information. ([lionhub.columbia.edu](https://lionhub.columbia.edu/club_signup?view=all&utm_source=openai))\n\nIf you’re an undergraduate, Columbia’s **Activities Board current-groups list** is another useful cross-check. Groups to look up include: ([abc.studentgroups.columbia.edu](https://abc.studentgroups.columbia.edu/content/current-groups?utm_source=openai))\n\n- **Consulting:** Columbia Undergraduate Consulting Club and Global Research and Consulting Group\n- **Finance:** Columbia Financial Investment Group, Columbia Alpha Partners, and Columbia Quant Group\n\nOnce you’ve made a shortlist, attend an information session or activities fair and ask members about **eligibility, application deadlines, interviews, dues, and time commitment**. Columbia notes that campus activities fairs are held in September; for other times of year, contact clubs directly about their next intake. ([news.columbia.edu](https://news.columbia.edu/news/guide-columbia-student-clubs-and-how-get-involved?utm_source=openai))\n\nIf you’re a **graduate student**, check your school’s listings as well. Columbia Business School, for example, lists the Management Consulting Association and Quantitative Markets and Trading Club, but its clubs are generally for Business School students. The university-wide Interschool Governing Board also lists a Graduate Consulting Club. ([students.business.columbia.edu](https://students.business.columbia.edu/office-of-student-affairs/student-life-and-engagement/student-clubs?utm_source=openai))\n\nWhich Columbia school or program are you in? I can narrow the list to groups you’re likely eligible to join.",
+    "citations": [
+      {
+        "url": "https://lionhub.columbia.edu/club_signup?view=all",
+        "title": "Columbia",
+        "snippet": "([lionhub.columbia.edu](https://lionhub.columbia.edu/club_signup?view=all&utm_source=openai))"
+      },
+      {
+        "url": "https://abc.studentgroups.columbia.edu/content/current-groups",
+        "title": "Current Groups | ABC",
+        "snippet": "Groups to look up include: ([abc.studentgroups.columbia.edu](https://abc.studentgroups.columbia.edu/content/current-groups?utm_source=openai))"
+      },
+      {
+        "url": "https://news.columbia.edu/news/guide-columbia-student-clubs-and-how-get-involved",
+        "title": "A Guide to Columbia Student Clubs and How to Get Involved | Columbia News",
+        "snippet": "([news.columbia.edu](https://news.columbia.edu/news/guide-columbia-student-clubs-and-how-get-involved?utm_source=openai))"
+      },
+      {
+        "url": "https://students.business.columbia.edu/office-of-student-affairs/student-life-and-engagement/student-clubs",
+        "title": "Student Clubs | Students",
+        "snippet": "([students.business.columbia.edu](https://students.business.columbia.edu/office-of-student-affairs/student-life-and-engagement/student-clubs?utm_source=openai))"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-12T23:39:44.184Z"
+  }
+}

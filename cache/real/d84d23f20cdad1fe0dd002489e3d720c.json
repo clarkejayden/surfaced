@@ -1,0 +1,41 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "I'm a student looking for club events to go to at Columbia. Where can I find them?",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 2
+  },
+  "saved_at": "2026-12-12T23:42:22.545Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "I'm a student looking for club events to go to at Columbia. Where can I find them?",
+    "run": 2,
+    "text": "You can find student club events through Columbia's official event hubs and student organization portals , such as TC Engage for Teachers College student groups and the University Life Weekly Newsletters for campus-wide happenings.\n\n### Where to Check for Club Events\n\n- Student engagement portals: Platforms like TC Engage let you browse student organizations, filter by event date or location, and see upcoming club meetups (such as knitting circles, book clubs, and student association events).\n- Campus newsletters: The University Life Weekly Newsletters round up student-friendly campus activities, including jam sessions, lounge performances, workshops, and screenings.\n- Individual club pages & social media: Active clubs often post recurring meetings, auditions, and open social hours directly on their organization profiles or social accounts—for instance, events like the Big Apple Dancesport Challenge hosted with the Columbia University Ballroom Dance Club.\n\nTo help narrow down where to look, let me know:\n\n- Your school or program (undergraduate, Teachers College, or another graduate school)\n- The types of clubs you're into (arts, sports, academic, cultural, or casual social groups)\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://universitylife.columbia.edu/content/university-life-weekly-newsletters",
+        "title": "University Life Weekly Newsletters"
+      },
+      {
+        "url": "https://engage.tc.columbia.edu/events?categories_or_fulltext=45466",
+        "title": "Events | TC Engage"
+      },
+      {
+        "url": "https://www.facebook.com/events/2920-broadway-new-york-ny-united-states-new-york-10027/big-apple-dancesport-challenge/1702838198524493/",
+        "title": "Big Apple Dancesport Challenge"
+      },
+      {
+        "url": "https://engage.tc.columbia.edu/events",
+        "title": "TC Engage"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-12T23:42:16.900Z"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "student club events at Columbia all in one place",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 2
+  },
+  "saved_at": "2026-12-12T23:42:19.758Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "student club events at Columbia all in one place",
+    "run": 2,
+    "text": " Columbia University doesn't run a single catch-all feed for every student club event , so the best spot depends on your school or what you're looking for:\n\n- Columbia University Events Calendar (UEC / Bedework): This is the university's primary central calendar where schools, departments, and organizations publish events and apply to be featured, as detailed on the CUIT Event Calendar Service page.\n- SPS Engage: If you are in the School of Professional Studies, Columbia SPS Engage acts as a one-stop hub for student organizations, upcoming events, RSVPs, and tickets.\n- Individual Club Sites: Many student organizations host their own pages or calendars under the Columbia Student Groups program.\n\nTo point you to the most relevant listings, let me know:\n\n- Your school or program (e.g., Columbia College, SEAS, GS, SPS, or a grad school)\n- Specific club interests (e.g., arts, tech, cultural, career)\n\nThat way I can help narrow down the right hubs and calendars for you.\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://www.cuit.columbia.edu/event-calendar-service",
+        "title": "Event Calendar Service | Columbia University Information Technology"
+      },
+      {
+        "url": "https://sps.columbia.edu/about-sps-engage",
+        "title": "Student Life SPS Engage"
+      },
+      {
+        "url": "https://studentgroups.columbia.edu/",
+        "title": "Student Groups"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-12T23:42:14.759Z"
+  }
+}

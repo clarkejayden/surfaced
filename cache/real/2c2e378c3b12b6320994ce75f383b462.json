@@ -1,0 +1,37 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "I'm looking for things to do on campus at Columbia as a first-year. How do I find out what's going on?",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 0
+  },
+  "saved_at": "2026-12-12T23:40:35.459Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "I'm looking for things to do on campus at Columbia as a first-year. How do I find out what's going on?",
+    "run": 0,
+    "text": "The best way to find campus happenings as a first-year is to combine official university calendars, student group hubs, and residential and community newsletters . Most student-run events are free and open to undergrads across schools.\n\n#### Official Calendars & Digest Emails\n\n- University Life Events Calendar: Check the Columbia University Life Events page for campus-wide workshops, talks, exhibitions, and cultural events.\n- University Life Weekly: Watch your inbox or check news updates like Columbia University Life Weekly for curated weekly roundups of socials, fairs, and free events.\n\n#### Clubs, Activities Fairs & Student Groups\n\n- Student Organizations: Browse over 350 recognized clubs and student groups through Columbia Undergraduate Student Life. Many post open meetings, performances, and mixers on their own feeds or via campus-wide digests.\n- Activities Day & Fairs: Keep an eye out for semesterly Activities Day tabling as well as targeted fairs—such as the Religious Life Activities Fair at St. Paul's Chapel plaza or Earl Hall sessions—to meet groups in person.\n\n#### Campus Hubs & Residential Spaces\n\n- Alfred Lerner Hall: Walk through Lerner Hall (2920 Broadway) to see flyers, club tables, and lounge programming—it's a natural hub for student activities.\n- Residence Hall & First-Year Programming: Pay attention to emails and bulletin boards from your Residence Hall / Residential Life team and first-year class councils, which regularly host study breaks, game nights, and casual socials tailored to newcomers.\n- Cultural Houses & Chapels: Spaces like Casa Hispanica (612 W. 116th St.), Earl Hall, and St. Paul's Chapel frequently host art shows, concerts, cultural gatherings, and open community hours.\n\nIf you share what you're into—such as:\n\n- Your interests or hobbies (arts, sports, service, gaming, academics)\n- Whether you're looking for low-key hangouts or big social events\n- Whether you're planning around finals/winter break or looking ahead to next semester\n\nI can help narrow down the best ways and places on campus to plug in.\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://universitylife.columbia.edu/events",
+        "title": "Events - Columbia University Life"
+      },
+      {
+        "url": "https://universitylife.columbia.edu/news/university-life-weekly-welcome-week-starts-today",
+        "title": "University Life Weekly: Welcome Week starts today!"
+      },
+      {
+        "url": "https://www.cc-seas.columbia.edu/studentlife/resources",
+        "title": "Student Clubs and Organizations"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-12T23:40:29.357Z"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "student club events at Columbia",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 2
+  },
+  "saved_at": "2026-12-12T23:42:13.733Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "student club events at Columbia",
+    "run": 2,
+    "text": "You can browse and RSVP to Columbia student club and organization events directly through TC Engage.\n\n### Upcoming Student Organization & Campus Events\n\n- December Pause & Flow: Yoga with Spirituality at TC: Hosted on December 15, 2026, from 5:30 PM to 7:00 PM at 525 W 120th St (free).\n- GKC Karaoke & Knit: Hosted by the Graduate Knitting Circle on December 15, 2026, from 7:00 PM to 9:00 PM (free).\n- Big Apple Dancesport Challenge: Held February 20–21, 2027, at 2920 Broadway, featuring collegiate ballroom and Latin dance competitions.\n- Signature Speaker Series: Kim Stanley Robinson: Held January 20, 2027, from 5:00 PM to 6:00 PM at The Forum (601 W 125th St) as part of the Columbia Climate School series.\n\nIf you share your specific interests (like cultural clubs, performing arts, career/academic groups, or sports) and preferred dates, I can help narrow down the right events and clubs to check out.\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://engage.tc.columbia.edu/events?categories_or_fulltext=45466",
+        "title": "Events | TC Engage - Columbia University"
+      },
+      {
+        "url": "https://www.facebook.com/events/2920-broadway-new-york-ny-united-states-new-york-10027/big-apple-dancesport-challenge/1702838198524493/",
+        "title": "Big Apple Dancesport Challenge"
+      },
+      {
+        "url": "https://www.climate.columbia.edu/events/signature-speaker-series-kim-stanley-robinson",
+        "title": "Signature Speaker Series: Kim Stanley Robinson"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-12T23:42:09.285Z"
+  }
+}

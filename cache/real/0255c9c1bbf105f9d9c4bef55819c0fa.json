@@ -1,0 +1,41 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "student club events at Columbia in consulting or finance",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 0
+  },
+  "saved_at": "2026-12-12T23:39:23.109Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "student club events at Columbia in consulting or finance",
+    "run": 0,
+    "text": "Both Columbia Business School (CBS) and undergraduate student groups host regular workshops, speaker panels, case competitions, and networking sessions in consulting and finance throughout the academic year.\n\n### Upcoming & Recent Events on the Calendar\n\n- New York: Built to Scale – Capital, Structure and Brand: Scheduled for Tuesday, December 15, 2026, from 6:00 PM to 8:30 PM on the Columbia Business School Events Calendar, focusing on growth capital, governance, and scaling companies.\n- Wealth Management Voices (Arjun Raghavan): Scheduled for Wednesday, January 27, 2027, from 12:30 PM to 1:30 PM via the Columbia Business School Events Calendar, hosted by the Heilbrunn Center for Graham and Dodd Investing.\n- 30th Annual CSIMA Conference: Scheduled for Friday, January 29, 2027, from 9:00 AM to 6:00 PM on the Columbia Business School Events Calendar, co-hosted by the Columbia Student Investment Management Association and the Heilbrunn Center for Graham & Dodd Investing.\n- Wealth Management Voices (Monica Fuentes): Scheduled for Wednesday, February 17, 2027, from 12:30 PM to 1:30 PM on the Columbia Business School Events Calendar, focusing on institutional investment solutions and long-term asset allocation.\n\n### Active Student Clubs & Typical Programming\n\n- Columbia Global Research & Consulting Group (GRC): An undergraduate consulting organization that runs real-world social impact projects, alumni fireside chats, recruiter sessions, and its New York Conference with case competition finals, as seen on the Columbia Global Research & Consulting Group Instagram.\n- Columbia Undergraduate Consulting Club: Offers case study workshops, information sessions, networking events, and client project work for undergraduates exploring consulting, highlighted on Columbia Undergraduate Admissions.\n- Columbia Graduate Consulting Club (CGCC): Supports graduate students and post-docs with case practice sessions, pro-bono projects, coffee chats, annual case competitions, and MBB networking panels, detailed on the Columbia Graduate Consulting Club site.\n- Columbia Business School Finance & Investing Clubs: Groups such as Columbia FinTech and Blockchain, Private Equity Club, Venture Capital Club, and Restructuring and Debt Investing Group regularly post sessions and conferences on the Columbia Business School Events Calendar.\n\nTo help narrow this down, tell me:\n\n- Undergrad or graduate student status (or alumni/guest access)\n- Consulting or finance focus (or specific tracks like PE, VC, asset management, or MBB)\n- Specific dates you're looking around\n\nI can filter for the most relevant groups and upcoming sessions.\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://undergrad.admissions.columbia.edu/studentgroup/columbia-undergraduate-consulting-club",
+        "title": "Columbia Undergraduate Consulting Club"
+      },
+      {
+        "url": "https://events.business.columbia.edu/",
+        "title": "Events Calendar | Columbia Business School Events"
+      },
+      {
+        "url": "https://www.instagram.com/columbiagrc/",
+        "title": "Columbia Global Research & Consulting Group - GRC"
+      },
+      {
+        "url": "https://consulting.studentgroups.columbia.edu/",
+        "title": "Columbia Graduate Consulting Club"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-12T23:39:16.338Z"
+  }
+}

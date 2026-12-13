@@ -1,0 +1,33 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "student club events at Columbia",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 1
+  },
+  "saved_at": "2026-12-12T23:40:40.524Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "student club events at Columbia",
+    "run": 1,
+    "text": "You can browse student club listings and upcoming campus gatherings on TC Engage Events and the Columbia Undergraduate Student Groups Directory .\n\n### Upcoming Student Organization Events (Teachers College)\n\n- December Pause & Flow: Yoga with Spirituality at TC: Hosted by Spirituality at TC on Tuesday, December 15, 2026, from 5:30 PM to 7:00 PM EST at 525 W 120th St, New York, NY (free).\n- GKC Karaoke & Knit: Hosted by the Graduate Knitting Circle on Tuesday, December 15, 2026, from 7:00 PM to 9:00 PM EST (free).\n\n### Where to Explore More Clubs & Events\n\n- Teachers College Clubs: Check TC Engage Events for graduate and doctoral student organization workshops, socials, and meetups.\n- Undergraduate Student Groups: Browse academic, athletic, cultural, identity-based, musical, performing arts, and special-interest clubs in the Columbia Undergraduate Student Groups Directory.\n\nIf you share your student status (undergrad, grad, or external visitor) and interests (like academic, cultural, arts, or wellness), I can help narrow down relevant clubs and event calendars.\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://undergrad.admissions.columbia.edu/life/here/clubs/listings",
+        "title": "Student Groups - Columbia Undergraduate Admissions"
+      },
+      {
+        "url": "https://engage.tc.columbia.edu/events?categories_or_fulltext=45466",
+        "title": "Events | TC Engage - Columbia University"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-12T23:40:36.027Z"
+  }
+}

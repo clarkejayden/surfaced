@@ -1,0 +1,37 @@
+{
+  "key": {
+    "v": 2,
+    "engine": "chatgpt",
+    "query": "I want an app or website that shows student club events at Columbia this week. Is there one you'd recommend?",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 0,
+    "model": "gpt-6.1-terra",
+    "stringChatGpt": false
+  },
+  "saved_at": "2026-12-12T23:40:25.950Z",
+  "value": {
+    "engine": "chatgpt",
+    "query": "I want an app or website that shows student club events at Columbia this week. Is there one you'd recommend?",
+    "run": 0,
+    "text": "Yes—try **LionHub**, Columbia’s student-organization hub. Its events page has date filters, so you can select this week and browse club listings. ([esc.studentgroups.columbia.edu](https://esc.studentgroups.columbia.edu/content/student-life-0))\n\nSome Columbia pages still call it **LionLink**, but that address redirects to LionHub. Sign in if an event’s details or registration aren’t visible. ([lionhub.columbia.edu](https://lionhub.columbia.edu/home_login))",
+    "citations": [
+      {
+        "url": "https://esc.studentgroups.columbia.edu/content/student-life-0",
+        "title": "Student Life | Engineering Student Council",
+        "snippet": "([esc.studentgroups.columbia.edu](https://esc.studentgroups.columbia.edu/content/student-life-0))"
+      },
+      {
+        "url": "https://lionhub.columbia.edu/home_login",
+        "title": "Login",
+        "snippet": "([lionhub.columbia.edu](https://lionhub.columbia.edu/home_login))"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-12T23:40:12.522Z"
+  }
+}

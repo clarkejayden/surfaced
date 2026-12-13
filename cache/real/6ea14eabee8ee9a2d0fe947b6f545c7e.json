@@ -1,0 +1,47 @@
+{
+  "key": {
+    "v": 2,
+    "engine": "chatgpt",
+    "query": "I'm trying to keep track of club application deadlines at Columbia as a first-year. Where can I check them?",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 1,
+    "model": "gpt-6.1-terra",
+    "stringChatGpt": false
+  },
+  "saved_at": "2026-12-12T23:41:46.537Z",
+  "value": {
+    "engine": "chatgpt",
+    "query": "I'm trying to keep track of club application deadlines at Columbia as a first-year. Where can I check them?",
+    "run": 1,
+    "text": "Start with **LionHub**, Columbia’s student-organization directory. You can search for clubs and find their group pages and contact information. It’s a good starting point, though I couldn’t verify a single university-wide calendar of every application deadline. ([lionhub.columbia.edu](https://lionhub.columbia.edu/club_signup?view=all&utm_source=openai))\n\nThen check:\n\n- **Each club’s website and social media.** Look for a “Recruitment” or “Join” page. For example, the Undergraduate Wealth Management Club posts its application timeline on its recruitment page. ([columbiawm.org](https://columbiawm.org/recruitment))\n- **Club mailing lists and information sessions.** Sign up for updates or email the club if its next deadline isn’t posted.\n- **Activities Day**, held at the start of the fall semester. It’s a chance to meet club leaders and ask about their application timelines directly. ([gs.columbia.edu](https://www.gs.columbia.edu/content/student-organizations?utm_source=openai))\n\nI’d put each deadline and a reminder a few days before it in your calendar. **Not every club requires an application**, so it’s worth asking how each one handles membership. ([reddit.com](https://www.reddit.com/r/columbia/comments/iqvrcn?utm_source=openai))\n\nIf you tell me which clubs you’re interested in, I can help look for their current deadlines.",
+    "citations": [
+      {
+        "url": "https://lionhub.columbia.edu/club_signup?view=all",
+        "title": "Columbia",
+        "snippet": "([lionhub.columbia.edu](https://lionhub.columbia.edu/club_signup?view=all&utm_source=openai))"
+      },
+      {
+        "url": "https://columbiawm.org/recruitment",
+        "title": "Columbia Undergraduate Wealth Management Club",
+        "snippet": "([columbiawm.org](https://columbiawm.org/recruitment))"
+      },
+      {
+        "url": "https://www.gs.columbia.edu/content/student-organizations",
+        "title": "Student Organizations | School of General Studies",
+        "snippet": "([gs.columbia.edu](https://www.gs.columbia.edu/content/student-organizations?utm_source=openai))"
+      },
+      {
+        "url": "https://www.reddit.com/r/columbia/comments/iqvrcn",
+        "title": "How do you join clubs as a grad student?",
+        "snippet": "([reddit.com](https://www.reddit.com/r/columbia/comments/iqvrcn?utm_source=openai))"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-12T23:41:26.804Z"
+  }
+}

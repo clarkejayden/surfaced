@@ -1,0 +1,37 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "I'm trying to keep track of club application deadlines at Columbia in consulting or finance. Where can I check them?",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 1
+  },
+  "saved_at": "2026-12-12T23:41:31.465Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "I'm trying to keep track of club application deadlines at Columbia in consulting or finance. Where can I check them?",
+    "run": 1,
+    "text": "To track consulting and finance club applications at Columbia University in New York, check the Columbia Undergraduate Student Groups Directory to find official student organization listings, or browse graduate-level groups through the Columbia Business School Student Clubs Portal.\n\nBecause most student-run consulting and finance clubs post their exact application forms, info session schedules, and semester deadlines on their own sites and social media rather than a single centralized calendar, follow these steps to stay on top of dates:\n\n1. Find clubs by category: Filter or search the Columbia Undergraduate Student Groups Directory under pre-professional organizations (such as Columbia Financial Investment Group, Columbia Undergraduate Consulting Club, Columbia Global Research and Consulting Group, or Consult Your Community).\n2. Check individual club websites and socials: Visit each club's direct site, Instagram, or newsletter for semester recruitment timelines (typically early fall and early spring), coffee chat sign-ups, and application links.\n3. Watch career events and portals: Check the Columbia Center for Career Education Recruiting Updates and LionSHARE for career fairs, info sessions, and campus recruiting calendars that often align with club cycles.\n\nIf you have specific clubs or a particular semester in mind, share their names and I can help look up their details.\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://undergrad.admissions.columbia.edu/life/here/clubs/listings",
+        "title": "Student Groups - Columbia Undergraduate Admissions"
+      },
+      {
+        "url": "https://students.business.columbia.edu/office-of-student-affairs/student-life-and-engagement/student-clubs",
+        "title": "Student Clubs - CBS Students"
+      },
+      {
+        "url": "https://www.careereducation.columbia.edu/news/consulting-recruiting-summer-2027-what-you-need-know",
+        "title": "Consulting Recruiting Summer 2027: What You Need to Know"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-12T23:41:27.494Z"
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "key": {
+    "v": 2,
+    "engine": "chatgpt",
+    "query": "clubs to join at Columbia in consulting or finance",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 1,
+    "model": "gpt-6.1-terra",
+    "stringChatGpt": false
+  },
+  "saved_at": "2026-12-12T23:41:17.761Z",
+  "value": {
+    "engine": "chatgpt",
+    "query": "clubs to join at Columbia in consulting or finance",
+    "run": 1,
+    "text": "Assuming you mean **Columbia University undergrad**, these are good clubs to explore:\n\n### Consulting\n- **Columbia Global Research & Consulting Group (GRC)** — student consulting for social-impact organizations; a good fit if you want project experience. ([lionhub.columbia.edu](https://lionhub.columbia.edu/club_signup?group_type=86689&view=all))\n- **Columbia Undergraduate Consulting Club** — worth checking out if you’re exploring consulting generally. It’s listed in Columbia’s student-group directory. ([lionhub.columbia.edu](https://lionhub.columbia.edu/club_signup?group_type=86689&view=all))\n\n### Finance\n- **Columbia Financial Investment Group (CFIG)** — broad exposure to finance fundamentals and professionals; a useful starting point if you’re still exploring. ([lionhub.columbia.edu](https://lionhub.columbia.edu/club_signup?group_type=86689&view=all))\n- **Columbia Alpha Partners (CAP)** — focuses on investment banking, capital markets and real estate, with seminars and mentoring. ([lionhub.columbia.edu](https://lionhub.columbia.edu/club_signup?group_type=86689&view=all))\n- **Columbia Undergraduate Wealth Management Club (CUWMC)** — a fit for asset management, private banking and financial planning. ([columbiawm.org](https://columbiawm.org/?utm_source=openai))\n- **Columbia Venture Partners (CVP)** — worth considering if you’re interested in venture capital and early-stage investing. ([lionhub.columbia.edu](https://lionhub.columbia.edu/club_signup?group_type=86689&view=all))\n\n**How to start:** Search the names in Columbia’s **LionHub** directory, attend info sessions, and check each club’s current eligibility and application dates. Some opportunities may require applications or interviews, so I’d explore several rather than betting on one. ([lionhub.columbia.edu](https://lionhub.columbia.edu/club_signup?group_type=86689&view=all&utm_source=openai))\n\nAre you an incoming freshman, a current undergrad, or a graduate student? And are you leaning more toward **investment banking, investing, or consulting**?",
+    "citations": [
+      {
+        "url": "https://lionhub.columbia.edu/club_signup?group_type=86689&view=all",
+        "title": "List of Groups",
+        "snippet": "([lionhub.columbia.edu](https://lionhub.columbia.edu/club_signup?group_type=86689&view=all))"
+      },
+      {
+        "url": "https://lionhub.columbia.edu/club_signup?group_type=86689&view=all",
+        "title": "List of Groups",
+        "snippet": "([lionhub.columbia.edu](https://lionhub.columbia.edu/club_signup?group_type=86689&view=all))"
+      },
+      {
+        "url": "https://lionhub.columbia.edu/club_signup?group_type=86689&view=all",
+        "title": "List of Groups",
+        "snippet": "([lionhub.columbia.edu](https://lionhub.columbia.edu/club_signup?group_type=86689&view=all))"
+      },
+      {
+        "url": "https://lionhub.columbia.edu/club_signup?group_type=86689&view=all",
+        "title": "List of Groups",
+        "snippet": "([lionhub.columbia.edu](https://lionhub.columbia.edu/club_signup?group_type=86689&view=all))"
+      },
+      {
+        "url": "https://columbiawm.org/",
+        "title": "Columbia Undergraduate Wealth Management Club",
+        "snippet": "([columbiawm.org](https://columbiawm.org/?utm_source=openai))"
+      },
+      {
+        "url": "https://lionhub.columbia.edu/club_signup?group_type=86689&view=all",
+        "title": "List of Groups",
+        "snippet": "([lionhub.columbia.edu](https://lionhub.columbia.edu/club_signup?group_type=86689&view=all))"
+      },
+      {
+        "url": "https://lionhub.columbia.edu/club_signup?group_type=86689&view=all",
+        "title": "Columbia",
+        "snippet": "([lionhub.columbia.edu](https://lionhub.columbia.edu/club_signup?group_type=86689&view=all&utm_source=openai))"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-12T23:41:02.724Z"
+  }
+}

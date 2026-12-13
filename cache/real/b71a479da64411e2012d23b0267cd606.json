@@ -1,0 +1,37 @@
+{
+  "key": {
+    "v": 2,
+    "engine": "chatgpt",
+    "query": "clubs to join at Columbia all in one place",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 1,
+    "model": "gpt-6.1-terra",
+    "stringChatGpt": false
+  },
+  "saved_at": "2026-12-12T23:41:13.470Z",
+  "value": {
+    "engine": "chatgpt",
+    "query": "clubs to join at Columbia all in one place",
+    "run": 1,
+    "text": "If you mean **Columbia University**, start with the **LionHub club directory**. It brings student groups together in one place, with descriptions you can browse. ([lionhub.columbia.edu](https://lionhub.columbia.edu/club_signup?order=name_asc&view=all&utm_source=openai))\n\nYou can also check Columbia’s **Student Organizations directory**. For graduate students, some clubs are listed through individual schools, so LionHub may not include every group. ([columbia.edu](https://www.columbia.edu/content/category/student-organizations?page=0&utm_source=openai))",
+    "citations": [
+      {
+        "url": "https://lionhub.columbia.edu/club_signup?order=name_asc&view=all",
+        "title": "Columbia",
+        "snippet": "([lionhub.columbia.edu](https://lionhub.columbia.edu/club_signup?order=name_asc&view=all&utm_source=openai))"
+      },
+      {
+        "url": "https://www.columbia.edu/content/category/student-organizations?page=0",
+        "title": "Student Organizations | Columbia University in the City of New York",
+        "snippet": "([columbia.edu](https://www.columbia.edu/content/category/student-organizations?page=0&utm_source=openai))"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-12T23:41:04.435Z"
+  }
+}

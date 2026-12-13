@@ -1,0 +1,29 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "I want to find student clubs to join at Columbia as a first-year. What's the best way to find them?",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 1
+  },
+  "saved_at": "2026-12-12T23:41:15.392Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "I want to find student clubs to join at Columbia as a first-year. What's the best way to find them?",
+    "run": 1,
+    "text": "The best way to find clubs at Columbia is to mix big-picture browsing —checking out over 500 groups on the Columbia Undergraduate Admissions Clubs & Organizations page—with low-stakes, in-person exploration during your first few weeks.\n\nTry these approaches to get your bearings:\n\n- Activities fairs: Walk through campus club fairs at the start of the semester to chat directly with current members and grab sign-up lists.\n- Interest sampling: Go to a couple of introductory meetings for different categories—like arts and performance, intramural athletics, service initiatives (such as Columbia Community Impact), or cultural and identity groups—before committing.\n- Peer networks: Ask upperclassmen, orientation leaders, or dorm peers which groups feel welcoming to first-years and match your schedule.\n- Start small: Pick two or three clubs at first so you have room to adjust to classes and New York City life.\n\nTell me about your main interests (like arts, service, sports, career/pre-professional, or cultural groups) and how much time you want to spend each week so I can help narrow down the kinds of clubs to check out first.\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://undergrad.admissions.columbia.edu/life/here/clubs",
+        "title": "Clubs & Organizations | Columbia Undergraduate Admissions"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-12T23:41:08.222Z"
+  }
+}

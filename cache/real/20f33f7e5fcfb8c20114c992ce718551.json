@@ -1,0 +1,42 @@
+{
+  "key": {
+    "v": 2,
+    "engine": "chatgpt",
+    "query": "club application deadlines at Columbia for first-years",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 2,
+    "model": "gpt-6.1-terra",
+    "stringChatGpt": false
+  },
+  "saved_at": "2026-12-12T23:43:02.538Z",
+  "value": {
+    "engine": "chatgpt",
+    "query": "club application deadlines at Columbia for first-years",
+    "run": 2,
+    "text": "Assuming you mean **Columbia University undergraduate clubs**, there’s no single application deadline for first-years: each club sets its own process and dates. Some groups have open membership, while others recruit for specific roles.\n\nFor example:\n\n- **Columbia Undergraduate Law Review:** Fall applications generally close by mid-September. When divisions recruit in the spring, applications generally close in late January; spring openings depend on vacancies. ([culawreview.squarespace.com](https://culawreview.squarespace.com/join))\n- **Columbia Undergraduate Wealth Management Club:** Its fall 2026 application closed on **September 19, 2026**. That’s a past example, not a deadline for the next cycle. ([columbiawm.org](https://columbiawm.org/recruitment?utm_source=openai))\n\nTo find groups and check their individual announcements, start with Columbia’s [Activities Board list of undergraduate groups](https://abc.studentgroups.columbia.edu/content/current-groups). ([abc.studentgroups.columbia.edu](https://abc.studentgroups.columbia.edu/content/current-groups?utm_source=openai))\n\nAre you looking for **spring 2027** openings or planning ahead for **fall 2027**? If you name a few clubs or interests, I can check their deadlines.",
+    "citations": [
+      {
+        "url": "https://culawreview.squarespace.com/join",
+        "title": "Join — Columbia Undergraduate Law Review",
+        "snippet": "([culawreview.squarespace.com](https://culawreview.squarespace.com/join))"
+      },
+      {
+        "url": "https://columbiawm.org/recruitment",
+        "title": "Columbia Undergraduate Wealth Management Club",
+        "snippet": "([columbiawm.org](https://columbiawm.org/recruitment?utm_source=openai))"
+      },
+      {
+        "url": "https://abc.studentgroups.columbia.edu/content/current-groups",
+        "title": "Current Groups | ABC",
+        "snippet": "([abc.studentgroups.columbia.edu](https://abc.studentgroups.columbia.edu/content/current-groups?utm_source=openai))"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-12T23:42:50.062Z"
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "I'm looking for things to do on campus at Columbia as a first-year. How do I find out what's going on?",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 2
+  },
+  "saved_at": "2026-12-12T23:43:34.178Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "I'm looking for things to do on campus at Columbia as a first-year. How do I find out what's going on?",
+    "run": 2,
+    "text": "You can find out what’s happening on campus at Columbia University in New York, NY by checking official university event calendars, club directories, and student-run media .\n\nHere are the easiest ways to stay in the loop as a first-year:\n\n- Columbia University Life Events: Browse the Columbia University Life Events calendar for campus gatherings, talks, art exhibitions, and wellness sessions.\n- Student Clubs and Organizations: Explore over 500 student groups across academic, arts, cultural, service, and athletic interests through Columbia Undergraduate Admissions Student Groups and Columbia Undergraduate Admissions Clubs & Organizations.\n- First-Year & Semester Guides: Check out resources like Columbia University Life Student Resources for the Start of the Semester for recurring campus activities, arts initiatives, and Morningside Heights or Manhattanville spots.\n- Residence Halls & Peer Advisors: Pay attention to floor events, dorm bulletin boards, and emails from your resident advisor (RA) or orientation leaders—they are often the quickest way to hear about low-key hangouts and first-year mixers.\n- Club Fairs & Social Media: Walk through campus club fairs at the start of the term and follow student organizations, cultural houses, and campus arts spaces on Instagram for last-minute shows, open mic nights, and meetings.\n\nTell me a few of your interests (like arts, intramural sports, cultural groups, career clubs, or casual hangouts) so I can point you toward specific types of campus activities to check out.\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://undergrad.admissions.columbia.edu/life/here/clubs/listings",
+        "title": "Student Groups"
+      },
+      {
+        "url": "https://undergrad.admissions.columbia.edu/life/here/clubs",
+        "title": "Clubs & Organizations | Columbia Undergraduate Admissions"
+      },
+      {
+        "url": "https://universitylife.columbia.edu/events",
+        "title": "Events - Columbia University Life"
+      },
+      {
+        "url": "https://universitylife.columbia.edu/news/student-resources-start-semester",
+        "title": "Columbia University Life Student Resources for the Start of the Semester"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-12T23:43:30.199Z"
+  }
+}

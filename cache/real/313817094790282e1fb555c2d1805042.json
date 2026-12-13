@@ -1,0 +1,41 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "I want an app or website that shows student club events at Columbia in consulting or finance. Is there one you'd recommend?",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 1
+  },
+  "saved_at": "2026-12-12T23:41:48.944Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "I want an app or website that shows student club events at Columbia in consulting or finance. Is there one you'd recommend?",
+    "run": 1,
+    "text": "There isn't a single universal app dedicated strictly to Columbia consulting and finance club events, because clubs split across different schools and portals. The most practical way to track them is through Columbia's official event hubs and club directories :\n\nIn practice, many students combine school portals with club newsletters, LinkedIn, or Instagram pages for specific organizations, since individual clubs often post last-minute info sessions and case workshops there first.\n\nIf you tell me your student level (undergraduate, MBA, or other grad program) and specific focus areas (like management consulting, investment banking, private equity, or venture capital), I can point you toward the most relevant clubs and portals to watch.\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://sipa.campusgroups.com/events",
+        "title": "Events List - Columbia University - CampusGroups"
+      },
+      {
+        "url": "https://undergrad.admissions.columbia.edu/life/here/clubs/listings",
+        "title": "Student Groups - Columbia Undergraduate Admissions"
+      },
+      {
+        "url": "https://business.columbia.edu/socialenterprise/experiential-learning/student-clubs",
+        "title": "Student Clubs | Columbia Business School"
+      },
+      {
+        "url": "https://undergrad.admissions.columbia.edu/studentgroup/columbia-undergraduate-consulting-club",
+        "title": "Columbia Undergraduate Consulting Club"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-12T23:41:44.343Z"
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "I'm a student looking for club events to go to at Columbia, ideally all in one place. Where can I find them?",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 1
+  },
+  "saved_at": "2026-12-12T23:40:58.661Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "I'm a student looking for club events to go to at Columbia, ideally all in one place. Where can I find them?",
+    "run": 1,
+    "text": "There isn’t a single university-wide feed that collects every Columbia student club event in one spot, so the best place to check depends on which school or program you’re in .\n\n- School of International and Public Affairs (SIPA) clubs: Check the Columbia SIPA CampusGroups Events List to browse upcoming student group gatherings, workshops, and socials.\n- Teachers College clubs: Check the Teachers College Engage Events Portal for student organization events and workshops.\n- Room & event logistics: If you’re trying to figure out where a recognized student group is hosting an event or booking space, check Columbia Event Management System (EMS).\n\nBecause Columbia splits student life portals by school, checking the platform tied to your specific school—plus the Instagram or mailing lists of clubs you already follow—usually catches what a single board misses.\n\nIf you let me know:\n\n- Your school or program (Columbia College, SEAS, SIPA, Teachers College, etc.)\n- The type of clubs you're into (cultural, career, arts, sports, etc.)\n\nI can help you narrow down the right portals or student groups to check.\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://eventmanagement.columbia.edu/content/our-event-management-system-ems",
+        "title": "Our Event Management System (EMS) - Columbia University"
+      },
+      {
+        "url": "https://sipa.campusgroups.com/home_login",
+        "title": "Columbia University - CampusGroups"
+      },
+      {
+        "url": "https://engage.tc.columbia.edu/events?tag=past&categories_or_fulltext=119464",
+        "title": "Events | TC Engage - Columbia University"
+      },
+      {
+        "url": "https://sipa.campusgroups.com/events",
+        "title": "Columbia SIPA CampusGroups Events List"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-12T23:40:53.409Z"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "club application deadlines at Columbia this week",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 1
+  },
+  "saved_at": "2026-12-12T23:41:19.950Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "club application deadlines at Columbia this week",
+    "run": 1,
+    "text": " There are no university-wide club application deadlines at Columbia University in New York this week (December 12–18, 2026), as the fall semester is wrapping up right before study days and final exams.\n\nMost club recruitment happens around the start of each semester (September and January/February), and new-club recognition windows generally open in the spring or fall rather than mid-December:\n\n- Fall semester timeline: Classes end Monday, December 14, 2026, followed by study days (December 15–16) and final exams starting December 17, 2026.\n- Undergraduate new-group recognition: Typically runs in the spring semester (with applications opening and closing between February and early March). Check the Columbia College & SEAS Create a New Student Group page for exact upcoming cycle dates.\n- Columbia Business School (CBS) new clubs: Fall applications closed October 30, 2026; the spring window opens January 29, 2027. Details are listed on the Columbia Business School New Club Application Process page.\n- Individual clubs: Specific student organizations set their own rolling or semester-based member applications, so check individual club pages or social channels if you're looking at a particular group.\n\nIf you tell me which school or division you're in (undergrad, CBS, GS, SEAS, etc.) and what kind of club you're looking for, I can help check specific groups or upcoming spring timelines.\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://registrar.columbia.edu/content/academic-calendar",
+        "title": "Academic Calendar - Columbia University Registrar"
+      },
+      {
+        "url": "https://www.cc-seas.columbia.edu/student-groups/recognition",
+        "title": "Create a New Student Group"
+      },
+      {
+        "url": "https://students.business.columbia.edu/osa/sle/student-clubs/new-club-process",
+        "title": "New Club Application Process - CBS Students - Columbia University"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-12T23:41:15.528Z"
+  }
+}

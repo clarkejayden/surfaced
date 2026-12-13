@@ -1,0 +1,52 @@
+{
+  "key": {
+    "v": 2,
+    "engine": "chatgpt",
+    "query": "student club events at Columbia this week",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 2,
+    "model": "gpt-6.1-terra",
+    "stringChatGpt": false
+  },
+  "saved_at": "2026-12-12T23:42:34.999Z",
+  "value": {
+    "engine": "chatgpt",
+    "query": "student club events at Columbia this week",
+    "run": 2,
+    "text": "Here are some Columbia student-group events still coming up **this weekend, December 12–13**:\n\n### Saturday, December 12\n\n- **CU Formula Racing holiday party:** A potluck-style celebration, **7–9 p.m.** in Shapiro Hall Lounge. ([columbia.wat2do.io](https://columbia.wat2do.io/events/61479))\n- **Postcrypt Coffeehouse: Harvey on Fifth:** Live music at **8:30 p.m.** at Postcrypt Coffeehouse. Registration is listed as required. ([columbia.wat2do.io](https://columbia.wat2do.io/events/65753?utm_source=openai))\n- **Latenite Prank Show:** Student-written experimental sketch comedy, **11 p.m.** in Lerner Hall’s Black Box. Free. ([artsinitiative.columbia.edu](https://artsinitiative.columbia.edu/event/latenite-fall-2026-anthology-prank-show/?utm_source=openai))\n\n### Sunday, December 13\n\n- **Columbia Musical Theatre Society presents *Dogfight*:** A student production at Roone Arledge Auditorium in Lerner Hall. Two listings give **7 p.m.**, but another lists Saturday’s show at 7:30, so check the time and ticket availability before going. ([bwog.com](https://bwog.com/2026/12/where-art-thou-student-plays-edition/?utm_source=openai))\n\nThe [Wat2Do event calendar](https://columbia.wat2do.io/events) has more listings; check event pages for registration and campus-access requirements. ([columbia.wat2do.io](https://columbia.wat2do.io/events))",
+    "citations": [
+      {
+        "url": "https://columbia.wat2do.io/events/61479",
+        "title": "CUFR Holiday Party at Columbia University | Wat2Do",
+        "snippet": "([columbia.wat2do.io](https://columbia.wat2do.io/events/61479))"
+      },
+      {
+        "url": "https://columbia.wat2do.io/events/65753",
+        "title": "Postcrypt Coffeehouse: Harvey on Fifth at Columbia University | Wat2Do",
+        "snippet": "([columbia.wat2do.io](https://columbia.wat2do.io/events/65753?utm_source=openai))"
+      },
+      {
+        "url": "https://artsinitiative.columbia.edu/event/latenite-fall-2026-anthology-prank-show/",
+        "title": "Latenite Fall 2026 Anthology Prank Show - Arts Initiative at Columbia University",
+        "snippet": "([artsinitiative.columbia.edu](https://artsinitiative.columbia.edu/event/latenite-fall-2026-anthology-prank-show/?utm_source=openai))"
+      },
+      {
+        "url": "https://bwog.com/2026/12/where-art-thou-student-plays-edition/",
+        "title": "Where Art Thou: Student Plays Edition – Bwog",
+        "snippet": "([bwog.com](https://bwog.com/2026/12/where-art-thou-student-plays-edition/?utm_source=openai))"
+      },
+      {
+        "url": "https://columbia.wat2do.io/events",
+        "title": "Columbia University Networking and Social Opportunities",
+        "snippet": "([columbia.wat2do.io](https://columbia.wat2do.io/events))"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-12T23:42:10.572Z"
+  }
+}

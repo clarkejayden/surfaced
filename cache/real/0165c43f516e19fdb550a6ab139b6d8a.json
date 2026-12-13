@@ -1,0 +1,37 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "student club events at Columbia this week",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 0
+  },
+  "saved_at": "2026-12-12T23:39:22.254Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "student club events at Columbia this week",
+    "run": 0,
+    "text": "Publicly listed student club activity at Columbia University in New York City is limited this week (December 12–19, 2026) because the fall semester is wrapping up ahead of study days and final exams.\n\n#### Academic & Skill-Building\n\n- Columbia University Toastmasters Session: Public speaking and communication workshop held at Schermerhorn Hall (1190 Amsterdam Ave) on Saturday, December 12, 2026, from 3:00 PM to 5:00 PM.\n\n#### Campus Life & Semester Wrap-Up\n\n- DOS Meal Packs: Campus listings on the Columbia School of General Studies Events Page note Dean of Students meal pack dates on December 14 and December 15, 2026.\n- End-of-Semester Schedule: Per the Columbia University Registrar Academic Calendar, Monday, December 14, 2026 is the last day of classes, followed by study days on December 15–16 and final exams starting December 17, which typically pauses regular club meetings.\n\nIf you tell me your student status (Columbia student, prospective student, or visitor) and club interests (arts, career, cultural, service, etc.), I can help point you to the best campus portals or upcoming spring activities.\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://registrar.columbia.edu/content/academic-calendar",
+        "title": "Academic Calendar - Columbia University Registrar"
+      },
+      {
+        "url": "https://www.gs.columbia.edu/events/activities-day-columbia-club-fair",
+        "title": "Events - Activities Day - Columbia Club Fair"
+      },
+      {
+        "url": "https://allevents.in/new-york/improve-your-public-speaking-with-columbia-university-toastmasters/100002006010714046",
+        "title": "Improve Your Public Speaking with Columbia University Toastmasters"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-12T23:39:16.334Z"
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "key": {
+    "v": 2,
+    "engine": "chatgpt",
+    "query": "things to do on campus at Columbia in consulting or finance",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 1,
+    "model": "gpt-6.1-terra",
+    "stringChatGpt": false
+  },
+  "saved_at": "2026-12-12T23:42:11.785Z",
+  "value": {
+    "engine": "chatgpt",
+    "query": "things to do on campus at Columbia in consulting or finance",
+    "run": 1,
+    "text": "Assuming you mean **Columbia University in New York**, there are plenty of ways to explore consulting and finance on campus. I’ll focus on undergraduate options:\n\n### Consulting\n\n- **Columbia Consulting Group (CCG):** Explore consulting through client projects, case-interview practice, speakers, and industry events. ([columbiaconsulting.studentgroups.columbia.edu](https://columbiaconsulting.studentgroups.columbia.edu/content/about?utm_source=openai))\n- **Columbia Global Research & Consulting Group:** Work on research and strategy for mission-driven organizations—particularly interesting if you like social impact alongside business. ([columbiagrc.com](https://columbiagrc.com/?utm_source=openai))\n- **Practice cases with classmates:** Even without joining a club, you can find a partner and practice market-sizing and business-strategy cases together.\n\n### Finance and investing\n\n- **Broadway Student Investment Fund:** An investing community open to Columbia students across the university, with education and hands-on teamwork. It says no prior experience is required. ([bsif.club](https://www.bsif.club/?utm_source=openai))\n- **Morningside Investment Club:** A beginner-friendly place to learn about company analysis, markets, and investing; the club says it’s open to undergraduates and graduate students. ([morningsideinvestmentclub.org](https://www.morningsideinvestmentclub.org/?utm_source=openai))\n- **Columbia Undergraduate Wealth Management Club:** Explore investment management, private banking, and financial planning through research and presentations. Check its recruitment page for application timing. ([columbiawm.org](https://columbiawm.org/?utm_source=openai))\n\n### Good options for either field\n\n- **Use the Center for Career Education:** Check **LionSHARE** and the career calendar for employer sessions, career fairs, workshops, and advising appointments. ([careereducation.columbia.edu](https://www.careereducation.columbia.edu/sites/default/files/DYNS%20Single%20Page%20PDF%20Form.pdf?utm_source=openai#page=3))\n- **Look into business coursework:** Columbia’s business-management program gives eligible undergraduates access to business-school faculty and electives; admission and requirements depend on your school and program. ([bulletin.columbia.edu](https://bulletin.columbia.edu/general-studies/majors-concentrations/business-management/?utm_source=openai))\n- **Build a small project:** Try pitching a stock, analyzing a company, or helping a campus organization solve a budgeting or growth problem. You don’t need a selective club to start building experience.\n\nA good first step is to attend an open investing meeting, go to a consulting information session, and book a career-advising appointment.\n\nAre you an **incoming or current undergraduate**, or are you asking about graduate school? I can narrow this down based on that and whether you’re leaning more toward consulting, investment banking, or investing.",
+    "citations": [
+      {
+        "url": "https://columbiaconsulting.studentgroups.columbia.edu/content/about",
+        "title": "About | Columbia Consulting Group",
+        "snippet": "([columbiaconsulting.studentgroups.columbia.edu](https://columbiaconsulting.studentgroups.columbia.edu/content/about?utm_source=openai))"
+      },
+      {
+        "url": "https://columbiagrc.com/",
+        "title": "Columbia Global Research & Consulting Group",
+        "snippet": "([columbiagrc.com](https://columbiagrc.com/?utm_source=openai))"
+      },
+      {
+        "url": "https://www.bsif.club/",
+        "title": "BSIF | Broadway Student Investment Fund",
+        "snippet": "([bsif.club](https://www.bsif.club/?utm_source=openai))"
+      },
+      {
+        "url": "https://www.morningsideinvestmentclub.org/",
+        "title": "Morningside Investment Club",
+        "snippet": "([morningsideinvestmentclub.org](https://www.morningsideinvestmentclub.org/?utm_source=openai))"
+      },
+      {
+        "url": "https://columbiawm.org/",
+        "title": "Columbia Undergraduate Wealth Management Club",
+        "snippet": "([columbiawm.org](https://columbiawm.org/?utm_source=openai))"
+      },
+      {
+        "url": "https://www.careereducation.columbia.edu/sites/default/files/DYNS%20Single%20Page%20PDF%20Form.pdf#page=3",
+        "title": "COLUMBIA UNIVERSITY CENTER FOR",
+        "snippet": "([careereducation.columbia.edu](https://www.careereducation.columbia.edu/sites/default/files/DYNS%20Single%20Page%20PDF%20Form.pdf?utm_source=openai#page=3))"
+      },
+      {
+        "url": "https://bulletin.columbia.edu/general-studies/majors-concentrations/business-management/",
+        "title": "Business Management* < School of General Studies | Columbia University",
+        "snippet": "([bulletin.columbia.edu](https://bulletin.columbia.edu/general-studies/majors-concentrations/business-management/?utm_source=openai))"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-12T23:41:52.500Z"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "key": {
+    "v": 2,
+    "engine": "chatgpt",
+    "query": "I'm a student looking for club events to go to at Columbia, ideally all in one place. Where can I find them?",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 1,
+    "model": "gpt-6.1-terra",
+    "stringChatGpt": false
+  },
+  "saved_at": "2026-12-12T23:41:08.629Z",
+  "value": {
+    "engine": "chatgpt",
+    "query": "I'm a student looking for club events to go to at Columbia, ideally all in one place. Where can I find them?",
+    "run": 1,
+    "text": "**Start with LionHub’s Events page**—it’s Columbia’s student-engagement portal, where you can browse events and find student organizations. ([lionhub.columbia.edu](https://lionhub.columbia.edu/events))\n\nFor another consolidated view, try **Wat2Do’s Columbia events page**. It lists club events and lets you filter by interests, date, free food and more. ([columbia.wat2do.io](https://columbia.wat2do.io/events))\n\nNeither is guaranteed to have every event, so it’s worth checking a club’s own announcements if you find one you like.",
+    "citations": [
+      {
+        "url": "https://lionhub.columbia.edu/events",
+        "title": "Events List",
+        "snippet": "([lionhub.columbia.edu](https://lionhub.columbia.edu/events))"
+      },
+      {
+        "url": "https://columbia.wat2do.io/events",
+        "title": "Columbia University Networking and Social Opportunities",
+        "snippet": "([columbia.wat2do.io](https://columbia.wat2do.io/events))"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-12T23:40:54.077Z"
+  }
+}

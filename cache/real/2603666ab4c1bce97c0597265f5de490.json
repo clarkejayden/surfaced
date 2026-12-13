@@ -1,0 +1,52 @@
+{
+  "key": {
+    "v": 2,
+    "engine": "chatgpt",
+    "query": "I'm a student looking for club events to go to at Columbia. Where can I find them?",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 0,
+    "model": "gpt-6.1-terra",
+    "stringChatGpt": false
+  },
+  "saved_at": "2026-12-12T23:39:35.030Z",
+  "value": {
+    "engine": "chatgpt",
+    "query": "I'm a student looking for club events to go to at Columbia. Where can I find them?",
+    "run": 0,
+    "text": "Start with **LionHub’s Events page**: you can search for events, filter by date, and browse student organizations. ([lionhub.columbia.edu](https://lionhub.columbia.edu/events))\n\nA few other places to look:\n\n- **Club pages and social media:** Find a group in the LionHub directory, then check its website or contact its officers about upcoming activities. ([lionhub.columbia.edu](https://lionhub.columbia.edu/club_signup?utm_source=openai))\n- **Columbia’s university events calendar:** Useful for a broader range of campus events, not just club activities. ([esc.studentgroups.columbia.edu](https://esc.studentgroups.columbia.edu/content/student-life-0))\n- **Activities Day:** Held at the start of the fall semester, it’s a chance to meet club leaders in person. ([gs.columbia.edu](https://www.gs.columbia.edu/content/student-organizations))\n\nIf you’re a graduate student, check your school’s student-life portal too—for example, **SPS Engage** or the Business School’s **CampusGroups**. ([sps.columbia.edu](https://sps.columbia.edu/students/student-life?utm_source=openai))",
+    "citations": [
+      {
+        "url": "https://lionhub.columbia.edu/events",
+        "title": "Events List",
+        "snippet": "([lionhub.columbia.edu](https://lionhub.columbia.edu/events))"
+      },
+      {
+        "url": "https://lionhub.columbia.edu/club_signup",
+        "title": "Columbia",
+        "snippet": "([lionhub.columbia.edu](https://lionhub.columbia.edu/club_signup?utm_source=openai))"
+      },
+      {
+        "url": "https://esc.studentgroups.columbia.edu/content/student-life-0",
+        "title": "Student Life | Engineering Student Council",
+        "snippet": "([esc.studentgroups.columbia.edu](https://esc.studentgroups.columbia.edu/content/student-life-0))"
+      },
+      {
+        "url": "https://www.gs.columbia.edu/content/student-organizations",
+        "title": "Student Organizations | School of General Studies",
+        "snippet": "([gs.columbia.edu](https://www.gs.columbia.edu/content/student-organizations))"
+      },
+      {
+        "url": "https://sps.columbia.edu/students/student-life",
+        "title": "Students Student Life | Columbia University School of Professional Studies",
+        "snippet": "([sps.columbia.edu](https://sps.columbia.edu/students/student-life?utm_source=openai))"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-12T23:39:21.730Z"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "key": {
+    "v": 2,
+    "engine": "chatgpt",
+    "query": "club application deadlines at Columbia all in one place",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 0,
+    "model": "gpt-6.1-terra",
+    "stringChatGpt": false
+  },
+  "saved_at": "2026-12-12T23:40:04.655Z",
+  "value": {
+    "engine": "chatgpt",
+    "query": "club application deadlines at Columbia all in one place",
+    "run": 0,
+    "text": "**Wat2Do’s Columbia club positions page** is a good place to find application deadlines together. It lists openings by club, including executive, committee, volunteer and general-recruitment roles, with a search bar and filters. ([columbia.wat2do.io](https://columbia.wat2do.io/positions))\n\nFor example, its listings include The Varsity Show roles due **December 14, 2026**, and Human Rights Working Group board roles due **December 18, 2026**. ([columbia.wat2do.io](https://columbia.wat2do.io/positions))\n\nIt may not cover every club, so confirm deadlines with the club itself. Columbia’s **ABC Current Groups** directory is another useful place to discover undergraduate organizations, though it doesn’t list their application deadlines. ([abc.studentgroups.columbia.edu](https://abc.studentgroups.columbia.edu/content/current-groups))",
+    "citations": [
+      {
+        "url": "https://columbia.wat2do.io/positions",
+        "title": "Columbia University Club Positions & Exec Roles | Wat2Do",
+        "snippet": "([columbia.wat2do.io](https://columbia.wat2do.io/positions))"
+      },
+      {
+        "url": "https://columbia.wat2do.io/positions",
+        "title": "Columbia University Club Positions & Exec Roles | Wat2Do",
+        "snippet": "([columbia.wat2do.io](https://columbia.wat2do.io/positions))"
+      },
+      {
+        "url": "https://abc.studentgroups.columbia.edu/content/current-groups",
+        "title": "Current Groups | ABC",
+        "snippet": "([abc.studentgroups.columbia.edu](https://abc.studentgroups.columbia.edu/content/current-groups))"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-12T23:39:54.226Z"
+  }
+}

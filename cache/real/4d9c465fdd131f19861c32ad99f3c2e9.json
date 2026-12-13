@@ -1,0 +1,45 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "app for finding campus events at Columbia this week",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 2
+  },
+  "saved_at": "2026-12-12T23:43:11.850Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "app for finding campus events at Columbia this week",
+    "run": 2,
+    "text": " Columbia University does not have a single university-wide events app for all of campus , though specific schools offer dedicated mobile apps and there is a central online calendar for browsing upcoming events.\n\n#### Dedicated School Apps & Calendars\n\nTo help point you to the best option for this week, tell me:\n\n- Your school or affiliation at Columbia (or if you're a visitor)\n- Types of events you're looking for (student orgs, lectures, social events)\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://www.cuit.columbia.edu/event-calendar-service",
+        "title": "Event Calendar Service | Columbia University Information Technology"
+      },
+      {
+        "url": "https://apps.apple.com/us/app/cbs-campusgroups/id1547204712",
+        "title": "CBS CampusGroups - App Store - Apple"
+      },
+      {
+        "url": "https://apps.apple.com/us/app/columbia-sps-engage/id1624616558",
+        "title": "Columbia SPS Engage - App Store"
+      },
+      {
+        "url": "https://universitylife.columbia.edu/events",
+        "title": "University Events Calendar"
+      },
+      {
+        "url": "https://www.cuit.columbia.edu/email/lionmail/calendar",
+        "title": "Columbia University Information Technology LionMail Calendar page"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-12T23:43:06.286Z"
+  }
+}

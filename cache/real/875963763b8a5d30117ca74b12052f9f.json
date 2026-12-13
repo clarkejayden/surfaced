@@ -1,0 +1,42 @@
+{
+  "key": {
+    "v": 2,
+    "engine": "chatgpt",
+    "query": "I'm looking for things to do on campus at Columbia in consulting or finance. How do I find out what's going on?",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 2,
+    "model": "gpt-6.1-terra",
+    "stringChatGpt": false
+  },
+  "saved_at": "2026-12-12T23:43:52.879Z",
+  "value": {
+    "engine": "chatgpt",
+    "query": "I'm looking for things to do on campus at Columbia in consulting or finance. How do I find out what's going on?",
+    "run": 2,
+    "text": "The best places to look depend a little on your Columbia school, but I’d start with the **career-event calendar and student clubs**:\n\n1. **Check LionSHARE and the Center for Career Education calendar.** If you’re an undergraduate, look for employer information sessions, career fairs, networking events and workshops. Search terms like *consulting*, *investment banking*, *private equity*, *case interview* and *stock pitch*. ([gs.columbia.edu](https://www.gs.columbia.edu/content/career-planning?utm_source=openai))\n\n2. **Browse student organizations.** Columbia’s student-group directory and event calendar are useful for finding clubs and their upcoming programs. Examples include the Columbia Undergraduate Consulting Club, Global Research and Consulting Group, and Columbia Financial Investment Group. Ask clubs about their mailing lists, info sessions and whether events are open to nonmembers. ([gs.columbia.edu](https://www.gs.columbia.edu/content/student-organizations?utm_source=openai))\n\n3. **Use your school’s own platform, too.** Columbia Business School students can check **CampusGroups** and the CBS events calendar; relevant groups include the Management Consulting Association and Investment Banking Club. CBS club membership is generally limited to CBS students. If you’re at the School of Professional Studies, **SPS Engage** lists its student organizations and events. ([students.business.columbia.edu](https://students.business.columbia.edu/quick-links?utm_source=openai))\n\nA good routine is to check the relevant calendar weekly, join a few club mailing lists, and RSVP early. Check each event’s location and eligibility, since some are virtual or restricted to particular programs.\n\nAre you an undergraduate, a Business School student, or in another Columbia program? I can narrow this down to the most useful places for you.",
+    "citations": [
+      {
+        "url": "https://www.gs.columbia.edu/content/career-planning",
+        "title": "Career Planning | School of General Studies",
+        "snippet": "([gs.columbia.edu](https://www.gs.columbia.edu/content/career-planning?utm_source=openai))"
+      },
+      {
+        "url": "https://www.gs.columbia.edu/content/student-organizations",
+        "title": "Student Organizations | School of General Studies",
+        "snippet": "([gs.columbia.edu](https://www.gs.columbia.edu/content/student-organizations?utm_source=openai))"
+      },
+      {
+        "url": "https://students.business.columbia.edu/quick-links",
+        "title": "Quick Links for Students | Students",
+        "snippet": "([students.business.columbia.edu](https://students.business.columbia.edu/quick-links?utm_source=openai))"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-12T23:43:34.182Z"
+  }
+}

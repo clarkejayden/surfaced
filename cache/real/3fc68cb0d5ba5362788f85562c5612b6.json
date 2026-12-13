@@ -1,0 +1,57 @@
+{
+  "key": {
+    "v": 2,
+    "engine": "chatgpt",
+    "query": "things to do on campus at Columbia for first-years",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 0,
+    "model": "gpt-6.1-terra",
+    "stringChatGpt": false
+  },
+  "saved_at": "2026-12-12T23:40:41.665Z",
+  "value": {
+    "engine": "chatgpt",
+    "query": "things to do on campus at Columbia for first-years",
+    "run": 0,
+    "text": "Assuming you mean **Columbia University in NYC**, here are some good ways to explore campus and meet people as a first-year:\n\n- **Try a few student clubs.** Go to an interest meeting for something familiar and one for something completely new—there are groups for everything from dance and improv to cultural interests and sports. You don’t have to commit right away. ([undergrad.admissions.columbia.edu](https://undergrad.admissions.columbia.edu/sites/default/files/2023-08/Columbia%20Undergraduate%20Admissions%20Viewbook%202023_Web.pdf?utm_source=openai#page=67))\n- **Hang out on Low Steps.** Bring a coffee, people-watch or ask someone from your floor to join you. It’s an easy, low-pressure campus outing.\n- **See a student performance.** Check out theater, a cappella, dance or comedy in Lerner Hall. The Ticket and Information Center lists student events; some are free. ([artsinitiative.columbia.edu](https://artsinitiative.columbia.edu/about-the-tic/?utm_source=openai))\n- **Go to a basketball game.** It’s an easy group activity on the Morningside campus. Columbia’s athletics page advertises free student admission with the One Pass; check the game details before going. ([gocolumbialions.com](https://gocolumbialions.com/sports/2026/10/28/204791427?utm_source=openai))\n- **Find your favorite study spot.** Try Butler Library when you want quiet, or meet classmates in Lerner before a study session. You can turn it into a casual campus “study spot tour.”\n- **Check out the Makerspace.** If you like building or crafting, it has tools including 3D printers and a woodshop. Check access and training requirements first. ([engineering.columbia.edu](https://www.engineering.columbia.edu/research-innovation/strategic-areas/innovation-design-entrepreneurship/undergraduate?utm_source=openai))\n- **Watch for campus traditions.** Depending on the season, look out for the Varsity Show, Holi, Night Market and the spring Bacchanal concert. ([undergrad.admissions.columbia.edu](https://undergrad.admissions.columbia.edu/sites/default/files/2023-08/Columbia%20Undergraduate%20Admissions%20Viewbook%202023_Web.pdf?utm_source=openai#page=78))\n- **Go to residence hall events.** A floor dinner, movie night or other event organized through Residential Life can be one of the easiest ways to meet other first-years. ([cc-seas.columbia.edu](https://www.cc-seas.columbia.edu/sites/dsa/files/handbooks/Academic_Planning_Guide_2025-2026.pdf?utm_source=openai#page=46))\n\n**Easy first week plan:** Invite someone to sit on Low Steps, go to one club meeting together, and pick a student show or game for the weekend.\n\nAre you looking more for **ways to make friends**, **free things**, or **things to do tonight**?",
+    "citations": [
+      {
+        "url": "https://undergrad.admissions.columbia.edu/sites/default/files/2023-08/Columbia%20Undergraduate%20Admissions%20Viewbook%202023_Web.pdf#page=67",
+        "title": "Columbia\nUniversityIN THE CITY OF NEW YORK",
+        "snippet": "([undergrad.admissions.columbia.edu](https://undergrad.admissions.columbia.edu/sites/default/files/2023-08/Columbia%20Undergraduate%20Admissions%20Viewbook%202023_Web.pdf?utm_source=openai#page=67))"
+      },
+      {
+        "url": "https://artsinitiative.columbia.edu/about-the-tic/",
+        "title": "About the TIC - Arts Initiative at Columbia University",
+        "snippet": "([artsinitiative.columbia.edu](https://artsinitiative.columbia.edu/about-the-tic/?utm_source=openai))"
+      },
+      {
+        "url": "https://gocolumbialions.com/sports/2026/10/28/204791427",
+        "title": "Basketball Promotions Schedule - Columbia University Athletics",
+        "snippet": "([gocolumbialions.com](https://gocolumbialions.com/sports/2026/10/28/204791427?utm_source=openai))"
+      },
+      {
+        "url": "https://www.engineering.columbia.edu/research-innovation/strategic-areas/innovation-design-entrepreneurship/undergraduate",
+        "title": "Undergraduate Entrepreneurship Opportunities | Columbia Engineering",
+        "snippet": "([engineering.columbia.edu](https://www.engineering.columbia.edu/research-innovation/strategic-areas/innovation-design-entrepreneurship/undergraduate?utm_source=openai))"
+      },
+      {
+        "url": "https://undergrad.admissions.columbia.edu/sites/default/files/2023-08/Columbia%20Undergraduate%20Admissions%20Viewbook%202023_Web.pdf#page=78",
+        "title": "Columbia\nUniversityIN THE CITY OF NEW YORK",
+        "snippet": "([undergrad.admissions.columbia.edu](https://undergrad.admissions.columbia.edu/sites/default/files/2023-08/Columbia%20Undergraduate%20Admissions%20Viewbook%202023_Web.pdf?utm_source=openai#page=78))"
+      },
+      {
+        "url": "https://www.cc-seas.columbia.edu/sites/dsa/files/handbooks/Academic_Planning_Guide_2025-2026.pdf#page=46",
+        "title": "Academic Resources",
+        "snippet": "([cc-seas.columbia.edu](https://www.cc-seas.columbia.edu/sites/dsa/files/handbooks/Academic_Planning_Guide_2025-2026.pdf?utm_source=openai#page=46))"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-12T23:40:22.663Z"
+  }
+}

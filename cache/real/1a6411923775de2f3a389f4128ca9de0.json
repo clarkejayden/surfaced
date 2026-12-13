@@ -1,0 +1,33 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "student club events at Columbia for first-years",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 2
+  },
+  "saved_at": "2026-12-12T23:42:16.895Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "student club events at Columbia for first-years",
+    "run": 2,
+    "text": "First-years at Columbia can jump into more than 500 student clubs and organizations through campus activity fairs, open houses, general body meetings, and orientation programming . Many clubs also reserve dedicated spots or mentorship tracks specifically for first-year students.\n\n### Ways First-Years Find & Join Events\n\n- Campus Activity Fairs & Open Houses: Large student involvement fairs happen around the start of each semester so you can browse groups in person, chat with current members, and sign up for mailing lists.\n- Orientation & First-Year Programming: Welcome events and first-year mixers introduce campus traditions, service groups, and student life resources early on.\n- General Body Meetings (GBMs) & Workshops: Most clubs host weekly or biweekly meetings—ranging from casual hangouts and game nights to panels, auditions, and skill workshops.\n- Service & Community Projects: Volunteering initiatives—like working with the Columbia Community Impact food pantry—offer regular shifts and group outings throughout the year.\n\n### Types of Club Events You'll See\n\n- Arts, Media & Performance: Open mics, theater and dance auditions, comedy nights, and student publication pitch meetings.\n- Academic, Career & Pre-Professional: Speaker panels, case competitions, coding workshops, and mentorship pairings in fields like finance, engineering, and philosophy.\n- Cultural & Identity Groups: Cultural showcases, holiday celebrations, dinners, and peer support spaces.\n- Recreation & Social: Intramural sports leagues, culinary meetups, outdoor trips, and casual social nights across campus and NYC.\n\nCheck out Columbia Undergraduate Admissions Clubs & Organizations for a broad overview of student groups, or visit Columbia College & Engineering Student Clubs and Organizations for student life resources and contact info (engagement@columbia.edu).\n\nIf you share a bit more about what you're looking for, I can help narrow this down:\n\n- Your interests (arts, sports, career/pre-med/tech, cultural, service, etc.)\n- Whether you're looking for upcoming semester kickoffs or ongoing weekly activities\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://undergrad.admissions.columbia.edu/life/here/clubs",
+        "title": "Clubs & Organizations | Columbia Undergraduate Admissions"
+      },
+      {
+        "url": "https://www.cc-seas.columbia.edu/studentlife/resources",
+        "title": "Student Clubs and Organizations"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-12T23:42:11.771Z"
+  }
+}

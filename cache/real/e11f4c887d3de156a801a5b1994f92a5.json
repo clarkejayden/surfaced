@@ -1,0 +1,41 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "I want an app or website that shows student club events at Columbia, ideally all in one place. Is there one you'd recommend?",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 1
+  },
+  "saved_at": "2026-12-12T23:41:51.426Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "I want an app or website that shows student club events at Columbia, ideally all in one place. Is there one you'd recommend?",
+    "run": 1,
+    "text": "For a single hub of student clubs and events at Columbia University, start with LionHub .\n\n- LionHub: Built for Columbia undergraduates to browse student organizations, discover upcoming events, connect with other students, and manage club activities. It's available on the web and via the Columbia LionHub App Store listing.\n- SPS Engage: If you're in the School of Professional Studies, SPS Engage (powered by CampusGroups) acts as a central hub for SPS student clubs, events, RSVPs, tickets, and calendar syncing on web or mobile.\n- University Life Events: For broader university-wide campus happenings across spaces like Lerner Hall, Butler Library, Earl Hall, and online formats, check the Columbia University Life Events calendar.\n\nIf you share your school or program (like Columbia College, SEAS, GS, or SPS) and device type (iOS, Android, or web), I can point you to the best fit and any school-specific portals.",
+    "citations": [
+      {
+        "url": "https://universitylife.columbia.edu/events",
+        "title": "Events | University Life"
+      },
+      {
+        "url": "https://lionhub.columbia.edu/",
+        "title": "Login - Columbia University"
+      },
+      {
+        "url": "https://sps.columbia.edu/about-sps-engage",
+        "title": "Students | Student Life SPS Engage | Columbia University School of Professional Studies"
+      },
+      {
+        "url": "https://apps.apple.com/co/app/columbia-lionhub/id6789559102",
+        "title": "Columbia LionHub App Store listing"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-12T23:41:46.431Z"
+  }
+}

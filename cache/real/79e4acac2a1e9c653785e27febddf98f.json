@@ -1,0 +1,37 @@
+{
+  "key": {
+    "v": 2,
+    "engine": "chatgpt",
+    "query": "I want to find student clubs to join at Columbia as a first-year. What's the best way to find them?",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 2,
+    "model": "gpt-6.1-terra",
+    "stringChatGpt": false
+  },
+  "saved_at": "2026-12-12T23:42:52.054Z",
+  "value": {
+    "engine": "chatgpt",
+    "query": "I want to find student clubs to join at Columbia as a first-year. What's the best way to find them?",
+    "run": 2,
+    "text": "The best approach is to **browse online, then meet clubs in person**. Assuming you mean Columbia University in New York:\n\n1. **Start with Columbia’s LionHub club directory.** Search or browse for interests that sound fun, even if you haven’t tried them before. The Activities Board at Columbia also maintains a categorized list of undergraduate groups. ([lionhub.columbia.edu](https://lionhub.columbia.edu/club_signup?order=name_asc&view=all&utm_source=openai))\n2. **Go to Activities Day**, the club fair at the start of the fall semester. It’s a chance to talk with student leaders and find out what their groups actually do. Check Columbia’s orientation or student-life announcements for the date. ([gs.columbia.edu](https://www.gs.columbia.edu/content/student-organizations?utm_source=openai))\n3. **Try a few meetings before committing.** Join mailing lists and ask about the time commitment, dues, and whether there’s an application or audition. It’s fine to explore several groups and then stick with one or two you enjoy.\n\nIf you tell me a few of your interests, I can help you find specific clubs to check out.",
+    "citations": [
+      {
+        "url": "https://lionhub.columbia.edu/club_signup?order=name_asc&view=all",
+        "title": "Columbia",
+        "snippet": "([lionhub.columbia.edu](https://lionhub.columbia.edu/club_signup?order=name_asc&view=all&utm_source=openai))"
+      },
+      {
+        "url": "https://www.gs.columbia.edu/content/student-organizations",
+        "title": "Student Organizations | School of General Studies",
+        "snippet": "([gs.columbia.edu](https://www.gs.columbia.edu/content/student-organizations?utm_source=openai))"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-12T23:42:39.883Z"
+  }
+}

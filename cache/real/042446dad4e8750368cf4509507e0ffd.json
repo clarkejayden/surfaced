@@ -1,0 +1,42 @@
+{
+  "key": {
+    "v": 2,
+    "engine": "chatgpt",
+    "query": "I'm trying to keep track of club application deadlines at Columbia this week. Where can I check them?",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 2,
+    "model": "gpt-6.1-terra",
+    "stringChatGpt": false
+  },
+  "saved_at": "2026-12-12T23:43:07.529Z",
+  "value": {
+    "engine": "chatgpt",
+    "query": "I'm trying to keep track of club application deadlines at Columbia this week. Where can I check them?",
+    "run": 2,
+    "text": "Assuming you mean **Columbia University student clubs**, these are good places to check:\n\n- **Wat2Do’s Columbia club positions page** lists open roles and their deadlines, including executive, committee and volunteer positions. It’s a useful starting point, though it may not include every club application. ([columbia.wat2do.io](https://columbia.wat2do.io/positions?utm_source=openai))\n- **LionLink** is Columbia’s student-organization directory and event calendar. Search for a club, then check its page or contact its leaders about applications. ([gs.columbia.edu](https://www.gs.columbia.edu/content/student-organizations?utm_source=openai))\n- **Individual clubs’ websites and social accounts** are worth checking for the application form and the most current deadline, especially if a listing directs you there.\n\nFor a nearby example, Wat2Do lists several **Varsity Show roles due December 14**—next week—and a King’s Crown Shakespeare Troupe board role due December 16. Confirm details with the groups before applying. ([columbia.wat2do.io](https://columbia.wat2do.io/positions?utm_source=openai))",
+    "citations": [
+      {
+        "url": "https://columbia.wat2do.io/positions",
+        "title": "Columbia University Club Positions & Exec Roles | Wat2Do",
+        "snippet": "([columbia.wat2do.io](https://columbia.wat2do.io/positions?utm_source=openai))"
+      },
+      {
+        "url": "https://www.gs.columbia.edu/content/student-organizations",
+        "title": "Student Organizations | School of General Studies",
+        "snippet": "([gs.columbia.edu](https://www.gs.columbia.edu/content/student-organizations?utm_source=openai))"
+      },
+      {
+        "url": "https://columbia.wat2do.io/positions",
+        "title": "Columbia University Club Positions & Exec Roles | Wat2Do",
+        "snippet": "([columbia.wat2do.io](https://columbia.wat2do.io/positions?utm_source=openai))"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-12T23:42:55.229Z"
+  }
+}

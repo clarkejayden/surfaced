@@ -1,0 +1,37 @@
+{
+  "key": {
+    "v": 2,
+    "engine": "chatgpt",
+    "query": "app for finding campus events at Columbia for first-years",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 0,
+    "model": "gpt-6.1-terra",
+    "stringChatGpt": false
+  },
+  "saved_at": "2026-12-12T23:40:15.951Z",
+  "value": {
+    "engine": "chatgpt",
+    "query": "app for finding campus events at Columbia for first-years",
+    "run": 0,
+    "text": "Try **Columbia LionHub**, Columbia University’s app for undergraduates. You can browse campus events, find student organizations, and connect with other students. It’s available for iPhone and Android. ([apps.apple.com](https://apps.apple.com/sc/app/columbia-lionhub/id6789559102?utm_source=openai))\n\nIf you’re trying to remember a particular student-run app, it might be **The Bulletin**. It was created to help students discover Columbia club events, and first-years were its largest user group in 2023. I couldn’t confirm whether it’s still active. ([columbiaspectator.com](https://www.columbiaspectator.com/arts-and-culture/2023/09/24/student-run-app-the-bulletin-centralizes-campus-happenings/?utm_source=openai))",
+    "citations": [
+      {
+        "url": "https://apps.apple.com/sc/app/columbia-lionhub/id6789559102",
+        "title": "‎Columbia LionHub App - App Store",
+        "snippet": "([apps.apple.com](https://apps.apple.com/sc/app/columbia-lionhub/id6789559102?utm_source=openai))"
+      },
+      {
+        "url": "https://www.columbiaspectator.com/arts-and-culture/2023/09/24/student-run-app-the-bulletin-centralizes-campus-happenings/",
+        "title": "Student-run app The Bulletin centralizes campus happenings",
+        "snippet": "([columbiaspectator.com](https://www.columbiaspectator.com/arts-and-culture/2023/09/24/student-run-app-the-bulletin-centralizes-campus-happenings/?utm_source=openai))"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-12T23:40:08.632Z"
+  }
+}

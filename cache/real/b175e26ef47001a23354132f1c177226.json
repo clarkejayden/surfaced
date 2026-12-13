@@ -1,0 +1,33 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "clubs to join at Columbia for first-years",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 2
+  },
+  "saved_at": "2026-12-12T23:42:36.161Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "clubs to join at Columbia for first-years",
+    "run": 2,
+    "text": "Columbia has over 500 student organizations, and first-years can jump into almost any category right away —just keep in mind that selective pre-professional and performance groups often hold tryouts or applications at the start of the semester.\n\n### Pre-Professional & STEM\n\n- Society of Women Engineers (SWE): Great for mentorship, networking, and connecting with upperclassmen in STEM on classes and college life.\n- Women and Gender Diverse in Computer Science (WiCS) & ColorStack: Strong communities for support, career prep, and tech opportunities.\n- Columbia Multicultural Business Association (MBA) & Columbia Undergraduate Wealth Management Club: Popular entry points if you're exploring finance, business, or consulting.\n- Student Union for Sustainable Development: Good fit if you care about sustainability, climate policy, or green initiatives.\n\n### Community Service & Advocacy\n\n- Columbia Community Impact: A major hub for volunteering and local service across New York City, including campus initiatives like its food pantry.\n- Cultural & Identity Councils: Groups like the Native American Council and cultural affinity clubs offer community, events, and a welcoming space to connect with peers.\n\n### Arts, Media & Recreation\n\n- Arts and Performance Groups: Theater, music, dance, and campus publications are big ways to meet people outside your classes and dorms.\n- Intramural Athletics: Low-pressure way to stay active, play sports you already love, or try something new without varsity time commitments.\n- Culinary Societies & Niche Journals: Fun, lower-stakes options if you want a hobby or creative outlet alongside heavier coursework.\n\nYou can browse full directories and current groups through Columbia Undergraduate Admissions and the Activities Board at Columbia (ABC).\n\nIf you share your intended major or interests (like pre-med, finance, theater, or casual hobbies) and how much time you want to commit, I can narrow this down to specific clubs that fit your schedule.\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://undergrad.admissions.columbia.edu/life/here/clubs",
+        "title": "Clubs & Organizations | Columbia Undergraduate Admissions"
+      },
+      {
+        "url": "https://abc.studentgroups.columbia.edu/content/current-groups",
+        "title": "Current Groups | ABC"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-12T23:42:31.550Z"
+  }
+}

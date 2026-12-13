@@ -1,0 +1,33 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "app for finding campus events at Columbia",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 1
+  },
+  "saved_at": "2026-12-12T23:41:34.504Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "app for finding campus events at Columbia",
+    "run": 1,
+    "text": " Columbia doesn't have a single university-wide events mobile app for everyone, so your best bet depends on your school and how you like to track schedules:\n\n- Columbia SPS Engage (App Store): Best for School of Professional Studies students, staff, and faculty to browse student organizations, upcoming events, and campus resources.\n- LionHub Calendar Feeds (LionHub Calendar Subscriptions): Best for pulling public campus events or specific student club calendars straight into your phone's native calendar app (Google Calendar, Apple iCal, or Outlook).\n\nIf you share your school or affiliation (undergrad, grad, SPS, or non-student visitor) and device type (iPhone, Android, or calendar app), I can point you to the most relevant options.\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://apps.apple.com/us/app/columbia-sps-engage/id1624616558",
+        "title": "Columbia SPS Engage - App Store"
+      },
+      {
+        "url": "https://lionhub.columbia.edu/ics_helper?modal=true&embed=1&mode=set&width=850&height=550&TB_iframe=true&TB_context=Subscribe_To_Calendars",
+        "title": "Subscribe to Calendars - LionHub"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-12T23:41:31.469Z"
+  }
+}

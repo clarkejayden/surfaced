@@ -1,0 +1,29 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "club application deadlines at Columbia",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 1
+  },
+  "saved_at": "2026-12-12T23:41:19.114Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "club application deadlines at Columbia",
+    "run": 1,
+    "text": "At Columbia, club application deadlines depend on whether you're joining an existing undergraduate organization, recruiting for a pre-professional club, or starting a new student club .\n\n### Joining Existing Student Clubs\n\nMost undergraduate clubs and student organizations do not share a single campus-wide deadline. Instead, recruitment happens on each club's schedule:\n\n- Fall Semester (September – October): Most clubs hold open recruitment right around the start of classes and the Activities Fair, with application deadlines typically falling within the first few weeks of September.\n- Spring Semester (January – February): Many clubs run a smaller recruitment cycle at the start of the spring term, though some selective groups (especially pre-professional clubs) recruit primarily in the fall or on rolling schedules.\n\n### Starting a New Club (Columbia Business School)\n\nIf you are looking to found a new student club at Columbia Business School (CBS) for the 2026–2027 academic year, the Columbia Business School New Club Application Process sets fixed windows:\n\n- Fall Window (Second-Year Applicants): Opened September 8, 2026; meetings/endorsements due October 9, 2026; application closed October 30, 2026.\n- Spring Window (First-Year Applicants): Application opens January 29, 2027; all meetings and endorsements must be completed by February 26, 2027; application closes March 26, 2027.\n\n(Note: Founders cannot apply during their first or final academic semester at CBS, and at least one founding board member must have prior AVP experience with an active CBS club.)\n\nTo help you find the exact dates and steps you need, let me know:\n\n- Your school/program (Columbia College, SEAS, CBS, General Studies, or grad school)\n- Type of club (pre-professional/finance/consulting, arts/media, cultural, service, or starting a new club)\n- Whether you're joining or founding a club\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://students.business.columbia.edu/osa/sle/student-clubs/new-club-process",
+        "title": "New Club Application Process - CBS Students - Columbia University"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-12T23:41:15.034Z"
+  }
+}

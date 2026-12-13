@@ -1,0 +1,42 @@
+{
+  "key": {
+    "v": 2,
+    "engine": "chatgpt",
+    "query": "app for finding campus events at Columbia all in one place",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 0,
+    "model": "gpt-6.1-terra",
+    "stringChatGpt": false
+  },
+  "saved_at": "2026-12-12T23:40:20.390Z",
+  "value": {
+    "engine": "chatgpt",
+    "query": "app for finding campus events at Columbia all in one place",
+    "run": 0,
+    "text": "If you’re a Columbia undergraduate, try **Columbia LionHub**. It’s designed for finding campus events and student organizations, and is available on iPhone and Android. ([apps.apple.com](https://apps.apple.com/sc/app/columbia-lionhub/id6789559102?utm_source=openai))\n\nFor a broader university-wide view, check the **Columbia University Events Calendar**. It’s a website rather than an app, but it’s the university’s primary events listing. ([cuit.columbia.edu](https://www.cuit.columbia.edu/event-calendar-service?utm_source=openai))\n\nIf you’re at the School of Professional Studies, **Columbia SPS Engage** is the school’s app for events and organizations. ([sps.columbia.edu](https://sps.columbia.edu/about-sps-engage?utm_source=openai))\n\nNo single option necessarily captures every event, so LionHub plus the university calendar is a good starting combination.",
+    "citations": [
+      {
+        "url": "https://apps.apple.com/sc/app/columbia-lionhub/id6789559102",
+        "title": "‎Columbia LionHub App - App Store",
+        "snippet": "([apps.apple.com](https://apps.apple.com/sc/app/columbia-lionhub/id6789559102?utm_source=openai))"
+      },
+      {
+        "url": "https://www.cuit.columbia.edu/event-calendar-service",
+        "title": "Event Calendar Service | Columbia University Information Technology",
+        "snippet": "([cuit.columbia.edu](https://www.cuit.columbia.edu/event-calendar-service?utm_source=openai))"
+      },
+      {
+        "url": "https://sps.columbia.edu/about-sps-engage",
+        "title": "Students | Student Life SPS Engage | Columbia University School of Professional Studies",
+        "snippet": "([sps.columbia.edu](https://sps.columbia.edu/about-sps-engage?utm_source=openai))"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-12T23:40:11.149Z"
+  }
+}

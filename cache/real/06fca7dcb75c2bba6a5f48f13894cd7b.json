@@ -1,0 +1,45 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "app for finding campus events at Columbia for first-years",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 1
+  },
+  "saved_at": "2026-12-12T23:41:38.100Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "app for finding campus events at Columbia for first-years",
+    "run": 1,
+    "text": " Columbia doesn’t have a single dedicated mobile app just for first-year events . Instead, students use web portals, calendar feeds, and campus apps to track happenings around Morningside Heights in New York, NY:\n\nIf you tell me what kinds of events you're into (student clubs, orientation mixers, fitness classes, or free food), I can point you to the best Columbia channels or pages to watch for them.\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://universitylife.columbia.edu/news/university-life-weekly-get-ready-welcome-week",
+        "title": "University Life Weekly: Get ready for Welcome Week"
+      },
+      {
+        "url": "https://lionhub.columbia.edu/ics_helper?modal=true&embed=1&mode=set&width=850&height=550&TB_iframe=true&TB_context=Subscribe_To_Calendars",
+        "title": "Subscribe to Calendars - LionHub - Columbia University"
+      },
+      {
+        "url": "https://lionhub.columbia.edu/webapp/auth/login",
+        "title": "LionHub"
+      },
+      {
+        "url": "https://universitylife.columbia.edu/events",
+        "title": "University Life Weekly & Events"
+      },
+      {
+        "url": "https://play.google.com/store/apps/details?id=com.cutcom.apparmor.columbia",
+        "title": "Lion Safe"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-12T23:41:34.342Z"
+  }
+}

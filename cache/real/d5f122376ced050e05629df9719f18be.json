@@ -1,0 +1,62 @@
+{
+  "key": {
+    "v": 2,
+    "engine": "chatgpt",
+    "query": "clubs to join at Columbia for first-years",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 1,
+    "model": "gpt-6.1-terra",
+    "stringChatGpt": false
+  },
+  "saved_at": "2026-12-12T23:41:14.157Z",
+  "value": {
+    "engine": "chatgpt",
+    "query": "clubs to join at Columbia for first-years",
+    "run": 1,
+    "text": "Assuming you mean **Columbia University in NYC**, a good first-year strategy is to try one club for fun, one for community, and one connected to an interest you want to explore. You don’t need to have your career figured out.\n\n### Clubs worth checking out\n\n- **For low-pressure fun:** Columbia University Gardening Club, Games Club, Chess Club, or Gosh Yarn It. ([abc.studentgroups.columbia.edu](https://abc.studentgroups.columbia.edu/content/current-groups?utm_source=openai))\n- **For conversation and creativity:** The **Philolexian Society** is a literary and debating society; **Quiz Bowl** is an option if you love trivia. ([news.columbia.edu](https://news.columbia.edu/news/guide-columbia-student-clubs-and-how-get-involved?utm_source=openai))\n- **For tech and building:** **Application Development Initiative**, **Columbia Space Initiative**, or **Engineers Without Borders** are good places to explore project-based interests. ([abc.studentgroups.columbia.edu](https://abc.studentgroups.columbia.edu/content/current-groups?utm_source=openai))\n- **For arts and performance:** Try **Orchesis** for dance, **Columbia Musical Theater Society**, or **Columbia SLAM! Poetry**. Ask about auditions and other ways to participate. ([abc.studentgroups.columbia.edu](https://abc.studentgroups.columbia.edu/content/current-groups?utm_source=openai))\n- **For finding community:** Explore groups such as the **Black Students Organization**, **Asian American Alliance**, or **First-Generation and/or Low-Income Network**, depending on what you’re looking for. ([abc.studentgroups.columbia.edu](https://abc.studentgroups.columbia.edu/content/current-groups?utm_source=openai))\n- **For service:** Check out **Camp Kesem Columbia**, **Columbia University Red Cross**, or **Columbia University UNICEF Club**. Confirm their current recruitment and commitment requirements. ([sgb.studentgroups.columbia.edu](https://sgb.studentgroups.columbia.edu/groups?utm_source=openai))\n\n### How to get started\n\nBrowse the **Activities Board at Columbia’s current-groups directory**, then go to an activities fair and talk to members. Ask whether you can attend a meeting before committing, and whether there’s an application, audition, or weekly time requirement. Columbia notes that fairs are also a way to discover groups in person. ([abc.studentgroups.columbia.edu](https://abc.studentgroups.columbia.edu/content/current-groups?utm_source=openai))\n\nWhat are you interested in—making friends, arts, sports, tech, volunteering, or something career-related? I can narrow this down to a shortlist.",
+    "citations": [
+      {
+        "url": "https://abc.studentgroups.columbia.edu/content/current-groups",
+        "title": "Current Groups | ABC",
+        "snippet": "([abc.studentgroups.columbia.edu](https://abc.studentgroups.columbia.edu/content/current-groups?utm_source=openai))"
+      },
+      {
+        "url": "https://news.columbia.edu/news/guide-columbia-student-clubs-and-how-get-involved",
+        "title": "A Guide to Columbia Student Clubs and How to Get Involved | Columbia News",
+        "snippet": "([news.columbia.edu](https://news.columbia.edu/news/guide-columbia-student-clubs-and-how-get-involved?utm_source=openai))"
+      },
+      {
+        "url": "https://abc.studentgroups.columbia.edu/content/current-groups",
+        "title": "Current Groups | ABC",
+        "snippet": "([abc.studentgroups.columbia.edu](https://abc.studentgroups.columbia.edu/content/current-groups?utm_source=openai))"
+      },
+      {
+        "url": "https://abc.studentgroups.columbia.edu/content/current-groups",
+        "title": "Current Groups | ABC",
+        "snippet": "([abc.studentgroups.columbia.edu](https://abc.studentgroups.columbia.edu/content/current-groups?utm_source=openai))"
+      },
+      {
+        "url": "https://abc.studentgroups.columbia.edu/content/current-groups",
+        "title": "Current Groups | ABC",
+        "snippet": "([abc.studentgroups.columbia.edu](https://abc.studentgroups.columbia.edu/content/current-groups?utm_source=openai))"
+      },
+      {
+        "url": "https://sgb.studentgroups.columbia.edu/groups",
+        "title": "Groups | Student Governing Board",
+        "snippet": "([sgb.studentgroups.columbia.edu](https://sgb.studentgroups.columbia.edu/groups?utm_source=openai))"
+      },
+      {
+        "url": "https://abc.studentgroups.columbia.edu/content/current-groups",
+        "title": "Current Groups | ABC",
+        "snippet": "([abc.studentgroups.columbia.edu](https://abc.studentgroups.columbia.edu/content/current-groups?utm_source=openai))"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-12T23:41:00.981Z"
+  }
+}

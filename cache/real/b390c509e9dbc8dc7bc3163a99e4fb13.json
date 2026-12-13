@@ -1,0 +1,33 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "app for finding campus events at Columbia",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 0
+  },
+  "saved_at": "2026-12-12T23:40:08.313Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "app for finding campus events at Columbia",
+    "run": 0,
+    "text": "Columbia doesn't rely on a single standalone mobile app for all campus events, instead using its web-based University Events Calendar (Bedework) as the central hub.\n\n- University Events Calendar (Bedework): Columbia's primary listing for lectures, performances, departmental events, and public gatherings, accessible via the Columbia University Information Technology Event Calendar Service. You can export events to your personal calendar, register as a guest, or log in with a UNI to check registered events and tickets.\n\nIf you tell me whether you're looking for student club happenings, athletics or arts tickets, or an iOS/Android experience, I can point you to the best specific tools or feeds.\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://www.cuit.columbia.edu/event-calendar-service",
+        "title": "Event Calendar Service | Columbia University Information Technology"
+      },
+      {
+        "url": "https://events.columbia.edu/",
+        "title": "University Events Calendar"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-12T23:40:04.001Z"
+  }
+}

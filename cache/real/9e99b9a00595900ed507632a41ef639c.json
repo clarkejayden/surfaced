@@ -1,0 +1,41 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "I'm a student looking for club events to go to at Columbia. Where can I find them?",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 1
+  },
+  "saved_at": "2026-12-12T23:40:50.892Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "I'm a student looking for club events to go to at Columbia. Where can I find them?",
+    "run": 1,
+    "text": "You can check club news, browse over 350 recognized student groups, and find event listings through Columbia's Student Clubs and Organizations portal (which connects to LionLink).\n\nHere are a few ways to track down events:\n\n- LionLink & Student Engagement: Access group news, event information, and membership management via the Columbia Student Clubs and Organizations page. You can also reach out to engagement@columbia.edu if you need help finding specific groups.\n- University-Wide Calendars: Browse broader campus happenings and student-facing programs on the Columbia University Life Events calendar.\n- Club Directories & Socials: Look through the Columbia Undergraduate Admissions Student Groups directory to spot clubs in categories like service or special interests, then check their individual pages or Instagram accounts for weekly meetings and pop-up events.\n- Campus Flyers & Lerner Hall: Keep an eye on bulletin boards and common areas around campus—especially in Lerner Hall, a central hub for student organizations and event operations.\n\nIf you tell me what types of clubs you're into (like arts, cultural groups, career/pre-professional, sports, or service) and how soon you want to go, I can help narrow down specific groups or events to look into.\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://universitylife.columbia.edu/events",
+        "title": "Events - Columbia University Life"
+      },
+      {
+        "url": "https://undergrad.admissions.columbia.edu/life/here/clubs/listings",
+        "title": "Student Groups - Columbia Undergraduate Admissions"
+      },
+      {
+        "url": "https://www.cc-seas.columbia.edu/studentlife/resources",
+        "title": "Student Clubs and Organizations"
+      },
+      {
+        "url": "https://eventmanagement.columbia.edu/content/our-event-management-system-ems",
+        "title": "Columbia University"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-12T23:40:45.341Z"
+  }
+}

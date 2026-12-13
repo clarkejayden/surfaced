@@ -1,0 +1,37 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "club application deadlines at Columbia all in one place",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 1
+  },
+  "saved_at": "2026-12-12T23:41:24.842Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "club application deadlines at Columbia all in one place",
+    "run": 1,
+    "text": " Columbia University does not have a single master application deadline for joining existing student clubs —recruitment timelines vary by individual organization and semester (typically early fall in September and early spring in January/February). However, there are official deadlines for starting a new student club.\n\n#### New Club Recognition Deadlines (Undergraduate / Interschool)\n\nIf you are looking to form a new student organization through the Interschool Governing Board (IGB) (which covers pre-professional, academic, competitive, cultural, special interest, performance, publication, media, and performing arts groups):\n\n- Application opens: February 1\n- Application closes: March 1\n- Mid-year recognition call: November 1 (for students in programs shorter than two years, subject to resources)\n- Summer recognition: None; applications are submitted for Fall recognition\n\n#### New Club Application Deadlines (Columbia Business School)\n\nFor starting a new club at Columbia Business School (CBS) through the Office of Student Affairs, check the CBS New Club Application Process for the 2026–2027 cycle:\n\n- Fall window (Second-year applicants): Opens September 8, 2026; meetings and endorsements due October 9, 2026; closes October 30, 2026\n- Spring window (First-year applicants): Opens January 29, 2027; meetings and endorsements due February 26, 2027; closes March 26, 2027\n\n#### Joining Existing Clubs (Recruitment Windows)\n\n- Semester kickoffs: Individual clubs (especially selective pre-professional, consulting, finance, media, and performing arts groups) set their own application, info session, and interview schedules near the start of the fall and spring semesters.\n- Industry & recruiting context: General campus career and recruiting guidelines are outlined in Columbia Career Education's recruiting timeline guide.\n\nIf you share your:\n\n- School or program (Columbia College, SEAS, GS, CBS, or another graduate school)\n- Club focus (pre-professional, arts, cultural, service, or starting a new group)\n- Target term (Spring 2027 or Fall 2027)\n\nI can help you narrow down relevant resources and next steps for your specific path.\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://students.business.columbia.edu/osa/sle/student-clubs/new-club-process",
+        "title": "New Club Application Process - CBS Students"
+      },
+      {
+        "url": "https://igb.studentgroups.columbia.edu/content/new-student-group-recognition",
+        "title": "New Student Group Recognition"
+      },
+      {
+        "url": "https://www.careereducation.columbia.edu/news/essential-guide-industry-recruiting-timelines-2024-2025",
+        "title": "The Essential Guide to Industry Recruiting Timelines: 2024-2025"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-12T23:41:19.953Z"
+  }
+}

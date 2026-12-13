@@ -1,0 +1,37 @@
+{
+  "key": {
+    "v": 2,
+    "engine": "chatgpt",
+    "query": "app for finding campus events at Columbia in consulting or finance",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 2,
+    "model": "gpt-6.1-terra",
+    "stringChatGpt": false
+  },
+  "saved_at": "2026-12-12T23:43:15.281Z",
+  "value": {
+    "engine": "chatgpt",
+    "query": "app for finding campus events at Columbia in consulting or finance",
+    "run": 2,
+    "text": "**Start with LionSHARE** for Columbia career events. Its Events tab lists employer info sessions, coffee chats, career fairs, and workshops. Search for “consulting,” “finance,” or an employer’s name. ([careereducation.columbia.edu](https://www.careereducation.columbia.edu/sites/default/files/DYNS%20Single%20Page%20PDF%20Form.pdf?utm_source=openai#page=90))\n\nIf you’re at **Columbia Business School**, also check **CampusGroups** for student-club events. Its events page has Consulting and Finance tags; CBS also uses **12twenty** for career resources and recruiting. ([groups.gsb.columbia.edu](https://groups.gsb.columbia.edu/events?event_type=527233&utm_source=openai))\n\nAre you an undergrad or a Business School student? I can narrow down which one to use.",
+    "citations": [
+      {
+        "url": "https://www.careereducation.columbia.edu/sites/default/files/DYNS%20Single%20Page%20PDF%20Form.pdf#page=90",
+        "title": "COLUMBIA UNIVERSITY CENTER FOR",
+        "snippet": "([careereducation.columbia.edu](https://www.careereducation.columbia.edu/sites/default/files/DYNS%20Single%20Page%20PDF%20Form.pdf?utm_source=openai#page=90))"
+      },
+      {
+        "url": "https://groups.gsb.columbia.edu/events?event_type=527233",
+        "title": "Columbia Business School",
+        "snippet": "([groups.gsb.columbia.edu](https://groups.gsb.columbia.edu/events?event_type=527233&utm_source=openai))"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-12T23:43:07.533Z"
+  }
+}

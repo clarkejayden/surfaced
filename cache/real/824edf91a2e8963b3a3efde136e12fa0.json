@@ -1,0 +1,47 @@
+{
+  "key": {
+    "v": 2,
+    "engine": "chatgpt",
+    "query": "student club events at Columbia in consulting or finance",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 1,
+    "model": "gpt-6.1-terra",
+    "stringChatGpt": false
+  },
+  "saved_at": "2026-12-12T23:40:59.855Z",
+  "value": {
+    "engine": "chatgpt",
+    "query": "student club events at Columbia in consulting or finance",
+    "run": 1,
+    "text": "Here are upcoming **student-organized events at Columbia University** related to finance. Times are New York time.\n\n| Event | Date | What to expect |\n|---|---|---|\n| **30th Annual CSIMA Conference** | **Jan. 29, 2027, 9 a.m.–6 p.m.** | Hosted by the Columbia Student Investment Management Association: investment-management speakers, panels and networking. The event page has registration details. ([events.business.columbia.edu](https://events.business.columbia.edu/event/30th-annual-csima-conference-co-hosted-heilbrunn-center-graham-dodd-investing)) |\n| **Alleycon 2027** | **Feb. 12, 2027** | The CBS Technology Club’s conference on technology, startups and venture capital, at Cooperman Commons. Columbia student tickets outside CBS are listed at $85, with regular sales beginning Jan. 4. The event pages list different start times, so check the registration page before attending. ([groups.gsb.columbia.edu](https://groups.gsb.columbia.edu/tech/alleycon/)) |\n| **33rd Annual Private Equity Conference** | **Feb. 19, 2027** | Organized by the CBS Private Equity Club. The club says more details are forthcoming. ([groups.gsb.columbia.edu](https://groups.gsb.columbia.edu/PEC/conference/?utm_source=openai)) |\n\nFor **consulting**, I couldn’t verify a future event with a date yet. The Columbia Graduate Consulting Club announces panels, workshops and case-prep events through its newsletter, social channels and website; most non-member-exclusive events are open to nonmembers. ([consulting.studentgroups.columbia.edu](https://consulting.studentgroups.columbia.edu/content/faqs?utm_source=openai))\n\nAre you an **undergraduate, graduate student, or not a Columbia student**? I can narrow the search to events you’re eligible to attend.",
+    "citations": [
+      {
+        "url": "https://events.business.columbia.edu/event/30th-annual-csima-conference-co-hosted-heilbrunn-center-graham-dodd-investing",
+        "title": "30th Annual CSIMA Conference | Co-hosted with the Heilbrunn Center for Graham & Dodd Investing | Columbia Business School Events",
+        "snippet": "([events.business.columbia.edu](https://events.business.columbia.edu/event/30th-annual-csima-conference-co-hosted-heilbrunn-center-graham-dodd-investing)) |"
+      },
+      {
+        "url": "https://groups.gsb.columbia.edu/tech/alleycon/",
+        "title": "Alleycon 2027 | ASCEND",
+        "snippet": "([groups.gsb.columbia.edu](https://groups.gsb.columbia.edu/tech/alleycon/)) |"
+      },
+      {
+        "url": "https://groups.gsb.columbia.edu/PEC/conference/",
+        "title": "Conference - Private Equity Club | Columbia Business School",
+        "snippet": "([groups.gsb.columbia.edu](https://groups.gsb.columbia.edu/PEC/conference/?utm_source=openai)) |"
+      },
+      {
+        "url": "https://consulting.studentgroups.columbia.edu/content/faqs",
+        "title": "FAQs | Columbia Graduate Consulting Club",
+        "snippet": "([consulting.studentgroups.columbia.edu](https://consulting.studentgroups.columbia.edu/content/faqs?utm_source=openai))"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-12T23:40:42.500Z"
+  }
+}

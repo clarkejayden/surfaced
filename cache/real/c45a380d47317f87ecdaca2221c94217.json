@@ -1,0 +1,47 @@
+{
+  "key": {
+    "v": 2,
+    "engine": "chatgpt",
+    "query": "app for finding campus events at Columbia this week",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 1,
+    "model": "gpt-6.1-terra",
+    "stringChatGpt": false
+  },
+  "saved_at": "2026-12-12T23:41:43.699Z",
+  "value": {
+    "engine": "chatgpt",
+    "query": "app for finding campus events at Columbia this week",
+    "run": 1,
+    "text": "Assuming you mean **Columbia University in New York**, try **Wat2Do’s Columbia events page**. It’s a mobile-friendly website listing student-club events, performances, workshops and more; some locations require signing in. ([columbia.wat2do.io](https://columbia.wat2do.io/events?utm_source=openai))\n\nFor the rest of this week, **December 12–13**, a couple of campus events are:\n\n- **World and Jazz Music Fest** — Saturday, December 12, from 3 p.m., Wang Pavilion, Lerner Hall. Non-Columbia ID holders should register. ([mpp.music.columbia.edu](https://mpp.music.columbia.edu/events/world-and-jazz-music-fest-0?utm_source=openai))\n- **Holiday Choral Concert** — Saturday, December 12, 6–8 p.m., St. Paul’s Chapel. Free and open to the public. ([barnard.edu](https://barnard.edu/events/holiday-choral-concert?utm_source=openai))\n\nIf you’re an SPS student and prefer an actual app, **SPS Engage** lets you discover and RSVP for school events. ([sps.columbia.edu](https://sps.columbia.edu/about-sps-engage?utm_source=openai))",
+    "citations": [
+      {
+        "url": "https://columbia.wat2do.io/events",
+        "title": "Columbia University Networking and Social Opportunities",
+        "snippet": "([columbia.wat2do.io](https://columbia.wat2do.io/events?utm_source=openai))"
+      },
+      {
+        "url": "https://mpp.music.columbia.edu/events/world-and-jazz-music-fest-0",
+        "title": "World and Jazz Music Fest | Music Performance Program",
+        "snippet": "([mpp.music.columbia.edu](https://mpp.music.columbia.edu/events/world-and-jazz-music-fest-0?utm_source=openai))"
+      },
+      {
+        "url": "https://barnard.edu/events/holiday-choral-concert",
+        "title": "Holiday Choral Concert | Barnard College",
+        "snippet": "([barnard.edu](https://barnard.edu/events/holiday-choral-concert?utm_source=openai))"
+      },
+      {
+        "url": "https://sps.columbia.edu/about-sps-engage",
+        "title": "Students | Student Life SPS Engage | Columbia University School of Professional Studies",
+        "snippet": "([sps.columbia.edu](https://sps.columbia.edu/about-sps-engage?utm_source=openai))"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-12T23:41:33.890Z"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "app for finding campus events at Columbia",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 2
+  },
+  "saved_at": "2026-12-12T23:43:06.821Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "app for finding campus events at Columbia",
+    "run": 2,
+    "text": "Columbia University in New York City doesn't have a single university-wide events app for every school, though there are dedicated apps for specific programs and web calendars that cover campus-wide happenings .\n\n- Columbia SPS Engage (iOS & Android): Tailored specifically for the School of Professional Studies community to find upcoming events, RSVP, buy tickets, and browse student organizations. You can get it on the Columbia SPS Engage App Store page or Columbia SPS Engage Google Play page, and read more on the Columbia SPS Engage overview.\n- Columbia University Life Events: A mobile-friendly web feed highlighting university life and campus gatherings, available on the Columbia University Life Events page.\n- University Events Calendar Service: Columbia's main central listing where departments and organizations publish public and private campus events and ticketing, detailed on the Columbia University Information Technology Event Calendar Service page.\n\nAre you looking for specific types of events (like lectures, club mixers, arts, or sports) or a particular school or program at Columbia so I can point you to the best calendar or student group feed?\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://www.cuit.columbia.edu/event-calendar-service",
+        "title": "Event Calendar Service | Columbia University Information Technology"
+      },
+      {
+        "url": "https://apps.apple.com/us/app/columbia-sps-engage/id1624616558",
+        "title": "Columbia SPS Engage - App Store"
+      },
+      {
+        "url": "https://universitylife.columbia.edu/events",
+        "title": "Events - Columbia University Life"
+      },
+      {
+        "url": "https://play.google.com/store/apps/details?id=com.novalsys.spscolumbia&hl=en_US",
+        "title": "Columbia SPS Engage Google Play page"
+      },
+      {
+        "url": "https://sps.columbia.edu/about-sps-engage",
+        "title": "Columbia SPS Engage overview"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-12T23:43:03.239Z"
+  }
+}

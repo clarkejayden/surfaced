@@ -1,0 +1,29 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "things to do on campus at Columbia",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 0
+  },
+  "saved_at": "2026-12-12T23:40:25.331Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "things to do on campus at Columbia",
+    "run": 0,
+    "text": "At Columbia University's Morningside Heights campus in New York City, you can take in classic campus landmarks, check out live arts and exhibitions, and browse the bookstore or nearby markets .\n\n#### Landmarks & Outdoor Spots\n\n- Low Memorial Library & South Lawn: Walk the brick plazas and green lawns around Low Library's dome and columns (500 W 116th St) for classic campus architecture and open space.\n- The Thinker: Spot the bronze sculpture outside Philosophy Hall at 1150 Amsterdam Ave.\n- Columbia Greenmarket: Browse farm stands and small-batch food vendors along Broadway and W 114th St on Thursdays and Sundays (8 AM–4 PM).\n- The Forum: Stop by the public space at 601 W 125th St (open daily, 8 AM–8 PM) for seating and a place to sit down.\n\n#### Arts, Performances & Shopping\n\n- Miller Theatre: Catch contemporary music, jazz, classical, or opera performances at 2960 Broadway (box office hours Mon–Fri, 12 PM–6 PM; check Miller Theatre for upcoming showtimes).\n- Arthur Ross Architecture Gallery & Lenfest Center for the Arts: Explore architecture exhibitions at the gallery (Tue–Sat, 12 PM–6 PM) or arts programming at the Lenfest Center (615 W 129th St).\n- Columbia University Bookstore: Pick up apparel, books, and campus gear at 2922 Broadway (Mon–Fri 9 AM–6 PM, Sat–Sun 11 AM–5 PM).\n\nNote: Visitor policies and building access vary across campus buildings and Columbia University Libraries, so check ahead if you plan to go inside specific halls or libraries.\n\nTo narrow down what to do, tell me:\n\n- Who you're visiting with (solo, family, friends, or prospective student)\n- Vibe or interests (art and performances, casual walk, or food and shopping)\n- Day or time you plan to go\n\nI can tailor a quick itinerary and check relevant hours or openings for you.\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://library.columbia.edu/using-libraries/visitors.html",
+        "title": "Visitors & Partnerships | Columbia University Libraries"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-12T23:40:19.111Z"
+  }
+}

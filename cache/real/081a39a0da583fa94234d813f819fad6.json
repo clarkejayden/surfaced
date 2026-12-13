@@ -1,0 +1,33 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "I'm a student looking for club events to go to at Columbia this week. Where can I find them?",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 0
+  },
+  "saved_at": "2026-12-12T23:39:26.513Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "I'm a student looking for club events to go to at Columbia this week. Where can I find them?",
+    "run": 0,
+    "text": "You can browse campus happenings on the Columbia University Life Events calendar and check past editions of the Columbia University Life Weekly Newsletters for regular student programming.\n\nHere are a few ways to track down student club events specifically:\n\n- Columbia University Life Events: Filter campus-wide listings by date and topic to spot student group gatherings, showcases, and roundtables.\n- University Life Weekly Newsletters: Scan recent weekly recaps for recurring student activities like Low Lounge nights, performances, and study or wellness events.\n- Club social pages and group chats: Check individual student organizations' Instagram accounts, mailing lists, or group chats for last-minute meetings and finals-week hangouts.\n\nIf you tell me what types of clubs you're into (arts, sports, career, cultural, gaming, etc.) and whether you're undergrad or grad, I can help you narrow down where to look.\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://universitylife.columbia.edu/events",
+        "title": "Events - Columbia University Life"
+      },
+      {
+        "url": "https://universitylife.columbia.edu/content/university-life-weekly-newsletters",
+        "title": "University Life Weekly Newsletters"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-12T23:39:21.740Z"
+  }
+}

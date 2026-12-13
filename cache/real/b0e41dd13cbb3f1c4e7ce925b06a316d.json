@@ -1,0 +1,37 @@
+{
+  "key": {
+    "v": 2,
+    "engine": "chatgpt",
+    "query": "I want an app or website that shows student club events at Columbia, ideally all in one place. Is there one you'd recommend?",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 1,
+    "model": "gpt-6.1-terra",
+    "stringChatGpt": false
+  },
+  "saved_at": "2026-12-12T23:41:56.008Z",
+  "value": {
+    "engine": "chatgpt",
+    "query": "I want an app or website that shows student club events at Columbia, ideally all in one place. Is there one you'd recommend?",
+    "run": 1,
+    "text": "Yes—if you’re an undergraduate at Columbia University, I’d start with **Columbia LionHub**. It’s Columbia’s app for finding events and searching student organizations, and it’s available on both iPhone and Android. ([apps.apple.com](https://apps.apple.com/us/app/columbia-lionhub/id6789559102?platform=ipad&utm_source=openai))\n\nIt’s a good central starting point, though I wouldn’t assume every club event is listed there. If you’re in a graduate school, your school may have its own platform—for example, **SPS Engage** for the School of Professional Studies or **CampusGroups** for Columbia Business School. ([sps.columbia.edu](https://sps.columbia.edu/about-sps-engage?utm_source=openai))",
+    "citations": [
+      {
+        "url": "https://apps.apple.com/us/app/columbia-lionhub/id6789559102?platform=ipad",
+        "title": "‎Columbia LionHub App - App Store",
+        "snippet": "([apps.apple.com](https://apps.apple.com/us/app/columbia-lionhub/id6789559102?platform=ipad&utm_source=openai))"
+      },
+      {
+        "url": "https://sps.columbia.edu/about-sps-engage",
+        "title": "Students | Student Life SPS Engage | Columbia University School of Professional Studies",
+        "snippet": "([sps.columbia.edu](https://sps.columbia.edu/about-sps-engage?utm_source=openai))"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-12T23:41:46.540Z"
+  }
+}

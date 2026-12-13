@@ -1,0 +1,37 @@
+{
+  "key": {
+    "v": 2,
+    "engine": "chatgpt",
+    "query": "app for finding campus events at Columbia",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 1,
+    "model": "gpt-6.1-terra",
+    "stringChatGpt": false
+  },
+  "saved_at": "2026-12-12T23:41:42.922Z",
+  "value": {
+    "engine": "chatgpt",
+    "query": "app for finding campus events at Columbia",
+    "run": 1,
+    "text": "Assuming you mean **Columbia University in New York**, try **Columbia LionHub**. It’s Columbia’s app for undergraduates to find campus events and student organizations. Search for “Columbia LionHub” in the App Store or Google Play. ([play.google.com](https://play.google.com/store/apps/details?hl=en_US&id=com.novalsys.columbia&utm_source=openai))\n\nFor broader university events, Columbia also has a **University Events Calendar**. If you’re at the School of Professional Studies, **Columbia SPS Engage** lists SPS events and clubs. ([cuit.columbia.edu](https://www.cuit.columbia.edu/event-calendar-service?utm_source=openai))",
+    "citations": [
+      {
+        "url": "https://play.google.com/store/apps/details?hl=en_US&id=com.novalsys.columbia",
+        "title": "Columbia LionHub - Apps on Google Play",
+        "snippet": "([play.google.com](https://play.google.com/store/apps/details?hl=en_US&id=com.novalsys.columbia&utm_source=openai))"
+      },
+      {
+        "url": "https://www.cuit.columbia.edu/event-calendar-service",
+        "title": "Event Calendar Service | Columbia University Information Technology",
+        "snippet": "([cuit.columbia.edu](https://www.cuit.columbia.edu/event-calendar-service?utm_source=openai))"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-12T23:41:33.690Z"
+  }
+}

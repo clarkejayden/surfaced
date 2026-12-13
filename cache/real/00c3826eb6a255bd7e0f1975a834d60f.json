@@ -1,0 +1,47 @@
+{
+  "key": {
+    "v": 2,
+    "engine": "chatgpt",
+    "query": "I want to find student clubs to join at Columbia as a first-year. What's the best way to find them?",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 1,
+    "model": "gpt-6.1-terra",
+    "stringChatGpt": false
+  },
+  "saved_at": "2026-12-12T23:41:18.493Z",
+  "value": {
+    "engine": "chatgpt",
+    "query": "I want to find student clubs to join at Columbia as a first-year. What's the best way to find them?",
+    "run": 1,
+    "text": "The best approach is to **browse LionHub, then try a few clubs in person**. Assuming you mean Columbia University in New York, here’s how I’d start:\n\n1. **Search the LionHub groups directory.** Browse by interest, read club descriptions, and look for a contact or join option. ([lionhub.columbia.edu](https://lionhub.columbia.edu/club_signup?order=name_asc&view=all&utm_source=openai))\n2. **Go to an activities fair.** Columbia holds club and resource fairs in September, where you can talk with members and sign up for more information. Check orientation and campus announcements for the next fair. ([news.columbia.edu](https://news.columbia.edu/news/guide-columbia-student-clubs-and-how-get-involved?utm_source=openai))\n3. **Check the Activities Board at Columbia (ABC) list.** It organizes undergraduate clubs by category, from engineering and performance to cultural groups and special interests. ([abc.studentgroups.columbia.edu](https://abc.studentgroups.columbia.edu/content/current-groups?utm_source=openai))\n4. **Attend a few introductory meetings before committing.** Ask about the time commitment, dues, and whether there’s an application or audition. Some groups welcome beginners—for example, Columbia’s sign language club does. ([news.columbia.edu](https://news.columbia.edu/index.php/news/learn-new-language-and-culture-cu-sign?utm_source=openai))\n\nA good first-year strategy is to try **one club connected to something you already enjoy and one that’s completely new**. What kinds of things are you interested in? I can help you make a shortlist.",
+    "citations": [
+      {
+        "url": "https://lionhub.columbia.edu/club_signup?order=name_asc&view=all",
+        "title": "Columbia",
+        "snippet": "([lionhub.columbia.edu](https://lionhub.columbia.edu/club_signup?order=name_asc&view=all&utm_source=openai))"
+      },
+      {
+        "url": "https://news.columbia.edu/news/guide-columbia-student-clubs-and-how-get-involved",
+        "title": "A Guide to Columbia Student Clubs and How to Get Involved | Columbia News",
+        "snippet": "([news.columbia.edu](https://news.columbia.edu/news/guide-columbia-student-clubs-and-how-get-involved?utm_source=openai))"
+      },
+      {
+        "url": "https://abc.studentgroups.columbia.edu/content/current-groups",
+        "title": "Current Groups | ABC",
+        "snippet": "([abc.studentgroups.columbia.edu](https://abc.studentgroups.columbia.edu/content/current-groups?utm_source=openai))"
+      },
+      {
+        "url": "https://news.columbia.edu/index.php/news/learn-new-language-and-culture-cu-sign",
+        "title": "Learn a New Language and Culture With CU Sign | Columbia News",
+        "snippet": "([news.columbia.edu](https://news.columbia.edu/index.php/news/learn-new-language-and-culture-cu-sign?utm_source=openai))"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-12T23:41:08.631Z"
+  }
+}

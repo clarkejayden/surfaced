@@ -1,0 +1,37 @@
+{
+  "key": {
+    "v": 2,
+    "engine": "chatgpt",
+    "query": "clubs to join at Columbia",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 2,
+    "model": "gpt-6.1-terra",
+    "stringChatGpt": false
+  },
+  "saved_at": "2026-12-12T23:42:39.005Z",
+  "value": {
+    "engine": "chatgpt",
+    "query": "clubs to join at Columbia",
+    "run": 2,
+    "text": "Assuming you mean **Columbia University in New York**, here are some clubs worth exploring, depending on what you enjoy:\n\n- **Tech and building:** Columbia Space Initiative, Robotics Club, Application Development Initiative, or Engineers Without Borders.\n- **Debate and ideas:** Columbia Debate Society, Mock Trial, Quiz Bowl, or the Philolexian Society.\n- **Creative and performing arts:** Columbia SLAM! Poetry, Fruit Paunch Improv, Orchesis, or the Columbia Musical Theater Society.\n- **Low-key hobbies:** Chess Club, Culinary Society, Gardening Club, Gosh Yarn It, or the Science Fiction Society.\n- **Career interests:** Columbia Organization of Rising Entrepreneurs, Columbia Undergraduate Consulting Club, or the Charles Drew Pre-Medical Society.\n- **Cultural community:** African Students Association, Chinese Students Club, Alianza, or the Native American Council. ([abc.studentgroups.columbia.edu](https://abc.studentgroups.columbia.edu/content/current-groups?utm_source=openai))\n\nTo find meetings and joining information, browse **Columbia’s LionHub club directory**. Graduate and professional students can also explore the **Interschool Governing Board’s** groups; eligibility and application requirements can vary by club. ([lionhub.columbia.edu](https://lionhub.columbia.edu/club_signup?view=all&utm_source=openai))\n\nAre you an undergraduate or graduate student, and are you looking more for **friends, hobbies, career experience, or a specific interest**? I can narrow the list down.",
+    "citations": [
+      {
+        "url": "https://abc.studentgroups.columbia.edu/content/current-groups",
+        "title": "Current Groups | ABC",
+        "snippet": "([abc.studentgroups.columbia.edu](https://abc.studentgroups.columbia.edu/content/current-groups?utm_source=openai))"
+      },
+      {
+        "url": "https://lionhub.columbia.edu/club_signup?view=all",
+        "title": "Columbia",
+        "snippet": "([lionhub.columbia.edu](https://lionhub.columbia.edu/club_signup?view=all&utm_source=openai))"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-12T23:42:28.077Z"
+  }
+}

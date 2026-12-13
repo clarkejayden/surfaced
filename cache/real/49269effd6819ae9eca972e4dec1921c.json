@@ -1,0 +1,33 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "club application deadlines at Columbia",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 2
+  },
+  "saved_at": "2026-12-12T23:42:48.576Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "club application deadlines at Columbia",
+    "run": 2,
+    "text": "Club application deadlines at Columbia depend on whether you mean joining an existing club or starting a new recognized student organization, as well as which school you attend .\n\n- Joining existing undergraduate clubs: Individual clubs set their own recruitment timelines, typically right at the start of the Fall and Spring semesters (often within the first 2–4 weeks of classes), while some groups accept members rolling or year-round.\n- Starting a new undergraduate club (Columbia College / SEAS): New group recognition through Undergraduate Student Life (USL), Activities Board at Columbia (ABC), and Student Governing Board (SGB) happens once a year in the Spring semester—check the Columbia Undergraduate Student Life New Group Recognition page for exact 2027 dates once posted.\n- Starting a new Columbia Business School (CBS) club: For the 2026–2027 cycle, the Spring application window for first-year applicants opens Friday, January 29, 2027, requires meetings and endorsements by Friday, February 26, 2027, and closes Friday, March 26, 2027, according to the CBS Student Life New Club Process page.\n\nIf you share a bit more detail, I can track down exact timelines or next steps:\n\n- Joining vs. starting a club\n- Specific club type or interest (pre-professional, arts, cultural, sports, etc.)\n- Your school/program (Columbia College, SEAS, CBS, or another school)\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://students.business.columbia.edu/osa/sle/student-clubs/new-club-process",
+        "title": "New Club Application Process - CBS Students - Columbia University"
+      },
+      {
+        "url": "https://www.cc-seas.columbia.edu/student-groups/recognition",
+        "title": "Create a New Student Group"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-12T23:42:44.802Z"
+  }
+}

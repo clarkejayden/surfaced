@@ -1,0 +1,42 @@
+{
+  "key": {
+    "v": 2,
+    "engine": "chatgpt",
+    "query": "app for finding campus events at Columbia this week",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 2,
+    "model": "gpt-6.1-terra",
+    "stringChatGpt": false
+  },
+  "saved_at": "2026-12-12T23:43:16.316Z",
+  "value": {
+    "engine": "chatgpt",
+    "query": "app for finding campus events at Columbia this week",
+    "run": 2,
+    "text": "Try **Columbia LionHub**. It’s Columbia’s app for undergraduates to find campus events and student organizations, available for iPhone and Android. Open **Events** to browse what’s coming up this week. ([apps.apple.com](https://apps.apple.com/cd/app/columbia-lionhub/id6789559102?utm_source=openai))\n\nYou can also browse the **LionHub Events** page in a browser. ([lionhub.columbia.edu](https://lionhub.columbia.edu/events?event_type=16694&utm_source=openai)) If you’re an SPS student, **Columbia SPS Engage** is another option for school-specific events. ([apps.apple.com](https://apps.apple.com/us/app/columbia-sps-engage/id1624616558?utm_source=openai))",
+    "citations": [
+      {
+        "url": "https://apps.apple.com/cd/app/columbia-lionhub/id6789559102",
+        "title": "‎Columbia LionHub App - App Store",
+        "snippet": "([apps.apple.com](https://apps.apple.com/cd/app/columbia-lionhub/id6789559102?utm_source=openai))"
+      },
+      {
+        "url": "https://lionhub.columbia.edu/events?event_type=16694",
+        "title": "Columbia",
+        "snippet": "([lionhub.columbia.edu](https://lionhub.columbia.edu/events?event_type=16694&utm_source=openai)) If you’re an SPS student, **Columbia SPS Engage** is another option for school-specific events."
+      },
+      {
+        "url": "https://apps.apple.com/us/app/columbia-sps-engage/id1624616558",
+        "title": "‎Columbia SPS Engage App - App Store",
+        "snippet": "([apps.apple.com](https://apps.apple.com/us/app/columbia-sps-engage/id1624616558?utm_source=openai))"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-12T23:43:06.409Z"
+  }
+}

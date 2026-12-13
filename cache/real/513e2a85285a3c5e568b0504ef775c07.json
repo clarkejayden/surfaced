@@ -1,0 +1,41 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "I want an app or website that shows student club events at Columbia, ideally all in one place. Is there one you'd recommend?",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 2
+  },
+  "saved_at": "2026-12-12T23:43:20.799Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "I want an app or website that shows student club events at Columbia, ideally all in one place. Is there one you'd recommend?",
+    "run": 2,
+    "text": "Your best bet for an all-in-one hub for Columbia University student club events is CampusGroups .\n\nSeveral platforms cover different parts of the campus calendar in New York:\n\n- CampusGroups (Columbia University - University Life): The official campus community platform where many student clubs post meetings, workshops, mixers, and cultural events. You can browse upcoming events and manage your schedule through Columbia University CampusGroups.\n- Columbia University Life Events Calendar: A broader campus calendar covering university-wide programming, wellness workshops, speakers, and campus activities across venues like Lerner Hall and Earl Hall on the Columbia University Life Events page.\n- Columbia SPS Engage: If you are in the School of Professional Studies, this dedicated app (also powered by CampusGroups) focuses specifically on SPS student organizations and events, available on Google Play.\n\nBecause individual clubs and specific schools sometimes promote extra events on social media or separate lists, checking CampusGroups alongside the broader University Life calendar usually catches the most ground.\n\nIf you share your school or program (like Columbia College, SEAS, GS, or a graduate program) and the types of clubs you're into, I can help you narrow down where your group's events are most actively posted.",
+    "citations": [
+      {
+        "url": "https://universitylife.columbia.edu/events",
+        "title": "Events | University Life"
+      },
+      {
+        "url": "https://columbiaigb.campusgroups.com/home_login",
+        "title": "Login - Columbia University - CampusGroups"
+      },
+      {
+        "url": "https://play.google.com/store/apps/details?id=com.novalsys.spscolumbia",
+        "title": "Columbia SPS Engage - Apps on Google Play"
+      },
+      {
+        "url": "https://play.google.com/store/apps/details?id=com.novalsys.spscolumbia&hl=en_US",
+        "title": "Google Play"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-12T23:43:15.585Z"
+  }
+}

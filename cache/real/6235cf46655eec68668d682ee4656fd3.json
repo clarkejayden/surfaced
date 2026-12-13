@@ -1,0 +1,37 @@
+{
+  "key": {
+    "v": 2,
+    "engine": "chatgpt",
+    "query": "I'm trying to keep track of club application deadlines at Columbia. Where can I check them?",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 0,
+    "model": "gpt-6.1-terra",
+    "stringChatGpt": false
+  },
+  "saved_at": "2026-12-12T23:40:08.711Z",
+  "value": {
+    "engine": "chatgpt",
+    "query": "I'm trying to keep track of club application deadlines at Columbia. Where can I check them?",
+    "run": 0,
+    "text": "For Columbia University student clubs, start with the **LionHub group directory**. You can search for clubs, visit their pages and, where available, contact their officers. ([lionhub.columbia.edu](https://lionhub.columbia.edu/club_signup?utm_source=openai))\n\nFor application deadlines specifically, also check each club’s website, Instagram and mailing list—or contact its officers directly. I couldn’t verify a single comprehensive deadline calendar, so it’s worth confirming dates with the club.\n\nColumbia’s activities fairs are another place to ask about recruitment and sign up for updates. ([news.columbia.edu](https://news.columbia.edu/news/guide-columbia-student-clubs-and-how-get-involved?utm_source=openai))\n\nIf you tell me which clubs or school at Columbia you’re interested in, I can help look for their application information.",
+    "citations": [
+      {
+        "url": "https://lionhub.columbia.edu/club_signup",
+        "title": "Columbia",
+        "snippet": "([lionhub.columbia.edu](https://lionhub.columbia.edu/club_signup?utm_source=openai))"
+      },
+      {
+        "url": "https://news.columbia.edu/news/guide-columbia-student-clubs-and-how-get-involved",
+        "title": "A Guide to Columbia Student Clubs and How to Get Involved | Columbia News",
+        "snippet": "([news.columbia.edu](https://news.columbia.edu/news/guide-columbia-student-clubs-and-how-get-involved?utm_source=openai))"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-12T23:39:56.576Z"
+  }
+}

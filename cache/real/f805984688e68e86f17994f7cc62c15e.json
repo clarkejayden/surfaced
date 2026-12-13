@@ -1,0 +1,29 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "things to do on campus at Columbia in consulting or finance",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 2
+  },
+  "saved_at": "2026-12-12T23:43:28.122Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "things to do on campus at Columbia in consulting or finance",
+    "run": 2,
+    "text": "Campus life at Columbia offers plenty of clubs, workshops, and talks focused on consulting and finance—across both undergraduate groups and Columbia Business School (CBS).\n\n### Consulting Activities\n\n- Management Consulting Association (MCA): Focuses on demystifying consulting careers and guiding members through internship and full-time recruiting via CBS Student Clubs.\n- Small Business Consulting Program (SBCP): Offers hands-on, pro-bono consulting work for NYC small businesses and startups through CBS Student Clubs.\n- Case Competitions and Mock Interviews: Peer-led prep sessions, case workshops, and firm info sessions happen regularly during recruiting cycles.\n\n### Finance Activities\n\n- Columbia Student Investment Management Association (CSIMA): Combines investment training, recruiting prep, and alumni networking for aspiring investment professionals via CBS Student Clubs.\n- FinTech and Blockchain Club: Connects students to NYC's fintech and blockchain space through workshops, events, and career resources via CBS Student Clubs.\n- Columbia Entrepreneurs Organization (CEO) & Entrepreneurship Through Acquisition (ETA): Great options if you're into venture capital, startup investing, or search funds via CBS Student Clubs.\n\n### Talks & Campus Events\n\n- Silfen Leadership Series: Hosts business and market leaders on campus to share insights on strategy, leadership, and industry trends through CBS Student Clubs.\n- Employer Panels and Info Sessions: Consulting firms, investment banks, and asset managers regularly visit Morningside Heights and Manhattanville for panels, coffee chats, and recruiting events.\n\nTo point you to the most relevant options, tell me:\n\n- Your student status (undergraduate, master's, MBA, or prospective)\n- Your main focus (consulting, investing/banking, fintech, or venture)\n- Whether you want hands-on projects, case/interview prep, or speaker events\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://students.business.columbia.edu/office-of-student-affairs/student-life-and-engagement/student-clubs",
+        "title": "Student Clubs - CBS Students"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-12T23:43:23.220Z"
+  }
+}

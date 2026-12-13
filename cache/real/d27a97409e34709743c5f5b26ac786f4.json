@@ -1,0 +1,41 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "I want an app or website that shows student club events at Columbia in consulting or finance. Is there one you'd recommend?",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 0
+  },
+  "saved_at": "2026-12-12T23:40:19.769Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "I want an app or website that shows student club events at Columbia in consulting or finance. Is there one you'd recommend?",
+    "run": 0,
+    "text": " CampusGroups-powered portals are the best option at Columbia University for tracking student club events, though the exact portal you need depends on which school or program you are in.\n\nUnlike a single university-wide app, Columbia splits student organization management across school-specific platforms:\n\n- Columbia Business School (CBS) Clubs: Check the Columbia Business School Student Clubs Directory to explore over 80 professional and affinity clubs across finance, consulting, and related industries (note that CBS club membership is geared toward CBS students).\n- School of Professional Studies (SPS) Events: Use Columbia SPS Engage (hosted via CampusGroups) on web or mobile to browse upcoming events, RSVP, and sync calendars.\n- SIPA Events & Finance/Policy Groups: Browse the Columbia SIPA CampusGroups Events List to see events from groups like the Columbia Global Markets Society and Columbia Impact Investing Initiative.\n- Undergraduate Pre-Professional Clubs: Browse the Columbia Undergraduate Student Groups Directory under \"Pre-Professional\" to find undergrad consulting and finance clubs—such as Columbia Undergraduate Consulting Club, Columbia Financial Investment Group (CFIG), Columbia Quant Group, and Columbia Global Research and Consulting Group—and check their individual pages or social channels for event schedules.\n\nIf you share your school or degree level (undergrad, CBS, SIPA, SPS, etc.) and whether you lean more toward consulting or finance, I can help pinpoint the specific clubs and event channels that fit best.\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://sipa.campusgroups.com/events",
+        "title": "Events List - Columbia University"
+      },
+      {
+        "url": "https://undergrad.admissions.columbia.edu/life/here/clubs/listings",
+        "title": "Student Groups - Columbia Undergraduate Admissions"
+      },
+      {
+        "url": "https://sps.columbia.edu/about-sps-engage",
+        "title": "Student Life SPS Engage"
+      },
+      {
+        "url": "https://students.business.columbia.edu/office-of-student-affairs/student-life-and-engagement/student-clubs",
+        "title": "Columbia Business School Student Clubs Directory"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-12T23:40:14.595Z"
+  }
+}

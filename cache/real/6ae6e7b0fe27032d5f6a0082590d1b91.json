@@ -1,0 +1,57 @@
+{
+  "key": {
+    "v": 2,
+    "engine": "chatgpt",
+    "query": "club application deadlines at Columbia in consulting or finance",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 2,
+    "model": "gpt-6.1-terra",
+    "stringChatGpt": false
+  },
+  "saved_at": "2026-12-12T23:43:06.614Z",
+  "value": {
+    "engine": "chatgpt",
+    "query": "club application deadlines at Columbia in consulting or finance",
+    "run": 2,
+    "text": "As of **December 12, 2026**, the most recent published deadlines I found for these Columbia undergraduate consulting and finance clubs have passed:\n\n| Club | Area | Latest published deadline | Status |\n|---|---|---|---|\n| Columbia Global Research & Consulting Group | Social-impact consulting | **September 18, 2026, 11:59 p.m. ET** | Fall applications closed. ([columbiagrc.com](https://columbiagrc.com/recruitment?utm_source=openai)) |\n| Columbia Financial Investment Group | Finance | **September 19, 2026, 11:59 p.m.** | 2026–27 applications closed; the club says it recruits each fall. ([cfig-columbia.com](https://www.cfig-columbia.com/recruitment?utm_source=openai)) |\n| Columbia Undergraduate Wealth Management Club | Wealth and asset management | **September 19, 2026, 11:59 p.m.** | Fall applications closed; the club says it recruits analysts each semester. ([columbiawm.org](https://columbiawm.org/recruitment?utm_source=openai)) |\n| Columbia Alpha Partners | Finance | Exact date not listed | Fall 2026 applications closed. ([plums-helicon-wx7x.squarespace.com](https://plums-helicon-wx7x.squarespace.com/recruitment?utm_source=openai)) |\n\nI couldn’t verify spring 2027 deadlines for these clubs yet. For updates, try **grc@columbia.edu**, **cfig@columbia.edu**, or **alphapartners@columbia.edu**; CFIG and Alpha Partners also host events open to nonmembers. ([columbiagrc.com](https://columbiagrc.com/faq?utm_source=openai))\n\nIf you’re a **graduate student**, Columbia Graduate Consulting Club says membership has no application deadline, though it does not onboard members during winter or summer breaks. ([consulting.studentgroups.columbia.edu](https://consulting.studentgroups.columbia.edu/content/faqs?utm_source=openai))\n\nAre you looking for **undergraduate or graduate/MBA clubs**, and specifically for spring 2027?",
+    "citations": [
+      {
+        "url": "https://columbiagrc.com/recruitment",
+        "title": "Recruitment — Columbia Global Research & Consulting Group",
+        "snippet": "([columbiagrc.com](https://columbiagrc.com/recruitment?utm_source=openai)) |"
+      },
+      {
+        "url": "https://www.cfig-columbia.com/recruitment",
+        "title": "Recruitment — Columbia Financial Investment Group",
+        "snippet": "([cfig-columbia.com](https://www.cfig-columbia.com/recruitment?utm_source=openai)) |"
+      },
+      {
+        "url": "https://columbiawm.org/recruitment",
+        "title": "Columbia Undergraduate Wealth Management Club",
+        "snippet": "([columbiawm.org](https://columbiawm.org/recruitment?utm_source=openai)) |"
+      },
+      {
+        "url": "https://plums-helicon-wx7x.squarespace.com/recruitment",
+        "title": "Join — Columbia Alpha Partners - CAP",
+        "snippet": "([plums-helicon-wx7x.squarespace.com](https://plums-helicon-wx7x.squarespace.com/recruitment?utm_source=openai)) |"
+      },
+      {
+        "url": "https://columbiagrc.com/faq",
+        "title": "FAQ — Columbia Global Research & Consulting Group",
+        "snippet": "([columbiagrc.com](https://columbiagrc.com/faq?utm_source=openai))"
+      },
+      {
+        "url": "https://consulting.studentgroups.columbia.edu/content/faqs",
+        "title": "FAQs | Columbia Graduate Consulting Club",
+        "snippet": "([consulting.studentgroups.columbia.edu](https://consulting.studentgroups.columbia.edu/content/faqs?utm_source=openai))"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-12T23:42:52.059Z"
+  }
+}

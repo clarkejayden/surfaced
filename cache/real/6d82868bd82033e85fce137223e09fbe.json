@@ -1,0 +1,32 @@
+{
+  "key": {
+    "v": 2,
+    "engine": "chatgpt",
+    "query": "club application deadlines at Columbia",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 2,
+    "model": "gpt-6.1-terra",
+    "stringChatGpt": false
+  },
+  "saved_at": "2026-12-12T23:42:56.696Z",
+  "value": {
+    "engine": "chatgpt",
+    "query": "club application deadlines at Columbia",
+    "run": 2,
+    "text": "Assuming you mean **Columbia University student clubs**, deadlines depend on the club and the position. Here are a few upcoming deadlines I found; these are for **specific roles**, not necessarily general membership:\n\n| Deadline | Club | Application |\n|---|---|---|\n| **December 14, 2026** | The Varsity Show | Orchestrator and assistant orchestrator |\n| **December 16, 2026** | King’s Crown Shakespeare Troupe | Spring 2027 executive board |\n| **December 18, 2026** | Human Rights Working Group | Spring 2027 executive board roles |\n| **December 28, 2026** | Columbia Ballet Collaborative | Assistant development and PR directors |\n| **January 1, 2027** | Muslim Students Association | Social media co-chair |\n\nThese listings come from Wat2Do; check the individual club’s application for eligibility and any changes. ([columbia.wat2do.io](https://columbia.wat2do.io/positions))\n\nWhich **clubs or areas of interest** are you looking at, and are you an undergraduate or graduate student? I can narrow this down to membership applications that fit you.",
+    "citations": [
+      {
+        "url": "https://columbia.wat2do.io/positions",
+        "title": "Columbia University Club Positions & Exec Roles | Wat2Do",
+        "snippet": "([columbia.wat2do.io](https://columbia.wat2do.io/positions))"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-12T23:42:45.324Z"
+  }
+}

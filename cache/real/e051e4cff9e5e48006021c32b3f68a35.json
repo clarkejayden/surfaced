@@ -1,0 +1,42 @@
+{
+  "key": {
+    "v": 2,
+    "engine": "chatgpt",
+    "query": "club application deadlines at Columbia all in one place",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 1,
+    "model": "gpt-6.1-terra",
+    "stringChatGpt": false
+  },
+  "saved_at": "2026-12-12T23:41:35.088Z",
+  "value": {
+    "engine": "chatgpt",
+    "query": "club application deadlines at Columbia all in one place",
+    "run": 1,
+    "text": "Assuming you mean Columbia University, the closest match I found is **Wat2Do’s Columbia Club Positions page**. It lists openings and deadlines across clubs, though many are for executive-board or other specific roles rather than general membership. ([columbia.wat2do.io](https://columbia.wat2do.io/positions?utm_source=openai))\n\nAs of December 12, 2026, examples listed include:\n\n- **Dec. 18:** Human Rights Working Group — spring executive-board roles\n- **Dec. 20:** EcoReps — 2027 executive board\n- **Dec. 28:** Columbia Ballet Collaborative — assistant director roles ([columbia.wat2do.io](https://columbia.wat2do.io/positions?utm_source=openai))\n\nFor a broader directory, Columbia’s **LionHub Groups** page lists student organizations, but it isn’t a consolidated deadline calendar. ([lionhub.columbia.edu](https://lionhub.columbia.edu/club_signup?category_tags=&group_type=86707&utm_source=openai))\n\nNeither should be assumed comprehensive—check each club’s own application or social media to confirm deadlines and eligibility.",
+    "citations": [
+      {
+        "url": "https://columbia.wat2do.io/positions",
+        "title": "Columbia University Club Positions & Exec Roles | Wat2Do",
+        "snippet": "([columbia.wat2do.io](https://columbia.wat2do.io/positions?utm_source=openai))"
+      },
+      {
+        "url": "https://columbia.wat2do.io/positions",
+        "title": "Columbia University Club Positions & Exec Roles | Wat2Do",
+        "snippet": "28:** Columbia Ballet Collaborative — assistant director roles ([columbia.wat2do.io](https://columbia.wat2do.io/positions?utm_source=openai))"
+      },
+      {
+        "url": "https://lionhub.columbia.edu/club_signup?category_tags=&group_type=86707",
+        "title": "Columbia",
+        "snippet": "([lionhub.columbia.edu](https://lionhub.columbia.edu/club_signup?category_tags=&group_type=86707&utm_source=openai))"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-12T23:41:22.212Z"
+  }
+}

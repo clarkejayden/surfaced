@@ -1,0 +1,42 @@
+{
+  "key": {
+    "v": 2,
+    "engine": "chatgpt",
+    "query": "I'm looking for things to do on campus at Columbia, ideally all in one place. How do I find out what's going on?",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 2,
+    "model": "gpt-6.1-terra",
+    "stringChatGpt": false
+  },
+  "saved_at": "2026-12-12T23:43:51.199Z",
+  "value": {
+    "engine": "chatgpt",
+    "query": "I'm looking for things to do on campus at Columbia, ideally all in one place. How do I find out what's going on?",
+    "run": 2,
+    "text": "Start with the **Columbia University Events Calendar**—it’s the university’s main events listing and the closest thing to an all-in-one place. ([events.columbia.edu](https://events.columbia.edu/cal/main/showEventList.rdo;jsessionid=aypS9C8ChQpsaRN3bP7mASrVKnFsI8s2aepygOQn.calprdapp05))\n\nYou can browse by date or filter by campus, event type and audience. For things to do in person, try **Morningside** and categories such as concerts, films, performances or sports. Check each listing for registration and campus-access details. ([events.columbia.edu](https://events.columbia.edu/cal/main/showEventList.rdo;jsessionid=aypS9C8ChQpsaRN3bP7mASrVKnFsI8s2aepygOQn.calprdapp05))\n\nFor student-club activities that might not appear there, also check the **LionHub events list**. No single calendar necessarily captures everything. ([lionhub.columbia.edu](https://lionhub.columbia.edu/events))",
+    "citations": [
+      {
+        "url": "https://events.columbia.edu/cal/main/showEventList.rdo;jsessionid=aypS9C8ChQpsaRN3bP7mASrVKnFsI8s2aepygOQn.calprdapp05",
+        "title": "Columbia University Events Calendar",
+        "snippet": "([events.columbia.edu](https://events.columbia.edu/cal/main/showEventList.rdo;jsessionid=aypS9C8ChQpsaRN3bP7mASrVKnFsI8s2aepygOQn.calprdapp05))"
+      },
+      {
+        "url": "https://events.columbia.edu/cal/main/showEventList.rdo;jsessionid=aypS9C8ChQpsaRN3bP7mASrVKnFsI8s2aepygOQn.calprdapp05",
+        "title": "Columbia University Events Calendar",
+        "snippet": "([events.columbia.edu](https://events.columbia.edu/cal/main/showEventList.rdo;jsessionid=aypS9C8ChQpsaRN3bP7mASrVKnFsI8s2aepygOQn.calprdapp05))"
+      },
+      {
+        "url": "https://lionhub.columbia.edu/events",
+        "title": "Events List",
+        "snippet": "([lionhub.columbia.edu](https://lionhub.columbia.edu/events))"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-12T23:43:37.283Z"
+  }
+}

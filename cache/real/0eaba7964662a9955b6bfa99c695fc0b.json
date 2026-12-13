@@ -1,0 +1,47 @@
+{
+  "key": {
+    "v": 2,
+    "engine": "chatgpt",
+    "query": "I want to find student clubs to join at Columbia. What's the best way to find them?",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 1,
+    "model": "gpt-6.1-terra",
+    "stringChatGpt": false
+  },
+  "saved_at": "2026-12-12T23:41:17.895Z",
+  "value": {
+    "engine": "chatgpt",
+    "query": "I want to find student clubs to join at Columbia. What's the best way to find them?",
+    "run": 1,
+    "text": "If you mean **Columbia University**, start with **LionHub**, its student-organization portal. You can browse club descriptions, find groups by interest, and look for join options or officer contact information. ([esc.studentgroups.columbia.edu](https://esc.studentgroups.columbia.edu/?utm_source=openai))\n\nA good approach is to:\n\n1. **Shortlist a few clubs** on LionHub, then check their event listings or social media for an upcoming meeting. If the joining process isn’t clear, email the officers and ask.\n2. **Browse the governing-board lists** for ideas: the Activities Board groups clubs by interest, while the Interschool Governing Board lists cross-school groups. ([abc.studentgroups.columbia.edu](https://abc.studentgroups.columbia.edu/content/current-groups?utm_source=openai))\n3. **Go to an activities fair** when one is coming up. Columbia recommends the September fairs as a way to talk directly with club members. ([news.columbia.edu](https://news.columbia.edu/news/guide-columbia-student-clubs-and-how-get-involved?utm_source=openai))\n\nIf you’re a graduate student, also check your **school’s student-group directory**; some groups are school-specific, while others are open across schools. ([gsas.columbia.edu](https://www.gsas.columbia.edu/content/student-affinity-groups?utm_source=openai))\n\nWhat are you interested in, and are you an undergraduate or graduate student? I can help you narrow down some clubs.",
+    "citations": [
+      {
+        "url": "https://esc.studentgroups.columbia.edu/",
+        "title": "Engineering Student Council",
+        "snippet": "([esc.studentgroups.columbia.edu](https://esc.studentgroups.columbia.edu/?utm_source=openai))"
+      },
+      {
+        "url": "https://abc.studentgroups.columbia.edu/content/current-groups",
+        "title": "Current Groups | ABC",
+        "snippet": "([abc.studentgroups.columbia.edu](https://abc.studentgroups.columbia.edu/content/current-groups?utm_source=openai))"
+      },
+      {
+        "url": "https://news.columbia.edu/news/guide-columbia-student-clubs-and-how-get-involved",
+        "title": "A Guide to Columbia Student Clubs and How to Get Involved | Columbia News",
+        "snippet": "([news.columbia.edu](https://news.columbia.edu/news/guide-columbia-student-clubs-and-how-get-involved?utm_source=openai))"
+      },
+      {
+        "url": "https://www.gsas.columbia.edu/content/student-affinity-groups",
+        "title": "Student Affinity Groups | GSAS",
+        "snippet": "([gsas.columbia.edu](https://www.gsas.columbia.edu/content/student-affinity-groups?utm_source=openai))"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-12T23:41:06.101Z"
+  }
+}

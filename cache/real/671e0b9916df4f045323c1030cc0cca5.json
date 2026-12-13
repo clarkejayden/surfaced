@@ -1,0 +1,67 @@
+{
+  "key": {
+    "v": 2,
+    "engine": "chatgpt",
+    "query": "clubs to join at Columbia in consulting or finance",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 0,
+    "model": "gpt-6.1-terra",
+    "stringChatGpt": false
+  },
+  "saved_at": "2026-12-12T23:39:58.944Z",
+  "value": {
+    "engine": "chatgpt",
+    "query": "clubs to join at Columbia in consulting or finance",
+    "run": 0,
+    "text": "Assuming you mean **Columbia University undergrad**, these are good places to start:\n\n### Consulting\n\n- **Columbia Undergraduate Consulting Club** — a starting point for exploring consulting and practicing case interviews. ([careereducation.columbia.edu](https://www.careereducation.columbia.edu/sites/default/files/DYNS%20Single%20Page%20PDF%20Form.pdf?utm_source=openai#page=63))\n- **Columbia Global Research & Consulting (GRC)** — student-led consulting projects for organizations with a social-impact mission. A good fit if you want project experience. ([columbiagrc.com](https://columbiagrc.com/about?utm_source=openai))\n- **Columbia Consulting Group (CCG)** — works with companies and startups and offers consulting education and case practice. Check its current recruitment details directly. ([columbiaconsulting.studentgroups.columbia.edu](https://columbiaconsulting.studentgroups.columbia.edu/content/about?utm_source=openai))\n\n### Finance\n\n- **Columbia Financial Investment Group (CFIG)** — a broad introduction to finance, with speakers, workshops and networking. **Any student can join its general body**; its operating committee has a separate application. ([cfig-columbia.com](https://www.cfig-columbia.com/faq?utm_source=openai))\n- **Columbia Alpha Partners (CAP)** — worth exploring for investment banking or markets. Its Investment Banking Division covers banking fundamentals, valuation and recruiting; some events are open to nonmembers. ([columbia-alpha-partners.com](https://www.columbia-alpha-partners.com/investment-banking-division?utm_source=openai))\n- **Columbia Undergraduate Wealth Management Club** — for asset management, private banking and financial planning. ([columbiawm.org](https://columbiawm.org/?utm_source=openai))\n- **Columbia Quant Group** — for trading and quantitative finance. Its general body is open to the wider Columbia community; internal membership is selective and undergraduate-only. ([columbiaquantgroup.com](https://www.columbiaquantgroup.com/?utm_source=openai))\n- **Morningside Investment Club** — an investing and financial-literacy option open to Columbia undergraduates and graduate students. ([morningsideinvestmentclub.org](https://www.morningsideinvestmentclub.org/?utm_source=openai))\n\n**My suggested first move:** join CFIG’s general body, explore the Undergraduate Consulting Club and GRC, and add CAP or Quant Group depending on your finance interests. Check each group’s current application dates and eligibility; some have open events even if their project teams or leadership roles are selective.\n\nAre you an **undergrad or grad student**, and are you leaning toward consulting, investment banking, investing or quant?",
+    "citations": [
+      {
+        "url": "https://www.careereducation.columbia.edu/sites/default/files/DYNS%20Single%20Page%20PDF%20Form.pdf#page=63",
+        "title": "COLUMBIA UNIVERSITY CENTER FOR",
+        "snippet": "([careereducation.columbia.edu](https://www.careereducation.columbia.edu/sites/default/files/DYNS%20Single%20Page%20PDF%20Form.pdf?utm_source=openai#page=63))"
+      },
+      {
+        "url": "https://columbiagrc.com/about",
+        "title": "About Us — Columbia Global Research & Consulting Group",
+        "snippet": "([columbiagrc.com](https://columbiagrc.com/about?utm_source=openai))"
+      },
+      {
+        "url": "https://columbiaconsulting.studentgroups.columbia.edu/content/about",
+        "title": "About | Columbia Consulting Group",
+        "snippet": "([columbiaconsulting.studentgroups.columbia.edu](https://columbiaconsulting.studentgroups.columbia.edu/content/about?utm_source=openai))"
+      },
+      {
+        "url": "https://www.cfig-columbia.com/faq",
+        "title": "FAQ — Columbia Financial Investment Group",
+        "snippet": "([cfig-columbia.com](https://www.cfig-columbia.com/faq?utm_source=openai))"
+      },
+      {
+        "url": "https://www.columbia-alpha-partners.com/investment-banking-division",
+        "title": "CIBD — Columbia Alpha Partners - CAP",
+        "snippet": "([columbia-alpha-partners.com](https://www.columbia-alpha-partners.com/investment-banking-division?utm_source=openai))"
+      },
+      {
+        "url": "https://columbiawm.org/",
+        "title": "Columbia Undergraduate Wealth Management Club",
+        "snippet": "([columbiawm.org](https://columbiawm.org/?utm_source=openai))"
+      },
+      {
+        "url": "https://www.columbiaquantgroup.com/",
+        "title": "Columbia Quant Group",
+        "snippet": "([columbiaquantgroup.com](https://www.columbiaquantgroup.com/?utm_source=openai))"
+      },
+      {
+        "url": "https://www.morningsideinvestmentclub.org/",
+        "title": "Morningside Investment Club",
+        "snippet": "([morningsideinvestmentclub.org](https://www.morningsideinvestmentclub.org/?utm_source=openai))"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-12T23:39:37.006Z"
+  }
+}

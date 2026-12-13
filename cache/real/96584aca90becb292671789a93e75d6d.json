@@ -1,0 +1,33 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "app for finding campus events at Columbia all in one place",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 0
+  },
+  "saved_at": "2026-12-12T23:40:14.264Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "app for finding campus events at Columbia all in one place",
+    "run": 0,
+    "text": "The main app for finding undergraduate campus events and student organizations at Columbia is Columbia LionHub , available on the Columbia LionHub App Store.\n\nBecause different schools at Columbia run separate platforms, you may also want to check these depending on your program:\n\n- Columbia LionHub: The central app for Columbia undergraduates to browse campus events, discover student organizations, and connect with peers.\n- Columbia SPS Engage: Useful if you are looking for events tied to the School of Professional Studies.\n- MyCBS / CBS CampusGroups: Designed for Columbia Business School students to track school events and group calendars, which can also be synced via ICS feeds on the Columbia Business School CampusGroups Calendar.\n- Columbia Athletics: Helpful if you want a dedicated feed for varsity games and athletic events.\n\nIf you share your school or program (undergrad, GS, SPS, CBS, etc.) and phone OS (iOS or Android), I can point you to the exact app or calendar feed that fits best.\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://groups.gsb.columbia.edu/ics_helper?modal=true&embed=1&mode=set&width=850&height=550&TB_iframe=true&TB_context=Subscribe_To_Calendars",
+        "title": "Subscribe to Calendars - CampusGroups - Columbia University"
+      },
+      {
+        "url": "https://apps.apple.com/us/app/columbia-lionhub/id6789559102?l=zh-Hans-CN",
+        "title": "Columbia LionHub - App Store"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-12T23:40:09.119Z"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "clubs to join at Columbia in consulting or finance",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 1
+  },
+  "saved_at": "2026-12-12T23:41:06.097Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "clubs to join at Columbia in consulting or finance",
+    "run": 1,
+    "text": "At Columbia University in New York City, undergraduate students can join several pre-professional organizations focused on consulting, finance, investing, and business . You can browse the full directory on the Columbia ABC Current Groups page or view club profiles on Columbia Undergraduate Admissions.\n\n#### Consulting Clubs\n\n- Columbia Undergraduate Consulting Club: Focuses on case study workshops, networking, and hands-on consulting projects to prepare students for consulting careers.\n- Columbia Global Research and Consulting Group (GRC): Offers research and consulting experience with a global focus.\n\n#### Finance & Investing Clubs\n\n- Columbia Financial Investment Group (CFIG): Columbia's largest undergraduate finance organization, focused on financial markets, investing, and finance education.\n- Columbia Quant Group (CQG): Geared toward quantitative finance and analytical approaches to markets.\n- Columbia Venture Partners (CVP): Focuses on venture capital and early-stage investing.\n- Columbia Undergraduate Wealth Management Club: Concentrates on wealth management and personal/advisory finance.\n- Columbia Undergraduate Emerging Markets Society: Explores opportunities and market dynamics in emerging economies.\n\n#### Broader Business & Economics Organizations\n\n- Columbia Economics Society (CES): Connects students interested in economics and how it intersects with policy, business, and finance.\n- Columbia Organization of Rising Entrepreneurs (CORE): Supports student entrepreneurship, startups, and venture building.\n- Columbia Women’s Business Society (CWBS): Provides community, mentorship, and career programming for women entering business, finance, and consulting.\n- Columbia Multicultural Business Association (MBA): Supports multicultural students pursuing careers across business industries.\n\nIf you share a bit more about what you're looking for, I can help narrow this down:\n\n- Primary focus (management consulting, investment banking, quantitative finance, venture capital, etc.)\n- Experience level (brand new to the space or already prepping for recruiting)\n- Interest in community-focused groups (such as women's or multicultural business organizations)\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://undergrad.admissions.columbia.edu/studentgroup/columbia-undergraduate-consulting-club",
+        "title": "Columbia Undergraduate Consulting Club"
+      },
+      {
+        "url": "https://undergrad.admissions.columbia.edu/studentgroup/columbia-financial-investment-group-cfig",
+        "title": "Columbia Financial Investment Group (CFIG)"
+      },
+      {
+        "url": "https://abc.studentgroups.columbia.edu/content/current-groups",
+        "title": "Current Groups | ABC - Columbia University"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-12T23:41:01.263Z"
+  }
+}

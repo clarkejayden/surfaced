@@ -1,0 +1,52 @@
+{
+  "key": {
+    "v": 2,
+    "engine": "chatgpt",
+    "query": "I'm looking for things to do on campus at Columbia in consulting or finance. How do I find out what's going on?",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 0,
+    "model": "gpt-6.1-terra",
+    "stringChatGpt": false
+  },
+  "saved_at": "2026-12-12T23:40:54.073Z",
+  "value": {
+    "engine": "chatgpt",
+    "query": "I'm looking for things to do on campus at Columbia in consulting or finance. How do I find out what's going on?",
+    "run": 0,
+    "text": "The best places to look depend a little on your school, but I’d start with these:\n\n1. **Check LionSHARE’s Events tab.** If you have access through Columbia’s Center for Career Education, you can find employer info sessions, coffee chats, career fairs and workshops. Search for terms like *consulting*, *investment banking* and *asset management*. ([careereducation.columbia.edu](https://www.careereducation.columbia.edu/sites/default/files/DYNS%20Single%20Page%20PDF%20Form.pdf?utm_source=openai#page=90))\n\n2. **Follow relevant student clubs.** Columbia’s undergraduate group directory lists the **Columbia Undergraduate Consulting Club**, **Columbia Global Research and Consulting Group**, **Columbia Financial Investment Group** and **Columbia Quant Group**. Look up their mailing lists and social accounts for events and ways to get involved. The Columbia Economics Society also has an event calendar and newsletter. ([abc.studentgroups.columbia.edu](https://abc.studentgroups.columbia.edu/content/current-groups?utm_source=openai))\n\n3. **Browse the Columbia Business School events calendar.** It’s useful for talks and conferences; CBS students can also check **CampusGroups** for student events and **12twenty** for recruiting. Check each event’s registration page for eligibility. ([events.business.columbia.edu](https://events.business.columbia.edu/?utm_source=openai))\n\n4. **Use your school’s own channels, too.** For example, SPS uses **SPS Engage** for student organizations and event RSVPs. Its clubs include the Columbia Consulting Association and Columbia Investment & Finance Society. ([sps.columbia.edu](https://sps.columbia.edu/students/student-life/student-organizations?utm_source=openai))\n\nOne event to investigate: the **CSIMA investment conference on January 29, 2027**, has panels and networking focused on investment management. Its listing has a registration link; check there for location, cost and eligibility. ([events.business.columbia.edu](https://events.business.columbia.edu/event/30th-annual-csima-conference-co-hosted-heilbrunn-center-graham-dodd-investing))\n\nAre you an **undergrad, MBA, or another graduate student**? I can narrow this down to the most useful channels for you.",
+    "citations": [
+      {
+        "url": "https://www.careereducation.columbia.edu/sites/default/files/DYNS%20Single%20Page%20PDF%20Form.pdf#page=90",
+        "title": "COLUMBIA UNIVERSITY CENTER FOR",
+        "snippet": "([careereducation.columbia.edu](https://www.careereducation.columbia.edu/sites/default/files/DYNS%20Single%20Page%20PDF%20Form.pdf?utm_source=openai#page=90))"
+      },
+      {
+        "url": "https://abc.studentgroups.columbia.edu/content/current-groups",
+        "title": "Current Groups | ABC",
+        "snippet": "([abc.studentgroups.columbia.edu](https://abc.studentgroups.columbia.edu/content/current-groups?utm_source=openai))"
+      },
+      {
+        "url": "https://events.business.columbia.edu/",
+        "title": "Events Calendar | Columbia Business School Events",
+        "snippet": "([events.business.columbia.edu](https://events.business.columbia.edu/?utm_source=openai))"
+      },
+      {
+        "url": "https://sps.columbia.edu/students/student-life/student-organizations",
+        "title": "Students | Student Life Student Organizations | Columbia University School of Professional Studies",
+        "snippet": "([sps.columbia.edu](https://sps.columbia.edu/students/student-life/student-organizations?utm_source=openai))"
+      },
+      {
+        "url": "https://events.business.columbia.edu/event/30th-annual-csima-conference-co-hosted-heilbrunn-center-graham-dodd-investing",
+        "title": "30th Annual CSIMA Conference | Co-hosted with the Heilbrunn Center for Graham & Dodd Investing | Columbia Business School Events",
+        "snippet": "([events.business.columbia.edu](https://events.business.columbia.edu/event/30th-annual-csima-conference-co-hosted-heilbrunn-center-graham-dodd-investing))"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-12T23:40:33.833Z"
+  }
+}

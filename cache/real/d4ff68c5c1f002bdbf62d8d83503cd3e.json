@@ -1,0 +1,37 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "I'm trying to keep track of club application deadlines at Columbia as a first-year. Where can I check them?",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 1
+  },
+  "saved_at": "2026-12-12T23:41:31.211Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "I'm trying to keep track of club application deadlines at Columbia as a first-year. Where can I check them?",
+    "run": 1,
+    "text": "There isn’t a single master calendar for every club application deadline at Columbia University in New York, NY. Instead, individual clubs set their own recruitment timelines and post updates across a few main hubs .\n\n#### Where to Track Clubs & Deadlines\n\n- Columbia Student Groups Directory: Browse recognized clubs and link out to individual organization pages on the Columbia Student Groups site.\n- Undergraduate Admissions Club Listings: Scan categories like pre-professional, cultural, advocacy, and arts groups on the Columbia Undergraduate Admissions Student Groups page to spot clubs you want to follow.\n- Activities Day & Governing Boards: Watch for campus-wide events like Activities Day (typically early in the fall semester on Low Plaza, Butler Plaza, and College Walk) to grab QR codes, mailing list sign-ups, and application dates straight from club leaders.\n- Club Instagram & Mailing Lists: Most competitive clubs (like consulting, finance, publications, and performing arts groups) post exact application, coffee chat, and audition deadlines on their Instagram accounts and listservs right around the start of each semester.\n\n#### Quick Way to Stay Organized\n\n1. Make a short list: Pick 10–15 clubs across different interest levels (open-join vs. application-based).\n2. Follow their channels: Join their mailing lists and follow their social accounts before classes ramp up.\n3. Log deadlines as they drop: Put application, info-session, and interview/audition dates into your own calendar or spreadsheet as soon as each club announces them.\n\nIf you share the types of clubs you're eyeing (like pre-professional, arts, or campus media) and which semester you're planning ahead for, I can help you map out typical recruitment windows and put together a simple tracking template.\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://undergrad.admissions.columbia.edu/life/here/clubs/listings",
+        "title": "Student Groups - Columbia Undergraduate Admissions"
+      },
+      {
+        "url": "https://www.cc-seas.columbia.edu/student-life/announcements/activities-day-2026",
+        "title": "Activities Day 2026 | Columbia College and Columbia Engineering"
+      },
+      {
+        "url": "https://studentgroups.columbia.edu/",
+        "title": "Student Groups - Columbia University"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-12T23:41:25.938Z"
+  }
+}

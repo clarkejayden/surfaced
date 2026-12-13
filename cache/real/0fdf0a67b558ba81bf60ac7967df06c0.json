@@ -1,0 +1,52 @@
+{
+  "key": {
+    "v": 2,
+    "engine": "chatgpt",
+    "query": "I'm looking for things to do on campus at Columbia this week. How do I find out what's going on?",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 2,
+    "model": "gpt-6.1-terra",
+    "stringChatGpt": false
+  },
+  "saved_at": "2026-12-12T23:43:44.265Z",
+  "value": {
+    "engine": "chatgpt",
+    "query": "I'm looking for things to do on campus at Columbia this week. How do I find out what's going on?",
+    "run": 2,
+    "text": "Start with these three Columbia resources:\n\n- **University Events Calendar:** Browse academic, cultural and athletic events across Columbia. Most are free, and the listings say who can attend. The calendar currently warns that registrations aren’t being recorded during maintenance, so check with the organizer if you need to RSVP. ([events.columbia.edu](https://events.columbia.edu/cal/main/showEventList.rdo;jsessionid=aypS9C8ChQpsaRN3bP7mASrVKnFsI8s2aepygOQn.calprdapp05))\n- **LionLink:** Look at the student-group events calendar for club activities and organizations. ([gs.columbia.edu](https://www.gs.columbia.edu/content/student-organizations))\n- **University Life Weekly:** Check the newsletter archive for a curated roundup of student events and opportunities. ([universitylife.columbia.edu](https://universitylife.columbia.edu/content/university-life-weekly-newsletters?utm_source=openai))\n\nFor a couple of options in the **next few days**:\n\n- **Monday, December 14, 7–8 p.m.:** Free, all-levels yoga in the Earl Hall Auditorium, open to Columbia students. Bring a mat; no preregistration is required. ([religiouslife.columbia.edu](https://religiouslife.columbia.edu/events/yoga-class-51?utm_source=openai))\n- **Through Monday, December 14, 10 a.m.–4 p.m.:** *Drawn by a Columbian*, an exhibition of work by Columbia-associated cartoonists, in Butler Library’s Rare Book & Manuscript Library. ([visit.columbia.edu](https://visit.columbia.edu/events/drawn-columbian?utm_source=openai))\n\nCheck each listing before heading over for any access requirements or changes. If you tell me what kind of activities you like, I can help narrow the options down.",
+    "citations": [
+      {
+        "url": "https://events.columbia.edu/cal/main/showEventList.rdo;jsessionid=aypS9C8ChQpsaRN3bP7mASrVKnFsI8s2aepygOQn.calprdapp05",
+        "title": "Columbia University Events Calendar",
+        "snippet": "([events.columbia.edu](https://events.columbia.edu/cal/main/showEventList.rdo;jsessionid=aypS9C8ChQpsaRN3bP7mASrVKnFsI8s2aepygOQn.calprdapp05))"
+      },
+      {
+        "url": "https://www.gs.columbia.edu/content/student-organizations",
+        "title": "Student Organizations | School of General Studies",
+        "snippet": "([gs.columbia.edu](https://www.gs.columbia.edu/content/student-organizations))"
+      },
+      {
+        "url": "https://universitylife.columbia.edu/content/university-life-weekly-newsletters",
+        "title": "University Life Weekly Newsletters | University Life",
+        "snippet": "([universitylife.columbia.edu](https://universitylife.columbia.edu/content/university-life-weekly-newsletters?utm_source=openai))"
+      },
+      {
+        "url": "https://religiouslife.columbia.edu/events/yoga-class-51",
+        "title": "Yoga Class | Religious Life",
+        "snippet": "([religiouslife.columbia.edu](https://religiouslife.columbia.edu/events/yoga-class-51?utm_source=openai))"
+      },
+      {
+        "url": "https://visit.columbia.edu/events/drawn-columbian",
+        "title": "Drawn by a Columbian | Visitors Center",
+        "snippet": "([visit.columbia.edu](https://visit.columbia.edu/events/drawn-columbian?utm_source=openai))"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-12T23:43:29.181Z"
+  }
+}

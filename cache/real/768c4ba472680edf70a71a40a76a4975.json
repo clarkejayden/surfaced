@@ -1,0 +1,41 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "club application deadlines at Columbia for first-years",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 2
+  },
+  "saved_at": "2026-12-12T23:42:53.423Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "club application deadlines at Columbia for first-years",
+    "run": 2,
+    "text": " There is no single university-wide deadline for first-years to apply to clubs at Columbia University in New York City; instead, each student organization sets its own recruitment and application schedule around the fall and spring semesters.\n\n#### Typical Recruitment & Application Timelines\n\n- Fall semester (September – October): Most undergraduate clubs—including pre-professional, publication, cultural, and performing arts groups—hold their main recruitment waves, info sessions, and applications within the first two to three weeks of classes.\n- Spring semester (January – February): Many clubs run smaller spring recruitment cycles at the start of the term to fill open spots or recruit students who held off in the fall.\n- Rolling or open-membership clubs: Plenty of identity, advocacy, service, and hobby clubs on Columbia LionHub welcome new first-years year-round without a formal application deadline.\n- Starting a new group: If you want to register a brand-new student organization rather than join an existing one, undergraduate recognition through Columbia College and Columbia Engineering (CC/SEAS) follows its own multi-month review cycle (for example, recent cycles have opened in early February and closed in early March, with interviews and decisions stretching into April). (Note: Columbia Business School has a separate timeline, with first-year spring club creation windows opening in late January and closing in late March.)\n\n#### How to Track Exact Deadlines\n\n- Check club pages directly: Look up individual clubs on Columbia LionHub or their Instagram/social pages right at the start of the semester, since competitive groups (like consulting, finance, debate, or certain publications) often post tight application cutoffs in mid-September or early February.\n- Watch for semester event cutoffs: Student group programming and administrative deadlines generally wrap up around the last day of classes each term, so active recruitment rarely happens during finals or reading periods.\n\nIf you share which types of clubs you're aiming for (pre-professional, arts, publications, sports, or cultural) and which semester you're planning around, I can give you a more tailored idea of what to watch for.\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://students.business.columbia.edu/osa/sle/student-clubs/new-club-process",
+        "title": "New Club Application Process - CBS Students - Columbia University"
+      },
+      {
+        "url": "https://lionhub.columbia.edu/",
+        "title": "LionHub - Columbia University"
+      },
+      {
+        "url": "https://lionhub.columbia.edu/calendar",
+        "title": "Events Calendar - Lion Hub - Columbia University"
+      },
+      {
+        "url": "https://www.cc-seas.columbia.edu/studentlife/groups/updates",
+        "title": "Columbia College and Columbia Engineering"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-12T23:42:48.581Z"
+  }
+}

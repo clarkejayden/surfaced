@@ -1,0 +1,45 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "I'm trying to keep track of club application deadlines at Columbia. Where can I check them?",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 2
+  },
+  "saved_at": "2026-12-12T23:42:59.817Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "I'm trying to keep track of club application deadlines at Columbia. Where can I check them?",
+    "run": 2,
+    "text": "There is no single master calendar for individual club recruitment deadlines at Columbia University, so you'll need to check club pages, directories, and specific school portals directly.\n\n#### Where to Check for Club Recruitment & Deadlines\n\n- LionHub: Browse the Columbia LionHub Group Directory to find recognized student organizations across governing boards (like SGB and ABC), view group websites, and check upcoming events or recruitment notices.\n- Undergraduate Admissions Directory: Use the Columbia Undergraduate Admissions Student Groups Directory to filter organizations by category (such as pre-professional, cultural, media, or performing arts) and jump to individual group pages.\n- Individual Club Channels: Because competitive clubs—especially pre-professional, consulting, finance, and performing arts groups—set their own application and tryout schedules each semester, check each club's own website, Instagram, or mailing list for exact dates.\n\n#### Other Key Application Timelines\n\nIf you're looking for institutional or school-specific club timelines rather than joining an existing club:\n\n- Starting a New Undergraduate Group: Check the Columbia CC-SEAS Create a New Student Group page for recognition cycle dates and requirements.\n- Columbia Business School (CBS) Clubs: Check the Columbia Business School New Club Application Process page for CBS club windows (the spring window for first-year applicants opens January 29, 2027, and closes March 26, 2027).\n- Columbia University Club of NYC (Alumni/Affiliates): See membership details on The Columbia University Club Apply Now page.\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://undergrad.admissions.columbia.edu/life/here/clubs/listings",
+        "title": "Student Groups | Columbia Undergraduate Admissions"
+      },
+      {
+        "url": "https://lionhub.columbia.edu/home/groups/",
+        "title": "List Of Groups - LionHub - Columbia University"
+      },
+      {
+        "url": "https://cucny.alumni.columbia.edu/apply_now",
+        "title": "Apply Now - The Columbia University Club"
+      },
+      {
+        "url": "https://www.cc-seas.columbia.edu/student-groups/recognition",
+        "title": "Columbia CC-SEAS Create a New Student Group page"
+      },
+      {
+        "url": "https://students.business.columbia.edu/osa/sle/student-clubs/new-club-process",
+        "title": "Columbia Business School New Club Application Process page"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-12T23:42:53.485Z"
+  }
+}

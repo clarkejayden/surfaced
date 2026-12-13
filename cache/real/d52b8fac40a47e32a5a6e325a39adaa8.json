@@ -1,0 +1,53 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "I'm a student looking for club events to go to at Columbia in consulting or finance. Where can I find them?",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 0
+  },
+  "saved_at": "2026-12-12T23:39:29.777Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "I'm a student looking for club events to go to at Columbia in consulting or finance. Where can I find them?",
+    "run": 0,
+    "text": "You can find consulting and finance club events at Columbia University in New York City through your student engagement portals and directly on individual club pages. Because club calendars are often tied to academic semesters, open event listings may be quieter over winter break and pick back up in the spring.\n\n#### Campus Event Platforms\n\n#### Key Consulting & Finance Clubs to Check\n\n- Columbia Undergraduate Consulting Club: Look for info sessions, case study workshops, and networking events listed on the Columbia Undergraduate Consulting Club page or its linked club site.\n- Columbia Financial Investment Group (CFIG): Check market discussions, guest speaker series, and recruiting events through the Columbia Financial Investment Group website.\n- Columbia Women's Business Society: Watch for business, finance, and career events on the LionHub Events List.\n- Columbia Business School Clubs: If you are in CBS or looking at graduate-level events, explore club offerings and leadership talks via CBS Student Clubs and Columbia Business School Social Enterprise Student Clubs.\n\n#### Quick Ways to Catch Events You Might Miss\n\n- Club newsletters and social media: Many clubs announce open panels, case workshops, and coffee chats on Instagram, LinkedIn, or email lists before or alongside portal postings.\n- Career centers and school calendars: Check your school's career center events calendar and departmental emails for employer-hosted consulting and finance info sessions.\n\nIf you share your school or degree level (undergrad, CBS, GS, SEAS, etc.) and whether you lean more toward consulting or finance, I can help narrow down the best clubs and event channels for you.\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://undergrad.admissions.columbia.edu/studentgroup/columbia-undergraduate-consulting-club",
+        "title": "Columbia Undergraduate Consulting Club"
+      },
+      {
+        "url": "https://www.cfig-columbia.com/",
+        "title": "Columbia Financial Investment Group"
+      },
+      {
+        "url": "https://students.business.columbia.edu/office-of-student-affairs/student-life-and-engagement/student-clubs",
+        "title": "Student Clubs - CBS Students"
+      },
+      {
+        "url": "https://lionhub.columbia.edu/",
+        "title": "LionHub"
+      },
+      {
+        "url": "https://lionhub.columbia.edu/events",
+        "title": "LionHub Events List"
+      },
+      {
+        "url": "https://columbiaigb.campusgroups.com/home_login",
+        "title": "Columbia University CampusGroups"
+      },
+      {
+        "url": "https://business.columbia.edu/socialenterprise/experiential-learning/student-clubs",
+        "title": "Columbia Business School Social Enterprise Student Clubs"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-12T23:39:23.142Z"
+  }
+}

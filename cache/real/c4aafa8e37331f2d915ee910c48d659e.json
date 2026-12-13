@@ -1,0 +1,57 @@
+{
+  "key": {
+    "v": 2,
+    "engine": "chatgpt",
+    "query": "things to do on campus at Columbia",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 0,
+    "model": "gpt-6.1-terra",
+    "stringChatGpt": false
+  },
+  "saved_at": "2026-12-12T23:40:33.827Z",
+  "value": {
+    "engine": "chatgpt",
+    "query": "things to do on campus at Columbia",
+    "run": 0,
+    "text": "Assuming you mean **Columbia University in NYC**, here are some good options around its Morningside Heights campus:\n\n- **Explore the main quad:** Sit on the Low Library steps, see the Alma Mater statue, and look for the owl hidden in its folds. ([news.columbia.edu](https://news.columbia.edu/news/how-many-these-secret-spots-columbia-university-do-you-know?utm_source=openai))\n- **Take a sculpture walk:** Find Rodin’s *The Thinker* near Philosophy Hall and explore the other outdoor art. ([news.columbia.edu](https://news.columbia.edu/news/walking-tour-sculptures-and-around-columbias-morningside-campus?utm_source=openai))\n- **Visit St. Paul’s Chapel:** It’s a beautiful, quieter stop if it’s open when you’re there. ([news.columbia.edu](https://news.columbia.edu/news/take-yourself-walking-tour-columbia-universitys-morningside-campus?utm_source=openai))\n- **Browse an art exhibition:** The **Wallach Art Gallery** is at Columbia’s separate Manhattanville campus, at 615 W. 129th Street. It’s free and open to the public Wednesday–Sunday, noon–6 p.m.; check for holiday closures. ([wallach.columbia.edu](https://wallach.columbia.edu/content/plan-your-visit?utm_source=openai))\n- **Look for a performance or talk:** Columbia hosts lectures, student performances, concerts, and exhibitions—check the event listing for registration and access requirements.\n- **Make it a neighborhood outing:** Just off campus, visit the Cathedral of St. John the Divine and get a pastry across the street at Hungarian Pastry Shop. ([news.columbia.edu](https://news.columbia.edu/news/take-yourself-walking-tour-columbia-universitys-morningside-campus?utm_source=openai))\n\n**Before you go:** Morningside campus access is currently limited to active Columbia ID holders and approved guests, and some buildings have additional restrictions. A Columbia affiliate can register a guest; eligible prospective students can also register in advance for a campus tour. Access can change, so check before visiting. ([publicsafety.columbia.edu](https://publicsafety.columbia.edu/content/morningside-campus-access-levels))\n\nAre you a student looking for activities, or visiting campus for the first time?",
+    "citations": [
+      {
+        "url": "https://news.columbia.edu/news/how-many-these-secret-spots-columbia-university-do-you-know",
+        "title": "How Many of These ‘Secret’ Spots of Columbia University Do You Know? | Columbia News",
+        "snippet": "([news.columbia.edu](https://news.columbia.edu/news/how-many-these-secret-spots-columbia-university-do-you-know?utm_source=openai))"
+      },
+      {
+        "url": "https://news.columbia.edu/news/walking-tour-sculptures-and-around-columbias-morningside-campus",
+        "title": "A Walking Tour of Sculptures On and Around Columbia's Morningside Campus | Columbia News",
+        "snippet": "([news.columbia.edu](https://news.columbia.edu/news/walking-tour-sculptures-and-around-columbias-morningside-campus?utm_source=openai))"
+      },
+      {
+        "url": "https://news.columbia.edu/news/take-yourself-walking-tour-columbia-universitys-morningside-campus",
+        "title": "Take Yourself on a Walking Tour of Columbia University's Morningside Campus | Columbia News",
+        "snippet": "([news.columbia.edu](https://news.columbia.edu/news/take-yourself-walking-tour-columbia-universitys-morningside-campus?utm_source=openai))"
+      },
+      {
+        "url": "https://wallach.columbia.edu/content/plan-your-visit",
+        "title": "PLAN YOUR VISIT | Wallach Art Gallery",
+        "snippet": "([wallach.columbia.edu](https://wallach.columbia.edu/content/plan-your-visit?utm_source=openai))"
+      },
+      {
+        "url": "https://news.columbia.edu/news/take-yourself-walking-tour-columbia-universitys-morningside-campus",
+        "title": "Take Yourself on a Walking Tour of Columbia University's Morningside Campus | Columbia News",
+        "snippet": "([news.columbia.edu](https://news.columbia.edu/news/take-yourself-walking-tour-columbia-universitys-morningside-campus?utm_source=openai))"
+      },
+      {
+        "url": "https://publicsafety.columbia.edu/content/morningside-campus-access-levels",
+        "title": "Morningside Campus Access Levels and Guest Information | Public Safety",
+        "snippet": "([publicsafety.columbia.edu](https://publicsafety.columbia.edu/content/morningside-campus-access-levels))"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-12T23:40:19.772Z"
+  }
+}

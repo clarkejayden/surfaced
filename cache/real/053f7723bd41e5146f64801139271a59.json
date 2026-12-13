@@ -1,0 +1,33 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "I'm trying to keep track of club application deadlines at Columbia this week. Where can I check them?",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 1
+  },
+  "saved_at": "2026-12-12T23:41:27.725Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "I'm trying to keep track of club application deadlines at Columbia this week. Where can I check them?",
+    "run": 1,
+    "text": "Because individual clubs at Columbia set their own recruitment timelines—and December is typically finals and winter break—there isn't one single master calendar for every club's application due date. Instead, check the main hubs and portals where clubs post recruitment details and recognition timelines :\n\n- LionHub: Check individual student organization pages and event listings on Columbia's student engagement portal for recruitment announcements, info sessions, and application links.\n- Columbia College & SEAS Student Groups: Review recognition timelines and student group resources on the Columbia College & SEAS Create a New Student Group page.\n- Columbia Business School (CBS) Clubs: If you're looking at CBS student clubs or starting a new one, check the CBS Students New Club Application Process page for official application windows.\n- Direct Club Channels: Follow specific clubs directly on Instagram or check their mailing lists, as many publish application deadlines there first.\n\nIf there are specific clubs or types of organizations (like consulting, publications, or cultural groups) you're eyeing, share their names and I can look up their latest info.\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://students.business.columbia.edu/osa/sle/student-clubs/new-club-process",
+        "title": "New Club Application Process - CBS Students - Columbia University"
+      },
+      {
+        "url": "https://www.cc-seas.columbia.edu/student-groups/recognition",
+        "title": "Create a New Student Group"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-12T23:41:24.383Z"
+  }
+}

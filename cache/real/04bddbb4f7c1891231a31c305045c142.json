@@ -1,0 +1,41 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "app for finding campus events at Columbia this week",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 1
+  },
+  "saved_at": "2026-12-12T23:41:39.165Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "app for finding campus events at Columbia this week",
+    "run": 1,
+    "text": "Columbia doesn't have a single university-wide event app for every school, so the best tool depends on your affiliation—though school-specific CampusGroups apps and the central University Events Calendar cover most campus happenings:\n\n- SPS Engage (CampusGroups): Built for the School of Professional Studies to discover and RSVP for in-person or virtual events, buy tickets, and browse student clubs via mobile app or web. Details and sign-on options are on Columbia SPS Engage.\n- CBS CampusGroups: Designed for Columbia Business School affiliates to register for events and manage group calendars on iOS using a Columbia UNI and password. Download it from the CBS CampusGroups App Store page.\n- University Events Calendar (Bedework): Columbia's primary listing of university-wide events, registration, and tickets across schools and departments, accessible on mobile browsers. Overview and support details are listed on the Columbia IT Event Calendar Service page.\n- LionMail (Google) Calendar: Useful for tracking invites, reminders, and shared team or club calendars on iOS and Android via the Columbia IT LionMail Calendar guide.\n\nIf you share your school or affiliation (undergrad, grad, SPS, CBS, or visitor) and device type (iOS, Android, or web), I can point you to the most relevant platform and help filter for this week's schedule.\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://www.cuit.columbia.edu/event-calendar-service",
+        "title": "Event Calendar Service | Columbia University Information Technology"
+      },
+      {
+        "url": "https://sps.columbia.edu/about-sps-engage",
+        "title": "Student Life SPS Engage | Columbia University School of Professional Studies"
+      },
+      {
+        "url": "https://www.cuit.columbia.edu/email/lionmail/calendar",
+        "title": "LionMail (Google) Calendar | Columbia University Information Technology"
+      },
+      {
+        "url": "https://apps.apple.com/us/app/cbs-campusgroups/id1547204712",
+        "title": "CBS CampusGroups App Store page"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-12T23:41:33.744Z"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "key": {
+    "v": 2,
+    "engine": "chatgpt",
+    "query": "I want an app or website that shows student club events at Columbia this week. Is there one you'd recommend?",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 2,
+    "model": "gpt-6.1-terra",
+    "stringChatGpt": false
+  },
+  "saved_at": "2026-12-12T23:43:22.541Z",
+  "value": {
+    "engine": "chatgpt",
+    "query": "I want an app or website that shows student club events at Columbia this week. Is there one you'd recommend?",
+    "run": 2,
+    "text": "Yes—try **Wat2Do’s Columbia events page**. It lists upcoming club events alongside the organizing groups, times, and locations, so it’s a handy way to scan what’s happening this week. Some locations are only shown after sign-in. ([columbia.wat2do.io](https://columbia.wat2do.io/events?utm_source=openai))\n\nFor an official Columbia option, **Columbia LionHub** has an app for finding events and student organizations, aimed at undergraduates. ([play.google.com](https://play.google.com/store/apps/details?id=com.novalsys.columbia&utm_source=openai))",
+    "citations": [
+      {
+        "url": "https://columbia.wat2do.io/events",
+        "title": "Columbia University Networking and Social Opportunities",
+        "snippet": "([columbia.wat2do.io](https://columbia.wat2do.io/events?utm_source=openai))"
+      },
+      {
+        "url": "https://play.google.com/store/apps/details?id=com.novalsys.columbia",
+        "title": "Columbia LionHub - Apps on Google Play",
+        "snippet": "([play.google.com](https://play.google.com/store/apps/details?id=com.novalsys.columbia&utm_source=openai))"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-12T23:43:12.116Z"
+  }
+}

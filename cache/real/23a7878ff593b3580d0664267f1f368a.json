@@ -1,0 +1,37 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "I'm a student looking for club events to go to at Columbia as a first-year. Where can I find them?",
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    },
+    "run": 2
+  },
+  "saved_at": "2026-12-12T23:42:25.574Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "I'm a student looking for club events to go to at Columbia as a first-year. Where can I find them?",
+    "run": 2,
+    "text": "You can find club events at Columbia University in New York City through your student engagement hub, campus event calendars, and direct outreach to groups you want to check out . Because it's mid-December and right around finals/winter break, campus club schedules will pick back up heavily once the spring semester kicks off.\n\n- LionLink: Check the Columbia Undergraduate Student Life Clubs & Organizations page to access LionLink, browse recognized student groups, get group news, and find upcoming event listings.\n- Columbia University Life Events Calendar: Browse the Columbia University Life Events calendar for campus gatherings and mixers, including spots like Lerner Hall (2920 Broadway) and Schapiro Hall.\n- Club directory & categories: Explore the Columbia Undergraduate Admissions Clubs & Organizations page to see the range of groups—from intramural athletics, culinary societies, and investment clubs to arts, service, and cultural organizations.\n- Student Engagement team: If you're trying to track down a specific group or get pointed in the right direction as a first-year, you can reach out to Undergraduate Student Life at engagement@columbia.edu.\n- Instagram & dorm/first-year chats: Most Columbia clubs post open meetings, auditions, workshops, and social events on Instagram, and first-year peers often share flyers or invites in class/dorm group chats.\n\nIf you tell me what kinds of clubs you're into (like arts, sports, pre-professional, cultural, or service), I can help you narrow down specific groups to look up before the spring semester starts.\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://undergrad.admissions.columbia.edu/life/here/clubs",
+        "title": "Clubs & Organizations | Columbia Undergraduate Admissions"
+      },
+      {
+        "url": "https://universitylife.columbia.edu/events",
+        "title": "Events - Columbia University Life"
+      },
+      {
+        "url": "https://www.cc-seas.columbia.edu/studentlife/resources",
+        "title": "Student Clubs and Organizations"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-12T23:42:19.763Z"
+  }
+}
