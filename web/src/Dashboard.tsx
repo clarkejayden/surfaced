@@ -568,11 +568,12 @@ function Facts({ d }: { d: DashboardData }) {
       {d.facts && (
         <div className="list facts-list">
           {d.facts.map((f) => (
-            <div key={f.key} className={`li fact ${f.disagree ? "warn" : ""} ${confirmed.has(f.key) ? "confirmed" : ""}`}>
+            // Once the owner confirms a fact, the sources' disagreement is settled.
+            <div key={f.key} className={`li fact ${f.disagree && !confirmed.has(f.key) ? "warn" : ""} ${confirmed.has(f.key) ? "confirmed" : ""}`}>
               <span className="f-k">{f.label}</span>
               <span className="f-v">
                 {f.value}
-                {f.disagree && <small>Sources disagree: {f.sources.map((s) => `${s.source} ${s.value}`).join(" · ")}</small>}
+                {f.disagree && !confirmed.has(f.key) && <small>Sources disagree: {f.sources.map((s) => `${s.source} ${s.value}`).join(" · ")}</small>}
               </span>
               <span className="f-act">
                 {confirmed.has(f.key) ? (
