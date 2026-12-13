@@ -2,7 +2,7 @@ import { readFile, realpath } from "node:fs/promises";
 import { dirname, resolve } from "node:path";
 import { scoreVisibility } from "../scoring/score.js";
 import type { AnswerRecord, Business, EngineId, Prompt, SimulateFn, SnapshotSet } from "../shared/types.js";
-import { calibrateSimulator, compareBaselines } from "./calibrate.js";
+import { calibrateSimulator, compareBaselines, nameAgreement } from "./calibrate.js";
 import { demoBaseline, demoBusinesses, demoEdit, demoGenerator, demoPage, demoPrompts, demoTarget } from "./demo.js";
 import { editOrganicPage, prepareOrganic, prepareOrganicSlots, searchGeography } from "./organic.js";
 import { prepareSnapshots, resolveStringSearchLink, type PrepareOptions } from "./prepare.js";
@@ -297,6 +297,8 @@ async function main() {
     print({
       simulated_vs_real: compareBaselines(real, simulated, targetId),
       real_repeat_vs_real: repeat === undefined ? null : compareBaselines(real, repeat, targetId),
+      names: nameAgreement(real, simulated),
+      names_real_repeat: repeat === undefined ? null : nameAgreement(real, repeat),
     });
   } else {
     console.error("Usage: node --import tsx src/simulator/cli.ts demo | forecast-repeat <plan.json> | capture-organic <manifest.json> | prepare-organic <manifest.json> | prepare-forced <manifest.json> | calibrate <plan.json> | predict <plan.json> | run <plan.json> | compare <real.json> <simulated.json> [real-repeat.json] [--target <business-id>]");

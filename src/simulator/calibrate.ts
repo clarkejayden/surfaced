@@ -202,3 +202,88 @@ export async function calibrateSimulator(simulate: SimulateFn, inputs: Calibrati
   }));
   return { split, prompt_ids: [...ids], snapshot_set_id: baseline.id, seed, orders, reports };
 }
+
+/**
+ * Question by question, how alike the names are: every business either side
+ * names, not only the target. For each prompt/engine cell scored on both sides,
+ * every real answer is paired with every comparison answer:
+ * - `same_names`: names both answers give, over names either gives (1 when both name nobody);
+ * - `comparison_names_real_also_named`: of the names the comparison gives, the share the
+ *   real answer gives too (how much of what it says is real);
+ * - `real_names_comparison_also_named`: the reverse (how much of the real list it finds).
+ * Pairs average within a cell, then cells average with equal weight.
+ *
+ * `real_vs_real` scores two real answers to the same question (different runs) the
+ * same way: the most agreement anyone can expect, since real AI varies on its own.
+ * `added` and `dropped` list the businesses the comparison names more or less often
+ * than real answers, in questions' worth (summed per-cell rate differences).
+ */
+export function nameAgreement(real: AnswerRecord[], comparison: AnswerRecord[], limit = 10) {
+  const ok = (rows: AnswerRecord[] | undefined) => (rows ?? []).filter(({ status }) => status === "ok");
+  const a = group(real);
+  const b = group(comparison);
+  const mean = (xs: number[]) => (xs.length ? xs.reduce((s, x) => s + x, 0) / xs.length : null);
+  const share = (from: string[], to: string[]) => (from.length ? from.filter((x) => to.includes(x)).length / from.length : null);
+  const jaccard = (x: string[], y: string[]) => {
+    const union = new Set([...x, ...y]).size;
+    return union ? x.filter((n) => y.includes(n)).length / union : 1;
+  };
+  const cellMeans = { same: [] as number[], precision: [] as number[], recall: [] as number[], selfSame: [] as number[], selfAgain: [] as number[] };
+  const names = { real: [] as number[], comparison: [] as number[] };
+  const diff = new Map<string, number>();
+  let selfCells = 0;
+  for (const [key, realRows] of a) {
+    const r = ok(realRows);
+    const c = ok(b.get(key));
+    if (!r.length || !c.length) continue;
+    const lists = (rows: AnswerRecord[]) => rows.map((row) => [...new Set(row.businesses_mentioned_in_order)]);
+    const rl = lists(r), cl = lists(c);
+    const same: number[] = [], precision: number[] = [], recall: number[] = [];
+    for (const x of rl) {
+      for (const y of cl) {
+        same.push(jaccard(x, y));
+        const p = share(y, x), q = share(x, y);
+        if (p !== null) precision.push(p);
+        if (q !== null) recall.push(q);
+      }
+    }
+    cellMeans.same.push(mean(same)!);
+    if (precision.length) cellMeans.precision.push(mean(precision)!);
+    if (recall.length) cellMeans.recall.push(mean(recall)!);
+    names.real.push(mean(rl.map((x) => x.length))!);
+    names.comparison.push(mean(cl.map((x) => x.length))!);
+    if (rl.length > 1) {
+      selfCells++;
+      const s: number[] = [], again: number[] = [];
+      for (let i = 0; i < rl.length; i++) {
+        for (let j = i + 1; j < rl.length; j++) {
+          s.push(jaccard(rl[i]!, rl[j]!));
+          for (const [from, to] of [[rl[i]!, rl[j]!], [rl[j]!, rl[i]!]] as const) {
+            const v = share(from, to);
+            if (v !== null) again.push(v);
+          }
+        }
+      }
+      cellMeans.selfSame.push(mean(s)!);
+      if (again.length) cellMeans.selfAgain.push(mean(again)!);
+    }
+    const rate = (lists: string[][], id: string) => lists.filter((x) => x.includes(id)).length / lists.length;
+    for (const id of new Set([...rl.flat(), ...cl.flat()])) diff.set(id, (diff.get(id) ?? 0) + rate(cl, id) - rate(rl, id));
+  }
+  const round = (x: number | null) => (x === null ? null : Math.round(x * 1000) / 1000);
+  const ranked = [...diff.entries()].map(([business_id, questions]) => ({ business_id, questions: round(questions)! }));
+  return {
+    cells: cellMeans.same.length,
+    comparison_vs_real: {
+      same_names: round(mean(cellMeans.same)),
+      comparison_names_real_also_named: round(mean(cellMeans.precision)),
+      real_names_comparison_also_named: round(mean(cellMeans.recall)),
+    },
+    real_vs_real: selfCells
+      ? { cells: selfCells, same_names: round(mean(cellMeans.selfSame)), named_again: round(mean(cellMeans.selfAgain)) }
+      : null,
+    names_per_answer: { real: round(mean(names.real)), comparison: round(mean(names.comparison)) },
+    added: ranked.filter((x) => x.questions > 0).sort((x, y) => y.questions - x.questions).slice(0, limit),
+    dropped: ranked.filter((x) => x.questions < 0).sort((x, y) => x.questions - y.questions).slice(0, limit),
+  };
+}

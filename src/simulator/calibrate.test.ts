@@ -1,7 +1,7 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import type { AnswerRecord, EngineId, Prompt, SimulateFn, SnapshotSet } from "../shared/types.js";
-import { calibrateSimulator, compareBaselines } from "./calibrate.js";
+import { calibrateSimulator, compareBaselines, nameAgreement } from "./calibrate.js";
 
 function row(prompt: string, names: string[], options: Partial<AnswerRecord> = {}): AnswerRecord {
   return {
@@ -150,4 +150,32 @@ test("calibration reports why a correlation is unavailable", () => {
   assert.equal(constant.reason, "constant_mention_rates");
   assert.equal(constant.pearson_r, null);
   assert.throws(() => compareBaselines([sim("p1", ["a"])], []), /real baseline/);
+});
+
+test("name agreement compares every name per question, with real repeats as the ceiling", () => {
+  const real = [
+    row("p1", ["a", "b"]), row("p1", ["a", "c"], { run: 1 }),
+    row("p2", ["d"]), row("p2", ["x"], { run: 1, status: "error" }),
+    row("p3", ["e"]),
+  ];
+  const predicted = [sim("p1", ["a", "z"]), sim("p2", ["d", "d"]), sim("p9", ["a"])];
+  const n = nameAgreement(real, predicted);
+  // p1: {a,z} vs {a,b} and {a,c}: 1/3 each; p2: {d} vs {d}: 1. p3 has no simulation, p9 no real answer.
+  assert.equal(n.cells, 2);
+  assert.equal(n.comparison_vs_real.same_names, 0.667);
+  // Of the simulator's names, half are real on p1 and all on p2; of real names, half are found on p1.
+  assert.equal(n.comparison_vs_real.comparison_names_real_also_named, 0.75);
+  assert.equal(n.comparison_vs_real.real_names_comparison_also_named, 0.75);
+  // Only p1 has two scored real answers: {a,b} vs {a,c}.
+  assert.deepEqual(n.real_vs_real, { cells: 1, same_names: 0.333, named_again: 0.5 });
+  assert.deepEqual(n.names_per_answer, { real: 1.5, comparison: 1.5 });
+  assert.deepEqual(n.added, [{ business_id: "z", questions: 1 }]);
+  assert.deepEqual(n.dropped, [{ business_id: "b", questions: -0.5 }, { business_id: "c", questions: -0.5 }]);
+});
+
+test("name agreement counts two answers that both name nobody as the same", () => {
+  const n = nameAgreement([row("p1", []), row("p1", [], { run: 1 })], [sim("p1", [])]);
+  assert.equal(n.comparison_vs_real.same_names, 1);
+  assert.equal(n.comparison_vs_real.comparison_names_real_also_named, null);
+  assert.deepEqual(n.real_vs_real, { cells: 1, same_names: 1, named_again: null });
 });
