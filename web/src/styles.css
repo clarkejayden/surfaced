@@ -852,3 +852,18 @@ html.rp-snap { scroll-snap-type: y proximity; scroll-padding-top: 64px; }
 .rp-ascend b { font-size: 15px; }
 .rp-ascend span { font-size: 13px; color: var(--ink-2, #555); }
 .rp-ascend.on { display: grid; gap: 3px; background: #f4fbf6; border-color: #cfe9d6; }
+
+/* The Apply agent (web/src/ApplyAgent.tsx) */
+.aa { margin: 0 0 22px; padding: 18px 20px; border: 1px solid var(--line, #eee); border-radius: 16px; background: #fff; }
+.aa-ask { margin-top: 14px; }
+.aa-shots { display: grid; gap: 10px; margin-top: 14px; }
+.aa-shots.n2 { grid-template-columns: 1fr 1fr; }
+.aa-shots figure { margin: 0; }
+.aa-shots figcaption { font-size: 12px; color: var(--ink-3, #888); margin-bottom: 6px; }
+.aa-shots img { display: block; width: 100%; max-height: 260px; object-fit: cover; object-position: top; border: 1px solid var(--line, #eee); border-radius: 10px; animation: aa-in .4s ease-out; }
+@keyframes aa-in { from { opacity: 0; transform: translateY(4px); } to { opacity: 1; transform: none; } }
+.aa-pr { display: flex; align-items: center; gap: 12px; margin-top: 14px; padding: 12px 14px; border: 1px solid #cfe9d6; background: #effaf2; border-radius: 12px; }
+.aa-pr > div { flex: 1; display: grid; gap: 2px; }
+.aa-pr small { color: var(--ink-3, #666); font-size: 12px; }
+.aa-done { margin-top: 14px; font-size: 14px; }
+.aa-done p { margin: 0 0 6px; }
