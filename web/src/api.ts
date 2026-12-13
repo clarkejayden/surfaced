@@ -18,6 +18,28 @@ export async function getReport(id: string): Promise<DashboardData> {
   return r.json();
 }
 
+export type JourneyStep = "change" | "live" | "google" | "recheck" | "done";
+export interface JourneyView {
+  journey: import("../../src/pipeline/journey.js").Journey | null;
+  step: JourneyStep;
+  recheck_at: string | null;
+}
+
+async function journeyCall(path: string, init?: RequestInit): Promise<JourneyView> {
+  const r = await fetch(`/api/journey/${path}`, init);
+  const body = await r.json().catch(() => ({}));
+  if (!r.ok) throw new Error((body as { error?: string }).error ?? `HTTP ${r.status}`);
+  return body as JourneyView;
+}
+
+/** The business's fix journey (what they changed, and how far it's got). */
+export const getJourney = (businessId: string) => journeyCall(encodeURIComponent(businessId));
+/** "I've made my change": we look for it on the page and in Google right away. */
+export const startJourney = (businessId: string, body: Record<string, unknown>) =>
+  journeyCall(encodeURIComponent(businessId), { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify(body) });
+export const verifyJourney = (businessId: string) => journeyCall(`${encodeURIComponent(businessId)}/verify`, { method: "POST" });
+export const resetJourney = (businessId: string) => journeyCall(encodeURIComponent(businessId), { method: "DELETE" });
+
 /** Answer the question a run is waiting on (asked inside the check). */
 export async function answerQuestion(runId: string, questionId: string, value: string): Promise<void> {
   const r = await fetch(`/api/runs/${runId}/answer`, {
