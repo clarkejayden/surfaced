@@ -541,3 +541,48 @@ mark.them { background: none; color: inherit; font-weight: 600; }
 .s-full { display: flex; align-items: center; gap: 8px; margin-top: 10px; font-size: 13px; color: var(--ink-2); cursor: pointer; }
 .s-full input { accent-color: var(--you); width: 15px; height: 15px; margin: 0; }
 .s-full b { color: var(--ink); font-weight: 600; }
+
+/* ---------- Polish pass (pre-publish checklist) ---------- */
+/* 1-2. Headlines wrap in balanced lines; paragraphs avoid one-word last lines. */
+h1, h2, h3, .hello h1, .s-head h2 { text-wrap: balance; }
+p, li, .hello-s, .s-lead { text-wrap: pretty; }
+/* 3. Numbers that change or line up use fixed-width digits, so they don't jitter. */
+.t-v, .w-tile b, .w-bars em, .pc-eff b, .fd-ba b, .pstatus, .num, td, .bench em { font-variant-numeric: tabular-nums; }
+/* 4. Keyboard users get a clear focus ring; mouse clicks don't. */
+:focus { outline: none; }
+:focus-visible { outline: 2px solid var(--you); outline-offset: 2px; border-radius: 6px; }
+.pill-btn:focus-visible, .sm-btn:focus-visible, .act:focus-visible, .ask:focus-visible { border-radius: 999px; }
+.s-form:has(:focus-visible) { border-color: #cfc6fa; }
+.s-form input:focus-visible { outline: none; }
+/* 5. Press feedback on every button, even before the JS spring loads. */
+button:not(:disabled):active, .pill-btn:active, .act:active { transform: scale(.97); }
+button { -webkit-tap-highlight-color: transparent; touch-action: manipulation; }
+/* 6. Hover styles only where there is a real pointer (no sticky hover on phones). */
+@media (hover: none) {
+  .window:hover { transform: none; box-shadow: 0 30px 70px -20px rgba(20,17,42,.18), 0 2px 6px rgba(0,0,0,.04); }
+  .tile:hover, .s-tag:hover { border-color: var(--line); }
+}
+/* 7. Text selection and the caret in brand colour. */
+::selection { background: var(--lav-soft); color: #14112a; }
+input, textarea { caret-color: var(--you); }
+/* 8. Anchor jumps land below the sticky bar. */
+section[id], [id].block { scroll-margin-top: 84px; }
+/* 9. Links and buttons say what they are. */
+a, button, summary, label { cursor: pointer; }
+button:disabled { cursor: not-allowed; opacity: .55; }
+/* 10. Images never overflow their box. */
+img { max-width: 100%; }
+/* 11. Light UI declared, so form controls and scrollbars match. */
+:root { color-scheme: light; }
+/* 12. Reduced motion: no smooth scroll, no transitions, no marquee. */
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
+}
+@media (max-width: 860px) {
+  /* 13. 16px inputs, so iPhones don't zoom the page when you tap the form. */
+  input, select, textarea { font-size: 16px !important; }
+  /* 14. Thumb-sized targets: at least 44px tall. */
+  .pill-btn, .sm-btn, .act, .rail nav a, .rail-new { min-height: 44px; }
+  .sb-in .pill-btn { min-height: 40px; }
+}

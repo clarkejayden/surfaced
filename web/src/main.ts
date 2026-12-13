@@ -101,7 +101,9 @@ const brand = () => `<div class="brand"><span class="mark">S</span>urfaced</div>
 // lavender for the next step and violet only for "you". Illustrations are
 // unDraw (MIT), recoloured to the brand palette.
 
-const ill = (name: string, alt = "") => `<img class="ill" src="/illustrations/${name}.svg" alt="${alt}" loading="lazy" />`;
+/** Illustrations below the fold load lazily; the hero one loads first (it's the largest thing on screen). */
+const ill = (name: string, alt = "", eager = false) =>
+  `<img class="ill" src="/illustrations/${name}.svg" alt="${alt}" decoding="async" ${eager ? 'fetchpriority="high"' : 'loading="lazy"'} />`;
 
 /** The site's top bar: the app's hairline bar, with the brand and one CTA. */
 function siteBar(opts: { links?: boolean; cta?: boolean } = {}) {
@@ -143,7 +145,7 @@ function renderStart(error?: string) {
         <p class="s-meta">Free · About two minutes · Nothing is published</p>
         <label class="s-full"><input type="checkbox" id="full" form="start-form" /><span><b>Full audit</b> · all 50 questions on Google AI Mode and ChatGPT, 3 runs each · about 8 minutes</span></label>
       </div>
-      <div class="s-hero-art">${ill("location-search", "Someone searching a map for a place to eat")}</div>
+      <div class="s-hero-art">${ill("location-search", "Someone searching a map for a place to eat", true)}</div>
     </section>
 
     <section class="s-asks" aria-label="Questions guests ask">
