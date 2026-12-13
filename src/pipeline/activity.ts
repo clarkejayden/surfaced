@@ -50,7 +50,18 @@ export type Activity =
       said: string | null;
       /** The confirmed fact. */
       truth: string;
-    };
+    }
+  /** The agent that identifies the business, at work: a lookup, a page read, a decision. */
+  | { kind: "agent"; action: "search" | "read" | "note"; text: string }
+  /** The agent needs the owner: the check waits until they answer (POST /api/runs/:id/answer). */
+  | { kind: "question"; id: string; title: string; description?: string; options: QuestionOption[] }
+  | { kind: "answered"; id: string; label: string };
+
+export interface QuestionOption {
+  value: string;
+  label: string;
+  description?: string;
+}
 
 const NAMES_SHOWN = 5;
 const SOURCES_SHOWN = 4;

@@ -21,7 +21,7 @@
  *   POST /api/monitor/:business/watch    -> { weekly?, day?, hour?, business_name?, website? } weekly schedule
  *   POST /api/monitor/run-due            -> start the weekly checks that are due (hourly scheduled function)
  *   POST /api/facts/:business { draft, facts } -> confirm the owner's facts, save them, check AI against them now
- *   POST /api/lookup { query }           -> find the business on Google Maps and guess its kind, for the start page's questions
+ *   POST /api/runs/:id/answer { question_id, value } -> answer the question a run is waiting on (the agent's, inside the check)
  *   POST /api/simulate { report, text }  -> predicted before/after for an owner's change (2a simulator)
  *
  * Without engine keys, a run replays the sample dashboard with a paced feed,
@@ -35,6 +35,7 @@ import { answerActivity, type Activity } from "../../src/pipeline/activity.js";
 import type { FactSheetDraft } from "../../src/accuracy/factsheet.js";
 import type { DashboardData } from "../../src/pipeline/dashboard.js";
 import { pickEngines, runOnboarding } from "../../src/pipeline/run.js";
+import type { Question } from "../../src/pipeline/identify.js";
 import { isProfileId, type ProfileId } from "../../src/pipeline/profiles.js";
 import { loadPrompts } from "../../src/shared/prompts.js";
 import { testChange, TestChangeError } from "../../src/pipeline/test-change.js";
@@ -59,6 +60,8 @@ interface Run {
   sockets: Set<WebSocket>;
   result?: DashboardData;
   error?: string;
+  /** The question the run is waiting on, if any, and how to answer it. */
+  pending?: { id: string; question: Question; answer: (value: string) => void };
 }
 const runs = new Map<string, Run>();
 
@@ -133,6 +136,29 @@ async function replaySample(runId: string): Promise<DashboardData> {
   return data;
 }
 
+/** How long a run waits for the owner before taking the first option. */
+const ANSWER_WAIT_MS = 10 * 60_000;
+
+/** Ask the owner inside the check: the question goes out as an event and the run waits for POST /answer. */
+function asker(runId: string) {
+  return (question: Question) =>
+    new Promise<string>((resolve) => {
+      const run = runs.get(runId)!;
+      const id = crypto.randomUUID().slice(0, 8);
+      const done = (value: string) => {
+        clearTimeout(timer);
+        if (run.pending?.id !== id) return;
+        run.pending = undefined;
+        const label = question.options.find((o) => o.value === value)?.label ?? value;
+        emit(runId, "scrape", `You picked ${label}`, { kind: "answered", id, label } satisfies Activity);
+        resolve(value);
+      };
+      const timer = setTimeout(() => done(question.options[0]?.value ?? ""), ANSWER_WAIT_MS);
+      run.pending = { id, question, answer: done };
+      emit(runId, "scrape", question.title, { kind: "question", id, ...question } satisfies Activity);
+    });
+}
+
 async function startRun(runId: string, body: { business: string; website?: string; mode?: "fast" | "full"; fresh?: boolean; profile?: ProfileId }) {
   const run = runs.get(runId)!;
   try {
@@ -141,6 +167,7 @@ async function startRun(runId: string, body: { business: string; website?: strin
       : await runOnboarding({
           ...body,
           emit: (step, message, data) => emit(runId, step, message, data),
+          ask: asker(runId),
           onBatch: async (batch) => (await import("../../src/pipeline/audit-store.js")).saveBatch(batch),
         });
     run.status = "done";
@@ -148,7 +175,7 @@ async function startRun(runId: string, body: { business: string; website?: strin
     const d = run.result as DashboardData;
     if (!run.sample && d?.business?.id) {
       const { ensureWatch } = await import("../../src/pipeline/watch.js");
-      await ensureWatch(d.business.id, d.business.name, body.website ?? d.business.website, d.profile).catch(() => undefined);
+      await ensureWatch(d.business.id, d.business.name, d.business.website ?? body.website, d.profile).catch(() => undefined);
     }
   } catch (err) {
     run.status = "error";
@@ -182,7 +209,19 @@ export default async (req: Request) => {
   if (one) {
     const run = runs.get(one[1]!);
     if (!run) return json({ error: "unknown run" }, 404);
-    return json({ status: run.status, sample: run.sample, result: run.result, error: run.error });
+    return json({ status: run.status, sample: run.sample, result: run.result, error: run.error, question: run.pending && { id: run.pending.id, ...run.pending.question } });
+  }
+
+  const answer = url.pathname.match(/^\/api\/runs\/([\w-]+)\/answer$/);
+  if (answer && req.method === "POST") {
+    const run = runs.get(answer[1]!);
+    if (!run) return json({ error: "unknown run" }, 404);
+    const body = (await req.json().catch(() => ({}))) as { question_id?: unknown; value?: unknown };
+    if (!run.pending || run.pending.id !== body.question_id) return json({ error: "That question has already been answered" }, 409);
+    const value = String(body.value ?? "");
+    if (!run.pending.question.options.some((o) => o.value === value)) return json({ error: "Pick one of the options" }, 400);
+    run.pending.answer(value);
+    return json({ ok: true });
   }
 
   const events = url.pathname.match(/^\/api\/runs\/([\w-]+)\/events$/);
@@ -382,14 +421,6 @@ export default async (req: Request) => {
       accuracy: report.measured > 0 ? twob.accuracyView(report) : undefined,
       checked: results.filter((r) => !r.skipped).length,
     });
-  }
-
-  if (url.pathname === "/api/lookup" && req.method === "POST") {
-    const body = (await req.json().catch(() => ({}))) as { query?: unknown };
-    const query = String(body.query ?? "").trim();
-    if (!query) return json({ error: "query is required" }, 400);
-    const { lookupBusiness } = await import("../../src/pipeline/lookup.js");
-    return json(await lookupBusiness(query));
   }
 
   if (url.pathname === "/api/simulate" && req.method === "POST") {
