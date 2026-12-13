@@ -177,7 +177,8 @@ async function runTool(name: string, input: Record<string, unknown>, io: Identif
       const query = String(input.query ?? "");
       const near = String(input.near ?? "").trim();
       io.note(`Looking up “${query}” on Google Maps${near ? ` near ${near}` : ""}`, { kind: "agent", action: "search", text: query });
-      const places = await searchPlaces(query, near ? { location: near } : NEW_YORK).catch(() => [] as SearchPlace[]);
+      // String's place search needs coordinates as well as a place name: without them it finds nothing.
+      const places = await searchPlaces(query, near ? { location: near, coordinates: NEW_YORK.coordinates } : NEW_YORK).catch(() => [] as SearchPlace[]);
       return { text: places.length ? places.slice(0, 8).map((p, i) => `${i + 1}. ${placeLine(p)}`).join("\n") : "No places found." };
     }
     case "read_webpage": {

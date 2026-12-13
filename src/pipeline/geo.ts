@@ -53,10 +53,9 @@ const asMapPlace = (p: SearchPlace, at: LatLng): MapPlace => ({ name: p.name, la
 /** The business and up to `max` rivals on a map (looked up a few at a time). */
 export async function competitorMap(you: SearchPlace | undefined, rivals: SearchPlace[], max = 12, fetchFn: typeof fetch = fetch): Promise<CompetitorMap> {
   const look = async (p: SearchPlace) => (p.address ? geocode(p.address, fetchFn) : null);
-  const mine = you ? await look(you) : null;
+  // All at once: the map has a few seconds on screen, and one address at a time took too long.
   const picked = rivals.filter((r) => r.address).slice(0, max);
-  const spots: Array<LatLng | null> = [];
-  for (let i = 0; i < picked.length; i += 4) spots.push(...(await Promise.all(picked.slice(i, i + 4).map(look))));
+  const [mine, ...spots] = await Promise.all([you ? look(you) : Promise.resolve(null), ...picked.map(look)]);
   const placed = picked.flatMap((p, i) => (spots[i] ? [asMapPlace(p, spots[i]!)] : []));
   // Rivals far from the business (a chain's other branch, a mis-match) would stretch the map: keep those within ~3 km.
   const near = mine ? placed.filter((p) => Math.abs(p.lat - mine.lat) < 0.03 && Math.abs(p.lng - mine.lng) < 0.04) : placed;

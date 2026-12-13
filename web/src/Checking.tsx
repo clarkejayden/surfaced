@@ -283,8 +283,8 @@ export function Checking({ run, onDone, onFail }: { run: CheckRun; onDone: (d: D
     if (findings.stage <= shown) return;
     const now = performance.now();
     let until = shownSince.current + 3500;
-    // The map step: wait up to 7s for the map, and once it's there, leave it up for 4.5s.
-    if (shown === 1) until = mapSeen.current === null ? shownSince.current + 7000 : Math.max(until, mapSeen.current + 4500);
+    // The map step: wait up to 9s for the map, and once it's there, leave it up for 4.5s.
+    if (shown === 1) until = mapSeen.current === null ? shownSince.current + 9000 : Math.max(until, mapSeen.current + 4500);
     const t = window.setTimeout(() => {
       shownSince.current = performance.now();
       setShown((n) => n + 1);
@@ -350,7 +350,7 @@ export function Checking({ run, onDone, onFail }: { run: CheckRun; onDone: (d: D
             labels={{ searching: "Asking AI…", searched: "Asked AI", workingMixed: "Checking…" }}
           />
         </details>
-        <FindingsPanel f={findings} me={findings.me} />
+        <FindingsPanel f={findings} me={findings.me} mapLate={!!findings.map && view.stage > 1} />
       </div>
       {full ? <p className="fine scan-foot">Full audit: all 50 guest questions on Google AI Mode and ChatGPT, three times each.</p> : null}
     </main>
@@ -473,7 +473,7 @@ function AnswerStage({ f }: { f: Findings }) {
   );
 }
 
-function FindingsPanel({ f, me }: { f: Findings; me: string }) {
+function FindingsPanel({ f, me, mapLate }: { f: Findings; me: string; mapLate?: boolean }) {
   const rivals = useMemo(() => [...f.rivals].sort((x, y) => y[1] - x[1]).slice(0, 4), [f.rivals]);
   const sites = useMemo(() => [...f.sites].sort((x, y) => y[1] - x[1]).slice(0, 6), [f.sites]);
   const max = rivals[0]?.[1] ?? 1;
@@ -490,6 +490,13 @@ function FindingsPanel({ f, me }: { f: Findings; me: string }) {
       <div className="h-1.5 overflow-hidden rounded-full bg-muted" role="progressbar" aria-valuenow={Math.round(pct)} aria-valuemin={0} aria-valuemax={100}>
         <div className="h-full rounded-full bg-you transition-[width] duration-500 ease-out" style={{ width: `${pct}%` }} />
       </div>
+
+      {mapLate && f.map && (
+        <div className="fd-sec">
+          <h3 className="flex items-center gap-1.5"><MapPin className="size-3" /> Around you</h3>
+          <CompetitorMap map={f.map} height={220} labels={3} />
+        </div>
+      )}
 
       {f.facts.length > 0 && <FactsFound facts={f.facts} />}
 
