@@ -1,0 +1,19 @@
+{
+  "key": "beat_the_bomb_brooklyn/2026-12-13T00-35-20-188Z",
+  "business_id": "beat_the_bomb_brooklyn",
+  "business_name": "Beat The Bomb Brooklyn",
+  "created_at": "2026-12-13T00:35:20.188Z",
+  "area": "Brooklyn",
+  "mode": "fast",
+  "engines": [
+    "google_ai_mode"
+  ],
+  "runs": 1,
+  "counts": {
+    "answers": 10,
+    "ok": 10,
+    "errors": 0,
+    "named_target": 4
+  },
+  "facts": []
+}

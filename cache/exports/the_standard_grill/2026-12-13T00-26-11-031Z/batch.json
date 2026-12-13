@@ -1,0 +1,68 @@
+{
+  "key": "the_standard_grill/2026-12-13T00-26-11-031Z",
+  "business_id": "the_standard_grill",
+  "business_name": "The Standard Grill",
+  "created_at": "2026-12-13T00:26:11.031Z",
+  "area": "the Meatpacking District",
+  "mode": "fast",
+  "engines": [
+    "google_ai_mode"
+  ],
+  "runs": 1,
+  "counts": {
+    "answers": 10,
+    "ok": 10,
+    "errors": 0,
+    "named_target": 1
+  },
+  "facts": [
+    {
+      "question_id": "address",
+      "label": "correct",
+      "said": "848 Washington St",
+      "truth": "848 Washington St"
+    },
+    {
+      "question_id": "phone",
+      "label": "correct",
+      "said": "2126454100",
+      "truth": "2126454100"
+    },
+    {
+      "question_id": "hours_close_fri",
+      "label": "correct",
+      "said": "01:00",
+      "truth": "01:00"
+    },
+    {
+      "question_id": "hours_open_mon",
+      "label": "correct",
+      "said": "open 07:00-23:00",
+      "truth": "open 07:00-23:00"
+    },
+    {
+      "question_id": "price",
+      "label": "correct",
+      "said": "$29-$52",
+      "truth": "$29-$52"
+    },
+    {
+      "question_id": "reservations",
+      "label": "correct",
+      "said": "yes (resy, phone, website)",
+      "truth": "yes (website)"
+    },
+    {
+      "question_id": "vegetarian",
+      "label": "correct",
+      "said": "yes",
+      "truth": "yes"
+    },
+    {
+      "question_id": "accessibility",
+      "label": "correct",
+      "said": "yes",
+      "truth": "yes"
+    }
+  ]
+}
