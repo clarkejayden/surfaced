@@ -26,7 +26,11 @@
  *   POST /api/journey/:business/scan     -> read the site again now and look for the change in Google
  *   POST /api/journey/:business/ignore   -> "that's not my change": keep watching for the real one
  *   POST /api/diagnose { business, area, answers, recheck? } -> { run_id }: why AI still leaves the business out, and what's in reach
- *   POST /api/apply-agent { business, fix } -> { run_id }: the Apply agent (asks where the site lives, opens a PR / hands over / guides)
+ *   GET  /api/connect/github?key=        -> GitHub sign-in for this browser's connection key (the owner's own account)
+ *   GET  /api/connect/github/callback    -> stores the owner's token under the key, closes the window
+ *   GET  /api/connect/github/status?key= -> { ready (sign-in set up), connected, login }
+ *   POST /api/site-check { url, site_key? } -> { loaded, builder, found }: what the site is built with, and whether the Surfaced line is on it
+ *   POST /api/apply-agent { business, fix, connection_key? } -> { run_id }: the Apply agent (asks where the site lives, opens a PR / hands over / guides)
  *   POST /api/runs/:id/answer { question_id, value } -> answer the question a run is waiting on (the agent's, inside the check)
  *   POST /api/simulate { report, text }  -> 202 { job_id }
  *   GET  /api/simulate/:job_id           -> simulation status and completed result
@@ -308,13 +312,43 @@ export default async (req: Request) => {
     return json({ run_id: runId }, 202);
   }
 
+  // Connect your GitHub: the owner's own account, for the Apply agent.
+  if (url.pathname.startsWith("/api/connect/github")) {
+    const conn = await import("../../src/apply/connections.js");
+    const key = url.searchParams.get("key") ?? url.searchParams.get("state") ?? "";
+    if (url.pathname === "/api/connect/github/status") {
+      const c = conn.validKey(key) ? await conn.getConnection(key) : undefined;
+      return json({ ready: conn.githubOAuthReady(), connected: !!c, login: c?.login });
+    }
+    if (!conn.githubOAuthReady()) return json({ error: "GitHub sign-in isn't set up on this server (GITHUB_CLIENT_ID / GITHUB_CLIENT_SECRET)" }, 503);
+    if (!conn.validKey(key)) return json({ error: "Missing connection key" }, 400);
+    if (url.pathname === "/api/connect/github") return Response.redirect(conn.githubAuthorizeUrl(key, url.origin), 302);
+    if (url.pathname === "/api/connect/github/callback") {
+      const page = (title: string, text: string) =>
+        new Response(`<!doctype html><meta charset="utf-8"><title>${title}</title><body style="font:16px system-ui;padding:40px;text-align:center"><h2>${title}</h2><p>${text}</p><script>try{window.opener&&window.opener.postMessage({surfaced:"github-connected"},location.origin)}catch(e){}setTimeout(function(){window.close()},1200)</script></body>`, { headers: { "content-type": "text/html; charset=utf-8" } });
+      const code = url.searchParams.get("code");
+      if (!code) return page("GitHub wasn't connected", "You can close this window and try again.");
+      try {
+        const { token, login } = await conn.exchangeGitHubCode(code, url.origin);
+        await conn.putConnection(key, { provider: "github", token, login, connected_at: new Date().toISOString() });
+        return page("GitHub connected", `${login ? `Signed in as @${login}. ` : ""}You can close this window: the agent carries on.`);
+      } catch (err) {
+        console.error("[connect/github]", err instanceof Error ? err.message : err);
+        return page("GitHub wasn't connected", "Something went wrong. Close this window and try again.");
+      }
+    }
+  }
+
   // The Apply agent (Ascend): asks the owner what it needs, then applies one fix, live.
   if (url.pathname === "/api/apply-agent" && req.method === "POST") {
     const body = (await req.json().catch(() => ({}))) as Record<string, unknown>;
     const str = (x: unknown, n = 400) => (typeof x === "string" ? x.slice(0, n) : "");
     const b = (body.business ?? {}) as Record<string, unknown>;
     const f = (body.fix ?? {}) as Record<string, unknown>;
+    const conn = await import("../../src/apply/connections.js");
+    const key = conn.validKey(body.connection_key) ? body.connection_key : undefined;
     const input = {
+      connection_key: key,
       business: { id: str(b.id, 120), name: str(b.name, 120), website: /^https?:\/\//.test(str(b.website)) ? str(b.website) : undefined },
       fix: { id: str(f.id, 120), title: str(f.title, 200), why: str(f.why, 600) || undefined, where: str(f.where, 120), text: str(f.text, 4000) },
     };
@@ -326,7 +360,15 @@ export default async (req: Request) => {
       try {
         const { applyWithAgent } = await import("../../src/apply/agent.js");
         emit(runId, "scrape", "Getting ready to apply your fix");
-        run.result = (await applyWithAgent(input, { note: (m, a) => emit(runId, "scrape", m, a), ask: asker(runId) })) as unknown as DashboardData;
+        const { gitHub } = await import("../../src/apply/github.js");
+        const deps = {
+          connectedGitHub: async () => {
+            const c = key ? await conn.getConnection(key) : undefined;
+            return c ? { github: gitHub(c.token), login: c.login } : undefined;
+          },
+          connectUrl: key && conn.githubOAuthReady() ? `${url.origin}/api/connect/github?key=${key}` : undefined,
+        };
+        run.result = (await applyWithAgent(input, { note: (m, a) => emit(runId, "scrape", m, a), ask: asker(runId) }, deps)) as unknown as DashboardData;
         run.status = "done";
         emit(runId, "done", "Done");
       } catch (err) {
@@ -356,6 +398,29 @@ export default async (req: Request) => {
     if (!run.pending.question.options.some((o) => o.value === value)) return json({ error: "Pick one of the options" }, 400);
     run.pending.answer(value);
     return json({ ok: true });
+  }
+
+  // The install guide: what the owner's site is built with, and whether the Surfaced line is on it yet.
+  if (url.pathname === "/api/site-check" && req.method === "POST") {
+    const body = (await req.json().catch(() => ({}))) as { url?: unknown; site_key?: unknown };
+    const page = typeof body.url === "string" && /^https?:\/\/[^\s]+$/.test(body.url) ? body.url.slice(0, 500) : "";
+    if (!page) return json({ error: "A website address is required" }, 400);
+    const key = typeof body.site_key === "string" && /^[\w-]{4,80}$/.test(body.site_key) ? body.site_key : "";
+    try {
+      const { fetchRenderedHtml } = await import("../../src/engines/string.js");
+      const { detectBuilder, hasSnippet } = await import("../../src/sites/detect.js");
+      // Opening the page in a real browser also runs the snippet, which reports itself installed.
+      const r = await fetchRenderedHtml(page);
+      if (r.status >= 400 || !r.html) return json({ loaded: false, builder: null, found: false });
+      let found = key ? hasSnippet(r.html, key) : false;
+      if (key && !found) {
+        const { getSite } = await import("../../src/sites/sites.js");
+        found = !!(await getSite(key))?.installed_on;
+      }
+      return json({ loaded: true, builder: detectBuilder(r.html), found });
+    } catch (err) {
+      return json({ loaded: false, builder: null, found: false, error: err instanceof Error ? err.message : String(err) });
+    }
   }
 
   const events = url.pathname.match(/^\/api\/runs\/([\w-]+)\/events$/);

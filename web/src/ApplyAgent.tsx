@@ -18,6 +18,18 @@ import { ReasoningText } from "@/components/agents/loading-states/reasoning-text
 type Question = Extract<Activity, { kind: "question" }>;
 type Shot = { url: string; image: string; label?: string };
 type PR = Extract<Activity, { kind: "pr" }>;
+type Connect = Extract<Activity, { kind: "connect" }>;
+
+/** This browser's connection key: the owner's connected accounts are stored under it, on our server. */
+function connectionKey(): string {
+  const k = "surfaced:connection-key";
+  let v = localStorage.getItem(k);
+  if (!v) {
+    v = `${crypto.randomUUID()}-${crypto.randomUUID()}`;
+    localStorage.setItem(k, v);
+  }
+  return v;
+}
 
 const host = (u: string) => {
   try {
@@ -31,7 +43,7 @@ async function startAgent(d: DashboardData, f: FixView): Promise<string> {
   const r = await fetch("/api/apply-agent", {
     method: "POST",
     headers: { "content-type": "application/json" },
-    body: JSON.stringify({ business: { id: d.business.id, name: d.business.name, website: d.business.website }, fix: { id: f.id, title: f.title, why: f.why, where: f.where, text: f.text } }),
+    body: JSON.stringify({ connection_key: connectionKey(), business: { id: d.business.id, name: d.business.name, website: d.business.website }, fix: { id: f.id, title: f.title, why: f.why, where: f.where, text: f.text } }),
   });
   const body = await r.json().catch(() => ({}));
   if (!r.ok) throw new Error(body.error ?? `HTTP ${r.status}`);
@@ -46,6 +58,7 @@ export function ApplyAgent({ d, f, onSnippet }: { d: DashboardData; f: FixView; 
   const [asking, setAsking] = useState<ApprovalCardStatus>("pending");
   const [shots, setShots] = useState<Shot[]>([]);
   const [pr, setPr] = useState<PR | null>(null);
+  const [connect, setConnect] = useState<Connect | null>(null);
   const [result, setResult] = useState<ApplyResult | null>(null);
   const [error, setError] = useState("");
   const [elapsed, setElapsed] = useState(0);
@@ -64,6 +77,8 @@ export function ApplyAgent({ d, f, onSnippet }: { d: DashboardData; f: FixView; 
     if (a?.kind === "answered") setQuestion((q) => (q?.id === a.id ? null : q));
     if (a?.kind === "screenshot") setShots((s) => [...s, { url: a.url, image: a.image, label: a.label }]);
     if (a?.kind === "pr") setPr(a);
+    if (a?.kind === "connect") setConnect(a);
+    if (a?.kind === "connected") setConnect(null);
     setCurrent(e.message);
     setItems((all) => {
       const settled = all.map((it) => (it.type === "step" && it.status === "active" ? { ...it, status: "complete" as const } : it));
@@ -71,6 +86,7 @@ export function ApplyAgent({ d, f, onSnippet }: { d: DashboardData; f: FixView; 
       if (a?.kind === "agent" && a.action === "read") return [...settled, { id: key, type: "tool", action: "read", target: /^https?:/.test(a.text) ? host(a.text) : a.text, detail: a.looking_for ? `for ${a.looking_for}` : undefined }];
       if (a?.kind === "agent" && a.action === "edit") return [...settled, { id: key, type: "tool", action: "edit", target: a.text, additions: a.additions, deletions: a.deletions }];
       if (a?.kind === "agent" && a.action === "note") return [...settled, { id: key, type: "trace", kind: "message", label: e.message }];
+      if (a?.kind === "connected") return [...settled, { id: key, type: "trace", kind: "message", label: e.message }];
       if (a?.kind === "answered") return [...settled, { id: key, type: "trace", kind: "message", label: `You: ${a.label}` }];
       if (a?.kind === "screenshot") return [...settled, { id: key, type: "trace", kind: "read", label: `${a.label ?? "Screenshot"}: ${host(a.url)}` }];
       return [...settled, { id: key, type: "step", label: e.message, status: "active" }];
@@ -82,6 +98,7 @@ export function ApplyAgent({ d, f, onSnippet }: { d: DashboardData; f: FixView; 
     setItems([]);
     setShots([]);
     setPr(null);
+    setConnect(null);
     setResult(null);
     setQuestion(null);
     setError("");
@@ -99,6 +116,7 @@ export function ApplyAgent({ d, f, onSnippet }: { d: DashboardData; f: FixView; 
     } finally {
       window.clearInterval(tick);
       setQuestion(null);
+      setConnect(null);
     }
   };
 
@@ -144,6 +162,18 @@ export function ApplyAgent({ d, f, onSnippet }: { d: DashboardData; f: FixView; 
             submitLabel="Continue"
             onSubmit={(a) => void answer(a[question.id]?.selected[0])}
           />
+        </div>
+      )}
+
+      {connect && (
+        <div className="aa-connect">
+          <div>
+            <b>Connect your GitHub</b>
+            <small>Sign in with GitHub so the agent can open a pull request on your site's repo. It never merges: you do.</small>
+          </div>
+          <button className="sm-btn dark" onClick={() => window.open(connect.url, "surfaced-github", "width=640,height=760")}>
+            Connect GitHub
+          </button>
         </div>
       )}
 

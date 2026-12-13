@@ -73,3 +73,41 @@ test("Wix hands over to the snippet", async () => {
   const r = await applyWithAgent({ business, fix }, { note: () => {}, ask: async (q) => (q.title.startsWith("Where") ? "wix" : "yes") }, { screenshot: async () => undefined });
   assert.equal(r.status, "snippet");
 });
+
+test("GitHub not connected: shows Connect, waits for the owner, then carries on with their account", async () => {
+  const opened: Array<{ files: Record<string, string>; base: string; branch: string }> = [];
+  const kinds: string[] = [];
+  let checks = 0;
+  const r = await applyWithAgent(
+    { business, fix, connection_key: "k" },
+    { note: (_m, a) => a && kinds.push(a.kind), ask: async (q) => (q.title.startsWith("Where") ? "github" : q.title.startsWith("Is everything") ? "yes" : q.options[0]!.value) },
+    {
+      // Not connected on the first two looks; the owner connects on the third.
+      connectedGitHub: async () => (++checks >= 3 ? { github: fakeGitHub(opened), login: "quad-dev" } : undefined),
+      connectUrl: "https://surfaced.example/api/connect/github?key=k",
+      connectPollMs: 1,
+      client: fakeClaude(),
+      screenshot: async () => undefined,
+      previewPollMs: 1,
+    },
+  );
+  assert.equal(r.status, "pr");
+  assert.ok(kinds.indexOf("connect") >= 0 && kinds.indexOf("connected") > kinds.indexOf("connect"));
+  assert.equal(opened.length, 1);
+});
+
+test("GitHub sign-in not set up and not connected: guided, no PR", async () => {
+  const r = await applyWithAgent({ business, fix }, { note: () => {}, ask: async (q) => (q.title.startsWith("Where") ? "github" : "yes") }, { connectedGitHub: async () => undefined, screenshot: async () => undefined });
+  assert.equal(r.status, "guided");
+});
+
+import { detectBuilder, hasSnippet } from "../sites/detect.js";
+test("install guide: tells builders apart and finds the line", () => {
+  assert.equal(detectBuilder('<img src="https://static.wixstatic.com/media/x.jpg">'), "wix");
+  assert.equal(detectBuilder('<link href="https://static1.squarespace.com/static/x.css">'), "squarespace");
+  assert.equal(detectBuilder('<script src="/wp-content/themes/x.js">'), "wordpress");
+  assert.equal(detectBuilder("<html><body>hi</body></html>"), "other");
+  assert.equal(detectBuilder(`<script src="/_next/static/x.js">`), "code");
+  assert.ok(hasSnippet('<script async src="https://surfaced.app/s/s_abc.js"></script>', "s_abc"));
+  assert.ok(!hasSnippet("<html></html>", "s_abc"));
+});

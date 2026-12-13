@@ -16,6 +16,7 @@ import type { DashboardData, FixView } from "../../src/pipeline/dashboard.js";
 import { DEMO_SITE, getBilling, getSite, installSite, previewPage, publishToSite, savedSite, type SiteInfo, startCheckout, unpublishFromSite } from "./api.js";
 import { sheetIn } from "./motion.js";
 import { ApplyAgent } from "./ApplyAgent";
+import { InstallGuide } from "./InstallGuide";
 
 interface Place {
   key: string;
@@ -38,14 +39,6 @@ export function placesFor(f: FixView): Place[] {
   const found = PLACES.filter(([re]) => re.test(f.where)).map(([, p]) => p);
   return found.length ? found : [{ key: "other", label: f.where, how: "Paste it where your guests and AI will read it." }];
 }
-
-/** Where to paste the one line, per website builder. */
-const INSTALL_STEPS: Array<[string, string]> = [
-  ["Wix", "Settings → Custom Code → Add Custom Code. Paste it, choose All pages and Head, then Apply."],
-  ["Squarespace", "Settings → Advanced → Code Injection. Paste it into Header, then Save."],
-  ["WordPress", "Install the free WPCode plugin → Code Snippets → Header & Footer. Paste it into Header, then Save."],
-  ["Anything else", "Paste it just before </head> on every page."],
-];
 
 export function ApplyDialog({ d, f, onClose }: { d: DashboardData; f: FixView; onClose: () => void }) {
   const ref = useRef<HTMLDivElement>(null);
@@ -125,7 +118,6 @@ export function ApplyDialog({ d, f, onClose }: { d: DashboardData; f: FixView; o
     setPreview(r.ok ? { loading: false, html: r.html } : { loading: false, error: r.error });
   };
 
-  const snippetTag = site ? `<script async src="${site.snippet_src}"></script>` : "";
 
   return (
     <div className="sheet" ref={ref} onClick={(e) => e.target === e.currentTarget && onClose()}>
@@ -197,36 +189,7 @@ export function ApplyDialog({ d, f, onClose }: { d: DashboardData; f: FixView; o
                 </div>
 
                 {(installing || (creds && !demo && !site?.installed_on)) && site && (
-                  <div className="ap-install">
-                    <p className="fd-k">Paste this one line into your site, once</p>
-                    <div className="paste">
-                      <code>{snippetTag}</code>
-                      <button className="sm-btn" onClick={() => void copy("snippet", snippetTag)}>
-                        {copied === "snippet" ? "Copied" : "Copy"}
-                      </button>
-                    </div>
-                    <dl className="ap-steps">
-                      {INSTALL_STEPS.map(([name, how]) => (
-                        <div key={name}>
-                          <dt>{name}</dt>
-                          <dd>{how}</dd>
-                        </div>
-                      ))}
-                    </dl>
-                    <p className="fine">
-                      {site.installed_on ? (
-                        <>Installed on {site.installed_on.replace(/^https?:\/\//, "")}. You can publish now.</>
-                      ) : (
-                        <>
-                          After you paste it, open your site once, then{" "}
-                          <button className="link" onClick={() => void refresh()}>
-                            check the installation
-                          </button>
-                          . You can publish before that; it shows up as soon as the line is on your site.
-                        </>
-                      )}
-                    </p>
-                  </div>
+                  <InstallGuide site={site} website={d.business.website} onInstalled={() => void refresh()} />
                 )}
               </li>
             ) : (

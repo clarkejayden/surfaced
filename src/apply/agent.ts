@@ -17,7 +17,7 @@
 import type Anthropic from "@anthropic-ai/sdk";
 import type { Activity, QuestionOption } from "../pipeline/activity.js";
 import type { MessagesClient } from "../pipeline/identify.js";
-import { type GitHub, gitHub, hasGitHubToken } from "./github.js";
+import type { GitHub } from "./github.js";
 
 export interface ApplyFix {
   id: string;
@@ -30,6 +30,8 @@ export interface ApplyFix {
 export interface ApplyInput {
   business: { id: string; name: string; website?: string };
   fix: ApplyFix;
+  /** The owner's browser's connection key: their connected accounts are stored under it (src/apply/connections.ts). */
+  connection_key?: string;
 }
 
 export interface ApplyIO {
@@ -39,6 +41,13 @@ export interface ApplyIO {
 
 export interface ApplyDeps {
   github?: GitHub;
+  /** The owner's connected GitHub, if they've connected it (checked again while waiting for them). */
+  connectedGitHub?: () => Promise<{ github: GitHub; login?: string } | undefined>;
+  /** Where the owner connects GitHub (our OAuth start), when sign-in is set up. */
+  connectUrl?: string;
+  /** How long to wait for the owner to connect, and how often to look. */
+  connectWaitMs?: number;
+  connectPollMs?: number;
   client?: MessagesClient;
   screenshot?: (url: string) => Promise<string | undefined>;
   /** How long to wait for a preview deployment, and how often to look. */
@@ -116,10 +125,10 @@ export async function applyWithAgent(input: ApplyInput, io: ApplyIO, deps: Apply
     return { status: "guided", host, message: "Paste the text onto your homepage or About page.", place: { label: "Your website", how: "Paste it onto your homepage or About page, as text guests can read." } };
   }
 
-  // 4. GitHub: pick the repo, let Claude make the change, open a pull request.
-  const gh = deps.github ?? (hasGitHubToken() ? gitHub() : undefined);
+  // 4. GitHub: the owner's own account, connected here. Then pick the repo, let Claude make the change, open a pull request.
+  const gh = deps.github ?? (await connectGitHub(io, deps));
   if (!gh) {
-    io.note("GitHub isn't connected yet, so I can't open the pull request myself.", { kind: "agent", action: "note", text: "no-github" });
+    io.note("GitHub isn't connected, so I can't open the pull request myself.", { kind: "agent", action: "note", text: "no-github" });
     return { status: "guided", host, message: "Connect GitHub to let the agent open a pull request.", place: { label: "Your website's code", how: "Add the text to your homepage or About page, then deploy." } };
   }
   io.note("Finding your site's repo on GitHub", { kind: "agent", action: "search", text: "github repos" });
@@ -163,14 +172,34 @@ export async function applyWithAgent(input: ApplyInput, io: ApplyIO, deps: Apply
   return { status: "pr", host, repo, pr_url: pr.url, preview_url: preview, files: Object.keys(change.files), message: change.summary };
 }
 
-/** The repo to change: the only one, the configured one, or the owner's pick. */
+/** The owner's GitHub: already connected, or connected now (the agent shows a Connect button and waits). */
+async function connectGitHub(io: ApplyIO, deps: ApplyDeps): Promise<GitHub | undefined> {
+  const have = await deps.connectedGitHub?.().catch(() => undefined);
+  if (have) {
+    io.note(`Using your GitHub${have.login ? ` (@${have.login})` : ""}`, { kind: "connected", provider: "github", login: have.login });
+    return have.github;
+  }
+  if (!deps.connectUrl || !deps.connectedGitHub) return undefined;
+  io.note("Connect your GitHub so I can open a pull request. I only read the repo you pick and propose changes; you merge.", { kind: "connect", provider: "github", url: deps.connectUrl });
+  const until = Date.now() + (deps.connectWaitMs ?? 10 * 60_000);
+  while (Date.now() < until) {
+    await new Promise((r) => setTimeout(r, deps.connectPollMs ?? 2_000));
+    const now = await deps.connectedGitHub().catch(() => undefined);
+    if (now) {
+      io.note(`Connected to GitHub${now.login ? ` as @${now.login}` : ""}`, { kind: "connected", provider: "github", login: now.login });
+      return now.github;
+    }
+  }
+  return undefined;
+}
+
+/** The repo to change: the only one, or the owner's pick (best guesses first). */
 async function pickRepo(gh: GitHub, business: ApplyInput["business"], io: ApplyIO): Promise<string | undefined> {
-  const preset = process.env.APPLY_GITHUB_REPO?.trim();
   const repos = await gh.repos().catch(() => []);
-  if (!repos.length) return preset || undefined;
+  if (!repos.length) return undefined;
   const words = business.name.toLowerCase().split(/[^a-z0-9]+/).filter((w) => w.length > 2);
   const site = business.website ? hostOf(business.website).split(".")[0] : "";
-  const score = (n: string) => (n === preset ? 10 : 0) + (site && n.toLowerCase().includes(site) ? 3 : 0) + words.filter((w) => n.toLowerCase().includes(w)).length;
+  const score = (n: string) => (site && n.toLowerCase().includes(site) ? 3 : 0) + words.filter((w) => n.toLowerCase().includes(w)).length;
   const ranked = [...repos].sort((a, b) => score(b.full_name) - score(a.full_name));
   if (ranked.length === 1) return ranked[0]!.full_name;
   const choice = await io.ask({

@@ -65,6 +65,9 @@ export type Activity =
   | { kind: "agent"; action: "search" | "read" | "note" | "edit"; text: string; looking_for?: string; additions?: number; deletions?: number }
   /** The Apply agent opened a pull request on the owner's repo. */
   | { kind: "pr"; url: string; number: number; title: string; files: string[] }
+  /** The Apply agent needs the owner to connect an account: show a Connect button for this URL. */
+  | { kind: "connect"; provider: "github"; url: string }
+  | { kind: "connected"; provider: "github"; login?: string }
   /** The agent needs the owner: the check waits until they answer (POST /api/runs/:id/answer). */
   | { kind: "question"; id: string; title: string; description?: string; options: QuestionOption[] }
   | { kind: "answered"; id: string; label: string };
