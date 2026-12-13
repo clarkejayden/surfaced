@@ -6,8 +6,9 @@
  *  - History: per check, the share of questions where AI names you (a question
  *    counts when most of its answers do), so quick and full checks line up.
  *  - Alerts, latest check vs the one before: a competitor overtakes you, you
- *    drop out of (or newly appear in) a question, AI states a new wrong fact,
- *    or fixes one it had wrong.
+ *    drop out of (or newly appear in) questions by more than normal run-to-run
+ *    variation (smaller flips get one calm "within normal variation" line), AI
+ *    states a new wrong fact, or fixes one it had wrong.
  */
 import type { AccuracyLabel, AnswerRecord, Business, Prompt } from "../shared/types.js";
 import { compareChecks, type AnswerLike } from "./recheck.js";
@@ -77,7 +78,8 @@ export function latestPair<B extends BatchLike>(batches: B[]): [B, B] | null {
 }
 
 export interface Alert {
-  kind: "overtaken" | "dropped" | "gained" | "wrong_fact" | "fixed_fact";
+  /** "steady": questions flipped, but by no more than real AI does on its own; neither good nor bad news. */
+  kind: "overtaken" | "dropped" | "gained" | "steady" | "wrong_fact" | "fixed_fact";
   good: boolean;
   text: string;
   at: string;
@@ -155,10 +157,23 @@ export function alertsBetween(prev: BatchLike, curr: BatchLike, me: string): Ale
     alerts.push({ kind: "overtaken", good: false, at, text: `${names.get(id) ?? id} overtook you: AI now names it in ${Math.round(rate * 100)}% of answers, you in ${Math.round(meNow * 100)}%.` });
   }
 
-  // Questions you dropped out of or newly appear in.
+  // Questions you dropped out of or newly appear in, only when the overall move is beyond what
+  // real AI does on its own with nothing changed (recheck-noise.ts), and only in that direction:
+  // otherwise single questions flipping either way are run-to-run noise, not news.
   const diff = compareChecks(asAnswers(prev), asAnswers(curr), me);
-  for (const q of diff.lost) alerts.push({ kind: "dropped", good: false, at, text: `AI stopped naming you for “${q.prompt}”${q.picked.length ? `; it picks ${q.picked.join(" and ")} now` : ""}.` });
-  for (const q of diff.gained) alerts.push({ kind: "gained", good: true, at, text: `AI now names you for “${q.prompt}”${q.picked.length ? ` (it picked ${q.picked.join(" and ")} before)` : ""}.` });
+  const real = diff.verdict === "likely_real";
+  const lost = real && diff.after < diff.before ? diff.lost : [];
+  const gained = real && diff.after > diff.before ? diff.gained : [];
+  for (const q of lost) alerts.push({ kind: "dropped", good: false, at, text: `AI stopped naming you for “${q.prompt}”${q.picked.length ? `; it picks ${q.picked.join(" and ")} now` : ""}.` });
+  for (const q of gained) alerts.push({ kind: "gained", good: true, at, text: `AI now names you for “${q.prompt}”${q.picked.length ? ` (it picked ${q.picked.join(" and ")} before)` : ""}.` });
+  if (!real && (diff.gained.length || diff.lost.length)) {
+    const flipped = diff.gained.length + diff.lost.length;
+    const where =
+      diff.after === diff.before
+        ? `still named for ${diff.after} of ${diff.questions} questions, though ${flipped} questions changed`
+        : `named for ${diff.after} of ${diff.questions} questions, ${diff.after > diff.before ? "up" : "down"} from ${diff.before}`;
+    alerts.push({ kind: "steady", good: true, at, text: `Small changes, within normal variation: ${where}. Real AI answers move this much between checks even with nothing changed.` });
+  }
 
   // Facts: new wrong ones, and ones AI fixed.
   const before = new Map((prev.facts ?? []).map((f) => [f.question_id, f]));
@@ -171,7 +186,7 @@ export function alertsBetween(prev: BatchLike, curr: BatchLike, me: string): Ale
     if (f.label === "correct" && was && was.label !== "correct") alerts.push({ kind: "fixed_fact", good: true, at, text: `AI has your ${label} right again (${f.truth}).` });
   }
 
-  const order: Alert["kind"][] = ["wrong_fact", "overtaken", "dropped", "gained", "fixed_fact"];
+  const order: Alert["kind"][] = ["wrong_fact", "overtaken", "dropped", "gained", "fixed_fact", "steady"];
   return alerts.sort((a, b) => order.indexOf(a.kind) - order.indexOf(b.kind));
 }
 

@@ -531,11 +531,14 @@ mark.them { background: none; color: inherit; font-weight: 600; }
 .recheck .rc-run .pbar { max-width: none; margin: 0 0 8px; }
 .recheck .rc-run .pbar i { transition: width .4s cubic-bezier(.16,1,.3,1); }
 .rc-result .fd-ba { margin: 6px 0 12px; }
+.rc-verdict { display: flex; flex-wrap: wrap; gap: 6px; margin: 0 0 8px; }
 .rc-list { list-style: none; padding: 0; margin: 10px 0 0; display: grid; gap: 6px; font-size: 14px; }
 .rc-list li { padding-left: 18px; position: relative; }
 .rc-list li::before { position: absolute; left: 0; top: 0; font-weight: 600; }
 .rc-list li.up::before { content: "↑"; color: var(--up); }
 .rc-list li.down::before { content: "↓"; color: var(--red); }
+.rc-list li.same { color: var(--ink-2); }
+.rc-list li.same::before { content: "≈"; color: var(--ink-3); }
 
 /* Monitoring (Monitor.tsx). */
 .mo-act { display: flex; align-items: center; gap: 14px; white-space: nowrap; }

@@ -81,7 +81,7 @@ export function Monitor({ d, refresh }: { d: DashboardData; refresh: number }) {
           {m.alerts.length ? (
             <ul className="rc-list">
               {m.alerts.map((a, i) => (
-                <li key={i} className={a.good ? "up" : "down"}>
+                <li key={i} className={a.kind === "steady" ? "same" : a.good ? "up" : "down"}>
                   {a.text}
                 </li>
               ))}
