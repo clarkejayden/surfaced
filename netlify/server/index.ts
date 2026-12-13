@@ -27,6 +27,11 @@
  *   POST /api/journey/:business/ignore   -> "that's not my change": keep watching for the real one
  *   POST /api/runs/:id/answer { question_id, value } -> answer the question a run is waiting on (the agent's, inside the check)
  *   POST /api/simulate { report, text }  -> predicted before/after for an owner's change (2a simulator)
+ *   GET  /api/billing/:business          -> { billing (payments on?), pro, pro_until, price }
+ *   POST /api/billing/checkout { business_id, business_name, return_to? } -> { purchase_url } (Whop hosted checkout)
+ *   POST /api/whop/webhook               -> Whop payment.succeeded: the business goes Pro for a month
+ *
+ * With WHOP_API_KEY set, publishing a fix (the agent changing the owner's site) needs Pro: 402 otherwise.
  *
  * Without engine keys, a run replays the sample dashboard with a paced feed,
  * flagged `sample: true`, so the stage demo never depends on a live call.
@@ -324,6 +329,10 @@ export default async (req: Request) => {
     if (!sites.mayPublish(site, req.headers.get("x-surfaced-token") ?? undefined)) return json({ error: "Only the site's owner can change it." }, 403);
     if (req.method === "DELETE") return json(sites.publicSite(await sites.unpublish(site, siteRoute[2])));
     if (req.method === "POST") {
+      const [{ billingEnabled }, plans] = await Promise.all([import("../../src/billing/whop.js"), import("../../src/billing/plans.js")]);
+      if (billingEnabled() && !plans.isPro(await plans.getPlan(site.business_id))) {
+        return json({ error: "Publishing fixes for you is part of Surfaced Pro.", upgrade: true }, 402);
+      }
       const { ApplyError, checkFix } = await import("../../src/apply/apply.js");
       try {
         const fix = checkFix(site.business_id, (await req.json().catch(() => ({}))) as Record<string, never>);
@@ -511,6 +520,44 @@ export default async (req: Request) => {
       fixes: twob.confirmedHomepageFixes(sheet, accuracy),
       checked: results.filter((r) => !r.skipped).length,
     });
+  }
+
+  // Billing (Whop). Kept at the edge: these three routes and the 402 on publish above.
+  if (url.pathname === "/api/whop/webhook" && req.method === "POST") {
+    const [whop, plans] = await Promise.all([import("../../src/billing/whop.js"), import("../../src/billing/plans.js")]);
+    try {
+      const paid = whop.readWebhook(await req.text(), req.headers); // raw body: the signature covers these exact bytes
+      if (!paid) return json({ ok: true, ignored: true });
+      const plan = await plans.putPlan(plans.grantFromPayment(await plans.getPlan(paid.business_id), paid));
+      console.log(`[whop] ${paid.business_id} paid (${paid.payment_id}); pro until ${plan.pro_until}`);
+      return json({ ok: true });
+    } catch (err) {
+      if (err instanceof whop.BillingError) return json({ error: err.message }, err.status);
+      throw err;
+    }
+  }
+
+  if (url.pathname === "/api/billing/checkout" && req.method === "POST") {
+    const whop = await import("../../src/billing/whop.js");
+    const body = (await req.json().catch(() => ({}))) as { business_id?: string; business_name?: string; return_to?: string };
+    if (!body.business_id || !/^[a-z0-9_-]+$/.test(body.business_id)) return json({ error: "Missing business" }, 400);
+    // Only send owners back to our own pages.
+    const back = new URL(body.return_to?.startsWith("/") ? body.return_to : "/", url.origin);
+    back.searchParams.set("pro", body.business_id);
+    try {
+      return json(await whop.createCheckout({ business_id: body.business_id, business_name: body.business_name?.slice(0, 120) ?? body.business_id, return_url: back.toString() }));
+    } catch (err) {
+      if (err instanceof whop.BillingError) return json({ error: err.message }, err.status);
+      console.error("[whop] checkout failed", err);
+      return json({ error: "Couldn't start the checkout right now." }, 502);
+    }
+  }
+
+  const billing = url.pathname.match(/^\/api\/billing\/([a-z0-9_-]+)$/);
+  if (billing && req.method === "GET") {
+    const [whop, plans] = await Promise.all([import("../../src/billing/whop.js"), import("../../src/billing/plans.js")]);
+    const plan = await plans.getPlan(billing[1]!);
+    return json({ billing: whop.billingEnabled(), pro: plans.isPro(plan), pro_until: plan.pro_until, price: whop.proPrice() });
   }
 
   if (url.pathname === "/api/simulate" && req.method === "POST") {
