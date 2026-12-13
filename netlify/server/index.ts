@@ -504,9 +504,11 @@ export default async (req: Request) => {
       ? await live.checkFacts({ facts: { draft: body.draft, sheet, unverified: new Set() }, engine, area: await loadArea(), onResult: () => undefined }).catch(() => [])
       : [];
     const report = summarizeAccuracy(results);
+    const accuracy = report.measured > 0 ? twob.accuracyView(report) : undefined;
     return json({
       facts: twob.factViews(body.draft, sheet),
-      accuracy: report.measured > 0 ? twob.accuracyView(report) : undefined,
+      accuracy,
+      fixes: twob.confirmedHomepageFixes(sheet, accuracy),
       checked: results.filter((r) => !r.skipped).length,
     });
   }

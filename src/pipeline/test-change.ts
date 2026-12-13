@@ -18,16 +18,9 @@ import { scoreVisibility } from "../scoring/score.js";
 import type { Business, EngineId, Prompt, SimulateFn, SnapshotSet } from "../shared/types.js";
 import { createSimulator, withEditedSnapshot } from "../simulator/simulate.js";
 
-interface Fixture {
-  target_id: string;
-  snapshot_id: string;
-  engine: EngineId;
-  prompts: Prompt[];
-  businesses: Business[];
-  frozen: SnapshotSet;
-}
+import { loadSimulationInput, type SimulationInput } from "./simulation-input.js";
 
-const FIXTURES: Record<string, Fixture> = {
+const FIXTURES: Record<string, SimulationInput> = {
   pastis: {
     target_id: "pastis",
     snapshot_id: "pastis-home",
@@ -85,8 +78,8 @@ export async function testChange(
   const text = input.text?.trim() ?? "";
   if (!text) throw new TestChangeError("Write the change you'd make first.", 400);
   if (text.length > MAX_CHANGE_CHARS) throw new TestChangeError(`Keep the change under ${MAX_CHANGE_CHARS} characters.`, 400);
-  const fx = FIXTURES[input.report];
-  if (!fx) throw new TestChangeError("Testing a change is only set up for the Pastis report so far.", 404);
+  const fx = canTestChanges(input.report) ? FIXTURES[input.report] : await loadSimulationInput(input.report);
+  if (!fx) throw new TestChangeError("This report has no saved simulation inputs. Run a new check with the business website.", 404);
   if (!simulate && !simulatorReady()) {
     throw new TestChangeError("The simulator's AI key isn't set on this server yet, so it can't test changes.", 503);
   }
@@ -102,8 +95,11 @@ export async function testChange(
   if (failed === before.length + after.length) {
     throw new TestChangeError("The simulator couldn't answer any questions just now. Try again in a minute.", 502);
   }
-  const b = scoreVisibility(before, target).mention;
-  const a = scoreVisibility(after, target).mention;
+  const slot = (row: typeof before[number]) => JSON.stringify([row.engine, row.prompt, row.run]);
+  const scorableAfter = new Map(after.filter(row => row.status === "ok").map(row => [slot(row), row]));
+  const pairedBefore = before.filter(row => row.status === "ok" && scorableAfter.has(slot(row)));
+  const b = scoreVisibility(pairedBefore, target).mention;
+  const a = scoreVisibility(pairedBefore.map(row => scorableAfter.get(slot(row))!), target).mention;
   return {
     report: input.report,
     before: { count: b.count, of: b.of },
@@ -113,6 +109,6 @@ export async function testChange(
     orders: ORDERS,
     failed,
     predicted: true,
-    note: `Predicted by our simulator, assuming AI reads your homepage. ${fx.prompts.length} questions, each answered ${ORDERS} times with the sources in different orders.`,
+    note: `Predicted by our simulator, assuming AI reads your homepage. ${fx.prompts.length} questions, each answered ${ORDERS} times. Compared ${b.of} of ${fx.prompts.length * ORDERS} paired answers that scored for both versions.`,
   };
 }

@@ -17,7 +17,7 @@ import {
 } from "../accuracy/factsheet.js";
 import type { AccuracyReport, AccuracyResult } from "../accuracy/score.js";
 import type { TournamentResult } from "../fixes/lift.js";
-import { STRATEGIES, faqBlock, leadSentence, type FixPackage, type StrategyId } from "../fixes/strategies.js";
+import { STRATEGIES, faqBlock, leadSentence, restaurantFaqEntries, type FixPackage, type StrategyId } from "../fixes/strategies.js";
 import type { AccuracyLabel } from "../shared/types.js";
 import type { DashboardData, FactView, FixView } from "./dashboard.js";
 
@@ -194,6 +194,41 @@ export function fixViews(packages: FixPackage[], sheet: FactSheet, tournament?: 
       real: winner.real,
     },
   };
+}
+
+/** Use 2b's answer-first copy to address the fact checks that actually came back wrong or incomplete. */
+export function confirmedHomepageFixes(sheet: FactSheet, accuracy?: DashboardData["accuracy"]): FixView[] | undefined {
+  if (sheet.type !== "restaurant_bar") return undefined;
+  const { address, hours, friday, reservations, price, vegetarian, accessibility } = restaurantFaqEntries(sheet);
+  const entries = new Map(Object.entries({
+    address, phone: address, hours_open_mon: hours, hours_close_fri: friday,
+    reservations, price, vegetarian, accessibility,
+  }));
+  const fixes: FixView[] = [];
+  const used = new Set<string>();
+  const findings = (accuracy?.items ?? []).filter(item => item.label !== "correct");
+  findings.sort((a, b) => Number(a.label === "missing_or_hedged") - Number(b.label === "missing_or_hedged"));
+  for (const finding of findings) {
+    const entry = entries.get(finding.question_id);
+    if (!entry || used.has(entry.topic)) continue;
+    used.add(entry.topic);
+    fixes.push({
+      id: `confirmed-faq:${finding.question_id}`,
+      title: `Clarify ${entry.topic} on your homepage`,
+      why: `The audit flagged this answer as ${finding.label_text.toLowerCase()}. This wording uses the details you confirmed.`,
+      where: "Homepage FAQ",
+      text: entry.text,
+    });
+    if (fixes.length === 2) break;
+  }
+  fixes.push({
+    id: "confirmed-faq:complete",
+    title: "Add a customer FAQ to your homepage",
+    why: "Put your confirmed details in one place so customers can find direct answers.",
+    where: "Homepage FAQ",
+    text: `${leadSentence(sheet)}\n\n${faqBlock(sheet)}`,
+  });
+  return fixes;
 }
 
 export interface TwoBInput {

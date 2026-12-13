@@ -4,11 +4,12 @@
  * progress for the live check screen. Fast mode: 10 prompts, AI Mode only,
  * one run each, so it finishes in about a minute of engine time.
  */
+import { makeSimulationInput, saveSimulationInput } from "./simulation-input.js";
 import { batchKey, type AuditBatch } from "./audit-store.js";
 import { auditFiles, exportAudit } from "./export.js";
 import { summarizeAccuracy } from "../accuracy/score.js";
 import { checkFacts, factsFor, factActivity } from "./facts-live.js";
-import { attach2b } from "./twob.js";
+import { attach2b, confirmedHomepageFixes } from "./twob.js";
 import { draftForBusiness } from "../accuracy/draft-live.js";
 import { engineAvailable, type AreaSpec } from "../engines/index.js";
 import { byFastMode } from "../shared/prompts.js";
@@ -151,11 +152,11 @@ export async function runOnboarding(opts: RunOptions): Promise<DashboardData> {
         .then((image) => image && act("scrape", "Here's your homepage as a guest sees it", { kind: "screenshot", url: site, image }))
         .catch(() => undefined)
     : undefined;
-  let siteText: { url: string; markdown: string } | undefined;
+  let siteText: Awaited<ReturnType<typeof snapshotOwnSite>>;
   if (site) {
     try {
       const snap = await snapshotOwnSite(business, site);
-      if (snap) siteText = { url: site, markdown: snap.markdown };
+      siteText = snap;
       const words = snap ? snap.markdown.split(/\s+/).length : 0;
       act("scrape", snap ? `Read your website (${words.toLocaleString("en-US")} words)` : "Your website didn't load for us", {
         kind: "page",
@@ -271,6 +272,16 @@ export async function runOnboarding(opts: RunOptions): Promise<DashboardData> {
     source: process.env.CACHE_ONLY === "1" ? "cached" : "live",
     place: place && { category: place.category, address: place.address, rating: place.rating, reviews: place.reviews },
   });
+  if (siteText) {
+    try {
+      data.simulation_input = await saveSimulationInput(makeSimulationInput(business, roster.all(), prompts, siteText, onboarded.rivalPlaces ?? []));
+    } catch (err) {
+      console.error("[simulation] Could not save the audit inputs", err);
+      data.simulation_unavailable = "The audit finished, but its simulation inputs could not be saved. Run a new check to try again.";
+    }
+  } else {
+    data.simulation_unavailable = "To test an edit, run a new check with a readable business website.";
+  }
   data.profile = profile.id;
   const map = await Promise.race([mapDone, new Promise<undefined>((r) => setTimeout(() => r(undefined), 1500))]);
   if (map && (map.you || map.rivals.length)) data.map = map;
@@ -289,7 +300,10 @@ export async function runOnboarding(opts: RunOptions): Promise<DashboardData> {
   if (typed.grid) data.grid = typed.grid;
   if (facts) {
     data = attach2b(data, { draft: facts.draft, sheet: facts.sheet, unverified: facts.unverified, accuracy: summarizeAccuracy(factResults) });
-    if (facts.by_owner) data.facts_by_owner = true;
+    if (facts.by_owner) {
+      data.facts_by_owner = true;
+      data.fixes = confirmedHomepageFixes(facts.sheet, data.accuracy) ?? data.fixes;
+    }
   } else if (profile.id === "restaurant") {
     // No confirmed facts yet: pre-fill them from the listing and website for the owner to confirm.
     // The fact sheet (hours, price, reservations, menu…) is a restaurant's; other kinds don't get one yet.

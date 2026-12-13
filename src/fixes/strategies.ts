@@ -129,36 +129,25 @@ function onlineServiceFaq(sheet: OnlineServiceFactSheet): string {
 }
 
 function restaurantFaq(sheet: RestaurantFactSheet): string {
-  const f = sheet.facts;
-  const n = sheet.name;
+  return ["## Frequently asked questions", ...Object.values(restaurantFaqEntries(sheet)).map(entry => entry.text)].join("\n\n");
+}
+
+export function restaurantFaqEntries(sheet: RestaurantFactSheet) {
+  const { facts: f, name: n } = sheet;
   const fri = f.hours.fri;
   const reservations = f.reservations.accepts
     ? `Yes. Book through ${f.reservations.channels.map(channelName).join(" or ")}.`
     : "No, it is walk-in only.";
-  return [
-    "## Frequently asked questions",
-    "",
-    `### Where is ${n}?`,
-    `${formatAddress(f.address)}, in ${sheet.area_name}. Phone: ${f.phone}.`,
-    "",
-    `### What are ${n}'s hours?`,
-    ...hoursLines(sheet),
-    "",
-    `### How late is ${n} open on Friday?`,
-    fri.closed ? "It is closed on Fridays." : `Until ${formatTime(fri.close)}.`,
-    "",
-    `### Does ${n} take reservations?`,
-    reservations,
-    "",
-    `### How much does a meal at ${n} cost?`,
-    `Most main courses are $${f.price.typical_main_usd[0]} to $${f.price.typical_main_usd[1]}.`,
-    "",
-    `### Does ${n} have vegetarian options?`,
-    f.menu.vegetarian_options ? "Yes, the menu has vegetarian options." : "No, the menu has no dedicated vegetarian options.",
-    "",
-    `### Is ${n} wheelchair accessible?`,
-    f.accessibility.wheelchair ? "Yes, it is wheelchair accessible." : "No, it is not wheelchair accessible.",
-  ].join("\n");
+  const entry = (topic: string, question: string, answer: string) => ({ topic, text: `### ${question}\n${answer}` });
+  return {
+    address: entry("location", `Where is ${n}?`, `${formatAddress(f.address)}, in ${sheet.area_name}. Phone: ${f.phone}.`),
+    hours: entry("opening hours", `What are ${n}'s hours?`, hoursLines(sheet).join("\n")),
+    friday: entry("Friday closing time", `How late is ${n} open on Friday?`, fri.closed ? "It is closed on Fridays." : `Until ${formatTime(fri.close)}.`),
+    reservations: entry("reservations", `Does ${n} take reservations?`, reservations),
+    price: entry("prices", `How much does a meal at ${n} cost?`, `Most main courses are $${f.price.typical_main_usd[0]} to $${f.price.typical_main_usd[1]}.`),
+    vegetarian: entry("vegetarian options", `Does ${n} have vegetarian options?`, f.menu.vegetarian_options ? "Yes, the menu has vegetarian options." : "No, the menu has no dedicated vegetarian options."),
+    accessibility: entry("wheelchair access", `Is ${n} wheelchair accessible?`, f.accessibility.wheelchair ? "Yes, it is wheelchair accessible." : "No, it is not wheelchair accessible."),
+  };
 }
 
 const CHANNEL_NAMES: Record<string, string> = {

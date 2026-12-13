@@ -115,7 +115,7 @@ export function ConfirmFacts({ d, onConfirmed }: { d: DashboardData; onConfirmed
     const body = await r.json().catch(() => ({}));
     setBusy(false);
     if (!r.ok) return setError(body.error ?? `HTTP ${r.status}`);
-    onConfirmed({ ...d, fact_draft: undefined, facts: body.facts, accuracy: body.accuracy, facts_by_owner: true });
+    onConfirmed({ ...d, fact_draft: undefined, facts: body.facts, accuracy: body.accuracy, fixes: body.fixes ?? d.fixes, facts_by_owner: true });
   };
 
   return (
@@ -201,7 +201,7 @@ export function ConfirmFacts({ d, onConfirmed }: { d: DashboardData; onConfirmed
       {error && <p className="plan-warn">{error}</p>}
       <div className="cf-act">
         <button className="sm-btn dark" disabled={busy} onClick={() => void submit()}>
-          {busy ? "Checking what AI says…" : "Confirm and check AI"}
+          {busy ? "Checking what AI says…" : "Confirm and get suggested edits"}
         </button>
         <span className="fine">{busy ? "Asking Google AI Mode 8 questions about you. About 20 seconds." : "Takes about 20 seconds: we ask AI 8 questions about you."}</span>
       </div>
