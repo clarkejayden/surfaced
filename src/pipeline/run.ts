@@ -9,7 +9,7 @@ import { batchKey, type AuditBatch } from "./audit-store.js";
 import { auditFiles, exportAudit } from "./export.js";
 import { summarizeAccuracy } from "../accuracy/score.js";
 import { checkFacts, factsFor, factActivity } from "./facts-live.js";
-import { attach2b } from "./twob.js";
+import { attach2b, confirmedHomepageFixes } from "./twob.js";
 import { draftForBusiness } from "../accuracy/draft-live.js";
 import { engineAvailable, type AreaSpec } from "../engines/index.js";
 import { byFastMode } from "../shared/prompts.js";
@@ -300,7 +300,10 @@ export async function runOnboarding(opts: RunOptions): Promise<DashboardData> {
   if (typed.grid) data.grid = typed.grid;
   if (facts) {
     data = attach2b(data, { draft: facts.draft, sheet: facts.sheet, unverified: facts.unverified, accuracy: summarizeAccuracy(factResults) });
-    if (facts.by_owner) data.facts_by_owner = true;
+    if (facts.by_owner) {
+      data.facts_by_owner = true;
+      data.fixes = confirmedHomepageFixes(facts.sheet, data.accuracy) ?? data.fixes;
+    }
   } else if (profile.id === "restaurant") {
     // No confirmed facts yet: pre-fill them from the listing and website for the owner to confirm.
     // The fact sheet (hours, price, reservations, menu…) is a restaurant's; other kinds don't get one yet.

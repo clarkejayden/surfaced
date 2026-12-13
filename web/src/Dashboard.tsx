@@ -618,6 +618,7 @@ function Fixes({ d, selected, onSelect }: { d: DashboardData; selected?: string;
         <div>
           <h2>Simulate homepage changes</h2>
           <p>Compare your current homepage with each proposed edit using the same audit questions. Both simulations include your homepage.</p>
+          {d.fact_draft && !d.facts && <p><a href="#facts">Confirm your facts to get tailored suggestions</a></p>}
           {pending.length > 0 && <button className="sm-btn dark" disabled={busy || !!unavailable} onClick={() => void test(pending)}>
             Test {pending.length} proposed {pending.length === 1 ? "change" : "changes"}
           </button>}
