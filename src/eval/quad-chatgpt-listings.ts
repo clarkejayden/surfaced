@@ -8,7 +8,8 @@
  * off-site test's channels can't reach it. They return Columbia pages, club sites,
  * event platforms and app stores. These candidates add a Quad listing to the kinds
  * of those pages Quad could realistically get onto:
- *   - student council and governing-board resource pages (student-built tools get listed there);
+ *   - student council and board resource pages (student-built tools get listed there);
+ *   - the governing boards' lists of recognized groups (only if Quad is a recognized group);
  *   - club websites, as a club that uses Quad would say ("we post our events on Quad");
  *   - the Her Campus guide;
  *   - Columbia's own official guides (the hardest to get onto, so measured separately).
@@ -58,13 +59,16 @@ const OFFICIAL_GUIDES: RegExp[] = [
 const where = (u: string) => (host(u) + new URL(u).pathname).replace(/\/$/, "");
 
 export const GROUPS: Record<string, (url: string) => boolean> = {
-  council: (u) => host(u) === "studentcouncil.college.columbia.edu" ? /\/content\/student-group-resources/.test(u)
-    : /^(abc|igb|sgb|esc)\.studentgroups\.columbia\.edu$/.test(host(u)) || host(u) === "studentgroups.columbia.edu",
+  // Resource pages a council or board writes for students, where a student-built tool can be listed.
+  council: (u) => /^(studentcouncil\.college\.columbia\.edu\/content\/student-group-resources|esc\.studentgroups\.columbia\.edu(\/content\/student-life-0)?|studentgroups\.columbia\.edu)$/.test(where(u)),
+  // The governing boards' lists of recognized groups: Quad appears there only if it is a recognized student group.
+  directory: (u) => /^(abc|igb|sgb)\.studentgroups\.columbia\.edu$/.test(host(u)) && !/\/news\//.test(u),
   club: (u) => CLUB_SITES.has(host(u)) || (host(u) === "linktr.ee" && CLUB_LINKTREES.test(new URL(u).pathname)),
   guide: (u) => host(u) === "hercampus.com",
   official: (u) => OFFICIAL_GUIDES.some((r) => r.test(where(u))),
 };
 const STUDENT_RUN = ["council", "club", "guide"] as const;
+const WITH_DIRECTORIES = [...STUDENT_RUN, "directory"] as const;
 const textFor = (g: string) => (g === "club" ? TEXT.club : TEXT.listing);
 
 const read = async <T>(file: string) => JSON.parse(await readFile(file, "utf8")) as T;
@@ -92,11 +96,13 @@ async function main() {
 
   const single = (g: string, label: string) => ({ id: g, label, ...editThirdParty(baseline, GROUPS[g]!, textFor(g), `${baseline.id}-${g}`) });
   const plans = [
-    single("council", "Student council and governing-board resource pages"),
+    single("council", "Student council and board resource pages"),
+    single("directory", "Governing boards' lists of recognized groups"),
     single("club", "Club websites that use Quad"),
     single("guide", "The Her Campus guide"),
     { id: "student_run", label: "All three student-run channels", ...combine(baseline, STUDENT_RUN, `${baseline.id}-student`) },
-    { id: "with_official", label: "Student-run channels plus Columbia's official guides", ...combine(baseline, [...STUDENT_RUN, "official"], `${baseline.id}-official`) },
+    { id: "with_directories", label: "Student-run channels plus the recognized-group lists", ...combine(baseline, WITH_DIRECTORIES, `${baseline.id}-directories`) },
+    { id: "with_official", label: "All of the above plus Columbia's official guides", ...combine(baseline, [...WITH_DIRECTORIES, "official"], `${baseline.id}-official`) },
   ];
   const any = (u: string) => Object.values(GROUPS).some((g) => g(u));
   const control = editThirdParty(baseline, any, TEXT.control, `${baseline.id}-control`);
