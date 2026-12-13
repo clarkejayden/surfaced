@@ -15,7 +15,10 @@ function Icon({ name, cls = "ic" }: { name: string; cls?: string }) {
   return <span className="contents" dangerouslySetInnerHTML={{ __html: icon(name, cls) }} />;
 }
 
-const Ill = ({ name, alt = "" }: { name: string; alt?: string }) => <img className="ill" src={`/illustrations/${name}.svg`} alt={alt} loading="lazy" />;
+/** Illustrations below the fold load lazily; the hero one loads first (it's the largest thing on screen). */
+const Ill = ({ name, alt = "", eager = false }: { name: string; alt?: string; eager?: boolean }) => (
+  <img className="ill" src={`/illustrations/${name}.svg`} alt={alt} decoding="async" {...(eager ? { fetchPriority: "high" as const } : { loading: "lazy" as const })} />
+);
 
 /** The Surfaced wordmark: the S sits in its lavender tile (logo: web/public/media/surfaced.jpg). */
 export function Brand() {
@@ -151,7 +154,7 @@ export function Start({ error, onCheck }: { error?: string; onCheck: (run: Check
             </label>
           </div>
           <div className="s-hero-art">
-            <Ill name="location-search" alt="Someone searching a map for a place to eat" />
+            <Ill name="location-search" alt="Someone searching a map for a place to eat" eager />
           </div>
         </section>
 
