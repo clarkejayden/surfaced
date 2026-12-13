@@ -1,0 +1,37 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "I want a unique date idea that isn't just dinner in Brooklyn. Any suggestions?",
+    "location": "DUMBO, Brooklyn, NY",
+    "coordinates": {
+      "latitude": 40.7033,
+      "longitude": -73.9893,
+      "radius": 1500
+    },
+    "run": 1
+  },
+  "saved_at": "2026-12-13T08:21:37.818Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "I want a unique date idea that isn't just dinner in Brooklyn. Any suggestions?",
+    "run": 1,
+    "text": "Try a playful or atmospheric activity in Brooklyn where doing something together takes the pressure off traditional dinner conversation.\n\n- Shipwrecked (Red Hook): Play 18 holes of indoor black-light mini golf with NYC-themed backdrops, tackle quick prize-winning mini escape rooms, or try the 5D QBIX game cube at 621 Court St. You can grab themed drinks and casual snacks right on-site while keeping things lighthearted.\n- Lightscape at Brooklyn Botanic Garden: Walk the seasonal evening illuminated trail running through January 3, 2027, using timed entry tickets from the Brooklyn Botanic Garden Lightscape page. It is an easy, scenic winter stroll without sitting across a table all night.\n- Nitehawk Cinema (Williamsburg): Catch an indie film, classic screening, or themed brunch movie at 136 Metropolitan Ave via Nitehawk Cinema Williamsburg. You get drinks and small bites delivered straight to your seat rather than making a whole separate dinner reservation.\n- Neighborhood Wander + Dessert & Drinks: Pick a stretch you do not usually explore—like Bushwick, Red Hook, or around Prospect Park—and trade off picking one stop each for a bookstore, a cocktail, or a sweet treat along the way.\n\nTo narrow down the best spot, let me know:\n\n- Vibe & energy (active/competitive, cozy/low-key, artsy, or outdoorsy)\n- Time of day (daytime, evening, or late night)\n- Neighborhood or transit area you prefer in Brooklyn\n\nI can tailor a few specific plans around your exact mood and schedule.\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://www.bbg.org/lightscape",
+        "title": "Lightscape"
+      },
+      {
+        "url": "https://nitehawkcinema.com/williamsburg/",
+        "title": "Williamsburg - Nitehawk Cinema"
+      },
+      {
+        "url": "https://www.paintnpournyc.com/blog/unique-date-night-ideas-nyc/",
+        "title": "Unique Date Night Ideas in NYC That Aren't Dinner and Drinks"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-13T08:21:31.380Z"
+  }
+}

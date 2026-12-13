@@ -1,0 +1,66 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "I'm organizing a team building outing for my coworkers in Brooklyn, something interactive rather than just watching. What are the best options?",
+    "location": "DUMBO, Brooklyn, NY",
+    "coordinates": {
+      "latitude": 40.7033,
+      "longitude": -73.9893,
+      "radius": 1500
+    },
+    "run": 1
+  },
+  "saved_at": "2026-12-13T08:21:24.510Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "I'm organizing a team building outing for my coworkers in Brooklyn, something interactive rather than just watching. What are the best options?",
+    "run": 1,
+    "text": "Hands-on group challenges, culinary studios, and interactive game spots across Brooklyn get coworkers collaborating without awkward icebreakers.\n\n### High-Energy Games & Group Challenges\n\nBeat The Bomb Brooklyn (Downtown Brooklyn, 255 Water St): Teams wear hazmat suits and tackle digital puzzles, laser mazes, and timed challenges before a finale that blasts teams with paint, foam, or slime if they lose. Bomb Missions accommodate 2–6 players per room (larger groups split into competing teams), Arcade Bomb Battle fits 3–12, and private event packages scale up to 150–200 guests.\n\nThe Drunken Laboratory Brooklyn (Bushwick, 1111 Dekalb Ave): Guests put on lab coats and safety goggles for a 90-minute session mixing cocktails, running playful science experiments, and playing team games with a DJ and karaoke elements.\n\n### Hands-On Food & Drink\n\nHudson Table Brooklyn (Williamsburg, 88 Withers St): Small teams work together to prep different courses of a multi-course meal with chef instructors—with optional friendly dish judging—followed by sitting down to eat together. Private hands-on classes host up to 24 guests (split into groups of 4–6) and typically run about 2.5 to 3 hours total.\n\nTo help narrow down the best fit, tell me:\n\n- Approximate group size\n- Preferred vibe (high-energy/messy, relaxed/food-focused, or after-work drinks)\n- Target budget or time window\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://hudsontable.com/brooklyn/private-hands-on-cooking-classes/",
+        "title": "Private Hands-On Cooking Classes - Hudson Table"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//255+Water+St,+Brooklyn,+NY+11201/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25a3326bc0279:0xb5b5b137d131ee1d?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.beatthebomb.com/locations/brooklyn",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//1111+Dekalb+Ave,+Brooklyn,+NY+11221/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25f862bfe1ed1:0x3c6a85cf4b8030cc?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://thedrunkenlaboratory.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//88+Withers+St,+Brooklyn,+NY+11211/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259ef859af53b:0x45015727127ebc37?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://hudsontable.com/brooklyn/",
+        "title": "Website"
+      }
+    ],
+    "places": [
+      {
+        "name": "Beat The Bomb Brooklyn",
+        "address": "255 Water St"
+      },
+      {
+        "name": "The Drunken Laboratory Brooklyn",
+        "address": "Bedford-Stuyvesant"
+      },
+      {
+        "name": "Hudson Table Brooklyn",
+        "address": "Williamsburg"
+      }
+    ],
+    "fetched_at": "2026-12-13T08:21:18.264Z"
+  }
+}

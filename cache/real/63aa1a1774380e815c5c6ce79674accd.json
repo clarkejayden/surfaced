@@ -1,0 +1,78 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "I'm planning a birthday party in Brooklyn on a rainy day. Where should we go?",
+    "location": "DUMBO, Brooklyn, NY",
+    "coordinates": {
+      "latitude": 40.7033,
+      "longitude": -73.9893,
+      "radius": 1500
+    },
+    "run": 2
+  },
+  "saved_at": "2026-12-13T08:21:52.580Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "I'm planning a birthday party in Brooklyn on a rainy day. Where should we go?",
+    "run": 2,
+    "text": "Here are a few great indoor options in Brooklyn for a rainy-day birthday party, depending on whether you want an active hangout or a sit-down meal:\n\n### Game Lounges & Activity Spots\n\nPrivate self-guided lounge in East Williamsburg (35 Meadow St) with a pool table, karaoke, darts, board games, a photo booth, and BYO food/drinks.\n\nAnother private BYO lounge option in DUMBO/Brooklyn (236 Water St) featuring karaoke, billiards, darts, board games, and a photo booth.\n\nPrivate lounge in Gowanus/Park Slope (522 3rd Ave) offering karaoke, pool, table games, and a photo booth.\n\n### Cozy & Private Dining\n\nIntimate lounge and bar in Williamsburg (174 Broadway) with a private back room, cocktails, and Mediterranean-inspired small plates.\n\nCozy, rustic New American restaurant in Vinegar Hill (72 Hudson Ave) with private indoor spaces, including a fireplace room and carriage house, and a menu featuring wood-fired and cast-iron dishes.\n\nTo narrow down the best spot, let me know your:\n\n- Group size and age range\n- Preferred vibe (lively games/karaoke vs. relaxed drinks/dinner)\n- Desired neighborhood or budget\n\nI can filter these options and check availability once you share a date and time.\n\nTo get more features, update your settings\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://www.google.com/maps/dir//35+Meadow+St,+Brooklyn,+NY+11206/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25f55b4d02645:0xc7ab0d06ee1243b5?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://www.socialcues.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//236+Water+St,+Brooklyn,+NY+11201/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25bf13bfe60ad:0xd2f0ab544dc5167c?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//522+3rd+Ave,+Brooklyn,+NY+11215/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25b1ce7cac811:0x389c40d938732403?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//174+Broadway,+Brooklyn,+NY+11211/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25bdefebbbee9:0x2cbf8c3df1b6867?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.velvetbrooklyn.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//72+Hudson+Ave,+Brooklyn,+NY+11201/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25bcce15e13d7:0x78c6e11be93e3c9c?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://www.vinegarhillhouse.com/",
+        "title": "Website"
+      }
+    ],
+    "places": [
+      {
+        "name": "Social Cues B.S.A.",
+        "address": "East Williamsburg"
+      },
+      {
+        "name": "Social Cues The Gallery",
+        "address": "236 Water St"
+      },
+      {
+        "name": "Social Cues Vogue",
+        "address": "Gowanus"
+      },
+      {
+        "name": "Velvet Brooklyn",
+        "address": "Williamsburg"
+      },
+      {
+        "name": "Vinegar Hill House",
+        "address": "72 Hudson Ave"
+      }
+    ],
+    "fetched_at": "2026-12-13T08:21:44.789Z"
+  }
+}

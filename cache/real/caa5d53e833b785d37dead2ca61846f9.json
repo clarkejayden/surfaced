@@ -1,0 +1,126 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "birthday party ideas in Brooklyn for a group of 10",
+    "location": "DUMBO, Brooklyn, NY",
+    "coordinates": {
+      "latitude": 40.7033,
+      "longitude": -73.9893,
+      "radius": 1500
+    },
+    "run": 1
+  },
+  "saved_at": "2026-12-13T08:21:32.167Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "birthday party ideas in Brooklyn for a group of 10",
+    "run": 1,
+    "text": "A group of 10 in Brooklyn is the sweet spot—big enough to feel like a real celebration, yet small enough to fit at one big table, split a game team, or book a cozy private room.\n\n#### High-Energy & Interactive Games\n\nSuit up in hazmat gear and try to disarm paint bombs in high-energy team challenges—great if your crew likes group puzzles and getting a little messy.\n\nGo for laser tag, mini-bowling, and arcade games at the DUMBO lounge, or hit the massive East Williamsburg adventure park for ropes courses, roller skating, and obstacle courses.\n\nRent out pool tables, karaoke, and hangout space with room for 10, plus the flexibility to bring your own food and drinks.\n\n#### Drinks, Dinner & Hangouts\n\nGrab cocktails and crowd-pleasing bites (like poke nachos, burgers, and fried chicken) or look into their back room for a more tucked-away group vibe.\n\nIdeal for a big, celebratory seafood feast with snow crab legs and shrimp if your group wants a hearty sit-down meal.\n\nA solid neighborhood spot for a lively birthday dinner and drinks with friends.\n\n#### Kids & Family-Friendly Parties\n\nOffers private party setups with soft play, video games, and party hosts to handle the heavy lifting.\n\nA clean, welcoming playspace with a dedicated party room that works well for younger kids and families.\n\nTo narrow this down for your group, share a few details:\n\n- Age range (kids, 20s/30s friends, mixed family)\n- Vibe (active/games, dinner and drinks, laid-back hangout)\n- Budget or neighborhood preferences\n\nI can give you more specific spots and booking tips once I know what you're aiming for.\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://www.google.com/maps/dir//255+Water+St,+Brooklyn,+NY+11201/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25a3326bc0279:0xb5b5b137d131ee1d?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.beatthebomb.com/locations/brooklyn",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//616+Scholes+St,+Brooklyn,+NY+11237/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25f3b754310f9:0x5b2560df41d196fe?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://area53nyc.com/adventure/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//100+White+St,+Brooklyn,+NY+11206/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25dd4034ccccb:0x40e549c9dd42fa35?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://www.socialcues.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//113+Franklin+St+FC,+Brooklyn,+NY+11222/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c2591a4ba52acd:0x61c9bfe3280a789d?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.madelinesnyc.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//1223+Surf+Ave,+Brooklyn,+NY+11224/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c2452d7624a04b:0xb40d64eb9043363f?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://crabhousebk.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//625+Rogers+Ave,+Brooklyn,+NY+11225/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25be74d9336c7:0x92c77f8eaa85cd8e?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://lacachetteducoin.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//2378+Flatbush+Ave,+Brooklyn,+NY+11234/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c2435cc03135c1:0xbc9688186f38d581?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.maxadventuresny.com/?utm_source=google&utm_medium=local&utm_campaign=maps",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//333+Avenue+X,+Brooklyn,+NY+11223/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c2450e536a1a25:0x32116745fae93ba9?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.sweetspotplayhouse.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.m.yelp.com/search?find_desc=Nice+Place+To+Celebrate+Birthday&find_loc=Brooklyn%2C+NY",
+        "title": "Yelp"
+      }
+    ],
+    "places": [
+      {
+        "name": "Beat The Bomb",
+        "address": "255 Water St"
+      },
+      {
+        "name": "Area 53",
+        "address": "East Williamsburg"
+      },
+      {
+        "name": "Social Cues Wynwood",
+        "address": "East Williamsburg"
+      },
+      {
+        "name": "Madeline’s",
+        "address": "Greenpoint"
+      },
+      {
+        "name": "Crab House Brooklyn",
+        "address": "Coney Island"
+      },
+      {
+        "name": "La Cachette du Coin",
+        "address": "Prospect Lefferts Gardens"
+      },
+      {
+        "name": "Max Adventures",
+        "address": "Marine Park"
+      },
+      {
+        "name": "Sweetspot Playhouse",
+        "address": "Gravesend"
+      }
+    ],
+    "fetched_at": "2026-12-13T08:21:24.512Z"
+  }
+}

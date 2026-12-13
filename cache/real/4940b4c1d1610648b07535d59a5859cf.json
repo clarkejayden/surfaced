@@ -1,0 +1,86 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "I'm planning a birthday party in Brooklyn on a rainy day. Where should we go?",
+    "location": "DUMBO, Brooklyn, NY",
+    "coordinates": {
+      "latitude": 40.7033,
+      "longitude": -73.9893,
+      "radius": 1500
+    },
+    "run": 0
+  },
+  "saved_at": "2026-12-13T08:21:18.236Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "I'm planning a birthday party in Brooklyn on a rainy day. Where should we go?",
+    "run": 0,
+    "text": "Head to an indoor spot in Brooklyn that keeps a group moving or entertained without worrying about the weather.\n\nArea 53 in DUMBO: Combines laser tag, mini-bowling, and arcade games in a multi-level space with an upstairs lounge and party rooms.\n\nWonderville in Bushwick: A casual bar with indie arcade cabinets, cocktails, hot dogs, and space for groups to hang out (typically walk-in rather than reserved tables).\n\nThe Drunken Laboratory Brooklyn in Bushwick: Offers guided science-themed experiments paired with drinks and music for group celebrations.\n\nBrooklyn Battle Blasters in Greenwood Heights / Industry City: Features an indoor foam-dart blaster arena and private party setup options.\n\nPlayWell Brooklyn in Gowanus: An indoor play space with climbing features and a zip line that hosts private kids' birthday parties.\n\nShare a few quick details so I can narrow this down to spots that actually fit your group:\n\n- Who is celebrating (adults, kids, or mixed ages)\n- Approximate group size\n- Preferred vibe (active games, drinks and hangout, or a structured activity)\n\nTo get more features, update your settings\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://www.google.com/maps/dir//53+Bridge+St,+Brooklyn,+NY+11201/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25bb684f823a9:0x7a661cc754c085cb?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://area53nyc.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//1186+Broadway,+Brooklyn,+NY+11221/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25dbf7a0a5e67:0xa55f67b3268ab0e4?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://wonderville.nyc/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//1111+Dekalb+Ave,+Brooklyn,+NY+11221/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25f862bfe1ed1:0x3c6a85cf4b8030cc?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://thedrunkenlaboratory.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//Industry+City+Building,+68+34th+St+6+Second+Floor,+Brooklyn,+NY+11232/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25bec66a5871f:0x183a476f67d7a8a6?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.brooklynbattleblastersnerfarena.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//94+9th+St+Unit+218,+Brooklyn,+NY+11215/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25bd8b57d6ed9:0x6a19cee6c63a9f11?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://playwellbrooklyn.com/",
+        "title": "Website"
+      }
+    ],
+    "places": [
+      {
+        "name": "Area 53",
+        "address": "53 Bridge St"
+      },
+      {
+        "name": "Wonderville",
+        "address": "Bedford-Stuyvesant"
+      },
+      {
+        "name": "The Drunken Laboratory Brooklyn",
+        "address": "Bedford-Stuyvesant"
+      },
+      {
+        "name": "Brooklyn Battle Blasters",
+        "address": "Sunset Park"
+      },
+      {
+        "name": "PlayWell Brooklyn",
+        "address": "Gowanus"
+      }
+    ],
+    "fetched_at": "2026-12-13T00:35:01.844Z"
+  }
+}

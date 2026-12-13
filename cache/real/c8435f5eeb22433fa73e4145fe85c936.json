@@ -1,0 +1,82 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "unique date ideas in Brooklyn that are interactive",
+    "location": "DUMBO, Brooklyn, NY",
+    "coordinates": {
+      "latitude": 40.7033,
+      "longitude": -73.9893,
+      "radius": 1500
+    },
+    "run": 0
+  },
+  "saved_at": "2026-12-13T08:21:18.236Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "unique date ideas in Brooklyn that are interactive",
+    "run": 0,
+    "text": "For an interactive date in Brooklyn, skip standard dinner-and-drinks and try hands-on creative workshops, arcade or board game lounges, or high-energy team challenges that get you two cooperating or competing right away.\n\n#### Hands-On Creative Workshops\n\n- Date Night Pottery Class (Prospect Heights): Book a two-hour wheel-throwing or hand-building session where you craft mugs, bowls, or vases to take home after firing. Listed at $100 per guest (for 2 guests per class) via ClassBento at 287 Grand Ave, Brooklyn, NY 11238.\n- Glassblowing & Neon Classes (Gowanus): Try flameworking or neon glass art in a working studio environment. Check schedules and workshops directly on the Brooklyn Glass Website at 142 13th Street, Brooklyn, NY 11215.\n\n#### Games, Arcades & High-Energy Challenges\n\nAn all-independent 21+ arcade bar featuring over 30 custom-built free-to-play games, live stage events, craft cocktails, and hot dogs. Details and hours are on the Wonderville Website at 1186 Broadway, Brooklyn, NY 11221.\n\nA laid-back board game cafe with a large game library plus drinks and food so you can learn a new game together at your own pace. Check hours and details at the Sip & Play Website at 471 5th Ave, Brooklyn, NY 11215.\n\nA high-energy, mission-style team game in protective gear where you solve challenges before a paint, foam, or slime bomb goes off. Book tickets on the Beat The Bomb Brooklyn Page at 255 Water St, Brooklyn, NY 11201.\n\nWork together on 60-minute multi-room puzzle missions like Prison Break, Cosmic Crisis, or The Depths. Reservations and hours are listed on The Escape Game Brooklyn Page at 445 Gold Street, Suite C-014B, Brooklyn, NY 11201.\n\n#### Quick Comparison\n\n| Spot | Neighborhood | Vibe / Activity | Price / Booking Note |\n| --- | --- | --- | --- |\n| Date Night Pottery Class | Prospect Heights | Wheel-throwing / hand-building | $100/guest (2-hr class) |\n| Brooklyn Glass | Gowanus | Glass & neon studio classes | Varies by class/course |\n| Wonderville | Bushwick | Indie arcade bar, cocktails, live acts | Free-to-play games (21+) |\n| Sip & Play | Park Slope | Board game cafe, food & drinks | Cafe & game session rates |\n| Beat The Bomb | DUMBO | Team mission game (paint/foam/slime) | Ticketed group missions |\n| The Escape Game | Downtown Brooklyn | 60-min puzzle escape rooms | Ticketed 60-min rooms |\n\nHands-On Creative Workshops\n\nGames, Arcades & High-Energy Challenges\n\nAre you leaning more toward a chill creative night or something active and competitive, and do you have a specific neighborhood or budget in mind?\n\nTo get more features, update your settings\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://www.beatthebomb.com/locations/brooklyn",
+        "title": "Beat The Bomb Brooklyn | World's Craziest Team Game"
+      },
+      {
+        "url": "https://www.sipnplaynyc.com/",
+        "title": "Sip & Play: Brooklyn's Premier Board Game Cafe"
+      },
+      {
+        "url": "https://www.wonderville.nyc/",
+        "title": "WONDERVILLE"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//1186+Broadway,+Brooklyn,+NY+11221/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25dbf7a0a5e67:0xa55f67b3268ab0e4",
+        "title": "Directions"
+      },
+      {
+        "url": "http://wonderville.nyc/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//471+5th+Ave,+Brooklyn,+NY+11215/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25b963c296a77:0x33cab105836ef465",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//445+Gold+St+C-014b,+Brooklyn,+NY+11201/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25be90d63460d:0xfce2a1c0904b2a3a",
+        "title": "Directions"
+      },
+      {
+        "url": "https://theescapegame.com/brooklyn/?utm_source=google&utm_medium=organic&utm_campaign=gbp&utm_id=brooklyn",
+        "title": "Website"
+      },
+      {
+        "url": "https://classbento.com/date-night-pottery-class-brooklyn-new-york-city",
+        "title": "ClassBento"
+      },
+      {
+        "url": "https://brooklynglass.com/duration/4-week-course/",
+        "title": "Brooklyn Glass Website"
+      },
+      {
+        "url": "https://theescapegame.com/brooklyn/",
+        "title": "The Escape Game Brooklyn Page"
+      }
+    ],
+    "places": [
+      {
+        "name": "Wonderville (Bushwick)",
+        "address": "Bedford-Stuyvesant"
+      },
+      {
+        "name": "Sip & Play (Park Slope)",
+        "address": "Park Slope"
+      },
+      {
+        "name": "The Escape Game Brooklyn",
+        "address": "445 Gold St C-014b"
+      }
+    ],
+    "fetched_at": "2026-12-13T00:35:01.846Z"
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "I'm organizing a team building outing for my coworkers in Brooklyn, something interactive rather than just watching. What are the best options?",
+    "location": "DUMBO, Brooklyn, NY",
+    "coordinates": {
+      "latitude": 40.7033,
+      "longitude": -73.9893,
+      "radius": 1500
+    },
+    "run": 2
+  },
+  "saved_at": "2026-12-13T08:21:45.900Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "I'm organizing a team building outing for my coworkers in Brooklyn, something interactive rather than just watching. What are the best options?",
+    "run": 2,
+    "text": "The best interactive team-building spots in Brooklyn mix active challenges, hands-on making, and playful group games—giving your team a reason to collaborate rather than just sit on the sidelines.\n\n### High-Energy & Game-Based\n\nBeat The Bomb Brooklyn (Dumbo): Teams suit up in protective gear to tackle high-tech puzzle rooms, laser mazes, and timed challenges before facing a paint, foam, or slime finale. Great for groups that like adrenaline and fast-paced problem-solving.\n\nThe Drunken Laboratory Brooklyn (Bushwick): Guests put on lab coats and goggles for a 90-minute mix of science-themed experiments, team games, music, and drinks. Fun for teams that want something theatrical and lively without heavy physical exertion.\n\n### Creative & Skill-Building\n\nOffers guided hands-on sessions—like textured painting, bento cake decorating, and candle making—tailored for groups of roughly 12–30 people. Ideal if you want a relaxed vibe where everyone leaves with something they made.\n\nUses improv games and theater exercises to build active listening, adaptability, and low-stakes laughs. Available in short sessions or longer workshops at their studio or your office.\n\n### Food & Drink\n\n- Hands-On Cooking Classes (Various Brooklyn neighborhoods): Options like pasta making in Williamsburg or regional cuisine workshops across the borough let small groups split up prep, cook together, and share the meal afterward. Browse local listings on ClassBento Brooklyn Team Events to compare styles and neighborhoods.\n\nShare a few details so I can narrow this down to exact picks and booking tips:\n\n- Approximate headcount and budget\n- Vibe preference (high-energy competition, creative/chill, or food-focused)\n- Preferred time (weekday afternoon, evening, or weekend)\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://classbento.com/top-team-building-events-in-brooklyn-for-a-fun-day-out",
+        "title": "47 Top Team Building Events in Brooklyn for a Fun Day Out"
+      },
+      {
+        "url": "https://www.brooklyncc.com/corporate-workshops",
+        "title": "Corporate Improv Workshops — Brooklyn Comedy Collective (BCC)"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//255+Water+St,+Brooklyn,+NY+11201/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25a3326bc0279:0xb5b5b137d131ee1d?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.beatthebomb.com/locations/brooklyn",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//1111+Dekalb+Ave,+Brooklyn,+NY+11221/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25f862bfe1ed1:0x3c6a85cf4b8030cc?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://thedrunkenlaboratory.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//254+36th+St+2nd+floor,+Studio+C-252,+Brooklyn,+NY+11232/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25b9ee80d445b:0x9eaf253e75c168b9?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.uniqueworkshop.nyc/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//167+Graham+Ave,+Brooklyn,+NY+11206/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25959bc885555:0x30664f8bbd75bf09?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://www.brooklyncomedy.com/",
+        "title": "Website"
+      }
+    ],
+    "places": [
+      {
+        "name": "Beat The Bomb Brooklyn",
+        "address": "255 Water St"
+      },
+      {
+        "name": "The Drunken Laboratory Brooklyn",
+        "address": "Bedford-Stuyvesant"
+      },
+      {
+        "name": "Unique Workshop NYC",
+        "address": "Sunset Park"
+      },
+      {
+        "name": "Brooklyn Comedy Collective Corporate Improv Workshops",
+        "address": "Williamsburg"
+      }
+    ],
+    "fetched_at": "2026-12-13T08:21:40.532Z"
+  }
+}

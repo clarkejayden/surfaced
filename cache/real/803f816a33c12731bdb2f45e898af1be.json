@@ -1,0 +1,66 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "I'm organizing a team building outing for my coworkers in Brooklyn, something interactive rather than just watching. What are the best options?",
+    "location": "DUMBO, Brooklyn, NY",
+    "coordinates": {
+      "latitude": 40.7033,
+      "longitude": -73.9893,
+      "radius": 1500
+    },
+    "run": 0
+  },
+  "saved_at": "2026-12-13T08:21:18.233Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "I'm organizing a team building outing for my coworkers in Brooklyn, something interactive rather than just watching. What are the best options?",
+    "run": 0,
+    "text": "For a hands-on, collaborative team outing in Brooklyn, your best interactive options include Beat The Bomb Brooklyn, Hudson Table Brooklyn, and The Drunken Laboratory Brooklyn . Each puts coworkers right in the middle of the action rather than sitting on the sidelines.\n\n#### High-Energy Challenges & Games\n\nBlends live-action gaming, laser mazes, and puzzle rooms in protective jumpsuits, ending with a high-stakes challenge to disarm a giant paint, foam, or slime bomb. Bomb Missions fit 2–6 players per room (larger teams split up), Arcade Bomb Battle fits 3–12, and full-venue packages handle groups up to 150–200. Ticket prices start around $19.95+ per person for Arcade Bomb Battle and $34.95+ per person for Bomb Missions, with complimentary team photos and blast videos included. Learn more or book on Beat The Bomb Brooklyn.\n\nTurns your team into \"scientists\" for a 90-minute interactive session of hands-on experiments, trivia, karaoke, and drinks. Guests get lab coats and protective eyewear with a DJ and lively host keeping the room moving. Check details on The Drunken Laboratory Brooklyn.\n\n#### Culinary & Social Experiences\n\nA Williamsburg culinary studio ideal for hands-on private cooking classes where teams collaborate in the kitchen and sit down together to eat what they made. Classes are guided by a lead chef with kitchen assistants and accommodate private groups up to 24 guests. Reach out to plan a session through Hudson Table Brooklyn.\n\n#### Quick Comparison\n\n| Venue | Neighborhood | Best For | Group Size | Starting Price / Vibe |\n| --- | --- | --- | --- | --- |\n| Beat The Bomb Brooklyn | Downtown Brooklyn / DUMBO | Fast-paced problem solving, physical games, and messy fun | 2–6 per mission room; 3–12 battle bays; up to 200 private | From $19.95–$34.95+ / person; high energy & active |\n| Hudson Table Brooklyn | Williamsburg | Collaborative cooking and sharing a meal | Private groups up to 24 | Custom event quote; social & culinary |\n| The Drunken Laboratory | Bushwick / Bed-Stuy border | Playful experiments, games, karaoke, and drinks | Groups & parties (90-min sessions) | Lively, themed party atmosphere |\n\nTo help narrow this down to the right fit, could you share:\n\n- Approximate headcount and budget per person\n- Vibe preference (active/competitive, food & drink focused, or low-impact creative)\n- Preferred neighborhood or date/time window\n\nThat way I can tailor recommendations and check availability around what works best for your crew.\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://www.google.com/maps/dir//255+Water+St,+Brooklyn,+NY+11201/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25a3326bc0279:0xb5b5b137d131ee1d?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.beatthebomb.com/locations/brooklyn",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//1111+Dekalb+Ave,+Brooklyn,+NY+11221/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25f862bfe1ed1:0x3c6a85cf4b8030cc?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://thedrunkenlaboratory.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//88+Withers+St,+Brooklyn,+NY+11211/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259ef859af53b:0x45015727127ebc37?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://hudsontable.com/brooklyn/",
+        "title": "Website"
+      },
+      {
+        "url": "https://hudsontable.com/brooklyn/location/",
+        "title": "Hudson Table Brooklyn"
+      }
+    ],
+    "places": [
+      {
+        "name": "Beat The Bomb Brooklyn",
+        "address": "255 Water St"
+      },
+      {
+        "name": "The Drunken Laboratory Brooklyn",
+        "address": "Bedford-Stuyvesant"
+      },
+      {
+        "name": "Hudson Table Brooklyn",
+        "address": "Williamsburg"
+      }
+    ],
+    "fetched_at": "2026-12-13T00:35:01.840Z"
+  }
+}

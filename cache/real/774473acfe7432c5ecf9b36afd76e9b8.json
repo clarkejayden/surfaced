@@ -1,0 +1,54 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "birthday party ideas in Brooklyn for a group of 10",
+    "location": "DUMBO, Brooklyn, NY",
+    "coordinates": {
+      "latitude": 40.7033,
+      "longitude": -73.9893,
+      "radius": 1500
+    },
+    "run": 0
+  },
+  "saved_at": "2026-12-13T08:21:18.235Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "birthday party ideas in Brooklyn for a group of 10",
+    "run": 0,
+    "text": "A group of 10 in Brooklyn is right in the sweet spot—big enough to feel like a real celebration, small enough to fit into semi-private rooms, game packages, or lively group tables without needing a massive buyout.\n\n### Interactive & Game-Driven Nights\n\nA cocktail bar and tapas spot with a plant-filled vibe and an enclosed lower-level speakeasy room that easily fits a group of 10 with its own bar and private space. Great if you want drinks, grazing plates, and music without feeling lost in a huge hall.\n\nHands-on science-themed drink experiments, music, and group games in a lively party setup. A solid pick if your crew wants something high-energy and interactive rather than sitting around a table all night.\n\nSPIN New York or Arcade & Game Spots\n\nGroup ping-pong packages (like SPIN) or game-heavy lounges (such as The Upstairs at 66 or Shipwrecked in Red Hook) keep everyone moving and mingling even if not everyone knows each other well.\n\n### Low-Stress Group Hangouts\n\n- Family-Style Dinner & Drinks: Pick a spot with shareable plates, tapas, or wood-fired food so nobody has to stress over split checks or complicated ordering. Pairing a lively dinner with a nearby cocktail bar or dessert stop keeps the night flexible.\n- Private or Semi-Private Tasting / Class: A group of 10 is a great size for a private mixology session, wine tasting, or hands-on workshop where everyone gets involved at the same pace.\n\nTo help narrow this down, share a bit about:\n\n- Vibe & age group (chill drinks, high-energy games, sit-down dinner, or all-ages)\n- Preferred neighborhood (Williamsburg, Park Slope, Downtown Brooklyn, Bushwick, etc.)\n- Time of day (daytime/brunch, evening, or late night)\n\nI can give you specific spots and a rough game plan tailored to your crew.\n\nTo get more features, update your settings\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://m.yelp.com/search?find_desc=Teen+Birthday+Party&find_loc=Brooklyn%2C+NY",
+        "title": "TOP 10 BEST Teen Birthday Party in Brooklyn, NY - (2026 Guide)"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//390+5th+Ave,+Brooklyn,+NY+11215/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25ba4c856d935:0x5a590e8e6b29bc3b?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://www.390social.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//1111+Dekalb+Ave,+Brooklyn,+NY+11221/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25f862bfe1ed1:0x3c6a85cf4b8030cc?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://thedrunkenlaboratory.com/",
+        "title": "Website"
+      }
+    ],
+    "places": [
+      {
+        "name": "390 Social",
+        "address": "Park Slope"
+      },
+      {
+        "name": "The Drunken Laboratory Brooklyn",
+        "address": "Bedford-Stuyvesant"
+      }
+    ],
+    "fetched_at": "2026-12-13T00:35:01.842Z"
+  }
+}

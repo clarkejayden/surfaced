@@ -1,0 +1,90 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "unique date ideas in Brooklyn that are interactive",
+    "location": "DUMBO, Brooklyn, NY",
+    "coordinates": {
+      "latitude": 40.7033,
+      "longitude": -73.9893,
+      "radius": 1500
+    },
+    "run": 1
+  },
+  "saved_at": "2026-12-13T08:21:31.673Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "unique date ideas in Brooklyn that are interactive",
+    "run": 1,
+    "text": "Here are a few hands-on, interactive date spots around Brooklyn:\n\nTry a single-session DIY workshop together—like welding a steel rose, forging a knife, woodworking, or rug tufting—with date night packages that include food and drinks.\n\nJoin a relaxed, beginner-friendly figure drawing session or collage workshop in an industrial artist space.\n\nPut on lab coats and goggles for interactive cocktail experiments mixed with trivia and party games.\n\nPlay indie arcade games and pinball while grabbing drinks in a laid-back, high-energy spot.\n\nPaint together with low-pressure instruction and drinks for an easygoing night out.\n\nWhat kind of vibe are you aiming for—creative and crafty, competitive games, or drinks and entertainment?\n\nTo get more features, update your settings\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://m.yelp.com/search?find_desc=Fun+Date+Ideas&find_loc=Brooklyn%2C+NY",
+        "title": "TOP 10 BEST Fun Date Ideas in Brooklyn, NY - (2026 Guide) - Yelp"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//68+34th+St+Building+6,+1st+Floor,+Ste,+Unit+B124,+Brooklyn,+NY+11215/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25afa6d1c421d:0x492fac7becd6f8ce?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://craftsmanave.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//476+Jefferson+St,+Brooklyn,+NY+11237/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25f67707ba0db:0x71ae6a72e3ece0d6?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://thebkloft.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//1111+Dekalb+Ave,+Brooklyn,+NY+11221/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25f862bfe1ed1:0x3c6a85cf4b8030cc?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://thedrunkenlaboratory.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//1186+Broadway,+Brooklyn,+NY+11221/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25dbf7a0a5e67:0xa55f67b3268ab0e4?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://wonderville.nyc/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//Storefront,+309+Roebling+St,+Brooklyn,+NY+11211/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25958fd66b7d7:0x6eac016f034f9415?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://paintinglounge.com/",
+        "title": "Website"
+      }
+    ],
+    "places": [
+      {
+        "name": "Craftsman Ave",
+        "address": "Sunset Park"
+      },
+      {
+        "name": "The Brooklyn Loft",
+        "address": "Bushwick"
+      },
+      {
+        "name": "The Drunken Laboratory",
+        "address": "Bedford-Stuyvesant"
+      },
+      {
+        "name": "Wonderville",
+        "address": "Bedford-Stuyvesant"
+      },
+      {
+        "name": "Painting Lounge",
+        "address": "Storefront, 309 Roebling St"
+      }
+    ],
+    "fetched_at": "2026-12-13T08:21:25.032Z"
+  }
+}

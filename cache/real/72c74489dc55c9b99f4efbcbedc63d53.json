@@ -1,0 +1,37 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "team building activities in Brooklyn this weekend",
+    "location": "DUMBO, Brooklyn, NY",
+    "coordinates": {
+      "latitude": 40.7033,
+      "longitude": -73.9893,
+      "radius": 1500
+    },
+    "run": 2
+  },
+  "saved_at": "2026-12-13T08:21:44.027Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "team building activities in Brooklyn this weekend",
+    "run": 2,
+    "text": "For today (Sunday, December 13, 2026) in Brooklyn, you can join a social pickleball session, a rhythm-and-fitness class, or a boozy ice cream cocktail workshop .\n\n#### Happening Today (Sunday, Dec 13)\n\n- $25 Social Open Play + Challenge Court: Head to PKLYN Pickleball Club (80 4th St, Gowanus) from 7:00 AM to 9:00 AM for casual and competitive group play.\n- Speedbag Drummer: Try a high-energy group session mixing drumming, yoga, and martial arts at Surya Sound Temple (101 Wyckoff Ave Apt 1H, Bushwick) from 12:00 PM to 1:00 PM.\n- Tipsy Scoop Boozy Ice Cream Cocktail Class: Make ice cream cocktails together at Tipsy Scoop (270 Metropolitan Ave, Williamsburg) from 1:00 PM to 2:30 PM.\n\n#### More Brooklyn Group Ideas\n\nIf you want to book a private or custom group outing in Brooklyn, browse ideas on ClassBento's Brooklyn Team Building Guide, which highlights options like:\n\n- Active & Competitive: Laser tag, go-kart racing, or axe throwing.\n- Hands-On & Creative: Wheel throwing, hand building, or pottery painting classes in spots like Clinton Hill and Williamsburg.\n\nShare a few details so I can narrow down the best options for your group:\n\n- Group size and vibe (active, creative, or food and drinks)\n- Preferred Brooklyn neighborhood\n- Timing (today vs. another upcoming weekend)\n\nTo get more features, update your settings\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://classbento.com/top-team-building-events-in-brooklyn-for-a-fun-day-out",
+        "title": "47 Top Team Building Events in Brooklyn for a Fun Day Out"
+      },
+      {
+        "url": "https://openplaymap.com/open-play/new-york-city/events/2026-12-13-pklyn-25-sunrise-social-open-play-challenge-court-avwmy8",
+        "title": "$25 Social Open Play + Challenge Court"
+      },
+      {
+        "url": "https://www.eventbrite.com/e/2003869177653?aff=ebdiglgoogleliveevents",
+        "title": "Speedbag Drummer"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-13T08:21:38.802Z"
+  }
+}

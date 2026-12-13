@@ -1,0 +1,118 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "fun group activities in Brooklyn",
+    "location": "DUMBO, Brooklyn, NY",
+    "coordinates": {
+      "latitude": 40.7033,
+      "longitude": -73.9893,
+      "radius": 1500
+    },
+    "run": 1
+  },
+  "saved_at": "2026-12-13T08:21:25.031Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "fun group activities in Brooklyn",
+    "run": 1,
+    "text": "Brooklyn has tons of great spots for groups, whether your crew wants high-energy games, puzzle challenges, or creative workshops .\n\n#### High-Energy & Action Games\n\nA high-energy team game where you solve challenges and dodge lasers before a paint bomb goes off.\n\nOffers laser tag, mini-bowling, arcade games, and adventure park attractions for mixed groups.\n\nAn indoor foam-dart blaster arena set up for team battles and group parties.\n\nLets groups smash breakables to music to blow off steam together.\n\n#### Escape Rooms & Mixed Entertainment\n\nFeatures private, story-driven 60-minute escape rooms like Montauk Project and Ghost Light without live actors or jump scares.\n\nA popular spot for multi-room puzzle adventures with friends, family, or coworkers.\n\nCombines an 18-hole theatrical mini-golf course, arcade games, mini escape rooms, and drinks under one roof.\n\n#### Creative & Social Outings\n\n- The Drunken Laboratory Brooklyn (1111 Dekalb Ave, Bushwick): Blends interactive science-style experiments, games, and drinks for an upbeat group hangout.\n- Workshops & Tours via ClassBento: You can book group sessions like a Brooklyn Street Art Tour, wheel throwing pottery, or glassblowing depending on your group's vibe.\n\nTell me a bit more about your plans so I can narrow down the best options:\n\n- Group size and age range (kids, mixed ages, or 21+)\n- Vibe you want (active and competitive, puzzle-solving, creative, or drinks and hanging out)\n- Neighborhood or budget preferences\n\nTo get more features, update your settings\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://www.tripadvisor.com/Attractions-g60827-Activities-c56-Brooklyn_New_York.html",
+        "title": "THE 10 BEST Fun Things to Do in Brooklyn (Updated 2026)"
+      },
+      {
+        "url": "https://classbento.com/top-team-building-events-in-brooklyn-for-a-fun-day-out",
+        "title": "47 Top Team Building Events in Brooklyn for a Fun Day Out"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//255+Water+St,+Brooklyn,+NY+11201/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25a3326bc0279:0xb5b5b137d131ee1d?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.beatthebomb.com/locations/brooklyn",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//53+Bridge+St,+Brooklyn,+NY+11201/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25bb684f823a9:0x7a661cc754c085cb?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://area53nyc.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//Industry+City+Building,+68+34th+St+6+Second+Floor,+Brooklyn,+NY+11232/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25bec66a5871f:0x183a476f67d7a8a6?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.brooklynbattleblastersnerfarena.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//326+Stagg+St,+Brooklyn,+NY+11206/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25970ffccc0c7:0xf027bff10541cfdf?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://www.ragecagenyc.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//794+Union+St,+Brooklyn,+NY+11215/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25b4861a61b03:0x87a6cf1636edb08f?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.myssticrooms.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//445+Gold+St+C-014b,+Brooklyn,+NY+11201/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25be90d63460d:0xfce2a1c0904b2a3a?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://theescapegame.com/brooklyn/?utm_source=google&utm_medium=organic&utm_campaign=gbp&utm_id=brooklyn",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//621+Court+St,+Brooklyn,+NY+11231/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25af232735255:0xe888086df8d25f16?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://www.shipwreckednyc.com/",
+        "title": "Website"
+      }
+    ],
+    "places": [
+      {
+        "name": "Beat The Bomb Brooklyn",
+        "address": "255 Water St"
+      },
+      {
+        "name": "Area 53",
+        "address": "53 Bridge St"
+      },
+      {
+        "name": "Brooklyn Battle Blasters",
+        "address": "Sunset Park"
+      },
+      {
+        "name": "The Rage Cage",
+        "address": "East Williamsburg"
+      },
+      {
+        "name": "MyssTic Rooms",
+        "address": "Park Slope"
+      },
+      {
+        "name": "The Escape Game Brooklyn",
+        "address": "445 Gold St C-014b"
+      },
+      {
+        "name": "Shipwrecked",
+        "address": "Red Hook"
+      }
+    ],
+    "fetched_at": "2026-12-13T08:21:18.241Z"
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "I want a unique date idea that isn't just dinner in Brooklyn. Any suggestions?",
+    "location": "DUMBO, Brooklyn, NY",
+    "coordinates": {
+      "latitude": 40.7033,
+      "longitude": -73.9893,
+      "radius": 1500
+    },
+    "run": 0
+  },
+  "saved_at": "2026-12-13T08:21:18.236Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "I want a unique date idea that isn't just dinner in Brooklyn. Any suggestions?",
+    "run": 0,
+    "text": "Try a hands-on workshop or interactive game night in Brooklyn—like a couples' pottery or woodworking class, science-themed cocktail experiments, or a high-energy team game—so you have something fun to do together instead of just talking over a table.\n\nMix science experiments, cocktails, and game-show-style challenges for a lively, hands-on night out. Check sessions and tickets on The Drunken Laboratory.\n\nBuild something tangible together—like woodworking or metalworking projects—through their date night workshops.\n\nGet your hands dirty on the wheel or try a couples' clay session for a classic creative switch-up.\n\nTeam up for an active, paint-and-game challenge if you want high energy and lots of laughs.\n\nHappy Medium (Greenpoint) or recess grove (Williamsburg): Drop in for low-pressure art, craft, or creative sessions in a laid-back studio vibe.\n\nTo narrow this down for you, share:\n\n- Vibe or energy level (chill and creative vs. high-energy and playful)\n- Neighborhood preference in Brooklyn\n- Day of the week or time of day\n\nI can help you pick a spot that fits your schedule and style.\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://www.google.com/maps/dir//1111+Dekalb+Ave,+Brooklyn,+NY+11221/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25f862bfe1ed1:0x3c6a85cf4b8030cc?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://thedrunkenlaboratory.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//68+34th+St+Building+6,+1st+Floor,+Ste,+Unit+B124,+Brooklyn,+NY+11215/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25afa6d1c421d:0x492fac7becd6f8ce?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://craftsmanave.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//287+Grand+Ave,+Brooklyn,+NY+11238/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25b771a0466db:0x9d6f89507c00e512?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://pottery-brooklyn.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//255+Water+St,+Brooklyn,+NY+11201/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25a3326bc0279:0xb5b5b137d131ee1d?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.beatthebomb.com/locations/brooklyn",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//224+Franklin+St,+Brooklyn,+NY+11222/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259c546fc89fd:0xfb2aae47511aad58?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://happy-medium.co/?utm_source=google&utm_medium=organic&utm_campaign=gbp_greenpoint",
+        "title": "Website"
+      }
+    ],
+    "places": [
+      {
+        "name": "The Drunken Laboratory Brooklyn",
+        "address": "Bedford-Stuyvesant"
+      },
+      {
+        "name": "Craftsman Ave",
+        "address": "Sunset Park"
+      },
+      {
+        "name": "Pottery studio 1 Brooklyn",
+        "address": "Clinton Hill"
+      },
+      {
+        "name": "Beat The Bomb Brooklyn",
+        "address": "255 Water St"
+      },
+      {
+        "name": "Happy Medium",
+        "address": "Greenpoint"
+      }
+    ],
+    "fetched_at": "2026-12-13T00:35:01.847Z"
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "indoor things to do in Brooklyn on a rainy day",
+    "location": "DUMBO, Brooklyn, NY",
+    "coordinates": {
+      "latitude": 40.7033,
+      "longitude": -73.9893,
+      "radius": 1500
+    },
+    "run": 2
+  },
+  "saved_at": "2026-12-13T08:21:57.857Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "indoor things to do in Brooklyn on a rainy day",
+    "run": 2,
+    "text": " Head to an indoor food hall, playspace, or arcade —like DeKalb Market Hall, Time Out Market New York, Shipwrecked, or Space Club Fort Greene—for an easy way to stay dry and entertained in Brooklyn.\n\n#### Food Halls & Hangouts\n\nBrowse around 40 food vendors, grab a bite from a Katz's Delicatessen outpost, or check out the speakeasy-style Somethin' Else cocktail lounge below City Point. Open daily from 11 AM to 10 PM.\n\nSample dishes from roughly 20 chef-driven kitchens inside Empire Stores, with bars, regular live programming, and indoor seating. Open Sunday through Thursday 8 AM to 10 PM, and Friday through Saturday until 11 PM.\n\n#### Games & Active Play\n\nPlay 18 holes of theatrical black-light mini golf, hit the arcade, or try ticket-earning mini escape rooms and the 5D QBIX game cube. Open Thursday–Friday 3 PM to 11 PM, Saturday 11 AM to 11 PM, and Sunday 11 AM to 10 PM.\n\nExplore a multi-level indoor playspace with sensory rooms, trampolines, climbing areas, and an on-site cafe. Open daily from 8 AM to 7 PM (also has a Space Club Greenpoint location).\n\nIf you share a bit more about your plan, I can tailor recommendations to match:\n\n- Who you're going with (kids, date night, solo, or a group)\n- Vibe or activity style (food and drinks, hands-on games, arts and culture, or relaxing)\n- Neighborhood or transit limits in Brooklyn\n\nTo get more features, update your settings\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://www.google.com/maps/dir//445+Albee+Square+W,+Brooklyn,+NY+11201/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25a4ca910d461:0x1caa501f19f74680?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://dekalbmarkethall.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//55+Water+St,+Brooklyn,+NY+11201/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25bac5902a3f5:0xd416713099467264?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.timeoutmarket.com/newyork/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//621+Court+St,+Brooklyn,+NY+11231/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25af232735255:0xe888086df8d25f16?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://www.shipwreckednyc.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//143+Waverly+Ave,+Brooklyn,+NY+11205/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25b213375a907:0x78c594663324d43b?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.spaceclub.com/",
+        "title": "Website"
+      }
+    ],
+    "places": [
+      {
+        "name": "DeKalb Market Hall (Downtown Brooklyn)",
+        "address": "445 Albee Square W"
+      },
+      {
+        "name": "Time Out Market New York (DUMBO)",
+        "address": "55 Water St"
+      },
+      {
+        "name": "Shipwrecked",
+        "address": "Red Hook"
+      },
+      {
+        "name": "Space Club Fort Greene",
+        "address": "Clinton Hill"
+      }
+    ],
+    "fetched_at": "2026-12-13T08:21:49.716Z"
+  }
+}

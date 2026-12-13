@@ -1,0 +1,78 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "team building activities in Brooklyn this weekend",
+    "location": "DUMBO, Brooklyn, NY",
+    "coordinates": {
+      "latitude": 40.7033,
+      "longitude": -73.9893,
+      "radius": 1500
+    },
+    "run": 0
+  },
+  "saved_at": "2026-12-13T08:21:18.233Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "team building activities in Brooklyn this weekend",
+    "run": 0,
+    "text": "To get more features, update your settings\n\nBrooklyn has plenty of group-friendly spots open on weekends, ranging from hands-on maker studios to puzzle challenges and creative workshops . Because it is already Saturday evening, Sunday (and walk-in or last-minute openings tonight) is your best bet—call ahead to confirm group availability on short notice.\n\nBeginner-friendly DIY workshops covering woodworking, welding, knife forging, leatherwork, and rug tufting, open Saturday and Sunday from 8 AM to 10 PM. Teams get hands-on guidance and take home a finished project the same day, with easy access to food vendors and drinks around Industry City afterward.\n\nThemed escape rooms and a NERF battle arena on the second floor of Building 6, open Saturday and Sunday from 10:30 AM to 10:30 PM. A solid option for groups that like fast-paced problem-solving and friendly competition.\n\nGuided art and craft sessions—including textured painting, bento cake decorating, and candle making—open daily from 9 AM to 10 PM. Great for a calmer, creative group hangout.\n\nA directory of local group experiences in Brooklyn, including pottery, cocktail classes, chocolate making, axe throwing, and floral or terrarium workshops.\n\nIf you share a bit more detail, I can help narrow this down to options with the best fit for your crew:\n\n- Group size and vibe (competitive, hands-on crafting, laid-back creative)\n- Timing (tomorrow/Sunday vs. planning ahead for another weekend)\n- Food or drink plans before or after\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://classbento.com/top-team-building-events-in-brooklyn-for-a-fun-day-out",
+        "title": "47 Top Team Building Events in Brooklyn for a Fun Day Out | ClassBento"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//68+34th+St+Building+6,+1st+Floor,+Ste,+Unit+B124,+Brooklyn,+NY+11215/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25afa6d1c421d:0x492fac7becd6f8ce?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://craftsmanave.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//Industry+City,+68+34th+St+Bldg+6+second+floor,+Brooklyn,+NY+11232/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25bd42deba3ff:0x1be3dc07ed95a519?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://www.brooklynescaperoom.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//254+36th+St+2nd+floor,+Studio+C-252,+Brooklyn,+NY+11232/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25b9ee80d445b:0x9eaf253e75c168b9?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.uniqueworkshop.nyc/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//459+Grand+St+Fl+1,+Brooklyn,+NY+11211/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259b59a20855d:0x1922db0f58b1b128?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://classbento.com/workshops-new-york-city",
+        "title": "Website"
+      }
+    ],
+    "places": [
+      {
+        "name": "Craftsman Ave",
+        "address": "Sunset Park"
+      },
+      {
+        "name": "Brooklyn Escape Room",
+        "address": "Sunset Park"
+      },
+      {
+        "name": "Unique Workshop NYC",
+        "address": "Sunset Park"
+      },
+      {
+        "name": "ClassBento Brooklyn Team Building",
+        "address": "Williamsburg"
+      }
+    ],
+    "fetched_at": "2026-12-13T00:35:01.838Z"
+  }
+}

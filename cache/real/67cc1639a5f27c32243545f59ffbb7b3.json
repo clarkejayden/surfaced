@@ -1,0 +1,66 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "I'm looking for fun indoor things to do in Brooklyn this weekend. What's worth doing?",
+    "location": "DUMBO, Brooklyn, NY",
+    "coordinates": {
+      "latitude": 40.7033,
+      "longitude": -73.9893,
+      "radius": 1500
+    },
+    "run": 0
+  },
+  "saved_at": "2026-12-13T08:21:18.238Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "I'm looking for fun indoor things to do in Brooklyn this weekend. What's worth doing?",
+    "run": 0,
+    "text": "Since it's already Saturday evening, your best bets are late-night indoor spots tonight or Sunday plans across Brooklyn.\n\n#### Tonight (Saturday, Dec. 12)\n\nOpen until 12:30 AM with zip lining, rock climbing, ropes courses, roller skating, and arcade games—great if you want high-energy indoor action tonight.\n\nOpen until midnight for laser tag, mini-bowling, arcade games, and lounge hangout space.\n\nOpen until 11:00 PM on Saturdays with arcade games, VR, car-racing simulators, and a 7D theater.\n\n#### Sunday (Dec. 13)\n\nRuns 11:00 AM – 4:00 PM at the Russian Orthodox Church of the Holy Myrrh Bearing Women (2527 Cropsey Ave) with free admission, live music, folk dancing, crafts, gifts, and traditional foods.\n\nStarts at 6:30 PM at the Brooklyn Conservatory of Music (58 7th Ave), mixing Shakespeare's Twelfth Night with The Twelve Days of Christmas.\n\nTo help narrow down the best option, let me know:\n\n- Who you're going with (solo, date, friends, or kids/family)\n- Vibe you want (active/games, holiday market, live performance, or low-key hangout)\n- Part of Brooklyn you prefer staying near\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://allevents.in/brooklyn/st-nicholas-fair-a-christmas-market-and-cultural-festival/100002005202830645?ref=faq",
+        "title": "St. Nicholas Fair – A Christmas Market & Cultural Festival"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//616+Scholes+St,+Brooklyn,+NY+11237/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25f3b754310f9:0x5b2560df41d196fe?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://area53nyc.com/adventure/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//53+Bridge+St,+Brooklyn,+NY+11201/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25bb684f823a9:0x7a661cc754c085cb?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://area53nyc.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//1428+36th+St+%23105,+Brooklyn,+NY+11218/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25bacb5e9ec25:0x730efa8ad2af95ae?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://hooplavip.com/",
+        "title": "Website"
+      }
+    ],
+    "places": [
+      {
+        "name": "Area 53 - Adventure Park",
+        "address": "East Williamsburg"
+      },
+      {
+        "name": "Area 53 - Lounge",
+        "address": "53 Bridge St"
+      },
+      {
+        "name": "Hoopla!",
+        "address": "Borough Park"
+      }
+    ],
+    "fetched_at": "2026-12-13T00:35:01.852Z"
+  }
+}

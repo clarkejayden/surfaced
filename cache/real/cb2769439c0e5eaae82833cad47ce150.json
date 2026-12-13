@@ -1,0 +1,33 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "unique date ideas in Brooklyn that are interactive",
+    "location": "DUMBO, Brooklyn, NY",
+    "coordinates": {
+      "latitude": 40.7033,
+      "longitude": -73.9893,
+      "radius": 1500
+    },
+    "run": 2
+  },
+  "saved_at": "2026-12-13T08:21:52.675Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "unique date ideas in Brooklyn that are interactive",
+    "run": 2,
+    "text": " Hands-on workshops, cooking classes, and creative studios across Brooklyn offer great ways to bond and make something together.\n\n- Knife-making or woodworking in Sunset Park: Forge blades or build a wooden project together during a multi-hour session at Craftsman Ave, which offers dedicated date-night packages with food and drinks.\n- Textured painting or bento cake decorating at Industry City: Try a guided, beginner-friendly studio session at Unique Workshop NYC (254 36th St), where you can pair the class with food and drinks around Industry City.\n- Candle making, pottery, or sushi classes: Browse ClassBento Brooklyn Date Ideas for hands-on experiences like scent blending in Clinton Hill, clay and mug making in Williamsburg or Greenpoint, and sushi rolling in Gowanus.\n- Guided Brooklyn Bridge photography walk: Combine outdoor movement and skyline views with a beginner-friendly photo walk focused on composition and lighting.\n\nTo get more features, update your settings\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://classbento.com/fun-date-ideas-in-brooklyn-for-something-a-little-different",
+        "title": "7 Fun Date Ideas in Brooklyn for Something a Little Different"
+      },
+      {
+        "url": "https://craftsmanave.com/date-night",
+        "title": "Date Night Workshops at Craftsman Ave"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-13T08:21:45.901Z"
+  }
+}

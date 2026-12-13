@@ -1,0 +1,86 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "I want a unique date idea that isn't just dinner in Brooklyn. Any suggestions?",
+    "location": "DUMBO, Brooklyn, NY",
+    "coordinates": {
+      "latitude": 40.7033,
+      "longitude": -73.9893,
+      "radius": 1500
+    },
+    "run": 2
+  },
+  "saved_at": "2026-12-13T08:21:54.211Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "I want a unique date idea that isn't just dinner in Brooklyn. Any suggestions?",
+    "run": 2,
+    "text": "Try an interactive game room like Beat The Bomb Brooklyn in DUMBO or an experimental mixology night at The Drunken Laboratory Brooklyn in Bushwick for a memorable Brooklyn date that skips the standard sit-down meal.\n\nHere are several stand-out activity spots across Brooklyn to mix things up:\n\nHigh-energy team missions with laser mazes and floor grids where you work together to beat the clock.\n\nPut on a lab coat and goggles for a playful night of cocktail experiments, games, and DJ vibes.\n\nA theatrical indoor spot combining an 18-hole mini-golf course, mini escape rooms, and arcade games.\n\nA laid-back arcade bar packed with quirky indie cabinets and pinball machines.\n\nLow-pressure axe throwing with coaches on hand to help you nail your aim.\n\nTo narrow down the best spot, tell me:\n\n- Your preferred vibe (high-energy games, laid-back hang, creative/quirky)\n- Neighborhood or subway line you want to stay near\n- Daytime or evening plans\n\nI can match you with options that fit your exact mood.\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://www.google.com/maps/dir//255+Water+St,+Brooklyn,+NY+11201/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25a3326bc0279:0xb5b5b137d131ee1d?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.beatthebomb.com/locations/brooklyn",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//1111+Dekalb+Ave,+Brooklyn,+NY+11221/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25f862bfe1ed1:0x3c6a85cf4b8030cc?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://thedrunkenlaboratory.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//621+Court+St,+Brooklyn,+NY+11231/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25af232735255:0xe888086df8d25f16?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://www.shipwreckednyc.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//1186+Broadway,+Brooklyn,+NY+11221/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25dbf7a0a5e67:0xa55f67b3268ab0e4?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://wonderville.nyc/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//622+Degraw+St,+Brooklyn,+NY+11217/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25a54d2c13d85:0xa046ebbf90eb33d4?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.kickaxe.com/brooklyn",
+        "title": "Website"
+      }
+    ],
+    "places": [
+      {
+        "name": "Beat The Bomb Brooklyn",
+        "address": "255 Water St"
+      },
+      {
+        "name": "The Drunken Laboratory Brooklyn",
+        "address": "Bedford-Stuyvesant"
+      },
+      {
+        "name": "Shipwrecked",
+        "address": "Red Hook"
+      },
+      {
+        "name": "Wonderville",
+        "address": "Bedford-Stuyvesant"
+      },
+      {
+        "name": "Kick Axe Throwing Brooklyn",
+        "address": "Gowanus"
+      }
+    ],
+    "fetched_at": "2026-12-13T08:21:48.425Z"
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "fun group activities in Brooklyn",
+    "location": "DUMBO, Brooklyn, NY",
+    "coordinates": {
+      "latitude": 40.7033,
+      "longitude": -73.9893,
+      "radius": 1500
+    },
+    "run": 2
+  },
+  "saved_at": "2026-12-13T08:21:40.530Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "fun group activities in Brooklyn",
+    "run": 2,
+    "text": "Brooklyn has tons of high-energy spots built for groups—whether you want friendly competition, puzzle-solving, or an all-in-one hangout with games and drinks .\n\nHigh-energy team missions and mini-games where you race the clock and risk getting blasted with paint, foam, or slime. Missions fit 2–6 players per room (larger groups split into teams), while Arcade Bomb Battle bays take 3–12 players.\n\nTwo-level industrial space packed with laser tag, mini-bowling, arcade games, and lounge seating. Great if your group wants a mix of active play and casual hanging out.\n\nCombines an 18-hole black-light miniature golf course, mini escape rooms, and arcade games under one roof. Easy to keep everyone entertained even if people have different energy levels.\n\nGuided axe-throwing lanes and tournament-style games with staff coaches to help beginners pick up the aim fast.\n\nPairs classic themed escape rooms with a NERF blaster arena—ideal for family outings, birthdays, or mixed-age groups.\n\nTo help narrow this down, tell me:\n\n- Group size and ages (all adults, mixed ages, kids)\n- Vibe you want (competitive, messy/high-energy, puzzle-focused, drinks & games)\n- Neighborhood or transit preference in Brooklyn\n\nTo get more features, update your settings\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://www.google.com/maps/dir//255+Water+St,+Brooklyn,+NY+11201/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25a3326bc0279:0xb5b5b137d131ee1d?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.beatthebomb.com/locations/brooklyn",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//53+Bridge+St,+Brooklyn,+NY+11201/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25bb684f823a9:0x7a661cc754c085cb?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://area53nyc.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//621+Court+St,+Brooklyn,+NY+11231/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25af232735255:0xe888086df8d25f16?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://www.shipwreckednyc.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//98+N+11th+St+Ste+2,+Brooklyn,+NY+11249/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c2598b4c22abff:0xbc7d9db34087c9b5?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://burythehatchet.com/axe-throwing-brooklyn-ny/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//Industry+City,+68+34th+St+Bldg+6+second+floor,+Brooklyn,+NY+11232/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25bd42deba3ff:0x1be3dc07ed95a519?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://www.brooklynescaperoom.com/",
+        "title": "Website"
+      }
+    ],
+    "places": [
+      {
+        "name": "Beat The Bomb Brooklyn",
+        "address": "255 Water St"
+      },
+      {
+        "name": "Area 53 - Lounge - Laser Tag, Mini-Bowling, Arcade",
+        "address": "53 Bridge St"
+      },
+      {
+        "name": "Shipwrecked",
+        "address": "Red Hook"
+      },
+      {
+        "name": "Bury the Hatchet Axe Throwing Brooklyn",
+        "address": "Williamsburg"
+      },
+      {
+        "name": "Brooklyn Escape Room",
+        "address": "Sunset Park"
+      }
+    ],
+    "fetched_at": "2026-12-13T08:21:32.170Z"
+  }
+}

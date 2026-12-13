@@ -1,0 +1,33 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "I'm looking for fun indoor things to do in Brooklyn this weekend. What's worth doing?",
+    "location": "DUMBO, Brooklyn, NY",
+    "coordinates": {
+      "latitude": 40.7033,
+      "longitude": -73.9893,
+      "radius": 1500
+    },
+    "run": 1
+  },
+  "saved_at": "2026-12-13T08:21:38.800Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "I'm looking for fun indoor things to do in Brooklyn this weekend. What's worth doing?",
+    "run": 1,
+    "text": "For a lively Sunday (December 13, 2026) indoors in Brooklyn, you can lean into high-energy games, holiday music, or interactive entertainment .\n\n- Beat The Bomb (DUMBO): Suit up in a hazmat suit and team up to disarm a paint or foam bomb inside mission rooms filled with laser mazes and puzzles. Open Sunday from 11:00 AM to 9:00 PM at 255 Water St.\n- Shipwrecked (Red Hook): Play 18 holes of indoor mini golf surrounded by pirate decor, colorful lights, and seasonal holiday trees. Open Sunday from 11:00 AM to 10:00 PM at 621 Court St.\n- The Drunken Laboratory (Bushwick): Put on a lab coat and safety goggles for hands-on science experiments mixed with drinks and music. Open Sunday from 12:00 PM to 8:00 PM at 1111 Dekalb Ave.\n- Area 53 Adventure Park (East Williamsburg): Go big on indoor thrills with a roller skating rink, ropes courses, zip lines, rock climbing, and arcades under one warehouse roof. Open Sunday from 11:00 AM to 9:00 PM at 616 Scholes St.\n- The Rock and Roll Playhouse at Brooklyn Bowl (Williamsburg): A family-friendly concert kicking off at 12:00 PM featuring live music and bowling lanes.\n- A Very Merry Brooklyn at St. Ann & the Holy Trinity (Brooklyn Heights): Catch the Brooklyn Chamber Orchestra and New York Choral Society performing seasonal music inside the historic church.\n\nTo narrow this down for today, let me know:\n\n- Who is going (solo, date night, friends, or kids)\n- Your vibe (active/games, live music/holiday, or laid-back)\n- Preferred neighborhood or budget\n\nI can pinpoint the best options and help check availability.\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://www.cityguideny.com/event/stann-the-holy-trinity-2026-12-13-2026-12-13",
+        "title": "A Very Merry Brooklyn - St. Ann & the Holy Trinity 12/13/26"
+      },
+      {
+        "url": "https://www.musicfestivalwizard.com/show/the-rock-and-roll-playhouse-brooklyn-ny-2026-12-13/k7vGF_f6tHVPY/",
+        "title": "The Rock and Roll Playhouse — Dec 13, 2026 - Music Festival Wizard"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-13T08:21:31.796Z"
+  }
+}

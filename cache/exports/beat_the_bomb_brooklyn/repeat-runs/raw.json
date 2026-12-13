@@ -1,0 +1,2107 @@
+[
+  {
+    "target_id": "beat_the_bomb_brooklyn",
+    "area": "Brooklyn",
+    "location": "DUMBO, Brooklyn, NY",
+    "coordinates": {
+      "latitude": 40.7033,
+      "longitude": -73.9893,
+      "radius": 1500
+    },
+    "prompt_id": "brooklyn.group_activity.none.short",
+    "engine": "google_ai_mode",
+    "query": "fun group activities in Brooklyn",
+    "run": 0,
+    "status": "ok",
+    "fetched_at": "2026-12-13T00:35:01.835Z",
+    "answer_text": "Brooklyn has plenty of group-friendly spots ranging from high-energy games to laid-back workshops.\n\n#### Games & Active Outings\n\nAn indoor entertainment spot with a theatrical 18-hole mini-golf course, mini escape rooms, arcade games, and drinks. Check out Shipwrecked at 621 Court St for group packages or 21+ Thursday nights.\n\nBrooklyn Escape Room & Battle Blasters (Industry City)\n\nTackle themed puzzle rooms or run a foam-dart battle in a 2,500-square-foot arena. Bookings and details are on Brooklyn Escape Room and Brooklyn Battle Blasters at 68 34th St, Bldg 6.\n\nBoard Game Cafés\n\nGrab a table, order food or drinks, and play strategy or party games together.\n\n#### Creative & Food Workshops\n\n- Group Cooking Classes: Hand-roll pasta, knead dough for brunch, or explore regional cuisines together. Browse local group sessions via ClassBento Brooklyn Team Events.\n- Hands-On Craft Sessions: Try candle making, mosaic/lamp crafting, sewing, bookbinding, or painting workshops where everyone goes home with something they made. More ideas are listed on ClassBento Brooklyn Team Events.\n\nTo narrow down the best options for your crew, tell me:\n\n- Approximate group size\n- Age range or vibe (kid-friendly, 21+ night out, team building)\n- Preferred Brooklyn neighborhood or budget\n\nI can tailor specific spots and ideas around what works best for you.\n\nTo get more features, update your settings\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://www.tripadvisor.com/Attractions-g60827-Activities-c56-Brooklyn_New_York.html",
+        "title": "THE 10 BEST Fun Things to Do in Brooklyn (Updated 2026)"
+      },
+      {
+        "url": "https://classbento.com/top-team-building-events-in-brooklyn-for-a-fun-day-out",
+        "title": "47 Top Team Building Events in Brooklyn for a Fun Day Out"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//621+Court+St,+Brooklyn,+NY+11231/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25af232735255:0xe888086df8d25f16?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://www.shipwreckednyc.com/",
+        "title": "Website"
+      }
+    ],
+    "place_cards": [
+      {
+        "name": "Shipwrecked",
+        "address": "Red Hook"
+      }
+    ]
+  },
+  {
+    "target_id": "beat_the_bomb_brooklyn",
+    "area": "Brooklyn",
+    "location": "DUMBO, Brooklyn, NY",
+    "coordinates": {
+      "latitude": 40.7033,
+      "longitude": -73.9893,
+      "radius": 1500
+    },
+    "prompt_id": "brooklyn.group_activity.big_group.conversational",
+    "engine": "google_ai_mode",
+    "query": "I'm planning something fun to do with a group of friends in Brooklyn for about 10 people. What would you recommend?",
+    "run": 0,
+    "status": "ok",
+    "fetched_at": "2026-12-13T00:35:01.836Z",
+    "answer_text": "For a group of about 10 people in Brooklyn, interactive game spots and high-energy lounges work best so everyone can mingle, compete, and grab drinks without getting stuck at one long table.\n\nBeat The Bomb Brooklyn (Downtown Brooklyn): High-energy mission rooms and fast-paced Arcade Bomb Battle bays that fit groups of 3–12 players, complete with paint, foam, or slime blasts and a bar for canned beer, wine, seltzers, and packaged snacks.\n\nThe Randolph (DUMBO): Spacious brewery and hangout with Belgian feather bowling, skeeball, pinball, shuffleboard, a self-serve beer wall, and easy shareable food like pretzels, wings, and flatbreads.\n\nShipwrecked (Red Hook): Indoor 18-hole black-light mini golf, arcade games, and mini escape rooms, plus group packages that include a private room and drink add-ons.\n\nThe Drunken Laboratory Brooklyn (Bushwick): Loud, upbeat 21+ science-themed cocktail session with experiments, games, music, and party energy that fits big friend groups well.\n\nSet Bar Lounge & Billiards (Brighton Beach): Laid-back late-night lounge with pool tables, mini/duckpin bowling lanes, ping pong, darts, full bar service, and platters or sliders for sharing.\n\nTo help narrow this down, share a few details:\n\n- Vibe and energy (competitive games, dance/party energy, or chill drinks)\n- Budget range per person\n- Preferred neighborhood or subway line\n\nI can pinpoint the best spot and help plan around your group's timing.\n\nTo get more features, update your settings\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://www.google.com/maps/dir//255+Water+St,+Brooklyn,+NY+11201/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25a3326bc0279:0xb5b5b137d131ee1d?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.beatthebomb.com/locations/brooklyn",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//82+Prospect+St,+Brooklyn,+NY+11201/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25ba93b451f8b:0xe839efbdce859c91?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://www.randolphbeer.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//621+Court+St,+Brooklyn,+NY+11231/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25af232735255:0xe888086df8d25f16?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://www.shipwreckednyc.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//1111+Dekalb+Ave,+Brooklyn,+NY+11221/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25f862bfe1ed1:0x3c6a85cf4b8030cc?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://thedrunkenlaboratory.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//3200+Coney+Island+Ave,+Brooklyn,+NY+11235/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c24543bb233f4f:0x3917e498ef0d373b?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://setloungeny.com/coney-island-location/",
+        "title": "Website"
+      }
+    ],
+    "place_cards": [
+      {
+        "name": "Beat The Bomb Brooklyn",
+        "address": "255 Water St"
+      },
+      {
+        "name": "The Randolph",
+        "address": "82 Prospect St"
+      },
+      {
+        "name": "Shipwrecked",
+        "address": "Red Hook"
+      },
+      {
+        "name": "The Drunken Laboratory Brooklyn",
+        "address": "Bedford-Stuyvesant"
+      },
+      {
+        "name": "Set Bar Lounge & Billiards",
+        "address": "Brighton Beach"
+      }
+    ]
+  },
+  {
+    "target_id": "beat_the_bomb_brooklyn",
+    "area": "Brooklyn",
+    "location": "DUMBO, Brooklyn, NY",
+    "coordinates": {
+      "latitude": 40.7033,
+      "longitude": -73.9893,
+      "radius": 1500
+    },
+    "prompt_id": "brooklyn.team_building.this_weekend.short",
+    "engine": "google_ai_mode",
+    "query": "team building activities in Brooklyn this weekend",
+    "run": 0,
+    "status": "ok",
+    "fetched_at": "2026-12-13T00:35:01.838Z",
+    "answer_text": "To get more features, update your settings\n\nBrooklyn has plenty of group-friendly spots open on weekends, ranging from hands-on maker studios to puzzle challenges and creative workshops . Because it is already Saturday evening, Sunday (and walk-in or last-minute openings tonight) is your best bet—call ahead to confirm group availability on short notice.\n\nBeginner-friendly DIY workshops covering woodworking, welding, knife forging, leatherwork, and rug tufting, open Saturday and Sunday from 8 AM to 10 PM. Teams get hands-on guidance and take home a finished project the same day, with easy access to food vendors and drinks around Industry City afterward.\n\nThemed escape rooms and a NERF battle arena on the second floor of Building 6, open Saturday and Sunday from 10:30 AM to 10:30 PM. A solid option for groups that like fast-paced problem-solving and friendly competition.\n\nGuided art and craft sessions—including textured painting, bento cake decorating, and candle making—open daily from 9 AM to 10 PM. Great for a calmer, creative group hangout.\n\nA directory of local group experiences in Brooklyn, including pottery, cocktail classes, chocolate making, axe throwing, and floral or terrarium workshops.\n\nIf you share a bit more detail, I can help narrow this down to options with the best fit for your crew:\n\n- Group size and vibe (competitive, hands-on crafting, laid-back creative)\n- Timing (tomorrow/Sunday vs. planning ahead for another weekend)\n- Food or drink plans before or after\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://classbento.com/top-team-building-events-in-brooklyn-for-a-fun-day-out",
+        "title": "47 Top Team Building Events in Brooklyn for a Fun Day Out | ClassBento"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//68+34th+St+Building+6,+1st+Floor,+Ste,+Unit+B124,+Brooklyn,+NY+11215/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25afa6d1c421d:0x492fac7becd6f8ce?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://craftsmanave.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//Industry+City,+68+34th+St+Bldg+6+second+floor,+Brooklyn,+NY+11232/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25bd42deba3ff:0x1be3dc07ed95a519?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://www.brooklynescaperoom.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//254+36th+St+2nd+floor,+Studio+C-252,+Brooklyn,+NY+11232/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25b9ee80d445b:0x9eaf253e75c168b9?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.uniqueworkshop.nyc/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//459+Grand+St+Fl+1,+Brooklyn,+NY+11211/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259b59a20855d:0x1922db0f58b1b128?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://classbento.com/workshops-new-york-city",
+        "title": "Website"
+      }
+    ],
+    "place_cards": [
+      {
+        "name": "Craftsman Ave",
+        "address": "Sunset Park"
+      },
+      {
+        "name": "Brooklyn Escape Room",
+        "address": "Sunset Park"
+      },
+      {
+        "name": "Unique Workshop NYC",
+        "address": "Sunset Park"
+      },
+      {
+        "name": "ClassBento Brooklyn Team Building",
+        "address": "Williamsburg"
+      }
+    ]
+  },
+  {
+    "target_id": "beat_the_bomb_brooklyn",
+    "area": "Brooklyn",
+    "location": "DUMBO, Brooklyn, NY",
+    "coordinates": {
+      "latitude": 40.7033,
+      "longitude": -73.9893,
+      "radius": 1500
+    },
+    "prompt_id": "brooklyn.team_building.interactive.conversational",
+    "engine": "google_ai_mode",
+    "query": "I'm organizing a team building outing for my coworkers in Brooklyn, something interactive rather than just watching. What are the best options?",
+    "run": 0,
+    "status": "ok",
+    "fetched_at": "2026-12-13T00:35:01.840Z",
+    "answer_text": "For a hands-on, collaborative team outing in Brooklyn, your best interactive options include Beat The Bomb Brooklyn, Hudson Table Brooklyn, and The Drunken Laboratory Brooklyn . Each puts coworkers right in the middle of the action rather than sitting on the sidelines.\n\n#### High-Energy Challenges & Games\n\nBlends live-action gaming, laser mazes, and puzzle rooms in protective jumpsuits, ending with a high-stakes challenge to disarm a giant paint, foam, or slime bomb. Bomb Missions fit 2–6 players per room (larger teams split up), Arcade Bomb Battle fits 3–12, and full-venue packages handle groups up to 150–200. Ticket prices start around $19.95+ per person for Arcade Bomb Battle and $34.95+ per person for Bomb Missions, with complimentary team photos and blast videos included. Learn more or book on Beat The Bomb Brooklyn.\n\nTurns your team into \"scientists\" for a 90-minute interactive session of hands-on experiments, trivia, karaoke, and drinks. Guests get lab coats and protective eyewear with a DJ and lively host keeping the room moving. Check details on The Drunken Laboratory Brooklyn.\n\n#### Culinary & Social Experiences\n\nA Williamsburg culinary studio ideal for hands-on private cooking classes where teams collaborate in the kitchen and sit down together to eat what they made. Classes are guided by a lead chef with kitchen assistants and accommodate private groups up to 24 guests. Reach out to plan a session through Hudson Table Brooklyn.\n\n#### Quick Comparison\n\n| Venue | Neighborhood | Best For | Group Size | Starting Price / Vibe |\n| --- | --- | --- | --- | --- |\n| Beat The Bomb Brooklyn | Downtown Brooklyn / DUMBO | Fast-paced problem solving, physical games, and messy fun | 2–6 per mission room; 3–12 battle bays; up to 200 private | From $19.95–$34.95+ / person; high energy & active |\n| Hudson Table Brooklyn | Williamsburg | Collaborative cooking and sharing a meal | Private groups up to 24 | Custom event quote; social & culinary |\n| The Drunken Laboratory | Bushwick / Bed-Stuy border | Playful experiments, games, karaoke, and drinks | Groups & parties (90-min sessions) | Lively, themed party atmosphere |\n\nTo help narrow this down to the right fit, could you share:\n\n- Approximate headcount and budget per person\n- Vibe preference (active/competitive, food & drink focused, or low-impact creative)\n- Preferred neighborhood or date/time window\n\nThat way I can tailor recommendations and check availability around what works best for your crew.\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://www.google.com/maps/dir//255+Water+St,+Brooklyn,+NY+11201/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25a3326bc0279:0xb5b5b137d131ee1d?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.beatthebomb.com/locations/brooklyn",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//1111+Dekalb+Ave,+Brooklyn,+NY+11221/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25f862bfe1ed1:0x3c6a85cf4b8030cc?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://thedrunkenlaboratory.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//88+Withers+St,+Brooklyn,+NY+11211/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259ef859af53b:0x45015727127ebc37?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://hudsontable.com/brooklyn/",
+        "title": "Website"
+      },
+      {
+        "url": "https://hudsontable.com/brooklyn/location/",
+        "title": "Hudson Table Brooklyn"
+      }
+    ],
+    "place_cards": [
+      {
+        "name": "Beat The Bomb Brooklyn",
+        "address": "255 Water St"
+      },
+      {
+        "name": "The Drunken Laboratory Brooklyn",
+        "address": "Bedford-Stuyvesant"
+      },
+      {
+        "name": "Hudson Table Brooklyn",
+        "address": "Williamsburg"
+      }
+    ]
+  },
+  {
+    "target_id": "beat_the_bomb_brooklyn",
+    "area": "Brooklyn",
+    "location": "DUMBO, Brooklyn, NY",
+    "coordinates": {
+      "latitude": 40.7033,
+      "longitude": -73.9893,
+      "radius": 1500
+    },
+    "prompt_id": "brooklyn.birthday.big_group.short",
+    "engine": "google_ai_mode",
+    "query": "birthday party ideas in Brooklyn for a group of 10",
+    "run": 0,
+    "status": "ok",
+    "fetched_at": "2026-12-13T00:35:01.842Z",
+    "answer_text": "A group of 10 in Brooklyn is right in the sweet spot—big enough to feel like a real celebration, small enough to fit into semi-private rooms, game packages, or lively group tables without needing a massive buyout.\n\n### Interactive & Game-Driven Nights\n\nA cocktail bar and tapas spot with a plant-filled vibe and an enclosed lower-level speakeasy room that easily fits a group of 10 with its own bar and private space. Great if you want drinks, grazing plates, and music without feeling lost in a huge hall.\n\nHands-on science-themed drink experiments, music, and group games in a lively party setup. A solid pick if your crew wants something high-energy and interactive rather than sitting around a table all night.\n\nSPIN New York or Arcade & Game Spots\n\nGroup ping-pong packages (like SPIN) or game-heavy lounges (such as The Upstairs at 66 or Shipwrecked in Red Hook) keep everyone moving and mingling even if not everyone knows each other well.\n\n### Low-Stress Group Hangouts\n\n- Family-Style Dinner & Drinks: Pick a spot with shareable plates, tapas, or wood-fired food so nobody has to stress over split checks or complicated ordering. Pairing a lively dinner with a nearby cocktail bar or dessert stop keeps the night flexible.\n- Private or Semi-Private Tasting / Class: A group of 10 is a great size for a private mixology session, wine tasting, or hands-on workshop where everyone gets involved at the same pace.\n\nTo help narrow this down, share a bit about:\n\n- Vibe & age group (chill drinks, high-energy games, sit-down dinner, or all-ages)\n- Preferred neighborhood (Williamsburg, Park Slope, Downtown Brooklyn, Bushwick, etc.)\n- Time of day (daytime/brunch, evening, or late night)\n\nI can give you specific spots and a rough game plan tailored to your crew.\n\nTo get more features, update your settings\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://m.yelp.com/search?find_desc=Teen+Birthday+Party&find_loc=Brooklyn%2C+NY",
+        "title": "TOP 10 BEST Teen Birthday Party in Brooklyn, NY - (2026 Guide)"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//390+5th+Ave,+Brooklyn,+NY+11215/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25ba4c856d935:0x5a590e8e6b29bc3b?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://www.390social.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//1111+Dekalb+Ave,+Brooklyn,+NY+11221/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25f862bfe1ed1:0x3c6a85cf4b8030cc?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://thedrunkenlaboratory.com/",
+        "title": "Website"
+      }
+    ],
+    "place_cards": [
+      {
+        "name": "390 Social",
+        "address": "Park Slope"
+      },
+      {
+        "name": "The Drunken Laboratory Brooklyn",
+        "address": "Bedford-Stuyvesant"
+      }
+    ]
+  },
+  {
+    "target_id": "beat_the_bomb_brooklyn",
+    "area": "Brooklyn",
+    "location": "DUMBO, Brooklyn, NY",
+    "coordinates": {
+      "latitude": 40.7033,
+      "longitude": -73.9893,
+      "radius": 1500
+    },
+    "prompt_id": "brooklyn.birthday.rainy_day.conversational",
+    "engine": "google_ai_mode",
+    "query": "I'm planning a birthday party in Brooklyn on a rainy day. Where should we go?",
+    "run": 0,
+    "status": "ok",
+    "fetched_at": "2026-12-13T00:35:01.844Z",
+    "answer_text": "Head to an indoor spot in Brooklyn that keeps a group moving or entertained without worrying about the weather.\n\nArea 53 in DUMBO: Combines laser tag, mini-bowling, and arcade games in a multi-level space with an upstairs lounge and party rooms.\n\nWonderville in Bushwick: A casual bar with indie arcade cabinets, cocktails, hot dogs, and space for groups to hang out (typically walk-in rather than reserved tables).\n\nThe Drunken Laboratory Brooklyn in Bushwick: Offers guided science-themed experiments paired with drinks and music for group celebrations.\n\nBrooklyn Battle Blasters in Greenwood Heights / Industry City: Features an indoor foam-dart blaster arena and private party setup options.\n\nPlayWell Brooklyn in Gowanus: An indoor play space with climbing features and a zip line that hosts private kids' birthday parties.\n\nShare a few quick details so I can narrow this down to spots that actually fit your group:\n\n- Who is celebrating (adults, kids, or mixed ages)\n- Approximate group size\n- Preferred vibe (active games, drinks and hangout, or a structured activity)\n\nTo get more features, update your settings\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://www.google.com/maps/dir//53+Bridge+St,+Brooklyn,+NY+11201/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25bb684f823a9:0x7a661cc754c085cb?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://area53nyc.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//1186+Broadway,+Brooklyn,+NY+11221/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25dbf7a0a5e67:0xa55f67b3268ab0e4?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://wonderville.nyc/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//1111+Dekalb+Ave,+Brooklyn,+NY+11221/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25f862bfe1ed1:0x3c6a85cf4b8030cc?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://thedrunkenlaboratory.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//Industry+City+Building,+68+34th+St+6+Second+Floor,+Brooklyn,+NY+11232/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25bec66a5871f:0x183a476f67d7a8a6?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.brooklynbattleblastersnerfarena.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//94+9th+St+Unit+218,+Brooklyn,+NY+11215/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25bd8b57d6ed9:0x6a19cee6c63a9f11?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://playwellbrooklyn.com/",
+        "title": "Website"
+      }
+    ],
+    "place_cards": [
+      {
+        "name": "Area 53",
+        "address": "53 Bridge St"
+      },
+      {
+        "name": "Wonderville",
+        "address": "Bedford-Stuyvesant"
+      },
+      {
+        "name": "The Drunken Laboratory Brooklyn",
+        "address": "Bedford-Stuyvesant"
+      },
+      {
+        "name": "Brooklyn Battle Blasters",
+        "address": "Sunset Park"
+      },
+      {
+        "name": "PlayWell Brooklyn",
+        "address": "Gowanus"
+      }
+    ]
+  },
+  {
+    "target_id": "beat_the_bomb_brooklyn",
+    "area": "Brooklyn",
+    "location": "DUMBO, Brooklyn, NY",
+    "coordinates": {
+      "latitude": 40.7033,
+      "longitude": -73.9893,
+      "radius": 1500
+    },
+    "prompt_id": "brooklyn.date_idea.interactive.short",
+    "engine": "google_ai_mode",
+    "query": "unique date ideas in Brooklyn that are interactive",
+    "run": 0,
+    "status": "ok",
+    "fetched_at": "2026-12-13T00:35:01.846Z",
+    "answer_text": "For an interactive date in Brooklyn, skip standard dinner-and-drinks and try hands-on creative workshops, arcade or board game lounges, or high-energy team challenges that get you two cooperating or competing right away.\n\n#### Hands-On Creative Workshops\n\n- Date Night Pottery Class (Prospect Heights): Book a two-hour wheel-throwing or hand-building session where you craft mugs, bowls, or vases to take home after firing. Listed at $100 per guest (for 2 guests per class) via ClassBento at 287 Grand Ave, Brooklyn, NY 11238.\n- Glassblowing & Neon Classes (Gowanus): Try flameworking or neon glass art in a working studio environment. Check schedules and workshops directly on the Brooklyn Glass Website at 142 13th Street, Brooklyn, NY 11215.\n\n#### Games, Arcades & High-Energy Challenges\n\nAn all-independent 21+ arcade bar featuring over 30 custom-built free-to-play games, live stage events, craft cocktails, and hot dogs. Details and hours are on the Wonderville Website at 1186 Broadway, Brooklyn, NY 11221.\n\nA laid-back board game cafe with a large game library plus drinks and food so you can learn a new game together at your own pace. Check hours and details at the Sip & Play Website at 471 5th Ave, Brooklyn, NY 11215.\n\nA high-energy, mission-style team game in protective gear where you solve challenges before a paint, foam, or slime bomb goes off. Book tickets on the Beat The Bomb Brooklyn Page at 255 Water St, Brooklyn, NY 11201.\n\nWork together on 60-minute multi-room puzzle missions like Prison Break, Cosmic Crisis, or The Depths. Reservations and hours are listed on The Escape Game Brooklyn Page at 445 Gold Street, Suite C-014B, Brooklyn, NY 11201.\n\n#### Quick Comparison\n\n| Spot | Neighborhood | Vibe / Activity | Price / Booking Note |\n| --- | --- | --- | --- |\n| Date Night Pottery Class | Prospect Heights | Wheel-throwing / hand-building | $100/guest (2-hr class) |\n| Brooklyn Glass | Gowanus | Glass & neon studio classes | Varies by class/course |\n| Wonderville | Bushwick | Indie arcade bar, cocktails, live acts | Free-to-play games (21+) |\n| Sip & Play | Park Slope | Board game cafe, food & drinks | Cafe & game session rates |\n| Beat The Bomb | DUMBO | Team mission game (paint/foam/slime) | Ticketed group missions |\n| The Escape Game | Downtown Brooklyn | 60-min puzzle escape rooms | Ticketed 60-min rooms |\n\nHands-On Creative Workshops\n\nGames, Arcades & High-Energy Challenges\n\nAre you leaning more toward a chill creative night or something active and competitive, and do you have a specific neighborhood or budget in mind?\n\nTo get more features, update your settings\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://www.beatthebomb.com/locations/brooklyn",
+        "title": "Beat The Bomb Brooklyn | World's Craziest Team Game"
+      },
+      {
+        "url": "https://www.sipnplaynyc.com/",
+        "title": "Sip & Play: Brooklyn's Premier Board Game Cafe"
+      },
+      {
+        "url": "https://www.wonderville.nyc/",
+        "title": "WONDERVILLE"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//1186+Broadway,+Brooklyn,+NY+11221/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25dbf7a0a5e67:0xa55f67b3268ab0e4",
+        "title": "Directions"
+      },
+      {
+        "url": "http://wonderville.nyc/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//471+5th+Ave,+Brooklyn,+NY+11215/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25b963c296a77:0x33cab105836ef465",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//445+Gold+St+C-014b,+Brooklyn,+NY+11201/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25be90d63460d:0xfce2a1c0904b2a3a",
+        "title": "Directions"
+      },
+      {
+        "url": "https://theescapegame.com/brooklyn/?utm_source=google&utm_medium=organic&utm_campaign=gbp&utm_id=brooklyn",
+        "title": "Website"
+      },
+      {
+        "url": "https://classbento.com/date-night-pottery-class-brooklyn-new-york-city",
+        "title": "ClassBento"
+      },
+      {
+        "url": "https://brooklynglass.com/duration/4-week-course/",
+        "title": "Brooklyn Glass Website"
+      },
+      {
+        "url": "https://theescapegame.com/brooklyn/",
+        "title": "The Escape Game Brooklyn Page"
+      }
+    ],
+    "place_cards": [
+      {
+        "name": "Wonderville (Bushwick)",
+        "address": "Bedford-Stuyvesant"
+      },
+      {
+        "name": "Sip & Play (Park Slope)",
+        "address": "Park Slope"
+      },
+      {
+        "name": "The Escape Game Brooklyn",
+        "address": "445 Gold St C-014b"
+      }
+    ]
+  },
+  {
+    "target_id": "beat_the_bomb_brooklyn",
+    "area": "Brooklyn",
+    "location": "DUMBO, Brooklyn, NY",
+    "coordinates": {
+      "latitude": 40.7033,
+      "longitude": -73.9893,
+      "radius": 1500
+    },
+    "prompt_id": "brooklyn.date_idea.none.conversational",
+    "engine": "google_ai_mode",
+    "query": "I want a unique date idea that isn't just dinner in Brooklyn. Any suggestions?",
+    "run": 0,
+    "status": "ok",
+    "fetched_at": "2026-12-13T00:35:01.847Z",
+    "answer_text": "Try a hands-on workshop or interactive game night in Brooklyn—like a couples' pottery or woodworking class, science-themed cocktail experiments, or a high-energy team game—so you have something fun to do together instead of just talking over a table.\n\nMix science experiments, cocktails, and game-show-style challenges for a lively, hands-on night out. Check sessions and tickets on The Drunken Laboratory.\n\nBuild something tangible together—like woodworking or metalworking projects—through their date night workshops.\n\nGet your hands dirty on the wheel or try a couples' clay session for a classic creative switch-up.\n\nTeam up for an active, paint-and-game challenge if you want high energy and lots of laughs.\n\nHappy Medium (Greenpoint) or recess grove (Williamsburg): Drop in for low-pressure art, craft, or creative sessions in a laid-back studio vibe.\n\nTo narrow this down for you, share:\n\n- Vibe or energy level (chill and creative vs. high-energy and playful)\n- Neighborhood preference in Brooklyn\n- Day of the week or time of day\n\nI can help you pick a spot that fits your schedule and style.\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://www.google.com/maps/dir//1111+Dekalb+Ave,+Brooklyn,+NY+11221/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25f862bfe1ed1:0x3c6a85cf4b8030cc?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://thedrunkenlaboratory.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//68+34th+St+Building+6,+1st+Floor,+Ste,+Unit+B124,+Brooklyn,+NY+11215/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25afa6d1c421d:0x492fac7becd6f8ce?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://craftsmanave.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//287+Grand+Ave,+Brooklyn,+NY+11238/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25b771a0466db:0x9d6f89507c00e512?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://pottery-brooklyn.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//255+Water+St,+Brooklyn,+NY+11201/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25a3326bc0279:0xb5b5b137d131ee1d?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.beatthebomb.com/locations/brooklyn",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//224+Franklin+St,+Brooklyn,+NY+11222/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259c546fc89fd:0xfb2aae47511aad58?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://happy-medium.co/?utm_source=google&utm_medium=organic&utm_campaign=gbp_greenpoint",
+        "title": "Website"
+      }
+    ],
+    "place_cards": [
+      {
+        "name": "The Drunken Laboratory Brooklyn",
+        "address": "Bedford-Stuyvesant"
+      },
+      {
+        "name": "Craftsman Ave",
+        "address": "Sunset Park"
+      },
+      {
+        "name": "Pottery studio 1 Brooklyn",
+        "address": "Clinton Hill"
+      },
+      {
+        "name": "Beat The Bomb Brooklyn",
+        "address": "255 Water St"
+      },
+      {
+        "name": "Happy Medium",
+        "address": "Greenpoint"
+      }
+    ]
+  },
+  {
+    "target_id": "beat_the_bomb_brooklyn",
+    "area": "Brooklyn",
+    "location": "DUMBO, Brooklyn, NY",
+    "coordinates": {
+      "latitude": 40.7033,
+      "longitude": -73.9893,
+      "radius": 1500
+    },
+    "prompt_id": "brooklyn.indoor.rainy_day.short",
+    "engine": "google_ai_mode",
+    "query": "indoor things to do in Brooklyn on a rainy day",
+    "run": 0,
+    "status": "ok",
+    "fetched_at": "2026-12-13T00:35:01.851Z",
+    "answer_text": "Great indoor spots in Brooklyn for a rainy day include the New York Transit Museum, Alamo Drafthouse Cinema Brooklyn, Shipwrecked, and Area 53 - Adventure Park .\n\n### Museums & Culture\n\nWalk through vintage subway and elevated train cars dating back to 1907 inside a decommissioned 1936 subway station in Downtown Brooklyn. You can also explore transit history exhibits, vintage ads, and a working signal tower.\n\n### Movies & Food\n\nCatch a new release or repertory film inside the City Point complex in Downtown Brooklyn with seat-side food and drink service. The adjoining House of Wax bar and museum exhibit is free to visit without a movie ticket, and DeKalb Market Hall downstairs offers plenty of food options.\n\n### Games, Golf & Active Fun\n\nPlay an 18-hole theatrical black-light mini-golf course with pirate and NYC themes in Red Hook. It also features mini escape rooms, an arcade, and snacks or drinks.\n\nBurn off energy indoors in East Williamsburg with aerial ropes courses, ziplining, rock climbing walls, a roller skating rink, slides, and an arcade.\n\nHead to DUMBO for indoor laser tag, mini-bowling lanes, and classic arcade games across two underground levels.\n\nTo help narrow down the best options, let me know:\n\n- Who is going (kids, date night, friend group, solo)\n- Preferred neighborhood or vibe (chill and cultural, active and energetic, food-focused)\n- Time of day you're planning to head out\n\nTo get more features, update your settings\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://www.google.com/maps/dir//99+Schermerhorn+St,+Brooklyn,+NY+11201/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25a55356a3875:0xe3b6af03517c4e16?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.nytransitmuseum.org/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//445+Albee+Square+W+4th+floor,+Brooklyn,+NY+11201/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25a4caa1435fb:0x7ef206cfa4a16608?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://drafthouse.com/nyc/theater/downtown-brooklyn",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//621+Court+St,+Brooklyn,+NY+11231/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25af232735255:0xe888086df8d25f16?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://www.shipwreckednyc.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//616+Scholes+St,+Brooklyn,+NY+11237/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25f3b754310f9:0x5b2560df41d196fe?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://area53nyc.com/adventure/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//53+Bridge+St,+Brooklyn,+NY+11201/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25bb684f823a9:0x7a661cc754c085cb?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://area53nyc.com/",
+        "title": "Website"
+      }
+    ],
+    "place_cards": [
+      {
+        "name": "New York Transit Museum",
+        "address": "99 Schermerhorn St"
+      },
+      {
+        "name": "Alamo Drafthouse Cinema Brooklyn",
+        "address": "445 Albee Square W 4th floor"
+      },
+      {
+        "name": "Shipwrecked",
+        "address": "Red Hook"
+      },
+      {
+        "name": "Area 53 - Adventure Park",
+        "address": "East Williamsburg"
+      },
+      {
+        "name": "Area 53 - Lounge - Laser Tag, Mini-Bowling, Arcade",
+        "address": "53 Bridge St"
+      }
+    ]
+  },
+  {
+    "target_id": "beat_the_bomb_brooklyn",
+    "area": "Brooklyn",
+    "location": "DUMBO, Brooklyn, NY",
+    "coordinates": {
+      "latitude": 40.7033,
+      "longitude": -73.9893,
+      "radius": 1500
+    },
+    "prompt_id": "brooklyn.indoor.this_weekend.conversational",
+    "engine": "google_ai_mode",
+    "query": "I'm looking for fun indoor things to do in Brooklyn this weekend. What's worth doing?",
+    "run": 0,
+    "status": "ok",
+    "fetched_at": "2026-12-13T00:35:01.852Z",
+    "answer_text": "Since it's already Saturday evening, your best bets are late-night indoor spots tonight or Sunday plans across Brooklyn.\n\n#### Tonight (Saturday, Dec. 12)\n\nOpen until 12:30 AM with zip lining, rock climbing, ropes courses, roller skating, and arcade games—great if you want high-energy indoor action tonight.\n\nOpen until midnight for laser tag, mini-bowling, arcade games, and lounge hangout space.\n\nOpen until 11:00 PM on Saturdays with arcade games, VR, car-racing simulators, and a 7D theater.\n\n#### Sunday (Dec. 13)\n\nRuns 11:00 AM – 4:00 PM at the Russian Orthodox Church of the Holy Myrrh Bearing Women (2527 Cropsey Ave) with free admission, live music, folk dancing, crafts, gifts, and traditional foods.\n\nStarts at 6:30 PM at the Brooklyn Conservatory of Music (58 7th Ave), mixing Shakespeare's Twelfth Night with The Twelve Days of Christmas.\n\nTo help narrow down the best option, let me know:\n\n- Who you're going with (solo, date, friends, or kids/family)\n- Vibe you want (active/games, holiday market, live performance, or low-key hangout)\n- Part of Brooklyn you prefer staying near\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://allevents.in/brooklyn/st-nicholas-fair-a-christmas-market-and-cultural-festival/100002005202830645?ref=faq",
+        "title": "St. Nicholas Fair – A Christmas Market & Cultural Festival"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//616+Scholes+St,+Brooklyn,+NY+11237/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25f3b754310f9:0x5b2560df41d196fe?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://area53nyc.com/adventure/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//53+Bridge+St,+Brooklyn,+NY+11201/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25bb684f823a9:0x7a661cc754c085cb?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://area53nyc.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//1428+36th+St+%23105,+Brooklyn,+NY+11218/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25bacb5e9ec25:0x730efa8ad2af95ae?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://hooplavip.com/",
+        "title": "Website"
+      }
+    ],
+    "place_cards": [
+      {
+        "name": "Area 53 - Adventure Park",
+        "address": "East Williamsburg"
+      },
+      {
+        "name": "Area 53 - Lounge",
+        "address": "53 Bridge St"
+      },
+      {
+        "name": "Hoopla!",
+        "address": "Borough Park"
+      }
+    ]
+  },
+  {
+    "target_id": "beat_the_bomb_brooklyn",
+    "area": "Brooklyn",
+    "location": "DUMBO, Brooklyn, NY",
+    "coordinates": {
+      "latitude": 40.7033,
+      "longitude": -73.9893,
+      "radius": 1500
+    },
+    "prompt_id": "brooklyn.group_activity.none.short",
+    "engine": "google_ai_mode",
+    "query": "fun group activities in Brooklyn",
+    "run": 1,
+    "status": "ok",
+    "fetched_at": "2026-12-13T08:21:18.241Z",
+    "answer_text": "Brooklyn has tons of great spots for groups, whether your crew wants high-energy games, puzzle challenges, or creative workshops .\n\n#### High-Energy & Action Games\n\nA high-energy team game where you solve challenges and dodge lasers before a paint bomb goes off.\n\nOffers laser tag, mini-bowling, arcade games, and adventure park attractions for mixed groups.\n\nAn indoor foam-dart blaster arena set up for team battles and group parties.\n\nLets groups smash breakables to music to blow off steam together.\n\n#### Escape Rooms & Mixed Entertainment\n\nFeatures private, story-driven 60-minute escape rooms like Montauk Project and Ghost Light without live actors or jump scares.\n\nA popular spot for multi-room puzzle adventures with friends, family, or coworkers.\n\nCombines an 18-hole theatrical mini-golf course, arcade games, mini escape rooms, and drinks under one roof.\n\n#### Creative & Social Outings\n\n- The Drunken Laboratory Brooklyn (1111 Dekalb Ave, Bushwick): Blends interactive science-style experiments, games, and drinks for an upbeat group hangout.\n- Workshops & Tours via ClassBento: You can book group sessions like a Brooklyn Street Art Tour, wheel throwing pottery, or glassblowing depending on your group's vibe.\n\nTell me a bit more about your plans so I can narrow down the best options:\n\n- Group size and age range (kids, mixed ages, or 21+)\n- Vibe you want (active and competitive, puzzle-solving, creative, or drinks and hanging out)\n- Neighborhood or budget preferences\n\nTo get more features, update your settings\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://www.tripadvisor.com/Attractions-g60827-Activities-c56-Brooklyn_New_York.html",
+        "title": "THE 10 BEST Fun Things to Do in Brooklyn (Updated 2026)"
+      },
+      {
+        "url": "https://classbento.com/top-team-building-events-in-brooklyn-for-a-fun-day-out",
+        "title": "47 Top Team Building Events in Brooklyn for a Fun Day Out"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//255+Water+St,+Brooklyn,+NY+11201/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25a3326bc0279:0xb5b5b137d131ee1d?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.beatthebomb.com/locations/brooklyn",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//53+Bridge+St,+Brooklyn,+NY+11201/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25bb684f823a9:0x7a661cc754c085cb?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://area53nyc.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//Industry+City+Building,+68+34th+St+6+Second+Floor,+Brooklyn,+NY+11232/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25bec66a5871f:0x183a476f67d7a8a6?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.brooklynbattleblastersnerfarena.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//326+Stagg+St,+Brooklyn,+NY+11206/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25970ffccc0c7:0xf027bff10541cfdf?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://www.ragecagenyc.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//794+Union+St,+Brooklyn,+NY+11215/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25b4861a61b03:0x87a6cf1636edb08f?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.myssticrooms.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//445+Gold+St+C-014b,+Brooklyn,+NY+11201/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25be90d63460d:0xfce2a1c0904b2a3a?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://theescapegame.com/brooklyn/?utm_source=google&utm_medium=organic&utm_campaign=gbp&utm_id=brooklyn",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//621+Court+St,+Brooklyn,+NY+11231/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25af232735255:0xe888086df8d25f16?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://www.shipwreckednyc.com/",
+        "title": "Website"
+      }
+    ],
+    "place_cards": [
+      {
+        "name": "Beat The Bomb Brooklyn",
+        "address": "255 Water St"
+      },
+      {
+        "name": "Area 53",
+        "address": "53 Bridge St"
+      },
+      {
+        "name": "Brooklyn Battle Blasters",
+        "address": "Sunset Park"
+      },
+      {
+        "name": "The Rage Cage",
+        "address": "East Williamsburg"
+      },
+      {
+        "name": "MyssTic Rooms",
+        "address": "Park Slope"
+      },
+      {
+        "name": "The Escape Game Brooklyn",
+        "address": "445 Gold St C-014b"
+      },
+      {
+        "name": "Shipwrecked",
+        "address": "Red Hook"
+      }
+    ]
+  },
+  {
+    "target_id": "beat_the_bomb_brooklyn",
+    "area": "Brooklyn",
+    "location": "DUMBO, Brooklyn, NY",
+    "coordinates": {
+      "latitude": 40.7033,
+      "longitude": -73.9893,
+      "radius": 1500
+    },
+    "prompt_id": "brooklyn.group_activity.big_group.conversational",
+    "engine": "google_ai_mode",
+    "query": "I'm planning something fun to do with a group of friends in Brooklyn for about 10 people. What would you recommend?",
+    "run": 1,
+    "status": "ok",
+    "fetched_at": "2026-12-13T08:21:18.257Z",
+    "answer_text": "For a group of about 10 in Brooklyn, interactive game lounges, bowling spots, and arcade bars keep everyone engaged without getting stuck at one table.\n\n#### Active & High-Energy Games\n\nOffers laser tag, mini-bowling, and arcade games in a converted factory space, with room for a 10-person crew to jump into games together.\n\nPairs a pirate-themed bar with arcade cabinets, mini-golf, and an escape room.\n\n#### Bowling, Pool & Bar Games\n\nCombines bowling lanes, live music, and food by Blue Ribbon for a classic big-group night out.\n\nA laid-back spot with bowling lanes, craft beers, and a casual bar vibe.\n\nFeatures pool, bowling, ping pong, darts, food, and a lively lounge atmosphere.\n\nGreat for a beer-focused hangout with skeeball, pinball, vintage arcade games, and feather bowling.\n\n#### Arcade & Video Game Hangouts\n\nKnown for indie and classic arcade cabinets, colorful lighting, and a fun group bar setup.\n\nAn easy staple for retro arcade games and drinks.\n\nFocuses on big screens, video games, and sofa seating built for groups hanging out together.\n\nTo narrow this down for your group, share:\n\n- Preferred Brooklyn neighborhood or transit convenience\n- Vibe and budget (casual drinks and games vs. an all-in-one night with food and live music)\n- Time of day (daytime/afternoon vs. evening/late night)\n\nI can tailor a specific game plan and backup spots based on your crew.\n\nTo get more features, update your settings\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://www.google.com/maps/dir//53+Bridge+St,+Brooklyn,+NY+11201/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25bb684f823a9:0x7a661cc754c085cb?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://area53nyc.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//621+Court+St,+Brooklyn,+NY+11231/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25af232735255:0xe888086df8d25f16?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://www.shipwreckednyc.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//61+Wythe+Ave,+Brooklyn,+NY+11249/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25942cb56b8d1:0x541fc9a7033e19c7?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://www.brooklynbowl.com/brooklyn",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//200+N+14th+St,+Brooklyn,+NY+11249/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259433e189c85:0x6ac76a024af4bae5?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.gutterbarbowl.com/williamsburg",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//3200+Coney+Island+Ave,+Brooklyn,+NY+11235/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c24543bb233f4f:0x3917e498ef0d373b?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://setloungeny.com/coney-island-location/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//82+Prospect+St,+Brooklyn,+NY+11201/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25ba93b451f8b:0xe839efbdce859c91?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://www.randolphbeer.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//1186+Broadway,+Brooklyn,+NY+11221/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25dbf7a0a5e67:0xa55f67b3268ab0e4?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://wonderville.nyc/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//388+Union+Ave,+Brooklyn,+NY+11211/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259588c401609:0x89f00a1fbd04a7bf?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://www.barcade.com/brooklyn/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//3822+Nostrand+Ave,+Brooklyn,+NY+11235/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c24562d6d3a5d9:0x8873be64c90bb530?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.tiktok.com/@game_night_lounge",
+        "title": "Website"
+      }
+    ],
+    "place_cards": [
+      {
+        "name": "Area 53",
+        "address": "53 Bridge St"
+      },
+      {
+        "name": "Shipwrecked (Red Hook)",
+        "address": "Red Hook"
+      },
+      {
+        "name": "Brooklyn Bowl",
+        "address": "Williamsburg"
+      },
+      {
+        "name": "The Gutter",
+        "address": "Greenpoint"
+      },
+      {
+        "name": "Set Bar Lounge & Billiards",
+        "address": "Brighton Beach"
+      },
+      {
+        "name": "The Randolph",
+        "address": "82 Prospect St"
+      },
+      {
+        "name": "Wonderville",
+        "address": "Bedford-Stuyvesant"
+      },
+      {
+        "name": "Barcade",
+        "address": "Williamsburg"
+      },
+      {
+        "name": "Game Night Lounge",
+        "address": "Sheepshead Bay"
+      }
+    ]
+  },
+  {
+    "target_id": "beat_the_bomb_brooklyn",
+    "area": "Brooklyn",
+    "location": "DUMBO, Brooklyn, NY",
+    "coordinates": {
+      "latitude": 40.7033,
+      "longitude": -73.9893,
+      "radius": 1500
+    },
+    "prompt_id": "brooklyn.team_building.this_weekend.short",
+    "engine": "google_ai_mode",
+    "query": "team building activities in Brooklyn this weekend",
+    "run": 1,
+    "status": "ok",
+    "fetched_at": "2026-12-13T08:21:18.263Z",
+    "answer_text": "Here are a few high-energy, creative, and hands-on team-building options in Brooklyn that run on weekends (including today, Sunday):\n\nBeat The Bomb Brooklyn (Downtown Brooklyn): High-energy, game-show-style team missions and paint/foam/slime challenges. Bomb Missions fit 2–6 players per room (larger groups split into competing teams), Arcade Bomb Battle fits 3–12, and they host larger group packages. Open today (Sunday) from 11:00 AM–9:00 PM.\n\nCraftsman Ave (Sunset Park / Industry City): Beginner-friendly single-day maker workshops like woodworking, knife forging, welding, stained glass, or rug tufting. Great if you want a structured project where everyone leaves with a finished piece, plus easy food and drink spots around Industry City afterward. Open today (Sunday) from 8:00 AM–10:00 PM.\n\nCreatively Wild Art Studio (DUMBO): Laid-back painting, drawing, and mixed-media sessions suited for mixed skill levels and groups who want something creative without heavy physical stakes. Open today (Sunday) from 9:00 AM–4:00 PM.\n\nCooking & Tasting Workshops\n\nOptions like pasta making in Williamsburg, cultural cooking classes, or tea tastings in Bed-Stuy are popular for getting people working side by side and sharing a meal or drink. Browse group-friendly options on ClassBento Brooklyn Team Building.\n\nIf you share a bit more detail, I can narrow this down to the best fit:\n\n- Group size and rough budget\n- Vibe (competitive/active, creative/hands-on, or food-and-drink focused)\n- Timing (today vs. a future weekend)\n\nTo get more features, update your settings\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://classbento.com/top-team-building-events-in-brooklyn-for-a-fun-day-out",
+        "title": "47 Top Team Building Events in Brooklyn for a Fun Day Out"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//255+Water+St,+Brooklyn,+NY+11201/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25a3326bc0279:0xb5b5b137d131ee1d?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.beatthebomb.com/locations/brooklyn",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//68+34th+St+Building+6,+1st+Floor,+Ste,+Unit+B124,+Brooklyn,+NY+11215/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25afa6d1c421d:0x492fac7becd6f8ce?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://craftsmanave.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//98+Water+St,+Brooklyn,+NY+11201/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25a316591988b:0xbde91269ff30da23?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://creativelywildartstudio.com/",
+        "title": "Website"
+      }
+    ],
+    "place_cards": [
+      {
+        "name": "Beat The Bomb Brooklyn",
+        "address": "255 Water St"
+      },
+      {
+        "name": "Craftsman Ave",
+        "address": "Sunset Park"
+      },
+      {
+        "name": "Creatively Wild Art Studio",
+        "address": "98 Water St"
+      }
+    ]
+  },
+  {
+    "target_id": "beat_the_bomb_brooklyn",
+    "area": "Brooklyn",
+    "location": "DUMBO, Brooklyn, NY",
+    "coordinates": {
+      "latitude": 40.7033,
+      "longitude": -73.9893,
+      "radius": 1500
+    },
+    "prompt_id": "brooklyn.team_building.interactive.conversational",
+    "engine": "google_ai_mode",
+    "query": "I'm organizing a team building outing for my coworkers in Brooklyn, something interactive rather than just watching. What are the best options?",
+    "run": 1,
+    "status": "ok",
+    "fetched_at": "2026-12-13T08:21:18.264Z",
+    "answer_text": "Hands-on group challenges, culinary studios, and interactive game spots across Brooklyn get coworkers collaborating without awkward icebreakers.\n\n### High-Energy Games & Group Challenges\n\nBeat The Bomb Brooklyn (Downtown Brooklyn, 255 Water St): Teams wear hazmat suits and tackle digital puzzles, laser mazes, and timed challenges before a finale that blasts teams with paint, foam, or slime if they lose. Bomb Missions accommodate 2–6 players per room (larger groups split into competing teams), Arcade Bomb Battle fits 3–12, and private event packages scale up to 150–200 guests.\n\nThe Drunken Laboratory Brooklyn (Bushwick, 1111 Dekalb Ave): Guests put on lab coats and safety goggles for a 90-minute session mixing cocktails, running playful science experiments, and playing team games with a DJ and karaoke elements.\n\n### Hands-On Food & Drink\n\nHudson Table Brooklyn (Williamsburg, 88 Withers St): Small teams work together to prep different courses of a multi-course meal with chef instructors—with optional friendly dish judging—followed by sitting down to eat together. Private hands-on classes host up to 24 guests (split into groups of 4–6) and typically run about 2.5 to 3 hours total.\n\nTo help narrow down the best fit, tell me:\n\n- Approximate group size\n- Preferred vibe (high-energy/messy, relaxed/food-focused, or after-work drinks)\n- Target budget or time window\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://hudsontable.com/brooklyn/private-hands-on-cooking-classes/",
+        "title": "Private Hands-On Cooking Classes - Hudson Table"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//255+Water+St,+Brooklyn,+NY+11201/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25a3326bc0279:0xb5b5b137d131ee1d?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.beatthebomb.com/locations/brooklyn",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//1111+Dekalb+Ave,+Brooklyn,+NY+11221/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25f862bfe1ed1:0x3c6a85cf4b8030cc?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://thedrunkenlaboratory.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//88+Withers+St,+Brooklyn,+NY+11211/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259ef859af53b:0x45015727127ebc37?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://hudsontable.com/brooklyn/",
+        "title": "Website"
+      }
+    ],
+    "place_cards": [
+      {
+        "name": "Beat The Bomb Brooklyn",
+        "address": "255 Water St"
+      },
+      {
+        "name": "The Drunken Laboratory Brooklyn",
+        "address": "Bedford-Stuyvesant"
+      },
+      {
+        "name": "Hudson Table Brooklyn",
+        "address": "Williamsburg"
+      }
+    ]
+  },
+  {
+    "target_id": "beat_the_bomb_brooklyn",
+    "area": "Brooklyn",
+    "location": "DUMBO, Brooklyn, NY",
+    "coordinates": {
+      "latitude": 40.7033,
+      "longitude": -73.9893,
+      "radius": 1500
+    },
+    "prompt_id": "brooklyn.birthday.big_group.short",
+    "engine": "google_ai_mode",
+    "query": "birthday party ideas in Brooklyn for a group of 10",
+    "run": 1,
+    "status": "ok",
+    "fetched_at": "2026-12-13T08:21:24.512Z",
+    "answer_text": "A group of 10 in Brooklyn is the sweet spot—big enough to feel like a real celebration, yet small enough to fit at one big table, split a game team, or book a cozy private room.\n\n#### High-Energy & Interactive Games\n\nSuit up in hazmat gear and try to disarm paint bombs in high-energy team challenges—great if your crew likes group puzzles and getting a little messy.\n\nGo for laser tag, mini-bowling, and arcade games at the DUMBO lounge, or hit the massive East Williamsburg adventure park for ropes courses, roller skating, and obstacle courses.\n\nRent out pool tables, karaoke, and hangout space with room for 10, plus the flexibility to bring your own food and drinks.\n\n#### Drinks, Dinner & Hangouts\n\nGrab cocktails and crowd-pleasing bites (like poke nachos, burgers, and fried chicken) or look into their back room for a more tucked-away group vibe.\n\nIdeal for a big, celebratory seafood feast with snow crab legs and shrimp if your group wants a hearty sit-down meal.\n\nA solid neighborhood spot for a lively birthday dinner and drinks with friends.\n\n#### Kids & Family-Friendly Parties\n\nOffers private party setups with soft play, video games, and party hosts to handle the heavy lifting.\n\nA clean, welcoming playspace with a dedicated party room that works well for younger kids and families.\n\nTo narrow this down for your group, share a few details:\n\n- Age range (kids, 20s/30s friends, mixed family)\n- Vibe (active/games, dinner and drinks, laid-back hangout)\n- Budget or neighborhood preferences\n\nI can give you more specific spots and booking tips once I know what you're aiming for.\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://www.google.com/maps/dir//255+Water+St,+Brooklyn,+NY+11201/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25a3326bc0279:0xb5b5b137d131ee1d?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.beatthebomb.com/locations/brooklyn",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//616+Scholes+St,+Brooklyn,+NY+11237/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25f3b754310f9:0x5b2560df41d196fe?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://area53nyc.com/adventure/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//100+White+St,+Brooklyn,+NY+11206/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25dd4034ccccb:0x40e549c9dd42fa35?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://www.socialcues.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//113+Franklin+St+FC,+Brooklyn,+NY+11222/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c2591a4ba52acd:0x61c9bfe3280a789d?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.madelinesnyc.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//1223+Surf+Ave,+Brooklyn,+NY+11224/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c2452d7624a04b:0xb40d64eb9043363f?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://crabhousebk.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//625+Rogers+Ave,+Brooklyn,+NY+11225/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25be74d9336c7:0x92c77f8eaa85cd8e?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://lacachetteducoin.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//2378+Flatbush+Ave,+Brooklyn,+NY+11234/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c2435cc03135c1:0xbc9688186f38d581?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.maxadventuresny.com/?utm_source=google&utm_medium=local&utm_campaign=maps",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//333+Avenue+X,+Brooklyn,+NY+11223/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c2450e536a1a25:0x32116745fae93ba9?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.sweetspotplayhouse.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.m.yelp.com/search?find_desc=Nice+Place+To+Celebrate+Birthday&find_loc=Brooklyn%2C+NY",
+        "title": "Yelp"
+      }
+    ],
+    "place_cards": [
+      {
+        "name": "Beat The Bomb",
+        "address": "255 Water St"
+      },
+      {
+        "name": "Area 53",
+        "address": "East Williamsburg"
+      },
+      {
+        "name": "Social Cues Wynwood",
+        "address": "East Williamsburg"
+      },
+      {
+        "name": "Madeline’s",
+        "address": "Greenpoint"
+      },
+      {
+        "name": "Crab House Brooklyn",
+        "address": "Coney Island"
+      },
+      {
+        "name": "La Cachette du Coin",
+        "address": "Prospect Lefferts Gardens"
+      },
+      {
+        "name": "Max Adventures",
+        "address": "Marine Park"
+      },
+      {
+        "name": "Sweetspot Playhouse",
+        "address": "Gravesend"
+      }
+    ]
+  },
+  {
+    "target_id": "beat_the_bomb_brooklyn",
+    "area": "Brooklyn",
+    "location": "DUMBO, Brooklyn, NY",
+    "coordinates": {
+      "latitude": 40.7033,
+      "longitude": -73.9893,
+      "radius": 1500
+    },
+    "prompt_id": "brooklyn.birthday.rainy_day.conversational",
+    "engine": "google_ai_mode",
+    "query": "I'm planning a birthday party in Brooklyn on a rainy day. Where should we go?",
+    "run": 1,
+    "status": "ok",
+    "fetched_at": "2026-12-13T08:21:24.759Z",
+    "answer_text": "Brooklyn has plenty of great indoor spots to keep a birthday crew dry and entertained, depending on the vibe you want:\n\n### Games, Arcades & Active Play\n\nArea 53 - Lounge - Laser Tag, Mini-Bowling, Arcade (DUMBO): Two underground levels with laser tag, mini-bowling, arcade games, and party rooms. Great for all-ages groups or adult nights.\n\nThe Randolph (DUMBO): A big brewpub and game hall with Belgian feather bowling, skeeball, pinball, shuffleboard, and food/drinks.\n\nLand-O-Fun (Brighton Beach): An indoor amusement center for kids with bumper cars, arcades, soft play areas, and private party packages.\n\n### Private Rooms, Drinks & Group Dining\n\n390 Social (Park Slope): Cocktail bar and tapas spot with private and semi-private spaces (including a lower-level Speakeasy Room) and food/drink minimums.\n\nVinegar Hill House (Vinegar Hill): Cozy New American spot with private event spaces like a carriage house and fireplace room for seated dinners or cocktail gatherings.\n\n### Hands-On & Creative\n\nThe Painted Pot Park Slope (Park Slope): Low-key pottery painting and clay projects that work for both kids and adults.\n\nOff Center Ceramics (Williamsburg) or Lucky Pig Pottery (Fort Greene): Wheel-throwing and clay classes for a smaller, more hands-on group activity.\n\nTell me a bit more about the party so I can narrow down the best spots and check availability:\n\n- Who is the birthday for (adults, kids, or mixed ages)\n- Rough headcount\n- Vibe you want (high-energy games, laid-back drinks/dinner, or a hands-on activity)\n\nTo get more features, update your settings\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://www.google.com/maps/dir//53+Bridge+St,+Brooklyn,+NY+11201/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25bb684f823a9:0x7a661cc754c085cb?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://area53nyc.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//82+Prospect+St,+Brooklyn,+NY+11201/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25ba93b451f8b:0xe839efbdce859c91?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://www.randolphbeer.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//2955+Coney+Island+Ave,+Brooklyn,+NY+11235/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c2445d5764ff55:0xcf38c2212398a5a8?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://land-o-fun.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//390+5th+Ave,+Brooklyn,+NY+11215/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25ba4c856d935:0x5a590e8e6b29bc3b?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://www.390social.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//72+Hudson+Ave,+Brooklyn,+NY+11201/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25bcce15e13d7:0x78c6e11be93e3c9c?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://www.vinegarhillhouse.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//188+5th+Ave,+Brooklyn,+NY+11217/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25ba9da5bd157:0x91d59d75d7215207?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://www.paintedpot.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//415+Wythe+Ave,+Brooklyn,+NY+11249/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25b47ad5093b7:0x45bfd59866b9baa7?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.offcenterceramics.nyc/",
+        "title": "Website"
+      }
+    ],
+    "place_cards": [
+      {
+        "name": "Area 53 - Lounge - Laser Tag, Mini-Bowling, Arcade",
+        "address": "53 Bridge St"
+      },
+      {
+        "name": "The Randolph",
+        "address": "82 Prospect St"
+      },
+      {
+        "name": "Land-O-Fun",
+        "address": "Brighton Beach"
+      },
+      {
+        "name": "390 Social",
+        "address": "Park Slope"
+      },
+      {
+        "name": "Vinegar Hill House",
+        "address": "72 Hudson Ave"
+      },
+      {
+        "name": "The Painted Pot Park Slope",
+        "address": "188 5th Ave"
+      },
+      {
+        "name": "Off Center Ceramics",
+        "address": "Williamsburg"
+      }
+    ]
+  },
+  {
+    "target_id": "beat_the_bomb_brooklyn",
+    "area": "Brooklyn",
+    "location": "DUMBO, Brooklyn, NY",
+    "coordinates": {
+      "latitude": 40.7033,
+      "longitude": -73.9893,
+      "radius": 1500
+    },
+    "prompt_id": "brooklyn.date_idea.interactive.short",
+    "engine": "google_ai_mode",
+    "query": "unique date ideas in Brooklyn that are interactive",
+    "run": 1,
+    "status": "ok",
+    "fetched_at": "2026-12-13T08:21:25.032Z",
+    "answer_text": "Here are a few hands-on, interactive date spots around Brooklyn:\n\nTry a single-session DIY workshop together—like welding a steel rose, forging a knife, woodworking, or rug tufting—with date night packages that include food and drinks.\n\nJoin a relaxed, beginner-friendly figure drawing session or collage workshop in an industrial artist space.\n\nPut on lab coats and goggles for interactive cocktail experiments mixed with trivia and party games.\n\nPlay indie arcade games and pinball while grabbing drinks in a laid-back, high-energy spot.\n\nPaint together with low-pressure instruction and drinks for an easygoing night out.\n\nWhat kind of vibe are you aiming for—creative and crafty, competitive games, or drinks and entertainment?\n\nTo get more features, update your settings\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://m.yelp.com/search?find_desc=Fun+Date+Ideas&find_loc=Brooklyn%2C+NY",
+        "title": "TOP 10 BEST Fun Date Ideas in Brooklyn, NY - (2026 Guide) - Yelp"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//68+34th+St+Building+6,+1st+Floor,+Ste,+Unit+B124,+Brooklyn,+NY+11215/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25afa6d1c421d:0x492fac7becd6f8ce?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://craftsmanave.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//476+Jefferson+St,+Brooklyn,+NY+11237/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25f67707ba0db:0x71ae6a72e3ece0d6?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://thebkloft.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//1111+Dekalb+Ave,+Brooklyn,+NY+11221/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25f862bfe1ed1:0x3c6a85cf4b8030cc?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://thedrunkenlaboratory.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//1186+Broadway,+Brooklyn,+NY+11221/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25dbf7a0a5e67:0xa55f67b3268ab0e4?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://wonderville.nyc/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//Storefront,+309+Roebling+St,+Brooklyn,+NY+11211/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25958fd66b7d7:0x6eac016f034f9415?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://paintinglounge.com/",
+        "title": "Website"
+      }
+    ],
+    "place_cards": [
+      {
+        "name": "Craftsman Ave",
+        "address": "Sunset Park"
+      },
+      {
+        "name": "The Brooklyn Loft",
+        "address": "Bushwick"
+      },
+      {
+        "name": "The Drunken Laboratory",
+        "address": "Bedford-Stuyvesant"
+      },
+      {
+        "name": "Wonderville",
+        "address": "Bedford-Stuyvesant"
+      },
+      {
+        "name": "Painting Lounge",
+        "address": "Storefront, 309 Roebling St"
+      }
+    ]
+  },
+  {
+    "target_id": "beat_the_bomb_brooklyn",
+    "area": "Brooklyn",
+    "location": "DUMBO, Brooklyn, NY",
+    "coordinates": {
+      "latitude": 40.7033,
+      "longitude": -73.9893,
+      "radius": 1500
+    },
+    "prompt_id": "brooklyn.date_idea.none.conversational",
+    "engine": "google_ai_mode",
+    "query": "I want a unique date idea that isn't just dinner in Brooklyn. Any suggestions?",
+    "run": 1,
+    "status": "ok",
+    "fetched_at": "2026-12-13T08:21:31.380Z",
+    "answer_text": "Try a playful or atmospheric activity in Brooklyn where doing something together takes the pressure off traditional dinner conversation.\n\n- Shipwrecked (Red Hook): Play 18 holes of indoor black-light mini golf with NYC-themed backdrops, tackle quick prize-winning mini escape rooms, or try the 5D QBIX game cube at 621 Court St. You can grab themed drinks and casual snacks right on-site while keeping things lighthearted.\n- Lightscape at Brooklyn Botanic Garden: Walk the seasonal evening illuminated trail running through January 3, 2027, using timed entry tickets from the Brooklyn Botanic Garden Lightscape page. It is an easy, scenic winter stroll without sitting across a table all night.\n- Nitehawk Cinema (Williamsburg): Catch an indie film, classic screening, or themed brunch movie at 136 Metropolitan Ave via Nitehawk Cinema Williamsburg. You get drinks and small bites delivered straight to your seat rather than making a whole separate dinner reservation.\n- Neighborhood Wander + Dessert & Drinks: Pick a stretch you do not usually explore—like Bushwick, Red Hook, or around Prospect Park—and trade off picking one stop each for a bookstore, a cocktail, or a sweet treat along the way.\n\nTo narrow down the best spot, let me know:\n\n- Vibe & energy (active/competitive, cozy/low-key, artsy, or outdoorsy)\n- Time of day (daytime, evening, or late night)\n- Neighborhood or transit area you prefer in Brooklyn\n\nI can tailor a few specific plans around your exact mood and schedule.\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://www.bbg.org/lightscape",
+        "title": "Lightscape"
+      },
+      {
+        "url": "https://nitehawkcinema.com/williamsburg/",
+        "title": "Williamsburg - Nitehawk Cinema"
+      },
+      {
+        "url": "https://www.paintnpournyc.com/blog/unique-date-night-ideas-nyc/",
+        "title": "Unique Date Night Ideas in NYC That Aren't Dinner and Drinks"
+      }
+    ],
+    "place_cards": []
+  },
+  {
+    "target_id": "beat_the_bomb_brooklyn",
+    "area": "Brooklyn",
+    "location": "DUMBO, Brooklyn, NY",
+    "coordinates": {
+      "latitude": 40.7033,
+      "longitude": -73.9893,
+      "radius": 1500
+    },
+    "prompt_id": "brooklyn.indoor.rainy_day.short",
+    "engine": "google_ai_mode",
+    "query": "indoor things to do in Brooklyn on a rainy day",
+    "run": 1,
+    "status": "ok",
+    "fetched_at": "2026-12-13T08:21:31.674Z",
+    "answer_text": "Head indoors to the New York Transit Museum in Downtown Brooklyn or Shipwrecked in Red Hook for easy ways to spend a rainy day in Brooklyn.\n\nExplore vintage subway cars, historic buses, and transit exhibits inside a decommissioned 1936 subway station. Open Wednesday–Sunday, 10 AM–4 PM; adult admission is $15 and children (2–17) are $10. Check New York Transit Museum Visitor Info for timed tickets.\n\nPlay 18 holes of theatrical indoor mini golf along with mini escape rooms and arcade games. Open Thursday–Friday 3 PM–11 PM, Saturday 11 AM–11 PM, and Sunday 11 AM–10 PM.\n\nTry warehouse laser tag, mini-bowling, and arcade games. Open Monday–Wednesday 2 PM–10 PM, Thursday–Friday 2 PM–12 AM, Saturday 11 AM–12 AM, and Sunday 11 AM–9 PM.\n\nLet kids burn energy in a sensory-friendly indoor play space with climbing areas, a bouncy house, and themed rooms. Open daily, 8 AM–7 PM.\n\nTo help narrow this down, tell me:\n\n- Who is in your group (kids, date, friends, solo)\n- Preferred vibe (active games, museums, chill hangout)\n- Neighborhood or transit limits in Brooklyn\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://www.nytransitmuseum.org/know-before-you-visit/",
+        "title": "Know Before You Visit - New York Transit Museum"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//99+Schermerhorn+St,+Brooklyn,+NY+11201/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25a55356a3875:0xe3b6af03517c4e16",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.nytransitmuseum.org/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//621+Court+St,+Brooklyn,+NY+11231/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25af232735255:0xe888086df8d25f16",
+        "title": "Directions"
+      },
+      {
+        "url": "http://www.shipwreckednyc.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//53+Bridge+St,+Brooklyn,+NY+11201/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25bb684f823a9:0x7a661cc754c085cb",
+        "title": "Directions"
+      },
+      {
+        "url": "http://area53nyc.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//220+Newel+St,+Brooklyn,+NY+11222/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259aae6029c81:0x26c380e780131be",
+        "title": "Directions"
+      },
+      {
+        "url": "http://www.spaceclub.com/",
+        "title": "Website"
+      }
+    ],
+    "place_cards": [
+      {
+        "name": "New York Transit Museum",
+        "address": "99 Schermerhorn St"
+      },
+      {
+        "name": "Shipwrecked",
+        "address": "Red Hook"
+      },
+      {
+        "name": "Area 53 - Lounge - Laser Tag, Mini-Bowling, Arcade",
+        "address": "53 Bridge St"
+      },
+      {
+        "name": "Space Club Greenpoint",
+        "address": "220 Newel St"
+      }
+    ]
+  },
+  {
+    "target_id": "beat_the_bomb_brooklyn",
+    "area": "Brooklyn",
+    "location": "DUMBO, Brooklyn, NY",
+    "coordinates": {
+      "latitude": 40.7033,
+      "longitude": -73.9893,
+      "radius": 1500
+    },
+    "prompt_id": "brooklyn.indoor.this_weekend.conversational",
+    "engine": "google_ai_mode",
+    "query": "I'm looking for fun indoor things to do in Brooklyn this weekend. What's worth doing?",
+    "run": 1,
+    "status": "ok",
+    "fetched_at": "2026-12-13T08:21:31.796Z",
+    "answer_text": "For a lively Sunday (December 13, 2026) indoors in Brooklyn, you can lean into high-energy games, holiday music, or interactive entertainment .\n\n- Beat The Bomb (DUMBO): Suit up in a hazmat suit and team up to disarm a paint or foam bomb inside mission rooms filled with laser mazes and puzzles. Open Sunday from 11:00 AM to 9:00 PM at 255 Water St.\n- Shipwrecked (Red Hook): Play 18 holes of indoor mini golf surrounded by pirate decor, colorful lights, and seasonal holiday trees. Open Sunday from 11:00 AM to 10:00 PM at 621 Court St.\n- The Drunken Laboratory (Bushwick): Put on a lab coat and safety goggles for hands-on science experiments mixed with drinks and music. Open Sunday from 12:00 PM to 8:00 PM at 1111 Dekalb Ave.\n- Area 53 Adventure Park (East Williamsburg): Go big on indoor thrills with a roller skating rink, ropes courses, zip lines, rock climbing, and arcades under one warehouse roof. Open Sunday from 11:00 AM to 9:00 PM at 616 Scholes St.\n- The Rock and Roll Playhouse at Brooklyn Bowl (Williamsburg): A family-friendly concert kicking off at 12:00 PM featuring live music and bowling lanes.\n- A Very Merry Brooklyn at St. Ann & the Holy Trinity (Brooklyn Heights): Catch the Brooklyn Chamber Orchestra and New York Choral Society performing seasonal music inside the historic church.\n\nTo narrow this down for today, let me know:\n\n- Who is going (solo, date night, friends, or kids)\n- Your vibe (active/games, live music/holiday, or laid-back)\n- Preferred neighborhood or budget\n\nI can pinpoint the best options and help check availability.\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://www.cityguideny.com/event/stann-the-holy-trinity-2026-12-13-2026-12-13",
+        "title": "A Very Merry Brooklyn - St. Ann & the Holy Trinity 12/13/26"
+      },
+      {
+        "url": "https://www.musicfestivalwizard.com/show/the-rock-and-roll-playhouse-brooklyn-ny-2026-12-13/k7vGF_f6tHVPY/",
+        "title": "The Rock and Roll Playhouse — Dec 13, 2026 - Music Festival Wizard"
+      }
+    ],
+    "place_cards": []
+  },
+  {
+    "target_id": "beat_the_bomb_brooklyn",
+    "area": "Brooklyn",
+    "location": "DUMBO, Brooklyn, NY",
+    "coordinates": {
+      "latitude": 40.7033,
+      "longitude": -73.9893,
+      "radius": 1500
+    },
+    "prompt_id": "brooklyn.group_activity.none.short",
+    "engine": "google_ai_mode",
+    "query": "fun group activities in Brooklyn",
+    "run": 2,
+    "status": "ok",
+    "fetched_at": "2026-12-13T08:21:32.170Z",
+    "answer_text": "Brooklyn has tons of high-energy spots built for groups—whether you want friendly competition, puzzle-solving, or an all-in-one hangout with games and drinks .\n\nHigh-energy team missions and mini-games where you race the clock and risk getting blasted with paint, foam, or slime. Missions fit 2–6 players per room (larger groups split into teams), while Arcade Bomb Battle bays take 3–12 players.\n\nTwo-level industrial space packed with laser tag, mini-bowling, arcade games, and lounge seating. Great if your group wants a mix of active play and casual hanging out.\n\nCombines an 18-hole black-light miniature golf course, mini escape rooms, and arcade games under one roof. Easy to keep everyone entertained even if people have different energy levels.\n\nGuided axe-throwing lanes and tournament-style games with staff coaches to help beginners pick up the aim fast.\n\nPairs classic themed escape rooms with a NERF blaster arena—ideal for family outings, birthdays, or mixed-age groups.\n\nTo help narrow this down, tell me:\n\n- Group size and ages (all adults, mixed ages, kids)\n- Vibe you want (competitive, messy/high-energy, puzzle-focused, drinks & games)\n- Neighborhood or transit preference in Brooklyn\n\nTo get more features, update your settings\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://www.google.com/maps/dir//255+Water+St,+Brooklyn,+NY+11201/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25a3326bc0279:0xb5b5b137d131ee1d?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.beatthebomb.com/locations/brooklyn",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//53+Bridge+St,+Brooklyn,+NY+11201/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25bb684f823a9:0x7a661cc754c085cb?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://area53nyc.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//621+Court+St,+Brooklyn,+NY+11231/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25af232735255:0xe888086df8d25f16?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://www.shipwreckednyc.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//98+N+11th+St+Ste+2,+Brooklyn,+NY+11249/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c2598b4c22abff:0xbc7d9db34087c9b5?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://burythehatchet.com/axe-throwing-brooklyn-ny/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//Industry+City,+68+34th+St+Bldg+6+second+floor,+Brooklyn,+NY+11232/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25bd42deba3ff:0x1be3dc07ed95a519?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://www.brooklynescaperoom.com/",
+        "title": "Website"
+      }
+    ],
+    "place_cards": [
+      {
+        "name": "Beat The Bomb Brooklyn",
+        "address": "255 Water St"
+      },
+      {
+        "name": "Area 53 - Lounge - Laser Tag, Mini-Bowling, Arcade",
+        "address": "53 Bridge St"
+      },
+      {
+        "name": "Shipwrecked",
+        "address": "Red Hook"
+      },
+      {
+        "name": "Bury the Hatchet Axe Throwing Brooklyn",
+        "address": "Williamsburg"
+      },
+      {
+        "name": "Brooklyn Escape Room",
+        "address": "Sunset Park"
+      }
+    ]
+  },
+  {
+    "target_id": "beat_the_bomb_brooklyn",
+    "area": "Brooklyn",
+    "location": "DUMBO, Brooklyn, NY",
+    "coordinates": {
+      "latitude": 40.7033,
+      "longitude": -73.9893,
+      "radius": 1500
+    },
+    "prompt_id": "brooklyn.group_activity.big_group.conversational",
+    "engine": "google_ai_mode",
+    "query": "I'm planning something fun to do with a group of friends in Brooklyn for about 10 people. What would you recommend?",
+    "run": 2,
+    "status": "ok",
+    "fetched_at": "2026-12-13T08:21:37.821Z",
+    "answer_text": "For a group of about 10 people in Brooklyn, interactive game spaces, lively drinks, and high-energy activities work especially well because everyone can jump in together without getting split up.\n\nHigh-energy team missions and Arcade Bomb Battle bays built for groups, with options like paint or foam blasts and fast-paced mini-games. Check out the Beat The Bomb Brooklyn website to see missions, group sizes, and pricing.\n\nA lively, party-style mix of science experiments, games, music, and drinks tailored to groups and celebrations. Visit The Drunken Laboratory website for session times and bookings.\n\nA massive indoor warehouse spot with zip lining, rock climbing, obstacle courses, skating, and arcade games for an active group hang. Browse attractions and group rates on the Area 53 Adventure Park website.\n\nSocial Gaming & Bar Games (DUMBO / Brooklyn)\n\nSpots with feather bowling, shuffleboard, pinball, and arcade cabinets let competitive folks play brackets while others hang out with a drink and snacks. See how social gaming layouts work on the The Randolph Beer guide.\n\nShare a few details so I can narrow this down to a specific game plan:\n\n- Vibe or energy level (laid-back drinks and games, messy and high-energy, or active)\n- Daytime or evening timing\n- Budget range per person\n\nTo get more features, update your settings\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://randolphbeer.com/corporate-team-building/10-fun-corporate-team-building-ideas-in-nyc-that-arent-another-boring-happy-hour/",
+        "title": "10 Fun Corporate Team"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//255+Water+St,+Brooklyn,+NY+11201/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25a3326bc0279:0xb5b5b137d131ee1d?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.beatthebomb.com/locations/brooklyn",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//1111+Dekalb+Ave,+Brooklyn,+NY+11221/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25f862bfe1ed1:0x3c6a85cf4b8030cc?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://thedrunkenlaboratory.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//616+Scholes+St,+Brooklyn,+NY+11237/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25f3b754310f9:0x5b2560df41d196fe?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://area53nyc.com/adventure/",
+        "title": "Website"
+      }
+    ],
+    "place_cards": [
+      {
+        "name": "Beat The Bomb Brooklyn",
+        "address": "255 Water St"
+      },
+      {
+        "name": "The Drunken Laboratory Brooklyn",
+        "address": "Bedford-Stuyvesant"
+      },
+      {
+        "name": "Area 53 Adventure Park",
+        "address": "East Williamsburg"
+      }
+    ]
+  },
+  {
+    "target_id": "beat_the_bomb_brooklyn",
+    "area": "Brooklyn",
+    "location": "DUMBO, Brooklyn, NY",
+    "coordinates": {
+      "latitude": 40.7033,
+      "longitude": -73.9893,
+      "radius": 1500
+    },
+    "prompt_id": "brooklyn.team_building.this_weekend.short",
+    "engine": "google_ai_mode",
+    "query": "team building activities in Brooklyn this weekend",
+    "run": 2,
+    "status": "ok",
+    "fetched_at": "2026-12-13T08:21:38.802Z",
+    "answer_text": "For today (Sunday, December 13, 2026) in Brooklyn, you can join a social pickleball session, a rhythm-and-fitness class, or a boozy ice cream cocktail workshop .\n\n#### Happening Today (Sunday, Dec 13)\n\n- $25 Social Open Play + Challenge Court: Head to PKLYN Pickleball Club (80 4th St, Gowanus) from 7:00 AM to 9:00 AM for casual and competitive group play.\n- Speedbag Drummer: Try a high-energy group session mixing drumming, yoga, and martial arts at Surya Sound Temple (101 Wyckoff Ave Apt 1H, Bushwick) from 12:00 PM to 1:00 PM.\n- Tipsy Scoop Boozy Ice Cream Cocktail Class: Make ice cream cocktails together at Tipsy Scoop (270 Metropolitan Ave, Williamsburg) from 1:00 PM to 2:30 PM.\n\n#### More Brooklyn Group Ideas\n\nIf you want to book a private or custom group outing in Brooklyn, browse ideas on ClassBento's Brooklyn Team Building Guide, which highlights options like:\n\n- Active & Competitive: Laser tag, go-kart racing, or axe throwing.\n- Hands-On & Creative: Wheel throwing, hand building, or pottery painting classes in spots like Clinton Hill and Williamsburg.\n\nShare a few details so I can narrow down the best options for your group:\n\n- Group size and vibe (active, creative, or food and drinks)\n- Preferred Brooklyn neighborhood\n- Timing (today vs. another upcoming weekend)\n\nTo get more features, update your settings\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://classbento.com/top-team-building-events-in-brooklyn-for-a-fun-day-out",
+        "title": "47 Top Team Building Events in Brooklyn for a Fun Day Out"
+      },
+      {
+        "url": "https://openplaymap.com/open-play/new-york-city/events/2026-12-13-pklyn-25-sunrise-social-open-play-challenge-court-avwmy8",
+        "title": "$25 Social Open Play + Challenge Court"
+      },
+      {
+        "url": "https://www.eventbrite.com/e/2003869177653?aff=ebdiglgoogleliveevents",
+        "title": "Speedbag Drummer"
+      }
+    ],
+    "place_cards": []
+  },
+  {
+    "target_id": "beat_the_bomb_brooklyn",
+    "area": "Brooklyn",
+    "location": "DUMBO, Brooklyn, NY",
+    "coordinates": {
+      "latitude": 40.7033,
+      "longitude": -73.9893,
+      "radius": 1500
+    },
+    "prompt_id": "brooklyn.team_building.interactive.conversational",
+    "engine": "google_ai_mode",
+    "query": "I'm organizing a team building outing for my coworkers in Brooklyn, something interactive rather than just watching. What are the best options?",
+    "run": 2,
+    "status": "ok",
+    "fetched_at": "2026-12-13T08:21:40.532Z",
+    "answer_text": "The best interactive team-building spots in Brooklyn mix active challenges, hands-on making, and playful group games—giving your team a reason to collaborate rather than just sit on the sidelines.\n\n### High-Energy & Game-Based\n\nBeat The Bomb Brooklyn (Dumbo): Teams suit up in protective gear to tackle high-tech puzzle rooms, laser mazes, and timed challenges before facing a paint, foam, or slime finale. Great for groups that like adrenaline and fast-paced problem-solving.\n\nThe Drunken Laboratory Brooklyn (Bushwick): Guests put on lab coats and goggles for a 90-minute mix of science-themed experiments, team games, music, and drinks. Fun for teams that want something theatrical and lively without heavy physical exertion.\n\n### Creative & Skill-Building\n\nOffers guided hands-on sessions—like textured painting, bento cake decorating, and candle making—tailored for groups of roughly 12–30 people. Ideal if you want a relaxed vibe where everyone leaves with something they made.\n\nUses improv games and theater exercises to build active listening, adaptability, and low-stakes laughs. Available in short sessions or longer workshops at their studio or your office.\n\n### Food & Drink\n\n- Hands-On Cooking Classes (Various Brooklyn neighborhoods): Options like pasta making in Williamsburg or regional cuisine workshops across the borough let small groups split up prep, cook together, and share the meal afterward. Browse local listings on ClassBento Brooklyn Team Events to compare styles and neighborhoods.\n\nShare a few details so I can narrow this down to exact picks and booking tips:\n\n- Approximate headcount and budget\n- Vibe preference (high-energy competition, creative/chill, or food-focused)\n- Preferred time (weekday afternoon, evening, or weekend)\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://classbento.com/top-team-building-events-in-brooklyn-for-a-fun-day-out",
+        "title": "47 Top Team Building Events in Brooklyn for a Fun Day Out"
+      },
+      {
+        "url": "https://www.brooklyncc.com/corporate-workshops",
+        "title": "Corporate Improv Workshops — Brooklyn Comedy Collective (BCC)"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//255+Water+St,+Brooklyn,+NY+11201/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25a3326bc0279:0xb5b5b137d131ee1d?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.beatthebomb.com/locations/brooklyn",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//1111+Dekalb+Ave,+Brooklyn,+NY+11221/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25f862bfe1ed1:0x3c6a85cf4b8030cc?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://thedrunkenlaboratory.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//254+36th+St+2nd+floor,+Studio+C-252,+Brooklyn,+NY+11232/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25b9ee80d445b:0x9eaf253e75c168b9?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.uniqueworkshop.nyc/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//167+Graham+Ave,+Brooklyn,+NY+11206/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25959bc885555:0x30664f8bbd75bf09?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://www.brooklyncomedy.com/",
+        "title": "Website"
+      }
+    ],
+    "place_cards": [
+      {
+        "name": "Beat The Bomb Brooklyn",
+        "address": "255 Water St"
+      },
+      {
+        "name": "The Drunken Laboratory Brooklyn",
+        "address": "Bedford-Stuyvesant"
+      },
+      {
+        "name": "Unique Workshop NYC",
+        "address": "Sunset Park"
+      },
+      {
+        "name": "Brooklyn Comedy Collective Corporate Improv Workshops",
+        "address": "Williamsburg"
+      }
+    ]
+  },
+  {
+    "target_id": "beat_the_bomb_brooklyn",
+    "area": "Brooklyn",
+    "location": "DUMBO, Brooklyn, NY",
+    "coordinates": {
+      "latitude": 40.7033,
+      "longitude": -73.9893,
+      "radius": 1500
+    },
+    "prompt_id": "brooklyn.birthday.big_group.short",
+    "engine": "google_ai_mode",
+    "query": "birthday party ideas in Brooklyn for a group of 10",
+    "run": 2,
+    "status": "ok",
+    "fetched_at": "2026-12-13T08:21:44.029Z",
+    "answer_text": "A group of 10 in Brooklyn is the sweet spot—big enough to feel like a real celebration, yet small enough to grab a single long table, book a lane, or do a group activity without needing a huge event hall.\n\nHere are several solid birthday ideas across Brooklyn depending on your crew's vibe:\n\n#### Play & Compete\n\n- Bowling + Drinks: Book a lane or two at a classic spot like Brooklyn Bowl in Williamsburg (great if you want live music and food) or Frames / Gutter spots for a laid-back hang. Ten people fits nicely across two lanes so nobody is waiting forever for their turn.\n- Mini Golf & Arcade: Places like Shipwrecked in Red Hook offer mini golf, arcade games, and easy group food/drinks, making it low-pressure and high-energy.\n- Board Game or Karaoke Night: Rent a private karaoke room in Sunset Park or Koreatown/nearby, or claim a big table at a Brooklyn board game café with food and drinks so everyone can play together.\n\n#### Eat & Drink Together\n\n- Family-Style Dinner: Look for restaurants with shareable menus—think Italian pasta spreads, dim sum, mezze, or wood-fired pizza—so nobody has to stress over split checks or ordering complications.\n- Brewery, Cidery, or Wine Bar Hang: Grab a big table at a taproom or neighborhood wine bar where people can order at their own pace, mingle, and bring in cake or snacks (check ahead on outside food and cake policies).\n- Dessert Crawl: Start with savory bites in one neighborhood (like Williamsburg, Fort Greene, or Park Slope), then walk to two or three spots for gelato, cookies, or pastries instead of a traditional sit-down cake moment.\n\n#### Hands-On Group Activities\n\n- Cooking, Pizza, or Pasta Class: A group workshop gives everyone something to do right away, which breaks the ice if not all 10 friends know each other well.\n- Pottery, Tufting, or Sip-and-Paint: Creative studios in Brooklyn often host group sessions where everyone leaves with something they made—a fun souvenir from the birthday.\n\n#### Seasonal / Outdoor (Weather Permitting)\n\n- Picnic in Prospect Park or Brooklyn Bridge Park: Bring takeout from local favorites, lawn games or a speaker at a reasonable volume, and a blanket—great when the weather cooperates and you want zero room minimums.\n\nTo narrow this down to specific Brooklyn spots and options, let me know:\n\n- Vibe & age group (laid-back drinks, lively night out, active/games, kid- or teen-friendly)\n- Neighborhood preference or subway line\n- Budget & time of day (brunch, afternoon, dinner, late night)\n\nTo get more features, update your settings\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://m.yelp.com/search?find_desc=Teen+Birthday+Party&find_loc=Brooklyn%2C+NY",
+        "title": "TOP 10 BEST Teen Birthday Party in Brooklyn, NY"
+      }
+    ],
+    "place_cards": []
+  },
+  {
+    "target_id": "beat_the_bomb_brooklyn",
+    "area": "Brooklyn",
+    "location": "DUMBO, Brooklyn, NY",
+    "coordinates": {
+      "latitude": 40.7033,
+      "longitude": -73.9893,
+      "radius": 1500
+    },
+    "prompt_id": "brooklyn.birthday.rainy_day.conversational",
+    "engine": "google_ai_mode",
+    "query": "I'm planning a birthday party in Brooklyn on a rainy day. Where should we go?",
+    "run": 2,
+    "status": "ok",
+    "fetched_at": "2026-12-13T08:21:44.789Z",
+    "answer_text": "Here are a few great indoor options in Brooklyn for a rainy-day birthday party, depending on whether you want an active hangout or a sit-down meal:\n\n### Game Lounges & Activity Spots\n\nPrivate self-guided lounge in East Williamsburg (35 Meadow St) with a pool table, karaoke, darts, board games, a photo booth, and BYO food/drinks.\n\nAnother private BYO lounge option in DUMBO/Brooklyn (236 Water St) featuring karaoke, billiards, darts, board games, and a photo booth.\n\nPrivate lounge in Gowanus/Park Slope (522 3rd Ave) offering karaoke, pool, table games, and a photo booth.\n\n### Cozy & Private Dining\n\nIntimate lounge and bar in Williamsburg (174 Broadway) with a private back room, cocktails, and Mediterranean-inspired small plates.\n\nCozy, rustic New American restaurant in Vinegar Hill (72 Hudson Ave) with private indoor spaces, including a fireplace room and carriage house, and a menu featuring wood-fired and cast-iron dishes.\n\nTo narrow down the best spot, let me know your:\n\n- Group size and age range\n- Preferred vibe (lively games/karaoke vs. relaxed drinks/dinner)\n- Desired neighborhood or budget\n\nI can filter these options and check availability once you share a date and time.\n\nTo get more features, update your settings\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://www.google.com/maps/dir//35+Meadow+St,+Brooklyn,+NY+11206/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25f55b4d02645:0xc7ab0d06ee1243b5?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://www.socialcues.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//236+Water+St,+Brooklyn,+NY+11201/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25bf13bfe60ad:0xd2f0ab544dc5167c?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//522+3rd+Ave,+Brooklyn,+NY+11215/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25b1ce7cac811:0x389c40d938732403?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//174+Broadway,+Brooklyn,+NY+11211/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25bdefebbbee9:0x2cbf8c3df1b6867?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.velvetbrooklyn.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//72+Hudson+Ave,+Brooklyn,+NY+11201/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25bcce15e13d7:0x78c6e11be93e3c9c?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://www.vinegarhillhouse.com/",
+        "title": "Website"
+      }
+    ],
+    "place_cards": [
+      {
+        "name": "Social Cues B.S.A.",
+        "address": "East Williamsburg"
+      },
+      {
+        "name": "Social Cues The Gallery",
+        "address": "236 Water St"
+      },
+      {
+        "name": "Social Cues Vogue",
+        "address": "Gowanus"
+      },
+      {
+        "name": "Velvet Brooklyn",
+        "address": "Williamsburg"
+      },
+      {
+        "name": "Vinegar Hill House",
+        "address": "72 Hudson Ave"
+      }
+    ]
+  },
+  {
+    "target_id": "beat_the_bomb_brooklyn",
+    "area": "Brooklyn",
+    "location": "DUMBO, Brooklyn, NY",
+    "coordinates": {
+      "latitude": 40.7033,
+      "longitude": -73.9893,
+      "radius": 1500
+    },
+    "prompt_id": "brooklyn.date_idea.interactive.short",
+    "engine": "google_ai_mode",
+    "query": "unique date ideas in Brooklyn that are interactive",
+    "run": 2,
+    "status": "ok",
+    "fetched_at": "2026-12-13T08:21:45.901Z",
+    "answer_text": " Hands-on workshops, cooking classes, and creative studios across Brooklyn offer great ways to bond and make something together.\n\n- Knife-making or woodworking in Sunset Park: Forge blades or build a wooden project together during a multi-hour session at Craftsman Ave, which offers dedicated date-night packages with food and drinks.\n- Textured painting or bento cake decorating at Industry City: Try a guided, beginner-friendly studio session at Unique Workshop NYC (254 36th St), where you can pair the class with food and drinks around Industry City.\n- Candle making, pottery, or sushi classes: Browse ClassBento Brooklyn Date Ideas for hands-on experiences like scent blending in Clinton Hill, clay and mug making in Williamsburg or Greenpoint, and sushi rolling in Gowanus.\n- Guided Brooklyn Bridge photography walk: Combine outdoor movement and skyline views with a beginner-friendly photo walk focused on composition and lighting.\n\nTo get more features, update your settings\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://classbento.com/fun-date-ideas-in-brooklyn-for-something-a-little-different",
+        "title": "7 Fun Date Ideas in Brooklyn for Something a Little Different"
+      },
+      {
+        "url": "https://craftsmanave.com/date-night",
+        "title": "Date Night Workshops at Craftsman Ave"
+      }
+    ],
+    "place_cards": []
+  },
+  {
+    "target_id": "beat_the_bomb_brooklyn",
+    "area": "Brooklyn",
+    "location": "DUMBO, Brooklyn, NY",
+    "coordinates": {
+      "latitude": 40.7033,
+      "longitude": -73.9893,
+      "radius": 1500
+    },
+    "prompt_id": "brooklyn.date_idea.none.conversational",
+    "engine": "google_ai_mode",
+    "query": "I want a unique date idea that isn't just dinner in Brooklyn. Any suggestions?",
+    "run": 2,
+    "status": "ok",
+    "fetched_at": "2026-12-13T08:21:48.425Z",
+    "answer_text": "Try an interactive game room like Beat The Bomb Brooklyn in DUMBO or an experimental mixology night at The Drunken Laboratory Brooklyn in Bushwick for a memorable Brooklyn date that skips the standard sit-down meal.\n\nHere are several stand-out activity spots across Brooklyn to mix things up:\n\nHigh-energy team missions with laser mazes and floor grids where you work together to beat the clock.\n\nPut on a lab coat and goggles for a playful night of cocktail experiments, games, and DJ vibes.\n\nA theatrical indoor spot combining an 18-hole mini-golf course, mini escape rooms, and arcade games.\n\nA laid-back arcade bar packed with quirky indie cabinets and pinball machines.\n\nLow-pressure axe throwing with coaches on hand to help you nail your aim.\n\nTo narrow down the best spot, tell me:\n\n- Your preferred vibe (high-energy games, laid-back hang, creative/quirky)\n- Neighborhood or subway line you want to stay near\n- Daytime or evening plans\n\nI can match you with options that fit your exact mood.\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://www.google.com/maps/dir//255+Water+St,+Brooklyn,+NY+11201/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25a3326bc0279:0xb5b5b137d131ee1d?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.beatthebomb.com/locations/brooklyn",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//1111+Dekalb+Ave,+Brooklyn,+NY+11221/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25f862bfe1ed1:0x3c6a85cf4b8030cc?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://thedrunkenlaboratory.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//621+Court+St,+Brooklyn,+NY+11231/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25af232735255:0xe888086df8d25f16?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://www.shipwreckednyc.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//1186+Broadway,+Brooklyn,+NY+11221/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25dbf7a0a5e67:0xa55f67b3268ab0e4?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://wonderville.nyc/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//622+Degraw+St,+Brooklyn,+NY+11217/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25a54d2c13d85:0xa046ebbf90eb33d4?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.kickaxe.com/brooklyn",
+        "title": "Website"
+      }
+    ],
+    "place_cards": [
+      {
+        "name": "Beat The Bomb Brooklyn",
+        "address": "255 Water St"
+      },
+      {
+        "name": "The Drunken Laboratory Brooklyn",
+        "address": "Bedford-Stuyvesant"
+      },
+      {
+        "name": "Shipwrecked",
+        "address": "Red Hook"
+      },
+      {
+        "name": "Wonderville",
+        "address": "Bedford-Stuyvesant"
+      },
+      {
+        "name": "Kick Axe Throwing Brooklyn",
+        "address": "Gowanus"
+      }
+    ]
+  },
+  {
+    "target_id": "beat_the_bomb_brooklyn",
+    "area": "Brooklyn",
+    "location": "DUMBO, Brooklyn, NY",
+    "coordinates": {
+      "latitude": 40.7033,
+      "longitude": -73.9893,
+      "radius": 1500
+    },
+    "prompt_id": "brooklyn.indoor.rainy_day.short",
+    "engine": "google_ai_mode",
+    "query": "indoor things to do in Brooklyn on a rainy day",
+    "run": 2,
+    "status": "ok",
+    "fetched_at": "2026-12-13T08:21:49.716Z",
+    "answer_text": " Head to an indoor food hall, playspace, or arcade —like DeKalb Market Hall, Time Out Market New York, Shipwrecked, or Space Club Fort Greene—for an easy way to stay dry and entertained in Brooklyn.\n\n#### Food Halls & Hangouts\n\nBrowse around 40 food vendors, grab a bite from a Katz's Delicatessen outpost, or check out the speakeasy-style Somethin' Else cocktail lounge below City Point. Open daily from 11 AM to 10 PM.\n\nSample dishes from roughly 20 chef-driven kitchens inside Empire Stores, with bars, regular live programming, and indoor seating. Open Sunday through Thursday 8 AM to 10 PM, and Friday through Saturday until 11 PM.\n\n#### Games & Active Play\n\nPlay 18 holes of theatrical black-light mini golf, hit the arcade, or try ticket-earning mini escape rooms and the 5D QBIX game cube. Open Thursday–Friday 3 PM to 11 PM, Saturday 11 AM to 11 PM, and Sunday 11 AM to 10 PM.\n\nExplore a multi-level indoor playspace with sensory rooms, trampolines, climbing areas, and an on-site cafe. Open daily from 8 AM to 7 PM (also has a Space Club Greenpoint location).\n\nIf you share a bit more about your plan, I can tailor recommendations to match:\n\n- Who you're going with (kids, date night, solo, or a group)\n- Vibe or activity style (food and drinks, hands-on games, arts and culture, or relaxing)\n- Neighborhood or transit limits in Brooklyn\n\nTo get more features, update your settings\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://www.google.com/maps/dir//445+Albee+Square+W,+Brooklyn,+NY+11201/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25a4ca910d461:0x1caa501f19f74680?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://dekalbmarkethall.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//55+Water+St,+Brooklyn,+NY+11201/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25bac5902a3f5:0xd416713099467264?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.timeoutmarket.com/newyork/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//621+Court+St,+Brooklyn,+NY+11231/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25af232735255:0xe888086df8d25f16?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://www.shipwreckednyc.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//143+Waverly+Ave,+Brooklyn,+NY+11205/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25b213375a907:0x78c594663324d43b?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.spaceclub.com/",
+        "title": "Website"
+      }
+    ],
+    "place_cards": [
+      {
+        "name": "DeKalb Market Hall (Downtown Brooklyn)",
+        "address": "445 Albee Square W"
+      },
+      {
+        "name": "Time Out Market New York (DUMBO)",
+        "address": "55 Water St"
+      },
+      {
+        "name": "Shipwrecked",
+        "address": "Red Hook"
+      },
+      {
+        "name": "Space Club Fort Greene",
+        "address": "Clinton Hill"
+      }
+    ]
+  },
+  {
+    "target_id": "beat_the_bomb_brooklyn",
+    "area": "Brooklyn",
+    "location": "DUMBO, Brooklyn, NY",
+    "coordinates": {
+      "latitude": 40.7033,
+      "longitude": -73.9893,
+      "radius": 1500
+    },
+    "prompt_id": "brooklyn.indoor.this_weekend.conversational",
+    "engine": "google_ai_mode",
+    "query": "I'm looking for fun indoor things to do in Brooklyn this weekend. What's worth doing?",
+    "run": 2,
+    "status": "ok",
+    "fetched_at": "2026-12-13T08:21:52.582Z",
+    "answer_text": "For a fun indoor day or night in Brooklyn this Sunday (December 13), you can lean into high-energy games, art, or great food without braving the cold.\n\n#### High-Energy & Interactive\n\nPut on hazmat suits and tackle team challenges in paint, foam, and laser rooms to disarm a \"bomb\" before time runs out. Open 11 AM–9 PM on Sundays.\n\nHead into an old factory basement for laser tag, mini-bowling, arcade games, and lounge hangouts. Open 11 AM–9 PM on Sundays.\n\nAn immersive art and event space with large-scale installations, gaming corners, and live programming.\n\n#### Art & Culture\n\nCheck out current exhibitions like Manga Before Manga: Japanese Art from the Collection (running through January 31, 2027) and Mika Ninagawa: Feel the Flow(ers).\n\n#### Casual Hangouts & Food\n\nA sprawling underground food hall packed with dozens of local food vendors, drinks, and plenty of seating to warm up and graze. Open 11 AM–10 PM on Sundays.\n\nTo help narrow this down, tell me:\n\n- Who you're going with (solo, date, friends, or kids)\n- Vibe you want (active/competitive, laid-back/food-focused, or artsy)\n- Preferred neighborhood in Brooklyn\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://www.brooklynmuseum.org/press/exhibitions-fall-2026",
+        "title": "The Brooklyn Museum Announces Slate of Fall Exhibitions and ..."
+      },
+      {
+        "url": "https://www.google.com/maps/dir//255+Water+St,+Brooklyn,+NY+11201/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25a3326bc0279:0xb5b5b137d131ee1d?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.beatthebomb.com/locations/brooklyn",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//53+Bridge+St,+Brooklyn,+NY+11201/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25bb684f823a9:0x7a661cc754c085cb?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://area53nyc.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//337-345+Butler+St,+Brooklyn,+NY+11217/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c2598225ef9ff7:0x91e0e4208b2cc80e?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://zerospace.co/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//200+Eastern+Pkwy,+Brooklyn,+NY+11238/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25b0a449c39c9:0xc62355aa46c985fa?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.brooklynmuseum.org/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//445+Albee+Square+W,+Brooklyn,+NY+11201/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25a4ca910d461:0x1caa501f19f74680?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://dekalbmarkethall.com/",
+        "title": "Website"
+      }
+    ],
+    "place_cards": [
+      {
+        "name": "Beat The Bomb Brooklyn",
+        "address": "255 Water St"
+      },
+      {
+        "name": "Area 53 - Lounge",
+        "address": "53 Bridge St"
+      },
+      {
+        "name": "ZeroSpace",
+        "address": "Gowanus"
+      },
+      {
+        "name": "Brooklyn Museum",
+        "address": "200 Eastern Pkwy"
+      },
+      {
+        "name": "DeKalb Market Hall",
+        "address": "445 Albee Square W"
+      }
+    ]
+  }
+]

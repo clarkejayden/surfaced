@@ -1,0 +1,206 @@
+{
+  "questions": 10,
+  "target": "beat_the_bomb_brooklyn",
+  "days": [
+    "2026-12-13"
+  ],
+  "roster_note": "One roster from businesses.json scores every answer, so both days count names the same way. It can differ slightly from the audit's real.json, which grew its roster while scoring.",
+  "lanes": [
+    {
+      "lane": "Google AI Mode, 2026-12-13",
+      "answers": 30,
+      "ok": 30,
+      "target_named_per_run": [
+        4,
+        5,
+        5
+      ],
+      "same_day": {
+        "pairs": 30,
+        "same_names": 0.278,
+        "named_again": 0.412,
+        "sites_again": 0.302,
+        "identical_name_lists": 1
+      },
+      "regulars": 10,
+      "check_noise_pooled": {
+        "moved_1": 0.8,
+        "moved_2": 0.233,
+        "moved_3": 0.1,
+        "p95_max": 3
+      },
+      "businesses": [
+        {
+          "id": "beat_the_bomb_brooklyn",
+          "name": "Beat The Bomb Brooklyn",
+          "named_per_run": [
+            4,
+            5,
+            5
+          ],
+          "spread": 1,
+          "check_noise": {
+            "draws": 6000,
+            "moved_1": 0.667,
+            "moved_2": 0,
+            "moved_3": 0,
+            "p95": 1
+          }
+        },
+        {
+          "id": "shipwrecked",
+          "name": "Shipwrecked",
+          "named_per_run": [
+            4,
+            5,
+            4
+          ],
+          "spread": 1,
+          "check_noise": {
+            "draws": 6000,
+            "moved_1": 0.667,
+            "moved_2": 0,
+            "moved_3": 0,
+            "p95": 1
+          }
+        },
+        {
+          "id": "area_53_lounge_laser_tag_mini_bowling_arcade",
+          "name": "Area 53 - Lounge - Laser Tag, Mini-Bowling, Arcade",
+          "named_per_run": [
+            3,
+            6,
+            3
+          ],
+          "spread": 3,
+          "check_noise": {
+            "draws": 6000,
+            "moved_1": 0.667,
+            "moved_2": 0.667,
+            "moved_3": 0.667,
+            "p95": 3
+          }
+        },
+        {
+          "id": "the_drunken_laboratory_brooklyn",
+          "name": "The Drunken Laboratory Brooklyn",
+          "named_per_run": [
+            5,
+            2,
+            3
+          ],
+          "spread": 3,
+          "check_noise": {
+            "draws": 6000,
+            "moved_1": 1,
+            "moved_2": 0.667,
+            "moved_3": 0.333,
+            "p95": 3
+          }
+        },
+        {
+          "id": "craftsman_ave",
+          "name": "Craftsman Ave",
+          "named_per_run": [
+            2,
+            2,
+            1
+          ],
+          "spread": 1,
+          "check_noise": {
+            "draws": 6000,
+            "moved_1": 0.667,
+            "moved_2": 0,
+            "moved_3": 0,
+            "p95": 1
+          }
+        },
+        {
+          "id": "wonderville",
+          "name": "Wonderville",
+          "named_per_run": [
+            2,
+            2,
+            1
+          ],
+          "spread": 1,
+          "check_noise": {
+            "draws": 6000,
+            "moved_1": 0.667,
+            "moved_2": 0,
+            "moved_3": 0,
+            "p95": 1
+          }
+        },
+        {
+          "id": "the_randolph",
+          "name": "The Randolph",
+          "named_per_run": [
+            1,
+            2,
+            1
+          ],
+          "spread": 1,
+          "check_noise": {
+            "draws": 6000,
+            "moved_1": 0.667,
+            "moved_2": 0,
+            "moved_3": 0,
+            "p95": 1
+          }
+        },
+        {
+          "id": "brooklyn_escape_room",
+          "name": "Brooklyn Escape Room",
+          "named_per_run": [
+            2,
+            0,
+            1
+          ],
+          "spread": 2,
+          "check_noise": {
+            "draws": 6000,
+            "moved_1": 1,
+            "moved_2": 0.333,
+            "moved_3": 0,
+            "p95": 2
+          }
+        },
+        {
+          "id": "brooklyn_battle_blasters",
+          "name": "Brooklyn Battle Blasters",
+          "named_per_run": [
+            2,
+            1,
+            0
+          ],
+          "spread": 2,
+          "check_noise": {
+            "draws": 6000,
+            "moved_1": 1,
+            "moved_2": 0.333,
+            "moved_3": 0,
+            "p95": 2
+          }
+        },
+        {
+          "id": "unique_workshop_nyc",
+          "name": "Unique Workshop NYC",
+          "named_per_run": [
+            1,
+            0,
+            2
+          ],
+          "spread": 2,
+          "check_noise": {
+            "draws": 6000,
+            "moved_1": 1,
+            "moved_2": 0.333,
+            "moved_3": 0,
+            "p95": 2
+          }
+        }
+      ]
+    }
+  ]
+}

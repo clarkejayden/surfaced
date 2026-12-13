@@ -1,0 +1,86 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "I'm planning something fun to do with a group of friends in Brooklyn for about 10 people. What would you recommend?",
+    "location": "DUMBO, Brooklyn, NY",
+    "coordinates": {
+      "latitude": 40.7033,
+      "longitude": -73.9893,
+      "radius": 1500
+    },
+    "run": 0
+  },
+  "saved_at": "2026-12-13T08:21:18.232Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "I'm planning something fun to do with a group of friends in Brooklyn for about 10 people. What would you recommend?",
+    "run": 0,
+    "text": "For a group of about 10 people in Brooklyn, interactive game spots and high-energy lounges work best so everyone can mingle, compete, and grab drinks without getting stuck at one long table.\n\nBeat The Bomb Brooklyn (Downtown Brooklyn): High-energy mission rooms and fast-paced Arcade Bomb Battle bays that fit groups of 3–12 players, complete with paint, foam, or slime blasts and a bar for canned beer, wine, seltzers, and packaged snacks.\n\nThe Randolph (DUMBO): Spacious brewery and hangout with Belgian feather bowling, skeeball, pinball, shuffleboard, a self-serve beer wall, and easy shareable food like pretzels, wings, and flatbreads.\n\nShipwrecked (Red Hook): Indoor 18-hole black-light mini golf, arcade games, and mini escape rooms, plus group packages that include a private room and drink add-ons.\n\nThe Drunken Laboratory Brooklyn (Bushwick): Loud, upbeat 21+ science-themed cocktail session with experiments, games, music, and party energy that fits big friend groups well.\n\nSet Bar Lounge & Billiards (Brighton Beach): Laid-back late-night lounge with pool tables, mini/duckpin bowling lanes, ping pong, darts, full bar service, and platters or sliders for sharing.\n\nTo help narrow this down, share a few details:\n\n- Vibe and energy (competitive games, dance/party energy, or chill drinks)\n- Budget range per person\n- Preferred neighborhood or subway line\n\nI can pinpoint the best spot and help plan around your group's timing.\n\nTo get more features, update your settings\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://www.google.com/maps/dir//255+Water+St,+Brooklyn,+NY+11201/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25a3326bc0279:0xb5b5b137d131ee1d?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.beatthebomb.com/locations/brooklyn",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//82+Prospect+St,+Brooklyn,+NY+11201/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25ba93b451f8b:0xe839efbdce859c91?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://www.randolphbeer.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//621+Court+St,+Brooklyn,+NY+11231/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25af232735255:0xe888086df8d25f16?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://www.shipwreckednyc.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//1111+Dekalb+Ave,+Brooklyn,+NY+11221/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25f862bfe1ed1:0x3c6a85cf4b8030cc?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://thedrunkenlaboratory.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//3200+Coney+Island+Ave,+Brooklyn,+NY+11235/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c24543bb233f4f:0x3917e498ef0d373b?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://setloungeny.com/coney-island-location/",
+        "title": "Website"
+      }
+    ],
+    "places": [
+      {
+        "name": "Beat The Bomb Brooklyn",
+        "address": "255 Water St"
+      },
+      {
+        "name": "The Randolph",
+        "address": "82 Prospect St"
+      },
+      {
+        "name": "Shipwrecked",
+        "address": "Red Hook"
+      },
+      {
+        "name": "The Drunken Laboratory Brooklyn",
+        "address": "Bedford-Stuyvesant"
+      },
+      {
+        "name": "Set Bar Lounge & Billiards",
+        "address": "Brighton Beach"
+      }
+    ],
+    "fetched_at": "2026-12-13T00:35:01.836Z"
+  }
+}

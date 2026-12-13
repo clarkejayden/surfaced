@@ -1,0 +1,110 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "I'm planning a birthday party in Brooklyn on a rainy day. Where should we go?",
+    "location": "DUMBO, Brooklyn, NY",
+    "coordinates": {
+      "latitude": 40.7033,
+      "longitude": -73.9893,
+      "radius": 1500
+    },
+    "run": 1
+  },
+  "saved_at": "2026-12-13T08:21:31.794Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "I'm planning a birthday party in Brooklyn on a rainy day. Where should we go?",
+    "run": 1,
+    "text": "Brooklyn has plenty of great indoor spots to keep a birthday crew dry and entertained, depending on the vibe you want:\n\n### Games, Arcades & Active Play\n\nArea 53 - Lounge - Laser Tag, Mini-Bowling, Arcade (DUMBO): Two underground levels with laser tag, mini-bowling, arcade games, and party rooms. Great for all-ages groups or adult nights.\n\nThe Randolph (DUMBO): A big brewpub and game hall with Belgian feather bowling, skeeball, pinball, shuffleboard, and food/drinks.\n\nLand-O-Fun (Brighton Beach): An indoor amusement center for kids with bumper cars, arcades, soft play areas, and private party packages.\n\n### Private Rooms, Drinks & Group Dining\n\n390 Social (Park Slope): Cocktail bar and tapas spot with private and semi-private spaces (including a lower-level Speakeasy Room) and food/drink minimums.\n\nVinegar Hill House (Vinegar Hill): Cozy New American spot with private event spaces like a carriage house and fireplace room for seated dinners or cocktail gatherings.\n\n### Hands-On & Creative\n\nThe Painted Pot Park Slope (Park Slope): Low-key pottery painting and clay projects that work for both kids and adults.\n\nOff Center Ceramics (Williamsburg) or Lucky Pig Pottery (Fort Greene): Wheel-throwing and clay classes for a smaller, more hands-on group activity.\n\nTell me a bit more about the party so I can narrow down the best spots and check availability:\n\n- Who is the birthday for (adults, kids, or mixed ages)\n- Rough headcount\n- Vibe you want (high-energy games, laid-back drinks/dinner, or a hands-on activity)\n\nTo get more features, update your settings\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://www.google.com/maps/dir//53+Bridge+St,+Brooklyn,+NY+11201/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25bb684f823a9:0x7a661cc754c085cb?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://area53nyc.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//82+Prospect+St,+Brooklyn,+NY+11201/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25ba93b451f8b:0xe839efbdce859c91?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://www.randolphbeer.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//2955+Coney+Island+Ave,+Brooklyn,+NY+11235/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c2445d5764ff55:0xcf38c2212398a5a8?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://land-o-fun.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//390+5th+Ave,+Brooklyn,+NY+11215/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25ba4c856d935:0x5a590e8e6b29bc3b?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://www.390social.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//72+Hudson+Ave,+Brooklyn,+NY+11201/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25bcce15e13d7:0x78c6e11be93e3c9c?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://www.vinegarhillhouse.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//188+5th+Ave,+Brooklyn,+NY+11217/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25ba9da5bd157:0x91d59d75d7215207?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://www.paintedpot.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//415+Wythe+Ave,+Brooklyn,+NY+11249/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25b47ad5093b7:0x45bfd59866b9baa7?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.offcenterceramics.nyc/",
+        "title": "Website"
+      }
+    ],
+    "places": [
+      {
+        "name": "Area 53 - Lounge - Laser Tag, Mini-Bowling, Arcade",
+        "address": "53 Bridge St"
+      },
+      {
+        "name": "The Randolph",
+        "address": "82 Prospect St"
+      },
+      {
+        "name": "Land-O-Fun",
+        "address": "Brighton Beach"
+      },
+      {
+        "name": "390 Social",
+        "address": "Park Slope"
+      },
+      {
+        "name": "Vinegar Hill House",
+        "address": "72 Hudson Ave"
+      },
+      {
+        "name": "The Painted Pot Park Slope",
+        "address": "188 5th Ave"
+      },
+      {
+        "name": "Off Center Ceramics",
+        "address": "Williamsburg"
+      }
+    ],
+    "fetched_at": "2026-12-13T08:21:24.759Z"
+  }
+}
