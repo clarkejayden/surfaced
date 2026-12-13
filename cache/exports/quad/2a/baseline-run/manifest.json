@@ -1,0 +1,94 @@
+{
+  "production_commit": "2d4d7f0a209ff433f455ec32e3375bf01edcaa36",
+  "audit_commit": "4c3c6515a39fdd93916567fdea2c23fa763538ec",
+  "frozen_handoff_commit": "aeb7001e0eb917ed18eb2386c8dd820812acbb1b",
+  "verified_handoff_head": "aeb7001e0eb917ed18eb2386c8dd820812acbb1b",
+  "seed": 19,
+  "orders": 3,
+  "simultaneous_per_engine": 3,
+  "audit_lanes": {
+    "google_ai_mode": {
+      "transport": "String Google AI Mode",
+      "model": null
+    },
+    "chatgpt": {
+      "transport": "OpenAI Responses with required web search",
+      "model": "gpt-6.1-terra"
+    }
+  },
+  "branch_neutral_cache_sample": {
+    "prompt": "columbia.club_events.none.short",
+    "orders_per_engine": 3,
+    "matched_exactly": true
+  },
+  "input_token_guard_per_engine": 1500000,
+  "output_token_guard_per_engine": 600000,
+  "upstream_input_hashes": {
+    "captures.json": "ef82c960c0011639c305dfd6ec25da5e40800a1d70a77907d78d3025e5e5dc5d",
+    "build-frozen.mjs": "88b34f0949f2bc5827b04b96f2e0b677ea90b1ee04052e853f9e81ab48b92cef",
+    "provenance.json": "b87f1aa0b8cd5c02d797612d894838244621773b5bdd20ecc271518cb4ea2355",
+    "frozen-chatgpt.json": "a8182fe7446db140a50ee19ec590cf0f9b956903f4e6fb2d29312628b784e3e1",
+    "frozen-google_ai_mode.json": "e7072f7fc1779912dd397da2e629f20b365f45c572444e88849ddf23724d2093"
+  },
+  "engines": {
+    "google_ai_mode": {
+      "frozen_sha256": "e7072f7fc1779912dd397da2e629f20b365f45c572444e88849ddf23724d2093",
+      "generator_sha256": "8f98192c7eaa614846d27a2dedd082985115431c6483d2d822414ae36fb244ca",
+      "reported_models": [
+        "claude-haiku-5-5"
+      ],
+      "provider_attempts": 151,
+      "http_200": 151,
+      "attempts_with_usage": 151,
+      "usage": {
+        "input_tokens": 1244429,
+        "output_tokens": 107255,
+        "cache_read_input_tokens": 0,
+        "cache_creation_input_tokens": 0
+      },
+      "replayed_cache_rows": 147,
+      "permanent_block": null,
+      "response_failures": {
+        "Invalid simulator recommendation: unknown passage or business": 4
+      }
+    },
+    "chatgpt": {
+      "frozen_sha256": "a8182fe7446db140a50ee19ec590cf0f9b956903f4e6fb2d29312628b784e3e1",
+      "generator_sha256": "7e92722f72ca8c0310fc28542c6e959e64178fb2dc75c513a7524ea20454159c",
+      "reported_models": [
+        "gpt-6.1-terra"
+      ],
+      "provider_attempts": 151,
+      "http_200": 150,
+      "attempts_with_usage": 150,
+      "usage": {
+        "input_tokens": 575487,
+        "output_tokens": 39299,
+        "total_tokens": 614786,
+        "reasoning_tokens": 22761,
+        "cached_tokens": 33408
+      },
+      "replayed_cache_rows": 150,
+      "permanent_block": null,
+      "response_failures": {
+        "Simulator chatgpt generator HTTP 520": 1
+      }
+    }
+  },
+  "hashes": {
+    "cache/exports/quad/businesses.json": "0f5e6c19d3b10d09c4542f5f514793e8949ca114e5330b5909cb45b93365caa5",
+    "cache/exports/quad/real.json": "98bf49d18f09a94ba464e7d4af702d86e8f5ab1ea442a767deaede4552c4cb7f",
+    "cache/exports/quad/raw.json": "374c9ab564ab11ab7a41d001dd472fdd7c74680511fd9375f194dbf547aa023e",
+    "cache/exports/quad/prompts.json": "6e15d651d89a44551cac8098783b933a7e2fd1cd3ff3d519ce0ad4c8a7085734",
+    "cache/snapshots/b91baa69e16f2207bde56af595e59253.json": "926064846260b071396f8644717f9e7660605ca5eada96bf2d4f9548ab402364",
+    "src/simulator/simulate.ts": "d865d4cc71daab46e3ae18991a51878b3303c3e85ab1affeb46bfca732340406",
+    "src/simulator/generate.ts": "6833812bc9c6642eeadf51b1530d01c48ca271807877dca6d89684e9da397d23",
+    "src/simulator/results-cache.ts": "aa4e74ad51160e528d9d020d5bdd29337e2b4642376f633b50e1ce5004b7b75d",
+    "src/scoring/match.ts": "770c4436086a8023f388125ed8b038b77dafe46b1dc5e30aa497b091a0da5721",
+    "src/scoring/score.ts": "ce48ef8c0576ef42aa0612445b17733f4b6b7052f93d7a9d712ed96136e4d4fa",
+    "packet/generate.ts": "37097e5811bc202db9673195141112ae3b3f609423f05a767cf97bb7bde0b846",
+    "packet/compare.ts": "2e88f06ec78423039ba5d26d7736d174f1ea4d0ead5aec8a1ee8da7229382bff",
+    "packet/matched-runs.json": "8ad4d3f653469c9a6e7603e96b56495c261ed29f28e1d463846a87b9c95d68d7",
+    "packet/summary.json": "f9c1bec23476b8738c1454c3f2d422626d557dd7eb39a2a888bb8594df04c95b"
+  }
+}
