@@ -53,10 +53,10 @@ export function simulatorReady(): boolean {
   return !!process.env.ANTHROPIC_API_KEY;
 }
 
-/** Netlify Server can only write to /tmp; elsewhere use the simulator's own cache folder. */
+/** The web endpoint needs a writable cache even when Netlify has no Functions environment flags. */
 function cacheDir(): string | undefined {
-  if (process.env.SIMULATOR_CACHE_DIR) return undefined; // the simulator reads it itself
-  return process.env.NETLIFY || process.env.AWS_LAMBDA_FUNCTION_NAME ? join(tmpdir(), "surfaced-simulated") : undefined;
+  if (process.env.SIMULATOR_CACHE_DIR || process.env.CACHE_ONLY === "1") return undefined;
+  return join(tmpdir(), "surfaced-simulated");
 }
 
 export interface TestChangeResult {

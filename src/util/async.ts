@@ -46,7 +46,7 @@ export async function withRetry<T>(fn: () => Promise<T>, attempts = 3, baseMs = 
 /** fetch with a timeout, throwing HttpError on non-2xx. */
 export async function fetchOk(url: string, init: RequestInit & { timeoutMs?: number } = {}): Promise<Response> {
   const { timeoutMs = 60_000, ...rest } = init;
-  const res = await fetch(url, { ...rest, signal: AbortSignal.timeout(timeoutMs) });
+  const res = await fetch(url, { ...rest, signal: rest.signal ? AbortSignal.any([rest.signal, AbortSignal.timeout(timeoutMs)]) : AbortSignal.timeout(timeoutMs) });
   if (!res.ok) {
     const ra = Number(res.headers.get("retry-after"));
     throw new HttpError(`${url} failed: HTTP ${res.status} ${(await res.text()).slice(0, 300)}`, res.status, ra > 0 ? ra * 1000 : undefined);

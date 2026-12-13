@@ -26,7 +26,8 @@
  *   POST /api/journey/:business/scan     -> read the site again now and look for the change in Google
  *   POST /api/journey/:business/ignore   -> "that's not my change": keep watching for the real one
  *   POST /api/runs/:id/answer { question_id, value } -> answer the question a run is waiting on (the agent's, inside the check)
- *   POST /api/simulate { report, text }  -> predicted before/after for an owner's change (2a simulator)
+ *   POST /api/simulate { report, text }  -> 202 { job_id }
+ *   GET  /api/simulate/:job_id           -> simulation status and completed result
  *   GET  /api/billing/:business          -> { billing (payments on?), pro, pro_until, price }
  *   POST /api/billing/checkout { business_id, business_name, return_to? } -> { purchase_url } (Whop hosted checkout)
  *   POST /api/whop/webhook               -> Whop payment.succeeded: the business goes Pro for a month
@@ -47,7 +48,7 @@ import { pickEngines, runOnboarding } from "../../src/pipeline/run.js";
 import type { Question } from "../../src/pipeline/identify.js";
 import { isProfileId, parseGrid, type CustomGrid, type ProfileId } from "../../src/pipeline/profiles.js";
 import { loadPrompts } from "../../src/shared/prompts.js";
-import { testChange, TestChangeError } from "../../src/pipeline/test-change.js";
+import { testChange, TestChangeError, type TestChangeResult } from "../../src/pipeline/test-change.js";
 import type { ProgressEvent } from "../../src/shared/types.js";
 
 export const config: Config = {
@@ -73,6 +74,14 @@ interface Run {
   pending?: { id: string; question: Question; answer: (value: string) => void };
 }
 const runs = new Map<string, Run>();
+
+type SimulationJob = { expires: number } & (
+  | { status: "running" }
+  | { status: "done"; result: TestChangeResult }
+  | { status: "error"; error: string }
+);
+const simulationJobs = new Map<string, SimulationJob>();
+const SIMULATION_JOB_TTL_MS = 15 * 60_000;
 
 function emit(runId: string, step: ProgressEvent["step"], message: string, data?: unknown) {
   const run = runs.get(runId);
@@ -434,13 +443,15 @@ export default async (req: Request) => {
       const was = await journey.getJourney(id);
       if (was) return view(was);
       const j = await journey.recopyAfterCheck({ business_id: id, business_name: name, website, profile: isProfileId(body.profile) ? body.profile : undefined, grid: parseGrid(body.grid) }, await journey.stringCheckers());
-      return j ? view(j) : json({ error: "Your website didn't load for us." }, 502);
+      return j ? view(j) : json({ error: "We couldn’t read your homepage to start watching. Try again, or run a live re-check below." }, 502);
     }
     if (req.method === "POST" && (jr[2] === "scan" || jr[2] === "ignore")) {
       const j = await journey.getJourney(id);
       if (!j) return json({ error: "We haven't copied this site yet." }, 400);
       if (jr[2] === "ignore") return view(await journey.putJourney(journey.ignoreChange(j)));
-      return view(await journey.putJourney(await journey.scanJourney(j, await journey.stringCheckers())));
+      const scanned = await journey.scanJourney(j, await journey.stringCheckers());
+      if (scanned === j) return json({ error: "We couldn’t finish checking your website. Try again in a moment." }, 502);
+      return view(await journey.putJourney(scanned));
     }
   }
 
@@ -560,15 +571,33 @@ export default async (req: Request) => {
     return json({ billing: whop.billingEnabled(), pro: plans.isPro(plan), pro_until: plan.pro_until, price: whop.proPrice() });
   }
 
+  const simulationJob = url.pathname.match(/^\/api\/simulate\/([a-f0-9-]+)$/);
+  if (simulationJob && req.method === "GET") {
+    const job = simulationJobs.get(simulationJob[1]!);
+    if (!job || job.expires <= Date.now()) return json({ error: "Simulation results expired or the server restarted. Try the change again." }, 404);
+    return json(job);
+  }
+
   if (url.pathname === "/api/simulate" && req.method === "POST") {
     const body = (await req.json().catch(() => ({}))) as { report?: unknown; text?: unknown };
-    try {
-      return json(await testChange({ report: String(body.report ?? ""), text: String(body.text ?? "") }));
-    } catch (err) {
-      if (err instanceof TestChangeError) return json({ error: err.message }, err.status);
-      console.error("simulate failed", err);
-      return json({ error: "Couldn't test that change right now." }, 500);
+    const report = String(body.report ?? "");
+    const text = String(body.text ?? "");
+    const now = Date.now();
+    for (const [id, job] of simulationJobs) if (job.expires <= now) simulationJobs.delete(id);
+    if ([...simulationJobs.values()].filter(job => job.status === "running").length >= 8) {
+      return json({ error: "The simulator is busy. Try again in a moment." }, 429);
     }
+    const id = crypto.randomUUID();
+    const expires = now + SIMULATION_JOB_TTL_MS;
+    simulationJobs.set(id, { status: "running", expires });
+    void testChange({ report, text }).then(
+      result => simulationJobs.set(id, { status: "done", result, expires }),
+      err => {
+        if (!(err instanceof TestChangeError)) console.error("simulate failed", err);
+        simulationJobs.set(id, { status: "error", error: err instanceof TestChangeError ? err.message : "Couldn't test that change right now.", expires });
+      },
+    );
+    return json({ job_id: id }, 202);
   }
 
   return json({ error: "not found" }, 404);

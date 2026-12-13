@@ -30,7 +30,10 @@ export interface JourneyView {
 async function journeyCall(path: string, init?: RequestInit): Promise<JourneyView> {
   const r = await fetch(`/api/journey/${path}`, init);
   const body = await r.json().catch(() => ({}));
-  if (!r.ok) throw new Error((body as { error?: string }).error ?? `HTTP ${r.status}`);
+  if (!r.ok) {
+    const fallback = r.status === 504 ? "Website monitoring took too long. Try again in a moment." : `HTTP ${r.status}`;
+    throw new Error((body as { error?: string } | null)?.error ?? fallback);
+  }
   return body as JourneyView;
 }
 const post = (body?: unknown): RequestInit => ({ method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify(body ?? {}) });
@@ -142,7 +145,17 @@ export async function simulateChange(report: string, text: string): Promise<{ ok
     const r = await fetch("/api/simulate", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ report, text }) });
     const body = await r.json().catch(() => ({}));
     if (!r.ok) return { ok: false, message: body.error ?? `Couldn't test that change (HTTP ${r.status}).` };
-    return { ok: true, result: body as ChangeResult };
+    // Older deployments return the result directly.
+    if (typeof body.job_id !== "string") return { ok: true, result: body as ChangeResult };
+    const end = Date.now() + 5 * 60_000;
+    while (Date.now() < end) {
+      await new Promise(resolve => setTimeout(resolve, 1200));
+      const status = await fetch(`/api/simulate/${encodeURIComponent(body.job_id)}`, { cache: "no-store", signal: AbortSignal.timeout(10_000) });
+      const job = await status.json().catch(() => ({}));
+      if (!status.ok || job.status === "error") return { ok: false, message: job.error ?? "Couldn’t check the simulation. Try again." };
+      if (job.status === "done") return { ok: true, result: job.result as ChangeResult };
+    }
+    return { ok: false, message: "The simulation is taking longer than expected. Try the same change again in a moment." };
   } catch {
     return { ok: false, message: "Couldn't reach the server." };
   }

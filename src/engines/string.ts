@@ -52,8 +52,9 @@ function located(where: Where): Record<string, unknown> {
 /** AI Mode marks its highlighted phrases inline; drop the markers, keep the words. */
 export const stripHighlights = (s: string) => s.replace(/\s*\[Highlight (?:start|end)\]\s*/g, (m) => (/^\s|\s$/.test(m) ? " " : "")).replace(/ {2,}/g, " ");
 
-async function post(path: string, body: unknown, timeoutMs = 90_000): Promise<Response> {
-  return withRetry(() => fetchOk(`${BASE}${path}`, { method: "POST", headers: headers(), body: JSON.stringify(body), timeoutMs }));
+async function post(path: string, body: unknown, timeoutMs = 90_000, signal?: AbortSignal): Promise<Response> {
+  const request = () => fetchOk(`${BASE}${path}`, { method: "POST", headers: headers(), body: JSON.stringify(body), timeoutMs, signal });
+  return signal ? request() : withRetry(request);
 }
 
 // ---------------------------------------------------------------------------
@@ -69,12 +70,12 @@ export interface FetchedPage {
 /** Fetch a page as Markdown. `readable` drops navigation and footers. */
 export async function fetchMarkdown(
   url: string,
-  opts: { executeJS?: boolean; readable?: boolean } = {},
+  opts: { executeJS?: boolean; readable?: boolean; signal?: AbortSignal } = {},
 ): Promise<FetchedPage> {
   const body: Record<string, unknown> = { url, format: "markdown" };
   if (opts.executeJS) body.executeJS = true;
   if (opts.readable && hasStringKey()) body.markdownMode = "readable";
-  const res = await post("/fetch", body);
+  const res = await post("/fetch", body, undefined, opts.signal);
   const status = Number(res.headers.get("x-status-code") ?? res.status);
   return { url, status, markdown: await res.text() };
 }
@@ -127,12 +128,13 @@ const resolved = new Map<string, string>();
  * page. Resolve them so domain matching and citation rates see real hosts.
  * Unresolvable links are returned unchanged.
  */
-export async function resolveLink(url: string | undefined): Promise<string | undefined> {
+export async function resolveLink(url: string | undefined, signal?: AbortSignal): Promise<string | undefined> {
   if (!url || !/^https:\/\/request\.usestring\.ai\/v1\/search\/link\//.test(url)) return url;
   const hit = resolved.get(url);
   if (hit) return hit;
   try {
-    const res = await fetch(url, { redirect: "manual", signal: AbortSignal.timeout(15_000) });
+    const timeout = AbortSignal.timeout(15_000);
+    const res = await fetch(url, { redirect: "manual", signal: signal ? AbortSignal.any([signal, timeout]) : timeout });
     const loc = res.headers.get("location");
     if (loc) {
       resolved.set(url, loc);
@@ -144,8 +146,8 @@ export async function resolveLink(url: string | undefined): Promise<string | und
   return url;
 }
 
-async function resolveAll<T extends { url?: string }>(items: T[]): Promise<T[]> {
-  return Promise.all(items.map(async (it) => ({ ...it, url: await resolveLink(it.url) })));
+async function resolveAll<T extends { url?: string }>(items: T[], signal?: AbortSignal): Promise<T[]> {
+  return Promise.all(items.map(async (it) => ({ ...it, url: await resolveLink(it.url, signal) })));
 }
 
 // ---------------------------------------------------------------------------
@@ -226,13 +228,16 @@ export interface GoogleResults {
 }
 
 /** Ordinary Google results plus the local pack (`places`), placed at the venue. */
-export async function searchGoogle(query: string, where: Where, opts: { searchCount?: number } = {}): Promise<GoogleResults> {
-  const res = await post("/search", { query, language: "en", ...located(where), ...(hasStringKey() ? opts : {}) });
+export async function searchGoogle(query: string, where: Where, opts: { searchCount?: number; signal?: AbortSignal } = {}): Promise<GoogleResults> {
+  const { signal, searchCount } = opts;
+  const res = await post("/search", { query, language: "en", ...located(where), ...(hasStringKey() && searchCount !== undefined ? { searchCount } : {}) }, undefined, signal);
   const raw = (await res.json()) as Partial<GoogleResults> & { zeroResults?: boolean };
   if (!Array.isArray(raw?.results) && raw?.zeroResults !== true && !(Array.isArray(raw?.places) && raw.places.length)) {
     throw new Error("String search returned no ranked results, places or zero-result receipt");
   }
-  return { results: await resolveAll(raw.results ?? []), places: await resolveAll(raw.places ?? []) };
+  const [results, places] = await Promise.all([resolveAll(raw.results ?? [], signal), resolveAll(raw.places ?? [], signal)]);
+  signal?.throwIfAborted();
+  return { results, places };
 }
 
 /** Google's Places tab: 20 businesses a page, placed at the venue. */

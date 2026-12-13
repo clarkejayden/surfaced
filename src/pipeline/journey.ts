@@ -25,6 +25,7 @@ export const RECHECK_AFTER_DAYS = 7;
 export const SCAN_EVERY_HOURS = 24;
 /** The homepage plus at most this many of its main pages. */
 export const MAX_SUBPAGES = 4;
+const SITE_CHECK_TIMEOUT_MS = 12_000;
 const DAY = 86_400_000;
 /** Lines kept per page (enough to tell old text from new). */
 const MAX_LINES = 400;
@@ -179,21 +180,23 @@ export function mainPages(homepage: string, markdown: string, max = MAX_SUBPAGES
 
 export interface Checkers {
   /** The page's text (with its links), or null when it doesn't load. */
-  fetchPage: (url: string) => Promise<string | null>;
+  fetchPage: (url: string, signal?: AbortSignal) => Promise<string | null>;
   /** Google result URLs for a query. */
-  searchGoogle: (query: string) => Promise<string[]>;
+  searchGoogle: (query: string, signal?: AbortSignal) => Promise<string[]>;
 }
 
 /** Copy the site: the homepage and its main pages. */
-export async function copySite(website: string, check: Checkers): Promise<PageCopy[]> {
-  const home = await check.fetchPage(website).catch(() => null);
+export async function copySite(website: string, check: Checkers, signal = AbortSignal.timeout(SITE_CHECK_TIMEOUT_MS)): Promise<PageCopy[]> {
+  const home = await check.fetchPage(website, signal).catch(() => null);
   if (home === null) return [];
-  const pages: PageCopy[] = [{ url: website, lines: pageLines(home) }];
-  for (const url of mainPages(website, home)) {
-    const md = await check.fetchPage(url).catch(() => null);
-    if (md !== null) pages.push({ url, lines: pageLines(md) });
-  }
-  return pages;
+
+  // Share one time budget across the entire copy. A slow subpage must not
+  // prevent us from saving the homepage and other pages we already read.
+  const linked = await Promise.all(mainPages(website, home).map(async (url) => {
+    const markdown = await check.fetchPage(url, signal).catch(() => null);
+    return markdown === null ? [] : [{ url, lines: pageLines(markdown) }];
+  }));
+  return [{ url: website, lines: pageLines(home) }, ...linked.flat()];
 }
 
 /** Start (or restart) a journey from a fresh copy of the site, keeping a finished change to show. */
@@ -203,14 +206,19 @@ export function startFromCopy(was: Journey | null, info: JourneyInfo, pages: Pag
 }
 
 /** Read the site again: spot a change, then look for it in Google. */
-export async function scanJourney(j: Journey, check: Checkers, now = new Date()): Promise<Journey> {
+export async function scanJourney(j: Journey, check: Checkers, now = new Date(), signal = AbortSignal.timeout(SITE_CHECK_TIMEOUT_MS)): Promise<Journey> {
   const at = now.toISOString();
-  const next: Journey = { ...j, last_scan: at };
+  const next: Journey = { ...j };
   if (!next.change) {
-    for (const page of j.pages) {
-      const md = await check.fetchPage(page.url).catch(() => null);
-      if (md === null) continue;
-      const added = newLines(page.lines, pageLines(md));
+    const reads = await Promise.all(j.pages.map(async page => ({
+      page,
+      markdown: await check.fetchPage(page.url, signal).catch(() => null),
+    })));
+    if (reads.every(({ markdown }) => markdown === null)) return j;
+    next.last_scan = at;
+    for (const { page, markdown } of reads) {
+      if (markdown === null) continue;
+      const added = newLines(page.lines, pageLines(markdown));
       const phrase = searchPhrase(added);
       if (added.length && phrase) {
         next.change = { at, url: page.url, lines: added.slice(0, 5), phrase };
@@ -218,10 +226,14 @@ export async function scanJourney(j: Journey, check: Checkers, now = new Date())
       }
     }
   }
-  if (next.change && !next.indexed?.ok) {
+  if (next.change && !next.indexed?.ok && !signal.aborted) {
     const host = hostOf(next.change.url);
-    const urls = await check.searchGoogle(`"${next.change.phrase}" site:${host}`).catch(() => [] as string[]);
-    next.indexed = { ok: urls.some((u) => hostOf(u) === host), at };
+    const urls = await check.searchGoogle(`"${next.change.phrase}" site:${host}`, signal).catch(() => null);
+    if (urls === null && j.change) return j;
+    if (urls !== null) {
+      next.last_scan = at;
+      next.indexed = { ok: urls.some((u) => hostOf(u) === host), at };
+    }
   }
   return next;
 }
@@ -239,11 +251,11 @@ export function ignoreChange(j: Journey): Journey {
 export async function stringCheckers(): Promise<Checkers> {
   const s = await import("../engines/string.js");
   return {
-    fetchPage: async (url) => {
-      const page = await s.fetchMarkdown(url, { executeJS: true });
+    fetchPage: async (url, signal) => {
+      const page = await s.fetchMarkdown(url, { executeJS: true, signal });
       return page.status >= 400 || !page.markdown.trim() ? null : page.markdown;
     },
-    searchGoogle: async (query) => (await s.searchGoogle(query, { location: "New York, NY" })).results.flatMap((r) => (r.url ? [r.url] : [])),
+    searchGoogle: async (query, signal) => (await s.searchGoogle(query, { location: "New York, NY" }, { signal })).results.flatMap((r) => (r.url ? [r.url] : [])),
   };
 }
 

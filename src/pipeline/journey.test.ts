@@ -96,3 +96,42 @@ test("'not my change' folds the text into the copy and keeps watching", async ()
   j = await scanJourney({ ...j, last_scan: undefined }, site({ [SITE]: feed }), later(2));
   assert.equal(j.change, undefined, "the same text isn't spotted again");
 });
+
+test("website copy keeps fast pages when a linked page exceeds the shared deadline", async () => {
+  const controller = new AbortController();
+  const menu = new URL("/menu", SITE).href;
+  const about = new URL("/about", SITE).href;
+  const fetched: string[] = [];
+  const pages = await copySite(SITE, {
+    fetchPage: async (url, signal) => {
+      assert.equal(signal, controller.signal);
+      fetched.push(url);
+      if (url === SITE) return HOME;
+      if (url === menu) {
+        return new Promise<string>((_, reject) => {
+          signal!.addEventListener("abort", () => reject(signal!.reason), { once: true });
+        });
+      }
+      assert.equal(url, about);
+      controller.abort();
+      return "Pino Pozzuoli opened Joe's on Carmine Street in 1975.";
+    },
+    searchGoogle: async () => [],
+  }, controller.signal);
+  assert.deepEqual(fetched, [SITE, menu, about]);
+  assert.deepEqual(pages.map(page => page.url), [SITE, about]);
+});
+
+test("a failed monitor scan does not record a successful website read or Google check", async () => {
+  const pages = await copySite(SITE, site({ [SITE]: HOME }));
+  const original = startFromCopy(null, info, pages, t0);
+  const failed: Checkers = {
+    fetchPage: async () => { throw new Error("page timed out"); },
+    searchGoogle: async () => { throw new Error("search timed out"); },
+  };
+  assert.equal(await scanJourney(original, failed, later(1)), original);
+
+  const change = { at: t0.toISOString(), url: SITE, lines: ["We now serve brunch on the weekend."], phrase: "serve brunch on the weekend" };
+  const pending = { ...original, change, indexed: { ok: false, at: t0.toISOString() } };
+  assert.equal(await scanJourney(pending, failed, later(1)), pending);
+});
