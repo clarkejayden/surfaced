@@ -1,5 +1,5 @@
 /**
- * The Surfaced logo reveal (web/public/media/surfaced.mp4), once per session,
+ * The Surfaced logo reveal (web/public/media/surfaced-reveal.mp4, the 3.5s cut), once per session,
  * over the start page. Any click or key skips it. With reduced motion on, the
  * finished wordmark (the video's last frame) shows for a moment and fades.
  */
@@ -11,7 +11,7 @@ export function intro() {
   el.className = "intro";
   el.innerHTML = still
     ? `<img src="/media/surfaced.jpg" alt="Surfaced">`
-    : `<video src="/media/surfaced.mp4" poster="/media/surfaced.jpg" autoplay muted playsinline aria-label="Surfaced"></video><button type="button" class="intro-skip">Skip</button>`;
+    : `<video src="/media/surfaced-reveal.mp4" class="reveal" autoplay muted playsinline disablepictureinpicture disableremoteplayback aria-label="Surfaced"></video><button type="button" class="intro-skip">Skip</button>`;
   document.body.append(el);
   const done = () => {
     if (el.classList.contains("out")) return;
@@ -27,8 +27,16 @@ export function intro() {
     return;
   }
   const video = el.querySelector("video")!;
+  // It's an animation, not a clip: invisible until frames are actually moving, so a
+  // paused first frame or a browser play button never shows.
+  video.addEventListener("playing", () => video.classList.add("on"), { once: true });
   video.addEventListener("ended", () => window.setTimeout(done, 350), { once: true });
-  video.addEventListener("error", done, { once: true });
-  // Autoplay can be refused (power saving): don't leave the page covered.
-  video.play().catch(() => window.setTimeout(done, 1200));
+  // Refused (power saving) or broken: show the finished wordmark instead, briefly.
+  const fallback = () => {
+    video.replaceWith(Object.assign(document.createElement("img"), { src: "/media/surfaced.jpg", alt: "Surfaced" }));
+    window.setTimeout(done, 1000);
+  };
+  video.addEventListener("error", fallback, { once: true });
+  video.muted = true;
+  video.play().catch(fallback);
 }
