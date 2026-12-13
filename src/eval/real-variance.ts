@@ -27,6 +27,8 @@ import type { Business, EngineId, Prompt } from "../shared/types.js";
 
 const CHECK_SIZE = 10;
 const SUBSETS = 2000;
+/** A business is "regular" when named for at least this share of the questions per run: 5 of 50. */
+const REGULAR = 0.1;
 
 export interface RawAnswer {
   prompt_id: string;
@@ -234,9 +236,9 @@ async function analyze(OUT: string, DAY1: string, prompts: Prompt[], businesses:
         }
       }
     }
-    // Businesses named for at least 5 questions in an average run: enough to have a noise floor.
+    // Businesses named for at least a tenth of the questions (5 of 50) in an average run: enough to have a noise floor.
     const regulars = [...counts.entries()]
-      .filter(([, c]) => mean(c) >= 5)
+      .filter(([, c]) => mean(c) >= REGULAR * ids.length)
       .sort((a, b) => mean(b[1]) - mean(a[1]))
       .map(([id, c]) => ({
         id,
@@ -272,7 +274,7 @@ async function analyze(OUT: string, DAY1: string, prompts: Prompt[], businesses:
       .map((id) => ({ id, name: name(id), [DAY1]: round(rate(DAY1, id)), [DAY2]: round(rate(DAY2, id)), change: round(rate(DAY2, id) - rate(DAY1, id)) }))
       .filter((m) => Math.max(m[DAY1] as number, m[DAY2] as number) >= 0.1)
       .sort((a, b) => Math.abs(b.change) - Math.abs(a.change));
-    const regulars = moved.filter((m) => Math.max(m[DAY1] as number, m[DAY2] as number) * ids.length >= 5);
+    const regulars = moved.filter((m) => Math.max(m[DAY1] as number, m[DAY2] as number) >= REGULAR);
     result.day_to_day = {
       lane: "Google AI Mode",
       a_day_apart: similarity(pairs(ai, true)),
