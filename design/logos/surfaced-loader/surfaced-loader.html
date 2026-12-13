@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Surfaced — loading</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@700&display=block" rel="stylesheet">
+<style>
+  /* Surfaced brand palette, sampled from the logo-reveal video's final frame */
+  :root{
+    --bg:#F9F7F3;      /* warm white */
+    --tile:#D1C4E9;    /* lavender tile */
+    --tile-edge:#B9AAD6;
+    --purple:#60379E;  /* the S */
+    --ink:#343230;     /* "urfaced" */
+  }
+  html,body{margin:0;height:100%;background:var(--bg)}
+  body{display:grid;place-items:center;font-family:Inter,system-ui,sans-serif}
+
+  .loader{width:min(72vw,720px)}
+  .loader svg{display:block;width:100%;height:auto;overflow:visible}
+
+  /* ---------- intro: the reveal, ~2.2s ---------- */
+  .tile-g{transform-box:fill-box;transform-origin:50% 60%;
+    animation:tile-in .6s cubic-bezier(.2,.8,.2,1) both}
+  .tile-shadow{animation:shadow-in .6s ease-out both}
+  .s{transform-box:fill-box;transform-origin:50% 100%;
+    animation:s-surface .7s cubic-bezier(.2,.9,.25,1.15) .45s both, s-bob 2.4s ease-in-out 2.4s infinite}
+  .word{animation:word-wipe .9s cubic-bezier(.65,0,.35,1) 1.05s both}
+
+  /* ---------- loop: a progress line under the wordmark ---------- */
+  .track{opacity:0;animation:fade .4s ease 2s forwards}
+  .bar{transform-box:fill-box;animation:slide 1.4s cubic-bezier(.65,0,.35,1) 2s infinite}
+
+  @keyframes tile-in{from{opacity:0;transform:translateY(24px) scale(.86)}to{opacity:1;transform:none}}
+  @keyframes shadow-in{from{opacity:0}to{opacity:1}}
+  /* the S starts sunk below the tile surface (clipped) and rises up out of it */
+  @keyframes s-surface{from{transform:translateY(105%)}to{transform:translateY(0)}}
+  @keyframes s-bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-4%)}}
+  @keyframes word-wipe{from{clip-path:inset(0 100% 0 0);transform:translateX(-18px)}to{clip-path:inset(0 0 0 0);transform:none}}
+  @keyframes fade{to{opacity:1}}
+  @keyframes slide{0%{transform:translateX(-100%)}100%{transform:translateX(260%)}}
+
+  @media (prefers-reduced-motion:reduce){
+    /* no movement: show the finished lockup and let the full bar breathe instead of sliding */
+    .tile-g,.tile-shadow,.s,.word,.track{animation:none!important;opacity:1}
+    .bar{width:959px;animation:breathe 1.6s ease-in-out infinite!important}
+    @keyframes breathe{0%,100%{opacity:.25}50%{opacity:1}}
+  }
+</style>
+</head>
+<body>
+<div class="loader" role="status" aria-label="Loading Surfaced">
+  <!-- Full lockup: lavender tile with purple S + "urfaced" on a shared baseline.
+       Proportions measured from the reveal: tile 270, text starts 290, ends ~1249, baseline 236. -->
+  <svg viewBox="-30 -30 1320 380" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <clipPath id="tile-clip"><rect x="0" y="0" width="270" height="270" rx="8"/></clipPath>
+      <filter id="soft" x="-20%" y="-20%" width="140%" height="160%"><feGaussianBlur stdDeviation="10"/></filter>
+      <clipPath id="track-clip"><rect x="290" y="300" width="959" height="6" rx="3"/></clipPath>
+    </defs>
+
+    <ellipse class="tile-shadow" cx="135" cy="282" rx="128" ry="12" fill="#60379E" opacity=".18" filter="url(#soft)"/>
+    <g class="tile-g">
+      <rect x="0" y="0" width="270" height="270" rx="8" fill="#D1C4E9"/>
+      <rect x="0" y="262" width="270" height="8" rx="4" fill="#B9AAD6" opacity=".6"/>
+      <g clip-path="url(#tile-clip)">
+        <text class="s" x="135" y="236" text-anchor="middle" font-family="Inter, system-ui, sans-serif"
+              font-weight="700" font-size="272" fill="#60379E">S</text>
+      </g>
+    </g>
+
+    <text class="word" x="290" y="236" textLength="959" lengthAdjust="spacingAndGlyphs"
+          font-family="Inter, system-ui, sans-serif" font-weight="700" font-size="272" fill="#343230">urfaced</text>
+
+    <g class="track">
+      <rect x="290" y="300" width="959" height="6" rx="3" fill="#D1C4E9"/>
+      <g clip-path="url(#track-clip)"><rect class="bar" x="290" y="300" width="300" height="6" rx="3" fill="#60379E"/></g>
+    </g>
+  </svg>
+</div>
+</body>
+</html>

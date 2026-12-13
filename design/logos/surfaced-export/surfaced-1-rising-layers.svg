@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300" aria-label="Surfaced rising layers mark">
+      <circle cx="196" cy="70" r="20" fill="#E9BFA0"/>
+      <rect x="70"  y="104" width="150" height="34" rx="17" fill="#0B0B0F"/>
+      <rect x="96"  y="146" width="134" height="34" rx="17" fill="#0B4F6C"/>
+      <rect x="70"  y="188" width="160" height="34" rx="17" fill="#1F3FA8"/>
+      <text x="150" y="272" text-anchor="middle" font-family="Futura, 'Avenir Next', Inter, 'Helvetica Neue', Arial, sans-serif" font-weight="700" font-size="34" fill="#1F3FA8">surfaced</text>
+    </svg>

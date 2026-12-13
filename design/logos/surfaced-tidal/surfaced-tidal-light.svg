@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300">
+  <style>@import url('https://fonts.googleapis.com/css2?family=Sora:wght@600&display=block');
+    .w{font-family:'Sora',sans-serif;font-weight:600;letter-spacing:.01em}</style>
+  <defs><linearGradient id="tide" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#3DD6C6"/><stop offset="1" stop-color="#1E7BFF"/></linearGradient></defs>
+  <rect width="300" height="300" rx="0" fill="#F2F8F7"/>
+  <g transform="translate(150,128) scale(0.8) translate(-158,-150)">
+    <path d="M190 85 A46 46 0 1 0 150 154" fill="none" stroke="#0B1B3A" stroke-width="30" stroke-linecap="round"/>
+    <path d="M150 154 A46 46 0 1 1 110 223" fill="none" stroke="url(#tide)" stroke-width="30" stroke-linecap="round"/>
+    <circle cx="214" cy="52" r="13" fill="#3DD6C6"/>
+  </g><text x="150" y="282" text-anchor="middle" class="w" font-size="34" fill="#0B1B3A">surfaced</text>
+</svg>

@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Surfaced — logo concepts</title>
+<style>
+  :root{
+    --ink:#0B0B0F;      /* black */
+    --deep:#0B4F6C;     /* deep teal */
+    --peach:#E9BFA0;    /* peach */
+    --royal:#1F3FA8;    /* royal blue */
+    --mint:#CFE5E6;     /* background mint */
+  }
+  body{margin:0;padding:40px;background:#f4f6f6;font-family:Inter,"Helvetica Neue",Arial,sans-serif;color:var(--ink)}
+  h1{font-size:20px;margin:0 0 4px}
+  p.sub{margin:0 0 28px;color:#555;font-size:14px}
+  .grid{display:grid;grid-template-columns:repeat(2,minmax(320px,1fr));gap:24px}
+  .card{border-radius:14px;overflow:hidden;box-shadow:0 1px 3px rgba(0,0,0,.08)}
+  .card .art{background:var(--mint);aspect-ratio:1/1;display:flex;align-items:center;justify-content:center}
+  .card .art.dark{background:var(--ink)}
+  .card .cap{background:#fff;padding:12px 16px;font-size:13px}
+  .cap b{display:block;font-size:14px;margin-bottom:2px}
+  .swatches{display:flex;gap:8px;margin:0 0 28px}
+  .swatches span{width:40px;height:40px;border-radius:8px;display:inline-block}
+  svg{width:78%;height:auto}
+  .word{font-family:"Futura","Avenir Next",Inter,"Helvetica Neue",Arial,sans-serif;font-weight:700}
+</style>
+</head>
+<body>
+<h1>Surfaced: logo concepts</h1>
+<p class="sub">Palette from the Seora board: ink, deep teal, peach, royal blue, mint.</p>
+<div class="swatches">
+  <span style="background:#0B0B0F"></span><span style="background:#0B4F6C"></span>
+  <span style="background:#E9BFA0"></span><span style="background:#1F3FA8"></span>
+  <span style="background:#CFE5E6;border:1px solid #bcd"></span>
+</div>
+
+<div class="grid">
+
+  <!-- 1. Rising layers -->
+  <div class="card"><div class="art">
+    <svg viewBox="0 0 300 300" aria-label="Surfaced rising layers mark">
+      <circle cx="196" cy="70" r="20" fill="#E9BFA0"/>
+      <rect x="70"  y="104" width="150" height="34" rx="17" fill="#0B0B0F"/>
+      <rect x="96"  y="146" width="134" height="34" rx="17" fill="#0B4F6C"/>
+      <rect x="70"  y="188" width="160" height="34" rx="17" fill="#1F3FA8"/>
+      <text x="150" y="272" text-anchor="middle" class="word" font-size="34" fill="#1F3FA8">surfaced</text>
+    </svg>
+  </div><div class="cap"><b>1 · Rising layers</b>Stacked pills echo Seora's shapes, with a peach "sun" breaking the top.</div></div>
+
+  <!-- 2. Waterline wordmark -->
+  <div class="card"><div class="art">
+    <svg viewBox="0 0 300 300" aria-label="Surfaced waterline wordmark">
+      <defs>
+        <clipPath id="above"><path d="M0 0H300V162 Q262 152 225 162 T150 162 T75 162 T0 162Z"/></clipPath>
+        <clipPath id="below"><path d="M0 300H300V162 Q262 152 225 162 T150 162 T75 162 T0 162Z"/></clipPath>
+      </defs>
+      <g class="word" font-size="54" text-anchor="middle">
+        <text x="150" y="172" fill="#1F3FA8" clip-path="url(#above)">surfaced</text>
+        <text x="150" y="172" fill="#0B4F6C" opacity=".45" clip-path="url(#below)">surfaced</text>
+      </g>
+      <path d="M28 162 Q60 152 75 162 T150 162 T225 162 T272 162" fill="none" stroke="#E9BFA0" stroke-width="5" stroke-linecap="round"/>
+    </svg>
+  </div><div class="cap"><b>2 · Waterline</b>The wordmark is solid above the surface and faded teal below it.</div></div>
+
+  <!-- 3. Breaking the surface (app icon) -->
+  <div class="card"><div class="art">
+    <svg viewBox="0 0 300 300" aria-label="Surfaced breaking-surface icon">
+      <defs><clipPath id="disc"><circle cx="150" cy="150" r="110"/></clipPath></defs>
+      <g clip-path="url(#disc)">
+        <rect width="300" height="300" fill="#1F3FA8"/>
+        <circle cx="150" cy="158" r="44" fill="#E9BFA0"/>
+        <path d="M0 168 Q37 150 75 168 T150 168 T225 168 T300 168 V300 H0Z" fill="#0B4F6C"/>
+        <path d="M0 206 Q37 190 75 206 T150 206 T225 206 T300 206 V300 H0Z" fill="#0B0B0F"/>
+      </g>
+    </svg>
+  </div><div class="cap"><b>3 · Breaking the surface</b>A circular icon of a peach orb rising out of layered water. Works as a favicon or app icon.</div></div>
+
+  <!-- 4. Ripple S, dark -->
+  <div class="card"><div class="art dark">
+    <svg viewBox="0 0 300 300" aria-label="Surfaced ripple S monogram">
+      <path d="M182 92 A36 36 0 1 0 150 140" fill="none" stroke="#CFE5E6" stroke-width="26" stroke-linecap="round"/>
+      <path d="M150 140 A36 36 0 1 1 118 188" fill="none" stroke="#1F3FA8" stroke-width="26" stroke-linecap="round"/>
+      <circle cx="196" cy="62" r="13" fill="#E9BFA0"/>
+      <text x="150" y="272" text-anchor="middle" class="word" font-size="30" fill="#CFE5E6" letter-spacing="2">surfaced</text>
+    </svg>
+  </div><div class="cap"><b>4 · Ripple S (dark)</b>An S drawn from two ripple arcs, with a peach bubble rising off the top.</div></div>
+
+</div>
+</body>
+</html>

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300" aria-label="Surfaced waterline wordmark">
+      <defs>
+        <clipPath id="above"><path d="M0 0H300V162 Q262 152 225 162 T150 162 T75 162 T0 162Z"/></clipPath>
+        <clipPath id="below"><path d="M0 300H300V162 Q262 152 225 162 T150 162 T75 162 T0 162Z"/></clipPath>
+      </defs>
+      <g font-family="Futura, 'Avenir Next', Inter, 'Helvetica Neue', Arial, sans-serif" font-weight="700" font-size="54" text-anchor="middle">
+        <text x="150" y="172" fill="#1F3FA8" clip-path="url(#above)">surfaced</text>
+        <text x="150" y="172" fill="#0B4F6C" opacity=".45" clip-path="url(#below)">surfaced</text>
+      </g>
+      <path d="M28 162 Q60 152 75 162 T150 162 T225 162 T272 162" fill="none" stroke="#E9BFA0" stroke-width="5" stroke-linecap="round"/>
+    </svg>

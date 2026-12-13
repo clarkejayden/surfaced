@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-60 -60 1370 390">
+  <style>@import url('https://fonts.googleapis.com/css2?family=Inter:wght@700&display=block'); text{font-family:Inter,system-ui,sans-serif;font-weight:700;font-size:272px}</style>
+  
+  <rect x="0" y="0" width="270" height="270" rx="8" fill="#D1C4E9"/>
+  <text x="135" y="236" text-anchor="middle" fill="#60379E">S</text>
+  <text x="290" y="236" textLength="959" lengthAdjust="spacingAndGlyphs" fill="#343230">urfaced</text>
+</svg>
