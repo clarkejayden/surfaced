@@ -69,11 +69,16 @@ interface Findings {
   note?: string;
   /** When AI started being asked (ms since the check began), for the time left. */
   askedFrom?: number;
+  reviews?: Extract<Activity, { kind: "reviews" }>;
+  photos?: string[];
 }
 
 const emptyFindings = (me: string): Findings => ({ answers: 0, expected: 0, namedYou: 0, rivals: new Map(), sites: new Map(), facts: [], me, stage: 0 });
 
-export const STAGES = ["Finding you", "Scanning nearby competitors", "Reading your website", "Asking AI what guests ask"];
+export const STAGES = ["Finding you", "Scanning nearby competitors", "Reading your Google reviews", "Looking at your photos", "Reading your website", "Asking AI what guests ask"];
+const ASK = 5;
+/** Reviews and photos are steps only when Google gave us some (they need a Places API key). */
+const hasContent = (s: number, f: Findings) => (s === 2 ? !!f.reviews?.reviews.length : s === 3 ? !!f.photos?.length : true);
 const at = (f: Findings, stage: number): Findings => (f.stage >= stage ? f : { ...f, stage });
 
 /** A wrong fact as one sentence an owner reads at a glance. */
@@ -93,8 +98,10 @@ function apply(items: AgentActivityItem[], f0: Findings, e: ProgressEvent, now =
   // Which stage this event belongs to (the screen's big picture moves forward only).
   let f = f0;
   if (a0?.kind === "found" || a0?.kind === "rivals" || a0?.kind === "map") f = at(f, 1);
-  if (a0?.kind === "page" || a0?.kind === "screenshot") f = at(f, 2);
-  if (a0?.kind === "plan" || a0?.kind === "answer" || a0?.kind === "missed") f = at(f, 3);
+  if (a0?.kind === "reviews") f = at({ ...f, reviews: a0 }, 2);
+  if (a0?.kind === "photos") f = at({ ...f, photos: a0.urls }, 3);
+  if (a0?.kind === "page" || a0?.kind === "screenshot") f = at(f, 4);
+  if (a0?.kind === "plan" || a0?.kind === "answer" || a0?.kind === "missed") f = at(f, ASK);
   if (a0?.kind === "plan") f = { ...f, askedFrom: now };
   if (a0?.kind === "map") f = { ...f, map: a0 };
   if (a0?.kind === "agent" && a0.action !== "read") f = { ...f, note: a0.text };
@@ -250,7 +257,7 @@ export function Checking({ run, onDone, onFail }: { run: CheckRun; onDone: (d: D
         setItems((all) => all.map((it) => (it.type === "step" ? { ...it, status: "complete" } : it)));
         setStatus("complete");
         // A fast check (cached answers) arrives all at once: let the scan play through to an answer first.
-        const ready = () => shownRef.current >= 3 && performance.now() - shownSince.current > 3500;
+        const ready = () => shownRef.current >= ASK && performance.now() - shownSince.current > 3500;
         const leave = performance.now() + 20_000;
         const wait = () => (cancelled ? undefined : ready() || performance.now() > leave ? window.setTimeout(() => !cancelled && onDone(data), 1600) : window.setTimeout(wait, 300));
         wait();
@@ -285,12 +292,15 @@ export function Checking({ run, onDone, onFail }: { run: CheckRun; onDone: (d: D
     let until = shownSince.current + 3500;
     // The map step: wait up to 9s for the map, and once it's there, leave it up for 4.5s.
     if (shown === 1) until = mapSeen.current === null ? shownSince.current + 9000 : Math.max(until, mapSeen.current + 4500);
+    // The next step with something to show (reviews and photos are skipped when Google gave none).
+    let next = shown + 1;
+    while (next < findings.stage && !hasContent(next, findings)) next++;
     const t = window.setTimeout(() => {
       shownSince.current = performance.now();
-      setShown((n) => n + 1);
+      setShown(next);
     }, Math.max(0, until - now));
     return () => window.clearTimeout(t);
-  }, [findings.stage, findings.map, shown]);
+  }, [findings, shown]);
   const view = { ...findings, stage: Math.min(shown, findings.stage) };
 
   const q = findings.question;
@@ -300,9 +310,9 @@ export function Checking({ run, onDone, onFail }: { run: CheckRun; onDone: (d: D
     <main className="checking live">
       <header className="scan-h">
         <ol className="scan-dots" aria-label="Steps">
-          {STAGES.map((name, i) => (
-            <li key={name} className={i < view.stage || status === "complete" ? "done" : i === view.stage ? "now" : ""} title={name} />
-          ))}
+          {STAGES.map((name, i) =>
+            hasContent(i, findings) ? <li key={name} className={i < view.stage || status === "complete" ? "done" : i === view.stage ? "now" : ""} title={name} /> : null,
+          )}
         </ol>
         <h1 className="scan-title">
           {status === "complete" ? "Your results are ready" : q ? "One question before we start" : <Shimmer text={STAGES[view.stage]!} />}
@@ -399,7 +409,9 @@ function Stage({ f }: { f: Findings }) {
       </div>
     );
   }
-  if (f.stage === 2) {
+  if (f.stage === 2 && f.reviews) return <ReviewsStage r={f.reviews} />;
+  if (f.stage === 3 && f.photos?.length) return <PhotosStage urls={f.photos} />;
+  if (f.stage === 4) {
     return f.screenshot ? (
       <figure className="browser stage-site">
         <figcaption>
@@ -418,6 +430,53 @@ function Stage({ f }: { f: Findings }) {
     );
   }
   return <AnswerStage f={f} />;
+}
+
+/** Your Google reviews, one card after another (with the reviewer's name, as Google asks). */
+function ReviewsStage({ r }: { r: Extract<Activity, { kind: "reviews" }> }) {
+  return (
+    <div className="stage-reviews">
+      {r.reviews.slice(0, 3).map((x, i) => (
+        <figure key={i} className="review-card" style={{ animationDelay: `${i * 900}ms` }}>
+          <em className="stars" style={{ "--r": x.rating } as CSSProperties} aria-label={`${x.rating} stars`} />
+          <blockquote>“{x.text.length > 220 ? `${x.text.slice(0, 220).trim()}…` : x.text}”</blockquote>
+          <figcaption>
+            {x.author_url ? (
+              <a href={x.author_url} target="_blank" rel="noreferrer">
+                {x.author}
+              </a>
+            ) : (
+              x.author
+            )}
+            {x.when ? ` · ${x.when}` : ""}
+          </figcaption>
+        </figure>
+      ))}
+      <p className="fine">
+        {r.sample ? "Made-up reviews for the sample · " : null}Reviews from{" "}
+        {r.maps_url ? (
+          <a href={r.maps_url} target="_blank" rel="noreferrer">
+            Google
+          </a>
+        ) : (
+          "Google"
+        )}
+        {r.rating ? ` · ${r.rating}★` : ""}
+        {r.count ? ` from ${r.count.toLocaleString("en-US")} reviews` : ""}
+      </p>
+    </div>
+  );
+}
+
+/** Your photos on Google, scattered like Owner's collage: one big, the rest around it. */
+function PhotosStage({ urls }: { urls: string[] }) {
+  return (
+    <div className="stage-photos" aria-label="Your photos on Google">
+      {urls.slice(0, 6).map((u, i) => (
+        <img key={u} src={u} alt="" className={`ph ph${i}`} style={{ animationDelay: `${i * 180}ms` }} loading="eager" referrerPolicy="no-referrer" />
+      ))}
+    </div>
+  );
 }
 
 function ListingCard({ found }: { found: Extract<Activity, { kind: "found" }> }) {

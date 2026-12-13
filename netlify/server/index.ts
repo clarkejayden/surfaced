@@ -120,6 +120,18 @@ async function replaySample(runId: string): Promise<DashboardData> {
   };
   data.map = sampleMap;
   await say("scrape", `${rivals.length} rivals on the map around you (sample data)`, 1800, { kind: "map", ...sampleMap } satisfies Activity);
+  // Made-up reviews for the made-up business, so the reviews step shows without a Google key.
+  await say("scrape", "Read 3 of your Google reviews (sample data)", 600, {
+    kind: "reviews",
+    sample: true,
+    rating: data.business.rating,
+    count: 412,
+    reviews: [
+      { author: "Sample guest", rating: 5, text: "Great raw bar and a lively room. The staff found us a table on a busy Friday.", when: "a week ago" },
+      { author: "Sample guest", rating: 4, text: "Good brunch and strong coffee. It gets loud after 9pm, so come early if you want to talk.", when: "a month ago" },
+      { author: "Sample guest", rating: 5, text: "Our go-to for a birthday dinner nearby. Book ahead on weekends.", when: "2 months ago" },
+    ],
+  } satisfies Activity);
   await say("scrape", "Read your website (1,240 words)", 700, { kind: "page", url: "https://harbortestkitchen.example", ok: true, words: 1240 } satisfies Activity);
   const shown = data.answers.slice(0, 8);
   await say("audit", `Asking Google AI Mode and ChatGPT ${data.visibility.rows.total} questions customers ask…`, 500, {

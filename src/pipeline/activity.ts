@@ -8,6 +8,7 @@
  */
 import type { AccuracyLabel, EngineId } from "../shared/types.js";
 import type { CompetitorMap } from "./geo.js";
+import type { GoogleReview } from "../engines/google-places.js";
 
 export interface ActivitySource {
   domain: string;
@@ -18,6 +19,10 @@ export type Activity =
   | { kind: "found"; name: string; address?: string; rating?: number; reviews?: number; category?: string }
   /** The business and its nearby rivals placed on a map (arrives while the check runs). */
   | ({ kind: "map" } & CompetitorMap)
+  /** The business's Google reviews (as Google shares them, with the reviewer's name). */
+  | { kind: "reviews"; rating?: number; count?: number; maps_url?: string; reviews: GoogleReview[]; /** Made-up, on the sample run. */ sample?: boolean }
+  /** The business's photos on Google. */
+  | { kind: "photos"; urls: string[] }
   | { kind: "rivals"; names: string[]; total: number }
   | { kind: "page"; url: string; ok: boolean; words?: number }
   | { kind: "screenshot"; url: string; image: string }
