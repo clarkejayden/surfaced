@@ -1,6 +1,6 @@
 # Where Quad's rivals already appear
 
-Which pages on Quad's "where to get mentioned" list ([mentions.json](mentions.json)) already name the businesses real AI recommends instead of Quad. Every page was read through String on Dec 13 (98 reads). Each was checked with the shared name matcher against Quad's roster, on visible text only, so link targets and bare URLs don't count. "Regular rivals" are the 17 businesses real AI names in at least 5% of the Dec 12 audit's 300 answers ([real.json](../real.json)). Full data: [rival-coverage.json](rival-coverage.json).
+Which pages on Quad's "where to get mentioned" list ([mentions.json](mentions.json)) already name the businesses real AI recommends instead of Quad. Every page was read through String on Dec 13 (98 reads). Each was checked with the shared name matcher against Quad's roster, on visible text only, so link targets and bare URLs don't count. A name counts only where it's written as a name, starting with a capital (Quad keeps its own stricter rule). "Regular rivals" are the 17 businesses real AI names in at least 5% of the Dec 12 audit's 300 answers ([real.json](../real.json)). Full data: [rival-coverage.json](rival-coverage.json).
 
 ## Results
 
