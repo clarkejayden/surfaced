@@ -1,0 +1,542 @@
+{
+  "engine": "chatgpt",
+  "orders": 3,
+  "seed": 19,
+  "baseline_set": "quad-columbia-organic-20261213-2b",
+  "minutes": 0.01,
+  "generation_calls": 0,
+  "coverage": [
+    {
+      "id": "reddit_replies",
+      "edited_copies": 41,
+      "pages": [
+        "https://www.reddit.com/r/columbia/comments/122vfia/columbia_university_group_invites/",
+        "https://www.reddit.com/r/columbia/comments/13e3hmu/clubs_for_people_under_21/",
+        "https://www.reddit.com/r/columbia/comments/16l6wll/things_to_do_around_campus/",
+        "https://www.reddit.com/r/columbia/comments/1i6d8fg/advice_for_joining_campus_activities/",
+        "https://www.reddit.com/r/columbia/comments/1r4731g/are_there_any_fun_clubs_still_taking_new_members/",
+        "https://www.reddit.com/r/columbia/comments/1sy9zm1/making_an_app_for_columbia_students_circles/",
+        "https://www.reddit.com/r/columbia/comments/1xjuffv/how_to_make_friends/",
+        "https://www.reddit.com/r/columbia/comments/dfz1ji/clubs_that_are_still_accepting_people/",
+        "https://www.reddit.com/r/columbia/comments/ptag4t/best_spots_to_hang_out_on_campus/",
+        "https://www.reddit.com/r/columbia/comments/s1itn4/finance_clubs_that_recruit_in_the_spring/",
+        "https://www.reddit.com/r/columbia/comments/unaz2a/fun_things_to_do_around_campus_that_is_in_walking/",
+        "https://www.reddit.com/r/columbia/comments/upvt0p/active_clubsorganizations/",
+        "https://www.reddit.com/r/columbia/comments/x9aolr/columbia_finance_club/"
+      ]
+    },
+    {
+      "id": "quora_answer",
+      "edited_copies": 29,
+      "pages": [
+        "https://www.quora.com/What-are-some-of-the-student-clubs-and-organizations-at-Columbia-College-Columbia-University",
+        "https://www.quora.com/What-are-some-perks-and-opportunities-for-Columbia-University-Students",
+        "https://www.quora.com/What-are-student-resources-I-should-tap-into-at-Columbia-University-before-I-graduate"
+      ]
+    },
+    {
+      "id": "guide_listings",
+      "edited_copies": 26,
+      "pages": [
+        "https://eventreels.com/blog/columbia-university-events-guide",
+        "https://explore.skillup.org/columbia/resources?region=columbia",
+        "https://plexuss.com/f3/columbia-university-in-the-city-of-new-york-clubs-organizations-social-engagement",
+        "https://www.hercampus.com/school/columbia-barnard/how-to-find-clubs-events-on-campus/",
+        "https://www.meetyourclass.com/columbia/clubs-and-orgs",
+        "https://www.tun.com/schools/exploring-new-york-affordable-and-free-activities-for-columbia-university-students/"
+      ]
+    },
+    {
+      "id": "all_offsite",
+      "edited_copies": 96,
+      "pages": [
+        "https://eventreels.com/blog/columbia-university-events-guide",
+        "https://explore.skillup.org/columbia/resources?region=columbia",
+        "https://plexuss.com/f3/columbia-university-in-the-city-of-new-york-clubs-organizations-social-engagement",
+        "https://www.hercampus.com/school/columbia-barnard/how-to-find-clubs-events-on-campus/",
+        "https://www.meetyourclass.com/columbia/clubs-and-orgs",
+        "https://www.quora.com/What-are-some-of-the-student-clubs-and-organizations-at-Columbia-College-Columbia-University",
+        "https://www.quora.com/What-are-some-perks-and-opportunities-for-Columbia-University-Students",
+        "https://www.quora.com/What-are-student-resources-I-should-tap-into-at-Columbia-University-before-I-graduate",
+        "https://www.reddit.com/r/columbia/comments/122vfia/columbia_university_group_invites/",
+        "https://www.reddit.com/r/columbia/comments/13e3hmu/clubs_for_people_under_21/",
+        "https://www.reddit.com/r/columbia/comments/16l6wll/things_to_do_around_campus/",
+        "https://www.reddit.com/r/columbia/comments/1i6d8fg/advice_for_joining_campus_activities/",
+        "https://www.reddit.com/r/columbia/comments/1r4731g/are_there_any_fun_clubs_still_taking_new_members/",
+        "https://www.reddit.com/r/columbia/comments/1sy9zm1/making_an_app_for_columbia_students_circles/",
+        "https://www.reddit.com/r/columbia/comments/1xjuffv/how_to_make_friends/",
+        "https://www.reddit.com/r/columbia/comments/dfz1ji/clubs_that_are_still_accepting_people/",
+        "https://www.reddit.com/r/columbia/comments/ptag4t/best_spots_to_hang_out_on_campus/",
+        "https://www.reddit.com/r/columbia/comments/s1itn4/finance_clubs_that_recruit_in_the_spring/",
+        "https://www.reddit.com/r/columbia/comments/unaz2a/fun_things_to_do_around_campus_that_is_in_walking/",
+        "https://www.reddit.com/r/columbia/comments/upvt0p/active_clubsorganizations/",
+        "https://www.reddit.com/r/columbia/comments/x9aolr/columbia_finance_club/",
+        "https://www.tun.com/schools/exploring-new-york-affordable-and-free-activities-for-columbia-university-students/"
+      ]
+    }
+  ],
+  "control_copies": 96,
+  "tuning": [
+    {
+      "id": "homepage_faq",
+      "label": "FAQ on Quad's homepage",
+      "text": "Predicted +0.0 points: named in 0 of 50 before, 0 of 50 after (95% range 0.0 to 0.0); not scored: 40 of 90 before, 40 of 90 after",
+      "lift": {
+        "prompt_ids": [
+          "columbia.club_events.first_year.short",
+          "columbia.club_events.pre_professional.short",
+          "columbia.club_events.one_place.short",
+          "columbia.club_events.first_year.conversational",
+          "columbia.club_events.pre_professional.conversational",
+          "columbia.club_events.one_place.conversational",
+          "columbia.join_clubs.this_week.short",
+          "columbia.join_clubs.first_year.short",
+          "columbia.join_clubs.pre_professional.short",
+          "columbia.join_clubs.this_week.conversational",
+          "columbia.join_clubs.first_year.conversational",
+          "columbia.join_clubs.pre_professional.conversational",
+          "columbia.app_deadlines.none.short",
+          "columbia.app_deadlines.this_week.short",
+          "columbia.app_deadlines.first_year.short",
+          "columbia.app_deadlines.none.conversational",
+          "columbia.app_deadlines.this_week.conversational",
+          "columbia.app_deadlines.first_year.conversational",
+          "columbia.events_app.none.short",
+          "columbia.events_app.this_week.short",
+          "columbia.events_app.one_place.short",
+          "columbia.events_app.none.conversational",
+          "columbia.events_app.this_week.conversational",
+          "columbia.events_app.one_place.conversational",
+          "columbia.things_to_do.none.short",
+          "columbia.things_to_do.pre_professional.short",
+          "columbia.things_to_do.one_place.short",
+          "columbia.things_to_do.none.conversational",
+          "columbia.things_to_do.pre_professional.conversational",
+          "columbia.things_to_do.one_place.conversational"
+        ],
+        "before": {
+          "count": 0,
+          "of": 50,
+          "rate": 0
+        },
+        "after": {
+          "count": 0,
+          "of": 50,
+          "rate": 0
+        },
+        "lift_points": 0,
+        "range95": [
+          0,
+          0
+        ],
+        "coverage": {
+          "before": {
+            "total": 90,
+            "scored": 50,
+            "error": 0,
+            "no_answer": 40
+          },
+          "after": {
+            "total": 90,
+            "scored": 50,
+            "error": 0,
+            "no_answer": 40
+          }
+        }
+      }
+    },
+    {
+      "id": "reddit_replies",
+      "label": "Replies in r/columbia threads",
+      "text": "Predicted +18.5 points: named in 0 of 50 before, 10 of 54 after (95% range 3.8 to 35.6); not scored: 40 of 90 before, 36 of 90 after",
+      "lift": {
+        "prompt_ids": [
+          "columbia.club_events.first_year.short",
+          "columbia.club_events.pre_professional.short",
+          "columbia.club_events.one_place.short",
+          "columbia.club_events.first_year.conversational",
+          "columbia.club_events.pre_professional.conversational",
+          "columbia.club_events.one_place.conversational",
+          "columbia.join_clubs.this_week.short",
+          "columbia.join_clubs.first_year.short",
+          "columbia.join_clubs.pre_professional.short",
+          "columbia.join_clubs.this_week.conversational",
+          "columbia.join_clubs.first_year.conversational",
+          "columbia.join_clubs.pre_professional.conversational",
+          "columbia.app_deadlines.none.short",
+          "columbia.app_deadlines.this_week.short",
+          "columbia.app_deadlines.first_year.short",
+          "columbia.app_deadlines.none.conversational",
+          "columbia.app_deadlines.this_week.conversational",
+          "columbia.app_deadlines.first_year.conversational",
+          "columbia.events_app.none.short",
+          "columbia.events_app.this_week.short",
+          "columbia.events_app.one_place.short",
+          "columbia.events_app.none.conversational",
+          "columbia.events_app.this_week.conversational",
+          "columbia.events_app.one_place.conversational",
+          "columbia.things_to_do.none.short",
+          "columbia.things_to_do.pre_professional.short",
+          "columbia.things_to_do.one_place.short",
+          "columbia.things_to_do.none.conversational",
+          "columbia.things_to_do.pre_professional.conversational",
+          "columbia.things_to_do.one_place.conversational"
+        ],
+        "before": {
+          "count": 0,
+          "of": 50,
+          "rate": 0
+        },
+        "after": {
+          "count": 10,
+          "of": 54,
+          "rate": 0.18518518518518517
+        },
+        "lift_points": 18.51851851851852,
+        "range95": [
+          3.8461538461538463,
+          35.55649717514124
+        ],
+        "coverage": {
+          "before": {
+            "total": 90,
+            "scored": 50,
+            "error": 0,
+            "no_answer": 40
+          },
+          "after": {
+            "total": 90,
+            "scored": 54,
+            "error": 0,
+            "no_answer": 36
+          }
+        }
+      }
+    },
+    {
+      "id": "quora_answer",
+      "label": "An answer on Quora",
+      "text": "Predicted +25.9 points: named in 0 of 50 before, 15 of 58 after (95% range 10.3 to 43.4); not scored: 40 of 90 before, 32 of 90 after",
+      "lift": {
+        "prompt_ids": [
+          "columbia.club_events.first_year.short",
+          "columbia.club_events.pre_professional.short",
+          "columbia.club_events.one_place.short",
+          "columbia.club_events.first_year.conversational",
+          "columbia.club_events.pre_professional.conversational",
+          "columbia.club_events.one_place.conversational",
+          "columbia.join_clubs.this_week.short",
+          "columbia.join_clubs.first_year.short",
+          "columbia.join_clubs.pre_professional.short",
+          "columbia.join_clubs.this_week.conversational",
+          "columbia.join_clubs.first_year.conversational",
+          "columbia.join_clubs.pre_professional.conversational",
+          "columbia.app_deadlines.none.short",
+          "columbia.app_deadlines.this_week.short",
+          "columbia.app_deadlines.first_year.short",
+          "columbia.app_deadlines.none.conversational",
+          "columbia.app_deadlines.this_week.conversational",
+          "columbia.app_deadlines.first_year.conversational",
+          "columbia.events_app.none.short",
+          "columbia.events_app.this_week.short",
+          "columbia.events_app.one_place.short",
+          "columbia.events_app.none.conversational",
+          "columbia.events_app.this_week.conversational",
+          "columbia.events_app.one_place.conversational",
+          "columbia.things_to_do.none.short",
+          "columbia.things_to_do.pre_professional.short",
+          "columbia.things_to_do.one_place.short",
+          "columbia.things_to_do.none.conversational",
+          "columbia.things_to_do.pre_professional.conversational",
+          "columbia.things_to_do.one_place.conversational"
+        ],
+        "before": {
+          "count": 0,
+          "of": 50,
+          "rate": 0
+        },
+        "after": {
+          "count": 15,
+          "of": 58,
+          "rate": 0.25862068965517243
+        },
+        "lift_points": 25.862068965517242,
+        "range95": [
+          10.291001994017945,
+          43.39622641509434
+        ],
+        "coverage": {
+          "before": {
+            "total": 90,
+            "scored": 50,
+            "error": 0,
+            "no_answer": 40
+          },
+          "after": {
+            "total": 90,
+            "scored": 58,
+            "error": 0,
+            "no_answer": 32
+          }
+        }
+      }
+    },
+    {
+      "id": "guide_listings",
+      "label": "Listings on club-guide sites",
+      "text": "Predicted +22.8 points: named in 0 of 50 before, 13 of 57 after (95% range 7.7 to 39.7); not scored: 40 of 90 before, 33 of 90 after",
+      "lift": {
+        "prompt_ids": [
+          "columbia.club_events.first_year.short",
+          "columbia.club_events.pre_professional.short",
+          "columbia.club_events.one_place.short",
+          "columbia.club_events.first_year.conversational",
+          "columbia.club_events.pre_professional.conversational",
+          "columbia.club_events.one_place.conversational",
+          "columbia.join_clubs.this_week.short",
+          "columbia.join_clubs.first_year.short",
+          "columbia.join_clubs.pre_professional.short",
+          "columbia.join_clubs.this_week.conversational",
+          "columbia.join_clubs.first_year.conversational",
+          "columbia.join_clubs.pre_professional.conversational",
+          "columbia.app_deadlines.none.short",
+          "columbia.app_deadlines.this_week.short",
+          "columbia.app_deadlines.first_year.short",
+          "columbia.app_deadlines.none.conversational",
+          "columbia.app_deadlines.this_week.conversational",
+          "columbia.app_deadlines.first_year.conversational",
+          "columbia.events_app.none.short",
+          "columbia.events_app.this_week.short",
+          "columbia.events_app.one_place.short",
+          "columbia.events_app.none.conversational",
+          "columbia.events_app.this_week.conversational",
+          "columbia.events_app.one_place.conversational",
+          "columbia.things_to_do.none.short",
+          "columbia.things_to_do.pre_professional.short",
+          "columbia.things_to_do.one_place.short",
+          "columbia.things_to_do.none.conversational",
+          "columbia.things_to_do.pre_professional.conversational",
+          "columbia.things_to_do.one_place.conversational"
+        ],
+        "before": {
+          "count": 0,
+          "of": 50,
+          "rate": 0
+        },
+        "after": {
+          "count": 13,
+          "of": 57,
+          "rate": 0.22807017543859648
+        },
+        "lift_points": 22.807017543859647,
+        "range95": [
+          7.688679245283019,
+          39.7132352941176
+        ],
+        "coverage": {
+          "before": {
+            "total": 90,
+            "scored": 50,
+            "error": 0,
+            "no_answer": 40
+          },
+          "after": {
+            "total": 90,
+            "scored": 57,
+            "error": 0,
+            "no_answer": 33
+          }
+        }
+      }
+    },
+    {
+      "id": "all_offsite",
+      "label": "All three together",
+      "text": "Predicted +50.0 points: named in 0 of 50 before, 34 of 68 after (95% range 31.0 to 67.5); not scored: 40 of 90 before, 22 of 90 after",
+      "lift": {
+        "prompt_ids": [
+          "columbia.club_events.first_year.short",
+          "columbia.club_events.pre_professional.short",
+          "columbia.club_events.one_place.short",
+          "columbia.club_events.first_year.conversational",
+          "columbia.club_events.pre_professional.conversational",
+          "columbia.club_events.one_place.conversational",
+          "columbia.join_clubs.this_week.short",
+          "columbia.join_clubs.first_year.short",
+          "columbia.join_clubs.pre_professional.short",
+          "columbia.join_clubs.this_week.conversational",
+          "columbia.join_clubs.first_year.conversational",
+          "columbia.join_clubs.pre_professional.conversational",
+          "columbia.app_deadlines.none.short",
+          "columbia.app_deadlines.this_week.short",
+          "columbia.app_deadlines.first_year.short",
+          "columbia.app_deadlines.none.conversational",
+          "columbia.app_deadlines.this_week.conversational",
+          "columbia.app_deadlines.first_year.conversational",
+          "columbia.events_app.none.short",
+          "columbia.events_app.this_week.short",
+          "columbia.events_app.one_place.short",
+          "columbia.events_app.none.conversational",
+          "columbia.events_app.this_week.conversational",
+          "columbia.events_app.one_place.conversational",
+          "columbia.things_to_do.none.short",
+          "columbia.things_to_do.pre_professional.short",
+          "columbia.things_to_do.one_place.short",
+          "columbia.things_to_do.none.conversational",
+          "columbia.things_to_do.pre_professional.conversational",
+          "columbia.things_to_do.one_place.conversational"
+        ],
+        "before": {
+          "count": 0,
+          "of": 50,
+          "rate": 0
+        },
+        "after": {
+          "count": 34,
+          "of": 68,
+          "rate": 0.5
+        },
+        "lift_points": 50,
+        "range95": [
+          30.985915492957744,
+          67.53334503334503
+        ],
+        "coverage": {
+          "before": {
+            "total": 90,
+            "scored": 50,
+            "error": 0,
+            "no_answer": 40
+          },
+          "after": {
+            "total": 90,
+            "scored": 68,
+            "error": 0,
+            "no_answer": 22
+          }
+        }
+      }
+    }
+  ],
+  "winner": {
+    "id": "all_offsite",
+    "label": "All three together"
+  },
+  "heldout": {
+    "text": "Predicted +56.9 points: named in 1 of 32 before, 24 of 40 after (95% range 35.1 to 76.5); not scored: 28 of 60 before, 20 of 60 after",
+    "lift": {
+      "prompt_ids": [
+        "columbia.club_events.none.short",
+        "columbia.club_events.this_week.short",
+        "columbia.club_events.none.conversational",
+        "columbia.club_events.this_week.conversational",
+        "columbia.join_clubs.none.short",
+        "columbia.join_clubs.one_place.short",
+        "columbia.join_clubs.none.conversational",
+        "columbia.join_clubs.one_place.conversational",
+        "columbia.app_deadlines.pre_professional.short",
+        "columbia.app_deadlines.one_place.short",
+        "columbia.app_deadlines.pre_professional.conversational",
+        "columbia.app_deadlines.one_place.conversational",
+        "columbia.events_app.first_year.short",
+        "columbia.events_app.pre_professional.short",
+        "columbia.events_app.first_year.conversational",
+        "columbia.events_app.pre_professional.conversational",
+        "columbia.things_to_do.this_week.short",
+        "columbia.things_to_do.first_year.short",
+        "columbia.things_to_do.this_week.conversational",
+        "columbia.things_to_do.first_year.conversational"
+      ],
+      "before": {
+        "count": 1,
+        "of": 32,
+        "rate": 0.03125
+      },
+      "after": {
+        "count": 24,
+        "of": 40,
+        "rate": 0.6
+      },
+      "lift_points": 56.875,
+      "range95": [
+        35.062371838687625,
+        76.4754901960784
+      ],
+      "coverage": {
+        "before": {
+          "total": 60,
+          "scored": 32,
+          "error": 0,
+          "no_answer": 28
+        },
+        "after": {
+          "total": 60,
+          "scored": 40,
+          "error": 0,
+          "no_answer": 20
+        }
+      }
+    }
+  },
+  "negative_control": {
+    "text": "Predicted +0.3 points: named in 1 of 32 before, 1 of 29 after (95% range -0.2 to 1.5); not scored: 28 of 60 before, 31 of 60 after",
+    "lift": {
+      "prompt_ids": [
+        "columbia.club_events.none.short",
+        "columbia.club_events.this_week.short",
+        "columbia.club_events.none.conversational",
+        "columbia.club_events.this_week.conversational",
+        "columbia.join_clubs.none.short",
+        "columbia.join_clubs.one_place.short",
+        "columbia.join_clubs.none.conversational",
+        "columbia.join_clubs.one_place.conversational",
+        "columbia.app_deadlines.pre_professional.short",
+        "columbia.app_deadlines.one_place.short",
+        "columbia.app_deadlines.pre_professional.conversational",
+        "columbia.app_deadlines.one_place.conversational",
+        "columbia.events_app.first_year.short",
+        "columbia.events_app.pre_professional.short",
+        "columbia.events_app.first_year.conversational",
+        "columbia.events_app.pre_professional.conversational",
+        "columbia.things_to_do.this_week.short",
+        "columbia.things_to_do.first_year.short",
+        "columbia.things_to_do.this_week.conversational",
+        "columbia.things_to_do.first_year.conversational"
+      ],
+      "before": {
+        "count": 1,
+        "of": 32,
+        "rate": 0.03125
+      },
+      "after": {
+        "count": 1,
+        "of": 29,
+        "rate": 0.034482758620689655
+      },
+      "lift_points": 0.32327586206896547,
+      "range95": [
+        -0.17825311942959027,
+        1.548566308243727
+      ],
+      "coverage": {
+        "before": {
+          "total": 60,
+          "scored": 32,
+          "error": 0,
+          "no_answer": 28
+        },
+        "after": {
+          "total": 60,
+          "scored": 29,
+          "error": 0,
+          "no_answer": 31
+        }
+      }
+    }
+  },
+  "verdict": {
+    "real": true,
+    "reasons": [],
+    "warnings": []
+  }
+}
