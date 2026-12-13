@@ -1,0 +1,531 @@
+{
+  "id": "quad-columbia-citation-replay-chatgpt-v1",
+  "context": {
+    "columbia.club_events.none.short": [
+      "page-1ee07a3cf3969a92",
+      "page-84f43c6544b84c4e",
+      "quad-home"
+    ],
+    "columbia.club_events.this_week.short": [
+      "page-1ee07a3cf3969a92",
+      "page-21f3bd842fa725b2",
+      "page-e8a190aaeab8ee3f",
+      "quad-home"
+    ],
+    "columbia.club_events.first_year.short": [
+      "page-1ee07a3cf3969a92",
+      "page-84f43c6544b84c4e",
+      "page-254fd449aefed8a3",
+      "page-5437c501baf241ed",
+      "quad-home"
+    ],
+    "columbia.club_events.pre_professional.short": [
+      "page-27629e557b95bc15",
+      "quad-home"
+    ],
+    "columbia.club_events.one_place.short": [
+      "page-1ee07a3cf3969a92",
+      "page-254fd449aefed8a3",
+      "quad-home"
+    ],
+    "columbia.club_events.none.conversational": [
+      "page-5437c501baf241ed",
+      "page-023b7024a06331e6",
+      "page-84f43c6544b84c4e",
+      "page-1ee07a3cf3969a92",
+      "page-b4ba86c2268072da",
+      "quad-home"
+    ],
+    "columbia.club_events.this_week.conversational": [
+      "page-1ee07a3cf3969a92",
+      "page-b4ba86c2268072da",
+      "page-5437c501baf241ed",
+      "page-9bb612e36049a4e3",
+      "quad-home"
+    ],
+    "columbia.club_events.first_year.conversational": [
+      "page-84f43c6544b84c4e",
+      "page-84645717de7e82a4",
+      "page-158de5a15937bb2b",
+      "page-023b7024a06331e6",
+      "quad-home"
+    ],
+    "columbia.club_events.pre_professional.conversational": [
+      "page-158de5a15937bb2b",
+      "page-bffc8bdb082c2a7a",
+      "page-27629e557b95bc15",
+      "page-528b31e7174e410f",
+      "page-5437c501baf241ed",
+      "page-84645717de7e82a4",
+      "quad-home"
+    ],
+    "columbia.club_events.one_place.conversational": [
+      "page-5437c501baf241ed",
+      "page-8b75ef4d7de03881",
+      "page-1ee07a3cf3969a92",
+      "quad-home"
+    ],
+    "columbia.join_clubs.none.short": [
+      "page-84645717de7e82a4",
+      "page-158de5a15937bb2b",
+      "quad-home"
+    ],
+    "columbia.join_clubs.this_week.short": [
+      "page-e8a190aaeab8ee3f",
+      "page-21f3bd842fa725b2",
+      "page-1ee07a3cf3969a92",
+      "page-84645717de7e82a4",
+      "page-023b7024a06331e6",
+      "page-158de5a15937bb2b",
+      "quad-home"
+    ],
+    "columbia.join_clubs.first_year.short": [
+      "page-84645717de7e82a4",
+      "page-9ba414e34f273056",
+      "page-84f43c6544b84c4e",
+      "quad-home"
+    ],
+    "columbia.join_clubs.pre_professional.short": [
+      "page-bffc8bdb082c2a7a",
+      "page-84645717de7e82a4",
+      "page-158de5a15937bb2b",
+      "page-3425ea22cec6502d",
+      "quad-home"
+    ],
+    "columbia.join_clubs.one_place.short": [
+      "page-023b7024a06331e6",
+      "page-158de5a15937bb2b",
+      "quad-home"
+    ],
+    "columbia.join_clubs.none.conversational": [
+      "page-023b7024a06331e6",
+      "page-9ba414e34f273056",
+      "page-84645717de7e82a4",
+      "quad-home"
+    ],
+    "columbia.join_clubs.this_week.conversational": [
+      "page-023b7024a06331e6",
+      "page-84f43c6544b84c4e",
+      "page-068437183f32f405",
+      "page-158de5a15937bb2b",
+      "page-84645717de7e82a4",
+      "quad-home"
+    ],
+    "columbia.join_clubs.first_year.conversational": [
+      "page-158de5a15937bb2b",
+      "page-84f43c6544b84c4e",
+      "page-84645717de7e82a4",
+      "page-9ba414e34f273056",
+      "quad-home"
+    ],
+    "columbia.join_clubs.pre_professional.conversational": [
+      "page-158de5a15937bb2b",
+      "page-84645717de7e82a4",
+      "page-9ba414e34f273056",
+      "page-528b31e7174e410f",
+      "page-84f43c6544b84c4e",
+      "quad-home"
+    ],
+    "columbia.join_clubs.one_place.conversational": [
+      "page-023b7024a06331e6",
+      "page-9ba414e34f273056",
+      "page-158de5a15937bb2b",
+      "page-84f43c6544b84c4e",
+      "quad-home"
+    ],
+    "columbia.app_deadlines.none.short": [
+      "page-8fdf8f09f10ba9fe",
+      "page-023b7024a06331e6",
+      "quad-home"
+    ],
+    "columbia.app_deadlines.this_week.short": [
+      "page-8fdf8f09f10ba9fe",
+      "quad-home"
+    ],
+    "columbia.app_deadlines.first_year.short": [
+      "page-3425ea22cec6502d",
+      "page-84645717de7e82a4",
+      "page-8fdf8f09f10ba9fe",
+      "page-158de5a15937bb2b",
+      "quad-home"
+    ],
+    "columbia.app_deadlines.pre_professional.short": [
+      "page-9a557e85507b86d6",
+      "page-3425ea22cec6502d",
+      "page-1e8b7fcf59c228ff",
+      "page-27629e557b95bc15",
+      "quad-home"
+    ],
+    "columbia.app_deadlines.one_place.short": [
+      "page-8fdf8f09f10ba9fe",
+      "page-84645717de7e82a4",
+      "page-023b7024a06331e6",
+      "page-8b75ef4d7de03881",
+      "quad-home"
+    ],
+    "columbia.app_deadlines.none.conversational": [
+      "page-023b7024a06331e6",
+      "page-9ba414e34f273056",
+      "page-8fdf8f09f10ba9fe",
+      "page-3425ea22cec6502d",
+      "page-84f43c6544b84c4e",
+      "quad-home"
+    ],
+    "columbia.app_deadlines.this_week.conversational": [
+      "page-158de5a15937bb2b",
+      "page-3425ea22cec6502d",
+      "page-84645717de7e82a4",
+      "page-023b7024a06331e6",
+      "page-8fdf8f09f10ba9fe",
+      "page-84f43c6544b84c4e",
+      "quad-home"
+    ],
+    "columbia.app_deadlines.first_year.conversational": [
+      "page-023b7024a06331e6",
+      "page-8fdf8f09f10ba9fe",
+      "page-84f43c6544b84c4e",
+      "page-158de5a15937bb2b",
+      "page-3425ea22cec6502d",
+      "page-9ba414e34f273056",
+      "page-84645717de7e82a4",
+      "quad-home"
+    ],
+    "columbia.app_deadlines.pre_professional.conversational": [
+      "page-023b7024a06331e6",
+      "page-9a557e85507b86d6",
+      "page-1e8b7fcf59c228ff",
+      "page-3425ea22cec6502d",
+      "page-528b31e7174e410f",
+      "page-84f43c6544b84c4e",
+      "page-8b75ef4d7de03881",
+      "quad-home"
+    ],
+    "columbia.app_deadlines.one_place.conversational": [
+      "page-023b7024a06331e6",
+      "page-8fdf8f09f10ba9fe",
+      "page-158de5a15937bb2b",
+      "quad-home"
+    ],
+    "columbia.events_app.none.short": [
+      "page-a8bdb3972b6d8caa",
+      "page-b81bc2f8fa0dafba",
+      "page-254fd449aefed8a3",
+      "page-9bb612e36049a4e3",
+      "quad-home"
+    ],
+    "columbia.events_app.this_week.short": [
+      "page-a8bdb3972b6d8caa",
+      "page-1ee07a3cf3969a92",
+      "page-9bb612e36049a4e3",
+      "quad-home"
+    ],
+    "columbia.events_app.first_year.short": [
+      "page-a8bdb3972b6d8caa",
+      "page-254fd449aefed8a3",
+      "page-84f43c6544b84c4e",
+      "quad-home"
+    ],
+    "columbia.events_app.pre_professional.short": [
+      "page-a8bdb3972b6d8caa",
+      "quad-home"
+    ],
+    "columbia.events_app.one_place.short": [
+      "page-b81bc2f8fa0dafba",
+      "page-9bb612e36049a4e3",
+      "page-a8bdb3972b6d8caa",
+      "quad-home"
+    ],
+    "columbia.events_app.none.conversational": [
+      "page-a8bdb3972b6d8caa",
+      "page-9bb612e36049a4e3",
+      "page-254fd449aefed8a3",
+      "page-158de5a15937bb2b",
+      "quad-home"
+    ],
+    "columbia.events_app.this_week.conversational": [
+      "page-254fd449aefed8a3",
+      "page-9bb612e36049a4e3",
+      "page-1ee07a3cf3969a92",
+      "quad-home"
+    ],
+    "columbia.events_app.first_year.conversational": [
+      "page-a8bdb3972b6d8caa",
+      "page-5437c501baf241ed",
+      "page-254fd449aefed8a3",
+      "quad-home"
+    ],
+    "columbia.events_app.pre_professional.conversational": [
+      "page-8b75ef4d7de03881",
+      "page-254fd449aefed8a3",
+      "quad-home"
+    ],
+    "columbia.events_app.one_place.conversational": [
+      "page-a8bdb3972b6d8caa",
+      "page-9bb612e36049a4e3",
+      "quad-home"
+    ],
+    "columbia.things_to_do.none.short": [
+      "page-3552ef099a4044e0",
+      "page-2a84c095f672b5a4",
+      "page-158de5a15937bb2b",
+      "page-b4ba86c2268072da",
+      "quad-home"
+    ],
+    "columbia.things_to_do.this_week.short": [
+      "page-1ee07a3cf3969a92",
+      "quad-home"
+    ],
+    "columbia.things_to_do.first_year.short": [
+      "page-84645717de7e82a4",
+      "page-b19bedc507f46510",
+      "quad-home"
+    ],
+    "columbia.things_to_do.pre_professional.short": [
+      "page-bffc8bdb082c2a7a",
+      "page-528b31e7174e410f",
+      "page-84645717de7e82a4",
+      "quad-home"
+    ],
+    "columbia.things_to_do.one_place.short": [
+      "page-1ee07a3cf3969a92",
+      "page-84f43c6544b84c4e",
+      "quad-home"
+    ],
+    "columbia.things_to_do.none.conversational": [
+      "page-b81bc2f8fa0dafba",
+      "page-84f43c6544b84c4e",
+      "page-b19bedc507f46510",
+      "page-d932c7c9cc9fafac",
+      "page-2a84c095f672b5a4",
+      "quad-home"
+    ],
+    "columbia.things_to_do.this_week.conversational": [
+      "page-b19bedc507f46510",
+      "page-b81bc2f8fa0dafba",
+      "page-84f43c6544b84c4e",
+      "quad-home"
+    ],
+    "columbia.things_to_do.first_year.conversational": [
+      "page-84f43c6544b84c4e",
+      "page-b19bedc507f46510",
+      "quad-home"
+    ],
+    "columbia.things_to_do.pre_professional.conversational": [
+      "page-84645717de7e82a4",
+      "page-f68d5b3936f69e5c",
+      "page-84f43c6544b84c4e",
+      "quad-home"
+    ],
+    "columbia.things_to_do.one_place.conversational": [
+      "page-b81bc2f8fa0dafba",
+      "page-5437c501baf241ed",
+      "quad-home"
+    ]
+  },
+  "snapshots": {
+    "quad-home": {
+      "id": "quad-home",
+      "url": "https://joinquad.ai",
+      "kind": "own_site",
+      "business_id": "quad",
+      "fetched_at": "2026-12-12T23:24:18.336Z",
+      "markdown": "# quad · campus events, clubs, and college opportunities\n\nloading page\n\n## this week on campus\n\n### columbia\n\n[31 events →](https://joinquad.ai/columbia/events-this-week?src=eventshome-allevents_columbia)\n\n1.  [\n    sat dec 12 · 7pm\n    \n    #### CUFR Holiday Party\n    \n    Columbia University Formula Racing · Shapiro Hall Lounge\n    ](https://joinquad.ai/e/5a04ba95-8246-4a3f-ab97-e09adf0944d2?src=eventshome-event_columbia)\n2.  [\n    sat dec 12 · 7:30pm\n    \n    #### Posada Navideña\n    \n    Mexican Students Association · Lerner Hall 477\n    ](https://joinquad.ai/e/187ed65c-6f69-482d-be93-0f15ee6f1c37?src=eventshome-event_columbia)\n3.  [\n    sat dec 12 · 8:30pm\n    \n    #### Harvey on Fifth\n    \n    Postcrypt Coffee House · St. Paul's Chapel\n    ](https://joinquad.ai/e/6b028723-f81b-4115-9916-fe130d3a2b9f?src=eventshome-event_columbia)\n4.  [\n    sat dec 12 · 9:30pm\n    \n    #### Bluegrass Ensemble\n    \n    Postcrypt Coffee House · Postcrypt Coffeehouse\n    ](https://joinquad.ai/e/377470d7-ae97-4bc6-bf19-db25bcbd950c?src=eventshome-event_columbia)\n5.  [\n    sun dec 13 · 2pm\n    \n    #### Holiday Concert\n    \n    Barnard Bacchantae · Ella Weed (Milbank 223)\n    ](https://joinquad.ai/e/63e09a80-9574-433e-9da5-cd8e013e2bb2?src=eventshome-event_columbia)\n6.  [\n    mon dec 14 · 12pm\n    \n    #### Chef Mike's Swipe Drive\n    \n    Columbia Housing Equity Project · Chef Mike's\n    ](https://joinquad.ai/e/63da83d7-94cf-4eaf-8da8-7f243158bfd9?src=eventshome-event_columbia)\n\n### nyu\n\n[26 events →](https://joinquad.ai/nyu/events-this-week?src=eventshome-allevents_nyu)\n\n1.  [\n    sat dec 12 · 7pm\n    \n    #### DCA Fall 2026 Showcase - Eclipse\n    \n    Dancers and Choreographers Alliance · The Jerry H. Labowitz Theatre for the Performing Arts\n    ](https://joinquad.ai/e/d84550a3-e6ff-4e5d-8918-03175c1ce44a?src=eventshome-event_nyu)\n2.  [\n    sun dec 13 · 1pm\n    \n    #### Open Level Ballet\n    \n    The Ballet Company · Kimmel Center 606\n    ](https://joinquad.ai/e/f73cc7e3-24fa-4944-875c-7d29f45decd5?src=eventshome-event_nyu)\n3.  [\n    sun dec 13 · 7pm\n    \n    #### Compelling Live Performance Showcase\n    \n    Clive Davis Institute of Recorded Music · Baby's All Right, 146 Broadway, Brooklyn, NY 11211\n    ](https://joinquad.ai/e/9ebe10ea-9120-4c03-91e9-d29667f502a4?src=eventshome-event_nyu)\n4.  [\n    mon dec 14 · 9am\n    \n    #### Swap Shop Clothing Drop-Off\n    \n    Student Government Assembly / Student Senators Council · Kimmel NEST; Kimmel 7th Floor CSL Lounge; Lipton Commuter Lounge\n    ](https://joinquad.ai/e/db2e9ae5-1050-43cd-859e-778e804239bb?src=eventshome-event_nyu)\n5.  [\n    mon dec 14 · 6:30pm\n    \n    #### Sweet Finals\n    \n    Ecuadorian Student Association · Kimmel Center 904\n    ](https://joinquad.ai/e/a0487721-f29d-4ec3-b507-0828d0865dc3?src=eventshome-event_nyu)\n6.  [\n    mon dec 14 · 8:30pm\n    \n    #### ARTIFICIAL\n    \n    NYU Program Board & NEON at NYU · Angelika Film Center (18 W Houston St.)\n    ](https://joinquad.ai/e/a10cac47-65eb-428e-bf2e-88eda4eeaeef?src=eventshome-event_nyu)\n\n### johns hopkins\n\n[18 events →](https://joinquad.ai/johns-hopkins/events-this-week?src=eventshome-allevents_jhu)\n\n1.  [\n    sat dec 12 · 6:30pm\n    \n    #### Chad Bowles Studio Recital\n    \n    Peabody Preparatory Office · Goodwin Hall\n    ](https://joinquad.ai/e/1c0e769d-f25e-4ed2-a025-956464ac70f5?src=eventshome-event_jhu)\n2.  [\n    sat dec 12 · 8pm\n    \n    #### A-Cave-Lla\n    \n    AllNighters, The Johns Hopkins · Levering Hall\n    ](https://joinquad.ai/e/3517d4ed-ee9c-4271-b961-dbc24479f32c?src=eventshome-event_jhu)\n3.  [\n    sat dec 12 · 8pm\n    \n    #### Fall Show\n    \n    Johns Hopkins Entertainers Club · Keyser Quad\n    ](https://joinquad.ai/e/e025878b-cd41-4970-a5eb-b4d669c059e4?src=eventshome-event_jhu)\n4.  [\n    sun dec 13 · 4pm\n    \n    #### Scandalous!\n    \n    JHU Melanotes · Levering Hall\n    ](https://joinquad.ai/e/8ac13823-6b69-4338-937f-94fa8829dba9?src=eventshome-event_jhu)\n5.  [\n    mon dec 14 · 3pm\n    \n    #### Leading Together: Own Your Voice\n    \n    Women in Business at Johns Hopkins University · Coppin Academy High School, Baltimore, MD\n    ](https://joinquad.ai/e/4e2d908e-9a8d-48ba-b2ff-bbc8f7049286?src=eventshome-event_jhu)\n6.  [\n    mon dec 14 · 3pm\n    \n    #### Winter Study Hall\n    \n    Black Student Union · BSU Room (AMR2 Basement)\n    ](https://joinquad.ai/e/ecb0b0f1-bbb6-43ed-86f9-6d5afd592a8b?src=eventshome-event_jhu)\n\n### northeastern\n\n[14 events →](https://joinquad.ai/northeastern/events-this-week?src=eventshome-allevents_neu)\n\n1.  [\n    sat dec 12 · 6:30pm\n    \n    #### Holiday Show\n    \n    Club Figure Skating · Emmons Horrigan O'Neil Memorial Rink\n    ](https://joinquad.ai/e/c46560a1-50b6-4015-b497-f76ca5cea650?src=eventshome-event_neu)\n2.  [\n    sat dec 12 · 7pm\n    \n    #### Fine Dining Night\n    \n    Northeastern University Association of Gaming Enthusiasts · Forsyth Building\n    ](https://joinquad.ai/e/32c533b3-705c-4c98-9f89-296d4413c18b?src=eventshome-event_neu)\n3.  [\n    sat dec 12 · 7pm\n    \n    #### PakSA Movie Night\n    \n    Pakistani Student Association · Richards Hall 300\n    ](https://joinquad.ai/e/f4b143da-7fed-4e19-9dca-e3a693109a2b?src=eventshome-event_neu)\n4.  [\n    sat dec 12 · 7:30pm\n    \n    #### Winter Showcase\n    \n    Northeastern University Dance Company · Ell Hall\n    ](https://joinquad.ai/e/26f74ebd-b858-4a59-82b2-737204e39dad?src=eventshome-event_neu)\n5.  [\n    tue dec 15 · 5pm\n    \n    #### Dinner with the King\n    \n    Chinese Christian Fellowship · Gardner Reformed Church, 166 Main St, Gardiner, NY 12525\n    ](https://joinquad.ai/e/74f35056-cec9-4b6b-b0e0-9507b484d76b?src=eventshome-event_neu)\n6.  [\n    tue dec 15 · 8pm\n    \n    #### Affirming Neurodiversity in Scholarly Spaces\n    \n    Graduate Student Education Research Association · Scholarly Spaces\n    ](https://joinquad.ai/e/439f9009-7a75-49f9-a713-49dbc3326e67?src=eventshome-event_neu)\n\n### cornell\n\n[6 events →](https://joinquad.ai/cornell/events-this-week?src=eventshome-allevents_cornell)\n\n1.  [\n    sun dec 13 · 9am\n    \n    #### CHOP Finals Week Breakfast\n    \n    Chesterton House, Inc. · 536 Thurston Ave\n    ](https://joinquad.ai/e/9c49d272-cb64-4e2d-9170-bb4800754d18?src=eventshome-event_cornell)\n2.  [\n    See You at Club Fest\n    sun dec 13 · 12pm\n    \n    #### See You at Club Fest\n    \n    Line Dancing Club at Cornell\n    ](https://joinquad.ai/e/10e92e68-dac3-4107-a7f5-772ef2a805c0?src=eventshome-event_cornell)\n3.  [\n    Cornell Women's Rugby Practice\n    mon dec 14 · 5pm\n    \n    #### Cornell Women's Rugby Practice\n    \n    Women's Rugby at Cornell\n    ](https://joinquad.ai/e/8b1112b4-8635-4443-a461-ed8ef5d74fd1?src=eventshome-event_cornell)\n4.  [\n    Public Reading of Scripture\n    tue dec 15 · 12pm\n    \n    #### Public Reading of Scripture\n    \n    Chesterton House, Inc. · Sage Chapel\n    ](https://joinquad.ai/e/e473d905-3025-47e8-9b89-73b4a61aa9ed?src=eventshome-event_cornell)\n5.  [\n    CUSLAR General Body Meeting\n    tue dec 15 · 5pm\n    \n    #### CUSLAR General Body Meeting\n    \n    Committee on US/Latin American Relations Cornell Chapter, Movimiento Estudiantil Chican at de Aztlan & Mexican Students Association · Anabel Taylor Hall B27\n    ](https://joinquad.ai/e/2c7cc38f-c2de-4226-a198-f81370c852c6?src=eventshome-event_cornell)\n\n### notre dame\n\n[1 event →](https://joinquad.ai/notre-dame/events-this-week?src=eventshome-allevents_notredame)\n\n1.  [\n    Pickleball Fall Practice\n    mon dec 14 · 6pm\n    \n    #### Pickleball Fall Practice\n    \n    Pickleball Club of Notre Dame · Bookstore Basketball Courts\n    ](https://joinquad.ai/e/27b0e64a-ca58-420b-934c-1363d46c91a0?src=eventshome-event_notredame)\n\n### brown\n\n[1 event →](https://joinquad.ai/brown/events-this-week?src=eventshome-allevents_brown)\n\n1.  [\n    Sunday Night Climbing\n    sun dec 13 · 6pm\n    \n    #### Sunday Night Climbing\n    \n    Climbing, Brown · Brown University\n    ](https://joinquad.ai/e/c860ae57-68d2-4940-85ae-a646ee24ded8?src=eventshome-event_brown)\n\n### rice\n\n[1 event →](https://joinquad.ai/rice/events-this-week?src=eventshome-allevents_rice)\n\n1.  [\n    Church Visit to West U Baptist\n    sun dec 13 · 9:30am\n    \n    #### Church Visit to West U Baptist\n    \n    InterVarsity Christian Fellowship · CityRise/West University Baptist\n    ](https://joinquad.ai/e/14fee6a7-ff48-4f67-b222-4cc5b9e4c4fc?src=eventshome-event_rice)\n\nupdated sat, dec 12, 6:24 pm est\n\n```json\n{\"@context\":\"https://schema.org\",\"@type\":\"Organization\",\"name\":\"Quad\",\"alternateName\":\"quad\",\"url\":\"https://joinquad.ai\",\"logo\":\"https://joinquad.ai/icon-1024.png\",\"description\":\"discover what is happening on campus, uncover opportunities, and get guidance tailored to you. built by students, for students.\",\"sameAs\":[\"https://instagram.com/join.quad\",\"https://linkedin.com/company/joinquad\",\"https://www.columbiaspectator.com/arts-and-culture/2026/08/20/the-network-behind-campus-life-an-upcoming-app-centralizes-opportunities-for-student-engagement/\"]}\n```\n\n```json\n{\"@context\":\"https://schema.org\",\"@type\":\"WebSite\",\"name\":\"quad\",\"alternateName\":[\"joinquad\",\"quad app\"],\"url\":\"https://joinquad.ai/\"}\n```"
+    },
+    "page-1ee07a3cf3969a92": {
+      "id": "page-1ee07a3cf3969a92",
+      "url": "https://columbia.wat2do.io/events",
+      "kind": "other",
+      "fetched_at": "2026-12-13T00:28:23.085Z",
+      "markdown": "# Wat2Do Columbia events\n\nPublic page summary (captured 2026-12-13 UTC)\n\nWat2Do aggregates Columbia club events, workshops, parties and career nights. The December 12 listing included Posada Navideña, the Bacchantae Holiday Concert and a Quarto chapbook launch.\n"
+    },
+    "page-84f43c6544b84c4e": {
+      "id": "page-84f43c6544b84c4e",
+      "url": "https://www.gs.columbia.edu/content/student-organizations",
+      "kind": "publisher",
+      "fetched_at": "2026-12-13T00:28:32.098Z",
+      "markdown": "# Columbia School of General Studies Student Organizations\n\nPublic page summary (captured 2026-12-13 UTC)\n\nColumbia's School of General Studies Student Life page distinguishes GS-focused groups such as GS Alliance and MilVets from university-wide organizations that GS students can join.\n"
+    },
+    "page-21f3bd842fa725b2": {
+      "id": "page-21f3bd842fa725b2",
+      "url": "https://columbia.wat2do.io/events/63324",
+      "kind": "other",
+      "fetched_at": "2026-12-13T00:29:06.306Z",
+      "markdown": "# Wat2Do Postcrypt Coffeehouse Bluegrass Ensemble\n\nPublic page summary (captured 2026-12-13 UTC)\n\nWat2Do lists a Postcrypt Coffeehouse Bluegrass Ensemble performance at St. Paul's Chapel, followed by a bluegrass jam.\n"
+    },
+    "page-e8a190aaeab8ee3f": {
+      "id": "page-e8a190aaeab8ee3f",
+      "url": "https://columbia.wat2do.io/events/61479",
+      "kind": "other",
+      "fetched_at": "2026-12-13T00:28:33.105Z",
+      "markdown": "# Wat2Do CUFR Holiday Party\n\nPublic page summary (captured 2026-12-13 UTC)\n\nWat2Do's Columbia University Formula Racing event page listed its holiday potluck for December 12, 2026, from 7 to 9 p.m. at Shapiro Hall Lounge.\n"
+    },
+    "page-254fd449aefed8a3": {
+      "id": "page-254fd449aefed8a3",
+      "url": "https://play.google.com/store/apps/details?id=com.novalsys.columbia",
+      "kind": "other",
+      "fetched_at": "2026-12-13T00:28:33.411Z",
+      "markdown": "# Columbia LionHub on Google Play\n\nPublic page summary (captured 2026-12-13 UTC)\n\nThe Columbia LionHub Android listing describes an app for undergraduates to discover campus events and organizations. It says student group leaders can create events and send communications.\n"
+    },
+    "page-5437c501baf241ed": {
+      "id": "page-5437c501baf241ed",
+      "url": "https://lionhub.columbia.edu/events",
+      "kind": "other",
+      "fetched_at": "2026-12-13T00:28:23.090Z",
+      "markdown": "# LionHub events\n\nPublic page summary (captured 2026-12-13 UTC)\n\nLionHub has an events directory with upcoming and past views. Filters include organizing group, subject, and event type, including networking, performances and open-to-all events.\n"
+    },
+    "page-27629e557b95bc15": {
+      "id": "page-27629e557b95bc15",
+      "url": "https://consulting.studentgroups.columbia.edu/content/faqs",
+      "kind": "other",
+      "fetched_at": "2026-12-13T00:29:06.301Z",
+      "markdown": "# Columbia Graduate Consulting Club FAQs\n\nPublic page summary (captured 2026-12-13 UTC)\n\nThe Columbia Graduate Consulting Club FAQ says membership can begin throughout the academic year and expires at its end. It describes workshops and panels, and says most events are open beyond members.\n"
+    },
+    "page-023b7024a06331e6": {
+      "id": "page-023b7024a06331e6",
+      "url": "https://lionhub.columbia.edu/club_signup",
+      "kind": "other",
+      "fetched_at": "2026-12-13T00:29:08.244Z",
+      "markdown": "# LionHub group directory\n\nPublic page summary (captured 2026-12-13 UTC)\n\nLionHub's Columbia group directory has a search box, group filters and organization pages with join instructions. Public entries include Active Minds and the African Development Group.\n"
+    },
+    "page-b4ba86c2268072da": {
+      "id": "page-b4ba86c2268072da",
+      "url": "https://universitylife.columbia.edu/events",
+      "kind": "publisher",
+      "fetched_at": "2026-12-13T00:28:23.090Z",
+      "markdown": "# Columbia University Life Events\n\nPublic page summary (captured 2026-12-13 UTC)\n\nColumbia University Life publishes a calendar with an event filter and a past-events view. The capture returned HTML, so only visible calendar labels were used.\n"
+    },
+    "page-9bb612e36049a4e3": {
+      "id": "page-9bb612e36049a4e3",
+      "url": "https://sps.columbia.edu/about-sps-engage",
+      "kind": "publisher",
+      "fetched_at": "2026-12-13T00:28:32.339Z",
+      "markdown": "# Columbia School of Professional Studies SPS Engage\n\nPublic page summary (captured 2026-12-13 UTC)\n\nColumbia's SPS Engage hub brings together School of Professional Studies organization listings, campus resources and upcoming events.\n"
+    },
+    "page-84645717de7e82a4": {
+      "id": "page-84645717de7e82a4",
+      "url": "https://abc.studentgroups.columbia.edu/content/current-groups",
+      "kind": "publisher",
+      "fetched_at": "2026-12-13T00:28:29.969Z",
+      "markdown": "# Activities Board at Columbia Current Groups\n\nPublic page summary (captured 2026-12-13 UTC)\n\nThe Activities Board at Columbia directory lists recognized organizations, including Black Students Organization and Columbia Undergraduate Consulting Club.\n"
+    },
+    "page-158de5a15937bb2b": {
+      "id": "page-158de5a15937bb2b",
+      "url": "https://lionhub.columbia.edu/club_signup?view=all",
+      "kind": "other",
+      "fetched_at": "2026-12-13T00:28:23.090Z",
+      "markdown": "# LionHub all groups\n\nPublic page summary (captured 2026-12-13 UTC)\n\nLionHub lists student groups and governing boards. The public directory lets visitors browse by group type and links to individual organization pages, including Active Minds and the Activities Board at Columbia.\n"
+    },
+    "page-bffc8bdb082c2a7a": {
+      "id": "page-bffc8bdb082c2a7a",
+      "url": "https://www.cfig-columbia.com/faq",
+      "kind": "other",
+      "fetched_at": "2026-12-13T00:29:06.431Z",
+      "markdown": "# Columbia Financial Investment Group FAQ\n\nPublic page summary (captured 2026-12-13 UTC)\n\nThe Columbia Financial Investment Group FAQ covers membership and programming. It says students must first join as an OCM and can later be selected for the executive board.\n"
+    },
+    "page-528b31e7174e410f": {
+      "id": "page-528b31e7174e410f",
+      "url": "https://students.business.columbia.edu/office-of-student-affairs/student-life-and-engagement/student-clubs",
+      "kind": "publisher",
+      "fetched_at": "2026-12-13T00:28:32.358Z",
+      "markdown": "# Columbia Business School Student Clubs\n\nPublic page summary (captured 2026-12-13 UTC)\n\nColumbia Business School describes more than 80 clubs, with membership opportunities during announced periods in the fall and spring. The page also explains eligibility for exchange and dual-degree students.\n"
+    },
+    "page-8b75ef4d7de03881": {
+      "id": "page-8b75ef4d7de03881",
+      "url": "https://columbia.wat2do.io/clubs",
+      "kind": "other",
+      "fetched_at": "2026-12-13T00:28:23.090Z",
+      "markdown": "# Wat2Do Columbia clubs\n\nPublic page summary (captured 2026-12-13 UTC)\n\nWat2Do's Columbia club directory groups clubs by interest and ties organization records to upcoming events, roles and Instagram accounts. The displayed update was December 12.\n"
+    },
+    "page-9ba414e34f273056": {
+      "id": "page-9ba414e34f273056",
+      "url": "https://news.columbia.edu/news/guide-columbia-student-clubs-and-how-get-involved",
+      "kind": "publisher",
+      "fetched_at": "2026-12-13T00:28:32.473Z",
+      "markdown": "# Columbia News guide to student clubs\n\nPublic page summary (captured 2026-12-13 UTC)\n\nColumbia News profiles five examples of student organizations and points students toward ways to find more. One example is the Philolexian Society.\n"
+    },
+    "page-3425ea22cec6502d": {
+      "id": "page-3425ea22cec6502d",
+      "url": "https://columbiawm.org/recruitment",
+      "kind": "other",
+      "fetched_at": "2026-12-13T00:28:29.918Z",
+      "markdown": "# Columbia Undergraduate Wealth Management Club recruitment\n\nPublic page summary (captured 2026-12-13 UTC)\n\nColumbia Undergraduate Wealth Management Club listed its fall 2026 application as closed September 19. Its recruitment page describes analyst roles in investment management, financial planning and private banking.\n"
+    },
+    "page-068437183f32f405": {
+      "id": "page-068437183f32f405",
+      "url": "https://registrar.columbia.edu/content/academic-calendar",
+      "kind": "publisher",
+      "fetched_at": "2026-12-13T00:28:32.676Z",
+      "markdown": "# Columbia University Registrar Academic Calendar\n\nPublic page summary (captured 2026-12-13 UTC)\n\nThe Columbia University Registrar calendar has filters for academic term, school, event type and audience. The page links to other school-maintained calendars.\n"
+    },
+    "page-8fdf8f09f10ba9fe": {
+      "id": "page-8fdf8f09f10ba9fe",
+      "url": "https://columbia.wat2do.io/positions",
+      "kind": "other",
+      "fetched_at": "2026-12-13T00:28:23.090Z",
+      "markdown": "# Wat2Do Columbia club positions\n\nPublic page summary (captured 2026-12-13 UTC)\n\nWat2Do lists Columbia executive, committee and volunteer openings. The captured spring 2027 Columbia Ballet Collaborative listing closed December 28 at 11:59 p.m. and advertised assistant development and PR director roles.\n"
+    },
+    "page-9a557e85507b86d6": {
+      "id": "page-9a557e85507b86d6",
+      "url": "https://columbiagrc.com/recruitment",
+      "kind": "other",
+      "fetched_at": "2026-12-13T00:28:30.238Z",
+      "markdown": "# Columbia Global Research & Consulting Group recruitment\n\nPublic page summary (captured 2026-12-13 UTC)\n\nColumbia Global Research & Consulting Group published a fall 2026 recruitment schedule with optional coffee chats, an information session, a written application and interviews for those who advance.\n"
+    },
+    "page-1e8b7fcf59c228ff": {
+      "id": "page-1e8b7fcf59c228ff",
+      "url": "https://www.cfig-columbia.com/recruitment",
+      "kind": "other",
+      "fetched_at": "2026-12-13T00:28:30.243Z",
+      "markdown": "# Columbia Financial Investment Group recruitment\n\nPublic page summary (captured 2026-12-13 UTC)\n\nColumbia Financial Investment Group marked its 2026–27 applications closed. The page describes first- and second-year undergraduate eligibility and welcomes applicants from any major.\n"
+    },
+    "page-a8bdb3972b6d8caa": {
+      "id": "page-a8bdb3972b6d8caa",
+      "url": "https://apps.apple.com/us/app/columbia-lionhub/id6789559102",
+      "kind": "other",
+      "fetched_at": "2026-12-13T00:28:23.090Z",
+      "markdown": "# Columbia LionHub on the App Store\n\nPublic page summary (captured 2026-12-13 UTC)\n\nColumbia University's LionHub iPhone and iPad listing describes browsing events and organizations and connecting with other undergraduates. The listing says student leaders can create events and submit purchase requests.\n"
+    },
+    "page-b81bc2f8fa0dafba": {
+      "id": "page-b81bc2f8fa0dafba",
+      "url": "https://www.cuit.columbia.edu/event-calendar-service",
+      "kind": "publisher",
+      "fetched_at": "2026-12-13T00:28:32.354Z",
+      "markdown": "# Columbia University IT Event Calendar Service\n\nPublic page summary (captured 2026-12-13 UTC)\n\nColumbia University Information Technology documents the Event Calendar Service, including event registration, paid admission and how to remove an RSVP.\n"
+    },
+    "page-3552ef099a4044e0": {
+      "id": "page-3552ef099a4044e0",
+      "url": "https://wallach.columbia.edu/content/plan-your-visit",
+      "kind": "publisher",
+      "fetched_at": "2026-12-13T00:30:47.140Z",
+      "markdown": "# Wallach Art Gallery Plan Your Visit\n\nPublic page summary (captured 2026-12-13 UTC)\n\nWallach Art Gallery at Columbia offers free public admission. Its visit page lists hours, holiday closures and advance registration for self-guided groups.\n"
+    },
+    "page-2a84c095f672b5a4": {
+      "id": "page-2a84c095f672b5a4",
+      "url": "https://visit.columbia.edu/content/explore-highlights",
+      "kind": "publisher",
+      "fetched_at": "2026-12-13T00:29:06.134Z",
+      "markdown": "# Columbia Visitors Center Explore the Highlights\n\nPublic page summary (captured 2026-12-13 UTC)\n\nThe Columbia Visitors Center highlights campus places, including St. Paul's Chapel, which hosts campus events, worship services, concerts and ceremonies.\n"
+    },
+    "page-b19bedc507f46510": {
+      "id": "page-b19bedc507f46510",
+      "url": "https://artsinitiative.columbia.edu/events/",
+      "kind": "publisher",
+      "fetched_at": "2026-12-13T00:28:32.254Z",
+      "markdown": "# Columbia Arts Initiative Events Calendar\n\nPublic page summary (captured 2026-12-13 UTC)\n\nThe Columbia University Arts Initiative lists upcoming arts events on campus and across New York City. Calendar entries carry event dates and times.\n"
+    },
+    "page-d932c7c9cc9fafac": {
+      "id": "page-d932c7c9cc9fafac",
+      "url": "https://eventmanagement.columbia.edu/content/student-events",
+      "kind": "publisher",
+      "fetched_at": "2026-12-13T00:29:06.065Z",
+      "markdown": "# Columbia Event Management Student Events\n\nPublic page summary (captured 2026-12-13 UTC)\n\nColumbia Event Management gives student groups guidance on reserving space, tabling and planning campus programs. Recognized groups use EMS for space and services.\n"
+    },
+    "page-f68d5b3936f69e5c": {
+      "id": "page-f68d5b3936f69e5c",
+      "url": "https://events.business.columbia.edu/",
+      "kind": "publisher",
+      "fetched_at": "2026-12-13T00:28:33.386Z",
+      "markdown": "# Columbia Business School Events Calendar\n\nPublic page summary (captured 2026-12-13 UTC)\n\nThe Columbia Business School calendar lists events by date. The captured December and January entries included alumni gatherings and a New York session about scaling a company.\n"
+    }
+  }
+}
