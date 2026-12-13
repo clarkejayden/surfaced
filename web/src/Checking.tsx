@@ -216,6 +216,15 @@ export function Checking({ run, onDone, onFail }: { run: CheckRun; onDone: (d: D
   const [status, setStatus] = useState<"working" | "complete">("working");
   const [elapsed, setElapsed] = useState(0);
   const state = useRef({ items: [] as AgentActivityItem[], findings: emptyFindings(run.business) });
+  // The big picture moves on at most one step every few seconds, so each one can be seen:
+  // the map step waits longer, since the map arrives a few seconds after the rivals.
+  const [shown, setShown] = useState(0);
+  const shownSince = useRef(performance.now());
+  const shownRef = useRef(0);
+  shownRef.current = shown;
+  const mapSeen = useRef<number | null>(null);
+  if (findings.map && mapSeen.current === null) mapSeen.current = performance.now();
+
 
   useEffect(() => {
     const started = performance.now();
@@ -240,7 +249,11 @@ export function Checking({ run, onDone, onFail }: { run: CheckRun; onDone: (d: D
         setElapsed((performance.now() - started) / 1000);
         setItems((all) => all.map((it) => (it.type === "step" ? { ...it, status: "complete" } : it)));
         setStatus("complete");
-        window.setTimeout(() => !cancelled && onDone(data), 1600);
+        // A fast check (cached answers) arrives all at once: let the scan play through to an answer first.
+        const ready = () => shownRef.current >= 3 && performance.now() - shownSince.current > 3500;
+        const leave = performance.now() + 20_000;
+        const wait = () => (cancelled ? undefined : ready() || performance.now() > leave ? window.setTimeout(() => !cancelled && onDone(data), 1600) : window.setTimeout(wait, 300));
+        wait();
       } catch (err) {
         window.clearInterval(tick);
         if (!cancelled) onFail(err instanceof Error ? err.message : String(err));
@@ -266,12 +279,6 @@ export function Checking({ run, onDone, onFail }: { run: CheckRun; onDone: (d: D
     }
   };
 
-  // The big picture moves on at most one step every few seconds, so each one can be seen:
-  // the map step waits longer, since the map arrives a few seconds after the rivals.
-  const [shown, setShown] = useState(0);
-  const shownSince = useRef(performance.now());
-  const mapSeen = useRef<number | null>(null);
-  if (findings.map && mapSeen.current === null) mapSeen.current = performance.now();
   useEffect(() => {
     if (findings.stage <= shown) return;
     const now = performance.now();
