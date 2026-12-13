@@ -207,6 +207,8 @@ export function Recheck({ d, onOpen, onChecked }: { d: DashboardData; onOpen: (d
 function Result({ r, me, at, onOpen }: { r: RecheckResult; me: string; at: Date; onOpen: () => void }) {
   if (!r.questions) return <p className="fine">The re-check asked different questions from this report, so there's nothing to compare yet.</p>;
   const diff = r.after - r.before;
+  const real = r.verdict === "likely_real";
+  const need = diff > 0 ? r.needed.up : r.needed.down;
   return (
     <div className="rc-result">
       <div className="fd-ba">
@@ -224,13 +226,22 @@ function Result({ r, me, at, onOpen }: { r: RecheckResult; me: string; at: Date;
           </small>
         </div>
       </div>
+      {(diff !== 0 || r.min_answers === 1) && (
+        <p className="rc-verdict">
+          {diff !== 0 && <span className={`pill ${real ? "yes" : ""}`}>{real ? "Likely a real change" : "Within normal variation"}</span>}
+          {r.min_answers === 1 && <span className="pill">Single answers compared</span>}
+        </p>
+      )}
       <p className="fd-why">
-        {diff > 0
-          ? `You were named for ${r.before} of ${r.questions} questions guests ask. Now ${r.after}.`
-          : diff < 0
-            ? `You were named for ${r.before} of ${r.questions} questions. Now ${r.after}: fewer than before.`
-            : `No change yet: named for ${r.after} of ${r.questions} questions, the same as this report. AI can take days to pick up a change.`}
+        {diff === 0
+          ? `No change yet: named for ${r.after} of ${r.questions} questions, the same as this report. AI can take days to pick up a change.`
+          : real
+            ? diff > 0
+              ? `You were named for ${r.before} of ${r.questions} questions guests ask. Now ${r.after}. Checks like this with nothing changed rarely move that much.`
+              : `You were named for ${r.before} of ${r.questions} questions. Now ${r.after}: fewer than before, by more than checks like this move on their own.`
+            : `Named for ${r.after} of ${r.questions} questions, ${diff > 0 ? "up" : "down"} from ${r.before}. Real AI answers change by this much between checks even with nothing changed, so this isn't evidence of a real ${diff > 0 ? "gain" : "drop"}.${need ? ` It would take a move of ${need} or more to stand out.` : ""}`}
       </p>
+      {!real && (r.gained.length > 0 || r.lost.length > 0) && <p className="fine">The questions that flipped, which at this size could be chance:</p>}
       {r.gained.length > 0 && (
         <ul className="rc-list">
           {r.gained.map((g) => (
@@ -251,7 +262,7 @@ function Result({ r, me, at, onOpen }: { r: RecheckResult; me: string; at: Date;
       )}
       <p className="fine">
         {r.min_answers === 1
-          ? "Each question was asked once this time. AI answers vary from run to run, so a change of one or two questions can be chance; re-check again to confirm. "
+          ? "Only single answers were compared: at least one check asked each question once, and single AI answers vary from run to run. Re-check again to confirm. "
           : ""}
         Only questions asked in both checks are compared.{" "}
         <button className="link" onClick={onOpen}>
