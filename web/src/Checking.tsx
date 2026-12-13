@@ -13,9 +13,10 @@ import { type CSSProperties, type ReactNode, useEffect, useMemo, useRef, useStat
 import type { Activity } from "../../src/pipeline/activity.js";
 import type { DashboardData } from "../../src/pipeline/dashboard.js";
 import type { ProgressEvent } from "../../src/shared/types.js";
-import { followRun, startRun } from "./api.js";
+import { answerQuestion, followRun, startRun } from "./api.js";
 import type { ProfileId } from "../../src/pipeline/profiles.js";
 import { AgentActivity, type AgentActivityItem } from "@/components/agents/agent-activity";
+import { ApprovalCard, type ApprovalCardStatus } from "@/components/agents/approval-card";
 import { cn } from "@/lib/utils";
 
 export interface CheckRun {
@@ -29,6 +30,7 @@ export interface CheckRun {
 
 type Answer = Extract<Activity, { kind: "answer" }>;
 type Fact = Extract<Activity, { kind: "fact" }>;
+type Question = Extract<Activity, { kind: "question" }>;
 
 const ENGINE: Record<string, string> = { google_ai_mode: "Google AI Mode", chatgpt: "ChatGPT" };
 const hostOf = (url: string) => {
@@ -50,9 +52,13 @@ interface Findings {
   screenshot?: { url: string; image: string };
   /** Facts checked so far, in the order they came back. */
   facts: Fact[];
+  /** The business as the check identified it (what AI answers name), at first what the owner typed. */
+  me: string;
+  /** The question the check is waiting on, asked by the agent that identifies the business. */
+  question?: Question;
 }
 
-const emptyFindings = (): Findings => ({ answers: 0, expected: 0, namedYou: 0, rivals: new Map(), sites: new Map(), facts: [] });
+const emptyFindings = (me: string): Findings => ({ answers: 0, expected: 0, namedYou: 0, rivals: new Map(), sites: new Map(), facts: [], me });
 
 /** A wrong fact as one sentence an owner reads at a glance. */
 export function factSentence(f: Fact): string {
@@ -65,7 +71,8 @@ export function factSentence(f: Fact): string {
 }
 
 /** One event in, the feed rows and the findings out. Pure, so it's easy to follow. */
-function apply(items: AgentActivityItem[], f: Findings, e: ProgressEvent, me: string): [AgentActivityItem[], Findings] {
+function apply(items: AgentActivityItem[], f: Findings, e: ProgressEvent): [AgentActivityItem[], Findings] {
+  const me = f.me;
   const a = e.data as Activity | undefined;
   const id = `${items.length}`;
   // Every new row finishes the step before it.
@@ -73,8 +80,19 @@ function apply(items: AgentActivityItem[], f: Findings, e: ProgressEvent, me: st
   const step = (label: ReactNode, meta?: ReactNode): AgentActivityItem => ({ id, type: "step", label, meta, status: "active" });
 
   switch (a?.kind) {
+    case "agent":
+      if (a.action === "read") return [[...settled, { id, type: "tool", action: "read", target: hostOf(a.text) }], f];
+      if (a.action === "search") return [[...settled, step(<>Looking up <b className="font-medium text-foreground">“{a.text}”</b> on Google Maps</>)], f];
+      return [[...settled, { id, type: "trace", kind: "message", label: a.text }], f];
+    case "question":
+      return [[...settled, step(a.title, "Waiting for you")], { ...f, question: a }];
+    case "answered":
+      return [[...settled, step(<>You picked <b className="font-medium text-foreground">{a.label}</b></>)], { ...f, question: f.question?.id === a.id ? undefined : f.question }];
     case "found":
-      return [[...settled, step(<>Found <b className="font-medium text-foreground">{a.name}</b>{a.address ? ` · ${a.address}` : ""}</>, a.rating ? `${a.rating}★` : undefined)], f];
+      return [
+        [...settled, step(<>Found <b className="font-medium text-foreground">{a.name}</b>{a.address ? ` · ${a.address}` : ""}</>, a.rating ? `${a.rating}★` : undefined)],
+        { ...f, me: a.name },
+      ];
     case "rivals":
       return [
         [
@@ -160,10 +178,13 @@ function apply(items: AgentActivityItem[], f: Findings, e: ProgressEvent, me: st
 
 export function Checking({ run, onDone, onFail }: { run: CheckRun; onDone: (d: DashboardData) => void; onFail: (msg: string) => void }) {
   const [items, setItems] = useState<AgentActivityItem[]>([]);
-  const [findings, setFindings] = useState<Findings>(emptyFindings);
+  const [findings, setFindings] = useState<Findings>(() => emptyFindings(run.business));
+  const [runId, setRunId] = useState<string>();
+  const [asking, setAsking] = useState<ApprovalCardStatus>("pending");
+  const [askError, setAskError] = useState("");
   const [status, setStatus] = useState<"working" | "complete">("working");
   const [elapsed, setElapsed] = useState(0);
-  const state = useRef({ items: [] as AgentActivityItem[], findings: emptyFindings() });
+  const state = useRef({ items: [] as AgentActivityItem[], findings: emptyFindings(run.business) });
 
   useEffect(() => {
     const started = performance.now();
@@ -171,7 +192,8 @@ export function Checking({ run, onDone, onFail }: { run: CheckRun; onDone: (d: D
     let cancelled = false;
     const onEvent = (e: ProgressEvent) => {
       if (cancelled) return;
-      const [nextItems, nextFindings] = apply(state.current.items, state.current.findings, e, run.business);
+      const [nextItems, nextFindings] = apply(state.current.items, state.current.findings, e);
+      if (nextFindings.question !== state.current.findings.question) setAsking("pending");
       state.current = { items: nextItems, findings: nextFindings };
       setItems(nextItems);
       setFindings(nextFindings);
@@ -180,6 +202,7 @@ export function Checking({ run, onDone, onFail }: { run: CheckRun; onDone: (d: D
       try {
         // A full audit collects new data, so it always asks AI fresh (a quick check may reuse cached answers).
         const { run_id } = await startRun(run.business, { website: run.website, sample: run.sample, mode: run.mode, fresh: run.mode === "full", profile: run.profile });
+        setRunId(run_id);
         const data = await followRun(run_id, onEvent);
         if (cancelled) return;
         window.clearInterval(tick);
@@ -200,11 +223,24 @@ export function Checking({ run, onDone, onFail }: { run: CheckRun; onDone: (d: D
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
 
+  const answer = async (questionId: string, value: string | undefined) => {
+    if (!runId || !value) return;
+    setAsking("submitting");
+    setAskError("");
+    try {
+      await answerQuestion(runId, questionId, value);
+    } catch (err) {
+      setAsking("pending");
+      setAskError(err instanceof Error ? err.message : String(err));
+    }
+  };
+
+  const q = findings.question;
   const full = run.mode === "full";
   return (
     <main className="checking live">
       <header className="ck-h">
-        <h1>Checking {run.business}</h1>
+        <h1>Checking {findings.me}</h1>
         <p className="hero-sub">
           {full
             ? "Full audit: all 50 guest questions on Google AI Mode and ChatGPT, three times each. About 8 minutes; findings show up as they come in."
@@ -213,6 +249,18 @@ export function Checking({ run, onDone, onFail }: { run: CheckRun; onDone: (d: D
       </header>
       <div className="ck-grid">
         <section className="rounded-[14px] border border-border bg-white px-4 py-3 text-sm" aria-label="What we're doing">
+          {q && (
+            <div className="ck-ask">
+              <ApprovalCard
+                key={q.id}
+                status={asking}
+                questions={[{ id: q.id, title: q.title, description: q.description, options: q.options, autoAdvance: false }]}
+                submitLabel="Continue"
+                onSubmit={(a) => void answer(q.id, a[q.id]?.selected[0])}
+              />
+              {askError && <p className="plan-warn">{askError}</p>}
+            </div>
+          )}
           <AgentActivity
             items={items}
             contentType="mixed"
@@ -230,7 +278,7 @@ export function Checking({ run, onDone, onFail }: { run: CheckRun; onDone: (d: D
             labels={{ searching: "Asking AI…", searched: "Asked AI", workingMixed: "Checking…" }}
           />
         </section>
-        <FindingsPanel f={findings} me={run.business} />
+        <FindingsPanel f={findings} me={findings.me} />
       </div>
     </main>
   );

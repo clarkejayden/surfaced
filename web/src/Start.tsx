@@ -6,9 +6,7 @@
  */
 import { useEffect, useRef, useState } from "react";
 import type { DashboardData } from "../../src/pipeline/dashboard.js";
-import { getReport, lookup as findBusiness } from "./api.js";
-import { Clarify, settled } from "./Clarify";
-import type { Lookup } from "../../src/pipeline/lookup.js";
+import { getReport } from "./api.js";
 import type { CheckRun } from "./Checking";
 import { growBars, reveal, tactile, wordsIn } from "./motion.js";
 import { icon, pct } from "./shared.js";
@@ -81,9 +79,6 @@ export function Start({ error, onCheck }: { error?: string; onCheck: (run: Check
   const [website, setWebsite] = useState("");
   const [full, setFull] = useState(false);
   const [preview, setPreview] = useState<DashboardData | null>(null);
-  // The search step: looking it up, then (only if needed) clarifying questions.
-  const [finding, setFinding] = useState(false);
-  const [found, setFound] = useState<Lookup | null>(null);
 
   useEffect(() => {
     document.body.className = "site";
@@ -130,16 +125,11 @@ export function Start({ error, onCheck }: { error?: string; onCheck: (run: Check
               id="start-form"
               className="s-form"
               autoComplete="off"
-              onSubmit={async (e) => {
+              onSubmit={(e) => {
                 e.preventDefault();
                 const name = business.trim();
-                if (!name || finding) return;
-                setFinding(true);
-                const l = await findBusiness(name);
-                setFinding(false);
-                const done = settled(l, siteUrl());
-                if (done) onCheck({ ...done, mode: full ? "full" : "fast" });
-                else setFound(l);
+                // The check itself works out which business this is, and asks inside it if it needs to.
+                if (name) onCheck({ business: name, website: siteUrl(), mode: full ? "full" : "fast" });
               }}
             >
               <label>
@@ -151,31 +141,17 @@ export function Start({ error, onCheck }: { error?: string; onCheck: (run: Check
                   placeholder="e.g. Pastis or Beat The Bomb"
                   required
                   value={business}
-                  onChange={(e) => {
-                    setBusiness(e.target.value);
-                    setFound(null);
-                  }}
+                  onChange={(e) => setBusiness(e.target.value)}
                 />
               </label>
               <label>
                 <span>Website, optional</span>
                 <input id="site" name="website" placeholder="yourplace.com" value={website} onChange={(e) => setWebsite(e.target.value)} />
               </label>
-              <button className="pill-btn lav" type="submit" disabled={finding}>
-                {finding ? "Finding it…" : "Check my business"}
+              <button className="pill-btn lav" type="submit">
+                Check my business
               </button>
             </form>
-            {found && (
-              <Clarify
-                lookup={found}
-                website={siteUrl()}
-                onCancel={() => setFound(null)}
-                onChoose={(c) => {
-                  setFound(null);
-                  onCheck({ ...c, mode: full ? "full" : "fast" });
-                }}
-              />
-            )}
             {error && (
               <p className="s-error">
                 <Icon name="alert" cls="ic sm" /> {error}
