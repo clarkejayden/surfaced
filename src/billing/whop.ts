@@ -36,13 +36,42 @@ function whop(): WhopClient {
 
 export const proPrice = () => Number(process.env.WHOP_PRO_PRICE) || 49;
 
+const PRODUCT_TITLE = "Surfaced Pro";
+let productId: Promise<string> | undefined;
+
+/**
+ * Whop only makes a renewal (monthly) plan inside a product. Use WHOP_PRODUCT_ID if set,
+ * else find our "Surfaced Pro" product, else create it once. Cached per server process.
+ */
+function proProduct(): Promise<string> {
+  if (process.env.WHOP_PRODUCT_ID) return Promise.resolve(process.env.WHOP_PRODUCT_ID);
+  productId ??= (async () => {
+    const w = whop();
+    const account = await w.accounts.me();
+    const page = await w.products.list({ account_id: account.id, query: PRODUCT_TITLE, first: 10 }).catch(() => undefined);
+    const found = page?.data.find((p) => p.title === PRODUCT_TITLE);
+    if (found) return found.id;
+    const made = await w.products.create({ account_id: account.id, title: PRODUCT_TITLE, description: "AI visibility fixes and weekly AI checks for a local business." });
+    return made.id;
+  })().catch((err) => {
+    productId = undefined; // try again next time
+    throw err;
+  });
+  return productId;
+}
+
 /** A hosted checkout for one business's monthly Pro plan. The owner pays on purchase_url. */
 export async function createCheckout(opts: { business_id: string; business_name: string; return_url: string }): Promise<{ purchase_url: string }> {
   const price = proPrice();
+  const product_id = await proProduct().catch((err: unknown) => {
+    const e = err as { statusCode?: number; body?: unknown; message?: string };
+    throw new BillingError(`Whop couldn't set up the Pro product (${e.statusCode ?? "no status"}): ${String(e.body ? JSON.stringify(e.body) : e.message).slice(0, 300)}`, 502);
+  });
   const config = await whop()
     .checkoutConfigurations.create({
       variant: {
-        title: "Surfaced Pro",
+        product_id,
+        title: PRODUCT_TITLE,
         description: `AI visibility fixes and weekly checks for ${opts.business_name}`,
         billing_type: "renewal",
         billing_period: PRO_PERIOD_DAYS,
