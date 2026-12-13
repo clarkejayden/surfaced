@@ -18,9 +18,11 @@ export async function getReport(id: string): Promise<DashboardData> {
   return r.json();
 }
 
-export type JourneyStep = "change" | "live" | "google" | "recheck" | "done";
+export type JourneyStep = "change" | "google" | "recheck" | "done";
+type JourneyData = import("../../src/pipeline/journey.js").Journey;
 export interface JourneyView {
-  journey: import("../../src/pipeline/journey.js").Journey | null;
+  /** The journey, with its site copy reduced to the pages we watch. */
+  journey: (Omit<JourneyData, "pages"> & { pages: Array<{ url: string }> }) | null;
   step: JourneyStep;
   recheck_at: string | null;
 }
@@ -31,14 +33,16 @@ async function journeyCall(path: string, init?: RequestInit): Promise<JourneyVie
   if (!r.ok) throw new Error((body as { error?: string }).error ?? `HTTP ${r.status}`);
   return body as JourneyView;
 }
+const post = (body?: unknown): RequestInit => ({ method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify(body ?? {}) });
 
-/** The business's fix journey (what they changed, and how far it's got). */
-export const getJourney = (businessId: string) => journeyCall(encodeURIComponent(businessId));
-/** "I've made my change": we look for it on the page and in Google right away. */
-export const startJourney = (businessId: string, body: Record<string, unknown>) =>
-  journeyCall(encodeURIComponent(businessId), { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify(body) });
-export const verifyJourney = (businessId: string) => journeyCall(`${encodeURIComponent(businessId)}/verify`, { method: "POST" });
-export const resetJourney = (businessId: string) => journeyCall(encodeURIComponent(businessId), { method: "DELETE" });
+/** The business's fix journey: the change we spotted on their site, and how far it's got. */
+export const getJourney = (id: string) => journeyCall(encodeURIComponent(id));
+/** Start watching the site (reports from before journeys): we copy it now. */
+export const startWatching = (id: string, body: Record<string, unknown>) => journeyCall(`${encodeURIComponent(id)}/start`, post(body));
+/** Read the site again now, and look for the change in Google. */
+export const scanNow = (id: string) => journeyCall(`${encodeURIComponent(id)}/scan`, post());
+/** "That's not my change." */
+export const notMyChange = (id: string) => journeyCall(`${encodeURIComponent(id)}/ignore`, post());
 
 /** Answer the question a run is waiting on (asked inside the check). */
 export async function answerQuestion(runId: string, questionId: string, value: string): Promise<void> {

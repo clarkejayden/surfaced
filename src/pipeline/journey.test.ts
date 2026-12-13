@@ -1,73 +1,98 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
-import { currentStep, needsVerify, pageHas, readyToRecheck, recheckAt, verifyJourney, type Checkers, type Journey } from "./journey.js";
+import {
+  copySite,
+  currentStep,
+  ignoreChange,
+  mainPages,
+  needsScan,
+  newLines,
+  pageLines,
+  readyToRecheck,
+  recheckAt,
+  scanJourney,
+  searchPhrase,
+  startFromCopy,
+  type Checkers,
+} from "./journey.js";
 
 const t0 = new Date("2026-12-13T12:00:00Z");
 const later = (days: number) => new Date(t0.getTime() + days * 86_400_000);
-const base: Journey = {
-  business_id: "joes_pizza",
-  business_name: "Joe's Pizza",
-  change: "Added late-night hours to the homepage",
-  url: "https://www.joespizzanyc.com/",
-  phrase: "open until 4am",
-  changed_at: t0.toISOString(),
-};
-const checkers = (page: string | null, results: string[]): Checkers => ({ fetchPage: async () => page, searchGoogle: async () => results });
+const SITE = "https://www.joespizzanyc.com/";
+const HOME = `[Menu](/menu) [Our story](https://www.joespizzanyc.com/about) [Instagram](https://instagram.com/joes) [Order now](https://order.example.com)
+# Joe's Pizza
+The classic New York slice since 1975, right on Carmine Street.
+Plain cheese, fresh mozzarella and pepperoni by the slice.
+© 2026 Joe's Pizza. All rights reserved.`;
+const info = { business_id: "joes_pizza", business_name: "Joe's Pizza", website: SITE };
 
-test("the owner's words are found on the page, case and punctuation aside", () => {
-  assert.equal(pageHas("Hours: OPEN until 4AM, every day!", "open until 4am"), true);
-  assert.equal(pageHas("Open until 2am", "open until 4am"), false);
-  assert.equal(pageHas("anything", "  "), false);
+/** A fake site: pages by URL, and what Google returns. */
+const site = (pages: Record<string, string>, google: string[] = []): Checkers => ({
+  fetchPage: async (u) => pages[u] ?? null,
+  searchGoogle: async () => google,
 });
 
-test("a change goes live, then Google has it, then the re-check is due", async () => {
-  assert.equal(currentStep(null), "change");
-
-  // Not on the page yet: stays at "live", and Google isn't searched.
-  let searched = 0;
-  let j = await verifyJourney(base, { fetchPage: async () => "Open until 2am", searchGoogle: async () => (searched++, []) }, t0);
-  assert.deepEqual([currentStep(j), j.live?.ok, searched], ["live", false, 0]);
-
-  // On the page, but Google hasn't got it: waiting on Google, re-check pencilled in a week out.
-  j = await verifyJourney(j, checkers("We're open until 4am", ["https://www.yelp.com/biz/joes"]), later(1));
-  assert.deepEqual([currentStep(j), j.live?.ok, j.indexed?.ok], ["google", true, false]);
-  assert.equal(readyToRecheck(j, later(1)), false);
-  assert.equal(recheckAt(j), later(7).toISOString());
-
-  // Google finds the words on the site: the re-check is due now.
-  j = await verifyJourney(j, checkers("We're open until 4am", ["https://joespizzanyc.com/hours"]), later(3));
-  assert.deepEqual([currentStep(j), readyToRecheck(j, later(3))], ["recheck", true]);
-  assert.equal(recheckAt(j), later(3).toISOString());
-
-  j = { ...j, rechecked_at: later(3).toISOString() };
-  assert.deepEqual([currentStep(j), readyToRecheck(j, later(4)), needsVerify(j, later(4))], ["done", false, false]);
+test("a page's lines skip noise, and its main pages come from its own links", () => {
+  const lines = pageLines(HOME);
+  assert.ok(lines.some((l) => l.startsWith("The classic New York slice")));
+  assert.ok(!lines.some((l) => l.includes("©")), "copyright line is noise");
+  assert.deepEqual(mainPages(SITE, HOME), ["https://www.joespizzanyc.com/menu", "https://www.joespizzanyc.com/about"]);
 });
 
-test("without words to search for, the re-check waits a week", async () => {
-  const j = await verifyJourney({ ...base, phrase: undefined }, checkers("any page", []), t0);
-  assert.equal(j.live?.ok, true);
-  assert.equal(j.indexed, undefined, "Google can't be checked without words");
+test("new text on the site is spotted, ignoring case, punctuation and links", () => {
+  const before = pageLines(HOME);
+  assert.deepEqual(newLines(before, pageLines(HOME.replace("Carmine Street.", "carmine street"))), []);
+  const added = newLines(before, pageLines(`${HOME}\nNow open until 4am on Fridays and Saturdays for late-night slices.`));
+  assert.deepEqual(added, ["Now open until 4am on Fridays and Saturdays for late-night slices."]);
+  assert.equal(searchPhrase(added), "now open until 4am on fridays and");
+});
+
+test("copy, spot the change, see Google pick it up, then the re-check is due", async () => {
+  const pages = await copySite(SITE, site({ [SITE]: HOME, "https://www.joespizzanyc.com/menu": "Cheese slice $3.50 and a whole pie for the table", "https://www.joespizzanyc.com/about": "Pino Pozzuoli opened Joe's on Carmine Street in 1975" }));
+  assert.equal(pages.length, 3);
+  let j = startFromCopy(null, info, pages, t0);
+  assert.equal(currentStep(j), "change");
+
+  // Nothing new yet: still waiting, looked again a day later.
+  j = await scanJourney(j, site({ [SITE]: HOME }), later(1));
+  assert.deepEqual([currentStep(j), j.change], ["change", undefined]);
+  assert.equal(needsScan(j, later(1.5)), false);
+  assert.equal(needsScan(j, later(2)), true);
+
+  // The owner adds late-night hours: spotted on the homepage; Google doesn't have it yet.
+  const changed = `${HOME}\nNow open until 4am on Fridays and Saturdays for late-night slices.`;
+  j = await scanJourney(j, site({ [SITE]: changed }, ["https://www.yelp.com/biz/joes"]), later(2));
   assert.equal(currentStep(j), "google");
+  assert.equal(j.change?.url, SITE);
+  assert.equal(j.change?.phrase, "now open until 4am on fridays and");
+  assert.equal(recheckAt(j), later(9).toISOString(), "a week after the change, if Google never shows it");
+
+  // Google finds the new words on the site: re-check now.
+  j = await scanJourney(j, site({ [SITE]: changed }, ["https://joespizzanyc.com/"]), later(4));
+  assert.deepEqual([currentStep(j), readyToRecheck(j, later(4))], ["recheck", true]);
+
+  // Re-checked: done, and the next copy remembers it.
+  j = { ...j, rechecked_at: later(4).toISOString() };
+  assert.equal(currentStep(j), "done");
+  const next = startFromCopy(j, info, pages, later(5));
+  assert.deepEqual(next.previous, { lines: j.change!.lines, rechecked_at: later(4).toISOString() });
+  assert.equal(currentStep(next), "change");
+});
+
+test("without Google showing the change, the re-check waits a week", async () => {
+  let j = startFromCopy(null, info, [{ url: SITE, lines: pageLines(HOME) }], t0);
+  j = await scanJourney(j, site({ [SITE]: `${HOME}\nGluten-free slices now on the menu every day.` }), t0);
   assert.equal(readyToRecheck(j, later(6)), false);
   assert.equal(readyToRecheck(j, later(7)), true);
 });
 
-test("we look again once a day, not every hour", async () => {
-  const j = await verifyJourney(base, checkers(null, []), t0);
-  assert.equal(j.live?.ok, false, "page didn't load");
-  assert.equal(needsVerify(j, new Date(t0.getTime() + 3_600_000)), false);
-  assert.equal(needsVerify(j, later(1)), true);
-});
-
-test("words Google already had before the change don't count as Google reading it", async () => {
-  // "Pastis" was on the site long before: Google finds it seconds after the owner says they changed something.
-  const j = await verifyJourney({ ...base, url: "https://pastisnyc.com/", phrase: "Pastis" }, checkers("Pastis, a French bistro", ["https://pastisnyc.com/"]), t0);
-  assert.deepEqual(j.indexed, { ok: false, at: t0.toISOString(), already: true });
-  assert.equal(currentStep(j), "google");
-  assert.equal(readyToRecheck(j, later(1)), false);
-  // A day later the same old words are still found: that still isn't the change.
-  const again = await verifyJourney(j, checkers("Pastis, a French bistro", ["https://pastisnyc.com/"]), later(1));
-  assert.equal(again.indexed?.ok, false);
-  assert.equal(needsVerify(again, later(2)), false, "nothing left to look for");
-  assert.equal(readyToRecheck(again, later(7)), true, "the week's wait still applies");
+test("'not my change' folds the text into the copy and keeps watching", async () => {
+  const feed = `${HOME}\nLatest post: Friday night line out the door on Carmine Street`;
+  let j = startFromCopy(null, info, [{ url: SITE, lines: pageLines(HOME) }], t0);
+  j = await scanJourney(j, site({ [SITE]: feed }), later(1));
+  assert.ok(j.change);
+  j = ignoreChange(j);
+  assert.deepEqual([currentStep(j), j.change, j.indexed], ["change", undefined, undefined]);
+  j = await scanJourney({ ...j, last_scan: undefined }, site({ [SITE]: feed }), later(2));
+  assert.equal(j.change, undefined, "the same text isn't spotted again");
 });
