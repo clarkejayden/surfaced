@@ -1,0 +1,55 @@
+{
+  "prompts": "../../cache/exports/quad/prompts.json",
+  "businesses": "../../cache/exports/quad/businesses.json",
+  "target_business_id": "quad",
+  "engines": [
+    "google_ai_mode",
+    "chatgpt"
+  ],
+  "orders": 3,
+  "seed": 19,
+  "where": {
+    "location": "Columbia University, New York, NY",
+    "coordinates": {
+      "latitude": 40.8075,
+      "longitude": -73.9626,
+      "radius": 1000
+    }
+  },
+  "cache": {
+    "dir": "cache/raw/organic-quad/string",
+    "batch": "quad-columbia-organic-20261212-v1"
+  },
+  "pages": [
+    {
+      "url": "https://joinquad.ai/",
+      "kind": "own_site",
+      "business_id": "quad"
+    },
+    {
+      "url": "http://joinquad.ai/",
+      "kind": "own_site",
+      "business_id": "quad"
+    },
+    {
+      "url": "https://www.joinquad.ai/",
+      "kind": "own_site",
+      "business_id": "quad"
+    },
+    {
+      "url": "http://www.joinquad.ai/",
+      "kind": "own_site",
+      "business_id": "quad"
+    },
+    {
+      "url": "https://join-quad.com/",
+      "kind": "own_site",
+      "business_id": "quad"
+    },
+    {
+      "url": "http://join-quad.com/",
+      "kind": "own_site",
+      "business_id": "quad"
+    }
+  ]
+}

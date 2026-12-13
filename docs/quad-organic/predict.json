@@ -1,0 +1,12 @@
+{
+  "prompts": "../../cache/exports/quad/prompts.json",
+  "businesses": "../../cache/exports/quad/businesses.json",
+  "baseline": "../../cache/raw/organic-quad/frozen.json",
+  "target_business_id": "quad",
+  "engines": [
+    "google_ai_mode",
+    "chatgpt"
+  ],
+  "orders": 3,
+  "seed": 19
+}

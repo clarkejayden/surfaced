@@ -39,10 +39,10 @@ export function planVerdict(plan: Plan, d: DashboardData): PlanVerdict {
     const expect = Math.min(today.of, Math.round(today.named + (top.lift_points / 100) * today.of));
     return {
       tone: plan.verdict?.real ? "proven" : "promising",
-      headline: `${now} Make one change, ${name}, and we expect <b class="num">${expect} of ${today.of}</b>.`,
+      headline: `${now} With your homepage included, the simulator predicts <b class="num">${expect} of ${today.of}</b> after ${name}.`,
     };
   }
-  return { tone: "promising", headline: `${now} Our simulator says ${name} helps; we'll check it on real AI before promising a number.` };
+  return { tone: "promising", headline: `${now} With your homepage included, ${name} helped in simulation. A real check will measure the effect.` };
 }
 
 const pts = (n: number) => `${n >= 0 ? "+" : "−"}${Math.abs(Math.round(n))}`;
@@ -115,7 +115,7 @@ function render(slot: HTMLElement, d: DashboardData, plan: Plan, icon: Icon, onP
       : "";
   slot.innerHTML = helping.length
     ? `<section class="block plan" id="plan">
-      <header class="block-h"><div><h2>Your plan</h2><p>Changes that helped in our simulator, best first. Make one, then re-check on real AI to see what it did.</p></div>
+      <header class="block-h"><div><h2>Your plan</h2><p>Changes tested with your homepage included, best first. Make one, then re-check on real AI to see what it did.</p></div>
       <span class="pill ${v.tone === "proven" ? "yes" : ""}">${pill}</span></header>
       ${calNote}
       ${plan.unverified.length ? `<p class="plan-warn">${icon("alert", "ic xs")} Before you publish, confirm: ${plan.unverified.map(esc).join(", ")}.</p>` : ""}
@@ -156,7 +156,7 @@ function render(slot: HTMLElement, d: DashboardData, plan: Plan, icon: Icon, onP
 function offer(slot: HTMLElement, d: DashboardData, icon: Icon, onPlan: OnPlan) {
   slot.innerHTML = `<section class="block plan" id="plan">
     <div class="plan-offer">
-      <div><h2>Find your best fix</h2><p>We'll write changes for your website, check them against your facts, and test each one in our simulator. About three minutes.</p></div>
+      <div><h2>Find your best fix</h2><p>We'll write changes for your website, check them against your facts, and test each one with your homepage included. About three minutes.</p></div>
       <button class="sm-btn dark" id="plan-go">${icon("spark", "ic xs")} Find my best fix</button>
     </div>
     <div class="pbar" hidden><i id="plan-bar"></i></div><p class="fine" id="plan-status"></p>

@@ -1,0 +1,37 @@
+{
+  "id": "quad-columbia-organic-20261212-v1",
+  "prompts": "../../cache/exports/quad/prompts.json",
+  "searches": "../../cache/raw/organic-quad/captures.json",
+  "pages": [
+    {
+      "url": "https://joinquad.ai/",
+      "kind": "own_site",
+      "business_id": "quad"
+    },
+    {
+      "url": "http://joinquad.ai/",
+      "kind": "own_site",
+      "business_id": "quad"
+    },
+    {
+      "url": "https://www.joinquad.ai/",
+      "kind": "own_site",
+      "business_id": "quad"
+    },
+    {
+      "url": "http://www.joinquad.ai/",
+      "kind": "own_site",
+      "business_id": "quad"
+    },
+    {
+      "url": "https://join-quad.com/",
+      "kind": "own_site",
+      "business_id": "quad"
+    },
+    {
+      "url": "http://join-quad.com/",
+      "kind": "own_site",
+      "business_id": "quad"
+    }
+  ]
+}
