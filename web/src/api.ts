@@ -1,4 +1,4 @@
-import type { ProfileId } from "../../src/pipeline/profiles.js";
+import type { CustomGrid, ProfileId } from "../../src/pipeline/profiles.js";
 import type { DashboardData } from "../../src/pipeline/dashboard.js";
 import type { Plan } from "../../src/plan/plan.js";
 import type { ProgressEvent } from "../../src/shared/types.js";
@@ -28,7 +28,7 @@ export async function answerQuestion(runId: string, questionId: string, value: s
   if (!r.ok) throw new Error(((await r.json().catch(() => ({}))) as { error?: string }).error ?? `HTTP ${r.status}`);
 }
 
-export async function startRun(business: string, opts: { website?: string; sample?: boolean; mode?: "fast" | "full"; fresh?: boolean; profile?: ProfileId } = {}) {
+export async function startRun(business: string, opts: { website?: string; sample?: boolean; mode?: "fast" | "full"; fresh?: boolean; profile?: ProfileId; grid?: CustomGrid } = {}) {
   const r = await fetch("/api/runs", {
     method: "POST",
     headers: { "content-type": "application/json" },

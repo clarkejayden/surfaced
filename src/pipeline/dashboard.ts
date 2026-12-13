@@ -6,7 +6,7 @@
  */
 import type { FactSheetDraft } from "../accuracy/factsheet.js";
 import type { EngineId } from "../shared/types.js";
-import type { ProfileId } from "./profiles.js";
+import type { CustomGrid, ProfileId } from "./profiles.js";
 
 export interface Count {
   count: number;
@@ -22,6 +22,8 @@ export interface DashboardData {
   area: string;
   /** Which kind of check this was (restaurant, experience, quad); re-checks and weekly checks reuse it. */
   profile?: ProfileId;
+  /** The questions and area written for this business, so a re-check asks the same ones. */
+  grid?: CustomGrid;
 
   business: {
     id: string;

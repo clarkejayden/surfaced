@@ -32,6 +32,7 @@ type Answer = Extract<Activity, { kind: "answer" }>;
 type Fact = Extract<Activity, { kind: "fact" }>;
 type Question = Extract<Activity, { kind: "question" }>;
 
+const WAITING = "Waiting for you";
 const ENGINE: Record<string, string> = { google_ai_mode: "Google AI Mode", chatgpt: "ChatGPT" };
 const hostOf = (url: string) => {
   try {
@@ -85,9 +86,13 @@ function apply(items: AgentActivityItem[], f: Findings, e: ProgressEvent): [Agen
       if (a.action === "search") return [[...settled, step(<>Looking up <b className="font-medium text-foreground">“{a.text}”</b> on Google Maps</>)], f];
       return [[...settled, { id, type: "trace", kind: "message", label: a.text }], f];
     case "question":
-      return [[...settled, step(a.title, "Waiting for you")], { ...f, question: a }];
+      return [[...settled, step(a.title, WAITING)], { ...f, question: a }];
     case "answered":
-      return [[...settled, step(<>You picked <b className="font-medium text-foreground">{a.label}</b></>)], { ...f, question: f.question?.id === a.id ? undefined : f.question }];
+      return [
+        // The question's row no longer waits.
+        [...settled.map((it) => (it.type === "step" && it.meta === WAITING ? { ...it, meta: undefined } : it)), step(<>You picked <b className="font-medium text-foreground">{a.label}</b></>)],
+        { ...f, question: f.question?.id === a.id ? undefined : f.question },
+      ];
     case "found":
       return [
         [...settled, step(<>Found <b className="font-medium text-foreground">{a.name}</b>{a.address ? ` · ${a.address}` : ""}</>, a.rating ? `${a.rating}★` : undefined)],

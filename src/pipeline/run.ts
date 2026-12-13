@@ -12,7 +12,7 @@ import { attach2b } from "./twob.js";
 import { draftForBusiness } from "../accuracy/draft-live.js";
 import { engineAvailable, type AreaSpec } from "../engines/index.js";
 import { byFastMode } from "../shared/prompts.js";
-import { PROFILES, profileFor, type GridArea, type ProfileId } from "./profiles.js";
+import { PROFILES, profileFor, withGrid, type CustomGrid, type GridArea, type ProfileId } from "./profiles.js";
 import type { EngineId, ProgressEvent } from "../shared/types.js";
 import { collectAnswers, discoverBusinesses, mentionsWithPlaces, parseAnswers } from "./audit.js";
 import { buildDashboard, ENGINE_LABELS } from "./build.js";
@@ -30,6 +30,8 @@ export interface RunOptions {
   website?: string;
   /** Which business type and prompt grid to run. Default: "quad" when the name typed is Quad's, else "restaurant". */
   profile?: ProfileId;
+  /** The business's own questions and area (from the agent, kept on its report and watch). */
+  grid?: CustomGrid;
   mode?: "fast" | "full";
   emit?: Emit;
   /** A re-check: ask the engines fresh instead of replaying cached answers, so a change can show up. */
@@ -71,12 +73,12 @@ export async function runOnboarding(opts: RunOptions): Promise<DashboardData> {
   const engines = pickEngines(mode);
   if (!engines.length) throw new NoEnginesError();
 
-  let typed = { business: opts.business, website: opts.website, profile: opts.profile };
+  let typed = { business: opts.business, website: opts.website, profile: opts.profile, grid: opts.grid };
   if (opts.ask && !opts.profile && !profileFor(opts.business).business) {
     const id = await identifyBusiness({ business: opts.business, website: opts.website }, { note: (m, a) => emit("scrape", m, a), ask: opts.ask });
-    typed = { business: id.business, website: id.website, profile: id.profile };
+    typed = { business: id.business, website: id.website, profile: id.profile, grid: id.grid };
   }
-  const profile = profileFor(typed.business, typed.profile);
+  const profile = withGrid(profileFor(typed.business, typed.profile), typed.grid);
   const area = await loadArea(profile.area);
   const all = profile.prompts;
   const prompts = mode === "fast" ? all.filter(byFastMode) : all;
@@ -242,6 +244,7 @@ export async function runOnboarding(opts: RunOptions): Promise<DashboardData> {
     place: place && { category: place.category, address: place.address, rating: place.rating, reviews: place.reviews },
   });
   data.profile = profile.id;
+  if (typed.grid) data.grid = typed.grid;
   if (facts) {
     data = attach2b(data, { draft: facts.draft, sheet: facts.sheet, unverified: facts.unverified, accuracy: summarizeAccuracy(factResults) });
     if (facts.by_owner) data.facts_by_owner = true;

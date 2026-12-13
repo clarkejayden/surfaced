@@ -1,7 +1,8 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
 import type { Activity } from "./activity.js";
-import { identifyWithAgent, type MessagesClient, type Question } from "./identify.js";
+import { gridFrom, identifyWithAgent, type MessagesClient, type Question } from "./identify.js";
+import { parseGrid, PROFILES, withGrid } from "./profiles.js";
 
 /** A fake Claude that plays back scripted turns and records what it was sent. */
 function scripted(turns: Array<Array<{ type: "text"; text: string } | { type: "tool_use"; name: string; input: unknown }>>) {
@@ -50,7 +51,7 @@ test("the agent asks which location inside the check, then starts the check for 
   const asked: Question[] = [];
   const id = await identifyWithAgent({ business: "beat the bomb" }, { note: (_m, a) => notes.push(a), ask: async (q) => (asked.push(q), q.options[0]!.value) }, client);
 
-  assert.deepEqual(id, { business: "Beat The Bomb Brooklyn", website: "https://beatthebomb.com/brooklyn", profile: "experience" });
+  assert.deepEqual(id, { business: "Beat The Bomb Brooklyn", website: "https://beatthebomb.com/brooklyn", profile: "experience", grid: undefined });
   assert.equal(asked.length, 1);
   assert.equal(asked[0]!.title, "Which Beat The Bomb is yours?");
   assert.equal(asked[0]!.options.at(-1)!.label, "None of these", "the owner can always say none of these");
@@ -66,4 +67,32 @@ test("the agent asks which location inside the check, then starts the check for 
 test("an agent that never settles fails, so the run can fall back to the Maps lookup", async () => {
   const { client } = scripted([[{ type: "text", text: "I'm not sure." }]]);
   await assert.rejects(identifyWithAgent({ business: "x" }, { note: () => {}, ask: async () => "" }, client), /didn't settle/);
+});
+
+test("the agent's area and questions become the check's grid", () => {
+  const questions = Array.from({ length: 10 }, (_, i) => ({
+    text: i < 5 ? `best pizza slice in Greenwich Village ${i}` : `I'm near Washington Square and want a really good slice of New York pizza, where should I go ${i}?`,
+    intent: i % 2 ? "A quick slice" : "late-night pizza",
+  }));
+  const grid = gridFrom({ area_name: "Greenwich Village", area_latitude: 40.7336, area_longitude: -74.0027, questions, rival_searches: ["pizza", "slice shop"] });
+  assert.ok(grid);
+  assert.equal(grid.area.short, "in Greenwich Village");
+  assert.equal(grid.area.api_location, "Greenwich Village, New York, NY");
+  assert.equal(grid.prompts.length, 10);
+  assert.ok(grid.prompts.every((p) => p.fast_mode), "every question runs in a quick check");
+  assert.equal(grid.prompts[0]!.phrasing, "short");
+  assert.equal(grid.prompts[9]!.phrasing, "conversational");
+  assert.equal(grid.prompts[1]!.intent, "a quick slice");
+  assert.deepEqual(grid.competitorQueries, ["pizza", "slice shop"]);
+
+  const profile = withGrid(PROFILES.restaurant, grid);
+  assert.equal(profile.id, "restaurant", "still a restaurant: the fact sheet still applies");
+  assert.equal(profile.prompts, grid.prompts);
+  assert.deepEqual(profile.competitorQueries, ["pizza", "slice shop"]);
+});
+
+test("a grid that doesn't hold up is dropped, so the profile's own questions run", () => {
+  assert.equal(gridFrom({ area_name: "", questions: [] }), undefined);
+  assert.equal(gridFrom({ area_name: "Soho", area_latitude: "x", area_longitude: 1, questions: [{ text: "a", intent: "b" }] }), undefined);
+  assert.equal(parseGrid({ area: { short: "in Soho", api_location: "Soho", api_coordinates: { latitude: 1, longitude: 2 } }, prompts: [{ id: "q1", text: "hi" }] }), undefined, "too few questions");
 });
