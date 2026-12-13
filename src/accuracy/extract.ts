@@ -27,6 +27,24 @@ export function extractPhone(text: string): string | null {
   return m ? `${m[1]}${m[2]}${m[3]}` : null;
 }
 
+/**
+ * Every US phone number in a page, most mentioned first. Skips numbers that
+ * can't be US ones (area code or exchange starting 0/1) and digits right after
+ * a foreign country code ("+66 2085 8888"): a hotel group's footer can list
+ * its other properties' numbers before the restaurant's own.
+ */
+export function extractPhones(text: string): string[] {
+  const counts = new Map<string, number>();
+  const re = /(\+\d{1,3}[\s.-]*)?\(?\b(\d{3})\)?[\s.-]*(\d{3})[\s.-]*(\d{4})\b/g;
+  for (const m of text.matchAll(re)) {
+    if (m[1] && !/^\+1\b/.test(m[1].trim())) continue;
+    if (!/^[2-9]/.test(m[2]!) || !/^[2-9]/.test(m[3]!)) continue;
+    const n = `${m[2]}${m[3]}${m[4]}`;
+    counts.set(n, (counts.get(n) ?? 0) + 1);
+  }
+  return [...counts].sort((a, b) => b[1] - a[1]).map(([n]) => n);
+}
+
 // ---------- address ----------
 
 const SUFFIX = "(?:street|st|avenue|ave|av|place|pl|road|rd|boulevard|blvd|lane|ln|drive|dr|way|square|sq|plaza)";

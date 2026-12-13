@@ -8,7 +8,7 @@
  * only a status like "Closes soon · 1 AM"); the website may give hours,
  * reservations, vegetarian options, wheelchair access and a price range.
  */
-import { extractAddress, extractOpenOrClosed, extractPhone, extractPriceRange, extractReservations } from "./extract.js";
+import { extractAddress, extractOpenOrClosed, extractPhone, extractPhones, extractPriceRange, extractReservations } from "./extract.js";
 import { DAYS, draftFactSheet, type DayHours, type FactSheetDraft, type Facts, type FactSourceReading } from "./factsheet.js";
 
 const DAY_WORDS: Record<(typeof DAYS)[number], string> = {
@@ -39,10 +39,16 @@ export function listingReading(place: ListingLike, url: string, at: string): Fac
   return Object.keys(facts).length ? { source: "google_business_profile", url, fetched_at: at, facts } : null;
 }
 
-/** What the business's own website text says. */
-export function websiteReading(markdown: string, url: string, at: string): FactSourceReading | null {
+/**
+ * What the business's own website text says. `listingPhone` is the Google
+ * listing's number: when the site mentions it too, that's the one we read, so
+ * another number on the page (a sister venue, a hotel desk) isn't mistaken
+ * for the restaurant's.
+ */
+export function websiteReading(markdown: string, url: string, at: string, listingPhone?: string): FactSourceReading | null {
   const facts: Partial<Facts> = {};
-  const phone = extractPhone(markdown);
+  const phones = extractPhones(markdown);
+  const phone = listingPhone && phones.includes(listingPhone) ? listingPhone : phones[0];
   if (phone) facts.phone = phone;
   const address = extractAddress(markdown);
   if (address) facts.address = address;
@@ -74,9 +80,7 @@ export function draftForBusiness(
   sources: { place?: ListingLike; placeUrl?: string; site?: { url: string; markdown: string } },
   at = new Date().toISOString(),
 ): FactSheetDraft {
-  const readings = [
-    sources.place ? listingReading(sources.place, sources.placeUrl ?? "https://www.google.com/maps", at) : null,
-    sources.site ? websiteReading(sources.site.markdown, sources.site.url, at) : null,
-  ].filter((r): r is FactSourceReading => !!r);
+  const listing = sources.place ? listingReading(sources.place, sources.placeUrl ?? "https://www.google.com/maps", at) : null;
+  const readings = [listing, sources.site ? websiteReading(sources.site.markdown, sources.site.url, at, (listing?.facts as Partial<Facts> | undefined)?.phone) : null].filter((r): r is FactSourceReading => !!r);
   return draftFactSheet({ type: "restaurant_bar", business_id: business.id, name: business.name, aliases: [], area_name: areaName, website: business.website }, readings);
 }

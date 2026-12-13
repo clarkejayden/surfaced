@@ -1,6 +1,7 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
 import { draftForBusiness, listingReading, websiteReading } from "./draft-live.js";
+import { extractPhones } from "./extract.js";
 import { confirmFactSheet } from "./factsheet.js";
 
 const at = "2026-12-12T00:00:00Z";
@@ -33,4 +34,24 @@ test("fields no source gave stay empty, and confirming needs them all", () => {
 test("listing and website disagreeing on the phone is flagged", () => {
   const draft = draftForBusiness({ id: "p", name: "P" }, "x", { place: { phone: "(212) 929-4844" }, site: { url: "https://p.example", markdown: "Call us: (212) 555-0000" } });
   assert.equal(draft.fields.phone!.disagreement, true);
+});
+
+test("website phone: the listing's number wins over others on the page (hotel footer case)", () => {
+  const site = "Reservations 473-463-2773 · Bangkok +66 2085 8888 · The Standard Grill (212) 645-4100";
+  assert.equal((websiteReading(site, "https://x.example", at, "2126454100")?.facts as { phone?: string } | undefined)?.phone, "2126454100");
+  // No listing to go by: the number mentioned most often.
+  const twice = "Call 646-555-0100. Events: 212-645-4100. Questions? 646-555-0100";
+  assert.equal((websiteReading(twice, "https://x.example", at)?.facts as { phone?: string } | undefined)?.phone, "6465550100");
+});
+
+test("extractPhones skips foreign numbers and impossible US ones", () => {
+  assert.deepEqual(extractPhones("+66 208 555 8888 · 012-345-6789 · +1 (212) 929-4844"), ["2129294844"]);
+});
+
+test("a draft built from listing and site doesn't flag a phone the site also lists", () => {
+  const d = draftForBusiness({ id: "sg", name: "SG" }, "the Meatpacking District", {
+    place: { address: "848 Washington St, New York, NY 10014", phone: "(212) 645-4100" },
+    site: { url: "https://x.example", markdown: "Book: 473-463-2773. Grill: (212) 645-4100. 848 Washington Street" },
+  });
+  assert.equal(d.fields.phone?.disagreement, false);
 });
