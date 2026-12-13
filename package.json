@@ -8,6 +8,7 @@
   "scripts": {
     "typecheck": "tsc --noEmit && tsc --noEmit -p web",
     "test": "node --import tsx --test \"src/**/*.test.ts\"",
+    "simulator": "tsx src/simulator/cli.ts",
     "prompts": "python3 prompts/build_prompts.py",
     "build:web": "npm run typecheck && vite build web && tsx scripts/build-plan.ts && tsx scripts/prune-server-files.ts",
     "dev:web": "vite web",

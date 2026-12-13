@@ -43,6 +43,8 @@ export interface AnswerRecord {
   created_at: string; // ISO timestamp
   /** Simulated answers only: which snapshot set produced this answer. */
   snapshot_set_id?: string;
+  /** Availability of the ordinary search evidence used for this reader slot. */
+  organic_retrieval?: { observation?: string; status: "ok" | "partial" | "missing" | "error" };
   error?: string;
 }
 
@@ -105,6 +107,8 @@ export interface Snapshot {
         page?: { markdown: string; fetched_at?: string };
       }
     | { channel: "local_pack"; rank: number };
+  /** Bound to a single ordinary search observation in repeat-aware sets. */
+  observation?: string;
   /** Set on edited copies: the snapshot id this one was edited from. */
   edited_from?: string;
 }
@@ -115,6 +119,13 @@ export interface SnapshotSet {
   /** Prompt id -> snapshot ids in the context for that prompt. */
   context: Record<string, string[]>;
   snapshots: Record<string, Snapshot>;
+  /** With independent searches, context is keyed by observation instead of prompt. */
+  organic?: {
+    batch: string;
+    where: { location?: string; coordinates?: { latitude: number; longitude: number; radius?: number } };
+    orders: number;
+    slots: Record<string, Array<{ query: string; observation: string; status: "ok" | "partial" | "error" | "missing" }>>;
+  };
 }
 
 export interface SimulateOptions {
@@ -123,6 +134,8 @@ export interface SimulateOptions {
   orders: number;
   /** Same seed before and after, so paired runs see the same orders. */
   seed: number;
+  /** Evaluate just these original order indices, preserving their seeds. */
+  runs?: number[];
 }
 
 /**

@@ -4,7 +4,7 @@ import { scoreVisibility } from "../scoring/score.js";
 import type { AnswerRecord, Business, EngineId, Prompt, SimulateFn, SnapshotSet } from "../shared/types.js";
 import { calibrateSimulator, compareBaselines } from "./calibrate.js";
 import { demoBaseline, demoBusinesses, demoEdit, demoGenerator, demoPage, demoPrompts, demoTarget } from "./demo.js";
-import { prepareOrganic } from "./organic.js";
+import { editOrganicPage, prepareOrganic, prepareOrganicSlots } from "./organic.js";
 import { prepareSnapshots, resolveStringSearchLink, type PrepareOptions } from "./prepare.js";
 import { forecastRepeat, type RepeatAudit, type RepeatScope } from "./repeat.js";
 import { createSimulator, withEditedSnapshot } from "./simulate.js";
@@ -23,7 +23,11 @@ async function json<T>(path: string): Promise<T> {
 interface SimulationPlan {
   prompts: string;
   businesses: string;
-  baseline: string;
+  baseline?: string;
+  /** Ordinary prediction can capture and freeze the approved prompts in one call. */
+  where?: PrepareOptions["where"];
+  cache?: PrepareOptions["cache"];
+  pages?: unknown;
   target_business_id: string;
   engines: EngineId[];
   orders: number;
@@ -31,7 +35,7 @@ interface SimulationPlan {
 }
 
 interface RunPlan extends SimulationPlan {
-  edit: { snapshot_id: string; markdown_file: string; set_id: string };
+  edit: { snapshot_id?: string; page_urls?: string[]; markdown_file: string; set_id: string };
 }
 
 interface CalibrationPlan extends SimulationPlan {
@@ -54,9 +58,10 @@ async function loadOrganicManifest(file: string) {
   }
   const path = (input: string) => resolve(dirname(file), input);
   const [prompts, searches] = await Promise.all([
-    json<unknown>(path(manifest.prompts)), json<unknown>(path(manifest.searches)),
+    json<Prompt[]>(path(manifest.prompts)), json<{ format?: string }>(path(manifest.searches)),
   ]);
-  return prepareOrganic(manifest.id, prompts, searches, manifest.pages);
+  return searches?.format === "organic-slots-v1" ? prepareOrganicSlots(manifest.id, prompts, searches, manifest.pages)
+    : prepareOrganic(manifest.id, prompts, searches, manifest.pages);
 }
 
 async function loadPrepareManifest(file: string): Promise<PrepareOptions> {
@@ -111,7 +116,7 @@ async function runRepeatPlan(file: string) {
   };
 }
 
-async function loadInputs(plan: SimulationPlan, planFile: string) {
+async function loadInputs(plan: SimulationPlan, planFile: string, allowCapture = false) {
   const path = (relative: string) => resolve(dirname(planFile), relative);
   if (!Array.isArray(plan.engines) || !plan.engines.length || new Set(plan.engines).size !== plan.engines.length ||
       plan.engines.some((engine) => !ENGINES.includes(engine))) {
@@ -120,12 +125,24 @@ async function loadInputs(plan: SimulationPlan, planFile: string) {
   if (!Number.isSafeInteger(plan.orders) || plan.orders < 1 || !Number.isSafeInteger(plan.seed)) {
     throw new Error("Provide positive integer orders and an integer seed");
   }
-  const [prompts, businesses, baseline] = await Promise.all([
-    json<Prompt[]>(path(plan.prompts)), json<Business[]>(path(plan.businesses)), json<SnapshotSet>(path(plan.baseline)),
-  ]);
+  const [prompts, businesses] = await Promise.all([json<Prompt[]>(path(plan.prompts)), json<Business[]>(path(plan.businesses))]);
   const target = businesses.find(({ id }) => id === plan.target_business_id);
   if (!target) throw new Error("Target business is missing from the canonical Business registry");
-  return { path, prompts, baseline, target, run: createSimulator({ businesses }) };
+  const run = createSimulator({ businesses });
+  let baseline: SnapshotSet;
+  if (plan.baseline) baseline = await json<SnapshotSet>(path(plan.baseline));
+  else if (allowCapture && plan.where) {
+    const { captureOrganicSlots } = await import("./capture-organic.js");
+    const connection = process.env.SURFACED_STRING_MCP === "1"
+      ? (await import("./string-connection.js")).openStringConnection() : undefined;
+    try {
+      const capture = await captureOrganicSlots(prompts, { where: plan.where, orders: plan.orders, cache: plan.cache }, connection?.clients);
+      baseline = prepareOrganicSlots(capture.batch, prompts, capture, plan.pages).set;
+    } finally {
+      connection?.close();
+    }
+  } else throw new Error("Provide a frozen baseline or search geography for ordinary prediction");
+  return { path, prompts, baseline, target, run };
 }
 
 async function compareEdit(args: {
@@ -142,15 +159,24 @@ async function compareEdit(args: {
   const { run, prompts, target, baseline, edited, engines, orders, seed, fixture } = args;
   const runSet = async (set: SnapshotSet) =>
     (await Promise.all(engines.map((engine) => run(prompts, set, { engine, orders, seed })))).flat();
-  const [before, after] = await Promise.all([runSet(baseline), runSet(edited)]);
+  const before = await runSet(baseline);
+  const byId = new Map(prompts.map(p => [p.id, p]));
+  const after = baseline.organic ? await Promise.all(before.map(async row => {
+    const observation = baseline.organic!.slots[row.prompt]?.[row.run]?.observation;
+    if (!observation || JSON.stringify(baseline.context[observation]) === JSON.stringify(edited.context[observation])) {
+      return { ...row, snapshot_set_id: edited.id };
+    }
+    return (await run([byId.get(row.prompt)!], edited, { engine: row.engine, orders, seed, runs: [row.run] }))[0]!;
+  })) : await runSet(edited);
   const beforeScore = scoreVisibility(before, target);
   const afterScore = scoreVisibility(after, target);
-  const b = beforeScore.mention.rate;
-  const a = afterScore.mention.rate;
+  const matched = before.map((r, i) => r.status === "ok" && after[i]?.status === "ok");
+  const b = scoreVisibility(before.filter((_, i) => matched[i]), target).mention.rate;
+  const a = scoreVisibility(after.filter((_, i) => matched[i]), target).mention.rate;
   return {
     evidence: fixture ? "Synthetic offline fixture" : "Predicted visibility from frozen sources",
     target_business_id: target.id,
-    engines, orders, seed,
+    engines, orders, seed, paired_scorable: matched.filter(Boolean).length,
     predicted_lift_points: b === null || a === null ? null : (a - b) * 100,
     visibility: { before: beforeScore, after: afterScore },
     before, after,
@@ -173,13 +199,14 @@ async function main() {
   } else if (command === "forecast-repeat" && first && !second) {
     print(await runRepeatPlan(first));
   } else if (command === "capture-organic" && first && !second) {
-    const manifest = await json<{ prompts: string; where: PrepareOptions["where"]; cache?: PrepareOptions["cache"] }>(first);
+    const manifest = await json<{ prompts: string; where: PrepareOptions["where"]; orders?: number; cache?: PrepareOptions["cache"] }>(first);
     const prompts = await json<Prompt[]>(resolve(dirname(first), manifest.prompts));
-    const { captureOrganic } = await import("./capture-organic.js");
+    const { captureOrganic, captureOrganicSlots } = await import("./capture-organic.js");
     const connection = process.env.SURFACED_STRING_MCP === "1"
       ? (await import("./string-connection.js")).openStringConnection() : undefined;
     try {
-      print(await captureOrganic(prompts, manifest, connection?.clients));
+      print(manifest.orders === undefined ? await captureOrganic(prompts, manifest, connection?.clients)
+        : await captureOrganicSlots(prompts, { ...manifest, orders: manifest.orders }, connection?.clients));
     } finally {
       connection?.close();
     }
@@ -187,7 +214,7 @@ async function main() {
     const { set, coverage } = await loadOrganicManifest(first);
     console.error(JSON.stringify({ coverage }, null, 2));
     print(set);
-  } else if (command === "prepare" && first && !second) {
+  } else if ((command === "prepare" || command === "prepare-forced") && first && !second) {
     const options = await loadPrepareManifest(first);
     const connection = process.env.SURFACED_STRING_MCP === "1"
       ? (await import("./string-connection.js")).openStringConnection() : undefined;
@@ -216,6 +243,15 @@ async function main() {
     });
     print(report);
     if (report.reports.some(({ simulated }) => simulated.some(({ status }) => status === "error"))) process.exitCode = 1;
+  } else if (command === "predict" && first && !second) {
+    const plan = await json<SimulationPlan>(first);
+    const { prompts, baseline, target, run } = await loadInputs(plan, first, true);
+    if (!baseline.organic) throw new Error("Ordinary prediction needs a repeat-aware organic snapshot set");
+    const records = (await Promise.all(plan.engines.map(engine => run(prompts, baseline, {
+      engine, orders: plan.orders, seed: plan.seed,
+    })))).flat();
+    print({ mode: "ordinary_search", visibility: scoreVisibility(records, target), records });
+    if (records.some(row => row.status === "error")) process.exitCode = 1;
   } else if (command === "run" && first && !second) {
     const plan = await json<RunPlan>(first);
     const { path, prompts, baseline, target, run } = await loadInputs(plan, first);
@@ -223,18 +259,22 @@ async function main() {
     if (!plan.edit.set_id?.trim() || plan.edit.set_id === baseline.id) {
       throw new Error("Provide a distinct id for the edited snapshot set");
     }
-    const page = Object.hasOwn(baseline.snapshots, plan.edit.snapshot_id) && baseline.snapshots[plan.edit.snapshot_id];
-    if (!page || !Object.values(baseline.context).some((ids) => ids.includes(page.id))) {
-      throw new Error("The edited snapshot must be in the frozen prompt context");
-    }
-    if (page.retrieval && page.business_id !== target.id) {
-      throw new Error("The organic edit must be on a fetched page belonging to the target business");
+    let edited: SnapshotSet;
+    if (plan.edit.page_urls) {
+      if (plan.edit.snapshot_id) throw new Error("Select either exact edit URLs or one frozen snapshot");
+      edited = editOrganicPage(baseline, target.id, plan.edit.page_urls, markdown, plan.edit.set_id);
+    } else {
+      const id = plan.edit.snapshot_id;
+      const page = id && Object.hasOwn(baseline.snapshots, id) && baseline.snapshots[id];
+      if (!page || !Object.values(baseline.context).some(ids => ids.includes(page.id))) throw new Error("The edited snapshot must be in the frozen prompt context");
+      if (page.retrieval && page.business_id !== target.id) throw new Error("The organic edit must belong to the target business");
+      edited = withEditedSnapshot(baseline, page, markdown, plan.edit.set_id);
     }
     const report = await compareEdit({
-      run, prompts, target, baseline, edited: withEditedSnapshot(baseline, page, markdown, plan.edit.set_id),
+      run, prompts, target, baseline, edited,
       engines: plan.engines, orders: plan.orders, seed: plan.seed, fixture: false,
     });
-    print(report);
+    print({ mode: baseline.organic ? "ordinary_search_edit" : "frozen_source_edit", ...report });
     if ([...report.before, ...report.after].some(({ status }) => status === "error")) process.exitCode = 1;
   } else if (command === "compare" && first && second) {
     const repeatFile = rest[0] === "--target" ? undefined : rest[0];
@@ -254,7 +294,7 @@ async function main() {
       real_repeat_vs_real: repeat === undefined ? null : compareBaselines(real, repeat, targetId),
     });
   } else {
-    console.error("Usage: node --import tsx src/simulator/cli.ts demo | forecast-repeat <plan.json> | capture-organic <manifest.json> | prepare-organic <manifest.json> | prepare <manifest.json> | calibrate <plan.json> | run <plan.json> | compare <real.json> <simulated.json> [real-repeat.json] [--target <business-id>]");
+    console.error("Usage: node --import tsx src/simulator/cli.ts demo | forecast-repeat <plan.json> | capture-organic <manifest.json> | prepare-organic <manifest.json> | prepare-forced <manifest.json> | calibrate <plan.json> | predict <plan.json> | run <plan.json> | compare <real.json> <simulated.json> [real-repeat.json] [--target <business-id>]");
     process.exitCode = 1;
   }
 }

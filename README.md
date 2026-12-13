@@ -77,3 +77,5 @@ you use. See the [simulator commands](docs/2a-simulator.md) and
 
 Never commit API keys or the Bilt track guide PDF (it contains a client secret).
 Keys go in environment variables only (`STRING_API_KEY`, `OPENAI_API_KEY`, `ANTHROPIC_API_KEY`, `GEMINI_API_KEY`).
+
+For ordinary visibility prediction, use `npm run simulator -- predict <plan.json>` with the business’s approved questions and geography. The dashboard’s homepage edit test assumes homepage exposure. [Simulator commands and Quad example](docs/2a-simulator.md#predict-ordinary-visibility)

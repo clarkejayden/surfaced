@@ -5,7 +5,8 @@ import { fileURLToPath } from "node:url";
 import { findMentions, normalize, simulatedMentions } from "../scoring/match.js";
 import type { AnswerRecord, Business, EngineId, SimulateFn, Snapshot, SnapshotSet } from "../shared/types.js";
 import { modelGenerator, type Generator, type GeneratorRequest } from "./generate.js";
-import { editOrganicSnapshots } from "./organic.js";
+import { editOrganicSnapshots, observationId } from "./organic.js";
+import { recommendationLabels, recommendedBusinesses } from "./recommendations.js";
 import { resultFor } from "./results-cache.js";
 
 const defaultCache = fileURLToPath(new URL("../../cache/raw/simulated/", import.meta.url));
@@ -82,25 +83,36 @@ function buildSimulator(
   getBusinesses: () => Promise<Business[]>,
   { generators, cacheDir, appendedSourceIds }: Omit<SimulatorConfig, "businesses"> = {},
 ): SimulateFn {
-  return async (prompts, set, { engine, orders, seed }) => {
+  return async (prompts, set, { engine, orders, seed, runs }) => {
     if (!Number.isSafeInteger(orders) || orders < 1 || !Number.isSafeInteger(seed)) {
       throw new Error("Simulator requires positive integer orders and an integer seed");
     }
-    const pagesByPrompt = prompts.map(({ id }) => Object.hasOwn(set.context, id) ? set.context[id]! : []);
-    const businesses = pagesByPrompt.some((pages) => pages.length > 0) ? await getBusinesses() : [];
+    const indices = runs ?? Array.from({ length: orders }, (_, i) => i);
+    if (indices.some(i => !Number.isSafeInteger(i) || i < 0 || i >= orders) || new Set(indices).size !== indices.length) {
+      throw new Error("Invalid simulator run indices");
+    }
+    const businesses = Object.values(set.context).some(pages => pages.length) ? await getBusinesses() : [];
     const generator = generators?.[engine] ?? modelGenerator(engine);
     const directory = resolve(cacheDir ?? process.env.SIMULATOR_CACHE_DIR ?? defaultCache);
     const cacheOnly = process.env.CACHE_ONLY === "1";
-    const jobs = prompts.flatMap((prompt, index) => {
-      const ids = pagesByPrompt[index]!;
-      return Array.from({ length: orders }, async (_, run): Promise<AnswerRecord> => {
+    const jobs = prompts.flatMap(prompt => {
+      return indices.map(async (run): Promise<AnswerRecord> => {
         const record: AnswerRecord = {
           prompt: prompt.id, run, engine, source: "simulated", snapshot_set_id: set.id,
           status: "no_answer", businesses_mentioned_in_order: [], cited_urls: [], raw_text: "",
           created_at: new Date().toISOString(),
         };
-        if (!ids.length) return record;
         try {
+          const slot = set.organic?.slots[prompt.id]?.[run];
+          if (set.organic) record.organic_retrieval = { observation: slot?.observation, status: slot?.status ?? "missing" };
+          if (set.organic && (!slot || slot.query !== prompt.text ||
+              slot.observation !== observationId(set.organic.batch, prompt.id, prompt.text, set.organic.where, run) ||
+              !["partial", "ok"].includes(slot.status) || !Object.hasOwn(set.context, slot.observation))) {
+            throw new Error(`Organic retrieval ${slot?.status ?? "missing"} or mismatched observation`);
+          }
+          const contextKey = slot?.observation ?? prompt.id;
+          const ids = Object.hasOwn(set.context, contextKey) ? set.context[contextKey]! : [];
+          if (!ids.length) return record;
           // Position-based shuffle with a seed independent of snapshot IDs/content.
           const orderSeed = createHash("sha256").update(JSON.stringify([seed, prompt.id, run])).digest().readUInt32BE();
           const ordered = appendedSourceIds
@@ -110,6 +122,7 @@ function buildSimulator(
           const pages = ordered.map((id) => {
             if (!Object.hasOwn(set.snapshots, id)) throw new Error(`Missing frozen snapshot "${id}" for prompt "${prompt.id}"`);
             const page = set.snapshots[id]!;
+            if (slot && page.observation !== slot.observation) throw new Error("Snapshot belongs to a different search observation");
             const url = new URL(page.url);
             if (!["https:", "http:"].includes(url.protocol) || url.username || url.password) {
               throw new Error(`Invalid public URL on frozen snapshot "${id}"`);
@@ -128,7 +141,12 @@ function buildSimulator(
           return {
             ...record, ...answer,
             status: answer.raw_text ? "ok" : "no_answer",
-            businesses_mentioned_in_order: simulatedMentions(answer.raw_text, answer.cited_urls, businesses),
+            businesses_mentioned_in_order: slot ? [...new Set(recommendationLabels(answer.raw_text, answer.cited_urls)
+              .flatMap(({ name, url, excerpt }) => {
+                const cited = pages.find(p => p.url === url && foldWhitespace(p.markdown).includes(excerpt));
+                if (!cited) throw new Error("Missing cited evidence for recommendation");
+                return recommendedBusinesses(name, url, cited.markdown, businesses);
+              }))] : simulatedMentions(answer.raw_text, answer.cited_urls, businesses),
           };
         } catch (error) {
           return { ...record, status: "error", error: error instanceof Error ? error.message : "Simulator generation failed" };
@@ -162,7 +180,7 @@ export function seededShuffle<T>(items: T[], seed: number): T[] {
 
 /** Copy a snapshot set with one page replaced: the counterfactual "after" set. */
 export function withEditedSnapshot(set: SnapshotSet, original: Snapshot, markdown: string, newSetId: string): SnapshotSet {
-  if (original.retrieval || (Object.hasOwn(set.snapshots, original.id) && set.snapshots[original.id]?.retrieval)) {
+  if (set.organic || original.retrieval || (Object.hasOwn(set.snapshots, original.id) && set.snapshots[original.id]?.retrieval)) {
     return editOrganicSnapshots(set, original, markdown, newSetId);
   }
   const edited: Snapshot = {

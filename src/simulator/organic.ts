@@ -1,5 +1,6 @@
 import { createHash } from "node:crypto";
-import type { Snapshot, SnapshotKind, SnapshotSet } from "../shared/types.js";
+import type { Prompt, Snapshot, SnapshotKind, SnapshotSet } from "../shared/types.js";
+import type { Where } from "../engines/string.js";
 import { isGoogleDirectionsUrl, listingKind } from "./listing-urls.js";
 
 const ownerKinds = new Set<SnapshotKind>(["own_site", "yelp", "google_business_profile"]);
@@ -55,6 +56,19 @@ function coordinates(input: unknown) {
       (radius === undefined || (typeof radius === "number" && radius >= 0 && Number.isFinite(radius)))) {
     return { latitude, longitude, radius };
   }
+}
+
+/** Only these geography fields can reach String, including for JSON manifests. */
+export function searchGeography(input: unknown): Where {
+  const value = record(input);
+  const location = clean(value?.location);
+  const coords = coordinates(value?.coordinates);
+  if ((!location && !coords) || (value?.coordinates && !coords)) throw new Error("Provide valid search geography");
+  return { ...(location && { location }), ...(coords && { coordinates: coords }) };
+}
+
+export function observationId(batch: string, prompt: string, query: string, where: Where, run: number) {
+  return createHash("sha256").update(JSON.stringify([batch, prompt, query, searchGeography(where), run])).digest("hex");
 }
 
 function pageAnnotations(input: unknown) {
@@ -200,5 +214,66 @@ export function editOrganicSnapshots(set: SnapshotSet, original: Snapshot, markd
       return editedId;
     }),
   ]));
-  return { id: newSetId, context, snapshots };
+  return { ...set, id: newSetId, context, snapshots };
+}
+
+/** Import each observation into an isolated context, including explicit missing/error slots. */
+export function prepareOrganicSlots(id: string, prompts: Prompt[], input: unknown, pages?: unknown) {
+  const capture = record(input);
+  const orders = Number(capture?.orders);
+  const batch = clean(capture?.batch);
+  if (!id.trim() || capture?.format !== "organic-slots-v1" || !batch || !Array.isArray(capture.slots) ||
+      !Number.isSafeInteger(orders) || orders < 1) throw new Error("Invalid organic capture batch");
+  if (!Array.isArray(prompts) || !prompts.length || new Set(prompts.map(p => p.id)).size !== prompts.length ||
+      prompts.some(p => !p.id?.trim() || !p.text?.trim())) throw new Error("Provide distinct approved prompts");
+  const where = searchGeography(capture.where);
+  const slots: NonNullable<SnapshotSet["organic"]>["slots"] = Object.create(null);
+  const set: SnapshotSet = { id, context: Object.create(null), snapshots: {}, organic: { batch, where, orders, slots } };
+  const captures = new Map<string, Record<string, unknown>>();
+  for (const entry of capture.slots) {
+    const row = record(entry);
+    const key = clean(row?.observation);
+    if (!row || !key || captures.has(key)) throw new Error("Invalid or duplicate organic observation");
+    captures.set(key, row);
+  }
+  pageAnnotations(pages);
+  const coverage = [];
+  for (const prompt of prompts) {
+    const observations = slots[prompt.id] = [] as typeof slots[string];
+    for (let run = 0; run < orders; run++) {
+      const observation = observationId(batch, prompt.id, prompt.text, where, run);
+      const row = captures.get(observation);
+      captures.delete(observation);
+      if (row && (row.prompt !== prompt.id || row.run !== run || row.query !== prompt.text ||
+          !["ok", "error"].includes(String(row.status)))) throw new Error("Organic observation identity mismatch");
+      let status: typeof observations[number]["status"] = row ? "error" : "missing";
+      set.context[observation] = [];
+      if (row?.status === "ok") {
+        if (JSON.stringify(searchGeography(row)) !== JSON.stringify(where)) throw new Error("Organic geography mismatch");
+        const { set: one, coverage: [stats] } = prepareOrganic(id, [{ ...prompt, id: observation }], { [observation]: row }, pages);
+        for (const page of Object.values(one.snapshots)) set.snapshots[page.id] = { ...page, observation };
+        const ids = set.context[observation] = one.context[observation]!;
+        const incomplete = (row.results as unknown[]).some(r => !canonicalOrganicUrl(record(r)?.url)) ||
+          (row.places as unknown[]).some(p => !canonicalOrganicUrl(record(p)?.mapsUrl) && !canonicalOrganicUrl(record(p)?.url));
+        status = ids.length ? incomplete ? "partial" : "ok" : (stats!.skippedResults || stats!.skippedPlaces) ? "error" : "ok";
+        coverage.push({ ...stats, prompt: prompt.id, run, observation, status });
+      } else {
+        coverage.push({ prompt: prompt.id, run, observation, status, error: row?.error });
+      }
+      observations.push({ query: prompt.text, observation, status });
+    }
+  }
+  if (captures.size) throw new Error("Unexpected organic observation for this prompt grid, geography or batch");
+  return { set, coverage };
+}
+
+/** Edit only observed bodies of the exact page or explicitly verified equivalent URLs. */
+export function editOrganicPage(set: SnapshotSet, businessId: string, urls: string[], markdown: string, id: string) {
+  if (!set.organic || !urls.length || urls.some(url => !canonicalOrganicUrl(url))) throw new Error("Provide organic set and exact edit URLs");
+  let edited = { ...set, id };
+  for (const url of new Set(urls.map(canonicalOrganicUrl))) {
+    const page = Object.values(set.snapshots).find(p => p.url === url && p.business_id === businessId && editable(p));
+    if (page) edited = editOrganicSnapshots(edited, page, markdown, id);
+  }
+  return edited;
 }

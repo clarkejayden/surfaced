@@ -93,7 +93,23 @@ without provider credentials and surfaces misses without opening a model connect
 results can vary even with low-variance settings. Reuse the cache to reproduce
 the same generated records.
 
-## Prepare the organic baseline
+## Predict ordinary visibility
+
+From a checkout with dependencies installed, run the approved questions through located ordinary search and both frozen-source readers:
+
+```sh
+SURFACED_STRING_MCP=1 npm run --silent simulator -- predict docs/quad-organic/ordinary.json
+```
+
+The plan specifies the prompt and registry files, geography, batch name, engines, order count and seed. Copy it for another business. Put output under `cache/raw/` for private storage. Each question and repeat has a durable observation ID. The two readers share that observation. Search receives the exact question and geography. Target URLs in `pages` annotate retrieved pages for edits. Readers see the ranked source text and URLs. A third-party citation can support a recommendation. Target and competitor identities are matched on selected labels with cited evidence for ambiguous names.
+
+Use a new batch name to collect another observation window. The upstream provider may cache replies. Set `CACHE_ONLY=1` for offline replay. For a staged freeze, use the Quad manifests in the [comparison runbook](quad-organic/README.md). `predict` accepts that frozen set via `baseline`. Its output includes retrieval status per reader slot, answer status and scorable denominators. Unresolved ranked destinations yield partial coverage when usable sources remain. Missing and wholly unusable observations yield errors.
+
+For paired edits pass a frozen baseline and `edit: { "page_urls": ["https://example.com/"], "markdown_file": "after.md", "set_id": "after" }` to `run`. Include any verified equivalent URLs in both the page annotations and edit list. Only matching fetched bodies change. All other slots reuse the original answers, including failures. The paired lift denominator contains slots scorable on both sides. With no matching page the pair has identical outcomes, and reports zero lift when a pair is scorable.
+
+Jayden’s homepage-included test uses `prepare-forced` (legacy alias `prepare`) and `run`, or the dashboard’s homepage edit test. The [Quad 2b handoff](../cache/exports/quad/2a/README.md) supplies the existing frozen sets and tournament smoke.
+
+## Import a legacy single-capture organic baseline
 
 Export the shared `Prompt[]` and capture ordinary localized Google results
 through String (`engine: "google"`) for the exact same queries. For a fast run,

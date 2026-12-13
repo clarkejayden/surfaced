@@ -256,8 +256,7 @@ export function Dashboard({ d, onHome, onOpen }: { d: DashboardData; onHome: () 
           <p className="how-box" id="how-box" hidden={!howOpen}>
             We asked {v.engines.map((e) => ENGINE[e]).join(" and ")} {v.prompts} questions guests ask
             {v.runs_per_prompt > 1 ? `, ${v.runs_per_prompt} times each` : ""}, and counted the answers that name you.
-            {v.rows.error ? ` ${v.rows.error} answers failed and aren't counted.` : ""} Facts are scored separately. Numbers marked predicted come from our
-            simulator, which reads the same pages AI cites.
+            {v.rows.error ? ` ${v.rows.error} answers failed and aren't counted.` : ""} Facts are scored separately. Homepage edit predictions assume the simulator reads your homepage alongside frozen sources.
           </p>
         </main>
       </div>
@@ -681,7 +680,7 @@ function Fixes({ d, selected, onSelect }: { d: DashboardData; selected?: string;
             <label htmlFor="own">Or test your own change</label>
             <textarea id="own" rows={2} placeholder="e.g. Add to the website: “Kitchen open until midnight on Fridays and Saturdays.”" value={own} onChange={(e) => setOwn(e.target.value)} />
             <button className="sm-btn dark" id="own-go" disabled={busy} onClick={() => void test(own)}>
-              Test it
+              Test with homepage included
             </button>
             <p className="fine" id="own-msg">
               {msg}
@@ -788,7 +787,7 @@ function FixDetail({
         )}
         {after === undefined && !f.what_if && (
           <button className="sm-btn" onClick={onTest}>
-            Test this in the simulator
+            Test with homepage included
           </button>
         )}
       </div>
