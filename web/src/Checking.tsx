@@ -14,6 +14,7 @@ import type { Activity } from "../../src/pipeline/activity.js";
 import type { DashboardData } from "../../src/pipeline/dashboard.js";
 import type { ProgressEvent } from "../../src/shared/types.js";
 import { followRun, startRun } from "./api.js";
+import type { ProfileId } from "../../src/pipeline/profiles.js";
 import { AgentActivity, type AgentActivityItem } from "@/components/agents/agent-activity";
 import { cn } from "@/lib/utils";
 
@@ -22,6 +23,8 @@ export interface CheckRun {
   website?: string;
   sample?: boolean;
   mode?: "fast" | "full";
+  /** The kind of place (restaurant, experience, quad); unset: chosen from the name. */
+  profile?: ProfileId;
 }
 
 type Answer = Extract<Activity, { kind: "answer" }>;
@@ -176,7 +179,7 @@ export function Checking({ run, onDone, onFail }: { run: CheckRun; onDone: (d: D
     (async () => {
       try {
         // A full audit collects new data, so it always asks AI fresh (a quick check may reuse cached answers).
-        const { run_id } = await startRun(run.business, { website: run.website, sample: run.sample, mode: run.mode, fresh: run.mode === "full" });
+        const { run_id } = await startRun(run.business, { website: run.website, sample: run.sample, mode: run.mode, fresh: run.mode === "full", profile: run.profile });
         const data = await followRun(run_id, onEvent);
         if (cancelled) return;
         window.clearInterval(tick);

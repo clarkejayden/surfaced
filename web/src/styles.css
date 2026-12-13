@@ -30,7 +30,8 @@ html { scroll-behavior: smooth; scroll-padding-top: 110px; }
 body { margin: 0; font: 400 16px/1.5 var(--sans); color: var(--ink); background: var(--bg); -webkit-font-smoothing: antialiased; }
 body.locked { overflow: hidden; }
 a { color: inherit; }
-button { font: inherit; color: inherit; cursor: pointer; }
+/* In the base layer so component utilities (beUI's text-primary-foreground) can override it. */
+@layer base { button { font: inherit; color: inherit; cursor: pointer; } }
 .mono { font-family: var(--mono); letter-spacing: -0.01em; }
 .ic { width: 24px; height: 24px; flex: none; }
 .ic.sm { width: 18px; height: 18px; }
@@ -612,3 +613,6 @@ img { max-width: 100%; }
   .pill-btn, .sm-btn, .act, .rail nav a, .rail-new { min-height: 44px; }
   .sb-in .pill-btn { min-height: 40px; }
 }
+
+/* Start page: clarifying questions after the lookup (beUI Approval Card). */
+.s-clarify { margin-top: 14px; max-width: 560px; text-align: left; }

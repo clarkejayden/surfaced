@@ -13,6 +13,8 @@
  * Netlify Blobs ("watch") on Netlify, memory locally.
  */
 
+import type { ProfileId } from "./profiles.js";
+
 export const MAX_WATCHES = 50;
 export const RUN_PER_HOUR = 5;
 export const DEFAULT_DAY = 5; // Friday (0 = Sunday)
@@ -22,6 +24,8 @@ export interface Watch {
   business_id: string;
   business_name: string;
   website?: string;
+  /** Which kind of check to run (restaurant, experience, quad). Older watches have none: chosen by name. */
+  profile?: ProfileId;
   weekly: boolean;
   /** 0 = Sunday … 6 = Saturday, New York time. */
   day: number;
@@ -83,7 +87,7 @@ export async function listWatches(): Promise<Watch[]> {
  */
 export async function setWatch(
   businessId: string,
-  change: { weekly?: boolean; day?: number; hour?: number; business_name?: string; website?: string },
+  change: { weekly?: boolean; day?: number; hour?: number; business_name?: string; website?: string; profile?: ProfileId },
 ): Promise<Watch | null> {
   const was = await getWatch(businessId);
   const name = change.business_name ?? was?.business_name;
@@ -94,6 +98,7 @@ export async function setWatch(
     business_id: businessId,
     business_name: name,
     website: change.website ?? was?.website,
+    profile: change.profile ?? was?.profile,
     weekly: change.weekly ?? was?.weekly ?? true,
     day,
     hour,
@@ -106,10 +111,10 @@ export async function setWatch(
 }
 
 /** After a business's first live check: watch it weekly by default (within the cap). */
-export async function ensureWatch(businessId: string, businessName: string, website?: string): Promise<Watch | null> {
+export async function ensureWatch(businessId: string, businessName: string, website?: string, profile?: ProfileId): Promise<Watch | null> {
   if (await getWatch(businessId)) return null;
   if ((await listWatches()).filter((w) => w.weekly).length >= MAX_WATCHES) return null;
-  return setWatch(businessId, { weekly: true, business_name: businessName, website });
+  return setWatch(businessId, { weekly: true, business_name: businessName, website, profile });
 }
 
 /** Watches due now, oldest first, up to RUN_PER_HOUR; each is moved to its next week before it runs. */

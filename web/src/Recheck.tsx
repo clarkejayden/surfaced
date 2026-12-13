@@ -35,7 +35,7 @@ export function Recheck({ d, onOpen, onChecked }: { d: DashboardData; onOpen: (d
   const run = async () => {
     setState({ kind: "running", done: 0, of: 0 });
     try {
-      const { run_id } = await startRun(me, { website: d.business.website, sample: d.source === "sample", mode: "fast", fresh: true });
+      const { run_id } = await startRun(me, { website: d.business.website, sample: d.source === "sample", mode: "fast", fresh: true, profile: d.profile });
       const data = await followRun(run_id, (e: ProgressEvent) => {
         const a = e.data as { kind?: string; done?: number; of?: number; total?: number } | undefined;
         if (a?.kind === "plan" && a.total) setState({ kind: "running", done: 0, of: a.total });

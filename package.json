@@ -23,6 +23,7 @@
     "sync-audits": "tsx scripts/sync-audits.ts"
   },
   "dependencies": {
+    "@floating-ui/dom": "^1.8.0",
     "@netlify/blobs": "^11.1.13",
     "@netlify/server": "^0.2.1",
     "clsx": "^2.1.1",
