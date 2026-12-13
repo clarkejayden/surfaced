@@ -21,6 +21,10 @@
  *   POST /api/monitor/:business/watch    -> { weekly?, day?, hour?, business_name?, website? } weekly schedule
  *   POST /api/monitor/run-due            -> start the weekly checks that are due (hourly scheduled function)
  *   POST /api/facts/:business { draft, facts } -> confirm the owner's facts, save them, check AI against them now
+ *   GET  /api/journey/:business          -> the fix journey: { journey, step, recheck_at }
+ *   POST /api/journey/:business { business_name, change, url, phrase?, ... } -> "I've made my change": start it and look for it now
+ *   POST /api/journey/:business/verify   -> look again for the change on the page and in Google
+ *   DELETE /api/journey/:business        -> start over (a new change)
  *   POST /api/runs/:id/answer { question_id, value } -> answer the question a run is waiting on (the agent's, inside the check)
  *   POST /api/simulate { report, text }  -> predicted before/after for an owner's change (2a simulator)
  *
@@ -341,12 +345,61 @@ export default async (req: Request) => {
   if (url.pathname === "/api/monitor/run-due" && req.method === "POST") {
     const [{ claimDue }, store] = await Promise.all([import("../../src/pipeline/watch.js"), import("../../src/pipeline/audit-store.js")]);
     const due = await claimDue();
+    // Fix journeys: look again for changes not yet confirmed, and re-check the ones Google has picked up.
+    const journey = await import("../../src/pipeline/journey.js");
+    const ready = await journey.advanceJourneys(await journey.stringCheckers()).catch((err) => {
+      console.error("[journey] couldn't advance:", err instanceof Error ? err.message : err);
+      return [];
+    });
+    for (const j of ready) {
+      void runOnboarding({ business: j.business_name, website: j.website, profile: j.profile, grid: j.grid, mode: "fast", fresh: true, onBatch: (b) => store.saveBatch(b) }).catch((err) =>
+        console.error(`[journey] ${j.business_id} re-check failed:`, err instanceof Error ? err.message : err),
+      );
+    }
     for (const w of due) {
       void runOnboarding({ business: w.business_name, website: w.website, profile: w.profile, grid: w.grid, mode: "fast", fresh: true, onBatch: (b) => store.saveBatch(b) }).catch((err) =>
         console.error(`[weekly] ${w.business_id} failed:`, err instanceof Error ? err.message : err),
       );
     }
-    return json({ started: due.map((w) => w.business_id) });
+    return json({ started: due.map((w) => w.business_id), rechecked: ready.map((j) => j.business_id) });
+  }
+
+  // The fix journey: make the change, it's live, Google has it, then the re-check.
+  const jr = url.pathname.match(/^\/api\/journey\/([a-z0-9_-]+)(\/verify)?$/);
+  if (jr) {
+    const id = jr[1]!;
+    const journey = await import("../../src/pipeline/journey.js");
+    const view = (j: Awaited<ReturnType<typeof journey.getJourney>>) => json({ journey: j, step: journey.currentStep(j), recheck_at: j ? journey.recheckAt(j) : null });
+    if (req.method === "GET" && !jr[2]) return view(await journey.getJourney(id));
+    if (req.method === "DELETE" && !jr[2]) {
+      await journey.clearJourney(id);
+      return view(null);
+    }
+    if (req.method === "POST" && jr[2]) {
+      const j = await journey.getJourney(id);
+      if (!j) return json({ error: "Tell us about your change first." }, 400);
+      return view(await journey.putJourney(await journey.verifyJourney(j, await journey.stringCheckers())));
+    }
+    if (req.method === "POST") {
+      const body = (await req.json().catch(() => ({}))) as Record<string, unknown>;
+      const page = typeof body.url === "string" ? body.url.trim() : "";
+      const name = typeof body.business_name === "string" ? body.business_name.trim().slice(0, 120) : "";
+      const change = typeof body.change === "string" ? body.change.trim().slice(0, 300) : "";
+      if (!name || !change || !/^https?:\/\/\S+$/.test(page)) return json({ error: "Say what you changed and on which page (a full web address)." }, 400);
+      const phrase = typeof body.phrase === "string" ? body.phrase.trim().slice(0, 120) || undefined : undefined;
+      const started = {
+        business_id: id,
+        business_name: name,
+        website: typeof body.website === "string" && /^https?:\/\//.test(body.website) ? body.website : undefined,
+        profile: isProfileId(body.profile) ? body.profile : undefined,
+        grid: parseGrid(body.grid),
+        change,
+        url: page,
+        phrase,
+        changed_at: new Date().toISOString(),
+      };
+      return view(await journey.putJourney(await journey.verifyJourney(started, await journey.stringCheckers())));
+    }
   }
 
   // Monitoring: history and alerts from a business's saved checks, and the weekly schedule.
