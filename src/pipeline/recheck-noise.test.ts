@@ -3,7 +3,7 @@ import { readFile } from "node:fs/promises";
 import { test } from "node:test";
 import { rng, score, type RawAnswer, type Scored } from "../eval/real-variance.js";
 import type { Business, Prompt } from "../shared/types.js";
-import { ANSWER_AGREEMENT, changeNoise, judgeChange, namingRate, type QuestionShape } from "./recheck-noise.js";
+import { ANSWER_AGREEMENT, changeNoise, estimateAgreement, judgeChange, namingRate, type QuestionShape } from "./recheck-noise.js";
 import { Roster } from "./roster.js";
 
 const shape = (questions: number, before: number, after: number): QuestionShape[] => Array.from({ length: questions }, () => ({ before, after }));
@@ -64,6 +64,18 @@ test("no move, or too few questions to tell", () => {
   const one = judgeChange({ questions: shape(1, 1, 1), before: 0, after: 1, rate: 0.3 });
   assert.equal(one.verdict, "normal_variation");
   assert.deepEqual(one.needed, { up: null, down: null });
+});
+
+test("a business's own repeat answers set its noise, pulled toward the measured average", () => {
+  const q = (yes: number, answers: number) => ({ yes, answers });
+  // No question asked twice: nothing to go on but the Quad figure.
+  assert.ok(Math.abs(estimateAgreement([q(1, 1), q(0, 1), q(0, 1)], 0.3) - ANSWER_AGREEMENT) < 1e-9);
+  // 50 questions x 3 answers at 30%: always agreeing reads steadier, often split reads flippier.
+  const steady = estimateAgreement([...Array(15)].map(() => q(3, 3)).concat([...Array(35)].map(() => q(0, 3))), 0.3);
+  const flippy = estimateAgreement([...Array(45)].map(() => q(1, 3)).concat([...Array(5)].map(() => q(0, 3))), 0.3);
+  assert.ok(steady > 0.8 && flippy < 0.2, `steady ${steady.toFixed(2)}, flippy ${flippy.toFixed(2)}`);
+  // Steadier answers mean a smaller move stands out.
+  assert.ok(changeNoise(shape(10, 3, 1), 0.3, steady).up! < changeNoise(shape(10, 3, 1), 0.3, flippy).up!);
 });
 
 // Against the measured noise: real Google AI Mode and ChatGPT answers for Quad's 50 questions,
@@ -147,7 +159,10 @@ test("on real unchanged answers, under 5% of re-checks are called likely real", 
         // The baseline rate comes from every answer in the before check, as compareChecks does.
         const base = (B.report ? prompts : pick).map((q) => at.get(q)!.b);
         const rate = namingRate(base.reduce((s, xs) => s + named(xs), 0), base.reduce((s, xs) => s + xs.length, 0));
-        const v = judgeChange({ questions: pick.map((q) => ({ before: at.get(q)!.b.length, after: at.get(q)!.a.length })), before, after, rate });
+        // So does the business's own agreement, from its repeat answers within each check.
+        const repeats = [...base, ...pick.map((q) => at.get(q)!.a)].map((xs) => ({ yes: named(xs), answers: xs.length }));
+        const agreement = estimateAgreement(repeats, rate);
+        const v = judgeChange({ questions: pick.map((q) => ({ before: at.get(q)!.b.length, after: at.get(q)!.a.length })), before, after, rate, agreement });
         draws++;
         if (v.verdict === "likely_real") alarms++;
       }

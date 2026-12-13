@@ -12,7 +12,7 @@
  * "likely_real" only when the change is bigger than unchanged checks of the same
  * shape reach 95% of the time (see recheck-noise.ts).
  */
-import { judgeChange, namingRate, type QuestionShape, type Verdict } from "./recheck-noise.js";
+import { estimateAgreement, judgeChange, namingRate, type QuestionShape, type RepeatCount, type Verdict } from "./recheck-noise.js";
 
 export type { Verdict } from "./recheck-noise.js";
 
@@ -50,10 +50,13 @@ export interface Recheck {
   needed: { up: number | null; down: number | null };
   /** How often unchanged checks of this shape move this far or further in this direction (1 when nothing moved). */
   chance: number;
+  /** How alike this business's repeat answers to one question are (0-1), used for the noise: its own, pulled toward the measured average. */
+  agreement: number;
 }
 
 interface Side {
   named: boolean;
+  yes: number;
   answers: number;
   prompt: string;
   others: string[];
@@ -71,7 +74,7 @@ function byQuestion(answers: AnswerLike[], me: string): Map<string, Side> {
   return new Map(
     [...out].map(([id, q]) => [
       id,
-      { named: q.yes * 2 > q.all, answers: q.all, prompt: q.prompt, others: [...q.others].sort((x, y) => y[1] - x[1]).map(([n]) => n) },
+      { named: q.yes * 2 > q.all, yes: q.yes, answers: q.all, prompt: q.prompt, others: [...q.others].sort((x, y) => y[1] - x[1]).map(([n]) => n) },
     ]),
   );
 }
@@ -99,8 +102,12 @@ export function compareChecks(before: AnswerLike[], after: AnswerLike[], me: str
   // The business's usual naming rate is the before check's, over all its answers: that is the
   // baseline "nothing changed" is measured against, and it can't be inflated by a real change.
   const rate = namingRate(before.filter((x) => x.named_target).length, before.length);
+  // How steady this business's answers are, from questions asked more than once within either check
+  // (every question in the before check, the shared ones after): repeats on one side are pure noise.
+  const repeats: RepeatCount[] = [...b.values(), ...shared.map((id) => a.get(id)!)].map((q) => ({ yes: q.yes, answers: q.answers }));
+  const agreement = estimateAgreement(repeats, rate);
   const v = shared.length
-    ? judgeChange({ questions: shape, before: nb, after: na, rate })
+    ? judgeChange({ questions: shape, before: nb, after: na, rate, agreement })
     : { verdict: "normal_variation" as const, reason: "No questions in common, so nothing to compare.", needed: { up: null, down: null }, chance: 1 };
   return {
     questions: shared.length,
@@ -113,5 +120,6 @@ export function compareChecks(before: AnswerLike[], after: AnswerLike[], me: str
     reason: v.reason,
     needed: v.needed,
     chance: v.chance,
+    agreement,
   };
 }

@@ -58,3 +58,16 @@ test("a business never named in a full report: one mention in a quick re-check i
   const r = compareChecks(report, quick, "Pastis");
   assert.deepEqual([r.questions, r.before, r.after, r.verdict], [10, 0, 1, "likely_real"]);
 });
+
+test("a full report's repeat answers set the business's own noise", () => {
+  const qs = Array.from({ length: 50 }, (_, i) => `q${i}`);
+  // Named for 15 of 50 questions, every one of 3 answers agreeing: a steady business.
+  const steady = qs.flatMap((q, i) => [0, 1, 2].map(() => ans(q, i < 15 ? ["Pastis"] : ["Sirrah"])));
+  // Same rate, but questions split 1 of 3 or 2 of 3: a flippy one.
+  const flippy = qs.flatMap((q, i) => [0, 1, 2].map((run) => ans(q, (i + run) % 10 < 3 ? ["Pastis"] : ["Sirrah"])));
+  const quick = qs.slice(0, 10).map((q) => ans(q, ["Pastis"]));
+  const s = compareChecks(steady, quick, "Pastis");
+  const f = compareChecks(flippy, quick, "Pastis");
+  assert.ok(s.agreement > f.agreement, `steady ${s.agreement.toFixed(2)}, flippy ${f.agreement.toFixed(2)}`);
+  assert.ok(s.needed.up! <= f.needed.up!);
+});

@@ -13,8 +13,9 @@
  *   questions almost always name it, some almost never, a few are a coin flip.
  * - Those chances follow a Beta distribution whose average is the business's
  *   naming rate (from the before check, its baseline) and whose spread comes from
- *   real data: how often two answers to the same question agree
- *   (ANSWER_AGREEMENT, measured on the Quad export).
+ *   how often two answers to the same question agree: the business's own repeat
+ *   answers when a check asked questions more than once (estimateAgreement),
+ *   pulled toward ANSWER_AGREEMENT, measured on the Quad export.
  * - A side counts a question as named when most of its answers name the
  *   business, as compareChecks does. More answers per side means a steadier
  *   majority, so less noise.
@@ -131,9 +132,43 @@ export function changeNoise(questions: QuestionShape[], rate: number, agreement 
   return { dist, up, down };
 }
 
-/** How often a business is named, from answers on both sides: (named + ½) / (answers + 1), so never-named gives a small rate, not zero. */
+/** How often a business is named, from the baseline's answers: (named + ½) / (answers + 1), so never-named gives a small rate, not zero. */
 export function namingRate(named: number, answers: number): number {
   return (named + 0.5) / (answers + 1);
+}
+
+/** One question on one side: how many of its answers name the business. */
+export interface RepeatCount {
+  yes: number;
+  answers: number;
+}
+
+/**
+ * How much the business's own repeat answers count against ANSWER_AGREEMENT, in
+ * pairs of answers to the same question: with fewer pairs than this, the Quad
+ * figure weighs more; a full 50 x 3 report (150 pairs) mostly speaks for itself.
+ */
+export const AGREEMENT_PRIOR_PAIRS = 50;
+
+/**
+ * This business's own agreement between repeat answers, from questions asked
+ * more than once on a side (pairs within one check, so a real change between
+ * checks doesn't count as noise). Each pair of answers to one question either
+ * agrees or not; the share that disagree, against what a fresh coin flip at
+ * `rate` would give, is 1 − agreement. It is pulled toward ANSWER_AGREEMENT by
+ * AGREEMENT_PRIOR_PAIRS, so a check with no repeats just gets the Quad figure.
+ */
+export function estimateAgreement(questions: RepeatCount[], rate: number, prior = ANSWER_AGREEMENT, weight = AGREEMENT_PRIOR_PAIRS): number {
+  const r = Math.min(Math.max(rate, 1e-9), 1 - 1e-9);
+  const coin = 2 * r * (1 - r);
+  let disagree = 0;
+  let pairs = 0;
+  for (const q of questions) {
+    disagree += q.yes * (q.answers - q.yes);
+    pairs += (q.answers * (q.answers - 1)) / 2;
+  }
+  const flip = (disagree + weight * coin * (1 - prior)) / (pairs + weight);
+  return Math.min(0.95, Math.max(0.05, 1 - flip / coin));
 }
 
 export type Verdict = "likely_real" | "normal_variation";
@@ -148,10 +183,10 @@ export interface ChangeVerdict {
   chance: number;
 }
 
-export function judgeChange(input: { questions: QuestionShape[]; before: number; after: number; rate: number }): ChangeVerdict {
-  const { questions, before, after, rate } = input;
+export function judgeChange(input: { questions: QuestionShape[]; before: number; after: number; rate: number; agreement?: number }): ChangeVerdict {
+  const { questions, before, after, rate, agreement = ANSWER_AGREEMENT } = input;
   const n = questions.length;
-  const noise = changeNoise(questions, rate);
+  const noise = changeNoise(questions, rate, agreement);
   const d = after - before;
   let chance = 1;
   if (d > 0) chance = noise.dist.slice(n + d).reduce((s, p) => s + p, 0);
