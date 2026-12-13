@@ -275,7 +275,7 @@ export function Start({ error, onCheck }: { error?: string; onCheck: (run: Check
       </main>
       <footer className="s-foot">
         <Brand />
-        <span>Made in New York for the Meatpacking District.</span>
+        <span>Made in New York for New York.</span>
         <span>
           Illustrations:{" "}
           <a href="https://undraw.co" rel="noopener">

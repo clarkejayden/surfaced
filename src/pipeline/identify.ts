@@ -15,7 +15,7 @@ import type Anthropic from "@anthropic-ai/sdk";
 import { fetchMarkdown, searchPlaces, type SearchPlace } from "../engines/string.js";
 import type { Activity, QuestionOption } from "./activity.js";
 import { kindFromCategory, lookupBusiness } from "./lookup.js";
-import { parseGrid, PROFILES, type CustomGrid, type ProfileId } from "./profiles.js";
+import { parseGrid, type CustomGrid, type ProfileId } from "./profiles.js";
 
 export interface Identity {
   /** The business's name as it appears on Google Maps (with the location, when that's part of it). */
@@ -55,7 +55,6 @@ const KINDS: Record<Exclude<ProfileId, "quad">, string> = {
 };
 
 const coverage = (["restaurant", "experience"] as const).map((id) => `- ${id}: ${KINDS[id]}`).join("\n");
-const example = PROFILES.restaurant.prompts.filter((p) => p.fast_mode).slice(0, 4).map((p) => `“${p.text}”`).join(", ");
 
 // TODO(human): tune when the agent should ask the owner rather than decide.
 const WHEN_TO_ASK = `Ask the owner only when you can't tell from what you know and what you find:
@@ -78,9 +77,11 @@ ${WHEN_TO_ASK}
 
 Questions are shown inside the live check as a short card with one-tap options: give each option a short label (a location's name, a kind of place) and a one-line description (an address, a category, a rating). The owner can always pick "None of these".
 
+Before start_check, find out what this place is known for: read its website (the homepage, and its menu or about page if one is linked). Note its kind or cuisine, its signature dishes or experiences, price, vibe, when it's busiest (brunch, late night…), and the landmarks around it.
+
 When you're sure, call start_check. With it, set up what we ask AI for this business:
 - The area: the neighbourhood the business is in, as customers would name it (e.g. "Greenwich Village"), and its centre's latitude and longitude. We ask AI from there.
-- 10 questions real customers would put to Google or ChatGPT when looking for a place like this one in that area, without naming the business. Five short searches and five longer, conversational ones. Cover the main reasons people pick a place like this. For a restaurant, our generic ones look like ${example}; yours should fit this business (a slice shop gets asked about slices, not date night). Give each a short "intent" that finishes the sentence "AI never suggests you for…", e.g. "a quick slice".
+- 10 questions real customers would put to Google or ChatGPT when looking for a place like this one in that area, without naming the business. Each one about a different reason someone would choose this place: its kind or cuisine, a signature dish or experience, an occasion, a time of day, a group size, price, a nearby landmark, the vibe, a dietary need when it fits. At most one about dates or romance. Lean on what this place is actually good at, so whether AI names it tells the owner something. Five short searches, as people type them, and five longer, conversational ones, as people ask ChatGPT. Give each a short "intent" that finishes the sentence "AI never suggests you for…", e.g. "a quick slice".
 - 2 or 3 Google Maps searches that find the places competing for the same customers nearby (e.g. "pizza"). Keep any text you write between tool calls to one short sentence: the owner sees it as a step in the check.`;
 
 const tools: Anthropic.Beta.BetaTool[] = [
