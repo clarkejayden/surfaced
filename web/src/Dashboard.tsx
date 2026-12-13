@@ -9,7 +9,7 @@ import { useEffect, useMemo, useRef, useState, type ReactNode } from "react";
 import type { AnswerView, DashboardData, FixView, Insight } from "../../src/pipeline/dashboard.js";
 import { simulateChange } from "./api.js";
 import { renderMarkdown } from "./md.js";
-import { countTo, growBars, reveal, sheetIn, tactile } from "./motion.js";
+import { countTo, growBars, sheetIn, tactile } from "./motion.js";
 import { mountPlan, type PlanVerdict } from "./plan-view.js";
 import { cap, ENGINE, fixIcon, greeting, host, icon, initials, INSIGHT_ICON, signed } from "./shared.js";
 import { type CitationItem, Citations } from "@/components/agents/citations";
@@ -62,12 +62,11 @@ export function Dashboard({ d, onHome, onOpen }: { d: DashboardData; onHome: () 
     ...(d.insights.length ? [{ id: "p-why", label: "Why others get picked" }] : []),
     ...(d.fact_draft || d.facts || d.accuracy ? [{ id: "p-facts", label: "Your facts" }] : []),
   ];
-  const pageN = (id: string) => pages.findIndex((p) => p.id === id) + 1;
   useEffect(() => {
     document.body.className = "app";
     window.scrollTo({ top: 0 });
     growBars(".br-bar i");
-    reveal(".rh, .tiles, .next, .block");
+    // Sections enter with their page (ReportPages: .rp-in), not one by one.
     tactile(".act, .tile, .seg button, .fix-opt, .sm-btn, .rail a, .rail-new, .next");
     const onKey = (e: KeyboardEvent) => {
       if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === "k") {
@@ -109,7 +108,7 @@ export function Dashboard({ d, onHome, onOpen }: { d: DashboardData; onHome: () 
 
         <main className="home" id="top">
           <PageDots pages={pages} />
-          <Page id="p-overview" n={pageN("p-overview")} of={pages.length} eyebrow="Overview">
+          <Page id="p-overview" pages={pages} eyebrow="Overview">
           <ReportHeader
             d={d}
             // The plan's verdict after its first sentence (which repeats the count the header already gives).
@@ -138,7 +137,7 @@ export function Dashboard({ d, onHome, onOpen }: { d: DashboardData; onHome: () 
           />
           </Page>
 
-          <Page id="p-fix" n={pageN("p-fix")} of={pages.length} eyebrow="Fix it">
+          <Page id="p-fix" pages={pages} eyebrow="Fix it">
             <header className="block-h rp-h">
               <div>
                 <h2>Make AI pick you more often</h2>
@@ -151,13 +150,13 @@ export function Dashboard({ d, onHome, onOpen }: { d: DashboardData; onHome: () 
           <PlanSlot d={d} onPlan={setPlan} />
           </Page>
 
-          <Page id="p-check" n={pageN("p-check")} of={pages.length} eyebrow="Did it work?">
+          <Page id="p-check" pages={pages} eyebrow="Did it work?">
           <Recheck d={d} onOpen={onOpen} onChecked={() => setChecks((n) => n + 1)} />
 
           <Monitor d={d} refresh={checks} />
           </Page>
 
-          <Page id="p-stand" n={pageN("p-stand")} of={pages.length} eyebrow="Where you stand">
+          <Page id="p-stand" pages={pages} eyebrow="Where you stand">
           {d.source !== "sample" && (
             <header className="block-h stand-h">
               <div>
@@ -205,16 +204,16 @@ export function Dashboard({ d, onHome, onOpen }: { d: DashboardData; onHome: () 
           </section>
           </Page>
 
-          <Page id="p-answers" n={pageN("p-answers")} of={pages.length} eyebrow="What AI says">
+          <Page id="p-answers" pages={pages} eyebrow="What AI says">
             <Answers d={d} query={query} onOpen={setOpen} />
           </Page>
 
-          <Page id="p-rank" n={pageN("p-rank")} of={pages.length} eyebrow="Who gets picked">
+          <Page id="p-rank" pages={pages} eyebrow="Who gets picked">
             <Rank d={d} />
           </Page>
 
           {d.insights.length > 0 && (
-            <Page id="p-why" n={pageN("p-why")} of={pages.length} eyebrow="Why others get picked">
+            <Page id="p-why" pages={pages} eyebrow="Why others get picked">
             <section className="block">
               <header className="block-h">
                 <div>
@@ -233,7 +232,7 @@ export function Dashboard({ d, onHome, onOpen }: { d: DashboardData; onHome: () 
           )}
 
           {(d.fact_draft || d.facts || d.accuracy) && (
-            <Page id="p-facts" n={pageN("p-facts")} of={pages.length} eyebrow="Your facts">
+            <Page id="p-facts" pages={pages} eyebrow="Your facts">
           {d.fact_draft && !d.facts ? <ConfirmFacts d={d} onConfirmed={onOpen} /> : (d.facts || d.accuracy) && <Facts d={d} />}
             </Page>
           )}
