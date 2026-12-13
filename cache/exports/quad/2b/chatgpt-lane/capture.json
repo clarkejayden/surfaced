@@ -1,0 +1,7 @@
+{
+  "prompts": "../../prompts.json",
+  "where": { "location": "New York, New York, US" },
+  "location": { "city": "New York", "region": "New York", "country": "US", "timezone": "America/New_York" },
+  "orders": 3,
+  "cache": { "dir": "cache/raw/chatgpt-2b/cache", "batch": "quad-chatgpt-sources-20261213-2b" }
+}
