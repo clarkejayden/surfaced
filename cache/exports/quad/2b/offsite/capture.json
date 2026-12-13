@@ -1,0 +1,6 @@
+{
+  "prompts": "../../prompts.json",
+  "where": { "location": "Columbia University, New York, NY", "coordinates": { "latitude": 40.8075, "longitude": -73.9626, "radius": 1000 } },
+  "orders": 3,
+  "cache": { "dir": "cache/raw/organic-2b/string", "batch": "quad-columbia-organic-20261213-2b" }
+}
