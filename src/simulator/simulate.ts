@@ -2,7 +2,7 @@ import { createHash } from "node:crypto";
 import { readFile } from "node:fs/promises";
 import { resolve } from "node:path";
 import { fileURLToPath } from "node:url";
-import { findMentions, normalize } from "../scoring/match.js";
+import { findMentions, normalize, simulatedMentions } from "../scoring/match.js";
 import type { AnswerRecord, Business, EngineId, SimulateFn, Snapshot, SnapshotSet } from "../shared/types.js";
 import { modelGenerator, type Generator, type GeneratorRequest } from "./generate.js";
 import { editOrganicSnapshots } from "./organic.js";
@@ -128,7 +128,7 @@ function buildSimulator(
           return {
             ...record, ...answer,
             status: answer.raw_text ? "ok" : "no_answer",
-            businesses_mentioned_in_order: findMentions(answer.raw_text, businesses),
+            businesses_mentioned_in_order: simulatedMentions(answer.raw_text, answer.cited_urls, businesses),
           };
         } catch (error) {
           return { ...record, status: "error", error: error instanceof Error ? error.message : "Simulator generation failed" };

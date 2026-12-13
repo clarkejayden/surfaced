@@ -86,3 +86,42 @@ export function urlBelongsTo(url: string, business: Business): boolean {
     return host === domain || host.endsWith(`.${domain}`);
   });
 }
+
+/**
+ * Business ids a simulator answer names, in order. The simulator renders each
+ * recommendation as `Name — “excerpt” [n]`, where n points into cited_urls. A
+ * recommendation counts for a business when its label is one of the business's
+ * names (an ambiguous one included) and it cites the business's own site: that
+ * is the model picking Quad from joinquad.ai, not "the quad". Everything else
+ * goes through findMentions, so ambiguous words in prose keep their strict rule.
+ */
+export function simulatedMentions(rawText: string, citedUrls: string[], businesses: Business[]): string[] {
+  const found = new Map<string, number>();
+  const note = (id: string, at: number) => found.set(id, Math.min(found.get(id) ?? Infinity, at));
+  const haystack = normalize(rawText);
+  for (const id of findMentions(rawText, businesses)) {
+    const b = businesses.find((x) => x.id === id)!;
+    const at = Math.min(
+      ...[b.name, ...b.aliases].map((n) => {
+        const m = new RegExp(`(^|[^a-z0-9])${escape(normalize(n))}(?=$|[^a-z0-9])`).exec(haystack);
+        return m ? m.index + m[1]!.length : Infinity;
+      }),
+      b.ambiguous ? firstAmbiguousMention(haystack, b.ambiguous) : Infinity,
+    );
+    note(id, at);
+  }
+  let offset = 0;
+  for (const line of rawText.split("\n")) {
+    const m = /^(.+?) — “[\s\S]*” \[(\d+)\]$/.exec(line);
+    const url = m ? citedUrls[Number(m[2]) - 1] : undefined;
+    if (m && url) {
+      const label = normalize(m[1]!);
+      for (const b of businesses) {
+        const names = [b.name, ...b.aliases, ...(b.ambiguous?.names ?? [])].map(normalize);
+        if (names.includes(label) && urlBelongsTo(url, b)) note(b.id, normalize(rawText.slice(0, offset)).length);
+      }
+    }
+    offset += line.length + 1;
+  }
+  return [...found].sort((a, b) => a[1] - b[1]).map(([id]) => id);
+}
