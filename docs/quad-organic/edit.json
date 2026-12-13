@@ -1,0 +1,24 @@
+{
+  "prompts": "../../cache/exports/quad/prompts.json",
+  "businesses": "../../cache/exports/quad/businesses.json",
+  "baseline": "../../cache/raw/organic-quad/frozen.json",
+  "target_business_id": "quad",
+  "engines": [
+    "google_ai_mode",
+    "chatgpt"
+  ],
+  "orders": 3,
+  "seed": 19,
+  "edit": {
+    "page_urls": [
+      "https://joinquad.ai/",
+      "http://joinquad.ai/",
+      "https://www.joinquad.ai/",
+      "http://www.joinquad.ai/",
+      "https://join-quad.com/",
+      "http://join-quad.com/"
+    ],
+    "markdown_file": "../../cache/exports/quad/2b/candidates/answer_first_faq.md",
+    "set_id": "quad-ordinary-faq"
+  }
+}

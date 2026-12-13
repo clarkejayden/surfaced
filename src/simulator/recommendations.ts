@@ -13,7 +13,7 @@ export function recommendationLabels(text: string, urls: string[]) {
 }
 
 /** Match the selected label first. A bare ambiguous identity needs its own cited evidence. */
-export function recommendedBusinesses(name: string, url: string, markdown: string, businesses: Business[]) {
+export function recommendedBusinesses(name: string, url: string, evidence: string | ReadonlySet<string>, businesses: Business[]) {
   const direct = new Set(findMentions(name, businesses));
   const label = normalize(name);
   for (const business of businesses) {
@@ -21,7 +21,9 @@ export function recommendedBusinesses(name: string, url: string, markdown: strin
     const bare = business.ambiguous.names.some(n => normalize(n) === label);
     // Accept an official page title beginning with the name and a title separator as an identity.
     const title = business.ambiguous.names.some(n => [" | ", " · ", " - ", " — ", ": "].some(s => label.startsWith(normalize(n) + s)));
-    if ((bare || title) && (urlBelongsTo(url, business) || findMentions(markdown, [business]).length)) direct.add(business.id);
+    if (!bare && !title) continue;
+    const corroborated = typeof evidence === "string" ? findMentions(evidence, [business]).length > 0 : evidence.has(business.id);
+    if (urlBelongsTo(url, business) || corroborated) direct.add(business.id);
   }
   return [...direct];
 }

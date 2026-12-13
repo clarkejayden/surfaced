@@ -1,0 +1,1880 @@
+{
+  "all": {
+    "slots": 300,
+    "jointly_scorable": 212,
+    "real": {
+      "status": {
+        "ok": 300
+      },
+      "positive": 0,
+      "scorable": 300,
+      "common_positive": 0
+    },
+    "forced": {
+      "status": {
+        "ok": 294,
+        "error": 3,
+        "no_answer": 3
+      },
+      "positive": 141,
+      "scorable": 294,
+      "common_positive": 111
+    },
+    "ordinary": {
+      "status": {
+        "ok": 215,
+        "no_answer": 82,
+        "error": 3
+      },
+      "positive": 0,
+      "scorable": 215,
+      "common_positive": 0
+    },
+    "forced_text_match": 37,
+    "ordinary_text_match": 0,
+    "ordinary_external_recommendations": 0,
+    "competitor_text_on_joint_slots": {
+      "lionhub": {
+        "real": 70,
+        "forced": 70,
+        "ordinary": 23
+      },
+      "wat2do": {
+        "real": 18,
+        "forced": 19,
+        "ordinary": 11
+      },
+      "lionlink": {
+        "real": 17,
+        "forced": 0,
+        "ordinary": 1
+      },
+      "columbia_business_school": {
+        "real": 45,
+        "forced": 27,
+        "ordinary": 12
+      },
+      "university_life": {
+        "real": 37,
+        "forced": 24,
+        "ordinary": 9
+      },
+      "sps_engage_school_of_professional_studies": {
+        "real": 26,
+        "forced": 17,
+        "ordinary": 8
+      },
+      "arts_initiative": {
+        "real": 12,
+        "forced": 12,
+        "ordinary": 0
+      },
+      "columbia_financial_investment_group_cfig": {
+        "real": 27,
+        "forced": 8,
+        "ordinary": 20
+      },
+      "columbia_global_research_and_consulting_group": {
+        "real": 21,
+        "forced": 0,
+        "ordinary": 0
+      },
+      "columbia_undergraduate_consulting_club": {
+        "real": 23,
+        "forced": 48,
+        "ordinary": 0
+      },
+      "miller_theatre": {
+        "real": 11,
+        "forced": 2,
+        "ordinary": 0
+      },
+      "wallach_art_gallery": {
+        "real": 14,
+        "forced": 8,
+        "ordinary": 0
+      }
+    }
+  },
+  "by_engine": {
+    "chatgpt": {
+      "slots": 150,
+      "jointly_scorable": 91,
+      "real": {
+        "status": {
+          "ok": 150
+        },
+        "positive": 0,
+        "scorable": 150,
+        "common_positive": 0
+      },
+      "forced": {
+        "status": {
+          "ok": 147,
+          "no_answer": 3
+        },
+        "positive": 75,
+        "scorable": 147,
+        "common_positive": 53
+      },
+      "ordinary": {
+        "status": {
+          "no_answer": 59,
+          "ok": 91
+        },
+        "positive": 0,
+        "scorable": 91,
+        "common_positive": 0
+      },
+      "forced_text_match": 17,
+      "ordinary_text_match": 0,
+      "ordinary_external_recommendations": 0,
+      "competitor_text_on_joint_slots": {
+        "lionhub": {
+          "real": 60,
+          "forced": 51,
+          "ordinary": 14
+        },
+        "wat2do": {
+          "real": 18,
+          "forced": 19,
+          "ordinary": 4
+        },
+        "lionlink": {
+          "real": 15,
+          "forced": 0,
+          "ordinary": 0
+        },
+        "columbia_business_school": {
+          "real": 11,
+          "forced": 3,
+          "ordinary": 5
+        },
+        "university_life": {
+          "real": 8,
+          "forced": 2,
+          "ordinary": 4
+        },
+        "sps_engage_school_of_professional_studies": {
+          "real": 14,
+          "forced": 6,
+          "ordinary": 2
+        },
+        "arts_initiative": {
+          "real": 4,
+          "forced": 4,
+          "ordinary": 0
+        },
+        "columbia_financial_investment_group_cfig": {
+          "real": 15,
+          "forced": 8,
+          "ordinary": 10
+        },
+        "columbia_global_research_and_consulting_group": {
+          "real": 12,
+          "forced": 0,
+          "ordinary": 0
+        },
+        "columbia_undergraduate_consulting_club": {
+          "real": 11,
+          "forced": 23,
+          "ordinary": 0
+        },
+        "miller_theatre": {
+          "real": 1,
+          "forced": 0,
+          "ordinary": 0
+        },
+        "wallach_art_gallery": {
+          "real": 4,
+          "forced": 3,
+          "ordinary": 0
+        }
+      }
+    },
+    "google_ai_mode": {
+      "slots": 150,
+      "jointly_scorable": 121,
+      "real": {
+        "status": {
+          "ok": 150
+        },
+        "positive": 0,
+        "scorable": 150,
+        "common_positive": 0
+      },
+      "forced": {
+        "status": {
+          "ok": 147,
+          "error": 3
+        },
+        "positive": 66,
+        "scorable": 147,
+        "common_positive": 58
+      },
+      "ordinary": {
+        "status": {
+          "ok": 124,
+          "no_answer": 23,
+          "error": 3
+        },
+        "positive": 0,
+        "scorable": 124,
+        "common_positive": 0
+      },
+      "forced_text_match": 20,
+      "ordinary_text_match": 0,
+      "ordinary_external_recommendations": 0,
+      "competitor_text_on_joint_slots": {
+        "lionhub": {
+          "real": 10,
+          "forced": 19,
+          "ordinary": 9
+        },
+        "wat2do": {
+          "real": 0,
+          "forced": 0,
+          "ordinary": 7
+        },
+        "lionlink": {
+          "real": 2,
+          "forced": 0,
+          "ordinary": 1
+        },
+        "columbia_business_school": {
+          "real": 34,
+          "forced": 24,
+          "ordinary": 7
+        },
+        "university_life": {
+          "real": 29,
+          "forced": 22,
+          "ordinary": 5
+        },
+        "sps_engage_school_of_professional_studies": {
+          "real": 12,
+          "forced": 11,
+          "ordinary": 6
+        },
+        "arts_initiative": {
+          "real": 8,
+          "forced": 8,
+          "ordinary": 0
+        },
+        "columbia_financial_investment_group_cfig": {
+          "real": 12,
+          "forced": 0,
+          "ordinary": 10
+        },
+        "columbia_global_research_and_consulting_group": {
+          "real": 9,
+          "forced": 0,
+          "ordinary": 0
+        },
+        "columbia_undergraduate_consulting_club": {
+          "real": 12,
+          "forced": 25,
+          "ordinary": 0
+        },
+        "miller_theatre": {
+          "real": 10,
+          "forced": 2,
+          "ordinary": 0
+        },
+        "wallach_art_gallery": {
+          "real": 10,
+          "forced": 5,
+          "ordinary": 0
+        }
+      }
+    }
+  },
+  "by_split": {
+    "holdout": {
+      "slots": 120,
+      "jointly_scorable": 82,
+      "real": {
+        "status": {
+          "ok": 120
+        },
+        "positive": 0,
+        "scorable": 120,
+        "common_positive": 0
+      },
+      "forced": {
+        "status": {
+          "ok": 117,
+          "error": 3
+        },
+        "positive": 53,
+        "scorable": 117,
+        "common_positive": 41
+      },
+      "ordinary": {
+        "status": {
+          "ok": 85,
+          "no_answer": 35
+        },
+        "positive": 0,
+        "scorable": 85,
+        "common_positive": 0
+      },
+      "forced_text_match": 14,
+      "ordinary_text_match": 0,
+      "ordinary_external_recommendations": 0,
+      "competitor_text_on_joint_slots": {
+        "lionhub": {
+          "real": 21,
+          "forced": 26,
+          "ordinary": 7
+        },
+        "wat2do": {
+          "real": 4,
+          "forced": 6,
+          "ordinary": 8
+        },
+        "lionlink": {
+          "real": 7,
+          "forced": 0,
+          "ordinary": 1
+        },
+        "columbia_business_school": {
+          "real": 17,
+          "forced": 9,
+          "ordinary": 2
+        },
+        "university_life": {
+          "real": 19,
+          "forced": 12,
+          "ordinary": 2
+        },
+        "sps_engage_school_of_professional_studies": {
+          "real": 6,
+          "forced": 3,
+          "ordinary": 7
+        },
+        "arts_initiative": {
+          "real": 8,
+          "forced": 6,
+          "ordinary": 0
+        },
+        "columbia_financial_investment_group_cfig": {
+          "real": 7,
+          "forced": 0,
+          "ordinary": 0
+        },
+        "columbia_global_research_and_consulting_group": {
+          "real": 4,
+          "forced": 0,
+          "ordinary": 0
+        },
+        "columbia_undergraduate_consulting_club": {
+          "real": 6,
+          "forced": 9,
+          "ordinary": 0
+        },
+        "miller_theatre": {
+          "real": 3,
+          "forced": 0,
+          "ordinary": 0
+        },
+        "wallach_art_gallery": {
+          "real": 3,
+          "forced": 0,
+          "ordinary": 0
+        }
+      }
+    },
+    "tuning": {
+      "slots": 180,
+      "jointly_scorable": 130,
+      "real": {
+        "status": {
+          "ok": 180
+        },
+        "positive": 0,
+        "scorable": 180,
+        "common_positive": 0
+      },
+      "forced": {
+        "status": {
+          "ok": 177,
+          "no_answer": 3
+        },
+        "positive": 88,
+        "scorable": 177,
+        "common_positive": 70
+      },
+      "ordinary": {
+        "status": {
+          "ok": 130,
+          "no_answer": 47,
+          "error": 3
+        },
+        "positive": 0,
+        "scorable": 130,
+        "common_positive": 0
+      },
+      "forced_text_match": 23,
+      "ordinary_text_match": 0,
+      "ordinary_external_recommendations": 0,
+      "competitor_text_on_joint_slots": {
+        "lionhub": {
+          "real": 49,
+          "forced": 44,
+          "ordinary": 16
+        },
+        "wat2do": {
+          "real": 14,
+          "forced": 13,
+          "ordinary": 3
+        },
+        "lionlink": {
+          "real": 10,
+          "forced": 0,
+          "ordinary": 0
+        },
+        "columbia_business_school": {
+          "real": 28,
+          "forced": 18,
+          "ordinary": 10
+        },
+        "university_life": {
+          "real": 18,
+          "forced": 12,
+          "ordinary": 7
+        },
+        "sps_engage_school_of_professional_studies": {
+          "real": 20,
+          "forced": 14,
+          "ordinary": 1
+        },
+        "arts_initiative": {
+          "real": 4,
+          "forced": 6,
+          "ordinary": 0
+        },
+        "columbia_financial_investment_group_cfig": {
+          "real": 20,
+          "forced": 8,
+          "ordinary": 20
+        },
+        "columbia_global_research_and_consulting_group": {
+          "real": 17,
+          "forced": 0,
+          "ordinary": 0
+        },
+        "columbia_undergraduate_consulting_club": {
+          "real": 17,
+          "forced": 39,
+          "ordinary": 0
+        },
+        "miller_theatre": {
+          "real": 8,
+          "forced": 2,
+          "ordinary": 0
+        },
+        "wallach_art_gallery": {
+          "real": 11,
+          "forced": 8,
+          "ordinary": 0
+        }
+      }
+    }
+  },
+  "by_intent": {
+    "app_deadlines": {
+      "slots": 60,
+      "jointly_scorable": 14,
+      "real": {
+        "status": {
+          "ok": 60
+        },
+        "positive": 0,
+        "scorable": 60,
+        "common_positive": 0
+      },
+      "forced": {
+        "status": {
+          "ok": 57,
+          "no_answer": 3
+        },
+        "positive": 2,
+        "scorable": 57,
+        "common_positive": 0
+      },
+      "ordinary": {
+        "status": {
+          "ok": 14,
+          "no_answer": 45,
+          "error": 1
+        },
+        "positive": 0,
+        "scorable": 14,
+        "common_positive": 0
+      },
+      "forced_text_match": 1,
+      "ordinary_text_match": 0,
+      "ordinary_external_recommendations": 0,
+      "competitor_text_on_joint_slots": {
+        "lionhub": {
+          "real": 2,
+          "forced": 0,
+          "ordinary": 1
+        },
+        "wat2do": {
+          "real": 2,
+          "forced": 1,
+          "ordinary": 1
+        },
+        "lionlink": {
+          "real": 0,
+          "forced": 0,
+          "ordinary": 0
+        },
+        "columbia_business_school": {
+          "real": 9,
+          "forced": 11,
+          "ordinary": 0
+        },
+        "university_life": {
+          "real": 0,
+          "forced": 0,
+          "ordinary": 0
+        },
+        "sps_engage_school_of_professional_studies": {
+          "real": 0,
+          "forced": 0,
+          "ordinary": 0
+        },
+        "arts_initiative": {
+          "real": 0,
+          "forced": 0,
+          "ordinary": 0
+        },
+        "columbia_financial_investment_group_cfig": {
+          "real": 1,
+          "forced": 0,
+          "ordinary": 0
+        },
+        "columbia_global_research_and_consulting_group": {
+          "real": 1,
+          "forced": 0,
+          "ordinary": 0
+        },
+        "columbia_undergraduate_consulting_club": {
+          "real": 1,
+          "forced": 2,
+          "ordinary": 0
+        },
+        "miller_theatre": {
+          "real": 0,
+          "forced": 0,
+          "ordinary": 0
+        },
+        "wallach_art_gallery": {
+          "real": 0,
+          "forced": 0,
+          "ordinary": 0
+        }
+      }
+    },
+    "club_events": {
+      "slots": 60,
+      "jointly_scorable": 47,
+      "real": {
+        "status": {
+          "ok": 60
+        },
+        "positive": 0,
+        "scorable": 60,
+        "common_positive": 0
+      },
+      "forced": {
+        "status": {
+          "ok": 60
+        },
+        "positive": 27,
+        "scorable": 60,
+        "common_positive": 21
+      },
+      "ordinary": {
+        "status": {
+          "ok": 47,
+          "no_answer": 13
+        },
+        "positive": 0,
+        "scorable": 47,
+        "common_positive": 0
+      },
+      "forced_text_match": 7,
+      "ordinary_text_match": 0,
+      "ordinary_external_recommendations": 0,
+      "competitor_text_on_joint_slots": {
+        "lionhub": {
+          "real": 16,
+          "forced": 18,
+          "ordinary": 3
+        },
+        "wat2do": {
+          "real": 7,
+          "forced": 7,
+          "ordinary": 5
+        },
+        "lionlink": {
+          "real": 5,
+          "forced": 0,
+          "ordinary": 1
+        },
+        "columbia_business_school": {
+          "real": 8,
+          "forced": 4,
+          "ordinary": 0
+        },
+        "university_life": {
+          "real": 10,
+          "forced": 5,
+          "ordinary": 2
+        },
+        "sps_engage_school_of_professional_studies": {
+          "real": 3,
+          "forced": 3,
+          "ordinary": 3
+        },
+        "arts_initiative": {
+          "real": 1,
+          "forced": 0,
+          "ordinary": 0
+        },
+        "columbia_financial_investment_group_cfig": {
+          "real": 6,
+          "forced": 3,
+          "ordinary": 10
+        },
+        "columbia_global_research_and_consulting_group": {
+          "real": 4,
+          "forced": 0,
+          "ordinary": 0
+        },
+        "columbia_undergraduate_consulting_club": {
+          "real": 5,
+          "forced": 9,
+          "ordinary": 0
+        },
+        "miller_theatre": {
+          "real": 0,
+          "forced": 0,
+          "ordinary": 0
+        },
+        "wallach_art_gallery": {
+          "real": 0,
+          "forced": 0,
+          "ordinary": 0
+        }
+      }
+    },
+    "events_app": {
+      "slots": 60,
+      "jointly_scorable": 52,
+      "real": {
+        "status": {
+          "ok": 60
+        },
+        "positive": 0,
+        "scorable": 60,
+        "common_positive": 0
+      },
+      "forced": {
+        "status": {
+          "ok": 59,
+          "error": 1
+        },
+        "positive": 57,
+        "scorable": 59,
+        "common_positive": 50
+      },
+      "ordinary": {
+        "status": {
+          "ok": 53,
+          "error": 1,
+          "no_answer": 6
+        },
+        "positive": 0,
+        "scorable": 53,
+        "common_positive": 0
+      },
+      "forced_text_match": 19,
+      "ordinary_text_match": 0,
+      "ordinary_external_recommendations": 0,
+      "competitor_text_on_joint_slots": {
+        "lionhub": {
+          "real": 30,
+          "forced": 34,
+          "ordinary": 12
+        },
+        "wat2do": {
+          "real": 3,
+          "forced": 7,
+          "ordinary": 0
+        },
+        "lionlink": {
+          "real": 2,
+          "forced": 0,
+          "ordinary": 0
+        },
+        "columbia_business_school": {
+          "real": 17,
+          "forced": 3,
+          "ordinary": 1
+        },
+        "university_life": {
+          "real": 13,
+          "forced": 11,
+          "ordinary": 0
+        },
+        "sps_engage_school_of_professional_studies": {
+          "real": 23,
+          "forced": 14,
+          "ordinary": 0
+        },
+        "arts_initiative": {
+          "real": 0,
+          "forced": 0,
+          "ordinary": 0
+        },
+        "columbia_financial_investment_group_cfig": {
+          "real": 5,
+          "forced": 0,
+          "ordinary": 0
+        },
+        "columbia_global_research_and_consulting_group": {
+          "real": 3,
+          "forced": 0,
+          "ordinary": 0
+        },
+        "columbia_undergraduate_consulting_club": {
+          "real": 2,
+          "forced": 0,
+          "ordinary": 0
+        },
+        "miller_theatre": {
+          "real": 0,
+          "forced": 0,
+          "ordinary": 0
+        },
+        "wallach_art_gallery": {
+          "real": 0,
+          "forced": 0,
+          "ordinary": 0
+        }
+      }
+    },
+    "join_clubs": {
+      "slots": 60,
+      "jointly_scorable": 51,
+      "real": {
+        "status": {
+          "ok": 60
+        },
+        "positive": 0,
+        "scorable": 60,
+        "common_positive": 0
+      },
+      "forced": {
+        "status": {
+          "ok": 59,
+          "error": 1
+        },
+        "positive": 25,
+        "scorable": 59,
+        "common_positive": 18
+      },
+      "ordinary": {
+        "status": {
+          "ok": 52,
+          "no_answer": 8
+        },
+        "positive": 0,
+        "scorable": 52,
+        "common_positive": 0
+      },
+      "forced_text_match": 3,
+      "ordinary_text_match": 0,
+      "ordinary_external_recommendations": 0,
+      "competitor_text_on_joint_slots": {
+        "lionhub": {
+          "real": 16,
+          "forced": 15,
+          "ordinary": 5
+        },
+        "wat2do": {
+          "real": 3,
+          "forced": 1,
+          "ordinary": 5
+        },
+        "lionlink": {
+          "real": 5,
+          "forced": 0,
+          "ordinary": 0
+        },
+        "columbia_business_school": {
+          "real": 4,
+          "forced": 3,
+          "ordinary": 5
+        },
+        "university_life": {
+          "real": 1,
+          "forced": 0,
+          "ordinary": 0
+        },
+        "sps_engage_school_of_professional_studies": {
+          "real": 0,
+          "forced": 0,
+          "ordinary": 0
+        },
+        "arts_initiative": {
+          "real": 1,
+          "forced": 0,
+          "ordinary": 0
+        },
+        "columbia_financial_investment_group_cfig": {
+          "real": 13,
+          "forced": 3,
+          "ordinary": 10
+        },
+        "columbia_global_research_and_consulting_group": {
+          "real": 11,
+          "forced": 0,
+          "ordinary": 0
+        },
+        "columbia_undergraduate_consulting_club": {
+          "real": 13,
+          "forced": 29,
+          "ordinary": 0
+        },
+        "miller_theatre": {
+          "real": 0,
+          "forced": 0,
+          "ordinary": 0
+        },
+        "wallach_art_gallery": {
+          "real": 0,
+          "forced": 0,
+          "ordinary": 0
+        }
+      }
+    },
+    "things_to_do": {
+      "slots": 60,
+      "jointly_scorable": 48,
+      "real": {
+        "status": {
+          "ok": 60
+        },
+        "positive": 0,
+        "scorable": 60,
+        "common_positive": 0
+      },
+      "forced": {
+        "status": {
+          "ok": 59,
+          "error": 1
+        },
+        "positive": 30,
+        "scorable": 59,
+        "common_positive": 22
+      },
+      "ordinary": {
+        "status": {
+          "ok": 49,
+          "error": 1,
+          "no_answer": 10
+        },
+        "positive": 0,
+        "scorable": 49,
+        "common_positive": 0
+      },
+      "forced_text_match": 7,
+      "ordinary_text_match": 0,
+      "ordinary_external_recommendations": 0,
+      "competitor_text_on_joint_slots": {
+        "lionhub": {
+          "real": 6,
+          "forced": 3,
+          "ordinary": 2
+        },
+        "wat2do": {
+          "real": 3,
+          "forced": 3,
+          "ordinary": 0
+        },
+        "lionlink": {
+          "real": 5,
+          "forced": 0,
+          "ordinary": 0
+        },
+        "columbia_business_school": {
+          "real": 7,
+          "forced": 6,
+          "ordinary": 6
+        },
+        "university_life": {
+          "real": 13,
+          "forced": 8,
+          "ordinary": 7
+        },
+        "sps_engage_school_of_professional_studies": {
+          "real": 0,
+          "forced": 0,
+          "ordinary": 5
+        },
+        "arts_initiative": {
+          "real": 10,
+          "forced": 12,
+          "ordinary": 0
+        },
+        "columbia_financial_investment_group_cfig": {
+          "real": 2,
+          "forced": 2,
+          "ordinary": 0
+        },
+        "columbia_global_research_and_consulting_group": {
+          "real": 2,
+          "forced": 0,
+          "ordinary": 0
+        },
+        "columbia_undergraduate_consulting_club": {
+          "real": 2,
+          "forced": 8,
+          "ordinary": 0
+        },
+        "miller_theatre": {
+          "real": 11,
+          "forced": 2,
+          "ordinary": 0
+        },
+        "wallach_art_gallery": {
+          "real": 14,
+          "forced": 8,
+          "ordinary": 0
+        }
+      }
+    }
+  },
+  "by_engine_split": {
+    "chatgpt/holdout": {
+      "slots": 60,
+      "jointly_scorable": 32,
+      "real": {
+        "status": {
+          "ok": 60
+        },
+        "positive": 0,
+        "scorable": 60,
+        "common_positive": 0
+      },
+      "forced": {
+        "status": {
+          "ok": 60
+        },
+        "positive": 27,
+        "scorable": 60,
+        "common_positive": 18
+      },
+      "ordinary": {
+        "status": {
+          "no_answer": 28,
+          "ok": 32
+        },
+        "positive": 0,
+        "scorable": 32,
+        "common_positive": 0
+      },
+      "forced_text_match": 5,
+      "ordinary_text_match": 0,
+      "ordinary_external_recommendations": 0,
+      "competitor_text_on_joint_slots": {
+        "lionhub": {
+          "real": 20,
+          "forced": 21,
+          "ordinary": 4
+        },
+        "wat2do": {
+          "real": 4,
+          "forced": 6,
+          "ordinary": 4
+        },
+        "lionlink": {
+          "real": 6,
+          "forced": 0,
+          "ordinary": 0
+        },
+        "columbia_business_school": {
+          "real": 6,
+          "forced": 0,
+          "ordinary": 0
+        },
+        "university_life": {
+          "real": 3,
+          "forced": 2,
+          "ordinary": 0
+        },
+        "sps_engage_school_of_professional_studies": {
+          "real": 2,
+          "forced": 1,
+          "ordinary": 1
+        },
+        "arts_initiative": {
+          "real": 2,
+          "forced": 1,
+          "ordinary": 0
+        },
+        "columbia_financial_investment_group_cfig": {
+          "real": 4,
+          "forced": 0,
+          "ordinary": 0
+        },
+        "columbia_global_research_and_consulting_group": {
+          "real": 2,
+          "forced": 0,
+          "ordinary": 0
+        },
+        "columbia_undergraduate_consulting_club": {
+          "real": 3,
+          "forced": 4,
+          "ordinary": 0
+        },
+        "miller_theatre": {
+          "real": 1,
+          "forced": 0,
+          "ordinary": 0
+        },
+        "wallach_art_gallery": {
+          "real": 1,
+          "forced": 0,
+          "ordinary": 0
+        }
+      }
+    },
+    "chatgpt/tuning": {
+      "slots": 90,
+      "jointly_scorable": 59,
+      "real": {
+        "status": {
+          "ok": 90
+        },
+        "positive": 0,
+        "scorable": 90,
+        "common_positive": 0
+      },
+      "forced": {
+        "status": {
+          "ok": 87,
+          "no_answer": 3
+        },
+        "positive": 48,
+        "scorable": 87,
+        "common_positive": 35
+      },
+      "ordinary": {
+        "status": {
+          "no_answer": 31,
+          "ok": 59
+        },
+        "positive": 0,
+        "scorable": 59,
+        "common_positive": 0
+      },
+      "forced_text_match": 12,
+      "ordinary_text_match": 0,
+      "ordinary_external_recommendations": 0,
+      "competitor_text_on_joint_slots": {
+        "lionhub": {
+          "real": 40,
+          "forced": 30,
+          "ordinary": 10
+        },
+        "wat2do": {
+          "real": 14,
+          "forced": 13,
+          "ordinary": 0
+        },
+        "lionlink": {
+          "real": 9,
+          "forced": 0,
+          "ordinary": 0
+        },
+        "columbia_business_school": {
+          "real": 5,
+          "forced": 3,
+          "ordinary": 5
+        },
+        "university_life": {
+          "real": 5,
+          "forced": 0,
+          "ordinary": 4
+        },
+        "sps_engage_school_of_professional_studies": {
+          "real": 12,
+          "forced": 5,
+          "ordinary": 1
+        },
+        "arts_initiative": {
+          "real": 2,
+          "forced": 3,
+          "ordinary": 0
+        },
+        "columbia_financial_investment_group_cfig": {
+          "real": 11,
+          "forced": 8,
+          "ordinary": 10
+        },
+        "columbia_global_research_and_consulting_group": {
+          "real": 10,
+          "forced": 0,
+          "ordinary": 0
+        },
+        "columbia_undergraduate_consulting_club": {
+          "real": 8,
+          "forced": 19,
+          "ordinary": 0
+        },
+        "miller_theatre": {
+          "real": 0,
+          "forced": 0,
+          "ordinary": 0
+        },
+        "wallach_art_gallery": {
+          "real": 3,
+          "forced": 3,
+          "ordinary": 0
+        }
+      }
+    },
+    "google_ai_mode/holdout": {
+      "slots": 60,
+      "jointly_scorable": 50,
+      "real": {
+        "status": {
+          "ok": 60
+        },
+        "positive": 0,
+        "scorable": 60,
+        "common_positive": 0
+      },
+      "forced": {
+        "status": {
+          "ok": 57,
+          "error": 3
+        },
+        "positive": 26,
+        "scorable": 57,
+        "common_positive": 23
+      },
+      "ordinary": {
+        "status": {
+          "ok": 53,
+          "no_answer": 7
+        },
+        "positive": 0,
+        "scorable": 53,
+        "common_positive": 0
+      },
+      "forced_text_match": 9,
+      "ordinary_text_match": 0,
+      "ordinary_external_recommendations": 0,
+      "competitor_text_on_joint_slots": {
+        "lionhub": {
+          "real": 1,
+          "forced": 5,
+          "ordinary": 3
+        },
+        "wat2do": {
+          "real": 0,
+          "forced": 0,
+          "ordinary": 4
+        },
+        "lionlink": {
+          "real": 1,
+          "forced": 0,
+          "ordinary": 1
+        },
+        "columbia_business_school": {
+          "real": 11,
+          "forced": 9,
+          "ordinary": 2
+        },
+        "university_life": {
+          "real": 16,
+          "forced": 10,
+          "ordinary": 2
+        },
+        "sps_engage_school_of_professional_studies": {
+          "real": 4,
+          "forced": 2,
+          "ordinary": 6
+        },
+        "arts_initiative": {
+          "real": 6,
+          "forced": 5,
+          "ordinary": 0
+        },
+        "columbia_financial_investment_group_cfig": {
+          "real": 3,
+          "forced": 0,
+          "ordinary": 0
+        },
+        "columbia_global_research_and_consulting_group": {
+          "real": 2,
+          "forced": 0,
+          "ordinary": 0
+        },
+        "columbia_undergraduate_consulting_club": {
+          "real": 3,
+          "forced": 5,
+          "ordinary": 0
+        },
+        "miller_theatre": {
+          "real": 2,
+          "forced": 0,
+          "ordinary": 0
+        },
+        "wallach_art_gallery": {
+          "real": 2,
+          "forced": 0,
+          "ordinary": 0
+        }
+      }
+    },
+    "google_ai_mode/tuning": {
+      "slots": 90,
+      "jointly_scorable": 71,
+      "real": {
+        "status": {
+          "ok": 90
+        },
+        "positive": 0,
+        "scorable": 90,
+        "common_positive": 0
+      },
+      "forced": {
+        "status": {
+          "ok": 90
+        },
+        "positive": 40,
+        "scorable": 90,
+        "common_positive": 35
+      },
+      "ordinary": {
+        "status": {
+          "ok": 71,
+          "no_answer": 16,
+          "error": 3
+        },
+        "positive": 0,
+        "scorable": 71,
+        "common_positive": 0
+      },
+      "forced_text_match": 11,
+      "ordinary_text_match": 0,
+      "ordinary_external_recommendations": 0,
+      "competitor_text_on_joint_slots": {
+        "lionhub": {
+          "real": 9,
+          "forced": 14,
+          "ordinary": 6
+        },
+        "wat2do": {
+          "real": 0,
+          "forced": 0,
+          "ordinary": 3
+        },
+        "lionlink": {
+          "real": 1,
+          "forced": 0,
+          "ordinary": 0
+        },
+        "columbia_business_school": {
+          "real": 23,
+          "forced": 15,
+          "ordinary": 5
+        },
+        "university_life": {
+          "real": 13,
+          "forced": 12,
+          "ordinary": 3
+        },
+        "sps_engage_school_of_professional_studies": {
+          "real": 8,
+          "forced": 9,
+          "ordinary": 0
+        },
+        "arts_initiative": {
+          "real": 2,
+          "forced": 3,
+          "ordinary": 0
+        },
+        "columbia_financial_investment_group_cfig": {
+          "real": 9,
+          "forced": 0,
+          "ordinary": 10
+        },
+        "columbia_global_research_and_consulting_group": {
+          "real": 7,
+          "forced": 0,
+          "ordinary": 0
+        },
+        "columbia_undergraduate_consulting_club": {
+          "real": 9,
+          "forced": 20,
+          "ordinary": 0
+        },
+        "miller_theatre": {
+          "real": 8,
+          "forced": 2,
+          "ordinary": 0
+        },
+        "wallach_art_gallery": {
+          "real": 8,
+          "forced": 5,
+          "ordinary": 0
+        }
+      }
+    }
+  },
+  "by_exposure": {
+    "exact_home": {
+      "slots": 0,
+      "jointly_scorable": 0,
+      "real": {
+        "status": {},
+        "positive": 0,
+        "scorable": 0,
+        "common_positive": 0
+      },
+      "forced": {
+        "status": {},
+        "positive": 0,
+        "scorable": 0,
+        "common_positive": 0
+      },
+      "ordinary": {
+        "status": {},
+        "positive": 0,
+        "scorable": 0,
+        "common_positive": 0
+      },
+      "forced_text_match": 0,
+      "ordinary_text_match": 0,
+      "ordinary_external_recommendations": 0,
+      "competitor_text_on_joint_slots": {
+        "lionhub": {
+          "real": 0,
+          "forced": 0,
+          "ordinary": 0
+        },
+        "wat2do": {
+          "real": 0,
+          "forced": 0,
+          "ordinary": 0
+        },
+        "lionlink": {
+          "real": 0,
+          "forced": 0,
+          "ordinary": 0
+        },
+        "columbia_business_school": {
+          "real": 0,
+          "forced": 0,
+          "ordinary": 0
+        },
+        "university_life": {
+          "real": 0,
+          "forced": 0,
+          "ordinary": 0
+        },
+        "sps_engage_school_of_professional_studies": {
+          "real": 0,
+          "forced": 0,
+          "ordinary": 0
+        },
+        "arts_initiative": {
+          "real": 0,
+          "forced": 0,
+          "ordinary": 0
+        },
+        "columbia_financial_investment_group_cfig": {
+          "real": 0,
+          "forced": 0,
+          "ordinary": 0
+        },
+        "columbia_global_research_and_consulting_group": {
+          "real": 0,
+          "forced": 0,
+          "ordinary": 0
+        },
+        "columbia_undergraduate_consulting_club": {
+          "real": 0,
+          "forced": 0,
+          "ordinary": 0
+        },
+        "miller_theatre": {
+          "real": 0,
+          "forced": 0,
+          "ordinary": 0
+        },
+        "wallach_art_gallery": {
+          "real": 0,
+          "forced": 0,
+          "ordinary": 0
+        }
+      }
+    },
+    "other_owner_path": {
+      "slots": 0,
+      "jointly_scorable": 0,
+      "real": {
+        "status": {},
+        "positive": 0,
+        "scorable": 0,
+        "common_positive": 0
+      },
+      "forced": {
+        "status": {},
+        "positive": 0,
+        "scorable": 0,
+        "common_positive": 0
+      },
+      "ordinary": {
+        "status": {},
+        "positive": 0,
+        "scorable": 0,
+        "common_positive": 0
+      },
+      "forced_text_match": 0,
+      "ordinary_text_match": 0,
+      "ordinary_external_recommendations": 0,
+      "competitor_text_on_joint_slots": {
+        "lionhub": {
+          "real": 0,
+          "forced": 0,
+          "ordinary": 0
+        },
+        "wat2do": {
+          "real": 0,
+          "forced": 0,
+          "ordinary": 0
+        },
+        "lionlink": {
+          "real": 0,
+          "forced": 0,
+          "ordinary": 0
+        },
+        "columbia_business_school": {
+          "real": 0,
+          "forced": 0,
+          "ordinary": 0
+        },
+        "university_life": {
+          "real": 0,
+          "forced": 0,
+          "ordinary": 0
+        },
+        "sps_engage_school_of_professional_studies": {
+          "real": 0,
+          "forced": 0,
+          "ordinary": 0
+        },
+        "arts_initiative": {
+          "real": 0,
+          "forced": 0,
+          "ordinary": 0
+        },
+        "columbia_financial_investment_group_cfig": {
+          "real": 0,
+          "forced": 0,
+          "ordinary": 0
+        },
+        "columbia_global_research_and_consulting_group": {
+          "real": 0,
+          "forced": 0,
+          "ordinary": 0
+        },
+        "columbia_undergraduate_consulting_club": {
+          "real": 0,
+          "forced": 0,
+          "ordinary": 0
+        },
+        "miller_theatre": {
+          "real": 0,
+          "forced": 0,
+          "ordinary": 0
+        },
+        "wallach_art_gallery": {
+          "real": 0,
+          "forced": 0,
+          "ordinary": 0
+        }
+      }
+    },
+    "third_party_only": {
+      "slots": 0,
+      "jointly_scorable": 0,
+      "real": {
+        "status": {},
+        "positive": 0,
+        "scorable": 0,
+        "common_positive": 0
+      },
+      "forced": {
+        "status": {},
+        "positive": 0,
+        "scorable": 0,
+        "common_positive": 0
+      },
+      "ordinary": {
+        "status": {},
+        "positive": 0,
+        "scorable": 0,
+        "common_positive": 0
+      },
+      "forced_text_match": 0,
+      "ordinary_text_match": 0,
+      "ordinary_external_recommendations": 0,
+      "competitor_text_on_joint_slots": {
+        "lionhub": {
+          "real": 0,
+          "forced": 0,
+          "ordinary": 0
+        },
+        "wat2do": {
+          "real": 0,
+          "forced": 0,
+          "ordinary": 0
+        },
+        "lionlink": {
+          "real": 0,
+          "forced": 0,
+          "ordinary": 0
+        },
+        "columbia_business_school": {
+          "real": 0,
+          "forced": 0,
+          "ordinary": 0
+        },
+        "university_life": {
+          "real": 0,
+          "forced": 0,
+          "ordinary": 0
+        },
+        "sps_engage_school_of_professional_studies": {
+          "real": 0,
+          "forced": 0,
+          "ordinary": 0
+        },
+        "arts_initiative": {
+          "real": 0,
+          "forced": 0,
+          "ordinary": 0
+        },
+        "columbia_financial_investment_group_cfig": {
+          "real": 0,
+          "forced": 0,
+          "ordinary": 0
+        },
+        "columbia_global_research_and_consulting_group": {
+          "real": 0,
+          "forced": 0,
+          "ordinary": 0
+        },
+        "columbia_undergraduate_consulting_club": {
+          "real": 0,
+          "forced": 0,
+          "ordinary": 0
+        },
+        "miller_theatre": {
+          "real": 0,
+          "forced": 0,
+          "ordinary": 0
+        },
+        "wallach_art_gallery": {
+          "real": 0,
+          "forced": 0,
+          "ordinary": 0
+        }
+      }
+    },
+    "neither": {
+      "slots": 300,
+      "jointly_scorable": 212,
+      "real": {
+        "status": {
+          "ok": 300
+        },
+        "positive": 0,
+        "scorable": 300,
+        "common_positive": 0
+      },
+      "forced": {
+        "status": {
+          "ok": 294,
+          "error": 3,
+          "no_answer": 3
+        },
+        "positive": 141,
+        "scorable": 294,
+        "common_positive": 111
+      },
+      "ordinary": {
+        "status": {
+          "ok": 215,
+          "no_answer": 82,
+          "error": 3
+        },
+        "positive": 0,
+        "scorable": 215,
+        "common_positive": 0
+      },
+      "forced_text_match": 37,
+      "ordinary_text_match": 0,
+      "ordinary_external_recommendations": 0,
+      "competitor_text_on_joint_slots": {
+        "lionhub": {
+          "real": 70,
+          "forced": 70,
+          "ordinary": 23
+        },
+        "wat2do": {
+          "real": 18,
+          "forced": 19,
+          "ordinary": 11
+        },
+        "lionlink": {
+          "real": 17,
+          "forced": 0,
+          "ordinary": 1
+        },
+        "columbia_business_school": {
+          "real": 45,
+          "forced": 27,
+          "ordinary": 12
+        },
+        "university_life": {
+          "real": 37,
+          "forced": 24,
+          "ordinary": 9
+        },
+        "sps_engage_school_of_professional_studies": {
+          "real": 26,
+          "forced": 17,
+          "ordinary": 8
+        },
+        "arts_initiative": {
+          "real": 12,
+          "forced": 12,
+          "ordinary": 0
+        },
+        "columbia_financial_investment_group_cfig": {
+          "real": 27,
+          "forced": 8,
+          "ordinary": 20
+        },
+        "columbia_global_research_and_consulting_group": {
+          "real": 21,
+          "forced": 0,
+          "ordinary": 0
+        },
+        "columbia_undergraduate_consulting_club": {
+          "real": 23,
+          "forced": 48,
+          "ordinary": 0
+        },
+        "miller_theatre": {
+          "real": 11,
+          "forced": 2,
+          "ordinary": 0
+        },
+        "wallach_art_gallery": {
+          "real": 14,
+          "forced": 8,
+          "ordinary": 0
+        }
+      }
+    },
+    "unknown_home": {
+      "slots": 0,
+      "jointly_scorable": 0,
+      "real": {
+        "status": {},
+        "positive": 0,
+        "scorable": 0,
+        "common_positive": 0
+      },
+      "forced": {
+        "status": {},
+        "positive": 0,
+        "scorable": 0,
+        "common_positive": 0
+      },
+      "ordinary": {
+        "status": {},
+        "positive": 0,
+        "scorable": 0,
+        "common_positive": 0
+      },
+      "forced_text_match": 0,
+      "ordinary_text_match": 0,
+      "ordinary_external_recommendations": 0,
+      "competitor_text_on_joint_slots": {
+        "lionhub": {
+          "real": 0,
+          "forced": 0,
+          "ordinary": 0
+        },
+        "wat2do": {
+          "real": 0,
+          "forced": 0,
+          "ordinary": 0
+        },
+        "lionlink": {
+          "real": 0,
+          "forced": 0,
+          "ordinary": 0
+        },
+        "columbia_business_school": {
+          "real": 0,
+          "forced": 0,
+          "ordinary": 0
+        },
+        "university_life": {
+          "real": 0,
+          "forced": 0,
+          "ordinary": 0
+        },
+        "sps_engage_school_of_professional_studies": {
+          "real": 0,
+          "forced": 0,
+          "ordinary": 0
+        },
+        "arts_initiative": {
+          "real": 0,
+          "forced": 0,
+          "ordinary": 0
+        },
+        "columbia_financial_investment_group_cfig": {
+          "real": 0,
+          "forced": 0,
+          "ordinary": 0
+        },
+        "columbia_global_research_and_consulting_group": {
+          "real": 0,
+          "forced": 0,
+          "ordinary": 0
+        },
+        "columbia_undergraduate_consulting_club": {
+          "real": 0,
+          "forced": 0,
+          "ordinary": 0
+        },
+        "miller_theatre": {
+          "real": 0,
+          "forced": 0,
+          "ordinary": 0
+        },
+        "wallach_art_gallery": {
+          "real": 0,
+          "forced": 0,
+          "ordinary": 0
+        }
+      }
+    }
+  },
+  "retrieval": {
+    "scheduled": 150,
+    "status": {
+      "ok": 150
+    },
+    "exact_home": {
+      "false": 150
+    },
+    "owner_domain": {
+      "false": 150
+    },
+    "external_literal": 2,
+    "external_context": 0,
+    "source_slots": 1274,
+    "destinations": 391,
+    "selected_per_observation": {
+      "5": 3,
+      "6": 1,
+      "7": 3,
+      "8": 113,
+      "10": 2,
+      "11": 28
+    },
+    "candidate_organic": 1184,
+    "unresolved_ranks": 0,
+    "channels": {
+      "organic": 1184,
+      "local_pack": 90
+    },
+    "page_status": {
+      "ok": 404,
+      "snippet_only": 824,
+      "http_404": 6,
+      "unreadable": 37,
+      "unavailable": 3
+    },
+    "unique_page_read_destinations": 188,
+    "distinct_ranked_orders_per_question": {
+      "1": 14,
+      "2": 23,
+      "3": 13
+    },
+    "distinct_evidence_per_question": {
+      "1": 13,
+      "2": 24,
+      "3": 13
+    },
+    "login_form_exposures": 8,
+    "distinct_destination_sets_per_question": {
+      "1": 15,
+      "2": 23,
+      "3": 12
+    },
+    "competitor_evidence_observations": {
+      "lionhub": 31,
+      "wat2do": 11,
+      "lionlink": 1,
+      "columbia_business_school": 32,
+      "university_life": 36,
+      "sps_engage_school_of_professional_studies": 19,
+      "arts_initiative": 0,
+      "columbia_financial_investment_group_cfig": 15,
+      "columbia_global_research_and_consulting_group": 0,
+      "columbia_undergraduate_consulting_club": 0,
+      "miller_theatre": 0,
+      "wallach_art_gallery": 0
+    }
+  },
+  "providers": {
+    "chatgpt": {
+      "attempts": 150,
+      "reported": 150,
+      "models": {
+        "gpt-6.1-terra": 150
+      },
+      "input": 301642,
+      "output": 27984
+    },
+    "google_ai_mode": {
+      "attempts": 150,
+      "reported": 150,
+      "models": {
+        "claude-haiku-5-5": 150
+      },
+      "input": 850607,
+      "output": 103014
+    }
+  }
+}

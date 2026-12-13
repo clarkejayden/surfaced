@@ -176,8 +176,8 @@ async function compareEdit(args: {
   const beforeScore = scoreVisibility(before, target);
   const afterScore = scoreVisibility(after, target);
   const matched = before.map((r, i) => r.status === "ok" && after[i]?.status === "ok");
-  const b = scoreVisibility(before.filter((_, i) => matched[i]), target).mention.rate;
-  const a = scoreVisibility(after.filter((_, i) => matched[i]), target).mention.rate;
+  const b = baseline.organic ? scoreVisibility(before.filter((_, i) => matched[i]), target).mention.rate : beforeScore.mention.rate;
+  const a = baseline.organic ? scoreVisibility(after.filter((_, i) => matched[i]), target).mention.rate : afterScore.mention.rate;
   return {
     evidence: fixture ? "Synthetic offline fixture" : "Predicted visibility from frozen sources",
     target_business_id: target.id,
