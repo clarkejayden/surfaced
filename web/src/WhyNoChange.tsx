@@ -44,14 +44,17 @@ async function startDiagnosis(d: DashboardData, recheck?: { before: number; afte
 }
 
 /** The diagnosis as blocks of text, in the order they stream in. */
-type Block = { kind: "p" | "h" | "li"; text: string };
+type Block = { kind: "p" | "h" | "li"; text: string; where?: string };
 function blocksOf(dx: Diagnosis, counts: Record<SourceKind, number>): Block[] {
   const out: Block[] = [{ kind: "p", text: dx.summary }];
   out.push({ kind: "p", text: `Of the sites AI leaned on, ${counts.yours} ${counts.yours === 1 ? "is" : "are"} yours, ${counts.reachable} ${counts.reachable === 1 ? "is" : "are"} within reach, and ${counts.out_of_reach} ${counts.out_of_reach === 1 ? "is" : "are"} out of your hands.` });
   if (dx.actions.length) {
     out.push({ kind: "h", text: "What to do" });
-    // "Where" only when the step doesn't already name it.
-    for (const a of dx.actions) out.push({ kind: "li", text: `${a.action}${a.where && !a.action.toLowerCase().includes(a.where.toLowerCase()) ? ` (${a.where})` : ""}. ${a.why}` });
+    for (const a of dx.actions) {
+      const where = a.where.replace(/[()]/g, "").trim();
+      // A label for where, unless the step already names it ("Get onto resy.com").
+      out.push({ kind: "li", where: a.action.toLowerCase().includes(where.toLowerCase()) ? undefined : where, text: `${a.action.trim().replace(/[.!]+$/, "")}. ${a.why.trim()}` });
+    }
   }
   if (dx.cant_fix.length) {
     out.push({ kind: "h", text: "What can't be fixed" });
@@ -230,7 +233,7 @@ function Answer({ dx, onRetry }: { dx: Diagnosis; onRetry: () => void }) {
     <StreamingResponse
       className="why-answer"
       status={streaming ? "streaming" : "complete"}
-      copyText={blocks.map((b) => (b.kind === "li" ? `- ${b.text}` : b.text)).join("\n\n")}
+      copyText={blocks.map((b) => (b.kind === "li" ? `- ${b.where ? `[${b.where}] ` : ""}${b.text}` : b.text)).join("\n\n")}
       onRetry={onRetry}
       sources={citations}
       showActions={!streaming}
@@ -241,6 +244,7 @@ function Answer({ dx, onRetry }: { dx: Diagnosis; onRetry: () => void }) {
             <h4 key={i}>{b.text}</h4>
           ) : b.kind === "li" ? (
             <p key={i} className="why-li">
+              {b.where && <span className="why-where">{b.where}</span>}
               {b.text}
               {b.partial && <span className="why-caret" aria-hidden="true" />}
             </p>

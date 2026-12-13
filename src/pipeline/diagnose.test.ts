@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
-import { brief, diagnoseWithAgent, missedQuestions, presort, rulesDiagnosis, type DiagnoseInput } from "./diagnose.js";
+import { brief, diagnoseWithAgent, mentionsName, missedQuestions, presort, rulesDiagnosis, type DiagnoseInput } from "./diagnose.js";
 import type { MessagesClient } from "./identify.js";
 
 const business = { name: "Pastis", website: "https://pastisnyc.com", domains: [] };
@@ -93,8 +93,16 @@ test("the agent reads pages, then its report is folded into the questions", asyn
     assert.equal(brunch.sources.find((s) => s.domain === "cookshopny.com")!.kind, "out_of_reach");
     assert.equal(brunch.sources.find((s) => s.domain === "pastisnyc.com")!.kind, "yours", "not in the report: plain-code kind kept");
     assert.ok(notes.some((n) => /Infatuation/.test(n)));
+    assert.ok(notes.includes("theinfatuation.com doesn't mention Pastis."), "every read ends in a line saying whether the page mentions you");
     assert.equal(read.length, 1);
   } finally {
     globalThis.fetch = realFetch;
   }
+});
+
+test("a page mentions the business whatever its case, punctuation or quotes, but not inside another word", () => {
+  assert.ok(mentionsName("Best brunch: PASTIS, Balthazar", "Pastis"));
+  assert.ok(mentionsName("Try JOE’S PIZZA on Carmine", "Joe's Pizza"));
+  assert.ok(!mentionsName("Pastisserie Lune", "Pastis"));
+  assert.ok(!mentionsName("anything", ""));
 });
