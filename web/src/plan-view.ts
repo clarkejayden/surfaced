@@ -39,10 +39,10 @@ export function planVerdict(plan: Plan, d: DashboardData): PlanVerdict {
     const expect = Math.min(today.of, Math.round(today.named + (top.lift_points / 100) * today.of));
     return {
       tone: plan.verdict?.real ? "proven" : "promising",
-      headline: `${now} Make one change, ${name}, and we expect <b class="num">${expect} of ${today.of}</b>.`,
+      headline: `${now} With your homepage included, the simulator predicts <b class="num">${expect} of ${today.of}</b> after ${name}.`,
     };
   }
-  return { tone: "promising", headline: `${now} Our simulator says ${name} helps; we'll check it on real AI before promising a number.` };
+  return { tone: "promising", headline: `${now} With your homepage included, ${name} helped in simulation. A real check will measure the effect.` };
 }
 
 const pts = (n: number) => `${n >= 0 ? "+" : "−"}${Math.abs(Math.round(n))}`;

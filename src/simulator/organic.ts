@@ -1,5 +1,6 @@
 import { createHash } from "node:crypto";
-import type { Prompt, Snapshot, SnapshotKind, SnapshotSet } from "../shared/types.js";
+import { urlBelongsTo } from "../scoring/match.js";
+import type { Business, Prompt, Snapshot, SnapshotKind, SnapshotSet } from "../shared/types.js";
 import type { Where } from "../engines/string.js";
 import { isGoogleDirectionsUrl, listingKind } from "./listing-urls.js";
 
@@ -194,6 +195,11 @@ export function editOrganicSnapshots(set: SnapshotSet, original: Snapshot, markd
       !Object.values(set.context).some((ids) => ids.includes(source.id))) {
     throw new Error("Organic edits require a fetched owner page in the frozen context");
   }
+  return replaceFetchedPages(set, markdown, newSetId, p =>
+    p.url === source.url && p.business_id === source.business_id && p.kind === source.kind);
+}
+
+function replaceFetchedPages(set: SnapshotSet, markdown: string, newSetId: string, matches: (p: Snapshot) => boolean) {
   const snapshots = { ...set.snapshots };
   const replacements = new Map<string, string>();
   const context = Object.fromEntries(Object.entries(set.context).map(([promptId, ids]) => [
@@ -201,7 +207,7 @@ export function editOrganicSnapshots(set: SnapshotSet, original: Snapshot, markd
     ids.map((id) => {
       if (replacements.has(id)) return replacements.get(id)!;
       const page = Object.hasOwn(set.snapshots, id) ? set.snapshots[id] : undefined;
-      if (!page || page.url !== source.url || page.business_id !== source.business_id || page.kind !== source.kind ||
+      if (!page || !matches(page) ||
           page.retrieval?.channel !== "organic" || !page.retrieval.page) return id;
       const editedId = `${id}~edit`;
       const editedText = cap(markdown.trim(), sourceLimit);
@@ -214,7 +220,7 @@ export function editOrganicSnapshots(set: SnapshotSet, original: Snapshot, markd
       return editedId;
     }),
   ]));
-  return { ...set, id: newSetId, context, snapshots };
+  return replacements.size ? { ...set, id: newSetId, context, snapshots } : { ...set, id: newSetId };
 }
 
 /** Import each observation into an isolated context, including explicit missing/error slots. */
@@ -268,12 +274,15 @@ export function prepareOrganicSlots(id: string, prompts: Prompt[], input: unknow
 }
 
 /** Edit only observed bodies of the exact page or explicitly verified equivalent URLs. */
-export function editOrganicPage(set: SnapshotSet, businessId: string, urls: string[], markdown: string, id: string) {
-  if (!set.organic || !urls.length || urls.some(url => !canonicalOrganicUrl(url))) throw new Error("Provide organic set and exact edit URLs");
-  let edited = { ...set, id };
-  for (const url of new Set(urls.map(canonicalOrganicUrl))) {
-    const page = Object.values(set.snapshots).find(p => p.url === url && p.business_id === businessId && editable(p));
-    if (page) edited = editOrganicSnapshots(edited, page, markdown, id);
+export function editOrganicPage(set: SnapshotSet, target: Business, urls: string[], markdown: string, id: string) {
+  if (!set.organic || !Array.isArray(urls) || !urls.length) throw new Error("Provide organic set and exact edit URLs");
+  const exact = new Set<string>();
+  for (const input of urls) {
+    const url = canonicalOrganicUrl(input);
+    if (!url || (!urlBelongsTo(url, target) && !Object.values(set.snapshots).some(p =>
+      p.url === url && p.business_id === target.id && ownerKinds.has(p.kind)))) throw new Error("Edit URL must belong to the target");
+    exact.add(url);
   }
-  return edited;
+  return replaceFetchedPages(set, markdown, id, p =>
+    exact.has(p.url) && (!p.business_id || p.business_id === target.id));
 }

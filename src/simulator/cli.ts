@@ -4,7 +4,7 @@ import { scoreVisibility } from "../scoring/score.js";
 import type { AnswerRecord, Business, EngineId, Prompt, SimulateFn, SnapshotSet } from "../shared/types.js";
 import { calibrateSimulator, compareBaselines } from "./calibrate.js";
 import { demoBaseline, demoBusinesses, demoEdit, demoGenerator, demoPage, demoPrompts, demoTarget } from "./demo.js";
-import { editOrganicPage, prepareOrganic, prepareOrganicSlots } from "./organic.js";
+import { editOrganicPage, prepareOrganic, prepareOrganicSlots, searchGeography } from "./organic.js";
 import { prepareSnapshots, resolveStringSearchLink, type PrepareOptions } from "./prepare.js";
 import { forecastRepeat, type RepeatAudit, type RepeatScope } from "./repeat.js";
 import { createSimulator, withEditedSnapshot } from "./simulate.js";
@@ -130,8 +130,13 @@ async function loadInputs(plan: SimulationPlan, planFile: string, allowCapture =
   if (!target) throw new Error("Target business is missing from the canonical Business registry");
   const run = createSimulator({ businesses });
   let baseline: SnapshotSet;
-  if (plan.baseline) baseline = await json<SnapshotSet>(path(plan.baseline));
-  else if (allowCapture && plan.where) {
+  if (plan.baseline) {
+    baseline = await json<SnapshotSet>(path(plan.baseline));
+    if (baseline.organic && ((plan.where && JSON.stringify(searchGeography(plan.where)) !== JSON.stringify(searchGeography(baseline.organic.where))) ||
+        (plan.cache?.batch && plan.cache.batch !== baseline.organic.batch))) {
+      throw new Error("Frozen ordinary search batch or geography differs from the plan");
+    }
+  } else if (allowCapture && plan.where) {
     const { captureOrganicSlots } = await import("./capture-organic.js");
     const connection = process.env.SURFACED_STRING_MCP === "1"
       ? (await import("./string-connection.js")).openStringConnection() : undefined;
@@ -262,7 +267,7 @@ async function main() {
     let edited: SnapshotSet;
     if (plan.edit.page_urls) {
       if (plan.edit.snapshot_id) throw new Error("Select either exact edit URLs or one frozen snapshot");
-      edited = editOrganicPage(baseline, target.id, plan.edit.page_urls, markdown, plan.edit.set_id);
+      edited = editOrganicPage(baseline, target, plan.edit.page_urls, markdown, plan.edit.set_id);
     } else {
       const id = plan.edit.snapshot_id;
       const page = id && Object.hasOwn(baseline.snapshots, id) && baseline.snapshots[id];

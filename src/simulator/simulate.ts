@@ -91,7 +91,14 @@ function buildSimulator(
     if (indices.some(i => !Number.isSafeInteger(i) || i < 0 || i >= orders) || new Set(indices).size !== indices.length) {
       throw new Error("Invalid simulator run indices");
     }
-    const businesses = Object.values(set.context).some(pages => pages.length) ? await getBusinesses() : [];
+    const hasPages = prompts.some(p => {
+      if (!set.organic) return Object.hasOwn(set.context, p.id) && set.context[p.id]!.length > 0;
+      return indices.some(i => {
+        const slot = set.organic!.slots[p.id]?.[i];
+        return slot && set.context[slot.observation]?.length;
+      });
+    });
+    const businesses = hasPages ? await getBusinesses() : [];
     const generator = generators?.[engine] ?? modelGenerator(engine);
     const directory = resolve(cacheDir ?? process.env.SIMULATOR_CACHE_DIR ?? defaultCache);
     const cacheOnly = process.env.CACHE_ONLY === "1";

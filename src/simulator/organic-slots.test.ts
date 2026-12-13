@@ -42,9 +42,12 @@ test("repeat-specific evidence, exact-page edits, neutral retrieval and cached p
   assert.deepEqual(fetched, [home, calendar, article]);
   const annotations = [home, calendar].map(url => ({ url, kind: "own_site", business_id: QUAD.id }));
   const { set } = prepareOrganicSlots("before", [prompt], capture, annotations);
-  const edited = editOrganicPage(set, QUAD.id, [home], "Changed page", "after");
-  const noChange = editOrganicPage(set, QUAD.id, [home + "missing"], "Change", "absent");
-  assert.deepEqual(noChange.context, set.context);
+  const edited = editOrganicPage(set, QUAD, [home], "Changed page", "after");
+  const noChange = editOrganicPage(set, QUAD, [home + "missing"], "Change", "absent");
+  assert.equal(noChange.context, set.context);
+  const unannotated = prepareOrganicSlots("unannotated", [prompt], capture).set;
+  assert.deepEqual(editOrganicPage(unannotated, QUAD, [home], "Changed page", "after").context, edited.context);
+  assert.throws(() => editOrganicPage(unannotated, QUAD, [article], "Changed", "after"), /belong to the target/);
   const seen: GeneratorRequest[] = [];
   const simulate = createSimulator({ businesses: [QUAD], cacheDir: dir, generators: {
     chatgpt: { id: "fixture", async generate(req) {
@@ -94,4 +97,26 @@ test("one page read in flight for shared destinations, separate searches and exa
   assert.equal(searches, 4);
   assert.equal(fetches, 1);
   assert.equal(new Set(first.slots.map(s => s.observation)).size, 4);
+});
+
+test("an empty search, unresolved destinations and a missing capture keep distinct statuses", async () => {
+  const dir = await mkdtemp(join(tmpdir(), "surfaced-availability-"));
+  const opts = { where, orders: 4, cache: { dir, batch: "availability" } };
+  let n = 0;
+  const result = await captureOrganicSlots([prompt], opts, {
+    async searchGoogle() {
+      const i = n++;
+      if (!i) return { results: null, zeroResults: true };
+      if (i === 1) return { results: [{ title: "Unresolved" }] };
+      return { results: [{ title: "Unresolved" }, { title: "Resolved", url: article }] };
+    },
+    async fetchMarkdown(url) { return { url, status: 403, markdown: "" }; },
+  });
+  const { set } = prepareOrganicSlots("freeze", [prompt], { ...result, slots: result.slots.slice(0, 3) });
+  const simulate = createSimulator({ businesses: [QUAD], cacheDir: dir, generators: {
+    chatgpt: { id: "empty", async generate() { return { recommendations: [] }; } },
+  } });
+  const rows = await simulate([prompt], set, { engine: "chatgpt", orders: 4, seed: 19 });
+  assert.deepEqual(rows.map(r => r.organic_retrieval?.status), ["ok","error","partial","missing"]);
+  assert.deepEqual(rows.map(r => r.status), ["no_answer","error","no_answer","error"]);
 });

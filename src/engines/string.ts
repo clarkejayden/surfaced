@@ -229,7 +229,7 @@ export interface GoogleResults {
 export async function searchGoogle(query: string, where: Where, opts: { searchCount?: number } = {}): Promise<GoogleResults> {
   const res = await post("/search", { query, language: "en", ...located(where), ...(hasStringKey() ? opts : {}) });
   const raw = (await res.json()) as Partial<GoogleResults> & { zeroResults?: boolean };
-  if (!Array.isArray(raw?.results) && raw?.zeroResults !== true && !Array.isArray(raw?.places)) {
+  if (!Array.isArray(raw?.results) && raw?.zeroResults !== true && !(Array.isArray(raw?.places) && raw.places.length)) {
     throw new Error("String search returned no ranked results, places or zero-result receipt");
   }
   return { results: await resolveAll(raw.results ?? []), places: await resolveAll(raw.places ?? []) };

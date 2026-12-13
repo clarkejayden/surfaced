@@ -42,10 +42,12 @@ function readableExcerpt(markdown: string) {
 
 function rankedSearch(cache: SnapshotCache, prompt: Prompt, where: Where, observation: string | undefined, string: StringClients) {
   return cache.read({ type: "ordinary-ranked-v1", query: prompt.text, where, observation }, async () => {
-      const raw = await string.searchGoogle(prompt.text, where) as { results?: SearchRow[]; places?: Place[] };
-      if (!Array.isArray(raw?.results)) throw new Error("String search returned no organic results array");
-      return { results: raw.results.slice(0, 8), places: (raw.places ?? []).slice(0, 3) };
-    });
+    const raw = await string.searchGoogle(prompt.text, where) as { results?: SearchRow[]; places?: Place[]; zeroResults?: boolean };
+    if (!Array.isArray(raw?.results) && !(raw?.results == null && (raw?.zeroResults === true || raw?.places?.length))) {
+      throw new Error("String search returned no ranked results, places or zero-result receipt");
+    }
+    return { results: (raw.results ?? []).slice(0, 8), places: (raw.places ?? []).slice(0, 3) };
+  });
 }
 
 const directString: StringClients = {
@@ -119,12 +121,12 @@ export async function captureOrganic(
 
 /** Revisit every question once per round. The remote query contains only its text and geography. */
 export async function captureOrganicSlots(prompts: Prompt[], options: CaptureOptions & { orders: number }, client?: StringClients) {
-  const batch = snapshotCache(options.cache).batch;
+  const cache = snapshotCache(options.cache);
+  const batch = cache.batch;
   const where = searchGeography(options.where);
   if (!Number.isSafeInteger(options.orders) || options.orders < 1) throw new Error("Provide positive integer orders");
   if (!prompts.length || new Set(prompts.map(p => p.id)).size !== prompts.length ||
       prompts.some(p => !p.id?.trim() || !p.text?.trim())) throw new Error("Provide distinct approved prompts");
-  const cache = snapshotCache(options.cache);
   const failures = new Map<string, string>();
   // Persist the ranked observations first. Slow publisher reads cannot space out or reorder the search rounds.
   for (let run = 0; run < options.orders; run++) {

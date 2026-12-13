@@ -101,7 +101,12 @@ export function openStringConnection(): { clients: StringClients; close(): void 
   const clients: StringClients = {
     async searchGoogle(query, where) {
       const result = await call("web_access_search", { query, ...where });
-      if (!Array.isArray(result.results)) throw new Error("Missing String results");
+      if (!Array.isArray(result.results)) {
+        if (result.results == null && (result.zeroResults === true || (Array.isArray(result.places) && result.places.length))) {
+          return { ...result, results: [] };
+        }
+        throw new Error("Missing String results");
+      }
       return result;
     },
     async fetchMarkdown(url, options) {
