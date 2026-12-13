@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
-import { draftForBusiness, listingReading, websiteReading } from "./draft-live.js";
+import { draftForBusiness, listingReading, siteReservations, websiteReading } from "./draft-live.js";
 import { extractPhones } from "./extract.js";
 import { confirmFactSheet } from "./factsheet.js";
 
@@ -54,4 +54,22 @@ test("a draft built from listing and site doesn't flag a phone the site also lis
     site: { url: "https://x.example", markdown: "Book: 473-463-2773. Grill: (212) 645-4100. 848 Washington Street" },
   });
   assert.equal(d.fields.phone?.disagreement, false);
+});
+
+test("a website that never mentions booking doesn't read as taking reservations", () => {
+  // Joe's Pizza: an ordering site. "website" and "Facebook" turn up on any site.
+  const joes = "ORDER NOW\nThroughout the years Joe's Pizza in Greenwich Village has served the classic New York slice.\nVisit our website for locations. Follow us on Facebook and Instagram.\nCall (212) 366-1182";
+  assert.equal(siteReservations(joes), null);
+  const r = websiteReading(joes, "https://www.joespizzanyc.com", at)!;
+  assert.equal((r.facts as Record<string, unknown>).reservations, undefined, "left for the owner to fill in");
+  assert.equal(siteReservations("Book your private party or event with us"), null, "events aren't table reservations");
+});
+
+test("the website's own words on reservations, and how to make one", () => {
+  assert.deepEqual(siteReservations("Reservations on Resy. Walk-ins welcome at the bar."), { accepts: true, channels: ["resy"] });
+  assert.deepEqual(siteReservations("Book a table: opentable.com/the-grill"), { accepts: true, channels: ["opentable"] });
+  assert.deepEqual(siteReservations("Call (212) 555-0142 to make a reservation."), { accepts: true, channels: ["phone"] });
+  assert.deepEqual(siteReservations("[Reservations](https://example.com/reserve)"), { accepts: true, channels: ["website"] });
+  assert.deepEqual(siteReservations("We don't take reservations. Walk-ins only."), { accepts: false, channels: [] });
+  assert.deepEqual(siteReservations("First come, first served."), { accepts: false, channels: [] });
 });
