@@ -8,8 +8,8 @@
  * only a status like "Closes soon · 1 AM"); the website may give hours,
  * reservations, vegetarian options, wheelchair access and a price range.
  */
-import { extractAddress, extractOpenOrClosed, extractPhone, extractPhones, extractPriceRange, extractReservations } from "./extract.js";
-import { DAYS, draftFactSheet, type DayHours, type FactSheetDraft, type Facts, type FactSourceReading } from "./factsheet.js";
+import { extractAddress, extractOpenOrClosed, extractPhone, extractPhones, extractPriceRange } from "./extract.js";
+import { DAYS, draftFactSheet, type DayHours, type FactSheetDraft, type Facts, type FactSourceReading, type ReservationChannel } from "./factsheet.js";
 
 const DAY_WORDS: Record<(typeof DAYS)[number], string> = {
   mon: "monday",
@@ -65,12 +65,41 @@ export function websiteReading(markdown: string, url: string, at: string, listin
   const price = extractPriceRange(markdown);
   if (price && price[0] >= 5 && price[1] <= 200 && price[0] < price[1]) facts.price = { typical_main_usd: price };
 
-  const res = extractReservations(markdown);
-  if (res.accepts !== null) facts.reservations = { accepts: res.accepts, channels: res.channels };
+  const res = siteReservations(markdown);
+  if (res) facts.reservations = res;
   if (/\bvegetarian|\bvegan\b/i.test(markdown)) facts.menu = { vegetarian_options: true };
   if (/wheelchair[- ]accessible|\bwheelchair access/i.test(markdown)) facts.accessibility = { wheelchair: true };
 
   return Object.keys(facts).length ? { source: "own_site", url, fetched_at: at, facts } : null;
+}
+
+const NO_RESERVATIONS =
+  /\b(?:walk[- ]ins? only|no reservations|(?:do not|don't|does not|doesn't) (?:take|accept) reservations|reservations are not (?:accepted|available|taken)|first[- ]come,? first[- ]served)\b/i;
+const BOOKING_SERVICES: Array<[ReservationChannel, RegExp]> = [
+  ["resy", /\bresy(?:\.com)?\b/i],
+  ["opentable", /\bopen\s?table(?:\.com)?\b/i],
+  ["tock", /\bexploretock\.com\b|\b(?:on|via|through) tock\b/i],
+  ["sevenrooms", /\bseven\s?rooms(?:\.com)?\b/i],
+];
+const BOOKING_PHRASE =
+  /\b(?:(?:make|book|request) (?:a )?(?:reservation|table)|reservations? (?:are )?(?:recommended|required|available|accepted|encouraged)|reserve (?:a table|online)|book online)\b|\[\s*(?:reservations?|reserve(?: a table)?|book a table)\s*\]\(/i;
+const BY_PHONE = /\b(?:call|phone)\b[^.\n]{0,40}\breserv|\breserv[^.\n]{0,40}\b(?:call|phone)\b/i;
+
+/**
+ * Whether the website says it takes reservations, and how. A whole page isn't
+ * an AI answer: "website" or "book" turns up on any site (Facebook, "visit our
+ * website"), so only a booking service, a booking phrase or a stated "no
+ * reservations" counts. Nothing clear: null, for the owner to fill in.
+ */
+export function siteReservations(markdown: string): Facts["reservations"] | null {
+  if (NO_RESERVATIONS.test(markdown)) return { accepts: false, channels: [] };
+  const channels = BOOKING_SERVICES.filter(([, re]) => re.test(markdown)).map(([c]) => c);
+  const phone = BY_PHONE.test(markdown);
+  const phrase = BOOKING_PHRASE.test(markdown);
+  if (phone) channels.push("phone");
+  // A booking phrase with no service or phone number named: they book on their own site.
+  if (phrase && !channels.length) channels.push("website");
+  return channels.length ? { accepts: true, channels } : null;
 }
 
 /** The draft the owner confirms. Fields no source gave stay empty for the owner to fill. */
