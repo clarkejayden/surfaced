@@ -1,0 +1,134 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "I'm planning something fun to do with a group of friends in Brooklyn for about 10 people. What would you recommend?",
+    "location": "DUMBO, Brooklyn, NY",
+    "coordinates": {
+      "latitude": 40.7033,
+      "longitude": -73.9893,
+      "radius": 1500
+    },
+    "run": 1
+  },
+  "saved_at": "2026-12-13T08:21:31.379Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "I'm planning something fun to do with a group of friends in Brooklyn for about 10 people. What would you recommend?",
+    "run": 1,
+    "text": "For a group of about 10 in Brooklyn, interactive game lounges, bowling spots, and arcade bars keep everyone engaged without getting stuck at one table.\n\n#### Active & High-Energy Games\n\nOffers laser tag, mini-bowling, and arcade games in a converted factory space, with room for a 10-person crew to jump into games together.\n\nPairs a pirate-themed bar with arcade cabinets, mini-golf, and an escape room.\n\n#### Bowling, Pool & Bar Games\n\nCombines bowling lanes, live music, and food by Blue Ribbon for a classic big-group night out.\n\nA laid-back spot with bowling lanes, craft beers, and a casual bar vibe.\n\nFeatures pool, bowling, ping pong, darts, food, and a lively lounge atmosphere.\n\nGreat for a beer-focused hangout with skeeball, pinball, vintage arcade games, and feather bowling.\n\n#### Arcade & Video Game Hangouts\n\nKnown for indie and classic arcade cabinets, colorful lighting, and a fun group bar setup.\n\nAn easy staple for retro arcade games and drinks.\n\nFocuses on big screens, video games, and sofa seating built for groups hanging out together.\n\nTo narrow this down for your group, share:\n\n- Preferred Brooklyn neighborhood or transit convenience\n- Vibe and budget (casual drinks and games vs. an all-in-one night with food and live music)\n- Time of day (daytime/afternoon vs. evening/late night)\n\nI can tailor a specific game plan and backup spots based on your crew.\n\nTo get more features, update your settings\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://www.google.com/maps/dir//53+Bridge+St,+Brooklyn,+NY+11201/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25bb684f823a9:0x7a661cc754c085cb?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://area53nyc.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//621+Court+St,+Brooklyn,+NY+11231/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25af232735255:0xe888086df8d25f16?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://www.shipwreckednyc.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//61+Wythe+Ave,+Brooklyn,+NY+11249/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25942cb56b8d1:0x541fc9a7033e19c7?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://www.brooklynbowl.com/brooklyn",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//200+N+14th+St,+Brooklyn,+NY+11249/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259433e189c85:0x6ac76a024af4bae5?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.gutterbarbowl.com/williamsburg",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//3200+Coney+Island+Ave,+Brooklyn,+NY+11235/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c24543bb233f4f:0x3917e498ef0d373b?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://setloungeny.com/coney-island-location/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//82+Prospect+St,+Brooklyn,+NY+11201/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25ba93b451f8b:0xe839efbdce859c91?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://www.randolphbeer.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//1186+Broadway,+Brooklyn,+NY+11221/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25dbf7a0a5e67:0xa55f67b3268ab0e4?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://wonderville.nyc/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//388+Union+Ave,+Brooklyn,+NY+11211/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259588c401609:0x89f00a1fbd04a7bf?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://www.barcade.com/brooklyn/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//3822+Nostrand+Ave,+Brooklyn,+NY+11235/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c24562d6d3a5d9:0x8873be64c90bb530?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.tiktok.com/@game_night_lounge",
+        "title": "Website"
+      }
+    ],
+    "places": [
+      {
+        "name": "Area 53",
+        "address": "53 Bridge St"
+      },
+      {
+        "name": "Shipwrecked (Red Hook)",
+        "address": "Red Hook"
+      },
+      {
+        "name": "Brooklyn Bowl",
+        "address": "Williamsburg"
+      },
+      {
+        "name": "The Gutter",
+        "address": "Greenpoint"
+      },
+      {
+        "name": "Set Bar Lounge & Billiards",
+        "address": "Brighton Beach"
+      },
+      {
+        "name": "The Randolph",
+        "address": "82 Prospect St"
+      },
+      {
+        "name": "Wonderville",
+        "address": "Bedford-Stuyvesant"
+      },
+      {
+        "name": "Barcade",
+        "address": "Williamsburg"
+      },
+      {
+        "name": "Game Night Lounge",
+        "address": "Sheepshead Bay"
+      }
+    ],
+    "fetched_at": "2026-12-13T08:21:18.257Z"
+  }
+}

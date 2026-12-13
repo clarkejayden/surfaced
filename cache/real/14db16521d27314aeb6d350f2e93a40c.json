@@ -1,0 +1,66 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "team building activities in Brooklyn this weekend",
+    "location": "DUMBO, Brooklyn, NY",
+    "coordinates": {
+      "latitude": 40.7033,
+      "longitude": -73.9893,
+      "radius": 1500
+    },
+    "run": 1
+  },
+  "saved_at": "2026-12-13T08:21:24.757Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "team building activities in Brooklyn this weekend",
+    "run": 1,
+    "text": "Here are a few high-energy, creative, and hands-on team-building options in Brooklyn that run on weekends (including today, Sunday):\n\nBeat The Bomb Brooklyn (Downtown Brooklyn): High-energy, game-show-style team missions and paint/foam/slime challenges. Bomb Missions fit 2–6 players per room (larger groups split into competing teams), Arcade Bomb Battle fits 3–12, and they host larger group packages. Open today (Sunday) from 11:00 AM–9:00 PM.\n\nCraftsman Ave (Sunset Park / Industry City): Beginner-friendly single-day maker workshops like woodworking, knife forging, welding, stained glass, or rug tufting. Great if you want a structured project where everyone leaves with a finished piece, plus easy food and drink spots around Industry City afterward. Open today (Sunday) from 8:00 AM–10:00 PM.\n\nCreatively Wild Art Studio (DUMBO): Laid-back painting, drawing, and mixed-media sessions suited for mixed skill levels and groups who want something creative without heavy physical stakes. Open today (Sunday) from 9:00 AM–4:00 PM.\n\nCooking & Tasting Workshops\n\nOptions like pasta making in Williamsburg, cultural cooking classes, or tea tastings in Bed-Stuy are popular for getting people working side by side and sharing a meal or drink. Browse group-friendly options on ClassBento Brooklyn Team Building.\n\nIf you share a bit more detail, I can narrow this down to the best fit:\n\n- Group size and rough budget\n- Vibe (competitive/active, creative/hands-on, or food-and-drink focused)\n- Timing (today vs. a future weekend)\n\nTo get more features, update your settings\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://classbento.com/top-team-building-events-in-brooklyn-for-a-fun-day-out",
+        "title": "47 Top Team Building Events in Brooklyn for a Fun Day Out"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//255+Water+St,+Brooklyn,+NY+11201/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25a3326bc0279:0xb5b5b137d131ee1d?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.beatthebomb.com/locations/brooklyn",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//68+34th+St+Building+6,+1st+Floor,+Ste,+Unit+B124,+Brooklyn,+NY+11215/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25afa6d1c421d:0x492fac7becd6f8ce?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://craftsmanave.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//98+Water+St,+Brooklyn,+NY+11201/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25a316591988b:0xbde91269ff30da23?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://creativelywildartstudio.com/",
+        "title": "Website"
+      }
+    ],
+    "places": [
+      {
+        "name": "Beat The Bomb Brooklyn",
+        "address": "255 Water St"
+      },
+      {
+        "name": "Craftsman Ave",
+        "address": "Sunset Park"
+      },
+      {
+        "name": "Creatively Wild Art Studio",
+        "address": "98 Water St"
+      }
+    ],
+    "fetched_at": "2026-12-13T08:21:18.263Z"
+  }
+}

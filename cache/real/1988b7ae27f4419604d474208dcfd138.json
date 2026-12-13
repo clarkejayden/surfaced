@@ -1,0 +1,90 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "I'm looking for fun indoor things to do in Brooklyn this weekend. What's worth doing?",
+    "location": "DUMBO, Brooklyn, NY",
+    "coordinates": {
+      "latitude": 40.7033,
+      "longitude": -73.9893,
+      "radius": 1500
+    },
+    "run": 2
+  },
+  "saved_at": "2026-12-13T08:22:01.469Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "I'm looking for fun indoor things to do in Brooklyn this weekend. What's worth doing?",
+    "run": 2,
+    "text": "For a fun indoor day or night in Brooklyn this Sunday (December 13), you can lean into high-energy games, art, or great food without braving the cold.\n\n#### High-Energy & Interactive\n\nPut on hazmat suits and tackle team challenges in paint, foam, and laser rooms to disarm a \"bomb\" before time runs out. Open 11 AM–9 PM on Sundays.\n\nHead into an old factory basement for laser tag, mini-bowling, arcade games, and lounge hangouts. Open 11 AM–9 PM on Sundays.\n\nAn immersive art and event space with large-scale installations, gaming corners, and live programming.\n\n#### Art & Culture\n\nCheck out current exhibitions like Manga Before Manga: Japanese Art from the Collection (running through January 31, 2027) and Mika Ninagawa: Feel the Flow(ers).\n\n#### Casual Hangouts & Food\n\nA sprawling underground food hall packed with dozens of local food vendors, drinks, and plenty of seating to warm up and graze. Open 11 AM–10 PM on Sundays.\n\nTo help narrow this down, tell me:\n\n- Who you're going with (solo, date, friends, or kids)\n- Vibe you want (active/competitive, laid-back/food-focused, or artsy)\n- Preferred neighborhood in Brooklyn\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://www.brooklynmuseum.org/press/exhibitions-fall-2026",
+        "title": "The Brooklyn Museum Announces Slate of Fall Exhibitions and ..."
+      },
+      {
+        "url": "https://www.google.com/maps/dir//255+Water+St,+Brooklyn,+NY+11201/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25a3326bc0279:0xb5b5b137d131ee1d?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.beatthebomb.com/locations/brooklyn",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//53+Bridge+St,+Brooklyn,+NY+11201/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25bb684f823a9:0x7a661cc754c085cb?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://area53nyc.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//337-345+Butler+St,+Brooklyn,+NY+11217/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c2598225ef9ff7:0x91e0e4208b2cc80e?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://zerospace.co/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//200+Eastern+Pkwy,+Brooklyn,+NY+11238/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25b0a449c39c9:0xc62355aa46c985fa?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.brooklynmuseum.org/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//445+Albee+Square+W,+Brooklyn,+NY+11201/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25a4ca910d461:0x1caa501f19f74680?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://dekalbmarkethall.com/",
+        "title": "Website"
+      }
+    ],
+    "places": [
+      {
+        "name": "Beat The Bomb Brooklyn",
+        "address": "255 Water St"
+      },
+      {
+        "name": "Area 53 - Lounge",
+        "address": "53 Bridge St"
+      },
+      {
+        "name": "ZeroSpace",
+        "address": "Gowanus"
+      },
+      {
+        "name": "Brooklyn Museum",
+        "address": "200 Eastern Pkwy"
+      },
+      {
+        "name": "DeKalb Market Hall",
+        "address": "445 Albee Square W"
+      }
+    ],
+    "fetched_at": "2026-12-13T08:21:52.582Z"
+  }
+}

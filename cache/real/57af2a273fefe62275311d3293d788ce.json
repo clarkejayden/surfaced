@@ -1,0 +1,78 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "indoor things to do in Brooklyn on a rainy day",
+    "location": "DUMBO, Brooklyn, NY",
+    "coordinates": {
+      "latitude": 40.7033,
+      "longitude": -73.9893,
+      "radius": 1500
+    },
+    "run": 1
+  },
+  "saved_at": "2026-12-13T08:21:48.423Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "indoor things to do in Brooklyn on a rainy day",
+    "run": 1,
+    "text": "Head indoors to the New York Transit Museum in Downtown Brooklyn or Shipwrecked in Red Hook for easy ways to spend a rainy day in Brooklyn.\n\nExplore vintage subway cars, historic buses, and transit exhibits inside a decommissioned 1936 subway station. Open Wednesday–Sunday, 10 AM–4 PM; adult admission is $15 and children (2–17) are $10. Check New York Transit Museum Visitor Info for timed tickets.\n\nPlay 18 holes of theatrical indoor mini golf along with mini escape rooms and arcade games. Open Thursday–Friday 3 PM–11 PM, Saturday 11 AM–11 PM, and Sunday 11 AM–10 PM.\n\nTry warehouse laser tag, mini-bowling, and arcade games. Open Monday–Wednesday 2 PM–10 PM, Thursday–Friday 2 PM–12 AM, Saturday 11 AM–12 AM, and Sunday 11 AM–9 PM.\n\nLet kids burn energy in a sensory-friendly indoor play space with climbing areas, a bouncy house, and themed rooms. Open daily, 8 AM–7 PM.\n\nTo help narrow this down, tell me:\n\n- Who is in your group (kids, date, friends, solo)\n- Preferred vibe (active games, museums, chill hangout)\n- Neighborhood or transit limits in Brooklyn\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://www.nytransitmuseum.org/know-before-you-visit/",
+        "title": "Know Before You Visit - New York Transit Museum"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//99+Schermerhorn+St,+Brooklyn,+NY+11201/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25a55356a3875:0xe3b6af03517c4e16",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.nytransitmuseum.org/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//621+Court+St,+Brooklyn,+NY+11231/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25af232735255:0xe888086df8d25f16",
+        "title": "Directions"
+      },
+      {
+        "url": "http://www.shipwreckednyc.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//53+Bridge+St,+Brooklyn,+NY+11201/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25bb684f823a9:0x7a661cc754c085cb",
+        "title": "Directions"
+      },
+      {
+        "url": "http://area53nyc.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//220+Newel+St,+Brooklyn,+NY+11222/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259aae6029c81:0x26c380e780131be",
+        "title": "Directions"
+      },
+      {
+        "url": "http://www.spaceclub.com/",
+        "title": "Website"
+      }
+    ],
+    "places": [
+      {
+        "name": "New York Transit Museum",
+        "address": "99 Schermerhorn St"
+      },
+      {
+        "name": "Shipwrecked",
+        "address": "Red Hook"
+      },
+      {
+        "name": "Area 53 - Lounge - Laser Tag, Mini-Bowling, Arcade",
+        "address": "53 Bridge St"
+      },
+      {
+        "name": "Space Club Greenpoint",
+        "address": "220 Newel St"
+      }
+    ],
+    "fetched_at": "2026-12-13T08:21:31.674Z"
+  }
+}

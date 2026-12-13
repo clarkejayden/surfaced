@@ -1,0 +1,29 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "birthday party ideas in Brooklyn for a group of 10",
+    "location": "DUMBO, Brooklyn, NY",
+    "coordinates": {
+      "latitude": 40.7033,
+      "longitude": -73.9893,
+      "radius": 1500
+    },
+    "run": 2
+  },
+  "saved_at": "2026-12-13T08:21:49.714Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "birthday party ideas in Brooklyn for a group of 10",
+    "run": 2,
+    "text": "A group of 10 in Brooklyn is the sweet spot—big enough to feel like a real celebration, yet small enough to grab a single long table, book a lane, or do a group activity without needing a huge event hall.\n\nHere are several solid birthday ideas across Brooklyn depending on your crew's vibe:\n\n#### Play & Compete\n\n- Bowling + Drinks: Book a lane or two at a classic spot like Brooklyn Bowl in Williamsburg (great if you want live music and food) or Frames / Gutter spots for a laid-back hang. Ten people fits nicely across two lanes so nobody is waiting forever for their turn.\n- Mini Golf & Arcade: Places like Shipwrecked in Red Hook offer mini golf, arcade games, and easy group food/drinks, making it low-pressure and high-energy.\n- Board Game or Karaoke Night: Rent a private karaoke room in Sunset Park or Koreatown/nearby, or claim a big table at a Brooklyn board game café with food and drinks so everyone can play together.\n\n#### Eat & Drink Together\n\n- Family-Style Dinner: Look for restaurants with shareable menus—think Italian pasta spreads, dim sum, mezze, or wood-fired pizza—so nobody has to stress over split checks or ordering complications.\n- Brewery, Cidery, or Wine Bar Hang: Grab a big table at a taproom or neighborhood wine bar where people can order at their own pace, mingle, and bring in cake or snacks (check ahead on outside food and cake policies).\n- Dessert Crawl: Start with savory bites in one neighborhood (like Williamsburg, Fort Greene, or Park Slope), then walk to two or three spots for gelato, cookies, or pastries instead of a traditional sit-down cake moment.\n\n#### Hands-On Group Activities\n\n- Cooking, Pizza, or Pasta Class: A group workshop gives everyone something to do right away, which breaks the ice if not all 10 friends know each other well.\n- Pottery, Tufting, or Sip-and-Paint: Creative studios in Brooklyn often host group sessions where everyone leaves with something they made—a fun souvenir from the birthday.\n\n#### Seasonal / Outdoor (Weather Permitting)\n\n- Picnic in Prospect Park or Brooklyn Bridge Park: Bring takeout from local favorites, lawn games or a speaker at a reasonable volume, and a blanket—great when the weather cooperates and you want zero room minimums.\n\nTo narrow this down to specific Brooklyn spots and options, let me know:\n\n- Vibe & age group (laid-back drinks, lively night out, active/games, kid- or teen-friendly)\n- Neighborhood preference or subway line\n- Budget & time of day (brunch, afternoon, dinner, late night)\n\nTo get more features, update your settings\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://m.yelp.com/search?find_desc=Teen+Birthday+Party&find_loc=Brooklyn%2C+NY",
+        "title": "TOP 10 BEST Teen Birthday Party in Brooklyn, NY"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-13T08:21:44.029Z"
+  }
+}

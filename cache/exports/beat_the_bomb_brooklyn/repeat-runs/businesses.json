@@ -1,0 +1,450 @@
+[
+  {
+    "id": "beat_the_bomb_brooklyn",
+    "name": "Beat The Bomb Brooklyn",
+    "aliases": [
+      "Beat The Bomb"
+    ],
+    "domains": [
+      "beatthebomb.com"
+    ]
+  },
+  {
+    "id": "brooklyn_bridge_park",
+    "name": "Brooklyn Bridge Park",
+    "aliases": [],
+    "domains": [
+      "brooklynbridgepark.org"
+    ]
+  },
+  {
+    "id": "janes_carousel",
+    "name": "Jane's Carousel",
+    "aliases": [],
+    "domains": [
+      "janescarousel.org"
+    ]
+  },
+  {
+    "id": "brooklyn_bridge",
+    "name": "Brooklyn Bridge",
+    "aliases": [],
+    "domains": [
+      "nyc.gov"
+    ]
+  },
+  {
+    "id": "pier_35",
+    "name": "Pier 35",
+    "aliases": [],
+    "domains": [
+      "pier35nyc.com"
+    ]
+  },
+  {
+    "id": "empire_fulton_ferry",
+    "name": "Empire Fulton Ferry",
+    "aliases": [],
+    "domains": [
+      "brooklynbridgepark.org"
+    ]
+  },
+  {
+    "id": "dumbo_manhattan_bridge_view",
+    "name": "DUMBO Manhattan Bridge View",
+    "aliases": [],
+    "domains": [
+      "dumbomanhattanbridgeview.org"
+    ]
+  },
+  {
+    "id": "center_for_brooklyn_history",
+    "name": "Center for Brooklyn History",
+    "aliases": [],
+    "domains": [
+      "bklynlibrary.org"
+    ]
+  },
+  {
+    "id": "manhattan_bridge",
+    "name": "Manhattan Bridge",
+    "aliases": [],
+    "domains": [
+      "nyc.gov"
+    ]
+  },
+  {
+    "id": "fort_greene_park",
+    "name": "Fort Greene Park",
+    "aliases": [],
+    "domains": [
+      "fortgreenepark.org"
+    ]
+  },
+  {
+    "id": "pier_15_east_river_esplanade",
+    "name": "Pier 15 East River Esplanade",
+    "aliases": [],
+    "domains": [
+      "nycedc.com"
+    ]
+  },
+  {
+    "id": "new_york_city_elevated_view_point",
+    "name": "New York City Elevated View Point",
+    "aliases": [],
+    "domains": []
+  },
+  {
+    "id": "maritcha_r_lyons_park",
+    "name": "Maritcha R. Lyons Park",
+    "aliases": [],
+    "domains": [
+      "nycgovparks.org"
+    ]
+  },
+  {
+    "id": "brainxcape_escape_room_nyc",
+    "name": "BrainXcape Escape Room NYC",
+    "aliases": [
+      "BrainXcape Escape Room"
+    ],
+    "domains": [
+      "brainxcape.com"
+    ]
+  },
+  {
+    "id": "brooklyn_bridge_park_pier_5",
+    "name": "Brooklyn Bridge Park Pier 5",
+    "aliases": [],
+    "domains": [
+      "brooklynbridgepark.org"
+    ]
+  },
+  {
+    "id": "carroll_park",
+    "name": "Carroll Park",
+    "aliases": [],
+    "domains": [
+      "nycgovparks.org"
+    ]
+  },
+  {
+    "id": "main_st_playground",
+    "name": "Main St. Playground",
+    "aliases": [],
+    "domains": [
+      "brooklynbridgepark.org"
+    ]
+  },
+  {
+    "id": "the_seaport",
+    "name": "The Seaport",
+    "aliases": [],
+    "domains": [
+      "theseaport.nyc"
+    ]
+  },
+  {
+    "id": "pier_16",
+    "name": "Pier 16",
+    "aliases": [],
+    "domains": [
+      "southstreetseaportmuseum.org"
+    ]
+  },
+  {
+    "id": "the_escape_game_brooklyn",
+    "name": "The Escape Game Brooklyn",
+    "aliases": [
+      "Escape Game Brooklyn"
+    ],
+    "domains": [
+      "theescapegame.com"
+    ]
+  },
+  {
+    "id": "the_escape_game_nyc_midtown_manhattan",
+    "name": "The Escape Game NYC (Midtown Manhattan)",
+    "aliases": [
+      "The Escape Game NYC",
+      "The Escape Game",
+      "Escape Game NYC",
+      "Escape Game"
+    ],
+    "domains": [
+      "theescapegame.com"
+    ]
+  },
+  {
+    "id": "escape_the_room_nyc",
+    "name": "Escape the Room NYC",
+    "aliases": [
+      "Escape the Room"
+    ],
+    "domains": [
+      "escapetheroom.com"
+    ]
+  },
+  {
+    "id": "escapology_escape_rooms_midtown_manhattan",
+    "name": "Escapology Escape Rooms Midtown Manhattan",
+    "aliases": [],
+    "domains": [
+      "escapology.com"
+    ]
+  },
+  {
+    "id": "escape_room_nyc_mission_escape_games",
+    "name": "Escape Room NYC - Mission Escape Games",
+    "aliases": [
+      "Escape Room NYC",
+      "Escape Room"
+    ],
+    "domains": [
+      "missionescapegames.com"
+    ]
+  },
+  {
+    "id": "mysstic_rooms",
+    "name": "MyssTic Rooms",
+    "aliases": [],
+    "domains": [
+      "myssticrooms.com"
+    ]
+  },
+  {
+    "id": "komnata_quest_brooklyn",
+    "name": "Komnata Quest Brooklyn",
+    "aliases": [],
+    "domains": [
+      "komnataescaperoom.com"
+    ]
+  },
+  {
+    "id": "brooklyn_escape_room_nerf_blasters_and_birthday_parties",
+    "name": "Brooklyn Escape Room, Nerf Blasters, & Birthday Parties",
+    "aliases": [],
+    "domains": [
+      "brooklynescaperoom.com"
+    ]
+  },
+  {
+    "id": "shipwrecked",
+    "name": "Shipwrecked",
+    "aliases": [],
+    "domains": [
+      "shipwreckednyc.com"
+    ]
+  },
+  {
+    "id": "exit_escape_room_nyc",
+    "name": "Exit Escape Room NYC",
+    "aliases": [
+      "Exit Escape Room"
+    ],
+    "domains": [
+      "exitescaperoomnyc.com"
+    ]
+  },
+  {
+    "id": "escape_room_madness_nyc",
+    "name": "Escape Room Madness NYC",
+    "aliases": [
+      "Escape Room Madness"
+    ],
+    "domains": [
+      "escaperoommadness.com"
+    ]
+  },
+  {
+    "id": "the_escape_game_new_jersey_at_american_dream",
+    "name": "The Escape Game New Jersey at American Dream",
+    "aliases": [
+      "Escape Game New Jersey at American Dream"
+    ],
+    "domains": [
+      "theescapegame.com"
+    ]
+  },
+  {
+    "id": "the_great_escape_room_queens",
+    "name": "The Great Escape Room Queens",
+    "aliases": [
+      "Great Escape Room Queens"
+    ],
+    "domains": [
+      "thegreatescaperoom.com"
+    ]
+  },
+  {
+    "id": "area_53_lounge_laser_tag_mini_bowling_arcade",
+    "name": "Area 53 - Lounge - Laser Tag, Mini-Bowling, Arcade",
+    "aliases": [
+      "Area 53"
+    ],
+    "domains": [
+      "area53nyc.com"
+    ]
+  },
+  {
+    "id": "paniq_escape_room_nyc",
+    "name": "PanIQ Escape Room NYC",
+    "aliases": [
+      "PanIQ Escape Room"
+    ],
+    "domains": [
+      "paniqescaperoom.com"
+    ]
+  },
+  {
+    "id": "immersive_gamebox_essex_crossing_lower_east_side",
+    "name": "Immersive Gamebox - Essex Crossing, Lower East Side",
+    "aliases": [
+      "Immersive Gamebox"
+    ],
+    "domains": [
+      "immersivegamebox.com"
+    ]
+  },
+  {
+    "id": "coney_escape_room",
+    "name": "Coney Escape Room",
+    "aliases": [],
+    "domains": [
+      "coneyescaperoom.com"
+    ]
+  },
+  {
+    "id": "the_fun_laboratory_brooklyn",
+    "name": "The Fun Laboratory Brooklyn",
+    "aliases": [
+      "Fun Laboratory Brooklyn"
+    ],
+    "domains": [
+      "scienceandsip.com"
+    ]
+  },
+  {
+    "id": "complete_playground",
+    "name": "Complete Playground",
+    "aliases": [],
+    "domains": [
+      "completeplayground.org"
+    ]
+  },
+  {
+    "id": "390_social",
+    "name": "390 Social",
+    "aliases": [],
+    "domains": []
+  },
+  {
+    "id": "the_drunken_laboratory_brooklyn",
+    "name": "The Drunken Laboratory Brooklyn",
+    "aliases": [
+      "Drunken Laboratory Brooklyn"
+    ],
+    "domains": []
+  },
+  {
+    "id": "hudson_table_brooklyn",
+    "name": "Hudson Table Brooklyn",
+    "aliases": [],
+    "domains": []
+  },
+  {
+    "id": "wonderville",
+    "name": "Wonderville",
+    "aliases": [],
+    "domains": []
+  },
+  {
+    "id": "brooklyn_battle_blasters",
+    "name": "Brooklyn Battle Blasters",
+    "aliases": [],
+    "domains": []
+  },
+  {
+    "id": "playwell_brooklyn",
+    "name": "PlayWell Brooklyn",
+    "aliases": [],
+    "domains": []
+  },
+  {
+    "id": "craftsman_ave",
+    "name": "Craftsman Ave",
+    "aliases": [],
+    "domains": []
+  },
+  {
+    "id": "brooklyn_escape_room",
+    "name": "Brooklyn Escape Room",
+    "aliases": [],
+    "domains": []
+  },
+  {
+    "id": "unique_workshop_nyc",
+    "name": "Unique Workshop NYC",
+    "aliases": [
+      "Unique Workshop"
+    ],
+    "domains": []
+  },
+  {
+    "id": "classbento_brooklyn_team_building",
+    "name": "ClassBento Brooklyn Team Building",
+    "aliases": [],
+    "domains": []
+  },
+  {
+    "id": "new_york_transit_museum",
+    "name": "New York Transit Museum",
+    "aliases": [],
+    "domains": []
+  },
+  {
+    "id": "alamo_drafthouse_cinema_brooklyn",
+    "name": "Alamo Drafthouse Cinema Brooklyn",
+    "aliases": [],
+    "domains": []
+  },
+  {
+    "id": "pottery_studio_1_brooklyn",
+    "name": "Pottery studio 1 Brooklyn",
+    "aliases": [],
+    "domains": []
+  },
+  {
+    "id": "happy_medium",
+    "name": "Happy Medium",
+    "aliases": [],
+    "domains": []
+  },
+  {
+    "id": "the_randolph",
+    "name": "The Randolph",
+    "aliases": [],
+    "domains": []
+  },
+  {
+    "id": "set_bar_lounge_and_billiards",
+    "name": "Set Bar Lounge & Billiards",
+    "aliases": [],
+    "domains": []
+  },
+  {
+    "id": "sip_and_play_park_slope",
+    "name": "Sip & Play (Park Slope)",
+    "aliases": [
+      "Sip & Play"
+    ],
+    "domains": []
+  },
+  {
+    "id": "hoopla",
+    "name": "Hoopla!",
+    "aliases": [],
+    "domains": []
+  }
+]

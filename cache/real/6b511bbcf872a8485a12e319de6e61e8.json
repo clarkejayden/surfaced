@@ -1,0 +1,46 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "fun group activities in Brooklyn",
+    "location": "DUMBO, Brooklyn, NY",
+    "coordinates": {
+      "latitude": 40.7033,
+      "longitude": -73.9893,
+      "radius": 1500
+    },
+    "run": 0
+  },
+  "saved_at": "2026-12-13T08:21:18.230Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "fun group activities in Brooklyn",
+    "run": 0,
+    "text": "Brooklyn has plenty of group-friendly spots ranging from high-energy games to laid-back workshops.\n\n#### Games & Active Outings\n\nAn indoor entertainment spot with a theatrical 18-hole mini-golf course, mini escape rooms, arcade games, and drinks. Check out Shipwrecked at 621 Court St for group packages or 21+ Thursday nights.\n\nBrooklyn Escape Room & Battle Blasters (Industry City)\n\nTackle themed puzzle rooms or run a foam-dart battle in a 2,500-square-foot arena. Bookings and details are on Brooklyn Escape Room and Brooklyn Battle Blasters at 68 34th St, Bldg 6.\n\nBoard Game Cafés\n\nGrab a table, order food or drinks, and play strategy or party games together.\n\n#### Creative & Food Workshops\n\n- Group Cooking Classes: Hand-roll pasta, knead dough for brunch, or explore regional cuisines together. Browse local group sessions via ClassBento Brooklyn Team Events.\n- Hands-On Craft Sessions: Try candle making, mosaic/lamp crafting, sewing, bookbinding, or painting workshops where everyone goes home with something they made. More ideas are listed on ClassBento Brooklyn Team Events.\n\nTo narrow down the best options for your crew, tell me:\n\n- Approximate group size\n- Age range or vibe (kid-friendly, 21+ night out, team building)\n- Preferred Brooklyn neighborhood or budget\n\nI can tailor specific spots and ideas around what works best for you.\n\nTo get more features, update your settings\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://www.tripadvisor.com/Attractions-g60827-Activities-c56-Brooklyn_New_York.html",
+        "title": "THE 10 BEST Fun Things to Do in Brooklyn (Updated 2026)"
+      },
+      {
+        "url": "https://classbento.com/top-team-building-events-in-brooklyn-for-a-fun-day-out",
+        "title": "47 Top Team Building Events in Brooklyn for a Fun Day Out"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//621+Court+St,+Brooklyn,+NY+11231/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25af232735255:0xe888086df8d25f16?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://www.shipwreckednyc.com/",
+        "title": "Website"
+      }
+    ],
+    "places": [
+      {
+        "name": "Shipwrecked",
+        "address": "Red Hook"
+      }
+    ],
+    "fetched_at": "2026-12-13T00:35:01.835Z"
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "indoor things to do in Brooklyn on a rainy day",
+    "location": "DUMBO, Brooklyn, NY",
+    "coordinates": {
+      "latitude": 40.7033,
+      "longitude": -73.9893,
+      "radius": 1500
+    },
+    "run": 0
+  },
+  "saved_at": "2026-12-13T08:21:18.237Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "indoor things to do in Brooklyn on a rainy day",
+    "run": 0,
+    "text": "Great indoor spots in Brooklyn for a rainy day include the New York Transit Museum, Alamo Drafthouse Cinema Brooklyn, Shipwrecked, and Area 53 - Adventure Park .\n\n### Museums & Culture\n\nWalk through vintage subway and elevated train cars dating back to 1907 inside a decommissioned 1936 subway station in Downtown Brooklyn. You can also explore transit history exhibits, vintage ads, and a working signal tower.\n\n### Movies & Food\n\nCatch a new release or repertory film inside the City Point complex in Downtown Brooklyn with seat-side food and drink service. The adjoining House of Wax bar and museum exhibit is free to visit without a movie ticket, and DeKalb Market Hall downstairs offers plenty of food options.\n\n### Games, Golf & Active Fun\n\nPlay an 18-hole theatrical black-light mini-golf course with pirate and NYC themes in Red Hook. It also features mini escape rooms, an arcade, and snacks or drinks.\n\nBurn off energy indoors in East Williamsburg with aerial ropes courses, ziplining, rock climbing walls, a roller skating rink, slides, and an arcade.\n\nHead to DUMBO for indoor laser tag, mini-bowling lanes, and classic arcade games across two underground levels.\n\nTo help narrow down the best options, let me know:\n\n- Who is going (kids, date night, friend group, solo)\n- Preferred neighborhood or vibe (chill and cultural, active and energetic, food-focused)\n- Time of day you're planning to head out\n\nTo get more features, update your settings\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://www.google.com/maps/dir//99+Schermerhorn+St,+Brooklyn,+NY+11201/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25a55356a3875:0xe3b6af03517c4e16?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.nytransitmuseum.org/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//445+Albee+Square+W+4th+floor,+Brooklyn,+NY+11201/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25a4caa1435fb:0x7ef206cfa4a16608?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://drafthouse.com/nyc/theater/downtown-brooklyn",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//621+Court+St,+Brooklyn,+NY+11231/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25af232735255:0xe888086df8d25f16?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://www.shipwreckednyc.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//616+Scholes+St,+Brooklyn,+NY+11237/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25f3b754310f9:0x5b2560df41d196fe?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://area53nyc.com/adventure/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//53+Bridge+St,+Brooklyn,+NY+11201/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25bb684f823a9:0x7a661cc754c085cb?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://area53nyc.com/",
+        "title": "Website"
+      }
+    ],
+    "places": [
+      {
+        "name": "New York Transit Museum",
+        "address": "99 Schermerhorn St"
+      },
+      {
+        "name": "Alamo Drafthouse Cinema Brooklyn",
+        "address": "445 Albee Square W 4th floor"
+      },
+      {
+        "name": "Shipwrecked",
+        "address": "Red Hook"
+      },
+      {
+        "name": "Area 53 - Adventure Park",
+        "address": "East Williamsburg"
+      },
+      {
+        "name": "Area 53 - Lounge - Laser Tag, Mini-Bowling, Arcade",
+        "address": "53 Bridge St"
+      }
+    ],
+    "fetched_at": "2026-12-13T00:35:01.851Z"
+  }
+}

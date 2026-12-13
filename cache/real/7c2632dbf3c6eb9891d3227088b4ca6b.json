@@ -1,0 +1,66 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "I'm planning something fun to do with a group of friends in Brooklyn for about 10 people. What would you recommend?",
+    "location": "DUMBO, Brooklyn, NY",
+    "coordinates": {
+      "latitude": 40.7033,
+      "longitude": -73.9893,
+      "radius": 1500
+    },
+    "run": 2
+  },
+  "saved_at": "2026-12-13T08:21:44.787Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "I'm planning something fun to do with a group of friends in Brooklyn for about 10 people. What would you recommend?",
+    "run": 2,
+    "text": "For a group of about 10 people in Brooklyn, interactive game spaces, lively drinks, and high-energy activities work especially well because everyone can jump in together without getting split up.\n\nHigh-energy team missions and Arcade Bomb Battle bays built for groups, with options like paint or foam blasts and fast-paced mini-games. Check out the Beat The Bomb Brooklyn website to see missions, group sizes, and pricing.\n\nA lively, party-style mix of science experiments, games, music, and drinks tailored to groups and celebrations. Visit The Drunken Laboratory website for session times and bookings.\n\nA massive indoor warehouse spot with zip lining, rock climbing, obstacle courses, skating, and arcade games for an active group hang. Browse attractions and group rates on the Area 53 Adventure Park website.\n\nSocial Gaming & Bar Games (DUMBO / Brooklyn)\n\nSpots with feather bowling, shuffleboard, pinball, and arcade cabinets let competitive folks play brackets while others hang out with a drink and snacks. See how social gaming layouts work on the The Randolph Beer guide.\n\nShare a few details so I can narrow this down to a specific game plan:\n\n- Vibe or energy level (laid-back drinks and games, messy and high-energy, or active)\n- Daytime or evening timing\n- Budget range per person\n\nTo get more features, update your settings\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://randolphbeer.com/corporate-team-building/10-fun-corporate-team-building-ideas-in-nyc-that-arent-another-boring-happy-hour/",
+        "title": "10 Fun Corporate Team"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//255+Water+St,+Brooklyn,+NY+11201/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25a3326bc0279:0xb5b5b137d131ee1d?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.beatthebomb.com/locations/brooklyn",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//1111+Dekalb+Ave,+Brooklyn,+NY+11221/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25f862bfe1ed1:0x3c6a85cf4b8030cc?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://thedrunkenlaboratory.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//616+Scholes+St,+Brooklyn,+NY+11237/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25f3b754310f9:0x5b2560df41d196fe?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://area53nyc.com/adventure/",
+        "title": "Website"
+      }
+    ],
+    "places": [
+      {
+        "name": "Beat The Bomb Brooklyn",
+        "address": "255 Water St"
+      },
+      {
+        "name": "The Drunken Laboratory Brooklyn",
+        "address": "Bedford-Stuyvesant"
+      },
+      {
+        "name": "Area 53 Adventure Park",
+        "address": "East Williamsburg"
+      }
+    ],
+    "fetched_at": "2026-12-13T08:21:37.821Z"
+  }
+}

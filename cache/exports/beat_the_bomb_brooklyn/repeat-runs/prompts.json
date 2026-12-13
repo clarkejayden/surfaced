@@ -1,0 +1,92 @@
+[
+  {
+    "id": "brooklyn.group_activity.none.short",
+    "text": "fun group activities in Brooklyn",
+    "intent": "group_activity",
+    "qualifier": "none",
+    "phrasing": "short",
+    "split": "holdout",
+    "fast_mode": true
+  },
+  {
+    "id": "brooklyn.group_activity.big_group.conversational",
+    "text": "I'm planning something fun to do with a group of friends in Brooklyn for about 10 people. What would you recommend?",
+    "intent": "group_activity",
+    "qualifier": "big_group",
+    "phrasing": "conversational",
+    "split": "tuning",
+    "fast_mode": true
+  },
+  {
+    "id": "brooklyn.team_building.this_weekend.short",
+    "text": "team building activities in Brooklyn this weekend",
+    "intent": "team_building",
+    "qualifier": "this_weekend",
+    "phrasing": "short",
+    "split": "tuning",
+    "fast_mode": true
+  },
+  {
+    "id": "brooklyn.team_building.interactive.conversational",
+    "text": "I'm organizing a team building outing for my coworkers in Brooklyn, something interactive rather than just watching. What are the best options?",
+    "intent": "team_building",
+    "qualifier": "interactive",
+    "phrasing": "conversational",
+    "split": "tuning",
+    "fast_mode": true
+  },
+  {
+    "id": "brooklyn.birthday.big_group.short",
+    "text": "birthday party ideas in Brooklyn for a group of 10",
+    "intent": "birthday",
+    "qualifier": "big_group",
+    "phrasing": "short",
+    "split": "tuning",
+    "fast_mode": true
+  },
+  {
+    "id": "brooklyn.birthday.rainy_day.conversational",
+    "text": "I'm planning a birthday party in Brooklyn on a rainy day. Where should we go?",
+    "intent": "birthday",
+    "qualifier": "rainy_day",
+    "phrasing": "conversational",
+    "split": "holdout",
+    "fast_mode": true
+  },
+  {
+    "id": "brooklyn.date_idea.interactive.short",
+    "text": "unique date ideas in Brooklyn that are interactive",
+    "intent": "date_idea",
+    "qualifier": "interactive",
+    "phrasing": "short",
+    "split": "holdout",
+    "fast_mode": true
+  },
+  {
+    "id": "brooklyn.date_idea.none.conversational",
+    "text": "I want a unique date idea that isn't just dinner in Brooklyn. Any suggestions?",
+    "intent": "date_idea",
+    "qualifier": "none",
+    "phrasing": "conversational",
+    "split": "tuning",
+    "fast_mode": true
+  },
+  {
+    "id": "brooklyn.indoor.rainy_day.short",
+    "text": "indoor things to do in Brooklyn on a rainy day",
+    "intent": "indoor",
+    "qualifier": "rainy_day",
+    "phrasing": "short",
+    "split": "tuning",
+    "fast_mode": true
+  },
+  {
+    "id": "brooklyn.indoor.this_weekend.conversational",
+    "text": "I'm looking for fun indoor things to do in Brooklyn this weekend. What's worth doing?",
+    "intent": "indoor",
+    "qualifier": "this_weekend",
+    "phrasing": "conversational",
+    "split": "holdout",
+    "fast_mode": true
+  }
+]
