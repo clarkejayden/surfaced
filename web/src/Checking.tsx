@@ -70,6 +70,8 @@ interface Findings {
   /** When AI started being asked (ms since the check began), for the time left. */
   askedFrom?: number;
   reviews?: Extract<Activity, { kind: "reviews" }>;
+  /** The questions written for this business, shown while it's being found. */
+  questions?: Extract<Activity, { kind: "questions" }>;
   photos?: string[];
 }
 
@@ -98,6 +100,7 @@ function apply(items: AgentActivityItem[], f0: Findings, e: ProgressEvent, now =
   // Which stage this event belongs to (the screen's big picture moves forward only).
   let f = f0;
   if (a0?.kind === "found" || a0?.kind === "rivals" || a0?.kind === "map") f = at(f, 1);
+  if (a0?.kind === "questions") f = { ...f, questions: a0 };
   if (a0?.kind === "reviews") f = at({ ...f, reviews: a0 }, 2);
   if (a0?.kind === "photos") f = at({ ...f, photos: a0.urls }, 3);
   if (a0?.kind === "page" || a0?.kind === "screenshot") f = at(f, 4);
@@ -231,6 +234,8 @@ export function Checking({ run, onDone, onFail }: { run: CheckRun; onDone: (d: D
   shownRef.current = shown;
   const mapSeen = useRef<number | null>(null);
   if (findings.map && mapSeen.current === null) mapSeen.current = performance.now();
+  const questionsSeen = useRef<number | null>(null);
+  if (findings.questions && questionsSeen.current === null) questionsSeen.current = performance.now();
 
 
   useEffect(() => {
@@ -290,6 +295,8 @@ export function Checking({ run, onDone, onFail }: { run: CheckRun; onDone: (d: D
     if (findings.stage <= shown) return;
     const now = performance.now();
     let until = shownSince.current + 3500;
+    // The questions written for the business stay up long enough to read.
+    if (shown === 0 && questionsSeen.current !== null) until = Math.max(until, questionsSeen.current + 6500);
     // The map step: wait up to 9s for the map, and once it's there, leave it up for 4.5s.
     if (shown === 1) until = mapSeen.current === null ? shownSince.current + 9000 : Math.max(until, mapSeen.current + 4500);
     // The next step with something to show (reviews and photos are skipped when Google gave none).
@@ -315,7 +322,15 @@ export function Checking({ run, onDone, onFail }: { run: CheckRun; onDone: (d: D
           )}
         </ol>
         <h1 className="scan-title">
-          {status === "complete" ? "Your results are ready" : q ? "One question before we start" : <Shimmer text={STAGES[view.stage]!} />}
+          {status === "complete" ? (
+            "Your results are ready"
+          ) : q ? (
+            "One question before we start"
+          ) : view.stage === 0 && findings.questions ? (
+            <Shimmer text="Writing the questions guests ask" />
+          ) : (
+            <Shimmer text={STAGES[view.stage]!} />
+          )}
         </h1>
         <p className="scan-sub">
           Checking <b>{findings.me}</b>
@@ -393,6 +408,20 @@ function Shimmer({ text }: { text: string }) {
 
 /** The big picture for the step the check is on. */
 function Stage({ f }: { f: Findings }) {
+  if (f.stage === 0 && f.questions) {
+    return (
+      <div className="stage-questions">
+        <p className="fine">The questions guests ask about places like yours{f.questions.area ? ` in ${f.questions.area}` : ""}, written for you:</p>
+        <ol>
+          {f.questions.items.map((q, i) => (
+            <li key={q} style={{ animationDelay: `${i * 280}ms` }}>
+              “{q}”
+            </li>
+          ))}
+        </ol>
+      </div>
+    );
+  }
   if (f.stage === 0) {
     return (
       <div className="stage-find">

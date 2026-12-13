@@ -751,3 +751,10 @@ img { max-width: 100%; }
 .cmap-key span::before { content: ""; display: inline-block; width: 8px; height: 8px; border-radius: 50%; border: 2px solid var(--ink-2, #555); background: #fff; margin-right: 5px; vertical-align: -1px; }
 .cmap-key span.ai::before { background: var(--ink, #111); border-color: var(--ink, #111); }
 .cmap-key span.you::before { background: var(--you, #6d5cff); border-color: var(--you, #6d5cff); }
+
+/* The questions written for the business, appearing one by one while it's being found (Checking.tsx). */
+.stage-questions { width: min(640px, 100%); margin: 0 auto; text-align: left; }
+.stage-questions ol { list-style: none; margin: 8px 0 0; padding: 0; display: grid; gap: 6px; counter-reset: q; }
+.stage-questions li { counter-increment: q; display: flex; gap: 10px; padding: 9px 14px; background: #fff; border: 1px solid var(--line, #eee); border-radius: 12px; font-size: 14px; color: var(--ink, #111); animation: card-in .4s ease both; }
+.stage-questions li::before { content: counter(q); color: var(--ink-3, #888); font-size: 12px; min-width: 16px; padding-top: 1px; }
+@media (prefers-reduced-motion: reduce) { .stage-questions li { animation: none; } }
