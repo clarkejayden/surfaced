@@ -21,7 +21,7 @@ import { answerActivity, type Activity } from "./activity.js";
 import { screenshotPage } from "../engines/string.js";
 import { onboardBusiness, snapshotOwnSite, type OnboardedBusiness } from "./onboard.js";
 import { Roster } from "./roster.js";
-import { competitorMap, type CompetitorMap } from "./geo.js";
+import { cityOf, competitorMap, withAiPicks, type CompetitorMap } from "./geo.js";
 import { googleListing } from "../engines/google-places.js";
 import { identifyBusiness, type Question } from "./identify.js";
 
@@ -267,6 +267,18 @@ export async function runOnboarding(opts: RunOptions): Promise<DashboardData> {
   data.profile = profile.id;
   const map = await Promise.race([mapDone, new Promise<undefined>((r) => setTimeout(() => r(undefined), 1500))]);
   if (map && (map.you || map.rivals.length)) data.map = map;
+  // The places AI names go on the map too (from the address on AI's own place card), so the map shows who's taking your customers.
+  if (data.map) {
+    const fold = (n: string) => n.toLowerCase().replace(/[^a-z0-9]+/g, " ").trim();
+    const cards = new Map<string, string>();
+    for (const a of answers) if (a.ok) for (const p of a.places) if (p.address && !cards.has(fold(p.name))) cards.set(fold(p.name), p.address);
+    const picks = data.ladder
+      .filter((l) => !l.is_target && l.count > 0)
+      .slice(0, 8)
+      .map((l) => ({ name: l.name, address: cards.get(fold(l.name)) }));
+    const base = data.map;
+    data.map = await Promise.race([withAiPicks(base, picks, cityOf(place?.address)).catch(() => base), new Promise<CompetitorMap>((r) => setTimeout(() => r(base), 6000))]);
+  }
   if (typed.grid) data.grid = typed.grid;
   if (facts) {
     data = attach2b(data, { draft: facts.draft, sheet: facts.sheet, unverified: facts.unverified, accuracy: summarizeAccuracy(factResults) });

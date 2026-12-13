@@ -740,3 +740,8 @@ img { max-width: 100%; }
 .stage-photos .ph4 { width: 24%; height: 30%; left: 4%; top: 62%; }
 .stage-photos .ph5 { width: 16%; height: 20%; left: 52%; top: 80%; z-index: 3; }
 @media (prefers-reduced-motion: reduce) { .review-card, .stage-photos .ph { animation: none; } }
+.cmap-pin.ai i { background: var(--ink, #111); border-color: #fff; width: 14px; height: 14px; }
+.cmap-pin.ai span { font-weight: 600; }
+.cmap-key { position: absolute; left: 10px; top: 10px; display: flex; gap: 10px; font-size: 11px; background: rgba(255,255,255,.9); padding: 5px 9px; border-radius: 999px; box-shadow: 0 1px 6px rgba(0,0,0,.1); z-index: 3; color: var(--ink-2, #555); }
+.cmap-key span::before { content: ""; display: inline-block; width: 8px; height: 8px; border-radius: 50%; border: 2px solid var(--ink-2, #555); background: #fff; margin-right: 5px; vertical-align: -1px; }
+.cmap-key span.ai::before { background: var(--ink, #111); border-color: var(--ink, #111); }

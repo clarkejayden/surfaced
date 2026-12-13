@@ -7,7 +7,7 @@ import { join } from "node:path";
 
 // Geocodes are cached on disk: keep this test's out of the repo's cache/.
 process.env.CACHE_DIR = mkdtempSync(join(tmpdir(), "geo-test-"));
-const { competitorMap } = await import("./geo.js");
+const { cityOf, competitorMap, withAiPicks } = await import("./geo.js");
 
 const pastis = { lat: 40.73934, lng: -74.00678 };
 
@@ -55,4 +55,46 @@ test("the map places the business and nearby rivals; far or unplaceable ones are
   assert.equal(map.you?.name, "Pastis");
   assert.equal(map.you?.lat, 40.73934);
   assert.deepEqual(map.rivals.map((r) => r.name), ["Art Bar"]);
+});
+
+test("the places AI names join the map, placed from AI's own place cards", async () => {
+  assert.equal(cityOf("52 Gansevoort St, New York, NY 10014, United States"), ", New York, NY");
+  assert.equal(cityOf("255 Water St, Brooklyn, NY 11201"), ", Brooklyn, NY");
+  assert.equal(cityOf(undefined), ", New York, NY");
+
+  const asked: string[] = [];
+  const fakeFetch = (async (url: string) => {
+    const a = new URL(url).searchParams.get("address")!;
+    asked.push(a);
+    const c: Record<string, { x: number; y: number }> = {
+      "9 Gansevoort St, New York, NY": { x: -74.0072, y: 40.7395 },
+      "1 Far Rd, New York, NY": { x: -73.9, y: 40.8 },
+    };
+    return new Response(JSON.stringify({ result: { addressMatches: c[a] ? [{ coordinates: c[a] }] : [] } }));
+  }) as typeof fetch;
+  const map = {
+    you: { name: "Pastis", lat: 40.73934, lng: -74.00678 },
+    rivals: [{ name: "Art Bar", lat: 40.7387, lng: -74.0037 }, { name: "Mino Brasserie", lat: 40.738, lng: -74.004 }],
+  };
+  const out = await withAiPicks(
+    map,
+    [
+      { name: "Art Bar", address: "52 8th Ave" },
+      { name: "Estelle's", address: "9 Gansevoort St" },
+      { name: "Far Place", address: "1 Far Rd" },
+      { name: "No Card" },
+    ],
+    ", New York, NY",
+    fakeFetch,
+  );
+  // Already on the map: tagged, not looked up again. New ones placed; too far or no address: left off.
+  assert.deepEqual(asked.sort(), ["1 Far Rd, New York, NY", "9 Gansevoort St, New York, NY"]);
+  assert.deepEqual(
+    out.rivals.map((r) => [r.name, !!r.ai]),
+    [
+      ["Art Bar", true],
+      ["Mino Brasserie", false],
+      ["Estelle's", true],
+    ],
+  );
 });

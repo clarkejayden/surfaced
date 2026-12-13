@@ -56,12 +56,10 @@ export function CompetitorMap({ map, height = 360, labels = 6, highlight }: { ma
   const zoom = fitZoom(fit, width, height, 56, 14, 17);
   const center = you && nearest.length < 2 ? you : middle(fit);
   const at = (p: LatLng) => placeIn(p, center, zoom, width, height);
-  // Name the best-rated rivals (or the ones AI picked, when given); the rest are dots.
-  const named = new Set(
-    (highlight?.length ? map.rivals.filter((r) => highlight.includes(r.name)) : [...map.rivals].sort((a, b) => (b.rating ?? 0) * Math.log1p(b.reviews ?? 0) - (a.rating ?? 0) * Math.log1p(a.reviews ?? 0)))
-      .slice(0, labels)
-      .map((r) => r.name),
-  );
+  // Name the places AI picked first, then the best-rated; the rest are dots.
+  const score = (r: MapPlace) => (r.ai || highlight?.includes(r.name) ? 1e6 : 0) + (r.rating ?? 0) * Math.log1p(r.reviews ?? 0);
+  const named = new Set([...map.rivals].sort((a, b) => score(b) - score(a)).slice(0, labels).map((r) => r.name));
+  const anyAi = map.rivals.some((r) => r.ai);
 
   return (
     <div ref={box} className="cmap" style={{ height }} role="img" aria-label={`Map of ${map.you?.name ?? "you"} and ${map.rivals.length} nearby rivals`}>
@@ -72,6 +70,12 @@ export function CompetitorMap({ map, height = 360, labels = 6, highlight }: { ma
         <Pin key={r.name} p={r} pos={at(r)} label={label} delay={150 + i * 120} />
       ))}
       {map.you && <Pin p={map.you} pos={at(map.you)} you label delay={0} />}
+      {anyAi && (
+        <span className="cmap-key">
+          <span className="ai">Picked by AI</span>
+          <span>Nearby</span>
+        </span>
+      )}
       <a className="cmap-attr" href="https://www.openstreetmap.org/copyright" target="_blank" rel="noreferrer">
         © OpenStreetMap contributors
       </a>
@@ -81,7 +85,7 @@ export function CompetitorMap({ map, height = 360, labels = 6, highlight }: { ma
 
 function Pin({ p, pos, you, label, delay }: { p: MapPlace; pos: { left: number; top: number }; you?: boolean; label?: boolean; delay: number }) {
   return (
-    <div className={`cmap-pin ${you ? "you" : ""}`} style={{ left: pos.left, top: pos.top, animationDelay: `${delay}ms` }} title={`${p.name}${p.rating ? ` · ${p.rating}★` : ""}${p.category ? ` · ${p.category}` : ""}`}>
+    <div className={`cmap-pin ${you ? "you" : p.ai ? "ai" : ""}`} style={{ left: pos.left, top: pos.top, animationDelay: `${delay}ms` }} title={`${p.name}${p.rating ? ` · ${p.rating}★` : ""}${p.category ? ` · ${p.category}` : ""}`}>
       <i />
       {label && (
         <span>

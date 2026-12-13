@@ -115,7 +115,7 @@ async function replaySample(runId: string): Promise<DashboardData> {
     rivals: rivals.slice(0, 10).map((name, i) => {
       const angle = (i * 137.5 * Math.PI) / 180;
       const r = 0.0025 + (i % 4) * 0.0012;
-      return { name, lat: centre.lat + r * Math.sin(angle), lng: centre.lng + r * 1.3 * Math.cos(angle), rating: 4 + ((i * 3) % 9) / 10 };
+      return { name, lat: centre.lat + r * Math.sin(angle), lng: centre.lng + r * 1.3 * Math.cos(angle), rating: 4 + ((i * 3) % 9) / 10, ai: i < 5 };
     }),
   };
   data.map = sampleMap;
