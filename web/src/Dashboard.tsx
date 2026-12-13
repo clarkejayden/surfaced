@@ -21,6 +21,7 @@ import { ReportHeader } from "./ReportHeader";
 import { copyForWebsite, PasteText } from "./PasteText";
 import { WhyNoChange } from "./WhyNoChange";
 import { AscendCard, FixSteps, Page, PageDots, type PageDef } from "./ReportPages";
+import { createPortal } from "react-dom";
 
 /** The app's line icons (shared.ts), as React. */
 function Icon({ name, cls = "ic" }: { name: string; cls?: string }) {
@@ -892,7 +893,8 @@ function AnswerSheet({ a, d, onClose }: { a: AnswerView; d: DashboardData; onClo
     };
   }, [onClose]);
 
-  return (
+  // Into <body>, so no section around it (transforms, overflow) can trap or clip the full-window sheet.
+  return createPortal(
     <div className="sheet" id="sheet" ref={ref} onClick={(e) => e.target === e.currentTarget && onClose()}>
       <div className="sheet-card" role="dialog" aria-modal="true">
         <button className="sheet-x" aria-label="Close" onClick={onClose}>
@@ -920,7 +922,8 @@ function AnswerSheet({ a, d, onClose }: { a: AnswerView; d: DashboardData; onClo
           {sources.length > 0 && <Citations citations={sources} defaultOpen title="Sources it used" className="mt-4 [&_a]:no-underline" />}
         </div>
       </div>
-    </div>
+    </div>,
+    document.body,
   );
 }
 

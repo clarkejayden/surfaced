@@ -1,9 +1,9 @@
 /**
  * The report as one full-screen page per thing it's trying to do (overview,
  * fix it, did it work, where you stand, what AI says, who gets picked, why,
- * your facts). The page snaps into place as you scroll (CSS scroll-snap,
- * "proximity", so long pages still scroll freely), and dots on the right show
- * where you are and jump between pages.
+ * your facts). Pages scroll freely (no snapping: it fought long and growing
+ * pages); each rises in the first time it's on screen, ends with a Next button,
+ * and dots on the right show where you are and jump between pages.
  */
 import { type ReactNode, useEffect, useState } from "react";
 import type { DashboardData } from "../../src/pipeline/dashboard.js";
@@ -14,7 +14,7 @@ export interface PageDef {
   label: string;
 }
 
-/** One page of the report: fills the screen, snaps into place, says which page it is, and ends with a way on to the next. */
+/** One page of the report: fills the screen, says which page it is, and ends with a way on to the next. */
 export function Page({ id, pages, eyebrow, children }: { id: string; pages: PageDef[]; eyebrow: string; children: ReactNode }) {
   const i = pages.findIndex((p) => p.id === id);
   const next = pages[i + 1];
@@ -36,7 +36,7 @@ export function Page({ id, pages, eyebrow, children }: { id: string; pages: Page
   );
 }
 
-/** Dots on the right: the page on screen, and a jump to any other. Snapping is on while the report is open. */
+/** Dots on the right: the page on screen, and a jump to any other. rp-snap marks the report as open (arrival motion, scroll padding). */
 export function PageDots({ pages }: { pages: PageDef[] }) {
   const [on, setOn] = useState(pages[0]?.id);
   useEffect(() => {
