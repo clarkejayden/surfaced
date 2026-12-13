@@ -1,0 +1,1064 @@
+{
+  "source": {
+    "openai_web_search_citations": "gpt-6.1-terra"
+  },
+  "location": {
+    "city": "New York",
+    "region": "New York",
+    "country": "US",
+    "timezone": "America/New_York"
+  },
+  "runs": 1,
+  "depth": 8,
+  "searches": 50,
+  "own_site_searches": 17,
+  "pages": [
+    {
+      "url": "https://opentable.com/serafina-meatpacking",
+      "host": "opentable.com",
+      "title": "opentable.com",
+      "snippet": "",
+      "channel": "listing",
+      "action": "Make sure you're listed here and your details are right",
+      "questions": [
+        "restaurants for a group of 8 in the Meatpacking District that take reservations",
+        "I need a restaurant for a group dinner of about 8 people in the Meatpacking District that takes reservations. What are my best options?",
+        "quick lunch spots in the Meatpacking District that take reservations",
+        "date night restaurants in the Meatpacking District quiet enough to talk",
+        "restaurants for a group of 8 in the Meatpacking District quiet enough to talk",
+        "date night restaurants in the Meatpacking District that take reservations"
+      ],
+      "top3": 5,
+      "best_rank": 1
+    },
+    {
+      "url": "https://hyatt.com/the-standard/en-US/lgash-the-standard-high-line/dining",
+      "host": "hyatt.com",
+      "title": "hyatt.com",
+      "snippet": "",
+      "channel": "guide",
+      "action": "Ask the site to add you to this page",
+      "questions": [
+        "I need a restaurant for a group dinner of about 8 people in the Meatpacking District. What are my best options?",
+        "restaurants for a group of 8 in the Meatpacking District",
+        "bars in the Meatpacking District",
+        "I want to go out for drinks with friends at a bar in the Meatpacking District. Which bars would you recommend?",
+        "I want to go out for drinks with friends at a bar in the Meatpacking District that's open late. Which bars would you recommend?"
+      ],
+      "top3": 4,
+      "best_rank": 2
+    },
+    {
+      "url": "https://gansevoorthotelgroup.com/gansevoort-meatpacking-nyc/dining/gansevoort-rooftop",
+      "host": "gansevoorthotelgroup.com",
+      "title": "gansevoorthotelgroup.com",
+      "snippet": "",
+      "channel": "guide",
+      "action": "Ask the site to add you to this page",
+      "questions": [
+        "bars in the Meatpacking District with vegetarian options",
+        "I want to go out for drinks with friends at a bar in the Meatpacking District with good vegetarian options. Which bars would you recommend?",
+        "I want to go out for drinks with friends at a bar in the Meatpacking District that takes reservations. Which bars would you recommend?",
+        "bars in the Meatpacking District"
+      ],
+      "top3": 3,
+      "best_rank": 2
+    },
+    {
+      "url": "https://besteatsnyc.com/chelsea-market-food-guide",
+      "host": "besteatsnyc.com",
+      "title": "besteatsnyc.com",
+      "snippet": "",
+      "channel": "guide",
+      "action": "Ask the site to add you to this page",
+      "questions": [
+        "cheap eats in the Meatpacking District",
+        "quick lunch spots in the Meatpacking District",
+        "cheap eats in the Meatpacking District with vegetarian options",
+        "I'm a student on a budget and want somewhere cheap to eat in the Meatpacking District with good vegetarian options. Any recommendations?"
+      ],
+      "top3": 2,
+      "best_rank": 1
+    },
+    {
+      "url": "https://meatpacking-district.com/brass-monkey",
+      "host": "meatpacking-district.com",
+      "title": "meatpacking-district.com",
+      "snippet": "",
+      "channel": "guide",
+      "action": "Ask the site to add you to this page",
+      "questions": [
+        "I want to go out for drinks with friends at a bar in the Meatpacking District. Which bars would you recommend?",
+        "I want to go out for drinks with friends at a bar in the Meatpacking District that's open late. Which bars would you recommend?",
+        "I want to go out for drinks with friends at a bar in the Meatpacking District with good vegetarian options. Which bars would you recommend?"
+      ],
+      "top3": 3,
+      "best_rank": 1
+    },
+    {
+      "url": "https://shoutny.com/meatpacking-district-guide",
+      "host": "shoutny.com",
+      "title": "shoutny.com",
+      "snippet": "",
+      "channel": "guide",
+      "action": "Ask the site to add you to this page",
+      "questions": [
+        "restaurants for a group of 8 in the Meatpacking District quiet enough to talk",
+        "I need a restaurant for a group dinner of about 8 people in the Meatpacking District that's quiet enough to have a conversation. What are my best options?",
+        "I want to go out for drinks with friends at a bar in the Meatpacking District that's quiet enough to have a conversation. Which bars would you recommend?"
+      ],
+      "top3": 3,
+      "best_rank": 1
+    },
+    {
+      "url": "https://ilovecoppelia.com/contact",
+      "host": "ilovecoppelia.com",
+      "title": "ilovecoppelia.com",
+      "snippet": "",
+      "channel": "guide",
+      "action": "Ask the site to add you to this page",
+      "questions": [
+        "Where can I grab a quick lunch in the Meatpacking District that's open late. Give me a few options.",
+        "quick lunch spots in the Meatpacking District open late",
+        "restaurants for a group of 8 in the Meatpacking District open late"
+      ],
+      "top3": 1,
+      "best_rank": 3
+    },
+    {
+      "url": "https://opentable.com/r/rh-rooftop-restaurant-at-rh-new-york?ot_marketing=true",
+      "host": "opentable.com",
+      "title": "opentable.com",
+      "snippet": "",
+      "channel": "listing",
+      "action": "Make sure you're listed here and your details are right",
+      "questions": [
+        "date night restaurants in the Meatpacking District that take reservations",
+        "restaurants for a group of 8 in the Meatpacking District",
+        "restaurants for a group of 8 in the Meatpacking District that take reservations"
+      ],
+      "top3": 1,
+      "best_rank": 3
+    },
+    {
+      "url": "https://lostacos1.com/location/los-tacos-chelsea-market",
+      "host": "lostacos1.com",
+      "title": "lostacos1.com",
+      "snippet": "",
+      "channel": "guide",
+      "action": "Ask the site to add you to this page",
+      "questions": [
+        "I'm a student on a budget and want somewhere cheap to eat in the Meatpacking District. Any recommendations?",
+        "Where can I grab a quick lunch in the Meatpacking District that's open late. Give me a few options."
+      ],
+      "top3": 2,
+      "best_rank": 1
+    },
+    {
+      "url": "https://lostacos1.com/menu/food-drinks",
+      "host": "lostacos1.com",
+      "title": "lostacos1.com",
+      "snippet": "",
+      "channel": "guide",
+      "action": "Ask the site to add you to this page",
+      "questions": [
+        "cheap eats in the Meatpacking District with vegetarian options",
+        "quick lunch spots in the Meatpacking District with vegetarian options"
+      ],
+      "top3": 2,
+      "best_rank": 1
+    },
+    {
+      "url": "https://meatpacking-district.com/calendar/brass-monkey",
+      "host": "meatpacking-district.com",
+      "title": "meatpacking-district.com",
+      "snippet": "",
+      "channel": "guide",
+      "action": "Ask the site to add you to this page",
+      "questions": [
+        "bars in the Meatpacking District",
+        "bars in the Meatpacking District with vegetarian options"
+      ],
+      "top3": 2,
+      "best_rank": 1
+    },
+    {
+      "url": "https://moodap.com/new-york-city/meatpacking-district/cafes/cafe-luna",
+      "host": "moodap.com",
+      "title": "moodap.com",
+      "snippet": "",
+      "channel": "guide",
+      "action": "Ask the site to add you to this page",
+      "questions": [
+        "I'm a student on a budget and want somewhere cheap to eat in the Meatpacking District that's quiet enough to have a conversation. Any recommendations?",
+        "quick lunch spots in the Meatpacking District quiet enough to talk"
+      ],
+      "top3": 2,
+      "best_rank": 1
+    },
+    {
+      "url": "https://nystylehub.com/daily/2026-12-08",
+      "host": "nystylehub.com",
+      "title": "nystylehub.com",
+      "snippet": "",
+      "channel": "guide",
+      "action": "Ask the site to add you to this page",
+      "questions": [
+        "quick lunch spots in the Meatpacking District",
+        "cheap eats in the Meatpacking District quiet enough to talk"
+      ],
+      "top3": 2,
+      "best_rank": 1
+    },
+    {
+      "url": "https://opentable.com/r/sirrah-new-york",
+      "host": "opentable.com",
+      "title": "opentable.com",
+      "snippet": "",
+      "channel": "listing",
+      "action": "Make sure you're listed here and your details are right",
+      "questions": [
+        "date night restaurants in the Meatpacking District that take reservations",
+        "restaurants for a group of 8 in the Meatpacking District quiet enough to talk"
+      ],
+      "top3": 2,
+      "best_rank": 1
+    },
+    {
+      "url": "https://resy.com/cities/new-york-ny/venues/pastis?venueId=6484",
+      "host": "resy.com",
+      "title": "resy.com",
+      "snippet": "",
+      "channel": "listing",
+      "action": "Make sure you're listed here and your details are right",
+      "questions": [
+        "I'm looking for a good date night restaurant in the Meatpacking District that takes reservations. Where would you suggest?",
+        "quick lunch spots in the Meatpacking District that take reservations"
+      ],
+      "top3": 2,
+      "best_rank": 2
+    },
+    {
+      "url": "https://static1.squarespace.com/static/5c0ad57b31d4df79b60cd6b6/t/68f4e914a1d29935f5883805/1760880916938/Takumi%2BHandheld.pdf",
+      "host": "static1.squarespace.com",
+      "title": "static1.squarespace.com",
+      "snippet": "",
+      "channel": "guide",
+      "action": "Ask the site to add you to this page",
+      "questions": [
+        "cheap eats in the Meatpacking District with vegetarian options",
+        "I'm a student on a budget and want somewhere cheap to eat in the Meatpacking District with good vegetarian options. Any recommendations?"
+      ],
+      "top3": 2,
+      "best_rank": 2
+    },
+    {
+      "url": "https://whitney.org/Visit/Dining",
+      "host": "whitney.org",
+      "title": "whitney.org",
+      "snippet": "",
+      "channel": "guide",
+      "action": "Ask the site to add you to this page",
+      "questions": [
+        "quick lunch spots in the Meatpacking District quiet enough to talk",
+        "Where can I grab a quick lunch in the Meatpacking District that's quiet enough to have a conversation. Give me a few options."
+      ],
+      "top3": 2,
+      "best_rank": 2
+    },
+    {
+      "url": "https://meatpacking-district.com/calendar/rh-rooftop-restaurant",
+      "host": "meatpacking-district.com",
+      "title": "meatpacking-district.com",
+      "snippet": "",
+      "channel": "guide",
+      "action": "Ask the site to add you to this page",
+      "questions": [
+        "date night restaurants in the Meatpacking District",
+        "I'm looking for a good date night restaurant in the Meatpacking District. Where would you suggest?"
+      ],
+      "top3": 2,
+      "best_rank": 3
+    },
+    {
+      "url": "https://rorysrooftop.com/",
+      "host": "rorysrooftop.com",
+      "title": "rorysrooftop.com",
+      "snippet": "",
+      "channel": "guide",
+      "action": "Ask the site to add you to this page",
+      "questions": [
+        "I want to go out for drinks with friends at a bar in the Meatpacking District that takes reservations. Which bars would you recommend?",
+        "I want to go out for drinks with friends at a bar in the Meatpacking District. Which bars would you recommend?"
+      ],
+      "top3": 1,
+      "best_rank": 1
+    },
+    {
+      "url": "https://taogroup.com/venues/tao-downtown-new-york/contact",
+      "host": "taogroup.com",
+      "title": "taogroup.com",
+      "snippet": "",
+      "channel": "guide",
+      "action": "Ask the site to add you to this page",
+      "questions": [
+        "I need a restaurant for a group dinner of about 8 people in the Meatpacking District that's open late. What are my best options?",
+        "restaurants for a group of 8 in the Meatpacking District open late"
+      ],
+      "top3": 1,
+      "best_rank": 1
+    },
+    {
+      "url": "https://lostacos1.com/locations",
+      "host": "lostacos1.com",
+      "title": "lostacos1.com",
+      "snippet": "",
+      "channel": "guide",
+      "action": "Ask the site to add you to this page",
+      "questions": [
+        "Where can I grab a quick lunch in the Meatpacking District. Give me a few options.",
+        "cheap eats in the Meatpacking District open late"
+      ],
+      "top3": 1,
+      "best_rank": 2
+    },
+    {
+      "url": "https://opentable.com/catch-new-york",
+      "host": "opentable.com",
+      "title": "opentable.com",
+      "snippet": "",
+      "channel": "listing",
+      "action": "Make sure you're listed here and your details are right",
+      "questions": [
+        "restaurants for a group of 8 in the Meatpacking District that take reservations",
+        "date night restaurants in the Meatpacking District that take reservations"
+      ],
+      "top3": 1,
+      "best_rank": 3
+    },
+    {
+      "url": "https://atly.com/location/SIM%C3%92-PIZZA---MEATPACKING",
+      "host": "atly.com",
+      "title": "atly.com",
+      "snippet": "",
+      "channel": "guide",
+      "action": "Ask the site to add you to this page",
+      "questions": [
+        "cheap eats in the Meatpacking District quiet enough to talk"
+      ],
+      "top3": 1,
+      "best_rank": 1
+    },
+    {
+      "url": "https://atly.com/united-states/new-york/new-york/meatpacking-district/best-cozy-date-spots",
+      "host": "atly.com",
+      "title": "atly.com",
+      "snippet": "",
+      "channel": "guide",
+      "action": "Ask the site to add you to this page",
+      "questions": [
+        "date night restaurants in the Meatpacking District quiet enough to talk"
+      ],
+      "top3": 1,
+      "best_rank": 1
+    },
+    {
+      "url": "https://miznonusa.com/menus",
+      "host": "miznonusa.com",
+      "title": "miznonusa.com",
+      "snippet": "",
+      "channel": "guide",
+      "action": "Ask the site to add you to this page",
+      "questions": [
+        "quick lunch spots in the Meatpacking District with vegetarian options"
+      ],
+      "top3": 1,
+      "best_rank": 1
+    },
+    {
+      "url": "https://opentable.com/r/entwine-new-york",
+      "host": "opentable.com",
+      "title": "opentable.com",
+      "snippet": "",
+      "channel": "listing",
+      "action": "Make sure you're listed here and your details are right",
+      "questions": [
+        "bars in the Meatpacking District quiet enough to talk"
+      ],
+      "top3": 1,
+      "best_rank": 1
+    },
+    {
+      "url": "https://restaurantji.com/ny/new-york/strawberry-deli-",
+      "host": "restaurantji.com",
+      "title": "restaurantji.com",
+      "snippet": "",
+      "channel": "guide",
+      "action": "Ask the site to add you to this page",
+      "questions": [
+        "cheap eats in the Meatpacking District open late"
+      ],
+      "top3": 1,
+      "best_rank": 1
+    },
+    {
+      "url": "https://resy.com/cities/new-york-ny/venues/entwine",
+      "host": "resy.com",
+      "title": "resy.com",
+      "snippet": "",
+      "channel": "listing",
+      "action": "Make sure you're listed here and your details are right",
+      "questions": [
+        "I want to go out for drinks with friends at a bar in the Meatpacking District that's quiet enough to have a conversation. Which bars would you recommend?"
+      ],
+      "top3": 1,
+      "best_rank": 1
+    },
+    {
+      "url": "https://resy.com/cities/new-york-ny/venues/rorys-rooftop?date=2026-12-05&seats=2",
+      "host": "resy.com",
+      "title": "resy.com",
+      "snippet": "",
+      "channel": "listing",
+      "action": "Make sure you're listed here and your details are right",
+      "questions": [
+        "bars in the Meatpacking District that take reservations"
+      ],
+      "top3": 1,
+      "best_rank": 1
+    },
+    {
+      "url": "https://375chicken.com/locations/14th-st",
+      "host": "375chicken.com",
+      "title": "375chicken.com",
+      "snippet": "",
+      "channel": "guide",
+      "action": "Ask the site to add you to this page",
+      "questions": [
+        "I'm a student on a budget and want somewhere cheap to eat in the Meatpacking District that's open late. Any recommendations?"
+      ],
+      "top3": 1,
+      "best_rank": 2
+    },
+    {
+      "url": "https://amysbread.com/chelsea-market",
+      "host": "amysbread.com",
+      "title": "amysbread.com",
+      "snippet": "",
+      "channel": "guide",
+      "action": "Ask the site to add you to this page",
+      "questions": [
+        "I'm a student on a budget and want somewhere cheap to eat in the Meatpacking District that's quiet enough to have a conversation. Any recommendations?"
+      ],
+      "top3": 1,
+      "best_rank": 2
+    },
+    {
+      "url": "https://besteatsnyc.com/market-57-pier-57-food-hall-guide",
+      "host": "besteatsnyc.com",
+      "title": "besteatsnyc.com",
+      "snippet": "",
+      "channel": "guide",
+      "action": "Ask the site to add you to this page",
+      "questions": [
+        "cheap eats in the Meatpacking District quiet enough to talk"
+      ],
+      "top3": 1,
+      "best_rank": 2
+    },
+    {
+      "url": "https://elbarnyc.com/",
+      "host": "elbarnyc.com",
+      "title": "elbarnyc.com",
+      "snippet": "",
+      "channel": "guide",
+      "action": "Ask the site to add you to this page",
+      "questions": [
+        "I want to go out for drinks with friends at a bar in the Meatpacking District that takes reservations. Which bars would you recommend?"
+      ],
+      "top3": 1,
+      "best_rank": 2
+    },
+    {
+      "url": "https://gansevoorthotelgroup.com/gansevoort-meatpacking-nyc/dining/coffee-cocktails",
+      "host": "gansevoorthotelgroup.com",
+      "title": "gansevoorthotelgroup.com",
+      "snippet": "",
+      "channel": "guide",
+      "action": "Ask the site to add you to this page",
+      "questions": [
+        "I want to go out for drinks with friends at a bar in the Meatpacking District that's quiet enough to have a conversation. Which bars would you recommend?"
+      ],
+      "top3": 1,
+      "best_rank": 2
+    },
+    {
+      "url": "https://guide.michelin.com/en/new-york-state/new-york/restaurant/the-dining-room-at-the-guesthouse",
+      "host": "guide.michelin.com",
+      "title": "guide.michelin.com",
+      "snippet": "",
+      "channel": "guide",
+      "action": "Ask the site to add you to this page",
+      "questions": [
+        "I'm looking for a good date night restaurant in the Meatpacking District that's quiet enough to have a conversation. Where would you suggest?"
+      ],
+      "top3": 1,
+      "best_rank": 2
+    },
+    {
+      "url": "https://losmariscos1.com/location/los-mariscos",
+      "host": "losmariscos1.com",
+      "title": "losmariscos1.com",
+      "snippet": "",
+      "channel": "guide",
+      "action": "Ask the site to add you to this page",
+      "questions": [
+        "quick lunch spots in the Meatpacking District open late"
+      ],
+      "top3": 1,
+      "best_rank": 2
+    },
+    {
+      "url": "https://lostacos1.com/breakfast-burritos",
+      "host": "lostacos1.com",
+      "title": "lostacos1.com",
+      "snippet": "",
+      "channel": "guide",
+      "action": "Ask the site to add you to this page",
+      "questions": [
+        "I'm a student on a budget and want somewhere cheap to eat in the Meatpacking District. Any recommendations?"
+      ],
+      "top3": 1,
+      "best_rank": 2
+    },
+    {
+      "url": "https://meatpacking-district.com/search/rosetta-pizza",
+      "host": "meatpacking-district.com",
+      "title": "meatpacking-district.com",
+      "snippet": "",
+      "channel": "guide",
+      "action": "Ask the site to add you to this page",
+      "questions": [
+        "Where can I grab a quick lunch in the Meatpacking District that's open late. Give me a few options."
+      ],
+      "top3": 1,
+      "best_rank": 2
+    },
+    {
+      "url": "https://opentable.com/buddakan-new-york",
+      "host": "opentable.com",
+      "title": "opentable.com",
+      "snippet": "",
+      "channel": "listing",
+      "action": "Make sure you're listed here and your details are right",
+      "questions": [
+        "I'm looking for a good date night restaurant in the Meatpacking District. Where would you suggest?"
+      ],
+      "top3": 1,
+      "best_rank": 2
+    },
+    {
+      "url": "https://opentable.com/buddakan-new-york?rid=5002",
+      "host": "opentable.com",
+      "title": "opentable.com",
+      "snippet": "",
+      "channel": "listing",
+      "action": "Make sure you're listed here and your details are right",
+      "questions": [
+        "date night restaurants in the Meatpacking District that take reservations"
+      ],
+      "top3": 1,
+      "best_rank": 2
+    },
+    {
+      "url": "https://opentable.com/r/gansevoort-rooftop-new-york",
+      "host": "opentable.com",
+      "title": "opentable.com",
+      "snippet": "",
+      "channel": "listing",
+      "action": "Make sure you're listed here and your details are right",
+      "questions": [
+        "bars in the Meatpacking District that take reservations"
+      ],
+      "top3": 1,
+      "best_rank": 2
+    },
+    {
+      "url": "https://order.toasttab.com/online/sappe-nyc-240-west-14th-street",
+      "host": "order.toasttab.com",
+      "title": "order.toasttab.com",
+      "snippet": "",
+      "channel": "guide",
+      "action": "Ask the site to add you to this page",
+      "questions": [
+        "cheap eats in the Meatpacking District that take reservations"
+      ],
+      "top3": 1,
+      "best_rank": 2
+    },
+    {
+      "url": "https://pizzafinderny.com/pizza/rosetta-pizza-west-village",
+      "host": "pizzafinderny.com",
+      "title": "pizzafinderny.com",
+      "snippet": "",
+      "channel": "guide",
+      "action": "Ask the site to add you to this page",
+      "questions": [
+        "cheap eats in the Meatpacking District open late"
+      ],
+      "top3": 1,
+      "best_rank": 2
+    },
+    {
+      "url": "https://restaurantji.com/ny/new-york/rh-guesthouse-the-dining-room-",
+      "host": "restaurantji.com",
+      "title": "restaurantji.com",
+      "snippet": "",
+      "channel": "guide",
+      "action": "Ask the site to add you to this page",
+      "questions": [
+        "date night restaurants in the Meatpacking District quiet enough to talk"
+      ],
+      "top3": 1,
+      "best_rank": 2
+    },
+    {
+      "url": "https://static1.squarespace.com/static/6501b77e6ed6b672440a6e13/t/67c88bc6849ce75b6b5711ee/1741196233951/STHL%2B%2BFactsheet%2Bcompressed.pdf",
+      "host": "static1.squarespace.com",
+      "title": "static1.squarespace.com",
+      "snippet": "",
+      "channel": "guide",
+      "action": "Ask the site to add you to this page",
+      "questions": [
+        "I need a restaurant for a group dinner of about 8 people in the Meatpacking District that's quiet enough to have a conversation. What are my best options?"
+      ],
+      "top3": 1,
+      "best_rank": 2
+    },
+    {
+      "url": "https://taogroup.com/venues/tao-downtown-new-york/menu",
+      "host": "taogroup.com",
+      "title": "taogroup.com",
+      "snippet": "",
+      "channel": "guide",
+      "action": "Ask the site to add you to this page",
+      "questions": [
+        "I need a restaurant for a group dinner of about 8 people in the Meatpacking District with good vegetarian options. What are my best options?"
+      ],
+      "top3": 1,
+      "best_rank": 2
+    },
+    {
+      "url": "https://theinfatuation.com/new-york/guides/chelsea-market-chelsea-restaurants-nyc",
+      "host": "theinfatuation.com",
+      "title": "theinfatuation.com",
+      "snippet": "",
+      "channel": "guide",
+      "action": "Ask the site to add you to this page",
+      "questions": [
+        "quick lunch spots in the Meatpacking District"
+      ],
+      "top3": 1,
+      "best_rank": 2
+    },
+    {
+      "url": "https://theinfatuation.com/new-york/guides/the-best-places-to-drink-in-chelsea",
+      "host": "theinfatuation.com",
+      "title": "theinfatuation.com",
+      "snippet": "",
+      "channel": "guide",
+      "action": "Ask the site to add you to this page",
+      "questions": [
+        "I want to go out for drinks with friends at a bar in the Meatpacking District. Which bars would you recommend?"
+      ],
+      "top3": 1,
+      "best_rank": 2
+    },
+    {
+      "url": "https://therooftopguide.com/new-york/best-rooftop-bars-in-meatpacking.html",
+      "host": "therooftopguide.com",
+      "title": "therooftopguide.com",
+      "snippet": "",
+      "channel": "guide",
+      "action": "Ask the site to add you to this page",
+      "questions": [
+        "bars in the Meatpacking District"
+      ],
+      "top3": 1,
+      "best_rank": 2
+    },
+    {
+      "url": "https://therooftopguide.com/rooftop-bars-in-new-york/the-brass-monkey.html",
+      "host": "therooftopguide.com",
+      "title": "therooftopguide.com",
+      "snippet": "",
+      "channel": "guide",
+      "action": "Ask the site to add you to this page",
+      "questions": [
+        "bars in the Meatpacking District quiet enough to talk"
+      ],
+      "top3": 1,
+      "best_rank": 2
+    },
+    {
+      "url": "https://ubereats.com/store/simo-pizza-meatpacking/ImOAGsY6RVqwi_tcxvtwTg?pl=JTdCJTIyYWRkcmVzcyUyMiUzQSUyMlBhc2VvJTIwZGUlMjBsb3MlMjBNZWxhbmMlQzMlQjNsaWNvcyUyMiUyQyUyMnJlZmVyZW5jZSUyMiUzQSUyMkVqcFFMc0s2SUdSbElHeHZjeUJOWld4aGJtUERzMnhwWTI5ekxDQkJjbWRoYm5wMVpXeGhMQ0F5T0RBd05TQk5ZV1J5YVdRc0lGTndZV2x1SWk0cUxBb1VDaElKVHh0eEZkd25RZzBSbDg5eVk4eGtaejBTRkFvU0NZRThDb0NYS1VJTkVXa2lqR0hCM2piRSUyMiUyQyUyMnJlZmVyZW5jZVR5cGUlMjIlM0ElMjJnb29nbGVfcGxhY2VzJTIyJTJDJTIybGF0aXR1ZGUlMjIlM0E0MC40MDY1NDk1JTJDJTIybG9uZ2l0dWRlJTIyJTNBLTMuNzIwMzgyMSU3RA%3D%3D&undefined=annual_upgrade",
+      "host": "ubereats.com",
+      "title": "ubereats.com",
+      "snippet": "",
+      "channel": "listing",
+      "action": "Make sure you're listed here and your details are right",
+      "questions": [
+        "cheap eats in the Meatpacking District"
+      ],
+      "top3": 1,
+      "best_rank": 2
+    },
+    {
+      "url": "https://customer.slicelife.com/restaurants/ny/new-york/10011/filaga/menu",
+      "host": "customer.slicelife.com",
+      "title": "customer.slicelife.com",
+      "snippet": "",
+      "channel": "guide",
+      "action": "Ask the site to add you to this page",
+      "questions": [
+        "I'm a student on a budget and want somewhere cheap to eat in the Meatpacking District. Any recommendations?"
+      ],
+      "top3": 1,
+      "best_rank": 3
+    },
+    {
+      "url": "https://guide.michelin.com/gb/en/new-york-state/new-york/restaurant/the-dining-room-at-the-guesthouse?millesime=65gpb9",
+      "host": "guide.michelin.com",
+      "title": "guide.michelin.com",
+      "snippet": "",
+      "channel": "guide",
+      "action": "Ask the site to add you to this page",
+      "questions": [
+        "Where can I grab a quick lunch in the Meatpacking District that's quiet enough to have a conversation. Give me a few options."
+      ],
+      "top3": 1,
+      "best_rank": 3
+    },
+    {
+      "url": "https://ilovecoppelia.com/menu",
+      "host": "ilovecoppelia.com",
+      "title": "ilovecoppelia.com",
+      "snippet": "",
+      "channel": "guide",
+      "action": "Ask the site to add you to this page",
+      "questions": [
+        "cheap eats in the Meatpacking District open late"
+      ],
+      "top3": 1,
+      "best_rank": 3
+    },
+    {
+      "url": "https://opentable.com/restaurant/profile/1246441",
+      "host": "opentable.com",
+      "title": "opentable.com",
+      "snippet": "",
+      "channel": "listing",
+      "action": "Make sure you're listed here and your details are right",
+      "questions": [
+        "bars in the Meatpacking District quiet enough to talk"
+      ],
+      "top3": 1,
+      "best_rank": 3
+    },
+    {
+      "url": "https://resy.com/cities/new-york-ny/venues/le-bain",
+      "host": "resy.com",
+      "title": "resy.com",
+      "snippet": "",
+      "channel": "listing",
+      "action": "Make sure you're listed here and your details are right",
+      "questions": [
+        "bars in the Meatpacking District that take reservations"
+      ],
+      "top3": 1,
+      "best_rank": 3
+    },
+    {
+      "url": "https://spinach.guide/venues/buddakan-157895",
+      "host": "spinach.guide",
+      "title": "spinach.guide",
+      "snippet": "",
+      "channel": "guide",
+      "action": "Ask the site to add you to this page",
+      "questions": [
+        "date night restaurants in the Meatpacking District with vegetarian options"
+      ],
+      "top3": 1,
+      "best_rank": 3
+    },
+    {
+      "url": "https://theinfatuation.com/new-york/reviews/smacking-burger",
+      "host": "theinfatuation.com",
+      "title": "theinfatuation.com",
+      "snippet": "",
+      "channel": "guide",
+      "action": "Ask the site to add you to this page",
+      "questions": [
+        "I'm a student on a budget and want somewhere cheap to eat in the Meatpacking District that's open late. Any recommendations?"
+      ],
+      "top3": 1,
+      "best_rank": 3
+    },
+    {
+      "url": "https://beergarageny.com/sports-bar-meatpacking-district",
+      "host": "beergarageny.com",
+      "title": "beergarageny.com",
+      "snippet": "",
+      "channel": "guide",
+      "action": "Ask the site to add you to this page",
+      "questions": [
+        "bars in the Meatpacking District open late"
+      ],
+      "top3": 0,
+      "best_rank": 4
+    },
+    {
+      "url": "https://bigappledish.com/chelsea-market",
+      "host": "bigappledish.com",
+      "title": "bigappledish.com",
+      "snippet": "",
+      "channel": "guide",
+      "action": "Ask the site to add you to this page",
+      "questions": [
+        "I'm a student on a budget and want somewhere cheap to eat in the Meatpacking District that's open late. Any recommendations?"
+      ],
+      "top3": 0,
+      "best_rank": 4
+    },
+    {
+      "url": "https://gansevoorthotelgroup.com/gansevoort-meatpacking-nyc/eat-drink/coffee-cocktails",
+      "host": "gansevoorthotelgroup.com",
+      "title": "gansevoorthotelgroup.com",
+      "snippet": "",
+      "channel": "guide",
+      "action": "Ask the site to add you to this page",
+      "questions": [
+        "bars in the Meatpacking District that take reservations"
+      ],
+      "top3": 0,
+      "best_rank": 4
+    },
+    {
+      "url": "https://lelabar.com/the-bar",
+      "host": "lelabar.com",
+      "title": "lelabar.com",
+      "snippet": "",
+      "channel": "guide",
+      "action": "Ask the site to add you to this page",
+      "questions": [
+        "bars in the Meatpacking District quiet enough to talk"
+      ],
+      "top3": 0,
+      "best_rank": 4
+    },
+    {
+      "url": "https://opentable.com/features/best-restaurants-for-groups-meatpacking-district-ny",
+      "host": "opentable.com",
+      "title": "opentable.com",
+      "snippet": "",
+      "channel": "listing",
+      "action": "Make sure you're listed here and your details are right",
+      "questions": [
+        "restaurants for a group of 8 in the Meatpacking District that take reservations"
+      ],
+      "top3": 0,
+      "best_rank": 4
+    },
+    {
+      "url": "https://opentable.com/r/old-homestead-steakhouse-new-york-city-reservations-new-york-2",
+      "host": "opentable.com",
+      "title": "opentable.com",
+      "snippet": "",
+      "channel": "listing",
+      "action": "Make sure you're listed here and your details are right",
+      "questions": [
+        "I need a restaurant for a group dinner of about 8 people in the Meatpacking District that takes reservations. What are my best options?"
+      ],
+      "top3": 0,
+      "best_rank": 4
+    },
+    {
+      "url": "https://opentable.com/r/stk-nyc-chelsea-new-york?lang=en-US",
+      "host": "opentable.com",
+      "title": "opentable.com",
+      "snippet": "",
+      "channel": "listing",
+      "action": "Make sure you're listed here and your details are right",
+      "questions": [
+        "I need a restaurant for a group dinner of about 8 people in the Meatpacking District that's open late. What are my best options?"
+      ],
+      "top3": 0,
+      "best_rank": 4
+    },
+    {
+      "url": "https://opentable.com/restaurant/profile/1050118/reserve?rid=1050118",
+      "host": "opentable.com",
+      "title": "opentable.com",
+      "snippet": "",
+      "channel": "listing",
+      "action": "Make sure you're listed here and your details are right",
+      "questions": [
+        "restaurants for a group of 8 in the Meatpacking District quiet enough to talk"
+      ],
+      "top3": 0,
+      "best_rank": 4
+    },
+    {
+      "url": "https://opentable.com/restaurant/profile/1092874",
+      "host": "opentable.com",
+      "title": "opentable.com",
+      "snippet": "",
+      "channel": "listing",
+      "action": "Make sure you're listed here and your details are right",
+      "questions": [
+        "quick lunch spots in the Meatpacking District that take reservations"
+      ],
+      "top3": 0,
+      "best_rank": 4
+    },
+    {
+      "url": "https://opentable.com/restaurant/profile/5002/reserve?rid=5002",
+      "host": "opentable.com",
+      "title": "opentable.com",
+      "snippet": "",
+      "channel": "listing",
+      "action": "Make sure you're listed here and your details are right",
+      "questions": [
+        "date night restaurants in the Meatpacking District"
+      ],
+      "top3": 0,
+      "best_rank": 4
+    },
+    {
+      "url": "https://order.online/en-US/store/CORNERBISTRO-23083522",
+      "host": "order.online",
+      "title": "order.online",
+      "snippet": "",
+      "channel": "guide",
+      "action": "Ask the site to add you to this page",
+      "questions": [
+        "cheap eats in the Meatpacking District open late"
+      ],
+      "top3": 0,
+      "best_rank": 4
+    },
+    {
+      "url": "https://rosemarysnyc.com/west-village",
+      "host": "rosemarysnyc.com",
+      "title": "rosemarysnyc.com",
+      "snippet": "",
+      "channel": "guide",
+      "action": "Ask the site to add you to this page",
+      "questions": [
+        "I need a restaurant for a group dinner of about 8 people in the Meatpacking District with good vegetarian options. What are my best options?"
+      ],
+      "top3": 0,
+      "best_rank": 4
+    },
+    {
+      "url": "https://taogroup.com/venues/tao-downtown-new-york",
+      "host": "taogroup.com",
+      "title": "taogroup.com",
+      "snippet": "",
+      "channel": "guide",
+      "action": "Ask the site to add you to this page",
+      "questions": [
+        "date night restaurants in the Meatpacking District open late"
+      ],
+      "top3": 0,
+      "best_rank": 4
+    },
+    {
+      "url": "https://theinfatuation.com/new-york/guides/best-quiet-restaurants-nyc",
+      "host": "theinfatuation.com",
+      "title": "theinfatuation.com",
+      "snippet": "",
+      "channel": "guide",
+      "action": "Ask the site to add you to this page",
+      "questions": [
+        "date night restaurants in the Meatpacking District quiet enough to talk"
+      ],
+      "top3": 0,
+      "best_rank": 4
+    },
+    {
+      "url": "https://thetippler.squarespace.com/about",
+      "host": "thetippler.squarespace.com",
+      "title": "thetippler.squarespace.com",
+      "snippet": "",
+      "channel": "guide",
+      "action": "Ask the site to add you to this page",
+      "questions": [
+        "I want to go out for drinks with friends at a bar in the Meatpacking District that takes reservations. Which bars would you recommend?"
+      ],
+      "top3": 0,
+      "best_rank": 4
+    },
+    {
+      "url": "https://thinkcoffee.com/pages/locations-catering",
+      "host": "thinkcoffee.com",
+      "title": "thinkcoffee.com",
+      "snippet": "",
+      "channel": "guide",
+      "action": "Ask the site to add you to this page",
+      "questions": [
+        "quick lunch spots in the Meatpacking District quiet enough to talk"
+      ],
+      "top3": 0,
+      "best_rank": 4
+    },
+    {
+      "url": "https://willownewyork.com/menu",
+      "host": "willownewyork.com",
+      "title": "willownewyork.com",
+      "snippet": "",
+      "channel": "guide",
+      "action": "Ask the site to add you to this page",
+      "questions": [
+        "date night restaurants in the Meatpacking District with vegetarian options"
+      ],
+      "top3": 0,
+      "best_rank": 4
+    },
+    {
+      "url": "https://opentable.com/r/philippe-by-philippe-chow-new-york",
+      "host": "opentable.com",
+      "title": "opentable.com",
+      "snippet": "",
+      "channel": "listing",
+      "action": "Make sure you're listed here and your details are right",
+      "questions": [
+        "I need a restaurant for a group dinner of about 8 people in the Meatpacking District that's open late. What are my best options?"
+      ],
+      "top3": 0,
+      "best_rank": 5
+    },
+    {
+      "url": "https://taogroup.com/venues/tao-downtown-new-york/reservations",
+      "host": "taogroup.com",
+      "title": "taogroup.com",
+      "snippet": "",
+      "channel": "guide",
+      "action": "Ask the site to add you to this page",
+      "questions": [
+        "I need a restaurant for a group dinner of about 8 people in the Meatpacking District that takes reservations. What are my best options?"
+      ],
+      "top3": 0,
+      "best_rank": 5
+    }
+  ],
+  "skipped": {
+    "own_site": 2,
+    "rival_site": 28,
+    "official": 0,
+    "social": 0,
+    "not_postable": 0,
+    "unresolved": 0
+  },
+  "failed": 0
+}

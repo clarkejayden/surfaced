@@ -141,3 +141,14 @@ test("unresolved String links get retried; ones that stay unresolved are kept as
   );
   assert.deepEqual(out.map((r) => r.url), ["https://reddit.com/r/x/comments/1/y", link(2), "https://quora.com/A"]);
 });
+
+test("student-run pages on a school's site are guides; the school's own offices stay official", () => {
+  const q: Business = { id: "q", name: "Quad", aliases: [], domains: ["joinquad.ai"] };
+  const kind = (u: string) => { const k = classifyPage(u, q); return "skip" in k ? `skip:${k.skip}` : k.channel; };
+  assert.equal(kind("https://studentcouncil.college.columbia.edu/content/student-group-resources"), "guide");
+  assert.equal(kind("https://abc.studentgroups.columbia.edu/content/current-groups"), "guide");
+  assert.equal(kind("https://studentgroups.columbia.edu/"), "guide");
+  assert.equal(kind("https://universitylife.columbia.edu/content/get-involved"), "skip:official");
+  assert.equal(kind("https://lionhub.columbia.edu/club_signup"), "skip:official");
+  assert.equal(kind("https://studentgroups.example.com/"), "guide");
+});

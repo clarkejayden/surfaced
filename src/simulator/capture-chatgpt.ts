@@ -33,6 +33,11 @@ export interface ChatGptSearch {
   queries: string[];
   /** Pages the search opened, then every other result it returned, deduplicated, in order. */
   sources: string[];
+  /**
+   * Pages the answer cited, in order. Unlike `sources`, these are pages the answer used:
+   * the search's results can lead with news-partner pages unrelated to the question.
+   */
+  cited?: string[];
 }
 
 export interface ChatGptCaptureClients {
@@ -43,9 +48,15 @@ export interface ChatGptCaptureClients {
 type SearchAction = { type?: string; query?: string; queries?: string[]; url?: string; sources?: Array<{ type?: string; url?: string }> };
 
 /** The sources one OpenAI web search consulted: opened pages first, then results. */
-export function searchSources(output: Array<{ type?: string; status?: string; action?: SearchAction }>): ChatGptSearch {
-  const opened: string[] = [], listed: string[] = [], queries: string[] = [];
+type OutputItem = { type?: string; status?: string; action?: SearchAction; content?: Array<{ annotations?: Array<{ type?: string; url?: string }> }> };
+
+export function searchSources(output: OutputItem[]): ChatGptSearch {
+  const opened: string[] = [], listed: string[] = [], queries: string[] = [], citedRaw: string[] = [];
   for (const item of output) {
+    if (item.type === "message") {
+      for (const c of item.content ?? []) for (const a of c.annotations ?? []) if (a.type === "url_citation" && a.url) citedRaw.push(a.url);
+      continue;
+    }
     if (item.type !== "web_search_call" || !item.action) continue;
     const a = item.action;
     if (a.type === "search") {
@@ -55,22 +66,25 @@ export function searchSources(output: Array<{ type?: string; status?: string; ac
       opened.push(a.url);
     }
   }
-  const sources: string[] = [];
-  for (const raw of [...opened, ...listed]) {
-    let url: string | undefined;
-    try {
-      const u = new URL(raw);
-      for (const k of [...u.searchParams.keys()]) if (/^(utm_|fbclid$|gclid$)/i.test(k)) u.searchParams.delete(k);
-      url = canonicalOrganicUrl(u.href);
-    } catch {
-      url = undefined;
+  const clean = (list: string[]) => {
+    const out: string[] = [];
+    for (const raw of list) {
+      let url: string | undefined;
+      try {
+        const u = new URL(raw);
+        for (const k of [...u.searchParams.keys()]) if (/^(utm_|fbclid$|gclid$)/i.test(k)) u.searchParams.delete(k);
+        url = canonicalOrganicUrl(u.href);
+      } catch {
+        url = undefined;
+      }
+      if (url && !out.includes(url)) out.push(url);
     }
-    if (url && !sources.includes(url)) sources.push(url);
-  }
-  return { queries, sources };
+    return out;
+  };
+  return { queries, sources: clean([...opened, ...listed]), cited: clean(citedRaw) };
 }
 
-async function openAiSearch(query: string, location: ChatGptLocation): Promise<ChatGptSearch> {
+export async function openAiSearch(query: string, location: ChatGptLocation): Promise<ChatGptSearch> {
   const key = process.env.OPENAI_API_KEY?.trim();
   if (!key) throw new Error("ChatGPT capture needs OPENAI_API_KEY");
   let last: unknown;
@@ -89,7 +103,7 @@ async function openAiSearch(query: string, location: ChatGptLocation): Promise<C
         signal: AbortSignal.timeout(120_000),
       });
       if (!res.ok) throw new Error(`OpenAI web search HTTP ${res.status}`);
-      const raw = (await res.json()) as { status?: string; output?: Array<{ type?: string; status?: string; action?: SearchAction }> };
+      const raw = (await res.json()) as { status?: string; output?: OutputItem[] };
       if (raw.status !== "completed") throw new Error("OpenAI did not complete the search");
       const found = searchSources(raw.output ?? []);
       if (!found.sources.length) throw new Error("OpenAI web search returned no sources");
