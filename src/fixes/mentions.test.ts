@@ -1,7 +1,7 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
 import type { Business } from "../shared/types.js";
-import { canonicalUrl, classifyPage, findMentionTargets, rankMentionTargets, resolveLeftovers } from "./mentions.js";
+import { canonicalUrl, classifyPage, findMentionTargets, rankMentionTargets, resolveLeftovers, siteLabel, siteNamedFor } from "./mentions.js";
 
 const target: Business = { id: "quad", name: "Quad", aliases: [], domains: ["joinquad.ai"] } as Business;
 const rival: Business = { id: "wat2do", name: "Wat2Do", aliases: [], domains: ["wat2do.io"] } as Business;
@@ -32,6 +32,59 @@ test("pages get a channel, or a reason they're left off", () => {
   assert.equal(kind("https://www.tripadvisor.com/Attractions-g60763.html"), "listing");
   assert.equal(kind("https://www.columbiaspectator.com/spectrum/2024/09/25/guide/"), "article");
   assert.equal(kind("https://www.meetyourclass.com/columbia/clubs-and-orgs"), "guide");
+});
+
+test("a restaurant's pages: review sites are listings, its own and rivals' sites are skipped", () => {
+  const b = (id: string, name: string, domains: string[] = []) => ({ id, name, aliases: [], domains }) as Business;
+  const pastis = b("pastis", "Pastis", ["pastisnyc.com"]);
+  const rivals = [b("catch", "Catch", ["catchrestaurants.com"]), b("sweetgreen", "sweetgreen"), b("wild", "Wild"),
+    b("corner_bistro", "Corner Bistro"), b("simo", "SIMÒ PIZZA - MEATPACKING"), b("foursome", "Foursome Restaurant and Bar")];
+  const k = (url: string) => {
+    const r = classifyPage(url, pastis, rivals);
+    return "skip" in r ? `skip:${r.skip}` : r.channel;
+  };
+  assert.equal(k("https://pastisnyc.com/?utm_source=GoogleBusinessProfile"), "skip:own_site");
+  assert.equal(k("https://catchrestaurants.com/location/catch-nyc"), "skip:rival_site");
+  // Rivals with no known domain, by name.
+  assert.equal(k("https://sweetgreen.com/locations/meatpacking"), "skip:rival_site");
+  assert.equal(k("https://www.wildrestaurantnyc.com/"), "skip:rival_site");
+  assert.equal(k("https://simopizza.com/menu"), "skip:rival_site");
+  assert.equal(k("https://foursomenyc.com/"), "skip:rival_site");
+  // A guide site that only shares a word with a rival's name stays on the list.
+  assert.equal(k("https://corner.inc/guides/new-york-city/late-night-food"), "guide");
+  // Review and booking sites, on any country domain.
+  assert.equal(k("https://www.yelp.com/biz/pastis-new-york-3"), "listing");
+  assert.equal(k("https://m.yelp.com/search?find_desc=brunch"), "listing");
+  assert.equal(k("https://www.opentable.com/r/pastis-new-york"), "listing");
+  assert.equal(k("https://www.tripadvisor.com/Restaurant_Review-g60763-d1-Pastis.html"), "listing");
+  assert.equal(k("https://www.tripadvisor.com.sg/Restaurants-g60763-zfn7102359-New_York_City.html"), "listing");
+  assert.equal(k("https://resy.com/cities/new-york-ny/venues/pastis"), "listing");
+  assert.equal(k("https://tableagent.com/new-york-city/occasion/quiet-conversation"), "listing");
+  // A listing site's blog is writing; a review site's forum is a forum, on any country domain.
+  assert.equal(k("https://blog.resy.com/the-one-who-keeps-the-book/toughest-restaurant-reservations-nyc"), "guide");
+  assert.equal(k("https://www.tripadvisor.co.uk/ShowTopic-g60763-i5-k2413149-Vegan.html"), "forum");
+  // Q&A and forum boards beyond the big ones.
+  assert.equal(k("https://thevendry.com/discussions/vQNpVLzM/which-nyc-restaurants-are-best-for-large-dinners"), "forum");
+  assert.equal(k("https://hungryonion.org/t/quiet-and-excellent-midtown-dining/34365"), "forum");
+  assert.equal(k("https://ask.metafilter.com/281737/Vegetarian-friendly-dinner-in-Manhattan-for-20"), "qa");
+  // Lemon8 and Tumblr are social media; feed mirrors aren't anyone's page.
+  assert.equal(k("https://www.lemon8-app.com/discover/cheap%20food%20spots%20in%20nyc?region=us"), "skip:social");
+  assert.equal(k("https://someone.tumblr.com/post/1/best-bars"), "skip:social");
+  assert.equal(k("https://simply5717.rssing.com/chan-1/article145.html"), "skip:not_postable");
+  assert.equal(k("https://www.theinfatuation.com/new-york/guides/meatpacking-district-restaurants"), "guide");
+});
+
+test("a site's registered name, and matching it to a business with no domain", () => {
+  assert.equal(siteLabel("order.sweetgreen.co.uk"), "sweetgreen");
+  assert.equal(siteLabel("estellesnyc.com"), "estellesnyc");
+  const b = (name: string, aliases: string[] = []) => ({ id: "x", name, aliases, domains: [] }) as Business;
+  assert.equal(siteNamedFor("https://estellesnyc.com/", b("Estelle's")), true);
+  assert.equal(siteNamedFor("https://www.the-tippler.com/", b("The Tippler")), true);
+  assert.equal(siteNamedFor("https://mediterrania.com/", b("Mēdüzā Mediterrania New York", ["Mēdüzā Mediterrania"])), false);
+  assert.equal(siteNamedFor("https://meduzamediterrania.com/", b("Mēdüzā Mediterrania New York", ["Mēdüzā Mediterrania"])), true);
+  // Too short to match by name.
+  assert.equal(siteNamedFor("https://ace.com/", b("ACE")), false);
+  assert.equal(siteNamedFor("not a url", b("Pastis")), false);
 });
 
 test("canonical URLs drop tracking, fragments, www and trailing slashes", () => {
