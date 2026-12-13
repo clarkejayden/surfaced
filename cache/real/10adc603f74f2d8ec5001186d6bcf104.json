@@ -1,0 +1,75 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "I need a restaurant for a group dinner of about 8 people in the Meatpacking District. What are my best options?",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+      "latitude": 40.7406,
+      "longitude": -74.008,
+      "radius": 1000
+    },
+    "run": 1,
+    "asOf": "2026-12-13"
+  },
+  "saved_at": "2026-12-13T07:45:15.360Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "I need a restaurant for a group dinner of about 8 people in the Meatpacking District. What are my best options?",
+    "run": 1,
+    "text": "For a group of about 8 in the Meatpacking District, Barbuto, Sirrah, Estelle's, and Serafina Meatpacking stand out for shareable menus, lively energy, and group-friendly setups.\n\nGreat for sharing vibrant Italian plates like focaccia, meatballs, kale salad, and pasta, with semi-private Chef's Tables near the open kitchen and a basement private dining option. Price range is roughly $40–$100 per person; check out Barbuto for details and bookings.\n\nA moody, music-driven French steakhouse known for a four-course prix fixe dinner ($75–$78) with dry-aged steaks, branzino, and unlimited beef-tallow fries. Ideal if you want a celebratory supper-club vibe and semi-private options; visit Sirrah for menus and reservations.\n\nOffers contemporary American comfort classics, seafood towers, shareable small plates, and craft cocktails right on Gansevoort Plaza, with a large private dining space as well. Browse Estelle's for hours and booking options.\n\nSet in a multi-level exposed-brick townhouse with thin-crust pizzas, homemade pastas, and private rooms that work well for lively group meals ($30–$90 per person). Check Serafina Meatpacking to reserve for a larger party.\n\nIf you share a few details, I can help narrow down the best fit and check logistics:\n\n- Vibe & occasion (laid-back catch-up, birthday celebration, business dinner)\n- Budget & menu style (prix fixe, family-style sharing, steaks, pasta)\n- Target date or night of the week\n\nTo get more features, update your settings\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://www.google.com/maps/dir//113+Horatio+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259fa2b5e7855:0x43e34a4243e8d20c?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://www.barbutonyc.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//1+Little+W+12th+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259e78625555d:0xc21dc75b1665c154?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://sirrahny.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//18+9th+Ave,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259c3717e62ab:0x4db6f5084aedd923?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://estellesnyc.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//7+9th+Ave,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259c0099e6e47:0xf411458d82f39bb5?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.serafinarestaurant.com/meatpacking",
+        "title": "Website"
+      }
+    ],
+    "places": [
+      {
+        "name": "Barbuto",
+        "address": "113 Horatio St"
+      },
+      {
+        "name": "Sirrah",
+        "address": "1 Little W 12th St"
+      },
+      {
+        "name": "Estelle's",
+        "address": "18 9th Ave"
+      },
+      {
+        "name": "Serafina Meatpacking",
+        "address": "7 9th Ave"
+      }
+    ],
+    "fetched_at": "2026-12-13T07:45:08.771Z"
+  }
+}

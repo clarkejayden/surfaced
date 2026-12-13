@@ -1,0 +1,63 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "I'm a student on a budget and want somewhere cheap to eat in the Meatpacking District that's quiet enough to have a conversation. Any recommendations?",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+      "latitude": 40.7406,
+      "longitude": -74.008,
+      "radius": 1000
+    },
+    "run": 2,
+    "asOf": "2026-12-13"
+  },
+  "saved_at": "2026-12-13T07:46:30.490Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "I'm a student on a budget and want somewhere cheap to eat in the Meatpacking District that's quiet enough to have a conversation. Any recommendations?",
+    "run": 2,
+    "text": " Try Feast on Us right by the Meatpacking District for affordable, casual daytime meals . Most spots inside the immediate Meatpacking District skew pricey and loud, so looking just along its edges gives you much better prices and quieter tables.\n\nA casual spot serving rotating sandwiches, wraps, and healthy plates—many around $12 to $16. It's open weekdays (11:30 AM–3:00 PM) and works well for a low-key lunch. Check the Feast on Us website for daily hours and menu details.\n\nJust north of the district, this laid-back cafe offers breakfast bowls, egg sandwiches, wraps, and salads at reasonable prices for the area. Aim for off-peak hours (like weekday afternoons or Sunday evenings) if you want a quieter table to chat. Browse options on the The Grey Dog Chelsea page.\n\nA cozy neighborhood cafe with sandwiches, toasts, and coffee in the $10–$20 range. Seating is compact and casual rather than a sit-down dinner spot, so it's best for a quick, low-key bite. Visit The Commons Chelsea site for current hours.\n\nIf you share your:\n\n- Meal time (lunch, afternoon, or dinner)\n- Target budget per person\n- Group size\n\nI can narrow this down to the best fit and check current hours or availability for when you plan to go.\n\nTo get more features, update your settings\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://www.google.com/maps/dir//645+Hudson+St+%23+A,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259bfe5804bbf:0xc48e3f95f37a1e1a?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.feastonus.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//242+W+16th+St,+New+York,+NY+10011/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259be81f8a8f9:0x8dc0415a726fcddf?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.thegreydog.com/location/the-grey-dog-chelsea/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//128+7th+Ave,+New+York,+NY+10011/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259bbcc557289:0xd8394b7cd915ea6d?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.thecommonschelsea.com/",
+        "title": "Website"
+      }
+    ],
+    "places": [
+      {
+        "name": "Feast on Us",
+        "address": "645 Hudson St # A"
+      },
+      {
+        "name": "The Grey Dog - Chelsea",
+        "address": "242 W 16th St"
+      },
+      {
+        "name": "The Commons Chelsea",
+        "address": "128 7th Ave"
+      }
+    ],
+    "fetched_at": "2026-12-13T07:46:24.894Z"
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "I need a restaurant for a group dinner of about 8 people in the Meatpacking District that's quiet enough to have a conversation. What are my best options?",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+      "latitude": 40.7406,
+      "longitude": -74.008,
+      "radius": 1000
+    },
+    "run": 2,
+    "asOf": "2026-12-13"
+  },
+  "saved_at": "2026-12-13T07:46:48.155Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "I need a restaurant for a group dinner of about 8 people in the Meatpacking District that's quiet enough to have a conversation. What are my best options?",
+    "run": 2,
+    "text": "Finding a spot in the Meatpacking District (or right on its edge) that is both quiet enough to talk and equipped for eight people takes a little strategy, since much of the area leans lively or loud.\n\nYour best options for a conversation-friendly group dinner include:\n\nTucked on a quieter cobblestone corner in the West Village, this seasonal New American spot offers a warm, relaxed vibe and a lower-level private room (seats up to 30) if you want extra privacy. Check out the The Mary Lane website for menus and group inquiries.\n\nLocated right in the Meatpacking District, it offers an intimate, upscale setting with live-fire American fare like Wagyu steak and wood-grilled branzino. Note that standard reservations for groups over seven may be split across tables, so reach out directly for a unified group booking via RH Guesthouse Dining Room.\n\nA stylish French steakhouse in the Meatpacking District that accommodates group dinners and offers private dining options alongside prix fixe menus and unlimited fries. It leans moodier and supper-club-adjacent—so aim for an earlier seating or ask about a more tucked-away table if keeping background noise down is your top priority. Browse details on Sirrah.\n\nQuick tip for a group of 8: Book early (especially for prime dinner hours) and ask explicitly for a single table or private/semi-private space away from the bar and entrance, as Meatpacking rooms can pick up energy as the night goes on.\n\nTo help narrow this down or check specific logistics, share a few details:\n\n- Approximate budget per person\n- Day of the week and preferred dinner time\n- Whether you want private/semi-private dining or a standard table\n\nTo get more features, update your settings\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://www.google.com/maps/dir//99+Bank+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c2596adc65fabd:0xfcbb8a5e97323af4?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.themarylanenyc.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//55+Gansevoort+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259baaaa4d065:0x3732606948317214?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://rhguesthouse.com/diningroom",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//1+Little+W+12th+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259e78625555d:0xc21dc75b1665c154?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://sirrahny.com/",
+        "title": "Website"
+      }
+    ],
+    "places": [
+      {
+        "name": "The Mary Lane",
+        "address": "99 Bank St"
+      },
+      {
+        "name": "The Dining Room at RH Guesthouse New York",
+        "address": "55 Gansevoort St"
+      },
+      {
+        "name": "Sirrah",
+        "address": "1 Little W 12th St"
+      }
+    ],
+    "fetched_at": "2026-12-13T07:46:42.526Z"
+  }
+}

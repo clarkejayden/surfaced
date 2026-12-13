@@ -1,0 +1,756 @@
+{
+  "where": {
+    "location": "DUMBO, Brooklyn, NY",
+    "coordinates": {
+      "latitude": 40.7033,
+      "longitude": -73.9893,
+      "radius": 1500
+    }
+  },
+  "depth": 8,
+  "searches": 10,
+  "own_site_searches": 1,
+  "pages": [
+    {
+      "url": "https://newyorkcityadvisor.com/indoor-things-to-do-in-brooklyn",
+      "host": "newyorkcityadvisor.com",
+      "title": "24 Best Rainy Day And Indoor Things to do in Brooklyn",
+      "snippet": "Visitors can enjoy an indoor gaming arena, visit a museum or art gallery, visit a library, and learn through a workshop, indoor movies, and ...",
+      "channel": "guide",
+      "action": "Ask the site to add you to this page",
+      "questions": [
+        "I'm looking for fun indoor things to do in Brooklyn this weekend. What's worth doing?",
+        "indoor things to do in Brooklyn on a rainy day",
+        "I'm planning a birthday party in Brooklyn on a rainy day. Where should we go?"
+      ],
+      "top3": 2,
+      "best_rank": 2
+    },
+    {
+      "url": "https://newyorktravelguides.com/rainy-day-activities-in-brooklyn",
+      "host": "newyorktravelguides.com",
+      "title": "21 Perfect RAINY Day Activities in Brooklyn (+ Map!)",
+      "snippet": "Rainy Day Activities in Brooklyn · Go to the Brooklyn Museum · Try Delicious Food at the DeKalb Market Hall · Go to Nitehawk Cinema and See a Movie.",
+      "channel": "guide",
+      "action": "Ask the site to add you to this page",
+      "questions": [
+        "I'm planning a birthday party in Brooklyn on a rainy day. Where should we go?",
+        "I'm looking for fun indoor things to do in Brooklyn this weekend. What's worth doing?"
+      ],
+      "top3": 1,
+      "best_rank": 1
+    },
+    {
+      "url": "https://yelp.com/search?find_desc=Group+Activities&find_loc=Midwood%2C+Brooklyn%2C+NY",
+      "host": "yelp.com",
+      "title": "TOP 10 BEST Group Activities near Midwood, Brooklyn, NY",
+      "snippet": "80. Brooklyn Strength Club · 79. The Brooklyn Dance Center · 78. Choy Lee Fut Kung Fu Academy · 77. CKO Kickboxing Sheepshead Bay · 76. Shady Ladies Tours · 75. Kids ...",
+      "channel": "listing",
+      "action": "Make sure you're listed here and your details are right",
+      "questions": [
+        "fun group activities in Brooklyn",
+        "I'm organizing a team building outing for my coworkers in Brooklyn, something interactive rather than just watching. What are the best options?"
+      ],
+      "top3": 0,
+      "best_rank": 7
+    },
+    {
+      "url": "https://brooklynpartyzone.com/book-a-party",
+      "host": "brooklynpartyzone.com",
+      "title": "Book A Party",
+      "snippet": "Book A Party. At Brooklyn Party Zone, we specialize in private personalized birthday parties and are committed to making each birthday party a memorable one.",
+      "channel": "guide",
+      "action": "Ask the site to add you to this page",
+      "questions": [
+        "birthday party ideas in Brooklyn for a group of 10"
+      ],
+      "top3": 1,
+      "best_rank": 1
+    },
+    {
+      "url": "https://dothings.nyc/articles/guides/5-great-first-date-spots-in-brooklyn-ny",
+      "host": "dothings.nyc",
+      "title": "5 Great First-Date Spots in Brooklyn, NY | DoThings NYC",
+      "snippet": "Hartley's makes for an easy, low-pressure first date with plenty of room for conversation—or just listening. Perfect forLow-pressure, authentic pub",
+      "channel": "guide",
+      "action": "Ask the site to add you to this page",
+      "questions": [
+        "I want a unique date idea that isn't just dinner in Brooklyn. Any suggestions?"
+      ],
+      "top3": 1,
+      "best_rank": 1
+    },
+    {
+      "url": "https://fr.tripadvisor.ca/Attractions-g60827-Activities-zft11295-Brooklyn_New_York.html",
+      "host": "fr.tripadvisor.ca",
+      "title": "Les meilleures activités à faire à Brooklyn pendant les ...",
+      "snippet": "Les meilleures activités à faire à Brooklyn pendant les jours de pluie · 1. Brooklyn Museum · 2. New York Transit Museum · 3. Barclays Center · 4. The Brooklyn ...",
+      "channel": "listing",
+      "action": "Make sure you're listed here and your details are right",
+      "questions": [
+        "indoor things to do in Brooklyn on a rainy day"
+      ],
+      "top3": 1,
+      "best_rank": 1
+    },
+    {
+      "url": "https://m.yelp.com/search?find_desc=Team+Building+Activities&find_loc=Park+Slope%2C+Brooklyn%2C+NY",
+      "host": "m.yelp.com",
+      "title": "Best Team Building Activities near Park Slope, Brooklyn, NY",
+      "snippet": "At SPIN, group nights are easy with our party package, including reserved ping pong tables, drinks and food to share. Cooking Classes , New York Spyscape. ...",
+      "channel": "listing",
+      "action": "Make sure you're listed here and your details are right",
+      "questions": [
+        "fun group activities in Brooklyn"
+      ],
+      "top3": 1,
+      "best_rank": 1
+    },
+    {
+      "url": "https://overherenewyork.com/unique-date-ideas-new-york-state",
+      "host": "overherenewyork.com",
+      "title": "17 Unique Date Ideas in New York State (Beyond Dinner)",
+      "snippet": "Find 17 unique date ideas in New York State! This local's guide covers NYC & Upstate, from candlelit concerts to welding workshops.",
+      "channel": "guide",
+      "action": "Ask the site to add you to this page",
+      "questions": [
+        "unique date ideas in Brooklyn that are interactive"
+      ],
+      "top3": 1,
+      "best_rank": 1
+    },
+    {
+      "url": "https://teambuilding.com/blog/group-activities-nyc-ny",
+      "host": "teambuilding.com",
+      "title": "23 Fun Group Activities for Adults in NYC, NY",
+      "snippet": "Escape rooms make for a great team outing, so check out Hoodwinked Escape! This 60-minute experience challenges teammates to work together to ...",
+      "channel": "guide",
+      "action": "Ask the site to add you to this page",
+      "questions": [
+        "I'm organizing a team building outing for my coworkers in Brooklyn, something interactive rather than just watching. What are the best options?"
+      ],
+      "top3": 1,
+      "best_rank": 1
+    },
+    {
+      "url": "https://tripbuzz.com/indoor-activities/brooklyn-ny",
+      "host": "tripbuzz.com",
+      "title": "350 Indoor Activities in Brooklyn, NY",
+      "snippet": "Some of the most popular types of these activities include: Movie Theaters, Breweries, Sports Bars and Wine Bars. Brooklyn Winery Wine Bars. Brooklyn Museum ...",
+      "channel": "guide",
+      "action": "Ask the site to add you to this page",
+      "questions": [
+        "I'm looking for fun indoor things to do in Brooklyn this weekend. What's worth doing?"
+      ],
+      "top3": 1,
+      "best_rank": 1
+    },
+    {
+      "url": "https://glassdoor.com/Community/new-york-city/best-date-ideas-in-nyc-that-arent-dinnerdrinks-looking-for-some-fun-stuff-to-do-with-so-no-specific-budget-but-not-looking",
+      "host": "glassdoor.com",
+      "title": "Best date ideas in NYC that aren't dinner/drinks? Looking ...",
+      "snippet": "Jazz! We go to Birdland regularly but there's lots of places all over the city. Also Dave & busters is actually very fun.",
+      "channel": "forum",
+      "action": "Reply in this thread, saying who you are",
+      "questions": [
+        "I want a unique date idea that isn't just dinner in Brooklyn. Any suggestions?"
+      ],
+      "top3": 1,
+      "best_rank": 2
+    },
+    {
+      "url": "https://itsplaytyme.com/blog/large-group-activities-nyc",
+      "host": "itsplaytyme.com",
+      "title": "Large Group Activities NYC: What Works at Every Size",
+      "snippet": "Game shows and trivia battles: It's PlayTyme Game Shows runs interactive game show experiences where the entire group competes simultaneously ...",
+      "channel": "guide",
+      "action": "Ask the site to add you to this page",
+      "questions": [
+        "I'm organizing a team building outing for my coworkers in Brooklyn, something interactive rather than just watching. What are the best options?"
+      ],
+      "top3": 1,
+      "best_rank": 2
+    },
+    {
+      "url": "https://m.yelp.com/search?cflt=teambuilding&find_loc=Brooklyn%2C+NY",
+      "host": "m.yelp.com",
+      "title": "THE BEST 10 Team Building Activities in BROOKLYN, NY - (2026 GUIDE)",
+      "snippet": "Top 10 Best Team Building Activities Near Brooklyn, New York - With Real Reviews · 1. Unarthodox · 2. Spyscape · 3. Mission Escape Games · 4. Beat The Bomb Brooklyn.",
+      "channel": "listing",
+      "action": "Make sure you're listed here and your details are right",
+      "questions": [
+        "team building activities in Brooklyn this weekend"
+      ],
+      "top3": 1,
+      "best_rank": 2
+    },
+    {
+      "url": "https://m.yelp.com/search?find_desc=Group+Activity&find_loc=Greenpoint%2C+Brooklyn%2C+NY",
+      "host": "m.yelp.com",
+      "title": "TOP 10 BEST Group Activity near Greenpoint, Brooklyn, NY",
+      "snippet": "Best Group Activity near Greenpoint, Brooklyn, NY ; Maison Fleuret SoHo - The Baking School. 5.0 (1 review). Cooking Schools ; SPIN New York. 4.1 (664 reviews).",
+      "channel": "listing",
+      "action": "Make sure you're listed here and your details are right",
+      "questions": [
+        "I'm planning something fun to do with a group of friends in Brooklyn for about 10 people. What would you recommend?"
+      ],
+      "top3": 1,
+      "best_rank": 2
+    },
+    {
+      "url": "https://reddit.com/r/AskNYC/comments/8n2wu2/recommendation_for_a_raincheck_location_for_a",
+      "host": "reddit.com",
+      "title": "Recommendation for a rain-check location for a picnic near ...",
+      "snippet": "Brooklyn Bavarian Biergarten and The King's Beer Hall. Both seem to be ok choices.",
+      "channel": "forum",
+      "action": "Reply in this thread, saying who you are",
+      "questions": [
+        "I'm planning a birthday party in Brooklyn on a rainy day. Where should we go?"
+      ],
+      "top3": 1,
+      "best_rank": 2
+    },
+    {
+      "url": "https://thebrooklyninitiative.com/blogs/news/things-to-do-brooklyn",
+      "host": "thebrooklyninitiative.com",
+      "title": "10 Unique Things to Do Brooklyn: A 2025 Creative's Guide",
+      "snippet": "1. Walk Across the Brooklyn Bridge · 2. Coney Island Boardwalk and Beach · 3. Explore the Brooklyn Museum · 4. Prospect Park Adventures · 5. Explore ...",
+      "channel": "article",
+      "action": "Ask the writer to add you, or pitch them a new story",
+      "questions": [
+        "unique date ideas in Brooklyn that are interactive"
+      ],
+      "top3": 1,
+      "best_rank": 2
+    },
+    {
+      "url": "https://tripadvisor.nl/Attractions-g60827-Activities-zft11295-Brooklyn_New_York.html",
+      "host": "tripadvisor.nl",
+      "title": "Beste activiteiten voor een regenachtige dag in Brooklyn",
+      "snippet": "1. Brooklyn Museum · 2. New York Transit Museum · 3. Barclays Center · 4. The Brooklyn Tabernacle · 5. Brooklyn Brewery · 6. Kings County Distillery · 7. Brooklyn ...",
+      "channel": "listing",
+      "action": "Make sure you're listed here and your details are right",
+      "questions": [
+        "indoor things to do in Brooklyn on a rainy day"
+      ],
+      "top3": 1,
+      "best_rank": 2
+    },
+    {
+      "url": "https://yelp.com/search?find_desc=Birthday+Bar&find_loc=Brooklyn%2C+NY",
+      "host": "yelp.com",
+      "title": "TOP 10 BEST Birthday Bar in Brooklyn, NY - (2026 Guide)",
+      "snippet": "Top 10 Best Birthday Bar in Brooklyn, NY - Last Updated November 2026 - Yelp - Paradise Lost, Velvet Brooklyn, Keybar, Duff's Brooklyn, The Rockwell Place, ...",
+      "channel": "listing",
+      "action": "Make sure you're listed here and your details are right",
+      "questions": [
+        "birthday party ideas in Brooklyn for a group of 10"
+      ],
+      "top3": 1,
+      "best_rank": 2
+    },
+    {
+      "url": "https://yelp.com/search?find_desc=Cheap+Activities&find_loc=Brooklyn%2C+NY+11201",
+      "host": "yelp.com",
+      "title": "TOP 10 BEST Cheap Activities near Brooklyn, NY 11201",
+      "snippet": "American Princess Cruises. 4.4 (83 reviews). Whale Watching Tours · Boat Charters ; Spyscape. 4.2 (504 reviews). Team Building Activities · Venues & Event Spaces.",
+      "channel": "listing",
+      "action": "Make sure you're listed here and your details are right",
+      "questions": [
+        "fun group activities in Brooklyn"
+      ],
+      "top3": 1,
+      "best_rank": 2
+    },
+    {
+      "url": "https://brooklynka.com/en/eternal/top-5-things-to-do-in-brooklyn-with-your-date",
+      "host": "brooklynka.com",
+      "title": "Top 5 Things to Do in Brooklyn with Your Date - brooklynka.com",
+      "snippet": "Visit Coney Island · Have a Picnic in Louis Valentino, Jr. Park · Buy a Romantic Souvenir at a Flea Market · Try Brooklyn Amusement Park Rides.",
+      "channel": "guide",
+      "action": "Ask the site to add you to this page",
+      "questions": [
+        "I want a unique date idea that isn't just dinner in Brooklyn. Any suggestions?"
+      ],
+      "top3": 1,
+      "best_rank": 3
+    },
+    {
+      "url": "https://classbento.com/top-team-building-events-in-brooklyn-for-a-fun-day-out",
+      "host": "classbento.com",
+      "title": "47 Top Team Building Events in Brooklyn for a Fun Day Out",
+      "snippet": "Discover the best Brooklyn team building activities, from cooking and pottery to cocktail classes, creative workshops, and unique group outings.",
+      "channel": "guide",
+      "action": "Ask the site to add you to this page",
+      "questions": [
+        "team building activities in Brooklyn this weekend"
+      ],
+      "top3": 1,
+      "best_rank": 3
+    },
+    {
+      "url": "https://eventspacesny.com/blog/best-party-venues-in-brooklyn",
+      "host": "eventspacesny.com",
+      "title": "Best Party Venues in Brooklyn",
+      "snippet": "Explore top Brooklyn party venues, from industrial warehouses and vintage lofts to projection-mapping & spaces for birthdays & more.",
+      "channel": "guide",
+      "action": "Ask the site to add you to this page",
+      "questions": [
+        "I'm planning a birthday party in Brooklyn on a rainy day. Where should we go?"
+      ],
+      "top3": 1,
+      "best_rank": 3
+    },
+    {
+      "url": "https://leavethekey.com/blog/romantic-things-to-do-brooklyn",
+      "host": "leavethekey.com",
+      "title": "Romantic Things to Do in Brooklyn With Your Partner",
+      "snippet": "From sightseeing to ice skating, live music, or a helicopter tour, here are our best things to do in Brooklyn … the Brooklyn Botanic Gardens. ...",
+      "channel": "guide",
+      "action": "Ask the site to add you to this page",
+      "questions": [
+        "unique date ideas in Brooklyn that are interactive"
+      ],
+      "top3": 1,
+      "best_rank": 3
+    },
+    {
+      "url": "https://reddit.com/r/AskNYC/comments/18hm6yi/activities_for_a_group_of_friends",
+      "host": "reddit.com",
+      "title": "activities for a group of friends : r/AskNYC",
+      "snippet": "Barcade and Royal Palms are regularly recommended. Dave and Buster's and T-Squared Social among. Karaoke and Shipwrecked among others are ...",
+      "channel": "forum",
+      "action": "Reply in this thread, saying who you are",
+      "questions": [
+        "I'm planning something fun to do with a group of friends in Brooklyn for about 10 people. What would you recommend?"
+      ],
+      "top3": 1,
+      "best_rank": 3
+    },
+    {
+      "url": "https://thevendry.com/discussions/BApp6ZXs/what-are-ideal-nyc-team-building-activities-for-executives",
+      "host": "thevendry.com",
+      "title": "What are Ideal NYC Team Building Activities for Executives?",
+      "snippet": "Learn about the best NYC-based activities for executive team building, including both on-site and off-site recommendations.",
+      "channel": "forum",
+      "action": "Reply in this thread, saying who you are",
+      "questions": [
+        "I'm organizing a team building outing for my coworkers in Brooklyn, something interactive rather than just watching. What are the best options?"
+      ],
+      "top3": 1,
+      "best_rank": 3
+    },
+    {
+      "url": "https://escaperoom.com/blogs/7-fun-filled-and-immersive-ideas-for-birthday-parties-in-brooklyn",
+      "host": "escaperoom.com",
+      "title": "7 Fun-Filled and Immersive Ideas for Birthday Parties in ...",
+      "snippet": "Your kids can enjoy the arcade games, laser tag, bumper cars, and mini-golf at the venue, birthday party places! Brooklyn Zoo, NY! features ...",
+      "channel": "guide",
+      "action": "Ask the site to add you to this page",
+      "questions": [
+        "birthday party ideas in Brooklyn for a group of 10"
+      ],
+      "top3": 0,
+      "best_rank": 4
+    },
+    {
+      "url": "https://maxadventuresny.com/blog/best-birthday-party-places-in-brooklyn-a-parents-honest-comparison-guide",
+      "host": "maxadventuresny.com",
+      "title": "Best Birthday Party Places in Brooklyn",
+      "snippet": "Indoor playgrounds are one of the most common choices in Brooklyn, especially for younger children. They work because they're predictable: soft ...",
+      "channel": "guide",
+      "action": "Ask the site to add you to this page",
+      "questions": [
+        "I'm planning a birthday party in Brooklyn on a rainy day. Where should we go?"
+      ],
+      "top3": 0,
+      "best_rank": 4
+    },
+    {
+      "url": "https://nyrentownsell.com/blog/indoor-activities-nyc",
+      "host": "nyrentownsell.com",
+      "title": "15 Indoor Things to Do in NYC",
+      "snippet": "1) Hit the Bowling Lanes NYC has lots of things to do when it rains. Enjoy a Day at the Spa. Visit a Museum New York … place to enjoy quiet time on rainy and ...",
+      "channel": "guide",
+      "action": "Ask the site to add you to this page",
+      "questions": [
+        "indoor things to do in Brooklyn on a rainy day"
+      ],
+      "top3": 0,
+      "best_rank": 4
+    },
+    {
+      "url": "https://playtours.app/post/10-epic-team-building-activities-in-new-york-for-2023",
+      "host": "playtours.app",
+      "title": "10 Epic Team-Building Activities in New York for 2025",
+      "snippet": "By utilizing PlayTours interactive tours of various NYC museums, you can help your coworkers become a more cohesive team.",
+      "channel": "guide",
+      "action": "Ask the site to add you to this page",
+      "questions": [
+        "I'm organizing a team building outing for my coworkers in Brooklyn, something interactive rather than just watching. What are the best options?"
+      ],
+      "top3": 0,
+      "best_rank": 4
+    },
+    {
+      "url": "https://teambuilding.nyc/",
+      "host": "teambuilding.nyc",
+      "title": "Team Building NYC - The #1 List of Team Building Activities in ...",
+      "snippet": "Bryan Park is one of the best community parks in NYC, and regularly has events with movies, board games and other fun activities. You can take your team to one ...",
+      "channel": "guide",
+      "action": "Ask the site to add you to this page",
+      "questions": [
+        "fun group activities in Brooklyn"
+      ],
+      "top3": 0,
+      "best_rank": 4
+    },
+    {
+      "url": "https://viator.com/Brooklyn-tours/Unique-Experiences/d22371-g50127-c50128",
+      "host": "viator.com",
+      "title": "THE BEST 5 Brooklyn Unique Experiences in 2027 ...",
+      "snippet": "Top Attractions in Brooklyn ; Brooklyn Bridge. From $15 ; Dyker Heights. From $22 ; Williamsburg ; Dumbo. From $14 ; Coney Island. From $39.",
+      "channel": "guide",
+      "action": "Ask the site to add you to this page",
+      "questions": [
+        "unique date ideas in Brooklyn that are interactive"
+      ],
+      "top3": 0,
+      "best_rank": 4
+    },
+    {
+      "url": "https://yelp.com/search?find_desc=Fun+Activities+For+Adults&find_loc=Park+Slope%2C+Brooklyn%2C+NY+11215",
+      "host": "yelp.com",
+      "title": "Best Fun Activities For Adults near Park Slope, Brooklyn, ...",
+      "snippet": "Best Fun Activities For Adults near Park Slope, Brooklyn, NY 11215 ; 1. Kick Axe Throwing · (607 reviews). Bars · Axe Throwing · American ; 2. Shipwrecked · (234 ...",
+      "channel": "listing",
+      "action": "Make sure you're listed here and your details are right",
+      "questions": [
+        "I'm planning something fun to do with a group of friends in Brooklyn for about 10 people. What would you recommend?"
+      ],
+      "top3": 0,
+      "best_rank": 4
+    },
+    {
+      "url": "https://escaperoom.com/blogs/7-fantastic-and-fun-filled-team-building-ideas-in-brooklyn",
+      "host": "escaperoom.com",
+      "title": "7 Fantastic and Fun-Filled Team Building Ideas in Brooklyn",
+      "snippet": "Escape rooms in Brooklyn are fun team bonding activities where teams decode puzzles and untangle mysteries. The locked rooms allow for ...",
+      "channel": "guide",
+      "action": "Ask the site to add you to this page",
+      "questions": [
+        "fun group activities in Brooklyn"
+      ],
+      "top3": 0,
+      "best_rank": 5
+    },
+    {
+      "url": "https://hapik.us/blog/team-building-activities-in-brooklyn",
+      "host": "hapik.us",
+      "title": "Team Building Activities in Brooklyn: 10 Ideas",
+      "snippet": "10 team building ideas for NYC teams. They range from scavenger hunts to fun climbing at HAPIK Industry City. Escape-style puzzle challenge. ...",
+      "channel": "guide",
+      "action": "Ask the site to add you to this page",
+      "questions": [
+        "team building activities in Brooklyn this weekend"
+      ],
+      "top3": 0,
+      "best_rank": 5
+    },
+    {
+      "url": "https://m.yelp.com/search?find_desc=Best+Bar%2Flounge+For+A+Birthday+Party&find_loc=Brooklyn%2C+NY",
+      "host": "m.yelp.com",
+      "title": "Best Bar/Lounge for a Birthday Party Brooklyn, NY",
+      "snippet": "Harriet's Rooftop - Best Bar/lounge For A Birthday Party near me - Brooklyn, · Rodeo - Best Bar/lounge For A Birthday Party near me - Brooklyn, New · Velvet ...",
+      "channel": "listing",
+      "action": "Make sure you're listed here and your details are right",
+      "questions": [
+        "birthday party ideas in Brooklyn for a group of 10"
+      ],
+      "top3": 0,
+      "best_rank": 5
+    },
+    {
+      "url": "https://reddit.com/r/Brooklyn/comments/134mry9/what_did_you_do_all_rainy_weekend",
+      "host": "reddit.com",
+      "title": "What did you do all rainy weekend? : r/Brooklyn",
+      "snippet": "Did you go out or did you just stay in?",
+      "channel": "forum",
+      "action": "Reply in this thread, saying who you are",
+      "questions": [
+        "indoor things to do in Brooklyn on a rainy day"
+      ],
+      "top3": 0,
+      "best_rank": 5
+    },
+    {
+      "url": "https://triballove.tistory.com/2",
+      "host": "triballove.tistory.com",
+      "title": "Best first date spots new york",
+      "snippet": "Whether it's first date ideas, romantic dinner date night restaurants, fun walks around town or grabbing a drink, check out a few of my favorite ...",
+      "channel": "guide",
+      "action": "Ask the site to add you to this page",
+      "questions": [
+        "I want a unique date idea that isn't just dinner in Brooklyn. Any suggestions?"
+      ],
+      "top3": 0,
+      "best_rank": 5
+    },
+    {
+      "url": "https://tripadvisor.com.au/Attractions-g60827-Activities-zft12169-Brooklyn_New_York.html",
+      "host": "tripadvisor.com.au",
+      "title": "THE 10 BEST Things to Do in Brooklyn for Couples (2026)",
+      "snippet": "The Escape Game Brooklyn 5.0. BrooklynSports Complexes in BrooklynEscape Games in BrooklynScavenger Hunts in BrooklynShooting Ranges in ...",
+      "channel": "listing",
+      "action": "Make sure you're listed here and your details are right",
+      "questions": [
+        "unique date ideas in Brooklyn that are interactive"
+      ],
+      "top3": 0,
+      "best_rank": 5
+    },
+    {
+      "url": "https://blog.bondly.com/team-building-in-nyc-fun-activities-your-team-will-love",
+      "host": "blog.bondly.com",
+      "title": "Team-Building in NYC: Fun Activities Your Team Will Love",
+      "snippet": "1. Corporate Yoga · 2. Mindful Meditations · 3. Bond with your Brain · 4. Paint Party with Paint the Town · 5. Mexican Fiesta Dinner Team Building ...",
+      "channel": "guide",
+      "action": "Ask the site to add you to this page",
+      "questions": [
+        "I'm organizing a team building outing for my coworkers in Brooklyn, something interactive rather than just watching. What are the best options?"
+      ],
+      "top3": 0,
+      "best_rank": 6
+    },
+    {
+      "url": "https://budgetyourtrip.com/united-states-of-america/new-york-city/attractions-33-indoor-things-to-do-new-york-city-rainy-day",
+      "host": "budgetyourtrip.com",
+      "title": "Things to Do In New York City on a Rainy Day Indoors",
+      "snippet": "Radio City Music Hall Radio City Music Hall … comedy World Observatory. Museum of the Moving Image Museum. Metropolitan Opera House Metropolitan Opera House. ...",
+      "channel": "guide",
+      "action": "Ask the site to add you to this page",
+      "questions": [
+        "indoor things to do in Brooklyn on a rainy day"
+      ],
+      "top3": 0,
+      "best_rank": 6
+    },
+    {
+      "url": "https://care.com/c/10-best-places-for-kids-birthday-parties-in-brooklyn-new-york",
+      "host": "care.com",
+      "title": "The 10 Best Places for Kids Birthday Parties in Brooklyn",
+      "snippet": "10 amazing Brooklyn birthday venues … customized climbing, ninja, obstacle course, and skateboarding parties for kids. Minecraft; Star Wars: ...",
+      "channel": "guide",
+      "action": "Ask the site to add you to this page",
+      "questions": [
+        "birthday party ideas in Brooklyn for a group of 10"
+      ],
+      "top3": 0,
+      "best_rank": 6
+    },
+    {
+      "url": "https://dailyjodeeroam.photo.blog/2025/11/15/4-recommended-group-activities-in-brooklyn",
+      "host": "dailyjodeeroam.photo.blog",
+      "title": "4 Recommended Group Activities in Brooklyn - Photo.blog",
+      "snippet": "From open-air street art galleries to hidden food markets that draw crowds from all over the world, there's no shortage of things to do that don ...",
+      "channel": "article",
+      "action": "Ask the writer to add you, or pitch them a new story",
+      "questions": [
+        "I'm planning something fun to do with a group of friends in Brooklyn for about 10 people. What would you recommend?"
+      ],
+      "top3": 0,
+      "best_rank": 6
+    },
+    {
+      "url": "https://edrugstore.com/blog/current-health-news/cool-date-ideas-brooklyn-new-york",
+      "host": "edrugstore.com",
+      "title": "Cool Date Ideas – Brooklyn, New York",
+      "snippet": "From a beautiful bottle of Spanish Rose to a delicious Limoncello Tiramisu — a twist on the coffee-dessert classic — you won't be disappointed ...",
+      "channel": "guide",
+      "action": "Ask the site to add you to this page",
+      "questions": [
+        "I want a unique date idea that isn't just dinner in Brooklyn. Any suggestions?"
+      ],
+      "top3": 0,
+      "best_rank": 6
+    },
+    {
+      "url": "https://realtycollective.com/rainy-day-activities-brooklyn",
+      "host": "realtycollective.com",
+      "title": "Rainy Day Activities in Brooklyn",
+      "snippet": "the Brooklyn Museum of Art, Next is the New York Transit Museum in Downtown Brooklyn. Indoor playgrounds are big in Brooklyn",
+      "channel": "guide",
+      "action": "Ask the site to add you to this page",
+      "questions": [
+        "I'm looking for fun indoor things to do in Brooklyn this weekend. What's worth doing?"
+      ],
+      "top3": 0,
+      "best_rank": 6
+    },
+    {
+      "url": "https://yelp.com/search?find_desc=Birthday+Activities&find_loc=Brooklyn%2C+NY",
+      "host": "yelp.com",
+      "title": "TOP 10 BEST Birthday Activities in Brooklyn, NY",
+      "snippet": "Top 10 Best Birthday Activities Near Brooklyn, New York (Updated 2026) ; Chelsea Forest Play · Kids Activities · Indoor Playcenter · Yoga. 7.7 mi ; Medina Hall.",
+      "channel": "listing",
+      "action": "Make sure you're listed here and your details are right",
+      "questions": [
+        "fun group activities in Brooklyn"
+      ],
+      "top3": 0,
+      "best_rank": 6
+    },
+    {
+      "url": "https://coldapproach.io/articles/what-are-good-date-ideas-in-brooklyn",
+      "host": "coldapproach.io",
+      "title": "What Are Good Date Ideas in Brooklyn? - Cold Approach",
+      "snippet": "Good date ideas in Brooklyn are walkable and close: the DUMBO waterfront, a bar in Williamsburg or Greenpoint, Prospect Park or Coney Island in summer.",
+      "channel": "guide",
+      "action": "Ask the site to add you to this page",
+      "questions": [
+        "unique date ideas in Brooklyn that are interactive"
+      ],
+      "top3": 0,
+      "best_rank": 7
+    },
+    {
+      "url": "https://eventspacesny.com/blog/best-birthday-party-venues-brooklyn-ny-from-rooftops-to-very-hidden-gems",
+      "host": "eventspacesny.com",
+      "title": "Best Birthday Party Venues in Brooklyn, NY | Hidden Gems",
+      "snippet": "The best birthday party venues in Brooklyn NY from rooftop spaces to hidden gems. Find the perfect birthday places for any style or vibe!",
+      "channel": "guide",
+      "action": "Ask the site to add you to this page",
+      "questions": [
+        "birthday party ideas in Brooklyn for a group of 10"
+      ],
+      "top3": 0,
+      "best_rank": 7
+    },
+    {
+      "url": "https://foodandspot.com/articles/places-and-events/events/best-brooklyn-date-ideas-2025",
+      "host": "foodandspot.com",
+      "title": "2025 Best Brooklyn Date Ideas: Ultimate Greenpoint & ...",
+      "snippet": "From viral bakeries and tacos, to chill beer gardens and romantic wine bars, it covers all the bases for a fun and memorable date. You can even ...",
+      "channel": "guide",
+      "action": "Ask the site to add you to this page",
+      "questions": [
+        "I want a unique date idea that isn't just dinner in Brooklyn. Any suggestions?"
+      ],
+      "top3": 0,
+      "best_rank": 7
+    },
+    {
+      "url": "https://overherenewyork.com/what-to-do-in-nyc-when-it-rains",
+      "host": "overherenewyork.com",
+      "title": "What to Do in NYC When It Rains: 20+ Cozy Indoor Spots",
+      "snippet": "From puppy yoga to custom perfume-making, discover 20+ cozy indoor spots in NYC that turn rainy days into unforgettable experiences.",
+      "channel": "guide",
+      "action": "Ask the site to add you to this page",
+      "questions": [
+        "indoor things to do in Brooklyn on a rainy day"
+      ],
+      "top3": 0,
+      "best_rank": 7
+    },
+    {
+      "url": "https://scavify.com/blog/team-building-activities-nyc",
+      "host": "scavify.com",
+      "title": "41 Best Team Building Activities in NYC for Unforgettable ...",
+      "snippet": "Scalable options that keep everyone moving without crowding include a citywide scavenger hunt, Governors Island field day, Circle Line cruise, or museum ...",
+      "channel": "guide",
+      "action": "Ask the site to add you to this page",
+      "questions": [
+        "I'm organizing a team building outing for my coworkers in Brooklyn, something interactive rather than just watching. What are the best options?"
+      ],
+      "top3": 0,
+      "best_rank": 7
+    },
+    {
+      "url": "https://yelp.com/search?find_desc=Outdoor+Event+Space&find_loc=Brooklyn%2C+NY",
+      "host": "yelp.com",
+      "title": "TOP 10 BEST Outdoor Event Space in Brooklyn, NY",
+      "snippet": "1. Sunset Park Rooftop · 2. Brooklyn Fete · 3. The Palm House · 4. BK Backyard Bar · 5. Brooklyn Society For Ethical Culture · 6. The Foundry · 7. Gelaterra · 8.",
+      "channel": "listing",
+      "action": "Make sure you're listed here and your details are right",
+      "questions": [
+        "I'm planning a birthday party in Brooklyn on a rainy day. Where should we go?"
+      ],
+      "top3": 0,
+      "best_rank": 7
+    },
+    {
+      "url": "https://app.proxi.co/m/63e3049b41ba73213c763f1b/about",
+      "host": "app.proxi.co",
+      "title": "date ideas near brooklyn · 9 places",
+      "snippet": "Cyclones1904 Surf Ave, complex with funky shops, restaurants, and activities. a tropical tiki-bar setting. picnic by the water with steamboat rides, art ...",
+      "channel": "guide",
+      "action": "Ask the site to add you to this page",
+      "questions": [
+        "I want a unique date idea that isn't just dinner in Brooklyn. Any suggestions?"
+      ],
+      "top3": 0,
+      "best_rank": 8
+    },
+    {
+      "url": "https://atly.com/united-states/new-york/best-birthday-parties-team-building",
+      "host": "atly.com",
+      "title": "NYC's 6 Best Team-Building and Birthday Party Spots",
+      "snippet": "Team building for birthday parties in New York · Color Me Mine · KidStrong Bethpage (NY) · Beat The Bomb Brooklyn · Electric Shuffle NYC · Game of 1000 Boxes.",
+      "channel": "guide",
+      "action": "Ask the site to add you to this page",
+      "questions": [
+        "birthday party ideas in Brooklyn for a group of 10"
+      ],
+      "top3": 0,
+      "best_rank": 8
+    },
+    {
+      "url": "https://datenights.nyc/things-to-dos",
+      "host": "datenights.nyc",
+      "title": "NYC Date Night Experiences & Evening Activities",
+      "snippet": "Things To Do date night spots in NYC · Brooklyn Museum · Puttery NYC · MoCADA (Museum) · Brooklyn Botanic Garden · Paint N' Pour · Paint N' Pour · RiseNY · Rooftop ...",
+      "channel": "guide",
+      "action": "Ask the site to add you to this page",
+      "questions": [
+        "unique date ideas in Brooklyn that are interactive"
+      ],
+      "top3": 0,
+      "best_rank": 8
+    },
+    {
+      "url": "https://yelp.com/search?cflt=venues&find_near=burbuja-events-brooklyn",
+      "host": "yelp.com",
+      "title": "The Best 10 Venues & Event Spaces near Burbuja ...",
+      "snippet": "The Best 10 Venues & Event Spaces near Burbuja Events in Brooklyn, NY · 1. Studio 17 Bushwick · 2. Medina Hall · 3. Studio 718 · 4. The White Venue · 5. Dreams Event ...",
+      "channel": "listing",
+      "action": "Make sure you're listed here and your details are right",
+      "questions": [
+        "I'm planning a birthday party in Brooklyn on a rainy day. Where should we go?"
+      ],
+      "top3": 0,
+      "best_rank": 8
+    },
+    {
+      "url": "https://yelp.com/search?find_desc=Fun+Birthday+Ideas&find_loc=Brooklyn%2C+NY+11222",
+      "host": "yelp.com",
+      "title": "TOP 10 BEST Fun Birthday Ideas near Brooklyn, NY 11222",
+      "snippet": "American Princess Cruises. 4.4 (83 reviews). Boat Charters ; Bounce House Tables & Chairs Rentals · Balloon Services ; CG Events · DJs ; Liams Treasures · Party & ...",
+      "channel": "listing",
+      "action": "Make sure you're listed here and your details are right",
+      "questions": [
+        "I'm planning something fun to do with a group of friends in Brooklyn for about 10 people. What would you recommend?"
+      ],
+      "top3": 0,
+      "best_rank": 8
+    }
+  ],
+  "skipped": {
+    "own_site": 1,
+    "rival_site": 4,
+    "official": 0,
+    "social": 15,
+    "not_postable": 0,
+    "unresolved": 0
+  },
+  "failed": 0
+}

@@ -1,0 +1,75 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "cheap eats in the Meatpacking District with vegetarian options",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+      "latitude": 40.7406,
+      "longitude": -74.008,
+      "radius": 1000
+    },
+    "run": 1,
+    "asOf": "2026-12-13"
+  },
+  "saved_at": "2026-12-13T07:44:51.478Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "cheap eats in the Meatpacking District with vegetarian options",
+    "run": 1,
+    "text": "For wallet-friendly vegetarian eats right in and around the Meatpacking District, your best bets are the food counters inside Chelsea Market and Market 57 , where most mains and sides fall in the $10–$20 range.\n\nChote Miya (Chelsea Market, 75 9th Ave): Offers Indian street food and classics with lots of meat-free choices, including Palak Patta Chaat (~$11), Vegetable Biryani (~$15), Paneer Makhani (~$15), and Magic Masala Fries (~$6).\n\nKimbap Lab (Lower Level at Chelsea Market, 75 9th Ave): A 100% gluten-free Korean spot tucked inside Pearl River Mart Foods with hearty vegetarian/vegan kimbap rolls and bibimbap bowls like Mushroom/Avocado and Yubu (tofu skins).\n\nAMMI (Market 57, 25 11th Ave, Kiosk 13): Serves made-to-order dosas (around $13) like Masala, Mysore, and Pav Bhaji, plus Paneer Momos (~$13) and Pani Puri (~$10).\n\nEat Offbeat Shawarma & Co (Market 57, 25 11th Ave, Kiosk 12): Features global home-style dishes and build-your-own options including falafel, baba ghannouj, and vegetarian/vegan plates.\n\nIf you share which meal you're heading out for, any strict dietary needs (like vegan or gluten-free), or whether you prefer sitting down vs. grabbing a quick bite, I can narrow this down to the best fit.\n\nTo get more features, update your settings\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://www.google.com/maps/dir//Chelsea+Market,+75+9th+Ave,+New+York,+NY+10011/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c2593139bf37b5:0x7c2ae856eb702590?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://www.chotemiya.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//Lower+Level,+75+9th+Ave,+New+York,+NY+10011/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c2590e7f4a26eb:0x59185b060fff8e39?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://www.kimbaplab.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//25+11th+Ave+Kiosk+13,+New+York,+NY+10011/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259ea7a3572a5:0x767edfc943d70dff?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://ammi.nyc/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//25+11th+Ave+Kiosk+12,+New+York,+NY+10011/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c2595c797e9f33:0x3c4c73a7a9bd53af?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.eatoffbeat.com/",
+        "title": "Website"
+      }
+    ],
+    "places": [
+      {
+        "name": "Chote Miya",
+        "address": "Chelsea Market, 75 9th Ave"
+      },
+      {
+        "name": "Kimbap Lab",
+        "address": "Lower Level, 75 9th Ave"
+      },
+      {
+        "name": "AMMI",
+        "address": "25 11th Ave Kiosk 13"
+      },
+      {
+        "name": "Eat Offbeat Shawarma & Co",
+        "address": "25 11th Ave Kiosk 12"
+      }
+    ],
+    "fetched_at": "2026-12-13T07:44:46.151Z"
+  }
+}

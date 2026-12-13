@@ -1,0 +1,63 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "I need a restaurant for a group dinner of about 8 people in the Meatpacking District with good vegetarian options. What are my best options?",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+      "latitude": 40.7406,
+      "longitude": -74.008,
+      "radius": 1000
+    },
+    "run": 2,
+    "asOf": "2026-12-13"
+  },
+  "saved_at": "2026-12-13T07:46:45.161Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "I need a restaurant for a group dinner of about 8 people in the Meatpacking District with good vegetarian options. What are my best options?",
+    "run": 2,
+    "text": "For a group dinner of about 8 with strong vegetarian options in and right next to the Meatpacking District, SAPPEiSAN, Willow Vegan Bistro, and Wild are top choices.\n\nSAPPEiSAN (240 W 14th St): High-energy Isan Thai spot right on the northern edge of the Meatpacking/West Village border with a dedicated plant-forward menu section (Sappe Green, including mushroom laab and green papaya salad), shareable plates, and a private dining room that fits up to 10 guests (typically $30–$80 per person).\n\nWillow Vegan Bistro (199 8th Ave, Chelsea): Cozy, plant-based bistro nearby with hearty comfort dishes—like butternut squash ravioli, mushroom \"calamari,\" and plant-based steak or French dips—that appeal to both vegetarians and meat-eaters, with standard seating accommodating a party of 8 before their 11+ prix fixe rule kicks in ($30–$80 per person).\n\nWild (535 Hudson St, West Village): Farmhouse-chic spot a short walk south serving creative pizzas, pastas, and small plates with plenty of vegetarian and vegan options (plus a 100% gluten-free kitchen if anyone in your group needs that), well-suited for mixed-diet groups of 8 ($20–$70 per person).\n\nTo narrow this down for your group, let me know:\n\n- Vibe & budget (lively/trendy, cozy bistro, or private room vs. main dining)\n- Dietary mix (strictly vegetarian/vegan guests or a mix with meat-eaters)\n- Timing (day of week and preferred dinner time)\n\nI can help you pick the best fit and check what to book ahead.\n\nTo get more features, update your settings\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://www.google.com/maps/dir//240+W+14th+St,+New+York,+NY+10011/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c2597db0087787:0xe5ceecfa9801c9a6?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://sappeisan.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//199+8th+Ave,+New+York,+NY+10011/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259af73af41a9:0x29cb5679980e6265?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://willownewyork.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//535+Hudson+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25994b4f25379:0xfc3ba7dd257e3760?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.wildrestaurantnyc.com/",
+        "title": "Website"
+      }
+    ],
+    "places": [
+      {
+        "name": "SAPPEiSAN",
+        "address": "240 W 14th St"
+      },
+      {
+        "name": "Willow Vegan Bistro",
+        "address": "199 8th Ave"
+      },
+      {
+        "name": "Wild",
+        "address": "535 Hudson St"
+      }
+    ],
+    "fetched_at": "2026-12-13T07:46:38.828Z"
+  }
+}

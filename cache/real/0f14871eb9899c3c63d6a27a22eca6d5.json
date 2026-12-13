@@ -1,0 +1,91 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "date night restaurants in the Meatpacking District with vegetarian options",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+      "latitude": 40.7406,
+      "longitude": -74.008,
+      "radius": 1000
+    },
+    "run": 0,
+    "asOf": "2026-12-13"
+  },
+  "saved_at": "2026-12-13T07:43:19.756Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "date night restaurants in the Meatpacking District with vegetarian options",
+    "run": 0,
+    "text": " Salinas Restaurant (right by the Meatpacking District in West Chelsea) and The Mary Lane (just south in the West Village) are standout date-night picks with romantic atmospheres and strong vegetarian choices.\n\nBecause the Meatpacking District leans heavily toward steakhouses and lively nightlife, expanding just a few blocks into neighboring West Chelsea and the West Village opens up much more date-friendly, vegetarian-welcoming dining.\n\n#### Top Date-Night Picks Nearby\n\n- Date-Night Vibe: Dim lighting, cozy seating, a stone fireplace in the front terrace room, and a retractable-roof garden room make it feel warm and romantic.\n- Vegetarian Options: Offers clearly labeled vegetarian choices across tapas and rice dishes (such as pan tumaca and vegetarian rice options) alongside cocktails and wine, making it easy to share plates.\n- Price & Rating: Typical range $50–$100 per person | 4.8★ (3,084 reviews).\n\n- Date-Night Vibe: A cozy, intimate New American spot with a welcoming bar, creative cocktails, and a charming space well-suited for an unhurried dinner for two.\n- Vegetarian Options: Features a solid lineup of seasonal vegetarian plates—like King Trumpet Mushroom Tartare, Maitake, Ricotta Cavatelli, and desserts such as Olive Oil-Almond Cake—and is also very accommodating for gluten-free diners.\n- Price & Rating: Typical range $40–$100 per person | 4.6★ (492 reviews).\n\n- Date-Night Vibe: Intimate, dimly lit coastal-Mediterranean/Italian setting with two bars, wine, cocktails, and cozy booths.\n- Vegetarian Options: Built around a seafood-and-vegetarian Italian menu with plenty of meat-free and vegan-friendly options, including Paccheri Pomodoro Burrata, Crispy Cauliflower, Grilled Maitake, and Tiramisu.\n- Price & Rating: Typical range $30–$90 per person | 4.6★ (1,073 reviews).\n\n- Date-Night Vibe: Classic candlelit romance with a hidden courtyard garden and Carriage House feel in the West Village.\n- Vegetarian Options: Clearly marked vegetarian and vegan dishes alongside organic Italian classics—including Ravioli Cacio e Pepe, Fettuccine ai Funghi e Tartufo, and Carciofi Fritti.\n- Price & Rating: 4.6★ (1,285 reviews).\n\n- Date-Night Vibe: Stylish, intimate spot for pasta, seafood, wine, and cocktails.\n- Vegetarian Options: Reviewers highlight multiple vegetarian and vegan-friendly choices, such as linguine cacio e pepe with truffle and vegetarian small plates.\n- Price & Rating: Typical range $40–$100 per person | 4.5★ (504 reviews).\n\n#### Quick Comparison\n\n| Restaurant | Neighborhood | Typical Price / Person | Rating | Standout Vegetarian Dish |\n| --- | --- | --- | --- | --- |\n| Salinas Restaurant | West Chelsea (near Meatpacking) | $50–$100 | 4.8★ | Pan Tumaca / Rice dishes |\n| The Mary Lane | West Village | $40–$100 | 4.6★ | King Trumpet Mushroom Tartare |\n| Osteria 57 | Greenwich Village | $30–$90 | 4.6★ | Paccheri Pomodoro Burrata |\n| Palma | West Village / Greenwich Village | — | 4.6★ | Ravioli Cacio e Pepe |\n| Nerea | West Village | $40–$100 | 4.5★ | Truffle Linguine Cacio e Pepe |\n\nMeatpacking & West Chelsea\n\nWest & Greenwich Village\n\nTo help narrow down the best spot, let me know:\n\n- Preferred vibe (quiet and candlelit, lively and cocktail-focused, or garden/patio feel)\n- Any additional dietary needs (such as vegan or gluten-free)\n- Your target budget per person\n\nTo get more features, update your settings\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://m.yelp.com/search?find_desc=Romantic+Vegetarian+Restaurant&find_loc=New+York%2C+NY",
+        "title": "TOP 10 BEST Romantic Vegetarian Restaurant in New York, NY"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//136+9th+Ave,+New+York,+NY+10011/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259b92fa3c71d:0xb8dbc9965cf2d536?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://www.salinasnyc.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//99+Bank+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c2596adc65fabd:0xfcbb8a5e97323af4?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.themarylanenyc.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//453+6th+Ave,+New+York,+NY+10011/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25996fc4503e7:0x9760794f08ff7774?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://www.osteria57.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//28+Cornelia+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25993b75afcc3:0xfbb05d3ab4816fa5?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.palmanyc.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//89+Greenwich+Ave,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259830de8aa3f:0xe2f87365d4efc6e2?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.nereanyc.com/",
+        "title": "Website"
+      }
+    ],
+    "places": [
+      {
+        "name": "Salinas Restaurant",
+        "address": "136 9th Ave"
+      },
+      {
+        "name": "The Mary Lane",
+        "address": "99 Bank St"
+      },
+      {
+        "name": "Osteria 57",
+        "address": "453 6th Ave"
+      },
+      {
+        "name": "Palma",
+        "address": "28 Cornelia St"
+      },
+      {
+        "name": "Nerea",
+        "address": "89 Greenwich Ave"
+      }
+    ],
+    "fetched_at": "2026-12-13T07:43:12.600Z"
+  }
+}

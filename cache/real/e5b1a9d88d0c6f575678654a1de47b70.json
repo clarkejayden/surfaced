@@ -1,0 +1,107 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "bars in the Meatpacking District open late",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+      "latitude": 40.7406,
+      "longitude": -74.008,
+      "radius": 1000
+    },
+    "run": 0,
+    "asOf": "2026-12-13"
+  },
+  "saved_at": "2026-12-13T07:44:18.698Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "bars in the Meatpacking District open late",
+    "run": 0,
+    "text": "Late-night spots in and right around the Meatpacking District include:\n\nMulti-level bar and lounge known for late-night drinks, music, and a lively crowd.\n\nHigh-end rooftop lounge with city views and a late-night scene.\n\nBasement cocktail bar and lounge right by Chelsea Market.\n\nNeighborhood spot nearby that stays open late for drinks and casual bites.\n\nCuban diner and bar open 24 hours, handy for late-night food and drinks.\n\nJapanese-inspired cocktail bar a short walk south in the West Village that runs late.\n\nHours and late-night policies can shift by day of the week, so check Yelp's late-night listings for the Meatpacking District or call ahead before heading out.\n\nIf you tell me what vibe or drink style you prefer (casual dive, cocktails, lounge, late food) and whether you're heading out tonight or another day, I can narrow down the best spots.\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://m.yelp.com/search?find_desc=Open+Late&find_loc=Meatpacking+District%2C+Manhattan%2C+NY",
+        "title": "Best Open Late near Meatpacking District, Manhattan, NY - Yelp"
+      },
+      {
+        "url": "https://www.yelp.com/search?find_desc=4am+Bars&find_loc=Meatpacking+District%2C+Manhattan%2C+NY",
+        "title": "Best 4am Bars near Meatpacking District, Manhattan, NY"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//55+Little+W+12th+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259c044713729:0x51cecff240c05a5f?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://brassmonkeynyc.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//The+Standard,+High+Line,+848+Washington+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259c067e6ab05:0x8da17043f7877003?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.thestandardevents.com/high-line#boom",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//425+W+15th+St,+New+York,+NY+10011/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259bf605766c3:0xe59082d159b965?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://www.thetippler.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//31+8th+Ave,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259957d5092bd:0x6e0cd41bbb63ea30?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://tavernonjane.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//207+W+14th+St,+New+York,+NY+10011/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259bde7aeae67:0x208885887e95659c?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://ilovecoppelia.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//531+Hudson+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259fff09dbfa7:0x10088ec00a5b0bb5?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://www.katanakitten.com/",
+        "title": "Website"
+      }
+    ],
+    "places": [
+      {
+        "name": "Brass Monkey",
+        "address": "· Closes 4 AM"
+      },
+      {
+        "name": "The Top of the Standard",
+        "address": "· Opens 4 PM"
+      },
+      {
+        "name": "The Tippler",
+        "address": "· 3 AM"
+      },
+      {
+        "name": "Tavern on Jane",
+        "address": "· Closes 4 AM"
+      },
+      {
+        "name": "Coppelia",
+        "address": "207 W 14th St"
+      },
+      {
+        "name": "Katana Kitten",
+        "address": "· Opens 2 PM"
+      }
+    ],
+    "fetched_at": "2026-12-13T07:44:13.974Z"
+  }
+}

@@ -1,0 +1,601 @@
+{
+  "questions": 10,
+  "target": "the_standard_grill",
+  "days": [
+    "2026-12-12",
+    "2026-12-13"
+  ],
+  "roster_note": "One roster from businesses.json scores every answer, so both days count names the same way. It can differ slightly from the audit's real.json, which grew its roster while scoring.",
+  "lanes": [
+    {
+      "lane": "Google AI Mode, 2026-12-12",
+      "answers": 30,
+      "ok": 30,
+      "target_named_per_run": [
+        1,
+        1,
+        1
+      ],
+      "same_day": {
+        "pairs": 30,
+        "same_names": 0.394,
+        "named_again": 0.494,
+        "sites_again": 0.392,
+        "identical_name_lists": 5
+      },
+      "regulars": 12,
+      "check_noise_pooled": {
+        "moved_1": 0.445,
+        "moved_2": 0.056,
+        "moved_3": 0,
+        "p95_max": 2
+      },
+      "businesses": [
+        {
+          "id": "sirrah",
+          "name": "Sirrah",
+          "named_per_run": [
+            1,
+            3,
+            2
+          ],
+          "spread": 2,
+          "check_noise": {
+            "draws": 6000,
+            "moved_1": 1,
+            "moved_2": 0.333,
+            "moved_3": 0,
+            "p95": 2
+          }
+        },
+        {
+          "id": "serafina_meatpacking",
+          "name": "Serafina Meatpacking",
+          "named_per_run": [
+            2,
+            2,
+            2
+          ],
+          "spread": 0,
+          "check_noise": {
+            "draws": 6000,
+            "moved_1": 0,
+            "moved_2": 0,
+            "moved_3": 0,
+            "p95": 0
+          }
+        },
+        {
+          "id": "pastis",
+          "name": "Pastis",
+          "named_per_run": [
+            1,
+            2,
+            2
+          ],
+          "spread": 1,
+          "check_noise": {
+            "draws": 6000,
+            "moved_1": 0.667,
+            "moved_2": 0,
+            "moved_3": 0,
+            "p95": 1
+          }
+        },
+        {
+          "id": "feast_on_us",
+          "name": "Feast on Us",
+          "named_per_run": [
+            1,
+            2,
+            2
+          ],
+          "spread": 1,
+          "check_noise": {
+            "draws": 6000,
+            "moved_1": 0.667,
+            "moved_2": 0,
+            "moved_3": 0,
+            "p95": 1
+          }
+        },
+        {
+          "id": "wild",
+          "name": "Wild",
+          "named_per_run": [
+            1,
+            2,
+            2
+          ],
+          "spread": 1,
+          "check_noise": {
+            "draws": 6000,
+            "moved_1": 0.667,
+            "moved_2": 0,
+            "moved_3": 0,
+            "p95": 1
+          }
+        },
+        {
+          "id": "brass_monkey",
+          "name": "Brass Monkey",
+          "named_per_run": [
+            1,
+            2,
+            2
+          ],
+          "spread": 1,
+          "check_noise": {
+            "draws": 6000,
+            "moved_1": 0.667,
+            "moved_2": 0,
+            "moved_3": 0,
+            "p95": 1
+          }
+        },
+        {
+          "id": "osteria_nonnino",
+          "name": "Osteria Nonnino",
+          "named_per_run": [
+            2,
+            1,
+            1
+          ],
+          "spread": 1,
+          "check_noise": {
+            "draws": 6000,
+            "moved_1": 0.667,
+            "moved_2": 0,
+            "moved_3": 0,
+            "p95": 1
+          }
+        },
+        {
+          "id": "rh_rooftop_restaurant_at_rh_new_york",
+          "name": "RH Rooftop Restaurant at RH New York",
+          "named_per_run": [
+            1,
+            1,
+            1
+          ],
+          "spread": 0,
+          "check_noise": {
+            "draws": 6000,
+            "moved_1": 0,
+            "moved_2": 0,
+            "moved_3": 0,
+            "p95": 0
+          }
+        },
+        {
+          "id": "simo_pizza_meatpacking",
+          "name": "SIMÒ PIZZA - MEATPACKING",
+          "named_per_run": [
+            1,
+            1,
+            1
+          ],
+          "spread": 0,
+          "check_noise": {
+            "draws": 6000,
+            "moved_1": 0,
+            "moved_2": 0,
+            "moved_3": 0,
+            "p95": 0
+          }
+        },
+        {
+          "id": "the_dining_room_at_rh_guesthouse_new_york",
+          "name": "The Dining Room at RH Guesthouse New York",
+          "named_per_run": [
+            1,
+            2,
+            0
+          ],
+          "spread": 2,
+          "check_noise": {
+            "draws": 6000,
+            "moved_1": 1,
+            "moved_2": 0.333,
+            "moved_3": 0,
+            "p95": 2
+          }
+        },
+        {
+          "id": "the_standard_grill",
+          "name": "The Standard Grill",
+          "named_per_run": [
+            1,
+            1,
+            1
+          ],
+          "spread": 0,
+          "check_noise": {
+            "draws": 6000,
+            "moved_1": 0,
+            "moved_2": 0,
+            "moved_3": 0,
+            "p95": 0
+          }
+        },
+        {
+          "id": "common_ground_bar",
+          "name": "Common Ground Bar",
+          "named_per_run": [
+            1,
+            1,
+            1
+          ],
+          "spread": 0,
+          "check_noise": {
+            "draws": 6000,
+            "moved_1": 0,
+            "moved_2": 0,
+            "moved_3": 0,
+            "p95": 0
+          }
+        }
+      ]
+    },
+    {
+      "lane": "Google AI Mode, 2026-12-13",
+      "answers": 30,
+      "ok": 30,
+      "target_named_per_run": [
+        0,
+        1,
+        1
+      ],
+      "same_day": {
+        "pairs": 30,
+        "same_names": 0.355,
+        "named_again": 0.474,
+        "sites_again": 0.363,
+        "identical_name_lists": 3
+      },
+      "regulars": 12,
+      "check_noise_pooled": {
+        "moved_1": 0.667,
+        "moved_2": 0.222,
+        "moved_3": 0.056,
+        "p95_max": 3
+      },
+      "businesses": [
+        {
+          "id": "serafina_meatpacking",
+          "name": "Serafina Meatpacking",
+          "named_per_run": [
+            4,
+            5,
+            2
+          ],
+          "spread": 3,
+          "check_noise": {
+            "draws": 6000,
+            "moved_1": 1,
+            "moved_2": 0.667,
+            "moved_3": 0.333,
+            "p95": 3
+          }
+        },
+        {
+          "id": "brass_monkey",
+          "name": "Brass Monkey",
+          "named_per_run": [
+            2,
+            2,
+            2
+          ],
+          "spread": 0,
+          "check_noise": {
+            "draws": 6000,
+            "moved_1": 0,
+            "moved_2": 0,
+            "moved_3": 0,
+            "p95": 0
+          }
+        },
+        {
+          "id": "the_dining_room_at_rh_guesthouse_new_york",
+          "name": "The Dining Room at RH Guesthouse New York",
+          "named_per_run": [
+            2,
+            1,
+            2
+          ],
+          "spread": 1,
+          "check_noise": {
+            "draws": 6000,
+            "moved_1": 0.667,
+            "moved_2": 0,
+            "moved_3": 0,
+            "p95": 1
+          }
+        },
+        {
+          "id": "wild",
+          "name": "Wild",
+          "named_per_run": [
+            2,
+            2,
+            1
+          ],
+          "spread": 1,
+          "check_noise": {
+            "draws": 6000,
+            "moved_1": 0.667,
+            "moved_2": 0,
+            "moved_3": 0,
+            "p95": 1
+          }
+        },
+        {
+          "id": "the_mary_lane",
+          "name": "The Mary Lane",
+          "named_per_run": [
+            2,
+            1,
+            2
+          ],
+          "spread": 1,
+          "check_noise": {
+            "draws": 6000,
+            "moved_1": 0.667,
+            "moved_2": 0,
+            "moved_3": 0,
+            "p95": 1
+          }
+        },
+        {
+          "id": "pastis",
+          "name": "Pastis",
+          "named_per_run": [
+            0,
+            2,
+            3
+          ],
+          "spread": 3,
+          "check_noise": {
+            "draws": 6000,
+            "moved_1": 1,
+            "moved_2": 0.667,
+            "moved_3": 0.333,
+            "p95": 3
+          }
+        },
+        {
+          "id": "sirrah",
+          "name": "Sirrah",
+          "named_per_run": [
+            1,
+            1,
+            1
+          ],
+          "spread": 0,
+          "check_noise": {
+            "draws": 6000,
+            "moved_1": 0,
+            "moved_2": 0,
+            "moved_3": 0,
+            "p95": 0
+          }
+        },
+        {
+          "id": "genesis_house",
+          "name": "Genesis House",
+          "named_per_run": [
+            2,
+            1,
+            0
+          ],
+          "spread": 2,
+          "check_noise": {
+            "draws": 6000,
+            "moved_1": 1,
+            "moved_2": 0.333,
+            "moved_3": 0,
+            "p95": 2
+          }
+        },
+        {
+          "id": "feast_on_us",
+          "name": "Feast on Us",
+          "named_per_run": [
+            1,
+            1,
+            1
+          ],
+          "spread": 0,
+          "check_noise": {
+            "draws": 6000,
+            "moved_1": 0,
+            "moved_2": 0,
+            "moved_3": 0,
+            "p95": 0
+          }
+        },
+        {
+          "id": "the_tippler",
+          "name": "The Tippler",
+          "named_per_run": [
+            1,
+            2,
+            0
+          ],
+          "spread": 2,
+          "check_noise": {
+            "draws": 6000,
+            "moved_1": 1,
+            "moved_2": 0.333,
+            "moved_3": 0,
+            "p95": 2
+          }
+        },
+        {
+          "id": "do_not_disturb",
+          "name": "Do Not Disturb",
+          "named_per_run": [
+            1,
+            2,
+            0
+          ],
+          "spread": 2,
+          "check_noise": {
+            "draws": 6000,
+            "moved_1": 1,
+            "moved_2": 0.333,
+            "moved_3": 0,
+            "p95": 2
+          }
+        },
+        {
+          "id": "simo_pizza_meatpacking",
+          "name": "SIMÒ PIZZA - MEATPACKING",
+          "named_per_run": [
+            0,
+            1,
+            2
+          ],
+          "spread": 2,
+          "check_noise": {
+            "draws": 6000,
+            "moved_1": 1,
+            "moved_2": 0.333,
+            "moved_3": 0,
+            "p95": 2
+          }
+        }
+      ]
+    }
+  ],
+  "day_to_day": {
+    "lane": "Google AI Mode",
+    "a_day_apart": {
+      "pairs": 90,
+      "same_names": 0.267,
+      "named_again": 0.38,
+      "sites_again": 0.255,
+      "identical_name_lists": 6
+    },
+    "check_noise_pooled": {
+      "businesses": 16,
+      "moved_1": 0.646,
+      "moved_2": 0.174,
+      "moved_3": 0.021
+    },
+    "rate_changes": [
+      {
+        "id": "serafina_meatpacking",
+        "name": "Serafina Meatpacking",
+        "2026-12-12": 0.2,
+        "2026-12-13": 0.367,
+        "change": 0.167
+      },
+      {
+        "id": "the_mary_lane",
+        "name": "The Mary Lane",
+        "2026-12-12": 0.033,
+        "2026-12-13": 0.167,
+        "change": 0.133
+      },
+      {
+        "id": "sirrah",
+        "name": "Sirrah",
+        "2026-12-12": 0.2,
+        "2026-12-13": 0.1,
+        "change": -0.1
+      },
+      {
+        "id": "rh_rooftop_restaurant_at_rh_new_york",
+        "name": "RH Rooftop Restaurant at RH New York",
+        "2026-12-12": 0.1,
+        "2026-12-13": 0,
+        "change": -0.1
+      },
+      {
+        "id": "genesis_house",
+        "name": "Genesis House",
+        "2026-12-12": 0,
+        "2026-12-13": 0.1,
+        "change": 0.1
+      },
+      {
+        "id": "osteria_nonnino",
+        "name": "Osteria Nonnino",
+        "2026-12-12": 0.133,
+        "2026-12-13": 0.067,
+        "change": -0.067
+      },
+      {
+        "id": "feast_on_us",
+        "name": "Feast on Us",
+        "2026-12-12": 0.167,
+        "2026-12-13": 0.1,
+        "change": -0.067
+      },
+      {
+        "id": "the_dining_room_at_rh_guesthouse_new_york",
+        "name": "The Dining Room at RH Guesthouse New York",
+        "2026-12-12": 0.1,
+        "2026-12-13": 0.167,
+        "change": 0.067
+      },
+      {
+        "id": "do_not_disturb",
+        "name": "Do Not Disturb",
+        "2026-12-12": 0.033,
+        "2026-12-13": 0.1,
+        "change": 0.067
+      },
+      {
+        "id": "common_ground_bar",
+        "name": "Common Ground Bar",
+        "2026-12-12": 0.1,
+        "2026-12-13": 0.033,
+        "change": -0.067
+      },
+      {
+        "id": "the_standard_grill",
+        "name": "The Standard Grill",
+        "2026-12-12": 0.1,
+        "2026-12-13": 0.067,
+        "change": -0.033
+      },
+      {
+        "id": "the_tippler",
+        "name": "The Tippler",
+        "2026-12-12": 0.067,
+        "2026-12-13": 0.1,
+        "change": 0.033
+      },
+      {
+        "id": "brass_monkey",
+        "name": "Brass Monkey",
+        "2026-12-12": 0.167,
+        "2026-12-13": 0.2,
+        "change": 0.033
+      },
+      {
+        "id": "pastis",
+        "name": "Pastis",
+        "2026-12-12": 0.167,
+        "2026-12-13": 0.167,
+        "change": 0
+      },
+      {
+        "id": "simo_pizza_meatpacking",
+        "name": "SIMÒ PIZZA - MEATPACKING",
+        "2026-12-12": 0.1,
+        "2026-12-13": 0.1,
+        "change": 0
+      },
+      {
+        "id": "wild",
+        "name": "Wild",
+        "2026-12-12": 0.167,
+        "2026-12-13": 0.167,
+        "change": 0
+      }
+    ]
+  }
+}

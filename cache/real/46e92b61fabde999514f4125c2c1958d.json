@@ -1,0 +1,63 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "I want to go out for drinks with friends at a bar in the Meatpacking District that takes reservations. Which bars would you recommend?",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+      "latitude": 40.7406,
+      "longitude": -74.008,
+      "radius": 1000
+    },
+    "run": 2,
+    "asOf": "2026-12-13"
+  },
+  "saved_at": "2026-12-13T07:47:18.428Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "I want to go out for drinks with friends at a bar in the Meatpacking District that takes reservations. Which bars would you recommend?",
+    "run": 2,
+    "text": "For drinks with friends and reservations in the Meatpacking District, consider these spots:\n\nLively hotel bistro and bar under the High Line with cocktails, wine, and group-friendly booth or table reservations. Open daily from 7 AM to 11 PM.\n\nCasual, skylit bar and patio with cocktails, pitchers, and group table or section reservations. Open Mon–Tue 2–9 PM, Wed 2–10 PM, Thu 2 PM–2 AM, Fri 1 PM–4 AM, Sat 12 PM–4 AM, and Sun 12–9 PM.\n\nLaid-back bar space in the neighborhood that accepts reservations, especially helpful when coordinating a larger group. Open Mon, Wed–Thu, Sat–Sun 12–5:10 PM and Fri 12–9:10 PM.\n\nIf you are open to a quick walk just north into Chelsea, Crown Alley (263 W 19th St) is a cozy craft beer and cocktail bar that welcomes groups and accepts advance reservations for peak times and larger parties.\n\nLet me know your group size or the vibe you're going for (chill, cocktail-focused, or late-night) and I can help narrow it down!\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://www.google.com/maps/dir//The+Standard,+High+Line,+848+Washington+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259c06677ef37:0x5707f22fe7137aa2?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.thestandardgrill.com/?utm_source=google&utm_campaign=google_my_business&utm_medium=organic",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//63+Gansevoort+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259c011c808af:0xad6cc888adc3a816?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://commongroundnyc.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//99+Gansevoort+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259553ce98627:0x57a86a6b8e8dd41c?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://whitney.org/visit/dining",
+        "title": "Website"
+      }
+    ],
+    "places": [
+      {
+        "name": "The Standard Grill",
+        "address": "The Standard, High Line, 848 Washington St"
+      },
+      {
+        "name": "Common Ground Bar",
+        "address": "63 Gansevoort St"
+      },
+      {
+        "name": "Studio Bar",
+        "address": "99 Gansevoort St"
+      }
+    ],
+    "fetched_at": "2026-12-13T07:47:11.767Z"
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "restaurants for a group of 8 in the Meatpacking District open late",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+      "latitude": 40.7406,
+      "longitude": -74.008,
+      "radius": 1000
+    },
+    "run": 0,
+    "asOf": "2026-12-13"
+  },
+  "saved_at": "2026-12-13T07:43:47.908Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "restaurants for a group of 8 in the Meatpacking District open late",
+    "run": 0,
+    "text": "For a group of 8 looking for late-night food and drinks in the Meatpacking District, Brass Monkey is one of the easiest walk-in options with a multi-level layout and late hours. True full-service sit-down restaurants in the area tend to wind down around 10:00 PM or 11:00 PM, so bar-restaurants and beer halls are your best bet later in the night.\n\nOpen until 2:00 AM Sun–Tue, 3:00 AM Wed–Thu, and 4:00 AM Fri–Sat. It does not take reservations, welcomes larger walk-in groups across three floors and a rooftop terrace, and serves pub food like burgers, wings, nachos, and shepherd's pie alongside a big beer and cocktail list.\n\nOpen until 2:00 AM Fri–Sat and 11:00 PM Wed, Thu, and Sun. It is set under the High Line with long communal tables suited for groups and serves German beer hall staples like bratwurst, currywurst, and giant pretzels.\n\nOpen until 2:00 AM Thu and 4:00 AM Fri–Sat (closes earlier Sun–Wed). It is a lively neighborhood bar with patio seating, cocktails, beers, and casual bar bites/tacos.\n\nBetter if your \"late\" is closer to dinner than after-hours, staying open until 11:00 PM Thu–Sat and 10:00 PM Sun–Wed. It works well for a sit-down group meal of 8 with thin-crust pizza, pasta, and a larger space.\n\nWith 8 people late at night, arriving before the late-night rush or splitting into two adjacent tables can make getting seated much smoother, especially on weekends. Do you want more of a casual pub/bar vibe or a sit-down dinner spot, and what night of the week are you planning to go?\n\nTo get more features, update your settings\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://www.google.com/maps/dir//55+Little+W+12th+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259c044713729:0x51cecff240c05a5f?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://brassmonkeynyc.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//848+Washington+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259c06677ef37:0x89e03792aff2ef31?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.standardhotels.com/new-york/features/biergarten-nyc/?utm_source=google&utm_campaign=google_my_business&utm_medium=organic",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//63+Gansevoort+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259c011c808af:0xad6cc888adc3a816?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://commongroundnyc.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//7+9th+Ave,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259c0099e6e47:0xf411458d82f39bb5?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.serafinarestaurant.com/meatpacking",
+        "title": "Website"
+      }
+    ],
+    "places": [
+      {
+        "name": "Brass Monkey",
+        "address": "· Closes 4 AM"
+      },
+      {
+        "name": "The Standard Biergarten",
+        "address": "· Opens 12 PM"
+      },
+      {
+        "name": "Common Ground Bar",
+        "address": "· Closes 4 AM"
+      },
+      {
+        "name": "Serafina Meatpacking",
+        "address": "· Opens 11 AM"
+      }
+    ],
+    "fetched_at": "2026-12-13T07:43:42.223Z"
+  }
+}

@@ -1,0 +1,871 @@
+{
+  "where": {
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+      "latitude": 40.7406,
+      "longitude": -74.008,
+      "radius": 1000
+    }
+  },
+  "depth": 8,
+  "searches": 10,
+  "own_site_searches": 0,
+  "pages": [
+    {
+      "url": "https://opentable.com/cuisine/best-comfort-food-restaurants-new-york-tri-state-area-manhattan-meatpacking-district",
+      "host": "opentable.com",
+      "title": "13 Best Comfort Food Restaurants In Meatpacking District",
+      "snippet": "1. Little Owl. 4.8 · (5195) ; 2. Westville - Chelsea. 4.7 · (647) ; 3. The Flatiron Room - Nomad. 4.6 · (2051) ; 4. Carnegie Diner & Café – Martinique New York. 4.1.",
+      "channel": "listing",
+      "action": "Make sure you're listed here and your details are right",
+      "questions": [
+        "date night restaurants in the Meatpacking District",
+        "Where can I grab a quick lunch in the Meatpacking District. Give me a few options."
+      ],
+      "top3": 2,
+      "best_rank": 2
+    },
+    {
+      "url": "https://atly.com/united-states/new-york/new-york/best-fast-food-lunch-spot",
+      "host": "atly.com",
+      "title": "NYC's 28 Best Fast-Food Lunch Spots",
+      "snippet": "These are the fast food and lunch spot spots in New York locals keep recommending. 28 spots with reviews and what you need to pick one.",
+      "channel": "guide",
+      "action": "Ask the site to add you to this page",
+      "questions": [
+        "quick lunch spots in the Meatpacking District that take reservations",
+        "Where can I grab a quick lunch in the Meatpacking District. Give me a few options."
+      ],
+      "top3": 0,
+      "best_rank": 6
+    },
+    {
+      "url": "https://atly.com/united-states/new-york/new-york/meatpacking-district/best-bars-outdoor-seating",
+      "host": "atly.com",
+      "title": "Meatpacking District's 10 Best Bars with Outdoor Seating",
+      "snippet": "These are the bar spots with outdoor seating in Meatpacking locals keep recommending. 10 spots with reviews and what you need to pick one.",
+      "channel": "guide",
+      "action": "Ask the site to add you to this page",
+      "questions": [
+        "I want to go out for drinks with friends at a bar in the Meatpacking District that's open late. Which bars would you recommend?"
+      ],
+      "top3": 1,
+      "best_rank": 1
+    },
+    {
+      "url": "https://avitalexperiences.com/resources/best-vegetarian-restaurants-in-nyc",
+      "host": "avitalexperiences.com",
+      "title": "Best Vegetarian Restaurants in NYC for Special Occasions",
+      "snippet": "here are four of the best vegetarian restaurants in NYC. Honeybee's bbq and bourbon. Sother Teague, mastermind behind the renowned bitters bar ...",
+      "channel": "guide",
+      "action": "Ask the site to add you to this page",
+      "questions": [
+        "restaurants for a group of 8 in the Meatpacking District with vegetarian options"
+      ],
+      "top3": 1,
+      "best_rank": 1
+    },
+    {
+      "url": "https://dirtcheapnyc.com/tag/cheap-late-night-eats-in-nyc",
+      "host": "dirtcheapnyc.com",
+      "title": "Cheap Late Night Eats in New York City",
+      "snippet": "Here are a bunch of cheap late-night restaurants in New York City that should make the Hunger Gods happy: Manhattan Empanada Mama […] Recent ...",
+      "channel": "guide",
+      "action": "Ask the site to add you to this page",
+      "questions": [
+        "cheap eats in the Meatpacking District open late"
+      ],
+      "top3": 1,
+      "best_rank": 1
+    },
+    {
+      "url": "https://opentable.com/features/best-special-occasions-restaurants-meatpacking-district-ny",
+      "host": "opentable.com",
+      "title": "81 Best Restaurants for Special Occasions in Meatpacking ...",
+      "snippet": "1. Buddakan NY · 2. Don Angie · 3. Little Owl · 4. Mēdüzā Mediterrania · 5. The Dining Room at Gramercy Tavern · 6. Cafe Cluny · 7. Union Square Cafe · 8. One if by ...",
+      "channel": "listing",
+      "action": "Make sure you're listed here and your details are right",
+      "questions": [
+        "date night restaurants in the Meatpacking District"
+      ],
+      "top3": 1,
+      "best_rank": 1
+    },
+    {
+      "url": "https://reddit.com/r/AskNYC/comments/1homn4z/great_bars_that_are_not_too_loud",
+      "host": "reddit.com",
+      "title": "Great Bars that are not too loud! : r/AskNYC",
+      "snippet": "Hi Everyone, I like meeting new folks and bars are grea! The only problem is that most Bars are too loud for me to have conversations! I have some ...",
+      "channel": "forum",
+      "action": "Reply in this thread, saying who you are",
+      "questions": [
+        "bars in the Meatpacking District quiet enough to talk"
+      ],
+      "top3": 1,
+      "best_rank": 1
+    },
+    {
+      "url": "https://seamless.com/browse/ny-manhattan-meatpacking_district",
+      "host": "seamless.com",
+      "title": "Meatpacking District Food Delivery & Takeout",
+      "snippet": "Order online from 500 restaurants delivering in Meatpacking District ; Adel's Famous Halal Food. Sandwich · 1221 6th Ave, New York, NY, 10020 ; Taco Bell. Mexican ...",
+      "channel": "listing",
+      "action": "Make sure you're listed here and your details are right",
+      "questions": [
+        "Where can I grab a quick lunch in the Meatpacking District. Give me a few options."
+      ],
+      "top3": 1,
+      "best_rank": 1
+    },
+    {
+      "url": "https://yelp.com/search?find_desc=Client+Dinner&find_loc=Meatpacking+District%2C+Manhattan%2C+NY",
+      "host": "yelp.com",
+      "title": "Best Client Dinner near Meatpacking District, Manhattan, NY",
+      "snippet": "1. Pastis · (785 reviews) · 52 Gansevoort St, New York, NY 10014. (212) 929-4844 ; 2. Lady Delilah · (1 review) · 353 W 14th St, New York, NY 10014. (212) 655-3039.",
+      "channel": "listing",
+      "action": "Make sure you're listed here and your details are right",
+      "questions": [
+        "quick lunch spots in the Meatpacking District that take reservations"
+      ],
+      "top3": 1,
+      "best_rank": 1
+    },
+    {
+      "url": "https://yelp.com/search?find_desc=Vegan+Options+Dinner&find_loc=New+York%2C+NY",
+      "host": "yelp.com",
+      "title": "TOP 10 BEST Vegan Options Dinner in New York, NY",
+      "snippet": "Top 10 Best Vegan Options Dinner Near New York, New York (Updated 2026) · 1. Zou Zou's · 2. Valerie · 3. Obao · 4. The Wilson · 5. Da Andrea - Greenwich Village · 6.",
+      "channel": "listing",
+      "action": "Make sure you're listed here and your details are right",
+      "questions": [
+        "I'm looking for a good date night restaurant in the Meatpacking District with good vegetarian options. Where would you suggest?"
+      ],
+      "top3": 1,
+      "best_rank": 1
+    },
+    {
+      "url": "https://atly.com/united-states/new-york/best-mocktails-quiet",
+      "host": "atly.com",
+      "title": "NYC's 10 Best Quiet Spots for Mocktails",
+      "snippet": "These are the quiet mocktail spots in New York locals keep recommending. 10 spots with reviews and what you need to pick one.",
+      "channel": "guide",
+      "action": "Ask the site to add you to this page",
+      "questions": [
+        "bars in the Meatpacking District quiet enough to talk"
+      ],
+      "top3": 1,
+      "best_rank": 2
+    },
+    {
+      "url": "https://m.yelp.com/search?find_desc=Best+Place+%22After+Work%22+Drinks&find_loc=New+York%2C+NY",
+      "host": "m.yelp.com",
+      "title": "Best Place \"After Work\" Drinks New York, NY",
+      "snippet": "1. Valerie · 2. The Tusk Bar · 3. La Grande Boucherie · 4. The Parlour Room · 5. Refinery Rooftop · 6. Agency Of Record · 7. Hide Rooftop · 8. Rooftop 93.",
+      "channel": "listing",
+      "action": "Make sure you're listed here and your details are right",
+      "questions": [
+        "I want to go out for drinks with friends at a bar in the Meatpacking District that's open late. Which bars would you recommend?"
+      ],
+      "top3": 1,
+      "best_rank": 2
+    },
+    {
+      "url": "https://opentable.com/features/best-restaurants-for-business-meals-meatpacking-district-ny",
+      "host": "opentable.com",
+      "title": "Best Restaurants for Business Meals in Meatpacking District",
+      "snippet": "22 restaurants available nearby · 1. Don Angie · 2. The Dining Room at Gramercy Tavern · 3. Cafe Cluny · 4. Olio e Più – Greenwich Village · 5. Barbounia · 6. Ci ...",
+      "channel": "listing",
+      "action": "Make sure you're listed here and your details are right",
+      "questions": [
+        "quick lunch spots in the Meatpacking District that take reservations"
+      ],
+      "top3": 1,
+      "best_rank": 2
+    },
+    {
+      "url": "https://overherenewyork.com/the-best-spots-in-nyc-for-a-late-night-food-crawl",
+      "host": "overherenewyork.com",
+      "title": "The Best Spots in New York City for a Late-Night Food Crawl",
+      "snippet": "1. Katz's Delicatessen · 2. Prince Street Pizza · 3. Empanada Mama · 4. Superiority Burger · 5. Bar LunÀtico · 6. Black Tap Craft Burgers & Beer · 7.",
+      "channel": "guide",
+      "action": "Ask the site to add you to this page",
+      "questions": [
+        "cheap eats in the Meatpacking District open late"
+      ],
+      "top3": 1,
+      "best_rank": 2
+    },
+    {
+      "url": "https://reddit.com/r/FoodNYC/comments/1ex3va0/restaurant_reccs_for_vegetarians_and_carnviores",
+      "host": "reddit.com",
+      "title": "Restaurant reccs for vegetarians and carnviores?",
+      "snippet": "I'm vegetarian and have had good luck with a variety of vegetarian entrees at many Italian restaurants. And of course, there will be plenty of ...",
+      "channel": "forum",
+      "action": "Reply in this thread, saying who you are",
+      "questions": [
+        "I'm looking for a good date night restaurant in the Meatpacking District with good vegetarian options. Where would you suggest?"
+      ],
+      "top3": 1,
+      "best_rank": 2
+    },
+    {
+      "url": "https://reddit.com/r/FoodNYC/comments/1n64ksi/cheap_eats_within_the_circle",
+      "host": "reddit.com",
+      "title": "Cheap eats within the circle? : r/FoodNYC",
+      "snippet": "Wah Fung No. 1 Fast Food for char sui. Just off the screen in the upper right corner. Cash only but you only need like $20 for a feast.",
+      "channel": "forum",
+      "action": "Reply in this thread, saying who you are",
+      "questions": [
+        "I'm a student on a budget and want somewhere cheap to eat in the Meatpacking District that takes reservations. Any recommendations?"
+      ],
+      "top3": 1,
+      "best_rank": 2
+    },
+    {
+      "url": "https://willownewyork.com/vegan-group-dinner-nyc",
+      "host": "willownewyork.com",
+      "title": "Vegan Group Dinner NYC | Birthday Dining Guide",
+      "snippet": "Willow Vegan Bistro has become one of the vegan dining destinations that naturally supports those occasions by offering a fully vegan menu, ...",
+      "channel": "guide",
+      "action": "Ask the site to add you to this page",
+      "questions": [
+        "restaurants for a group of 8 in the Meatpacking District with vegetarian options"
+      ],
+      "top3": 1,
+      "best_rank": 2
+    },
+    {
+      "url": "https://atly.com/united-states/new-york/new-york/meatpacking-district/best-cocktails-outdoor-seating",
+      "host": "atly.com",
+      "title": "Cocktails with outdoor seating in the Meatpacking District",
+      "snippet": "These are the outdoor seating cocktail spots in Meatpacking District locals keep recommending. 11 spots with reviews and what you need to pick one.",
+      "channel": "guide",
+      "action": "Ask the site to add you to this page",
+      "questions": [
+        "I want to go out for drinks with friends at a bar in the Meatpacking District that's open late. Which bars would you recommend?"
+      ],
+      "top3": 1,
+      "best_rank": 3
+    },
+    {
+      "url": "https://atly.com/united-states/new-york/new-york/west-village/best-date-spots-vegetarian",
+      "host": "atly.com",
+      "title": "Application error: a client-side exception has ...",
+      "snippet": "Application error: a client-side exception has occurred (see the browser console for more information).",
+      "channel": "guide",
+      "action": "Ask the site to add you to this page",
+      "questions": [
+        "I'm looking for a good date night restaurant in the Meatpacking District with good vegetarian options. Where would you suggest?"
+      ],
+      "top3": 1,
+      "best_rank": 3
+    },
+    {
+      "url": "https://exploringtheupperwestside.com/cheap-eats",
+      "host": "exploringtheupperwestside.com",
+      "title": "The 12 Best “Cheap Eats” Spots on the UWS",
+      "snippet": "From bagels and banh mi to pizza and ramen, the UWS offers excellent cheap eats across every meal of the day. Breakfast Deals. Gray's Papaya ( ...",
+      "channel": "guide",
+      "action": "Ask the site to add you to this page",
+      "questions": [
+        "I'm a student on a budget and want somewhere cheap to eat in the Meatpacking District that takes reservations. Any recommendations?"
+      ],
+      "top3": 1,
+      "best_rank": 3
+    },
+    {
+      "url": "https://fodors.com/community/united-states/lower-manhattan-late-night-eats-1161073",
+      "host": "fodors.com",
+      "title": "Lower Manhattan Late Night Eats",
+      "snippet": "Most restaurants open later will seat you until 11. Patacon Pisao-Venezulean, unbelievable chacapas. Au Za'atar which very reasonably priced. ...",
+      "channel": "forum",
+      "action": "Reply in this thread, saying who you are",
+      "questions": [
+        "cheap eats in the Meatpacking District open late"
+      ],
+      "top3": 1,
+      "best_rank": 3
+    },
+    {
+      "url": "https://modernluxury.com/meatpacking-guide",
+      "host": "modernluxury.com",
+      "title": "Ultimate Guide to Meatpacking District Dining & Relaxation",
+      "snippet": "From savoring the moment to splurging the day away, we curate the ultimate guide to the Meatpacking District.",
+      "channel": "guide",
+      "action": "Ask the site to add you to this page",
+      "questions": [
+        "date night restaurants in the Meatpacking District"
+      ],
+      "top3": 1,
+      "best_rank": 3
+    },
+    {
+      "url": "https://reddit.com/r/teambuilding_nyc/comments/1rhfu87/best_private_dining_rooms_in_midtown_nyc",
+      "host": "reddit.com",
+      "title": "Best Private Dining Rooms in Midtown NYC : r/teambuilding_nyc",
+      "snippet": "",
+      "channel": "forum",
+      "action": "Reply in this thread, saying who you are",
+      "questions": [
+        "I need a restaurant for a group dinner of about 8 people in the Meatpacking District that's quiet enough to have a conversation. What are my best options?"
+      ],
+      "top3": 1,
+      "best_rank": 3
+    },
+    {
+      "url": "https://tripadvisor.com/Restaurants-g60763-zfn7212958-zfz10665-New_York_City_New_York.html",
+      "host": "tripadvisor.com",
+      "title": "The 5 Best Restaurants in Meatpacking District New York City",
+      "snippet": "1. The Standard Grill. 4.2. 4.2 of 5 bubbles ; 2. Valbella. 4.4. 4.4 of 5 bubbles ; 3. Catch. 3.9. 3.9 of 5 bubbles ; 4. Rh Rooftop Restaurant At ...",
+      "channel": "listing",
+      "action": "Make sure you're listed here and your details are right",
+      "questions": [
+        "quick lunch spots in the Meatpacking District that take reservations"
+      ],
+      "top3": 1,
+      "best_rank": 3
+    },
+    {
+      "url": "https://tripadvisor.com/ShowTopic-g60763-i5-k14589486-Relaxing_Bar_Suggestions-New_York_City_New_York.html",
+      "host": "tripadvisor.com",
+      "title": "Relaxing Bar Suggestions - New York City Forum",
+      "snippet": "Raines Law Room - Sid Gold's - front room is fairly quiet; then head to back room for some high-level karaoke. Most wine bars are quieter than ...",
+      "channel": "forum",
+      "action": "Reply in this thread, saying who you are",
+      "questions": [
+        "bars in the Meatpacking District quiet enough to talk"
+      ],
+      "top3": 1,
+      "best_rank": 3
+    },
+    {
+      "url": "https://yelp.com/search?find_desc=24+Hour+Restaurant&find_loc=Meatpacking+District%2C+Manhattan%2C+NY",
+      "host": "yelp.com",
+      "title": "Best 24 Hour Restaurant near Meatpacking District ...",
+      "snippet": "Best 24 Hour Restaurant near Meatpacking District, Manhattan, NY · 1. Coppelia · 2. Gourmet Deli & Pizza · 3. Chelsea Square Restaurant · 4. Strawberry Deli · 5.",
+      "channel": "listing",
+      "action": "Make sure you're listed here and your details are right",
+      "questions": [
+        "Where can I grab a quick lunch in the Meatpacking District. Give me a few options."
+      ],
+      "top3": 1,
+      "best_rank": 3
+    },
+    {
+      "url": "https://m.yelp.com/search?find_desc=Best+Moderately+Priced+Restaurants&find_loc=Chelsea%2C+Manhattan%2C+NY/",
+      "host": "m.yelp.com",
+      "title": "Best Moderately Priced Restaurants Chelsea, Manhattan, NY",
+      "snippet": "Best Moderately Priced Restaurants near Chelsea, Manhattan, NY · 1. The Reading Room · 2. Çka Ka Qëllue · 3. Miss Nellie's · 4. Valerie · 5. Café Chelsea · 6. Zou ...",
+      "channel": "listing",
+      "action": "Make sure you're listed here and your details are right",
+      "questions": [
+        "cheap eats in the Meatpacking District open late"
+      ],
+      "top3": 0,
+      "best_rank": 4
+    },
+    {
+      "url": "https://opentable.com/food-near-me/meatpacking-district-ny",
+      "host": "opentable.com",
+      "title": "The Best Food Near Me in Meatpacking District",
+      "snippet": "413 food choices available nearby ; 1. RH Rooftop Restaurant at RH New York. 4.7 · (6325). $$ · American • West Village ; 2. The Dining Room at RH Guesthouse New ...",
+      "channel": "listing",
+      "action": "Make sure you're listed here and your details are right",
+      "questions": [
+        "date night restaurants in the Meatpacking District"
+      ],
+      "top3": 0,
+      "best_rank": 4
+    },
+    {
+      "url": "https://reddit.com/r/AskNYC/comments/1vsh1m/byob_restaurants_in_nyc_that_have_vegetarian_and",
+      "host": "reddit.com",
+      "title": "BYOB restaurants in NYC that have vegetarian and non- ...",
+      "snippet": "Looking to go out to dinner with a lady who is recently vegetarian (I am the non-vegetarian) in the NYC area (boroughs included). Any one know of any particular ...",
+      "channel": "forum",
+      "action": "Reply in this thread, saying who you are",
+      "questions": [
+        "restaurants for a group of 8 in the Meatpacking District with vegetarian options"
+      ],
+      "top3": 0,
+      "best_rank": 4
+    },
+    {
+      "url": "https://seamless.com/browse/ny-manhattan-meatpacking_district/lunch_specials",
+      "host": "seamless.com",
+      "title": "Meatpacking District Lunch Specials Delivery & Takeout",
+      "snippet": "Order online from 500 lunch restaurants delivering in Meatpacking District ; Parm · 235 Columbus Ave, New York, NY, 10023. 9.2k ratings · China says: Tasty and ...",
+      "channel": "listing",
+      "action": "Make sure you're listed here and your details are right",
+      "questions": [
+        "Where can I grab a quick lunch in the Meatpacking District. Give me a few options."
+      ],
+      "top3": 0,
+      "best_rank": 4
+    },
+    {
+      "url": "https://studenttravel.pro/planning-advice/top-5-student-friendly-eateries-in-new-york-city",
+      "host": "studenttravel.pro",
+      "title": "Top 5 Student Friendly Eateries in New York City",
+      "snippet": "Discover NYC's best student-friendly restaurants with live performances, bagel cafes, and unique garden bistros.",
+      "channel": "guide",
+      "action": "Ask the site to add you to this page",
+      "questions": [
+        "I'm a student on a budget and want somewhere cheap to eat in the Meatpacking District that takes reservations. Any recommendations?"
+      ],
+      "top3": 0,
+      "best_rank": 4
+    },
+    {
+      "url": "https://thevendry.com/discussions/yMO3Tnjm/which-are-the-ideal-nyc-restaurants-for-group-dining",
+      "host": "thevendry.com",
+      "title": "Best Group Dining Restaurants in NYC for 20 People",
+      "snippet": "Uncover top NYC restaurants like Balaboosta and Blackbarn, ideal for group dining with around 20 people.",
+      "channel": "forum",
+      "action": "Reply in this thread, saying who you are",
+      "questions": [
+        "I need a restaurant for a group dinner of about 8 people in the Meatpacking District that's quiet enough to have a conversation. What are my best options?"
+      ],
+      "top3": 0,
+      "best_rank": 4
+    },
+    {
+      "url": "https://willownewyork.com/vegan-date-night-nyc",
+      "host": "willownewyork.com",
+      "title": "Vegan Date Night NYC | Romantic Vegan Dining Guide",
+      "snippet": "Willow Vegan Bistro has become one of the vegan dining options that stands out for combining a fully vegan menu with a more polished and ...",
+      "channel": "guide",
+      "action": "Ask the site to add you to this page",
+      "questions": [
+        "I'm looking for a good date night restaurant in the Meatpacking District with good vegetarian options. Where would you suggest?"
+      ],
+      "top3": 0,
+      "best_rank": 4
+    },
+    {
+      "url": "https://yelp.com/search?find_desc=Cocktail+Bars&find_near=do-not-disturb-new-york",
+      "host": "yelp.com",
+      "title": "Best Cocktail Bars near Do Not Disturb in New York, NY",
+      "snippet": "1. Do Not Disturb · (221 reviews) · 285 W 12th St, New York, NY 10014. (917) 965-2271 · Oysters ; 2. Dante Aperitivo · (8 reviews) · 51 Bank St, New York, NY 10014.",
+      "channel": "listing",
+      "action": "Make sure you're listed here and your details are right",
+      "questions": [
+        "bars in the Meatpacking District quiet enough to talk"
+      ],
+      "top3": 0,
+      "best_rank": 4
+    },
+    {
+      "url": "https://yelp.com/search?find_desc=Lunch+Specials&find_loc=Meatpacking+District%2C+Manhattan%2C+NY",
+      "host": "yelp.com",
+      "title": "Lunch Specials - Meatpacking District, Manhattan, NY",
+      "snippet": "You can make reservations at Tavern on Jane. They accept reservations directly. Call them at +12126752526 to reserve a table",
+      "channel": "listing",
+      "action": "Make sure you're listed here and your details are right",
+      "questions": [
+        "quick lunch spots in the Meatpacking District that take reservations"
+      ],
+      "top3": 0,
+      "best_rank": 4
+    },
+    {
+      "url": "https://dirtcheapnyc.com/cheap-late-night-eats-in-new-york-city",
+      "host": "dirtcheapnyc.com",
+      "title": "Cheap Late Night Eats in New York City",
+      "snippet": "Here are a bunch of cheap late-night restaurants. Empanada $2.60, Wheat Empanadas $2.25-$3 Hours: 24-hours. Hours: Open 24 hours. Cubana Burger $6.95; Veggie ...",
+      "channel": "guide",
+      "action": "Ask the site to add you to this page",
+      "questions": [
+        "cheap eats in the Meatpacking District open late"
+      ],
+      "top3": 0,
+      "best_rank": 5
+    },
+    {
+      "url": "https://tripadvisor.com/ShowTopic-g60763-i5-k524859-Fellow_New_Yorkers_need_a_nice_and_quiet_bar_near-New_York_City_New_York.html",
+      "host": "tripadvisor.com",
+      "title": "Fellow New Yorkers - need a nice and quiet bar near...",
+      "snippet": "Under The Volcanop on 36th &amp; 5th - awesome place - very quiet! Please help pick out a nice place where we can talk, no sports, not a dive, nice interior.",
+      "channel": "forum",
+      "action": "Reply in this thread, saying who you are",
+      "questions": [
+        "bars in the Meatpacking District quiet enough to talk"
+      ],
+      "top3": 0,
+      "best_rank": 5
+    },
+    {
+      "url": "https://tripadvisor.com/ShowTopic-g60763-i5-k5395609-Restaurant_for_vegetarians_and_meat_eaters-New_York_City_New_York.html",
+      "host": "tripadvisor.com",
+      "title": "Restaurant for vegetarians and meat eaters - New York ...",
+      "snippet": "You can Google vegetarian restaurants by neighborhood. my favorite vegetarian restaurant in Manhattan is HanGawi, on 32nd between 5th and Mad. ...",
+      "channel": "forum",
+      "action": "Reply in this thread, saying who you are",
+      "questions": [
+        "restaurants for a group of 8 in the Meatpacking District with vegetarian options"
+      ],
+      "top3": 0,
+      "best_rank": 5
+    },
+    {
+      "url": "https://yelp.com/search?find_desc=Baar+Bar&find_loc=Manhattan%2C+NY",
+      "host": "yelp.com",
+      "title": "Baar Bar Manhattan, NY - Last Updated December 2026",
+      "snippet": "Top 10 Best Baar Bar in Manhattan, NY (212) 564-4430 … they have a daily happy hour from 4:00pm to 6:00pm. (4.5/5) Boba Baar (4.5/5)",
+      "channel": "listing",
+      "action": "Make sure you're listed here and your details are right",
+      "questions": [
+        "I want to go out for drinks with friends at a bar in the Meatpacking District that's open late. Which bars would you recommend?"
+      ],
+      "top3": 0,
+      "best_rank": 5
+    },
+    {
+      "url": "https://yelp.com/search?find_desc=Casual+Lunch+Spots&find_loc=TriBeCa%2C+Manhattan%2C+NY+10013",
+      "host": "yelp.com",
+      "title": "Best Casual Lunch Spots near TriBeCa, Manhattan, NY ...",
+      "snippet": "1. Brickyard Craft Kitchen & Bar. 4.4 (189 reviews). 0.4 mi. 23 Park Pl, New York, NY 10007 · 2. Lindens. 4.7 (215 reviews). 0.4 mi. 2 Renwick St, New York, NY ...",
+      "channel": "listing",
+      "action": "Make sure you're listed here and your details are right",
+      "questions": [
+        "Where can I grab a quick lunch in the Meatpacking District. Give me a few options."
+      ],
+      "top3": 0,
+      "best_rank": 5
+    },
+    {
+      "url": "https://yelp.com/search?find_desc=Fast+Lunch&find_loc=New+York%2C+NY+10002",
+      "host": "yelp.com",
+      "title": "Fast Lunch New York, NY 10002",
+      "snippet": "1. Sunny and Annie's · 2. The Sandwich Board · 3. 8282 · 4. Win Son Bakery · 5. Optimum Gourmet Deli · 6. S Wan Cafe 洋紫荆 · 7. Hoy · 8. Fluffies Hot Chicken - Les.",
+      "channel": "listing",
+      "action": "Make sure you're listed here and your details are right",
+      "questions": [
+        "quick lunch spots in the Meatpacking District that take reservations"
+      ],
+      "top3": 0,
+      "best_rank": 5
+    },
+    {
+      "url": "https://yelp.com/search?find_desc=Restaurants&find_loc=Meatpacking+District%2C+Manhattan%2C+NY",
+      "host": "yelp.com",
+      "title": "Best Restaurants near Meatpacking District, Manhattan, NY",
+      "snippet": "Best Restaurants near Meatpacking District, Manhattan, NY · 1. RH Rooftop Restaurant at RH New York · 2. Pastis · 3. Very Fresh Noodles · 4. Da Andrea - Chelsea · 5.",
+      "channel": "listing",
+      "action": "Make sure you're listed here and your details are right",
+      "questions": [
+        "date night restaurants in the Meatpacking District"
+      ],
+      "top3": 0,
+      "best_rank": 5
+    },
+    {
+      "url": "https://amny.com/lifestyle/eat-and-drink/best-vegetarian-restaurants-nyc-1-22348902",
+      "host": "amny.com",
+      "title": "NYC's best vegetarian restaurants include Blossom, Nix ...",
+      "snippet": "NYC's best vegetarian restaurants include Blossom, Nix and more: Highly recommend for vegans and non-vegans alike. XYST NYC is a Mediterranean ...",
+      "channel": "guide",
+      "action": "Ask the site to add you to this page",
+      "questions": [
+        "I'm looking for a good date night restaurant in the Meatpacking District with good vegetarian options. Where would you suggest?"
+      ],
+      "top3": 0,
+      "best_rank": 6
+    },
+    {
+      "url": "https://atly.com/united-states/new-york/new-york/best-quiet-speakeasy",
+      "host": "atly.com",
+      "title": "NYC's 13 Best Quiet Speakeasies",
+      "snippet": "The Attic · Madame George · The Parlour Room · Hard to Explain · Raines Law Room at The William · The Dead Rabbit · Raines Law Room Chelsea · Sendo.",
+      "channel": "guide",
+      "action": "Ask the site to add you to this page",
+      "questions": [
+        "bars in the Meatpacking District quiet enough to talk"
+      ],
+      "top3": 0,
+      "best_rank": 6
+    },
+    {
+      "url": "https://en.tripadvisor.com.hk/Restaurants-g60763-zfz10665-New_York_City_New_York.html",
+      "host": "en.tripadvisor.com.hk",
+      "title": "Vegetarian-Friendly Restaurants in New York City - Tripadvisor",
+      "snippet": "Vegetarian-Friendly Restaurants in New York City ; 1. Olio E Più · (4,068 reviews). Italian, Pizza ; 2. Da Andrea Greenwich Village · (607 ...",
+      "channel": "listing",
+      "action": "Make sure you're listed here and your details are right",
+      "questions": [
+        "restaurants for a group of 8 in the Meatpacking District with vegetarian options"
+      ],
+      "top3": 0,
+      "best_rank": 6
+    },
+    {
+      "url": "https://m.yelp.com/search?find_desc=After+Hours+Bar&find_loc=TriBeCa%2C+Manhattan%2C+NY",
+      "host": "m.yelp.com",
+      "title": "Best After Hours Bar near TriBeCa, Manhattan, NY",
+      "snippet": "Best After Hours Bar near TriBeCa, Manhattan, NY ; 1. Nancy Whiskey Pub · (275 reviews) · 1 Lispenard St, New York, NY 10013. (212) 226-9943.",
+      "channel": "listing",
+      "action": "Make sure you're listed here and your details are right",
+      "questions": [
+        "I want to go out for drinks with friends at a bar in the Meatpacking District that's open late. Which bars would you recommend?"
+      ],
+      "top3": 0,
+      "best_rank": 6
+    },
+    {
+      "url": "https://opentable.com/features/best-restaurants-with-tasting-menus-meatpacking-district-ny",
+      "host": "opentable.com",
+      "title": "Best Restaurants with a Tasting Menu in Meatpacking District",
+      "snippet": "57 restaurants available nearby ; 1. Catch New York. 4.8 · (10094) ; 2. Buddakan NY. 4.6 · (15869) ; 3. The Dining Room at RH Guesthouse New York. 4.8 · (1210) ; 4.",
+      "channel": "listing",
+      "action": "Make sure you're listed here and your details are right",
+      "questions": [
+        "date night restaurants in the Meatpacking District"
+      ],
+      "top3": 0,
+      "best_rank": 6
+    },
+    {
+      "url": "https://overherenewyork.com/best-late-night-eats-in-manhattan",
+      "host": "overherenewyork.com",
+      "title": "Where to Find the Best Late-Night Eats in Manhattan",
+      "snippet": "Best Late-Night Eats in Manhattan – Top 24/7 & Late-Close Spots · Mom's Kitchen and Bar · Blue Ribbon Brasserie · L'Express · Alfie's Kitchen & ...",
+      "channel": "guide",
+      "action": "Ask the site to add you to this page",
+      "questions": [
+        "cheap eats in the Meatpacking District open late"
+      ],
+      "top3": 0,
+      "best_rank": 6
+    },
+    {
+      "url": "https://thevendry.com/discussions/vQNpVLzM/which-nyc-restaurants-are-best-for-large-dinners",
+      "host": "thevendry.com",
+      "title": "Best Restaurants in NYC for Large Group Dinners",
+      "snippet": "Find the perfect NYC restaurant for large group dinners, featuring recommendations like Blackbarn and The Little Owl Townhouse.",
+      "channel": "forum",
+      "action": "Reply in this thread, saying who you are",
+      "questions": [
+        "I need a restaurant for a group dinner of about 8 people in the Meatpacking District that's quiet enough to have a conversation. What are my best options?"
+      ],
+      "top3": 0,
+      "best_rank": 6
+    },
+    {
+      "url": "https://tripadvisor.com/RestaurantsNear-g60763-d116394-Meatpacking_District-New_York_City_New_York.html",
+      "host": "tripadvisor.com",
+      "title": "THE 10 BEST Restaurants Near Meatpacking District ...",
+      "snippet": "Restaurants near Meatpacking District ; 1. Papi Pasta & Pizza · (131 reviews). Italian, Pizza ; 2. Black Iron Burger · (1,320 reviews).",
+      "channel": "listing",
+      "action": "Make sure you're listed here and your details are right",
+      "questions": [
+        "Where can I grab a quick lunch in the Meatpacking District. Give me a few options."
+      ],
+      "top3": 0,
+      "best_rank": 6
+    },
+    {
+      "url": "https://atly.com/united-states/new-york/new-york/meatpacking-district/best-chill-cocktails",
+      "host": "atly.com",
+      "title": "Meatpacking District's 10 Best Chill Cocktail Spots",
+      "snippet": "These are the chill cocktail spots in the Meatpacking District locals keep recommending. 10 spots with reviews and what you need to pick one.",
+      "channel": "guide",
+      "action": "Ask the site to add you to this page",
+      "questions": [
+        "I want to go out for drinks with friends at a bar in the Meatpacking District that's open late. Which bars would you recommend?"
+      ],
+      "top3": 0,
+      "best_rank": 7
+    },
+    {
+      "url": "https://atly.com/united-states/new-york/new-york/meatpacking-district/best-date-spots-outdoor-seating",
+      "host": "atly.com",
+      "title": "Outdoor seating date spots in Meatpacking District",
+      "snippet": "The Standard Grill Bar & grill 🍟 Diner seating along a charming cobblestone street offers a great spot for people watching. Music is loud with a DJ on Friday ...",
+      "channel": "guide",
+      "action": "Ask the site to add you to this page",
+      "questions": [
+        "date night restaurants in the Meatpacking District"
+      ],
+      "top3": 0,
+      "best_rank": 7
+    },
+    {
+      "url": "https://blog.giftya.com/article/here-are-the-best-restaurants-in-the-meatpacking-district-nyc",
+      "host": "blog.giftya.com",
+      "title": "Here are the Best 10 Restaurants in the Meatpacking ...",
+      "snippet": "Give the steak frites or shrimp curry a try for dinner. The Standard Grill is also serving breakfast, lunch, and brunch, as well as happy hour. No matter the ...",
+      "channel": "guide",
+      "action": "Ask the site to add you to this page",
+      "questions": [
+        "Where can I grab a quick lunch in the Meatpacking District. Give me a few options."
+      ],
+      "top3": 0,
+      "best_rank": 7
+    },
+    {
+      "url": "https://doordash.com/en/reservations/new-york-city-ny",
+      "host": "doordash.com",
+      "title": "Reservations on DoorDash",
+      "snippet": "Reservations ; Land Bar NYC · (Newly added) · Japanese ; Serafina Meatpacking. 4.6 (2k+) · Italian ; Sparrow Italia New York · (Newly added) · Italian ; San Babila. 4.6 ...",
+      "channel": "listing",
+      "action": "Make sure you're listed here and your details are right",
+      "questions": [
+        "quick lunch spots in the Meatpacking District that take reservations"
+      ],
+      "top3": 0,
+      "best_rank": 7
+    },
+    {
+      "url": "https://m.yelp.com/search?find_desc=24+Hour+Places&find_loc=Lower+East+Side%2C+Manhattan%2C+NY",
+      "host": "m.yelp.com",
+      "title": "Best 24 Hour Places near Lower East Side, Manhattan, NY",
+      "snippet": "70 Washington Sq S, New York, NY 10003 (212) 998-2500 Open 24 hours … they're open 24/7. Soho Diner - 24 Hour. Cocktail Bars Breakfast & Brunch 1.1 mi",
+      "channel": "listing",
+      "action": "Make sure you're listed here and your details are right",
+      "questions": [
+        "cheap eats in the Meatpacking District open late"
+      ],
+      "top3": 0,
+      "best_rank": 7
+    },
+    {
+      "url": "https://m.yelp.com/search?find_desc=quiet+bar+near+times+square&find_loc=New+York%2C+NY+10019",
+      "host": "m.yelp.com",
+      "title": "Best quiet bar near times square near New York, NY 10019",
+      "snippet": "Best quiet bar near times square near New York, NY 10019 ; 1. The Rum House · (729 reviews) · 228 W 47th St, New York, NY 10036. (646) 490-6924 ; 2. Jimmy's Corner.",
+      "channel": "listing",
+      "action": "Make sure you're listed here and your details are right",
+      "questions": [
+        "bars in the Meatpacking District quiet enough to talk"
+      ],
+      "top3": 0,
+      "best_rank": 7
+    },
+    {
+      "url": "https://reddit.com/r/FoodNYC/comments/1k9j9tb/hosting_a_small_group_46_people_for_a_private",
+      "host": "reddit.com",
+      "title": "Hosting a small group 4-6 people for a private dinner. ...",
+      "snippet": "There would need to be a private room and good food. Would love restaurant suggestions preferably upper east or west side or midtown.",
+      "channel": "forum",
+      "action": "Reply in this thread, saying who you are",
+      "questions": [
+        "I need a restaurant for a group dinner of about 8 people in the Meatpacking District that's quiet enough to have a conversation. What are my best options?"
+      ],
+      "top3": 0,
+      "best_rank": 7
+    },
+    {
+      "url": "https://yelp.com/search?cflt=vegetarian&find_loc=86th+St%2C+Brooklyn%2C+NY",
+      "host": "yelp.com",
+      "title": "THE BEST 10 VEGETARIAN RESTAURANTS NEAR 86TH ...",
+      "snippet": "The Best 10 Vegetarian Restaurants near 86th St, Brooklyn, NY · 1. Lucky Vegetarian · 2. Tian Yuan Veg · 3. Lucky Vege House · 4. Beets and Carrots Farm-to Table · 5 ...",
+      "channel": "listing",
+      "action": "Make sure you're listed here and your details are right",
+      "questions": [
+        "I'm looking for a good date night restaurant in the Meatpacking District with good vegetarian options. Where would you suggest?"
+      ],
+      "top3": 0,
+      "best_rank": 7
+    },
+    {
+      "url": "https://atly.com/united-states/new-york/new-york/meatpacking-district/best-cocktails-dinner-spots",
+      "host": "atly.com",
+      "title": "Meatpacking District's 14 Best Cocktail and Dinner Spots",
+      "snippet": "Cocktails and dinner spots in Meatpacking District · Sirrah · STK Steakhouse · Genesis House · Le Coin NYC · The Standard Grill · Puttery · Mēdüzā Mediterrania New ...",
+      "channel": "guide",
+      "action": "Ask the site to add you to this page",
+      "questions": [
+        "I want to go out for drinks with friends at a bar in the Meatpacking District that's open late. Which bars would you recommend?"
+      ],
+      "top3": 0,
+      "best_rank": 8
+    },
+    {
+      "url": "https://atly.com/united-states/new-york/new-york/meatpacking-district/best-dinner-spots-food",
+      "host": "atly.com",
+      "title": "Meatpacking District's 16 Best Dinner Spots",
+      "snippet": "Sirrah · STK Steakhouse · RH Guesthouse · Puttery · Genesis House · The Dining Room at RH Guesthouse New York · The Standard Grill · Serafina Meatpacking.",
+      "channel": "guide",
+      "action": "Ask the site to add you to this page",
+      "questions": [
+        "date night restaurants in the Meatpacking District"
+      ],
+      "top3": 0,
+      "best_rank": 8
+    },
+    {
+      "url": "https://atly.com/united-states/new-york/new-york/midtown-east/best-cocktails-quiet",
+      "host": "atly.com",
+      "title": "Midtown East's 18 Best Quiet Cocktail Bars",
+      "snippet": "The Hideaway bar offers a quiet spot with perfect music for a calm drink away from the crowd. speakeasy vibes and cocktails. Quiet Seating by the window offers ...",
+      "channel": "guide",
+      "action": "Ask the site to add you to this page",
+      "questions": [
+        "bars in the Meatpacking District quiet enough to talk"
+      ],
+      "top3": 0,
+      "best_rank": 8
+    },
+    {
+      "url": "https://ny.eater.com/2018/6/14/17463942/restaurant-for-reunion-vegetarian-pescatarian-carnivore-nyc",
+      "host": "ny.eater.com",
+      "title": "Where Can I Satisfy an Annoyingly Picky Group for a ...",
+      "snippet": "The perfect cuisine for you is Sicilian. It has seafood, it has meat, and it has vegetables in abundance, including strictly vegetarian (and ...",
+      "channel": "article",
+      "action": "Ask the writer to add you, or pitch them a new story",
+      "questions": [
+        "restaurants for a group of 8 in the Meatpacking District with vegetarian options"
+      ],
+      "top3": 0,
+      "best_rank": 8
+    },
+    {
+      "url": "https://opentable.com/features/best-quick-bite-restaurants-meatpacking-district-ny?lang=es",
+      "host": "opentable.com",
+      "title": "Los 25 mejores restaurantes con servicio rápido en ...",
+      "snippet": "1. Friedman's Herald Square - 138 W 31 St · 2. Blue Ribbon Sushi - Sullivan St · 3. Roberta's - Penn · 4. Little Ned · 5. Fumo Chelsea · 6. Hawksmoor NYC · 7.",
+      "channel": "listing",
+      "action": "Make sure you're listed here and your details are right",
+      "questions": [
+        "quick lunch spots in the Meatpacking District that take reservations"
+      ],
+      "top3": 0,
+      "best_rank": 8
+    },
+    {
+      "url": "https://quora.com/Where-are-some-of-the-best-cheap-places-to-eat-for-a-college-student",
+      "host": "quora.com",
+      "title": "https://www.quora.com/Where-are-some-of-the-best-c...",
+      "snippet": "No information is available for this page.",
+      "channel": "qa",
+      "action": "Answer this question, saying who you are",
+      "questions": [
+        "I'm a student on a budget and want somewhere cheap to eat in the Meatpacking District that takes reservations. Any recommendations?"
+      ],
+      "top3": 0,
+      "best_rank": 8
+    },
+    {
+      "url": "https://yelp.com/search?cflt=vegetarian&find_loc=W+15th+St%2C+New+York%2C+NY",
+      "host": "yelp.com",
+      "title": "THE BEST 10 VEGETARIAN RESTAURANTS NEAR W ...",
+      "snippet": "Best Vegetarian in New York, NY - Last Updated October 2026 - Willow Vegan Bistro, Glur, Shosh, Chama Mama, Sentir, Urban Vegan Kitchen, Westville Chelsea, ...",
+      "channel": "listing",
+      "action": "Make sure you're listed here and your details are right",
+      "questions": [
+        "I'm looking for a good date night restaurant in the Meatpacking District with good vegetarian options. Where would you suggest?"
+      ],
+      "top3": 0,
+      "best_rank": 8
+    }
+  ],
+  "skipped": {
+    "own_site": 0,
+    "rival_site": 0,
+    "official": 0,
+    "social": 12,
+    "not_postable": 1,
+    "unresolved": 0
+  },
+  "failed": 0
+}

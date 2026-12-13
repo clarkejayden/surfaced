@@ -1,0 +1,63 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "bars in the Meatpacking District",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+      "latitude": 40.7406,
+      "longitude": -74.008,
+      "radius": 1000
+    },
+    "run": 1,
+    "asOf": "2026-12-13"
+  },
+  "saved_at": "2026-12-13T07:45:44.706Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "bars in the Meatpacking District",
+    "run": 1,
+    "text": "The Meatpacking District in Manhattan has a mix of laid-back multi-level pubs , lively beer gardens, and upscale cocktail lounges.\n\n#### Casual Pubs & Beer Spots\n\nThree-story casual pub with a big beer list, pub grub, and a roof deck; open late (until 4 AM on Fridays and Saturdays).\n\nOutdoor German-style bench seating and a lively crowd under the High Line.\n\nUnderground bar with a classic NYC marquee entrance and late-night hours.\n\n#### Cocktails, Lounges & Rooftops\n\n- BOOM (848 Washington St, The Standard, High Line): High-up lounge with skyline views, cocktails, and occasional live music.\n- NBetween (443 W 15th St): Japanese cocktail bar in the neighborhood.\n- Rory's Rooftop Bar (446 W 14th St): Rooftop spot serving craft cocktails and food, with weekend brunch.\n- Look Alive (446 W 14th St, 3rd Floor): Dimly lit cocktail spot.\n- Gansevoort Rooftop (18 9th Ave): Hotel rooftop bar near the pool with views.\n\n(Note: It's currently early Sunday morning—around 2:45 AM—so most of these spots are closed for the night or will open later today.)\n\nIf you tell me what kind of vibe you're looking for (chill pub, skyline views, late-night dancing, or craft cocktails) and your group size, I can narrow this down to a few specific picks and check hours or availability.\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://www.google.com/maps/dir//55+Little+W+12th+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259c044713729:0x51cecff240c05a5f?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://brassmonkeynyc.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//848+Washington+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259c06677ef37:0x89e03792aff2ef31?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.standardhotels.com/new-york/features/biergarten-nyc/?utm_source=google&utm_campaign=google_my_business&utm_medium=organic",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//425+W+15th+St,+New+York,+NY+10011/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259bf605766c3:0xe59082d159b965?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://www.thetippler.com/",
+        "title": "Website"
+      }
+    ],
+    "places": [
+      {
+        "name": "Brass Monkey",
+        "address": "55 Little W 12th St"
+      },
+      {
+        "name": "The Standard Biergarten",
+        "address": "848 Washington St"
+      },
+      {
+        "name": "The Tippler",
+        "address": "425 W 15th St"
+      }
+    ],
+    "fetched_at": "2026-12-13T07:45:38.568Z"
+  }
+}

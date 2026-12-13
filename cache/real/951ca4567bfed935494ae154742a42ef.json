@@ -1,0 +1,63 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "Where can I grab a quick lunch in the Meatpacking District that's open late. Give me a few options.",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+      "latitude": 40.7406,
+      "longitude": -74.008,
+      "radius": 1000
+    },
+    "run": 1,
+    "asOf": "2026-12-13"
+  },
+  "saved_at": "2026-12-13T07:45:38.566Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "Where can I grab a quick lunch in the Meatpacking District that's open late. Give me a few options.",
+    "run": 1,
+    "text": "Here are a few casual spots in or right around the Meatpacking District where you can grab a quick lunch and stay late:\n\nOpen 24/7, this Pan-Latin luncheonette offers fast counter and booth service with quick bites like pressed Cuban sandwiches, empanadas, and lomo saltado (Coppelia).\n\nLocated just south of the Meatpacking District in the West Village, it opens at 11 AM on weekends (noon on weekdays) and stays open until 4 AM, with quick comfort food like burgers, sandwiches, and wraps (kitchen runs until 10:30 PM) (Tavern On Jane).\n\nAn unpretentious multi-level Meatpacking pub that opens at noon on weekdays and 1 PM on Sundays, staying open until 2–4 AM depending on the night, with burgers, flatbreads, and pub fare (Brass Monkey).\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://www.google.com/maps/dir//207+W+14th+St,+New+York,+NY+10011/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259bde7aeae67:0x208885887e95659c?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://ilovecoppelia.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//31+8th+Ave,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259957d5092bd:0x6e0cd41bbb63ea30?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://tavernonjane.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//55+Little+W+12th+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259c044713729:0x51cecff240c05a5f?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://brassmonkeynyc.com/",
+        "title": "Website"
+      }
+    ],
+    "places": [
+      {
+        "name": "Coppelia",
+        "address": "207 W 14th St"
+      },
+      {
+        "name": "Tavern On Jane",
+        "address": "31 8th Ave"
+      },
+      {
+        "name": "Brass Monkey",
+        "address": "55 Little W 12th St"
+      }
+    ],
+    "fetched_at": "2026-12-13T07:45:31.896Z"
+  }
+}

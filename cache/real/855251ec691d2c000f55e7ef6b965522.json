@@ -1,0 +1,79 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "date night restaurants in the Meatpacking District open late",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+      "latitude": 40.7406,
+      "longitude": -74.008,
+      "radius": 1000
+    },
+    "run": 2,
+    "asOf": "2026-12-13"
+  },
+  "saved_at": "2026-12-13T07:46:02.552Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "date night restaurants in the Meatpacking District open late",
+    "run": 2,
+    "text": "For a late date night in or right around the Meatpacking District, these spots stay open past typical dinner hours and set a great mood:\n\nOpen 6:00 PM–4:00 AM daily, with the kitchen serving late-night plates like steak tartare and bone marrow poppers until 3:00 AM. Dimly lit, romantic, and lively—check out Employees Only for reservations.\n\nA classic, buzzy French bistro open until 11:00 PM Sunday–Thursday and 12:00 AM Friday–Saturday. Great for late steak frites, moules frites, or a nightcap at the zinc bar; see hours and booking details on Pastis NYC.\n\nOpen until 11:00 PM Sunday–Wednesday and 12:00 AM Thursday–Saturday, blending steaks, seafood, and late-night DJ energy. Check times and late happy hour details at STK Steakhouse.\n\nOpen late (12:00 AM Sunday, 4:00 AM Wednesday–Saturday). More of a rooftop lounge/dance spot with skyline views and small bites/crêpes than a traditional sit-down dinner—visit Le Bain if you want late drinks and music after eating elsewhere.\n\nTo narrow down the best spot for your night, share:\n\n- How late you plan to eat or drink\n- Vibe you want (cozy bistro, upscale lounge, or high-energy nightlife)\n- Budget or food preferences\n\nI can tailor the top pick and check what fits your timing.\n\nTo get more features, update your settings\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://www.google.com/maps/dir//510+Hudson+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25993546b3b2f:0x1e3586172610674e?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://www.employeesonlynyc.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//52+Gansevoort+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259bff5c54ff1:0x283591a50cf2a14d?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://pastisnyc.com/?utm_source=GoogleBusinessProfile&utm_medium=Website&utm_campaign=MapLabs",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//412+W+15th+St,+New+York,+NY+10011/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259c012e7ed43:0xfd48015ba4abad66?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://stksteakhouse.com/location/nyc-chelsea/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//The+Standard,+High+Line,+848+Washington+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259c06677ef37:0xa4ce5b3f2e1e2aa7?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.lebainnewyork.com/?utm_source=google&utm_campaign=google_my_business&utm_medium=organic",
+        "title": "Website"
+      },
+      {
+        "url": "https://pastisnyc.com/",
+        "title": "Pastis NYC"
+      }
+    ],
+    "places": [
+      {
+        "name": "Employees Only",
+        "address": "· Closes 4 AM"
+      },
+      {
+        "name": "Pastis",
+        "address": "· Opens 10 AM"
+      },
+      {
+        "name": "STK Steakhouse",
+        "address": "· Opens 10 AM"
+      },
+      {
+        "name": "Le Bain",
+        "address": "· Closes 4 AM"
+      }
+    ],
+    "fetched_at": "2026-12-13T07:45:55.707Z"
+  }
+}

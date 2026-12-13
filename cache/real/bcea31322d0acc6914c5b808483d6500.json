@@ -1,0 +1,75 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "I'm looking for a good date night restaurant in the Meatpacking District that's open late. Where would you suggest?",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+      "latitude": 40.7406,
+      "longitude": -74.008,
+      "radius": 1000
+    },
+    "run": 0,
+    "asOf": "2026-12-13"
+  },
+  "saved_at": "2026-12-13T07:43:26.317Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "I'm looking for a good date night restaurant in the Meatpacking District that's open late. Where would you suggest?",
+    "run": 0,
+    "text": "For a late-night date in the Meatpacking District, Pastis is a classic, high-energy pick—it stays open until midnight on Fridays and Saturdays (11 PM Sunday–Thursday) with a buzzing dining room and great bar scene.\n\n#### Top Late-Night Date Spots\n\nPastis – Classic Parisian bistro on Gansevoort Street with warm lighting, a lively bar, and French staples like steak frites, moules frites, and French onion soup. Open until 11 PM Sun–Thu and midnight Fri–Sat.\n\nMēdüzā Mediterrania New York – Trendy Mediterranean spot on Hudson Street with a late-night lounge vibe and cocktails. Open until midnight Sun–Tue, 12:30 AM Wed–Thu, and 1:30 AM Fri–Sat (kitchen hours wrap up a bit earlier each night).\n\nBangkok Supper Club – Intimate yet lively Thai spot on Hudson Street (right on the edge of the district) known for bold small plates, curries, and creative cocktails. Open until 10:30 PM Sun–Thu and 11 PM Fri–Sat.\n\nSTK Steakhouse – Sleek, upbeat steakhouse on W 15th Street with a late-night lounge feel and late happy hour stretches. Open until 11 PM Sun–Wed and midnight Thu–Sat.\n\nTo narrow this down for you, let me know your preferred:\n\n- Vibe (cozy and intimate vs. loud, bustling, and scene-y)\n- Day of the week and rough arrival time\n- Budget or cuisine preferences\n\nTo get more features, update your settings\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://www.google.com/maps/dir//52+Gansevoort+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259bff5c54ff1:0x283591a50cf2a14d?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://pastisnyc.com/?utm_source=GoogleBusinessProfile&utm_medium=Website&utm_campaign=MapLabs",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//657+Hudson+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259220ba10179:0xaa90d62ae42cb2a6?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://restaurants.meduza33.com/en/meduza-mediterranean-cuisine/657-hudson-st-new-york/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//641+Hudson+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259350ea1dbbd:0xa4414d5a0ffb0e7a?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.bangkoksupperclubnyc.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//412+W+15th+St,+New+York,+NY+10011/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259c012e7ed43:0xfd48015ba4abad66?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://stksteakhouse.com/location/nyc-chelsea/",
+        "title": "Website"
+      }
+    ],
+    "places": [
+      {
+        "name": "Pastis",
+        "address": "52 Gansevoort St"
+      },
+      {
+        "name": "Mēdüzā Mediterrania New York",
+        "address": "657 Hudson St"
+      },
+      {
+        "name": "Bangkok Supper Club",
+        "address": "641 Hudson St"
+      },
+      {
+        "name": "STK Steakhouse",
+        "address": "412 W 15th St"
+      }
+    ],
+    "fetched_at": "2026-12-13T07:43:18.825Z"
+  }
+}

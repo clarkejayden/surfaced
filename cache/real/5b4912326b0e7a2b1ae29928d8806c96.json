@@ -1,0 +1,63 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "cheap eats in the Meatpacking District",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+      "latitude": 40.7406,
+      "longitude": -74.008,
+      "radius": 1000
+    },
+    "run": 2,
+    "asOf": "2026-12-13"
+  },
+  "saved_at": "2026-12-13T07:46:14.799Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "cheap eats in the Meatpacking District",
+    "run": 2,
+    "text": "You can grab solid, budget-friendly meals right in and around the Meatpacking District for around $10–$20 per person.\n\nCounter-serve Tijuana- and Baja-style seafood spot right next to Chelsea Market. Tacos run roughly $5–$6.25 each and ceviches start around $5.75–$7.75, making a full meal easy to keep under $20.\n\nCasual French baguette shop and crepe counter a short walk north of the district. Sandwiches (like Jambon Beurre or Le Parisien) run around $12–$19 and crepes are $7, though note they close at 5:00 PM.\n\nA bit further into Greenwich Village, this longtime classic serves filling falafel and shawarma sandwiches typically around $8–$12.50 and stays open late.\n\nIf you tell me a bit more about what you're looking for, I can narrow down the list:\n\n- Time of day (lunch, late-night, etc.)\n- Food preferences or dietary needs (seafood, vegetarian/vegan, sandwiches)\n- Willingness to walk (right inside Meatpacking vs. nearby Chelsea or Greenwich Village)\n\nTo get more features, update your settings\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://www.google.com/maps/dir//409+W+15th+St,+New+York,+NY+10011/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259bf68f0e5f9:0xfe6d36e788729964?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.losmariscos1.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//239+W+15th+St,+New+York,+NY+10011/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259f2e5a9ae49:0x32ba076e8331b6c6?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.lasandwicherienyc.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//119+MacDougal+St,+New+York,+NY+10012/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25991817682af:0xb8bb91865f939e8c?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.mamouns.com/location/mamouns-greenwich-village-nyc/",
+        "title": "Website"
+      }
+    ],
+    "places": [
+      {
+        "name": "Los Mariscos",
+        "address": "409 W 15th St"
+      },
+      {
+        "name": "La Sandwicherie Chelsea",
+        "address": "239 W 15th St"
+      },
+      {
+        "name": "Mamoun's Falafel",
+        "address": "119 MacDougal St"
+      }
+    ],
+    "fetched_at": "2026-12-13T07:46:09.638Z"
+  }
+}

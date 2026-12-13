@@ -1,0 +1,75 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "Where can I grab a quick lunch in the Meatpacking District. Give me a few options.",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+      "latitude": 40.7406,
+      "longitude": -74.008,
+      "radius": 1000
+    },
+    "run": 0,
+    "asOf": "2026-12-13"
+  },
+  "saved_at": "2026-12-13T07:44:10.749Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "Where can I grab a quick lunch in the Meatpacking District. Give me a few options.",
+    "run": 0,
+    "text": "For a quick lunch in and around the Meatpacking District, a few fast-casual and grab-and-go options include:\n\nA quick, gluten-free Korean spot inside the market serving hand-rolled kimbap, triangle rice balls, and bibimbap bowls (like spicy chicken or bulgogi beef). Great for grabbing food to go and eating near the High Line or Hudson River Park. Check out the Kimbap Lab menu and info.\n\nA cozy French sandwich shop just north of the district making baguette sandwiches (like jambon beurre, merguez, and truffle burrata), paninis, and crepes. Seating is tight, so it works best for takeout—just order ahead or build in extra time if the line is out the door. Browse options on La Sandwicherie NYC.\n\nRight in the heart of the Meatpacking District, this lobby lounge works well for a casual, drop-in lunch with melts, toasties (like a patty melt or turkey club), soups, and salads without needing a formal reservation. See details at The Living Room at The Standard.\n\nA little further uptown near Chelsea, this fast-casual spot uses touchscreen kiosks for quick ordering of customizable Mediterranean bowls, wraps, and crispy chicken. Visit Terra - Eat Better Food for more.\n\nIf you tell me your vibe (grab-and-go park bite vs. quick sit-down), budget, or any dietary preferences, I can narrow down the best spot for you.\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://www.google.com/maps/dir//Lower+Level,+75+9th+Ave,+New+York,+NY+10011/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c2590e7f4a26eb:0x59185b060fff8e39?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://www.kimbaplab.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//239+W+15th+St,+New+York,+NY+10011/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259f2e5a9ae49:0x32ba076e8331b6c6?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.lasandwicherienyc.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//848+Washington+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259000500626d:0xf2cd563def7c300d?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.standardhotels.com/new-york/features/the-living-room",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//124+7th+Ave,+New+York,+NY+10011/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c2594c96fc54bb:0x6eb72a298bf87990?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://terra-ny.com/",
+        "title": "Website"
+      }
+    ],
+    "places": [
+      {
+        "name": "Kimbap Lab",
+        "address": "Lower Level, 75 9th Ave"
+      },
+      {
+        "name": "La Sandwicherie",
+        "address": "239 W 15th St"
+      },
+      {
+        "name": "The Living Room at The Standard, High Line",
+        "address": "848 Washington St"
+      },
+      {
+        "name": "Terra - Eat Better Food",
+        "address": "124 7th Ave"
+      }
+    ],
+    "fetched_at": "2026-12-13T07:44:04.806Z"
+  }
+}

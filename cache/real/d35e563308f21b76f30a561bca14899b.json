@@ -1,0 +1,75 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "date night restaurants in the Meatpacking District that take reservations",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+      "latitude": 40.7406,
+      "longitude": -74.008,
+      "radius": 1000
+    },
+    "run": 2,
+    "asOf": "2026-12-13"
+  },
+  "saved_at": "2026-12-13T07:46:03.074Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "date night restaurants in the Meatpacking District that take reservations",
+    "run": 2,
+    "text": "Here are a few great date night spots in and around the Meatpacking District that take reservations:\n\nSirrah (1 Little W 12th St) — A moody French steakhouse with velvet drapes and chandeliers, serving dry-aged steaks, steak tartare, and a four-course prix fixe with unlimited fries. Dinner reservations are recommended; typical range is $100+.\n\nSalinas Restaurant (136 9th Ave, just north in West Chelsea) — Dimly lit and intimate with a glass-roofed garden space, offering coastal Spanish small plates, paella, and cocktails. Reservations are accepted and strongly recommended (typically 90-minute dining windows); typical range is $50–$100.\n\nFelice on Hudson (615 Hudson St, right on the edge of the Meatpacking District/West Village) — Cozy, candlelit Tuscan-inspired spot with exposed brick, handmade pasta like carbonara, and an extensive Italian wine list. Dinner reservations are recommended; typical range is $30–$90.\n\nChelsea Living Room (243 W 14th St) — An intimate, lounge-style bistro with cozy booths, dim lighting, cocktails, and dishes like caviar spaghetti and lobster pasta. Accepts reservations; typical range is $100+.\n\nWant to narrow this down by cuisine, budget, or a specific night?\n\nTo get more features, update your settings\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://www.google.com/maps/dir//1+Little+W+12th+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259e78625555d:0xc21dc75b1665c154?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://sirrahny.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//136+9th+Ave,+New+York,+NY+10011/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259b92fa3c71d:0xb8dbc9965cf2d536?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://www.salinasnyc.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//615+Hudson+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25932896b79cb:0x18de14309e1cd173?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.felicerestaurants.com/felice-hudson/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//243+W+14th+St,+New+York,+NY+10011/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25900ef3d490f:0x3f64ec858a3d8440?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.chelsealivingroomnyc.com/",
+        "title": "Website"
+      }
+    ],
+    "places": [
+      {
+        "name": "Sirrah",
+        "address": "1 Little W 12th St"
+      },
+      {
+        "name": "Salinas Restaurant",
+        "address": "136 9th Ave"
+      },
+      {
+        "name": "Felice on Hudson",
+        "address": "615 Hudson St"
+      },
+      {
+        "name": "Chelsea Living Room",
+        "address": "243 W 14th St"
+      }
+    ],
+    "fetched_at": "2026-12-13T07:45:57.789Z"
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "bars in the Meatpacking District that take reservations",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+      "latitude": 40.7406,
+      "longitude": -74.008,
+      "radius": 1000
+    },
+    "run": 0,
+    "asOf": "2026-12-13"
+  },
+  "saved_at": "2026-12-13T07:44:22.751Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "bars in the Meatpacking District that take reservations",
+    "run": 0,
+    "text": "Several bars and lounges in and right around NYC's Meatpacking District take reservations:\n\nCommon Ground Bar (63 Gansevoort St) — A skylit bar and lounge with patio seating, cocktails, beer, and group-friendly tables; reservations are recommended via their site.\n\nThe Standard Grill (848 Washington St) — Set under the High Line inside The Standard hotel with a lively bar, full dining room, and sidewalk seating; advance reservations are recommended for tables.\n\nDo Not Disturb (285 W 12th St, just south in the West Village) — An intimate cocktail lounge and speakeasy offering table and dining reservations alongside walk-in bar seating.\n\nIf you have a specific vibe, group size, or night in mind, let me know and I can help narrow it down.\n\nTo get more features, update your settings\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://m.yelp.com/search?cflt=lounges&find_loc=Meatpacking+District%2C+Manhattan%2C+NY",
+        "title": "THE BEST 10 LOUNGES NEAR MEATPACKING DISTRICT ... - Yelp"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//63+Gansevoort+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259c011c808af:0xad6cc888adc3a816?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://commongroundnyc.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//The+Standard,+High+Line,+848+Washington+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259c06677ef37:0x5707f22fe7137aa2?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.thestandardgrill.com/?utm_source=google&utm_campaign=google_my_business&utm_medium=organic",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//285+W+12th+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c2594dd082f3d5:0x39066a8ad806ac69?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://www.dnd-nyc.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.commongroundnyc.com/",
+        "title": "their site"
+      }
+    ],
+    "places": [
+      {
+        "name": "Common Ground Bar",
+        "address": "63 Gansevoort St"
+      },
+      {
+        "name": "The Standard Grill",
+        "address": "The Standard, High Line, 848 Washington St"
+      },
+      {
+        "name": "Do Not Disturb",
+        "address": "285 W 12th St"
+      }
+    ],
+    "fetched_at": "2026-12-13T07:44:17.042Z"
+  }
+}

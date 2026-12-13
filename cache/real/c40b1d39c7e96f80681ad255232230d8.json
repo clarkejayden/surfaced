@@ -1,0 +1,55 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "Where can I grab a quick lunch in the Meatpacking District that's quiet enough to have a conversation. Give me a few options.",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+      "latitude": 40.7406,
+      "longitude": -74.008,
+      "radius": 1000
+    },
+    "run": 0,
+    "asOf": "2026-12-13"
+  },
+  "saved_at": "2026-12-13T07:44:17.040Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "Where can I grab a quick lunch in the Meatpacking District that's quiet enough to have a conversation. Give me a few options.",
+    "run": 0,
+    "text": "In Manhattan's Meatpacking District, finding a calm spot away from the usual street noise and weekend crowds is easiest if you aim for a slightly off-peak lunch window (like around 11:30 AM or after 1:30 PM). Here are two strong options that balance a relatively quick lunch with a quieter setting:\n\n#### Calm & Conversation-Friendly Options\n\n40A 10th Ave, New York, NY 10014\n\n- Quiet Atmosphere: Reviewers consistently describe the dining space and tea pavilion as a peaceful, tranquil retreat with soft music and plenty of room to actually hear each other talk.\n- Lunch & Pacing: Serves lunch with bansang sets, bulgogi, soups, and traditional teas; while it leans more sit-down and refined (typically around $50–$100 per person depending on what you order), its calm pace makes it easy to chat without shouting. Open Tue–Sun from 11:00 AM to 9:00 PM.\n\n99 Gansevoort St (First Floor), New York, NY 10014\n\n- Quick & Casual Lunch: Built for faster, lighter meals—think pastries, sandwiches (like their king oyster mushroom sandwich around $18), and casual café bites—with typical totals around $20–$30.\n- Conversation Factor: Because it's a café/bakery counter and seating area rather than a loud bar-scene room, going outside the busiest midday rush makes it a straightforward spot for a quick catch-up. Kitchen hours generally start at 10:30 AM (open daily, closing at 3:00 PM on Tuesdays, 6:00 PM most other days, and 10:00 PM on Fridays).\n\n| Spot | Best For | Typical Price | Hours |\n| --- | --- | --- | --- |\n| Genesis House | Quiet, elevated Korean lunch & tea | $50–$100 | Tue–Sun: 11 AM–9 PM |\n| Frenchette Bakery at the Whitney | Quick sandwiches, pastries & coffee | $20–$30 | Mon, Wed–Thu, Sat–Sun: 9 AM–6 PM; Tue: 9 AM–3 PM; Fri: 9 AM–10 PM (kitchen from 10:30 AM) |\n\nIf you share your target budget per person, day of the week/time window, and whether you prefer fast counter service or a relaxed sit-down meal, I can narrow this down to the closest match and check if there are any other low-key spots worth considering.\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://www.yelp.com/search?find_desc=Trendy+Quiet+Restaurants&find_loc=Meatpacking+District%2C+Manhattan%2C+NY",
+        "title": "Meatpacking District, Manhattan, NY"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//40A+10th+Ave,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259c390fd573f:0x21fc704b83214e60?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.genesishouse.com/us/en/nyc/index.html",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//99+Gansevoort+St+First+Floor,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c2593bb389af93:0x3d0791eb833ed8da?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.frenchettebakerywhitney.com/",
+        "title": "Website"
+      }
+    ],
+    "places": [
+      {
+        "name": "Genesis House",
+        "address": "40A 10th Ave"
+      },
+      {
+        "name": "Frenchette Bakery at the Whitney",
+        "address": "99 Gansevoort St First Floor"
+      }
+    ],
+    "fetched_at": "2026-12-13T07:44:10.750Z"
+  }
+}

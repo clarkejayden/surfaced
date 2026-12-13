@@ -1,0 +1,75 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "I want to go out for drinks with friends at a bar in the Meatpacking District that takes reservations. Which bars would you recommend?",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+      "latitude": 40.7406,
+      "longitude": -74.008,
+      "radius": 1000
+    },
+    "run": 0,
+    "asOf": "2026-12-13"
+  },
+  "saved_at": "2026-12-13T07:44:33.149Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "I want to go out for drinks with friends at a bar in the Meatpacking District that takes reservations. Which bars would you recommend?",
+    "run": 0,
+    "text": "If you’re looking for a spot in the Meatpacking District to grab drinks with friends and lock in a reservation ahead of time, here are a few solid options with different vibes:\n\nA lively bistro-bar right beneath the High Line with leather booths, strong cocktails, and a full raw bar and dinner menu if your group wants snacks or food. Reservations are strongly recommended for tables and booths (especially on weekends), while weekday happy hour bar seating (Mon–Fri, 4–6 PM) is first-come, first-served. You can check details on The Standard Grill website.\n\nA rooftop spot with skyline and High Line views, shareable bar bites, and signature cocktails, plus easy access to indoor mini-golf and other spots in the same building. Reviewers note it's accommodating for groups and easier to actually hold a conversation than some louder Meatpacking spots. Check out Rory's Rooftop Bar for hours and booking info.\n\nA supper-club-style lounge offering handcrafted cocktails, tapas-style small plates to share, and an energetic, higher-volume night-out atmosphere. More info is available on the Rojo Room website.\n\nA casual, high-energy bar with pitchers, cocktails, bar bites, and a party atmosphere that ramps up later in the night. Table reservations are available, though group table policies/minimums can vary at peak times, so it's worth confirming details directly on the Common Ground Bar website.\n\nDo you have a particular vibe in mind—like a cozy booth for catching up, a rooftop view, or a high-energy late-night scene—and roughly how many friends are going?\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://www.google.com/maps/dir//The+Standard,+High+Line,+848+Washington+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259c06677ef37:0x5707f22fe7137aa2?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.thestandardgrill.com/?utm_source=google&utm_campaign=google_my_business&utm_medium=organic",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//446+W+14th+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259b36678c5f1:0x9852ddeaf6a67b99?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://rorysrooftop.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//446+W+14th+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259fba1254cfb:0xaef72c3cc0b3c471?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.rojoroom.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//63+Gansevoort+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259c011c808af:0xad6cc888adc3a816?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://commongroundnyc.com/",
+        "title": "Website"
+      }
+    ],
+    "places": [
+      {
+        "name": "The Standard Grill",
+        "address": "The Standard, High Line, 848 Washington St"
+      },
+      {
+        "name": "Rory's Rooftop Bar",
+        "address": "446 W 14th St"
+      },
+      {
+        "name": "Rojo Room",
+        "address": "446 W 14th St"
+      },
+      {
+        "name": "Common Ground Bar",
+        "address": "63 Gansevoort St"
+      }
+    ],
+    "fetched_at": "2026-12-13T07:44:25.200Z"
+  }
+}

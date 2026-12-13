@@ -1,0 +1,63 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "I need a restaurant for a group dinner of about 8 people in the Meatpacking District that's quiet enough to have a conversation. What are my best options?",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+      "latitude": 40.7406,
+      "longitude": -74.008,
+      "radius": 1000
+    },
+    "run": 0,
+    "asOf": "2026-12-13"
+  },
+  "saved_at": "2026-12-13T07:44:02.735Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "I need a restaurant for a group dinner of about 8 people in the Meatpacking District that's quiet enough to have a conversation. What are my best options?",
+    "run": 0,
+    "text": "For a quiet group dinner of around 8 people in the Meatpacking District, Genesis House and The Mary Lane (right on the West Village border) stand out for keeping noise low enough to actually talk. Most of the neighborhood leans loud and clubby, so these are solid exceptions.\n\nGenesis House (40A 10th Ave): A spacious, calm Korean restaurant on the second floor with soft music and plenty of breathing room between tables so your group won't feel like you're shouting over a party scene. The menu leans into shareable regional Korean dishes (like bulgogi, galbijjim, and yukhwe) alongside cocktails by Bar Cham. Typically $50–$100+ per person, open Tue–Sun until 9:00 PM (kitchen/dining room).\n\nThe Mary Lane (99 Bank St): Tucked on a quiet cobblestone corner just north of the Meatpacking District, this seasonal American spot feels much more relaxed than the main avenues. They serve market-driven dishes like King Trumpet Mushroom Tartare, New York Strip Steak Frites, and sautéed salmon, and they offer private dining options in addition to main-room seating. Typically $40–$100 per person, open Tue–Sun for dinner (closes at 10:00 PM Tue–Sat, 9:00 PM Sun).\n\nThe Dining Room at RH Guesthouse New York (55 Gansevoort St): An intimate, design-forward spot on Gansevoort Street serving live-fire American fare like wagyu steak, whole branzino, and caviar starters. It's upscale and cozy—though peak weekend hours can pick up in volume, and groups over seven may be split or routed through group dining inquiries, so book ahead. Typically $100+ per person.\n\nQuick tip for 8 people: Call or email the restaurant directly rather than relying on standard online table search, especially if you want everyone at a single table instead of split tables or bar seating.\n\nTo help narrow this down or check availability, let me know:\n\n- Your target date and time\n- Preferred vibe and budget (casual bistro vs. splurge-worthy tasting/steakhouse)\n- Any dietary needs for the group\n\nTo get more features, update your settings\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://www.google.com/maps/dir//40A+10th+Ave,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259c390fd573f:0x21fc704b83214e60?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.genesishouse.com/us/en/nyc/index.html",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//99+Bank+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c2596adc65fabd:0xfcbb8a5e97323af4?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.themarylanenyc.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//55+Gansevoort+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259baaaa4d065:0x3732606948317214?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://rhguesthouse.com/diningroom",
+        "title": "Website"
+      }
+    ],
+    "places": [
+      {
+        "name": "Genesis House",
+        "address": "40A 10th Ave"
+      },
+      {
+        "name": "The Mary Lane",
+        "address": "99 Bank St"
+      },
+      {
+        "name": "The Dining Room at RH Guesthouse New York",
+        "address": "55 Gansevoort St"
+      }
+    ],
+    "fetched_at": "2026-12-13T07:43:56.367Z"
+  }
+}

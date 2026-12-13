@@ -1,0 +1,63 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "bars in the Meatpacking District with vegetarian options",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+      "latitude": 40.7406,
+      "longitude": -74.008,
+      "radius": 1000
+    },
+    "run": 2,
+    "asOf": "2026-12-13"
+  },
+  "saved_at": "2026-12-13T07:47:10.360Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "bars in the Meatpacking District with vegetarian options",
+    "run": 2,
+    "text": "Here are a few spots in and right around the Meatpacking District with solid bar programs and vegetarian bites:\n\nAn exposed-brick Italian spot with a lively bar, happy hour specials (Mon–Fri, 4–6 PM), and vegetarian staples like Eggplant Parmigiana, Cacio e Pepe, and Porcini Risotto. Check out their menu and hours on the Serafina Meatpacking website.\n\nA cozy Venezuelan spot with a dedicated bar area, craft cocktails, and vegetarian options like Tequeños, Tostones Vegetarianos, and Parrilla Vegetariana arepas. Browse offerings on the White Maize + website.\n\nA sleek, multi-level space with a rooftop lounge and full bar known for a trendy scene alongside vegetarian and vegan choices like Crispy Cauliflower and Mushroom Spaghetti. See details on the Catch NYC website.\n\nIf you share your preferred vibe (casual drinks, upscale cocktail lounge, or late-night spot) and any dietary extras (like vegan or gluten-free), I can help narrow down the best fit.\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://www.google.com/maps/dir//7+9th+Ave,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259c0099e6e47:0xf411458d82f39bb5?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.serafinarestaurant.com/meatpacking",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//228+W+18th+St,+New+York,+NY+10011/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25916f66ff543:0x7b493f73a53bde4d?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.whitemaizechelsea.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//21+9th+Ave,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259bf8beb1109:0xc0125ca4bb571bb5?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.catchrestaurants.com/location/catch-nyc/",
+        "title": "Website"
+      }
+    ],
+    "places": [
+      {
+        "name": "Serafina Meatpacking",
+        "address": "7 9th Ave"
+      },
+      {
+        "name": "White Maize +",
+        "address": "228 W 18th St"
+      },
+      {
+        "name": "Catch",
+        "address": "21 9th Ave"
+      }
+    ],
+    "fetched_at": "2026-12-13T07:47:04.632Z"
+  }
+}

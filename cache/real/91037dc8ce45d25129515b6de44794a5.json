@@ -1,0 +1,39 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "cheap eats in the Meatpacking District that take reservations",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+      "latitude": 40.7406,
+      "longitude": -74.008,
+      "radius": 1000
+    },
+    "run": 2,
+    "asOf": "2026-12-13"
+  },
+  "saved_at": "2026-12-13T07:46:20.056Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "cheap eats in the Meatpacking District that take reservations",
+    "run": 2,
+    "text": "For a budget-friendly spot in the Meatpacking District that takes reservations, SIMÒ PIZZA - MEATPACKING (90–92 Gansevoort St) is your best bet.\n\nA casual spot right across from the Whitney Museum serving Neapolitan-style pizzas and chopped salads. Pizzas and salads generally run around $17–$20, making it easy to eat well without splurging compared to typical neighborhood prices. They accept reservations and offer indoor and patio seating, along with vegan and gluten-free options.\n\nMost other budget-friendly spots around the area—like Chelsea Market stalls or walk-up counters—tend to be first-come, first-served rather than taking reservations. If you're open to spending a bit more for a sit-down meal, Serafina Meatpacking (7 9th Ave) also takes reservations and has some mid-range pastas and happy hour options (Mon–Fri, 4–6 PM), though full meals climb higher.\n\nTo get more features, update your settings\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://www.google.com/maps/dir//90-92+Gansevoort+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25905b0f252f9:0x194beeb43d09013?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://simopizza.com/",
+        "title": "Website"
+      }
+    ],
+    "places": [
+      {
+        "name": "SIMÒ PIZZA - MEATPACKING",
+        "address": "90-92 Gansevoort St"
+      }
+    ],
+    "fetched_at": "2026-12-13T07:46:14.800Z"
+  }
+}

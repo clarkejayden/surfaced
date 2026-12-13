@@ -1,0 +1,63 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "bars in the Meatpacking District with vegetarian options",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+      "latitude": 40.7406,
+      "longitude": -74.008,
+      "radius": 1000
+    },
+    "run": 0,
+    "asOf": "2026-12-13"
+  },
+  "saved_at": "2026-12-13T07:44:20.936Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "bars in the Meatpacking District with vegetarian options",
+    "run": 0,
+    "text": "Here are a few spots in and right around the Meatpacking District where you can grab drinks and vegetarian food:\n\nLocated on the fourth floor above Puttery NYC with skyline views. They serve craft cocktails, mocktails, and shareable bar bites with meat-free options like black bean nachos, guacamole, and pasta dishes (such as pipette alla vodka). Check out Rory's Rooftop Bar for current hours and reservations.\n\nJust south of the Meatpacking District in the West Village, this Thai spot has a standout cocktail program and bar seating alongside a small selection of vegetarian/vegan dishes like grilled mushroom salad and sweet potato ice cream. See Bangkok Supper Club for details and booking.\n\nLocated slightly north in Chelsea, this cocktail bar leans into Spanish and Portuguese tapas with meat-free bites like patatas bravas, pan con tomate, olives, and truffle croquettes alongside signature drinks. Visit Seirēn for menu and hours info.\n\nIf you share a bit more about what you're looking for, I can help narrow this down:\n\n- Vibe & setting (lively rooftop, cozy cocktail lounge, dinner-focused)\n- Dietary strictness (strict vegetarian, vegan-friendly, or mixed group)\n- Timing (today, tonight, or a specific day/time)\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://www.google.com/maps/dir//446+W+14th+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259b36678c5f1:0x9852ddeaf6a67b99?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://rorysrooftop.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//641+Hudson+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259350ea1dbbd:0xa4414d5a0ffb0e7a?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.bangkoksupperclubnyc.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//94+7th+Ave,+New+York,+NY+10011/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c2595cc582333b:0x85e168e696c0dcad?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.seirennyc.com/",
+        "title": "Website"
+      }
+    ],
+    "places": [
+      {
+        "name": "Rory's Rooftop Bar",
+        "address": "446 W 14th St"
+      },
+      {
+        "name": "Bangkok Supper Club",
+        "address": "641 Hudson St"
+      },
+      {
+        "name": "Seirēn",
+        "address": "94 7th Ave"
+      }
+    ],
+    "fetched_at": "2026-12-13T07:44:14.698Z"
+  }
+}

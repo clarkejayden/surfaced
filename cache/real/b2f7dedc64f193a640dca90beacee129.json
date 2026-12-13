@@ -1,0 +1,42 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "I'm a student on a budget and want somewhere cheap to eat in the Meatpacking District that takes reservations. Any recommendations?",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+      "latitude": 40.7406,
+      "longitude": -74.008,
+      "radius": 1000
+    },
+    "run": 0,
+    "asOf": "2026-12-13"
+  },
+  "saved_at": "2026-12-13T07:43:42.810Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "I'm a student on a budget and want somewhere cheap to eat in the Meatpacking District that takes reservations. Any recommendations?",
+    "run": 0,
+    "text": "The Meatpacking District in NYC is mostly pricey lounges and upscale dining, so truly cheap sit-down spots that take reservations right inside the neighborhood are limited. Nearby budget-friendly options around Chelsea Market (like Big Tings at 75 9th Ave, where split bowls have run around $13 for two people) generally focus on counter service rather than traditional reservations, while spots like Genesis House (40A 10th Ave) take reservations but lean much higher-end (with tasting menus around $185 per person).\n\nA practical workaround if you want a reservation on a budget is to book slightly outside the immediate Meatpacking blocks—such as ZiZi (182 8th Ave in Chelsea), which takes reservations—or aim for lunch/happy hour deals and skip alcohol to keep tabs closer to $50 or less per person.\n\nShare your per-person budget, mealtime (lunch vs. dinner), and group size so I can help narrow down realistic options and reservation strategies near the Meatpacking District.\n\nTo get more features, update your settings\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://www.reddit.com/r/FoodNYC/comments/1dmv02u/recommendations_for_foodies_visiting_nyc_on_a/",
+        "title": "Recommendations for foodies visiting NYC on a budget. - Reddit"
+      },
+      {
+        "url": "https://www.facebook.com/groups/3135585626680301/posts/4043056592599862/",
+        "title": "What are good restaurants in New York City for $50 or less per ..."
+      },
+      {
+        "url": "https://www.opentable.com/r/genesis-house-restaurant-new-york",
+        "title": "Genesis House Restaurant - New York, NY | OpenTable"
+      },
+      {
+        "url": "https://zizinyc.com/reservations/",
+        "title": "ZIZI NYC"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-13T07:43:37.209Z"
+  }
+}

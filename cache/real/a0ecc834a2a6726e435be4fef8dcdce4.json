@@ -1,0 +1,75 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "date night restaurants in the Meatpacking District that take reservations",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+      "latitude": 40.7406,
+      "longitude": -74.008,
+      "radius": 1000
+    },
+    "run": 1,
+    "asOf": "2026-12-13"
+  },
+  "saved_at": "2026-12-13T07:44:38.509Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "date night restaurants in the Meatpacking District that take reservations",
+    "run": 1,
+    "text": "Here are several date-night restaurants in and right around the Meatpacking District that take reservations:\n\nMoody, low-lit Mediterranean Spanish spot featuring a retractable-roof garden room, fireplace, and shareable plates like Pulpo con Cenizas, paella, and Basque cheesecake. Dinner reservations are recommended or required (90-minute dining limit applies; book via Salinas Restaurant). Typical price range: $50–$100.\n\nCozy Italian spot on the border of the Meatpacking District and West Village known for homemade pasta, tableside Bucatini Cacio e Pepe in a Pecorino wheel, and tableside tiramisu. Advance dinner reservations are recommended via Osteria Nonnino. Typical price range: $40–$100.\n\nWarm Tuscan-inspired Italian restaurant and wine bar with exposed brick, candlelit tables, handmade pastas, and an extensive Italian wine list. Reservations for the dining room can be made through Felice on Hudson. Typical price range: $30–$90.\n\nTwo-level Parisian-style bistro nearby in Chelsea serving classic French dishes like steak frites, duck leg confit, and French onion soup, plus craft cocktails and a downstairs speakeasy. Dinner reservations are recommended through LOULOU. Typical price range: $31–$50 per person on average.\n\nTo get more features, update your settings\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://www.google.com/maps/dir//136+9th+Ave,+New+York,+NY+10011/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259b92fa3c71d:0xb8dbc9965cf2d536?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://www.salinasnyc.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//637+Hudson+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c2593ffb8575bb:0x595f97d975458948?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://www.osterianonnino.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//615+Hudson+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25932896b79cb:0x18de14309e1cd173?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.felicerestaurants.com/felice-hudson/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//176+8th+Ave,+New+York,+NY+10011/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259ca86d93f2d:0xe41155e89f119ee6?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.loulounyc.com/",
+        "title": "Website"
+      }
+    ],
+    "places": [
+      {
+        "name": "Salinas Restaurant",
+        "address": "136 9th Ave"
+      },
+      {
+        "name": "Osteria Nonnino",
+        "address": "637 Hudson St"
+      },
+      {
+        "name": "Felice on Hudson",
+        "address": "615 Hudson St"
+      },
+      {
+        "name": "LOULOU",
+        "address": "176 8th Ave"
+      }
+    ],
+    "fetched_at": "2026-12-13T07:44:33.151Z"
+  }
+}

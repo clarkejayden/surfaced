@@ -1,0 +1,47 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "cheap eats in the Meatpacking District that take reservations",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+      "latitude": 40.7406,
+      "longitude": -74.008,
+      "radius": 1000
+    },
+    "run": 0,
+    "asOf": "2026-12-13"
+  },
+  "saved_at": "2026-12-13T07:43:36.595Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "cheap eats in the Meatpacking District that take reservations",
+    "run": 0,
+    "text": "Finding true \"cheap eats\" in the Meatpacking District that also take standard table reservations is tricky—most of the lowest-priced spots in the area (like SIMÒ Pizza, where pies run around $18–$20, or Feast on Us, with $15 lunch wraps and sandwiches) are casual walk-in spots rather than traditional reservation restaurants.\n\nFor a sit-down meal on the more reasonable end of the neighborhood spectrum where you can book a table, your best bet is:\n\nSerafina Meatpacking: Located at 7 9th Ave, this multi-story Italian spot offers thin-crust pizzas, salads, and pastas (several in the $27–$29 range). You can book a table through OpenTable, though note that parties of two and three are also welcome as walk-ins, and larger groups (6+) require a credit card hold.\n\nIf you're open to skipping reservations to keep the bill low, walking into SIMÒ Pizza (90-92 Gansevoort St) or Feast on Us (645 Hudson St, weekday lunch only) will save you the most money. Want help checking availability or looking at nearby West Village spots instead?\n\nTo get more features, update your settings\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://www.opentable.com/serafina-meatpacking",
+        "title": "Serafina Meatpacking Restaurant"
+      },
+      {
+        "url": "https://simopizza.com/",
+        "title": "SIMÒ Pizza"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//7+9th+Ave,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259c0099e6e47:0xf411458d82f39bb5?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.serafinarestaurant.com/meatpacking",
+        "title": "Website"
+      }
+    ],
+    "places": [
+      {
+        "name": "Serafina Meatpacking",
+        "address": "7 9th Ave"
+      }
+    ],
+    "fetched_at": "2026-12-13T07:43:30.355Z"
+  }
+}

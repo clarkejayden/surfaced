@@ -1,0 +1,99 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "quick lunch spots in the Meatpacking District",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+      "latitude": 40.7406,
+      "longitude": -74.008,
+      "radius": 1000
+    },
+    "run": 2,
+    "asOf": "2026-12-13"
+  },
+  "saved_at": "2026-12-13T07:46:51.446Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "quick lunch spots in the Meatpacking District",
+    "run": 2,
+    "text": "Fast, solid lunch spots in and around the Meatpacking District include LOS TACOS No.1, maman, Bonsignour, and Terra - Eat Better Food .\n\nFast, counter-style tacos with freshly pressed tortillas and grilled meats, open daily from 11 AM–10 PM.\n\nFrench-inspired café right near the High Line and Whitney with sandwiches, salads, quiche, and pastries; kitchen runs 8 AM–4 PM daily.\n\nSnug counter spot on the edge of the district serving baguette sandwiches, paninis, soups, and salads to go, open daily 8 AM–5 PM.\n\nFast-casual Mediterranean bowls, wraps, and crispy chicken with quick kiosk ordering, open daily 11:30 AM–9 PM.\n\nReliable burgers, fries, and shakes for a quick sit-down or grab-and-go bite, opening at 10 AM daily.\n\nGreat for a quick meat or pastrami sandwich if you're already browsing the market, open daily from 10 AM.\n\nIf you share your budget, dietary needs, or whether you want sit-down vs. grab-and-go, I can narrow this down to the best fit.\n\nTo get more features, update your settings\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://www.google.com/maps/dir//75+9th+Ave,+New+York,+NY+10011/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25b5ac3fc353f:0xfe04b102174ebfc0?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.lostacos1.com/location/los-tacos-chelsea-market/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//800+Washington+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c2590381553405:0xf86ec2722e609909?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://mamannyc.com/locations/meatpacking",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//35+Jane+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c2599562d4755d:0x3cfcc926a8aebb71?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.instagram.com/bonsignourcafe/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//124+7th+Ave,+New+York,+NY+10011/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c2594c96fc54bb:0x6eb72a298bf87990?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://terra-ny.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//820+Washington+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259be2d461dc7:0xb668445cb228a55e?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://shakeshack.com/?utm_source=google&utm_medium=listing",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//75+9th+Ave,+New+York,+NY+10011/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259bf144c69c3:0x4b088e920bc706d?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://www.dicksonsfarmstand.com/",
+        "title": "Website"
+      }
+    ],
+    "places": [
+      {
+        "name": "LOS TACOS No.1",
+        "address": "75 9th Ave"
+      },
+      {
+        "name": "maman",
+        "address": "800 Washington St"
+      },
+      {
+        "name": "Bonsignour",
+        "address": "35 Jane St"
+      },
+      {
+        "name": "Terra - Eat Better Food",
+        "address": "124 7th Ave"
+      },
+      {
+        "name": "Shake Shack Meatpacking District",
+        "address": "820 Washington St"
+      },
+      {
+        "name": "Dickson's Farmstand",
+        "address": "75 9th Ave"
+      }
+    ],
+    "fetched_at": "2026-12-13T07:46:45.163Z"
+  }
+}

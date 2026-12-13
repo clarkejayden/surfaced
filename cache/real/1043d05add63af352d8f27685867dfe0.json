@@ -1,0 +1,71 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "Where can I grab a quick lunch in the Meatpacking District with good vegetarian options. Give me a few options.",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+      "latitude": 40.7406,
+      "longitude": -74.008,
+      "radius": 1000
+    },
+    "run": 2,
+    "asOf": "2026-12-13"
+  },
+  "saved_at": "2026-12-13T07:47:02.089Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "Where can I grab a quick lunch in the Meatpacking District with good vegetarian options. Give me a few options.",
+    "run": 2,
+    "text": "Here are a few fast, casual spots in and right around the Meatpacking District with strong vegetarian options:\n\nCounter-service Mediterranean spot known for stuffed pitas and roasted veggies. Great vegetarian picks include the whole roasted baby cauliflower pita, wild mushrooms pita, falafel pita, and bag of green beans. Usually around $15–$25; open daily starting at 11 AM. Check out the Miznon official website for menu details.\n\nFast-casual Indian street food with quick counter/kiosk service. Standout vegetarian and vegan choices include palak patta chaat, pani puri, chana masala, and vegetable biryani. Typically $10–$20; open daily 11 AM–9 PM. More details are on the Chote Miya official website.\n\nCounter-serve organic bowl and grab-and-go spot nearby with clearly labeled vegetarian and vegan options. Good choices include the Quinoa Veggie Power Bowl, Seasonal Roasted Veggie Bowl, and Roasted Veggies & Tzatziki Bowl. Usually $20–$30; open Mon–Fri from 9 AM and weekends from 10 AM. Browse bowls on the Locanut official website.\n\nTiny grab-and-go lunch counter making fast sushi burritos and noodle soups. Vegetarian options include avocado or vegetable rolls/sticks and udon. Budget-friendly at roughly $10–$20, and open Mon–Fri from 11 AM–4 PM.\n\nIf you share any of these details, I can narrow down the best fit for your lunch:\n\n- Dine-in vs. takeout preference\n- Vegan or allergy needs (like gluten-free or nut-free)\n- Budget or exact arrival time\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://www.google.com/maps/dir//435+W+15th+St,+New+York,+NY+10011/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259bf5c1654f1:0xfe3413ce38f637bf?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://miznonusa.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//Chelsea+Market,+75+9th+Ave,+New+York,+NY+10011/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c2593139bf37b5:0x7c2ae856eb702590?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://www.chotemiya.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//361+W+17th+St,+New+York,+NY+10011/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c2597b417d095d:0xf715c6a6e4f1d746?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.locanut.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//267+W+17th+St,+New+York,+NY+10011/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259bea0104027:0xc0f2957358dfd6f?entry=s",
+        "title": "Directions"
+      }
+    ],
+    "places": [
+      {
+        "name": "Miznon",
+        "address": "435 W 15th St"
+      },
+      {
+        "name": "Chote Miya",
+        "address": "Chelsea Market, 75 9th Ave"
+      },
+      {
+        "name": "Locanut",
+        "address": "361 W 17th St"
+      },
+      {
+        "name": "Yummy Stick",
+        "address": "267 W 17th St"
+      }
+    ],
+    "fetched_at": "2026-12-13T07:46:55.869Z"
+  }
+}

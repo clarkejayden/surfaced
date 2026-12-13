@@ -1,0 +1,75 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "I want to go out for drinks with friends at a bar in the Meatpacking District. Which bars would you recommend?",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+      "latitude": 40.7406,
+      "longitude": -74.008,
+      "radius": 1000
+    },
+    "run": 2,
+    "asOf": "2026-12-13"
+  },
+  "saved_at": "2026-12-13T07:47:14.558Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "I want to go out for drinks with friends at a bar in the Meatpacking District. Which bars would you recommend?",
+    "run": 2,
+    "text": "Top bars in the Meatpacking District for hanging out with friends include Brass Monkey for a laid-back multi-level pub vibe, The Standard Biergarten for communal beers and games under the High Line, and Rory's Rooftop Bar for cocktails, views, and group activities.\n\nAn unpretentious three-story pub with 20 draft beers, plenty of bottled/canned options, classic bar food, and a seasonal roof deck—great for groups wanting a casual night without club velvet ropes. Check details on Brass Monkey.\n\nLocated beneath the High Line trestles with long communal benches, Ping-Pong, German drafts (16oz and liter pours), pretzels, and bratwurst for a lively, social group hangout. See hours and info at The Standard Biergarten.\n\nA rooftop spot with signature cocktails, shareable plates, skyline views, and easy access to indoor mini-golf and other spots in the same building if your group wants an activity. Browse the menu and booking options on Rory's Rooftop Bar.\n\nA high-floor cocktail bar at The Standard with sweeping city views and a more dressed-up atmosphere if you want a scenic drink.\n\nTo narrow this down for your group, let me know:\n\n- Preferred vibe (laid-back pub, lively beer hall, rooftop/views, or cocktail lounge)\n- Approximate group size and budget\n- Any food or activity preferences (like shareable bites, games, or dancing)\n\nI can point you to the best fit and highlight timing tips to avoid lines.\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://www.google.com/maps/dir//55+Little+W+12th+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259c044713729:0x51cecff240c05a5f?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://brassmonkeynyc.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//848+Washington+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259c06677ef37:0x89e03792aff2ef31?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.standardhotels.com/new-york/features/biergarten-nyc/?utm_source=google&utm_campaign=google_my_business&utm_medium=organic",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//446+W+14th+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259b36678c5f1:0x9852ddeaf6a67b99?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://rorysrooftop.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//The+Standard,+High+Line,+848+Washington+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259c067e6ab05:0x8da17043f7877003?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.thestandardevents.com/high-line#boom",
+        "title": "Website"
+      }
+    ],
+    "places": [
+      {
+        "name": "Brass Monkey",
+        "address": "55 Little W 12th St"
+      },
+      {
+        "name": "The Standard Biergarten",
+        "address": "848 Washington St"
+      },
+      {
+        "name": "Rory's Rooftop Bar",
+        "address": "446 W 14th St"
+      },
+      {
+        "name": "BOOM",
+        "address": "The Standard, High Line, 848 Washington St"
+      }
+    ],
+    "fetched_at": "2026-12-13T07:47:08.911Z"
+  }
+}

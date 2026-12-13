@@ -1,0 +1,91 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "date night restaurants in the Meatpacking District with vegetarian options",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+      "latitude": 40.7406,
+      "longitude": -74.008,
+      "radius": 1000
+    },
+    "run": 1,
+    "asOf": "2026-12-13"
+  },
+  "saved_at": "2026-12-13T07:44:38.547Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "date night restaurants in the Meatpacking District with vegetarian options",
+    "run": 1,
+    "text": " Several romantic, date-night-friendly restaurants right around the Meatpacking District (and into adjacent West Chelsea and the West Village) offer strong vegetarian menus alongside great drinks and ambiance .\n\n#### Quick Comparison\n\n| Restaurant | Cuisine & Vibe | Typical Price / Person | Vegetarian Standouts |\n| --- | --- | --- | --- |\n| Salinas Restaurant | Spanish Mediterranean; moody, romantic with fireplace & garden room | $50–$100 | Pan Tumaca, Coliflor ($19), vegetarian rice/tapas options |\n| The Mary Lane | New American; cozy, sunlit corner with a sky-lit outdoor tent | $40–$100 | King Trumpet Mushroom Tartare, Maitake ($38), Ricotta Cavatelli ($26) |\n| Nerea | Italian & Mediterranean; intimate, stylish spot with cocktails & wine | $40–$100 | Linguine cacio e pepe with truffle, Fritto Misto (veg), vegan options |\n| Palma | Organic Italian; candlelit, rustic-elegant with a courtyard garden | Varies (upscale Italian) | Ravioli Cacio e Pepe, Fettuccine ai Funghi e Tartufo, Carciofi Fritti |\n| Osteria 57 | Seafood & vegetarian Italian; cozy, romantic with two bars | $30–$90 | Grilled Maitake ($32), Paccheri Pomodoro Burrata ($25), Crispy Cauliflower |\n\n#### Top Picks & Why They Work for Date Night\n\n##### Spanish & Mediterranean (West Chelsea / Meatpacking Edge)\n\n- Date-night vibe: Dimly lit with cozy seating, a stone fireplace in the front terrace, and a retractable-roof garden room—intimate without feeling overly stiff.\n- Vegetarian options: Clearly marked vegetarian tapas and small plates (like Pan Tumaca and Coliflor at $19) that pair easily with shareable plates, wine, and cocktails. Note that reservation dining times can have 90-minute to 2-hour limits.\n\n##### New American & Italian (Nearby West Village / Meatpacking Border)\n\n- Date-night vibe: Warm, welcoming corner space with large windows, a lively bar, and an airy, sky-lit outdoor dining tent.\n- Vegetarian options: Plenty of seasonal farm-to-table choices—including King Trumpet Mushroom Tartare, Maitake ($38), and Ricotta Cavatelli ($26)—plus strong desserts like Olive Oil-Almond Cake.\n\n- Date-night vibe: Intimate and stylish with great cocktails, wine, and a relaxed energy that works well for sharing plates.\n- Vegetarian options: Known for accommodating vegetarian and vegan diners, with standouts like truffle linguine cacio e pepe and vegetarian fritto misto.\n\n- Date-night vibe: A classic, candlelit, rustic-elegant West Village staple featuring a hidden courtyard garden and 200-year-old carriage house spaces.\n- Vegetarian options: Clearly labeled vegetarian and vegan dishes, including Ravioli Cacio e Pepe, Fettuccine ai Funghi e Tartufo, and Carciofi Fritti (crispy artichokes).\n\n- Date-night vibe: Cozy, dimly lit rustic Italian spot with two bars, a strong wine/cocktail list, and an intimate atmosphere.\n- Vegetarian options: Its menu focuses on seafood and vegetarian dishes, making meat-free ordering effortless with items like Grilled Maitake ($32), Paccheri Pomodoro Burrata ($25), Spaghetti Cacio e Pepe ($26), and vegan Crispy Cauliflower.\n\nSpanish & Mediterranean\n\nNew American & Italian\n\nIf you share your target date or time, budget per person, and vibe preference (cozy and quiet vs. lively and cocktail-forward), I can narrow these down to the best fit and check availability.\n\nTo get more features, update your settings\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://m.yelp.com/search?find_desc=Romantic+Vegetarian+Restaurant&find_loc=New+York%2C+NY",
+        "title": "TOP 10 BEST Romantic Vegetarian Restaurant in New York, NY"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//136+9th+Ave,+New+York,+NY+10011/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259b92fa3c71d:0xb8dbc9965cf2d536?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://www.salinasnyc.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//99+Bank+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c2596adc65fabd:0xfcbb8a5e97323af4?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.themarylanenyc.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//89+Greenwich+Ave,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259830de8aa3f:0xe2f87365d4efc6e2?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.nereanyc.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//28+Cornelia+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25993b75afcc3:0xfbb05d3ab4816fa5?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.palmanyc.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//453+6th+Ave,+New+York,+NY+10011/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25996fc4503e7:0x9760794f08ff7774?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://www.osteria57.com/",
+        "title": "Website"
+      }
+    ],
+    "places": [
+      {
+        "name": "Salinas Restaurant",
+        "address": "136 9th Ave"
+      },
+      {
+        "name": "The Mary Lane",
+        "address": "99 Bank St"
+      },
+      {
+        "name": "Nerea",
+        "address": "89 Greenwich Ave"
+      },
+      {
+        "name": "Palma",
+        "address": "28 Cornelia St"
+      },
+      {
+        "name": "Osteria 57",
+        "address": "453 6th Ave"
+      }
+    ],
+    "fetched_at": "2026-12-13T07:44:31.778Z"
+  }
+}

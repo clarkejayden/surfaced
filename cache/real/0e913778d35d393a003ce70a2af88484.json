@@ -1,0 +1,75 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "I need a restaurant for a group dinner of about 8 people in the Meatpacking District that takes reservations. What are my best options?",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+      "latitude": 40.7406,
+      "longitude": -74.008,
+      "radius": 1000
+    },
+    "run": 2,
+    "asOf": "2026-12-13"
+  },
+  "saved_at": "2026-12-13T07:46:47.815Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "I need a restaurant for a group dinner of about 8 people in the Meatpacking District that takes reservations. What are my best options?",
+    "run": 2,
+    "text": "For a group dinner of about 8 people in the Meatpacking District that takes reservations, Estelle's, Serafina Meatpacking, The Standard Grill, and Catch are strong choices right in the neighborhood.\n\nA contemporary American spot on Gansevoort Plaza offering shareable plates, steaks, pasta, and craft cocktails. It accepts reservations, has a lively neighborhood feel, and offers private event space. Check Estelle's for booking details.\n\nA buzzy Italian option with pastas, pizzas, and group-friendly seating right on the plaza, plus private rooms for larger gatherings.\n\nA classic Meatpacking staple inside The Standard hotel with a broad American menu, steaks, and plenty of room to accommodate groups with a reservation.\n\nA high-energy spot built around shareable seafood, sushi, and steaks if your group wants a livelier night out.\n\nA quick tip for a party of 8: Many NYC spots cap standard online reservations at 4 to 6 people and route 7+ guests to a group/private dining inquiry or phone line. Booking early is especially helpful for a group this size.\n\nTo narrow down the best fit, share your:\n\n- Vibe & budget (casual pub, lively scene, or upscale; approximate per-person spend)\n- Food preferences or dietary needs (steaks, Italian, seafood, vegetarian/vegan options)\n- Target date and dinner time\n\nTo get more features, update your settings\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://www.google.com/maps/dir//18+9th+Ave,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259c3717e62ab:0x4db6f5084aedd923?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://estellesnyc.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//7+9th+Ave,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259c0099e6e47:0xf411458d82f39bb5?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.serafinarestaurant.com/meatpacking",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//The+Standard,+High+Line,+848+Washington+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259c06677ef37:0x5707f22fe7137aa2?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.thestandardgrill.com/?utm_source=google&utm_campaign=google_my_business&utm_medium=organic",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//21+9th+Ave,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259bf8beb1109:0xc0125ca4bb571bb5?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.catchrestaurants.com/location/catch-nyc/",
+        "title": "Website"
+      }
+    ],
+    "places": [
+      {
+        "name": "Estelle's",
+        "address": "18 9th Ave"
+      },
+      {
+        "name": "Serafina Meatpacking",
+        "address": "7 9th Ave"
+      },
+      {
+        "name": "The Standard Grill",
+        "address": "The Standard, High Line, 848 Washington St"
+      },
+      {
+        "name": "Catch",
+        "address": "21 9th Ave"
+      }
+    ],
+    "fetched_at": "2026-12-13T07:46:40.729Z"
+  }
+}

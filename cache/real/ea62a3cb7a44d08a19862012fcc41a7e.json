@@ -1,0 +1,63 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "bars in the Meatpacking District that take reservations",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+      "latitude": 40.7406,
+      "longitude": -74.008,
+      "radius": 1000
+    },
+    "run": 2,
+    "asOf": "2026-12-13"
+  },
+  "saved_at": "2026-12-13T07:47:10.897Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "bars in the Meatpacking District that take reservations",
+    "run": 2,
+    "text": "Several bars and bar-forward spots in the Meatpacking District take reservations:\n\nThe Standard Grill (848 Washington St): A lively hotel-set American bistro and bar right under the High Line with cocktails, wine, raw bar bites, and sidewalk seating. Reservations are strongly recommended for tables, especially for dinner and weekend brunch.\n\nPastis (52 Gansevoort St): A bustling Parisian-style brasserie and bar on Gansevoort Street known for cocktails, wine, and classic bistro plates. Reservations are available in advance, while bar seats are great for walk-ins.\n\nCommon Ground Bar (63 Gansevoort St): A casual, skylit café-bar with patio seating, cocktails, draft beers, and light bites. They take reservations Monday through Sunday via their website.\n\nIf you have a specific vibe in mind (like rooftop drinks, late-night dancing, or a quiet cocktail) or a date and group size, let me know and I can narrow it down.\n\nTo get more features, update your settings\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://www.google.com/maps/dir//The+Standard,+High+Line,+848+Washington+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259c06677ef37:0x5707f22fe7137aa2?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.thestandardgrill.com/?utm_source=google&utm_campaign=google_my_business&utm_medium=organic",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//52+Gansevoort+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259bff5c54ff1:0x283591a50cf2a14d?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://pastisnyc.com/?utm_source=GoogleBusinessProfile&utm_medium=Website&utm_campaign=MapLabs",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//63+Gansevoort+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259c011c808af:0xad6cc888adc3a816?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://commongroundnyc.com/",
+        "title": "Website"
+      }
+    ],
+    "places": [
+      {
+        "name": "The Standard Grill",
+        "address": "The Standard, High Line, 848 Washington St"
+      },
+      {
+        "name": "Pastis",
+        "address": "52 Gansevoort St"
+      },
+      {
+        "name": "Common Ground Bar",
+        "address": "63 Gansevoort St"
+      }
+    ],
+    "fetched_at": "2026-12-13T07:47:05.608Z"
+  }
+}

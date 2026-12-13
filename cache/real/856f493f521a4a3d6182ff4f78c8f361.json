@@ -1,0 +1,90 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "bars in the Meatpacking District open late",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+      "latitude": 40.7406,
+      "longitude": -74.008,
+      "radius": 1000
+    },
+    "run": 1,
+    "asOf": "2026-12-13"
+  },
+  "saved_at": "2026-12-13T07:45:43.517Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "bars in the Meatpacking District open late",
+    "run": 1,
+    "text": "Several spots in and right around the Meatpacking District stay open late for drinks and bites:\n\nDiner-style bar and restaurant serving Cuban classics like sandwiches, fries, and maduros late into the night.\n\nCasual neighborhood spot with a lively bar, comfort food like wings and burgers, and late-night hours.\n\nLaid-back lounge and bar right by the Meatpacking border that stays open late.\n\nJust south in the West Village, known for craft cocktails, a busy bar scene, and late-night service.\n\nHotel hub in the heart of the district featuring bar/lounge spaces and rooftop views.\n\nCheck current closing times and door/reservation policies before heading out, as late-night hours can shift by day of the week. You can browse more options on the Yelp Late Night Bars Near Meatpacking District guide.\n\nIf you'd like to narrow this down, let me know your preferred:\n\n- Vibe (divey pub, craft cocktails, hotel lounge, or late-night food)\n- Group size\n- Target closing time\n\nThat way I can point you toward the best fit for your night out.\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://m.yelp.com/search?find_desc=Late+Night+Bars+Or+Restaurants&find_loc=Meatpacking+District%2C+Manhattan%2C+NY",
+        "title": "Best Late Night Bars Or Restaurants near Meatpacking District ..."
+      },
+      {
+        "url": "https://www.google.com/maps/dir//207+W+14th+St,+New+York,+NY+10011/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259bde7aeae67:0x208885887e95659c?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://ilovecoppelia.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//31+8th+Ave,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259957d5092bd:0x6e0cd41bbb63ea30?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://tavernonjane.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//52+8th+Ave,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259be2b4a4b71:0x873e90b80c527de2?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.artbar.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//510+Hudson+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25993546b3b2f:0x1e3586172610674e?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://www.employeesonlynyc.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//18+9th+Ave,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259bf8ca84d13:0x72fc91b431114e39?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.gansevoorthotelgroup.com/gansevoort-meatpacking-nyc",
+        "title": "Website"
+      }
+    ],
+    "places": [
+      {
+        "name": "Coppelia",
+        "address": "207 W 14th St"
+      },
+      {
+        "name": "Tavern on Jane",
+        "address": "· Closes 4 AM"
+      },
+      {
+        "name": "Art Bar",
+        "address": "· Closes 4 AM"
+      },
+      {
+        "name": "Employees Only",
+        "address": "· Closes 4 AM"
+      },
+      {
+        "name": "Gansevoort Meatpacking"
+      }
+    ],
+    "fetched_at": "2026-12-13T07:45:39.427Z"
+  }
+}

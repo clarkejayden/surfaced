@@ -1,0 +1,87 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "I'm looking for a good date night restaurant in the Meatpacking District that takes reservations. Where would you suggest?",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+      "latitude": 40.7406,
+      "longitude": -74.008,
+      "radius": 1000
+    },
+    "run": 1,
+    "asOf": "2026-12-13"
+  },
+  "saved_at": "2026-12-13T07:44:46.149Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "I'm looking for a good date night restaurant in the Meatpacking District that takes reservations. Where would you suggest?",
+    "run": 1,
+    "text": " Pastis (52 Gansevoort St) is a standout date night option right in the Meatpacking District that takes reservations. It delivers warm lighting, lively tables, and classic French bistro comfort.\n\nOther great options in and right around the Meatpacking District include:\n\nSirrah (1 Little W 12th St) offers an upscale date night vibe with refined mains like steak and peppercorn sauce in a sleek Meatpacking setting.\n\nRH Rooftop Restaurant (9 9th Ave) blends dramatic architecture, natural light, and a serene atmosphere in the heart of the district.\n\nThe Champagne & Caviar Bar (55 Gansevoort St, inside RH Guesthouse) creates a glamorous, intimate jewel-box setting for champagne, caviar, and plush seating.\n\nEstelle's (18 9th Ave) brings contemporary American comfort food with elevated ingredients and a lively neighborhood energy.\n\nChelsea Living Room (243 W 14th St, just north of the district) leans into a cozy, dimly lit lounge vibe with cocktails, shareable bites, and late-night energy.\n\nIf you share a bit more about what you're looking for, I can narrow down the list to the best fit:\n\n- Vibe & noise level (intimate and quiet vs. buzzy and energetic)\n- Budget (casual splurge vs. high-end special occasion)\n- Cuisine preferences (French, steakhouse, small plates, etc.)\n\nTo get more features, update your settings\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://www.google.com/maps/dir//1+Little+W+12th+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259e78625555d:0xc21dc75b1665c154?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://sirrahny.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//9+9th+Ave,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259f337272b95:0x813d03ddbc95800f?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://www.rh.com/newyork/restaurant",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//55+Gansevoort+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259e1d0e7d993:0x3fa6c9f7520254e8?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://rhguesthouse.com/champagnecaviarbar",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//18+9th+Ave,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259c3717e62ab:0x4db6f5084aedd923?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://estellesnyc.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//243+W+14th+St,+New+York,+NY+10011/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25900ef3d490f:0x3f64ec858a3d8440?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.chelsealivingroomnyc.com/",
+        "title": "Website"
+      }
+    ],
+    "places": [
+      {
+        "name": "Sirrah",
+        "address": "1 Little W 12th St"
+      },
+      {
+        "name": "RH Rooftop Restaurant",
+        "address": "9 9th Ave"
+      },
+      {
+        "name": "The Champagne & Caviar Bar",
+        "address": "55 Gansevoort St"
+      },
+      {
+        "name": "Estelle's",
+        "address": "18 9th Ave"
+      },
+      {
+        "name": "Chelsea Living Room",
+        "address": "243 W 14th St"
+      }
+    ],
+    "fetched_at": "2026-12-13T07:44:40.359Z"
+  }
+}

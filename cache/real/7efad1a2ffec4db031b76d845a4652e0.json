@@ -1,0 +1,63 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "I'm looking for a good date night restaurant in the Meatpacking District that's quiet enough to have a conversation. Where would you suggest?",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+      "latitude": 40.7406,
+      "longitude": -74.008,
+      "radius": 1000
+    },
+    "run": 0,
+    "asOf": "2026-12-13"
+  },
+  "saved_at": "2026-12-13T07:43:30.353Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "I'm looking for a good date night restaurant in the Meatpacking District that's quiet enough to have a conversation. Where would you suggest?",
+    "run": 0,
+    "text": "For a quiet date night in or right on the edge of the Meatpacking District where you can actually hear each other talk, these spots stand out:\n\nGenesis House (40A 10th Ave): A calm, minimalist oasis on the second floor overlooking the Hudson River and Little Island. Diners consistently note the soft music and peaceful atmosphere that make it easy to chat without feeling crowded. It serves elevated, shareable regional Korean dishes (like bulgogi and galbijjim) alongside cocktails by Seoul's Bar Cham.\n\nFelice on Hudson (615 Hudson St): Just on the border where the Meatpacking District meets the West Village, this rustic Tuscan wine bar and restaurant features exposed brick, warm sconces, green velvet banquettes, and a relaxed pace. Handmade pastas, seasonal specials, and a strong Italian wine list anchor the menu.\n\nOsteria Nonnino (637 Hudson St): Tucked right at the edge of the Meatpacking District and West Village, this cozy Italian spot blends intimate seating, soft lighting, and classic homemade pasta with theatrical tableside touches like Cacio e Pepe tossed in a cheese wheel and tiramisu.\n\nSince the Meatpacking District can get lively on weekends, booking ahead or aiming for a slightly earlier seating helps keep the table relaxed.\n\nTo help narrow this down, let me know:\n\n- Cuisine or vibe preferences (e.g., pasta, Korean, wine bar, scenic views)\n- Budget per person\n- Day of the week you're planning to go\n\nI can tailor the pick to match your exact night.\n\nTo get more features, update your settings\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://www.google.com/maps/dir//40A+10th+Ave,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259c390fd573f:0x21fc704b83214e60?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.genesishouse.com/us/en/nyc/index.html",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//615+Hudson+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25932896b79cb:0x18de14309e1cd173?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.felicerestaurants.com/felice-hudson/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//637+Hudson+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c2593ffb8575bb:0x595f97d975458948?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://www.osterianonnino.com/",
+        "title": "Website"
+      }
+    ],
+    "places": [
+      {
+        "name": "Genesis House",
+        "address": "40A 10th Ave"
+      },
+      {
+        "name": "Felice on Hudson",
+        "address": "615 Hudson St"
+      },
+      {
+        "name": "Osteria Nonnino",
+        "address": "637 Hudson St"
+      }
+    ],
+    "fetched_at": "2026-12-13T07:43:25.361Z"
+  }
+}

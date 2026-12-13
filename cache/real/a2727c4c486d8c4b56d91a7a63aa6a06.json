@@ -1,0 +1,67 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "Where can I grab a quick lunch in the Meatpacking District that's quiet enough to have a conversation. Give me a few options.",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+      "latitude": 40.7406,
+      "longitude": -74.008,
+      "radius": 1000
+    },
+    "run": 2,
+    "asOf": "2026-12-13"
+  },
+  "saved_at": "2026-12-13T07:47:05.606Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "Where can I grab a quick lunch in the Meatpacking District that's quiet enough to have a conversation. Give me a few options.",
+    "run": 2,
+    "text": "For a quick, conversation-friendly lunch in the Meatpacking District in New York, NY, try Frenchette Bakery at the Whitney, Genesis House, or Maki A Mano .\n\n#### Quick & Quiet Lunch Options\n\n- Why it works: Flooded with natural light and geared toward a quick visit, it offers an easygoing spot for sandwiches, pastries, and light plates without the heavy nightlife energy of the surrounding blocks.\n- Good to know: Kitchen service starts at 10:30 AM, with prices typically running $20–$30 per person (sandwiches like the King Oyster Mushroom are around $18).\n\n- Why it works: Reviewers frequently highlight its calm, oasis-like atmosphere—especially around the tea pavilion—making it easy to talk without shouting.\n- Good to know: A nice fit if you want a peaceful, unhurried break in a modern space.\n\n- Why it works: Known for a clean, bright, minimalist dining room and low-key curated music that keeps the vibe relaxed and conversational.\n\n#### Quick Comparison\n\n| Spot | Address | Typical Price / Notes | Vibe |\n| --- | --- | --- | --- |\n| Frenchette Bakery at the Whitney | 99 Gansevoort St, 1st Fl | $20–$30; kitchen opens 10:30 AM | Bright, casual, quick-visit café |\n| Genesis House | 40A 10th Ave | Varies by menu/tea service | Calm, architectural, quiet oasis |\n| Maki A Mano | 435 W 15th St | Casual lunch pricing | Clean, minimal, low-key music |\n\n(Note: Many Meatpacking staples—like Pastis or Catch NYC—can get lively and loud at peak hours, so sticking to bakery/café spots or going slightly off-peak helps keep things quiet.)\n\nIf you share your target budget, preferred cuisine, or approximate lunch time, I can narrow down the best spot and check hours for that day.\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://www.yelp.com/search?find_desc=Trendy+Quiet+Restaurants&find_loc=Meatpacking+District%2C+Manhattan%2C+NY",
+        "title": "Meatpacking District, Manhattan, NY"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//99+Gansevoort+St+First+Floor,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c2593bb389af93:0x3d0791eb833ed8da?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.frenchettebakerywhitney.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//40A+10th+Ave,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259c390fd573f:0x21fc704b83214e60?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.genesishouse.com/us/en/nyc/index.html",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//435+W+15th+St,+New+York,+NY+10011/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259006c043b69:0xbbc286194ce7567b?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://www.makiamano.nyc/",
+        "title": "Website"
+      }
+    ],
+    "places": [
+      {
+        "name": "Frenchette Bakery at the Whitney",
+        "address": "99 Gansevoort St First Floor"
+      },
+      {
+        "name": "Genesis House",
+        "address": "40A 10th Ave"
+      },
+      {
+        "name": "Maki A Mano",
+        "address": "435 W 15th St"
+      }
+    ],
+    "fetched_at": "2026-12-13T07:46:59.255Z"
+  }
+}

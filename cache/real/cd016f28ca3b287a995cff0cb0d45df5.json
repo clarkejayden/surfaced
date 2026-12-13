@@ -1,0 +1,63 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "Where can I grab a quick lunch in the Meatpacking District with good vegetarian options. Give me a few options.",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+      "latitude": 40.7406,
+      "longitude": -74.008,
+      "radius": 1000
+    },
+    "run": 1,
+    "asOf": "2026-12-13"
+  },
+  "saved_at": "2026-12-13T07:45:39.425Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "Where can I grab a quick lunch in the Meatpacking District with good vegetarian options. Give me a few options.",
+    "run": 1,
+    "text": "You can grab a quick vegetarian lunch in or right next to the Meatpacking District at Miznon, Chote Miya, or Cafe Luna West Village .\n\nMiznon (435 W 15th St) serves counter-style Mediterranean stuffed pitas with lots of vegetarian and vegan options. Look for the wild mushrooms pita, falafel pita, falafel burger, or whole roasted baby cauliflower and green beans. Open 11:00 AM–9:00 PM Sun–Thu and 11:00 AM–10:00 PM Fri–Sat.\n\nChote Miya (75 9th Ave, inside Chelsea Market) offers fast counter service with Indian street food. Standout vegetarian and vegan choices include palak patta chaat, Bombay bhel, chana masala, paneer makhani, and vegetable biryani. Open 11:00 AM–9:00 PM daily.\n\nCafe Luna West Village (628 Hudson St, just south in the West Village) is a casual cafe with a dedicated vegetarian and vegan section, including grain bowls, sandwiches, shakshuka, and tofu scramble. Open 8:00 AM–5:00 PM Mon–Thu, 8:00 AM–7:00 PM Fri, 8:00 AM–12:00 AM Sat, and 8:00 AM–6:30 PM Sun.\n\nIf you tell me your preferred vibe (counter service, sit-down cafe, or market hall) or dietary needs (like vegan or gluten-free), I can help narrow down the best spot for you.\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://www.google.com/maps/dir//435+W+15th+St,+New+York,+NY+10011/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259bf5c1654f1:0xfe3413ce38f637bf?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://miznonusa.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//Chelsea+Market,+75+9th+Ave,+New+York,+NY+10011/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c2593139bf37b5:0x7c2ae856eb702590?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://www.chotemiya.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//628+Hudson+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c2596fcedfcf91:0xf0952161b4afbde?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://www.cafelunanewyork.com/",
+        "title": "Website"
+      }
+    ],
+    "places": [
+      {
+        "name": "Miznon",
+        "address": "435 W 15th St"
+      },
+      {
+        "name": "Chote Miya",
+        "address": "Chelsea Market, 75 9th Ave"
+      },
+      {
+        "name": "Cafe Luna West Village",
+        "address": "628 Hudson St"
+      }
+    ],
+    "fetched_at": "2026-12-13T07:45:33.520Z"
+  }
+}

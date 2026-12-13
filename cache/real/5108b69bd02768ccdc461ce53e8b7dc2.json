@@ -1,0 +1,83 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "bars in the Meatpacking District quiet enough to talk",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+      "latitude": 40.7406,
+      "longitude": -74.008,
+      "radius": 1000
+    },
+    "run": 0,
+    "asOf": "2026-12-13"
+  },
+  "saved_at": "2026-12-13T07:44:25.296Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "bars in the Meatpacking District quiet enough to talk",
+    "run": 0,
+    "text": "While much of the Meatpacking District leans loud and clubby at night, a few spots in and right along the edge of the neighborhood keep things low-key enough to actually hear your friends —especially earlier in the evening or on off-peak nights.\n\nRory's Rooftop Bar (446 W 14th St): A surprisingly low-key rooftop spot above Puttery NYC where reviewers note you can actually hold a conversation, with craft cocktails and casual shareable plates. It's much more chill earlier in the day or on weeknights than late on weekends.\n\nCommon Ground Bar (63 Gansevoort St): A cozy, skylit café-bar with patio seating right by the High Line. It's great for catching up in the afternoon or early evening, though music picks up and it gets livelier later in the night.\n\nThe Otheroom (143 Perry St): Just south of the Meatpacking District in the West Village, this dark, candlelit hideaway with a big back couch and beer/wine list is built for quiet, intimate chats.\n\nSerpentine (64 Greenwich Ave): A short walk into the West Village, offering a warm, unpretentious cocktail bar vibe with inventive drinks and hearty bites—best for a relaxed drink on weeknights or earlier in the evening before late-night crowds peak.\n\nSeirēn (94 7th Ave): Just north on the Chelsea border, this dimly lit cocktail bar leans into coastal drinks and Spanish/Portuguese small plates and conservas, making it a nice option for lingering over a drink and bites.\n\nTo help narrow this down, let me know your:\n\n- Day of the week and time of day you plan to go\n- Vibe preference (rooftop, wine/beer lounge, craft cocktails, or food-focused)\n- Group size\n\nSharing these details lets me point you to the spots that stay quietest at your exact time and set up a table if needed.\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://www.google.com/maps/dir//446+W+14th+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259b36678c5f1:0x9852ddeaf6a67b99?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://rorysrooftop.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//63+Gansevoort+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259c011c808af:0xad6cc888adc3a816?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://commongroundnyc.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//143+Perry+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259eb69f2f8c1:0xe4a4a0af51c4354c?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//64+Greenwich+Ave,+New+York,+NY+10011/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259ad30124827:0xbcf2580076487f47?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.serpentinenyc.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//94+7th+Ave,+New+York,+NY+10011/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c2595cc582333b:0x85e168e696c0dcad?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.seirennyc.com/",
+        "title": "Website"
+      }
+    ],
+    "places": [
+      {
+        "name": "Rory's Rooftop Bar",
+        "address": "446 W 14th St"
+      },
+      {
+        "name": "Common Ground Bar",
+        "address": "63 Gansevoort St"
+      },
+      {
+        "name": "The Otheroom",
+        "address": "143 Perry St"
+      },
+      {
+        "name": "Serpentine",
+        "address": "64 Greenwich Ave"
+      },
+      {
+        "name": "Seirēn",
+        "address": "94 7th Ave"
+      }
+    ],
+    "fetched_at": "2026-12-13T07:44:18.700Z"
+  }
+}

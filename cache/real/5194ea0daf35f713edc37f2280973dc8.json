@@ -1,0 +1,67 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "I'm looking for a good date night restaurant in the Meatpacking District with good vegetarian options. Where would you suggest?",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+      "latitude": 40.7406,
+      "longitude": -74.008,
+      "radius": 1000
+    },
+    "run": 0,
+    "asOf": "2026-12-13"
+  },
+  "saved_at": "2026-12-13T07:43:25.355Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "I'm looking for a good date night restaurant in the Meatpacking District with good vegetarian options. Where would you suggest?",
+    "run": 0,
+    "text": "For a date night in or right next to the Meatpacking District with standout vegetarian options, Serafina Meatpacking is right in the heart of the neighborhood, while Shukette (just north in Chelsea) and Wild (just south in the West Village) are strong nearby alternatives depending on the vibe you want.\n\n#### In the Meatpacking District\n\n- Date-night vibe: Cozy, romantic, and lively inside a multi-story exposed-brick townhouse with a strong cocktail and wine program.\n- Vegetarian options: Dedicated vegetarian and vegan dishes alongside classic pastas and pizzas—highlights include Eggplant Parmigiana ($27), Spaghetti Squash ($27, vegan), Ravioli Salvia (spinach & ricotta, $26), Ravioli Porcini ($27), and Risotto Porcini ($29).\n- Typical price range: $30–$90 per person.\n\n#### Just Outside the Meatpacking District\n\n- Date-night vibe: High-energy, warm, and buzzy—especially if you grab seats at the open-kitchen counter or enjoy sharing small plates.\n- Vegetarian options: Vegetable-forward Middle Eastern dishes where plants take center stage rather than feeling like an afterthought, such as Roasted Cauliflower ($18), Kataifi Wrapped Halloumi ($16), Beet Tzatziki ($12), Parsnip dip ($12), and house-baked breads/dips.\n- Typical price range: $50–$100 per person.\n\n- Date-night vibe: Intimate, rustic, and cozy with warm lighting.\n- Vegetarian options: Creative pizzas, pastas, and comfort plates (with a 100% gluten-free kitchen), including Butternut Squash Ravioli ($26), Poached Truffle White Pizza, and Veggie Burger ($25).\n- Typical price range: $20–$70 per person.\n\n| Restaurant | Neighborhood | Typical Price / Person | Rating | Standout Vegetarian Picks |\n| --- | --- | --- | --- | --- |\n| Serafina Meatpacking | Meatpacking District | $30–$90 | 4.2 ★ | Eggplant Parmigiana, Porcini Risotto, Spinach & Ricotta Ravioli |\n| Shukette | Chelsea (near Meatpacking) | $50–$100 | 4.8 ★ | Roasted Cauliflower, Kataifi Halloumi, Dips & Breads |\n| Wild | West Village (near Meatpacking) | $20–$70 | 4.6 ★ | Butternut Squash Ravioli, Truffle White Pizza |\n\nMeatpacking District\n\nNearby Options\n\nIf you'd like to narrow this down or check availability, let me know:\n\n- Preferred vibe (quiet and romantic vs. lively and buzzy)\n- Dietary preferences (such as vegan or gluten-free needs)\n- Target date, time, and budget\n\nI can help you pick the best fit and check reservation options around your plans.\n\nTo get more features, update your settings\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://www.yelp.com/search?find_desc=Vegetarian+Friendly&find_loc=Brooklyn%2C+NY",
+        "title": "Vegetarian Friendly Brooklyn, NY - Yelp"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//7+9th+Ave,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259c0099e6e47:0xf411458d82f39bb5?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.serafinarestaurant.com/meatpacking",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//230+9th+Ave,+New+York,+NY+10001/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259a8a3d9a6b9:0xa91f343a1ae86384?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://www.shukettenyc.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//535+Hudson+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25994b4f25379:0xfc3ba7dd257e3760?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.wildrestaurantnyc.com/",
+        "title": "Website"
+      }
+    ],
+    "places": [
+      {
+        "name": "Serafina Meatpacking",
+        "address": "7 9th Ave"
+      },
+      {
+        "name": "Shukette",
+        "address": "230 9th Ave"
+      },
+      {
+        "name": "Wild",
+        "address": "535 Hudson St"
+      }
+    ],
+    "fetched_at": "2026-12-13T07:43:19.758Z"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "I want to go out for drinks with friends at a bar in the Meatpacking District that's open late. Which bars would you recommend?",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+      "latitude": 40.7406,
+      "longitude": -74.008,
+      "radius": 1000
+    },
+    "run": 1,
+    "asOf": "2026-12-13"
+  },
+  "saved_at": "2026-12-13T07:45:50.880Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "I want to go out for drinks with friends at a bar in the Meatpacking District that's open late. Which bars would you recommend?",
+    "run": 1,
+    "text": "Here are a few solid late-night spots in and right around the Meatpacking District depending on the vibe your group wants:\n\n- Brass Monkey (55 Little W 12th St) — A laid-back, three-story neighborhood pub with an extensive beer list, casual bar food, and a rooftop deck. It stays open late (until 2:00 AM Sun–Tue, 3:00 AM Wed–Thu, and 4:00 AM Fri–Sat), making it a reliable choice for groups without strict club rules.\n- Do Not Disturb (285 W 12th St) — An intimate, understated lounge on the edge of the district focused on well-crafted cocktails and a relaxed late-night atmosphere (open until 12:00 AM Sun–Wed and 1:00 AM Thu–Sat).\n- The Tippler (425 W 15th St) — A tucked-away basement lounge with a cozy, moody aesthetic that stays open until 3:00 AM on Fridays and Saturdays (and 12:00 AM Sun–Thu).\n- The Standard Biergarten (848 Washington St) — Located under the High Line with German beers, pretzels, sausages, and Ping-Pong tables. It's lively and social, staying open until 2:00 AM on Fridays and Saturdays (11:00 PM Sun and Wed–Thu).\n\nTip: Weekend nights after 11:00 PM can get packed and draw lines at casual favorites like Brass Monkey and The Standard Biergarten, so arriving a bit earlier or having a backup nearby is usually a smart move.\n\nAI can make mistakes, so double-check responses",
+    "citations": [],
+    "places": [],
+    "fetched_at": "2026-12-13T07:45:45.441Z"
+  }
+}

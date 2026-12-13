@@ -1,0 +1,79 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "restaurants for a group of 8 in the Meatpacking District quiet enough to talk",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+      "latitude": 40.7406,
+      "longitude": -74.008,
+      "radius": 1000
+    },
+    "run": 0,
+    "asOf": "2026-12-13"
+  },
+  "saved_at": "2026-12-13T07:43:59.493Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "restaurants for a group of 8 in the Meatpacking District quiet enough to talk",
+    "run": 0,
+    "text": "In the Meatpacking District, finding a spot for 8 where you can actually hear each other takes some planning—many spots lean loud and nightlife-heavy, and larger tables often come with special booking rules.\n\nA few options in and right along the edge of the Meatpacking District work well for conversation and groups of 8:\n\nThe Dining Room at RH Guesthouse New York (55 Gansevoort St) offers a cozy, dimly lit, design-forward dining room serving live-fire American dishes, steaks, and caviar. Guests often praise it as a comfortable spot for catching up with friends, though groups over seven may be split across tables or require emailing for group dining arrangements (GHNYDR@rh.com). Check details on the RH Guesthouse Dining Room site.\n\nRH Rooftop Restaurant at RH New York (9 9th Ave) features a glass-enclosed, chandelier-lit atrium with fountains and greenery, giving you a calmer, more relaxed backdrop than street-level nightlife. Note that parties of 7 to 12 are typically split across two nearby tables rather than seated at one single table. You can view hours and booking details via RH Rooftop Restaurant.\n\nOsteria Nonnino (637 Hudson St, right where the Meatpacking District meets the West Village) is a family-run Italian spot known for a cozy, intimate vibe, homemade pasta, and tableside cacio e pepe and tiramisu. Book ahead for a group of 8, and consider an earlier seating before peak dinner rush. Details are on Osteria Nonnino.\n\nEstelle’s (18 9th Ave) blends a dark, upscale dining room with a neighborhood feel, serving comfort classics, steaks, and cocktails with private/group options available. Aim for an earlier dinner or weekday evening if keeping background noise down is a priority. See more at Estelle's.\n\nQuick tips for a group of 8 in Meatpacking:\n\n- Book early or off-peak: Friday and Saturday nights get crowded quickly across the neighborhood. Earlier seatings (around 5:30 PM–6:30 PM) or weeknights are usually much easier for conversation.\n- Ask about table layout: Many NYC restaurants split parties of 8 across two adjacent tables or require calling/emailing rather than instant online booking.\n\nIf you share a bit more about your plans, I can narrow down the best fit and check options:\n\n- Meal and vibe (sit-down dinner, brunch, casual vs. upscale)\n- Day of the week and rough budget per person\n- Whether everyone needs to sit at one single table\n\nTo get more features, update your settings\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://osterianonnino.com/",
+        "title": "Italian Food, Homemade Pasta - Osteria Nonnino - Manhattan, New ..."
+      },
+      {
+        "url": "https://www.google.com/maps/dir//55+Gansevoort+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259baaaa4d065:0x3732606948317214?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://rhguesthouse.com/diningroom",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//9+9th+Ave,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259f337272b95:0x813d03ddbc95800f?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://request.usestring.ai/v1/search/link/v1.eyJwIjoiL2dvdG8_dXJsPUNBRVNYd0hFSWtYWFhka0ZpLWxOUlgybGN3VVJadUlKei02aFZVaTgzeDZqNVByaUxIWTNjRHJOb2x0TzNLT3Z4NXpaQjk0NFJsVnBweW96d3o5MEd1OERJc2VVcmtXSFhtOWo5RE5YNnFSbHNyZmd5SW1xczRfNVI5RUJzVEJ3V0tyWCIsImMiOiJ1cyIsInQiOjE3OTcxNDc4MzR9.4DWIs-Ogh4-UDIVfUicpvA",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//637+Hudson+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c2593ffb8575bb:0x595f97d975458948?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://www.osterianonnino.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//18+9th+Ave,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259c3717e62ab:0x4db6f5084aedd923?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://estellesnyc.com/",
+        "title": "Website"
+      }
+    ],
+    "places": [
+      {
+        "name": "The Dining Room at RH Guesthouse New York",
+        "address": "55 Gansevoort St"
+      },
+      {
+        "name": "RH Rooftop Restaurant at RH New York",
+        "address": "9 9th Ave"
+      },
+      {
+        "name": "Osteria Nonnino",
+        "address": "637 Hudson St"
+      },
+      {
+        "name": "Estelle’s",
+        "address": "18 9th Ave"
+      }
+    ],
+    "fetched_at": "2026-12-13T07:43:47.145Z"
+  }
+}

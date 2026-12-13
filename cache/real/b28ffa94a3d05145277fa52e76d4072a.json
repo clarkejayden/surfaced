@@ -1,0 +1,63 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "I'm looking for a good date night restaurant in the Meatpacking District that's quiet enough to have a conversation. Where would you suggest?",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+      "latitude": 40.7406,
+      "longitude": -74.008,
+      "radius": 1000
+    },
+    "run": 1,
+    "asOf": "2026-12-13"
+  },
+  "saved_at": "2026-12-13T07:44:52.528Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "I'm looking for a good date night restaurant in the Meatpacking District that's quiet enough to have a conversation. Where would you suggest?",
+    "run": 1,
+    "text": " Felice on Hudson is a strong choice right next to the Meatpacking District for an intimate, unhurried dinner where you can actually hear each other talk. True Meatpacking spots lean loud and high-energy, so stepping just across the border into the adjacent West Village gives you much calmer rooms.\n\nA cozy Tuscan-inspired spot with exposed brick, green velvet banquettes, candlelight, and a relaxed pace that doesn't rush tables. Guests highlight the handmade pasta, wine list, and unhurried vibe—check out Felice on Hudson for menus and reservations.\n\nTucked into a historic brownstone basement with dim, moody lighting and candlelit tables. It feels like a quiet escape for pasta and seafood; you can view details and book through Alice.\n\nA classic, old-New York special-occasion pick with fireplaces, candlelight, and live piano. It leans formal and pricey ($100+), so reserve ahead at One if by Land, Two if by Sea if you want something traditional.\n\nTo narrow this down to the exact right spot, let me know your:\n\n- Budget or price range per person\n- Cuisine or drink preferences\n- Vibe (cozy neighborhood bistro vs. formal special occasion)\n\nI can recommend the best match and help check availability for your night.\n\nTo get more features, update your settings\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://www.google.com/maps/dir//615+Hudson+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25932896b79cb:0x18de14309e1cd173?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.felicerestaurants.com/felice-hudson/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//126+W+13th+St,+New+York,+NY+10011/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c2599624f9130d:0x36e2d1c44a1cbbeb?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://www.alicenyc.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//17+Barrow+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259938fdac797:0x4e32d9fa927cb0b9?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://www.oneifbyland.com/",
+        "title": "Website"
+      }
+    ],
+    "places": [
+      {
+        "name": "Felice on Hudson",
+        "address": "615 Hudson St"
+      },
+      {
+        "name": "Alice",
+        "address": "126 W 13th St"
+      },
+      {
+        "name": "One if by Land, Two if by Sea",
+        "address": "17 Barrow St"
+      }
+    ],
+    "fetched_at": "2026-12-13T07:44:44.189Z"
+  }
+}

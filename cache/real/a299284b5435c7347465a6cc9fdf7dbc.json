@@ -1,0 +1,75 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "I'm looking for a good date night restaurant in the Meatpacking District. Where would you suggest?",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+      "latitude": 40.7406,
+      "longitude": -74.008,
+      "radius": 1000
+    },
+    "run": 0,
+    "asOf": "2026-12-13"
+  },
+  "saved_at": "2026-12-13T07:43:27.338Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "I'm looking for a good date night restaurant in the Meatpacking District. Where would you suggest?",
+    "run": 0,
+    "text": "A great date night spot in the Meatpacking District is Sirrah (1 Little W 12th St) for a moody, stylish French steakhouse experience, or Osteria Nonnino (637 Hudson St) if you want cozy Italian with tableside pasta.\n\nA few strong options around the Meatpacking District fit different date night vibes:\n\nSirrah (1 Little W 12th St): A dimly lit, maximalist French steakhouse with chandeliers, velvet drapes, and supper-club energy. It offers dry-aged steaks, martinis, and a four-course prix fixe dinner with bottomless fries.\n\nOsteria Nonnino (637 Hudson St): A cozy, intimate corner spot right where the Meatpacking District meets the West Village. It is known for homemade pasta, tableside cacio e pepe tossed in a cheese wheel, and tableside tiramisu.\n\nEstelle's (18 9th Ave): A contemporary American spot on Gansevoort Plaza serving comfort classics like steak frites, seafood towers, and craft cocktails in a lively neighborhood setting.\n\nMēdüzā Mediterrania New York (657 Hudson St): A high-energy Mediterranean restaurant with a glass-enclosed atrium, cocktails, and live entertainment that shifts toward a late-night scene.\n\nIf you tell me a bit more about what you're looking for, I can narrow this down:\n\n- Vibe & noise level (quiet and candlelit vs. upbeat and lively)\n- Food & drink preferences (steakhouse, pasta, seafood, cocktails, wine)\n- Approximate budget\n\nTo get more features, update your settings\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://www.google.com/maps/dir//1+Little+W+12th+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259e78625555d:0xc21dc75b1665c154?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://sirrahny.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//637+Hudson+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c2593ffb8575bb:0x595f97d975458948?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://www.osterianonnino.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//18+9th+Ave,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259c3717e62ab:0x4db6f5084aedd923?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://estellesnyc.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//657+Hudson+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259220ba10179:0xaa90d62ae42cb2a6?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://restaurants.meduza33.com/en/meduza-mediterranean-cuisine/657-hudson-st-new-york/",
+        "title": "Website"
+      }
+    ],
+    "places": [
+      {
+        "name": "Sirrah",
+        "address": "1 Little W 12th St"
+      },
+      {
+        "name": "Osteria Nonnino",
+        "address": "637 Hudson St"
+      },
+      {
+        "name": "Estelle's",
+        "address": "18 9th Ave"
+      },
+      {
+        "name": "Mēdüzā Mediterrania New York",
+        "address": "657 Hudson St"
+      }
+    ],
+    "fetched_at": "2026-12-13T07:43:18.805Z"
+  }
+}

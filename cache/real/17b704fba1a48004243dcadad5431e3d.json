@@ -1,0 +1,63 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "Where can I grab a quick lunch in the Meatpacking District with good vegetarian options. Give me a few options.",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+      "latitude": 40.7406,
+      "longitude": -74.008,
+      "radius": 1000
+    },
+    "run": 0,
+    "asOf": "2026-12-13"
+  },
+  "saved_at": "2026-12-13T07:44:13.972Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "Where can I grab a quick lunch in the Meatpacking District with good vegetarian options. Give me a few options.",
+    "run": 0,
+    "text": "You can grab a fast, vegetarian-friendly lunch in or right next to the Meatpacking District at Chote Miya, Locanut, or maman .\n\nA fast, casual Indian street food counter with lots of vegetarian and vegan options. Look for Vegetable Biryani, Chana Masala, Palak Patta Chaat, or Magic Masala Fries. Check out Chote Miya for more details.\n\nA counter-serve spot right near the Meatpacking District and High Line offering customizable bowls, salads, and grab-and-go meals. Vegetarian standouts include the Quinoa Veggie Power Bowl, Seasonal Roasted Veggie Bowl, and Lemony Kale, Broccoli & Chickpea Salad. Visit Locanut to view the menu.\n\nA cozy café right in the Meatpacking District with quick lunch bites and great coffee. Good vegetarian picks include Elisa’s Mediterranean Harvest Bowl, Smashed Avocado Tartine, and pastries like their nutty chocolate chip cookie. See hours and options at maman.\n\nTo help narrow this down, let me know your:\n\n- Dining style (grab-and-go, quick counter seat, or market browse)\n- Dietary preferences (strictly vegan, gluten-free, or dairy-heavy)\n- Specific vibe or cuisine (bowls, sandwiches, street food, or café fare)\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://www.google.com/maps/dir//Chelsea+Market,+75+9th+Ave,+New+York,+NY+10011/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c2593139bf37b5:0x7c2ae856eb702590?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://www.chotemiya.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//361+W+17th+St,+New+York,+NY+10011/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c2597b417d095d:0xf715c6a6e4f1d746?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.locanut.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//800+Washington+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c2590381553405:0xf86ec2722e609909?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://mamannyc.com/locations/meatpacking",
+        "title": "Website"
+      }
+    ],
+    "places": [
+      {
+        "name": "Chote Miya",
+        "address": "Chelsea Market, 75 9th Ave"
+      },
+      {
+        "name": "Locanut",
+        "address": "361 W 17th St"
+      },
+      {
+        "name": "maman",
+        "address": "800 Washington St"
+      }
+    ],
+    "fetched_at": "2026-12-13T07:44:08.864Z"
+  }
+}

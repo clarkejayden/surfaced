@@ -1,0 +1,71 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "Where can I grab a quick lunch in the Meatpacking District. Give me a few options.",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+      "latitude": 40.7406,
+      "longitude": -74.008,
+      "radius": 1000
+    },
+    "run": 2,
+    "asOf": "2026-12-13"
+  },
+  "saved_at": "2026-12-13T07:46:58.006Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "Where can I grab a quick lunch in the Meatpacking District. Give me a few options.",
+    "run": 2,
+    "text": "Here are a few solid spots near the Meatpacking District for a quick lunch:\n\nA snug, deli-style counter right nearby known for fast service, made-to-order sandwiches (like turkey and avocado), paninis, salads, and soups. Open daily from 8:00 AM to 5:00 PM.\n\nLocated right in the Meatpacking District, this casual spot offers quick grill items, paninis, and wraps—like a crispy chicken sandwich, Reuben melt, or pesto chicken panini—for dine-in or takeout.\n\nA cozy spot just north of the area serving generous baguette sandwiches (such as Le Jambon Beurre and Merguez) and crepes, ideal for a quick grab-and-go bite. Open daily from 10:00 AM to 5:00 PM.\n\nA reliable NYC deli option nearby serving sandwiches, wraps, paninis, and platters with quick turnaround times.\n\nTo help narrow down your lunch spot, let me know:\n\n- Vibe or food style (sandwiches, salads, hot grill items, or something on the lighter side)\n- Dine-in or takeout preference\n- Specific block you're starting from in or near the Meatpacking District\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://www.google.com/maps/dir//35+Jane+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c2599562d4755d:0x3cfcc926a8aebb71?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.instagram.com/bonsignourcafe/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//2+Bloomfield+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c2590048770783:0x9cb02918548f5f3b?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//239+W+15th+St,+New+York,+NY+10011/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259f2e5a9ae49:0x32ba076e8331b6c6?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.lasandwicherienyc.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//58+Greenwich+Ave,+New+York,+NY+10011/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259a209330bb9:0x5066655eb7faee8f?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.greenwhichcafe.com/",
+        "title": "Website"
+      }
+    ],
+    "places": [
+      {
+        "name": "Bonsignour",
+        "address": "35 Jane St"
+      },
+      {
+        "name": "Hudson Plate Cafe",
+        "address": "2 Bloomfield St"
+      },
+      {
+        "name": "La Sandwicherie Chelsea",
+        "address": "239 W 15th St"
+      },
+      {
+        "name": "Greenwhich Café",
+        "address": "58 Greenwich Ave"
+      }
+    ],
+    "fetched_at": "2026-12-13T07:46:51.717Z"
+  }
+}

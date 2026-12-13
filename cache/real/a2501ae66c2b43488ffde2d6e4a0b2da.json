@@ -1,0 +1,67 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "I want to go out for drinks with friends at a bar in the Meatpacking District that's quiet enough to have a conversation. Which bars would you recommend?",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+      "latitude": 40.7406,
+      "longitude": -74.008,
+      "radius": 1000
+    },
+    "run": 0,
+    "asOf": "2026-12-13"
+  },
+  "saved_at": "2026-12-13T07:44:31.774Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "I want to go out for drinks with friends at a bar in the Meatpacking District that's quiet enough to have a conversation. Which bars would you recommend?",
+    "run": 0,
+    "text": "While the Meatpacking District is known for loud clubs, a few low-key spots right in the area—and just over the border into the West Village—let you actually hear your friends talk:\n\nHudson Bar and Books (636 Hudson St): An intimate, library-style lounge with dark wood, leather seating, and soft background music built for quiet conversation. It features a deep whiskey selection and classic cocktails, though indoor cigar and cigarette smoking is permitted.\n\nThe Otheroom (143 Perry St, just west of the district): A dimly lit, candlelit hideaway with a small bar and a back nook that works well for small groups. Music stays at a reasonable volume, with beer, wine, and straightforward drinks.\n\nBrass Monkey (55 Little W 12th St): Not a quiet cocktail lounge—music and energy can pick up on peak nights—but its multi-level layout and weekday or earlier weekend hours offer relaxed corners away from the main bar rush.\n\nTo help narrow down the best spot for your crew, tell me:\n\n- Approximate group size\n- Day of the week and time you plan to go\n- Drink or smoke preferences (like skipping cigar smoke or wanting creative cocktails)\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://m.yelp.com/biz/the-otheroom-new-york-2",
+        "title": "THE OTHEROOM - Updated December 2026 - 321 Reviews - Yelp"
+      },
+      {
+        "url": "https://www.yelp.com/search?find_desc=Quiet+Drinks&find_loc=Meatpacking+District%2C+Manhattan%2C+NY",
+        "title": "Best Quiet Drinks near Meatpacking District, Manhattan, NY"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//636+Hudson+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259bfe3c8e7b3:0xf9441d9cb721c679?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://www.barandbooks.cz/hudson/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//143+Perry+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259eb69f2f8c1:0xe4a4a0af51c4354c?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//55+Little+W+12th+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259c044713729:0x51cecff240c05a5f?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://brassmonkeynyc.com/",
+        "title": "Website"
+      }
+    ],
+    "places": [
+      {
+        "name": "Hudson Bar and Books",
+        "address": "636 Hudson St"
+      },
+      {
+        "name": "The Otheroom",
+        "address": "143 Perry St"
+      },
+      {
+        "name": "Brass Monkey",
+        "address": "55 Little W 12th St"
+      }
+    ],
+    "fetched_at": "2026-12-13T07:44:25.298Z"
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "date night restaurants in the Meatpacking District quiet enough to talk",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+      "latitude": 40.7406,
+      "longitude": -74.008,
+      "radius": 1000
+    },
+    "run": 1,
+    "asOf": "2026-12-13"
+  },
+  "saved_at": "2026-12-13T07:44:40.358Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "date night restaurants in the Meatpacking District quiet enough to talk",
+    "run": 1,
+    "text": "For a quieter conversation in and right around the Meatpacking District, skip the loud club-like dining rooms and try tucked-away, candlelit spots instead:\n\nThe Champagne & Caviar Bar at RH Guesthouse New York — Right on Gansevoort Street in the Meatpacking District, this 32-seat subterranean lounge has a low hum, velvet banquettes, and soft lighting. It is best for champagne, caviar, oysters, and small bites rather than a full multi-course dinner.\n\nFelice on Hudson — Just on the edge of the Meatpacking District in the West Village, this cozy Tuscan wine bar and restaurant features exposed brick, warm lighting, and an intimate, unhurried vibe with classic pastas and wine.\n\nSalinas Restaurant — A short walk north near West Chelsea, offering moody lighting, candles, Spanish small plates and rice dishes, and distinct seating areas—requesting a booth or table in the front room with the fireplace can help keep things more intimate.\n\nIf you share your preferred cuisine or rough budget per person, I can narrow this down to the closest match for your night.\n\nTo get more features, update your settings\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://www.google.com/maps/dir//55+Gansevoort+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259e1d0e7d993:0x3fa6c9f7520254e8?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://rhguesthouse.com/champagnecaviarbar",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//615+Hudson+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25932896b79cb:0x18de14309e1cd173?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.felicerestaurants.com/felice-hudson/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//136+9th+Ave,+New+York,+NY+10011/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259b92fa3c71d:0xb8dbc9965cf2d536?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://www.salinasnyc.com/",
+        "title": "Website"
+      }
+    ],
+    "places": [
+      {
+        "name": "The Champagne & Caviar Bar at RH Guesthouse New York",
+        "address": "55 Gansevoort St"
+      },
+      {
+        "name": "Felice on Hudson",
+        "address": "615 Hudson St"
+      },
+      {
+        "name": "Salinas Restaurant",
+        "address": "136 9th Ave"
+      }
+    ],
+    "fetched_at": "2026-12-13T07:44:35.211Z"
+  }
+}

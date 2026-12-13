@@ -1,0 +1,75 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "I'm looking for a good date night restaurant in the Meatpacking District that's quiet enough to have a conversation. Where would you suggest?",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+      "latitude": 40.7406,
+      "longitude": -74.008,
+      "radius": 1000
+    },
+    "run": 2,
+    "asOf": "2026-12-13"
+  },
+  "saved_at": "2026-12-13T07:46:14.580Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "I'm looking for a good date night restaurant in the Meatpacking District that's quiet enough to have a conversation. Where would you suggest?",
+    "run": 2,
+    "text": "For a quiet, conversation-friendly date night in the Meatpacking District, Genesis House Restaurant at 40A 10th Ave stands out as a calm, refined escape from the neighborhood's usual nightlife energy.\n\n### Top Pick in the Meatpacking District\n\nA peaceful, modern dining room on the second floor overlooking the High Line, Little Island, and the Hudson River. Reviewers frequently note that it stays quiet with soft music so you can easily talk without loud surrounding crowds. The menu highlights elevated regional Korean dishes made for sharing—like bulgogi, yukhwe, and galbijjim—alongside cocktails created with Bar Cham. Reservations are recommended via Resy.\n\n### Nearby Intimate Alternatives (Short Walk Away)\n\nIf you're open to stepping just outside the immediate Meatpacking blocks into neighboring West Village or Chelsea, these spots lean cozy and conversation-friendly:\n\nA dimly lit, brick-walled Italian wine bar and dining room in the West Village. Guests highlight the calm lighting, soft background music, unhurried pace, and fresh pastas like carbonara.\n\nA candlelit, basement-level Italian spot tucked inside a historic brownstone. Reviewers describe it as softly lit and intimate with enough breathing room in the music to keep a conversation flowing easily.\n\nA candlelit French bistro in Chelsea with a relaxed, romantic dining room upstairs. Reviewers say it feels warm and cozy without being overly loud or cramped, with classics like steak frites, duck leg confit, and French onion soup.\n\nTo narrow down the best fit, share a few details:\n\n- Preferred cuisine (Korean, Italian, French, or open to anything)\n- Approximate budget per person\n- Day of the week you plan to go\n\nI can help you pick the right spot and check reservation options for your night.\n\nTo get more features, update your settings\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://www.google.com/maps/dir//40A+10th+Ave,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259c390fd573f:0x21fc704b83214e60?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.genesishouse.com/us/en/nyc/index.html",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//615+Hudson+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25932896b79cb:0x18de14309e1cd173?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.felicerestaurants.com/felice-hudson/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//126+W+13th+St,+New+York,+NY+10011/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c2599624f9130d:0x36e2d1c44a1cbbeb?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://www.alicenyc.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//176+8th+Ave,+New+York,+NY+10011/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259ca86d93f2d:0xe41155e89f119ee6?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.loulounyc.com/",
+        "title": "Website"
+      }
+    ],
+    "places": [
+      {
+        "name": "Genesis House Restaurant",
+        "address": "40A 10th Ave"
+      },
+      {
+        "name": "Felice on Hudson",
+        "address": "615 Hudson St"
+      },
+      {
+        "name": "Alice",
+        "address": "126 W 13th St"
+      },
+      {
+        "name": "LOULOU",
+        "address": "176 8th Ave"
+      }
+    ],
+    "fetched_at": "2026-12-13T07:46:09.566Z"
+  }
+}

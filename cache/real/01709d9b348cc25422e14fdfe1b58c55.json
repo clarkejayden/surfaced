@@ -1,0 +1,79 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "I'm a student on a budget and want somewhere cheap to eat in the Meatpacking District. Any recommendations?",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+      "latitude": 40.7406,
+      "longitude": -74.008,
+      "radius": 1000
+    },
+    "run": 2,
+    "asOf": "2026-12-13"
+  },
+  "saved_at": "2026-12-13T07:46:24.892Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "I'm a student on a budget and want somewhere cheap to eat in the Meatpacking District. Any recommendations?",
+    "run": 2,
+    "text": "For budget-friendly food around the Meatpacking District, aim for quick-service counters and nearby spots in Chelsea Market or along Hudson Street where you can get a full meal for around $10–$20.\n\nLocated at 645 Hudson St # A, this weekday lunch spot (Mon–Fri, 11:30 AM–3:00 PM) serves fresh sandwiches, wraps, and rotating daily entrees around $12–$15. Check out Feast on Us for their current menu and daily specials.\n\nLocated at 90-92 Gansevoort St (open daily 11:00 AM–10:00 PM), it offers individual Neapolitan-style pizzas and salads with solid value for the neighborhood. Browse the menu and hours on SIMÒ PIZZA.\n\nLocated at 820 Washington St (Mon–Thu & Sun 10:00 AM–10:00 PM, Fri–Sat 10:00 AM–12:00 AM), it's a reliable counter option with items like hot dogs (~$6.69), single cheeseburgers (~$10.39), and fry/soda bundles (~$5.69). Visit Shake Shack for full menu pricing.\n\nJust north of the district in Chelsea Market, this counter spot is a favorite for quick, filling street tacos without sitting down for a pricey entrée. Explore more budget options around the area via the Yelp Meatpacking District Cheap Eats Guide.\n\nIf you share your target per-meal budget, day of the week/time of day you're eating, and any dietary preferences, I can narrow this down to spots that fit your exact schedule and wallet.\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://m.yelp.com/search?find_desc=Cheap+Eats&find_loc=Meatpacking+District%2C+Manhattan%2C+NY",
+        "title": "TOP 10 BEST Cheap Eats near Meatpacking District, Manhattan, NY - (2026 Guide) - Yelp"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//645+Hudson+St+%23+A,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259bfe5804bbf:0xc48e3f95f37a1e1a?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.feastonus.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//90-92+Gansevoort+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25905b0f252f9:0x194beeb43d09013?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://simopizza.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//820+Washington+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259be2d461dc7:0xb668445cb228a55e?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://shakeshack.com/?utm_source=google&utm_medium=listing",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//75+9th+Ave,+New+York,+NY+10011/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25b5ac3fc353f:0xfe04b102174ebfc0?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.lostacos1.com/location/los-tacos-chelsea-market/",
+        "title": "Website"
+      }
+    ],
+    "places": [
+      {
+        "name": "Feast on Us",
+        "address": "645 Hudson St # A"
+      },
+      {
+        "name": "SIMÒ PIZZA - MEATPACKING",
+        "address": "90-92 Gansevoort St"
+      },
+      {
+        "name": "Shake Shack Meatpacking District",
+        "address": "820 Washington St"
+      },
+      {
+        "name": "Los Tacos No.1 (Chelsea Market)",
+        "address": "75 9th Ave"
+      }
+    ],
+    "fetched_at": "2026-12-13T07:46:19.931Z"
+  }
+}

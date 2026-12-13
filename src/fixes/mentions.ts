@@ -27,23 +27,74 @@ export const ACTIONS: Record<Channel, string> = {
 };
 
 const SOCIAL = new Set(["instagram.com", "facebook.com", "tiktok.com", "x.com", "twitter.com", "linkedin.com", "youtube.com",
-  "threads.net", "pinterest.com", "snapchat.com"]);
+  "threads.net", "pinterest.com", "snapchat.com", "lemon8-app.com", "tumblr.com"]);
 const NOT_POSTABLE = new Set(["apps.apple.com", "play.google.com", "google.com", "maps.google.com", "colab.research.google.com",
-  "docs.google.com", "drive.google.com", "wikipedia.org", "en.wikipedia.org", "amazon.com"]);
+  "docs.google.com", "drive.google.com", "wikipedia.org", "en.wikipedia.org", "amazon.com", "rssing.com"]);
 /** Schools' own club platforms count as official; sign-up and form hosts as not postable. */
 const OFFICIAL_PLATFORMS = new Set(["campusgroups.com", "campuslabs.com", "presence.io", "collegiatelink.net"]);
 const FORMS = new Set(["list-manage.com", "typeform.com", "forms.gle", "jotform.com", "blackbaud.com", "formstack.com",
   "surveymonkey.com", "qualtrics.com", "usestring.ai"]);
-const QA = new Set(["quora.com", "answers.com"]);
+const QA = new Set(["quora.com", "answers.com", "ask.metafilter.com"]);
 const LISTINGS = new Set(["yelp.com", "tripadvisor.com", "opentable.com", "resy.com", "exploretock.com", "sevenrooms.com",
   "foursquare.com", "eventbrite.com", "meetup.com", "classpass.com", "groupon.com", "bbb.org", "nextdoor.com",
-  "doordash.com", "ubereats.com", "grubhub.com", "seamless.com", "thumbtack.com", "angi.com", "zocdoc.com"]);
+  "doordash.com", "ubereats.com", "grubhub.com", "seamless.com", "thumbtack.com", "angi.com", "zocdoc.com",
+  "postmates.com", "menupages.com", "zomato.com", "thefork.com", "happycow.net", "tableagent.com", "autoreserve.com"]);
 
 const host = (url: string) => new URL(url).hostname.toLowerCase().replace(/^www\./, "");
 const under = (h: string, set: Set<string>) => [...set].some((d) => h === d || h.endsWith(`.${d}`));
 /** The same brand on any country domain: yelp.ca, eventbrite.co.uk, threads.com. */
 const brand = (h: string, set: Set<string>) =>
   under(h, set) || [...set].some((d) => new RegExp(`(^|\\.)${d.split(".")[0]!.replace(/[^a-z0-9-]/g, "")}\\.[a-z]{2,3}(\\.[a-z]{2})?$`).test(h));
+
+/** Name words that say what kind of place it is, not which one: "Wild" is wildrestaurantnyc.com. */
+const VENUE_WORDS = ["restaurants?", "bar", "bistro", "cafe", "grill", "kitchen", "pizza", "pizzeria", "tavern", "diner", "bakery",
+  "eatery", "lounge", "brasserie", "steakhouse"];
+/** Endings a business adds to its own domain: estellesnyc.com, sirrahny.com. */
+const DOMAIN_ENDINGS = ["nyc", "ny", "newyork", "hq", "online", "official", ...VENUE_WORDS];
+/** A word and what's left after taking endings off it one by one: wildrestaurantnyc, wildrestaurant, wild. */
+const trims = (s: string, words: string[]) => {
+  const re = new RegExp(`(${words.join("|")})$`);
+  const out = [s];
+  for (let next = s.replace(re, ""); next !== s && next.length >= 4; next = s.replace(re, "")) out.push((s = next));
+  return out;
+};
+const compact = (s: string) => s.normalize("NFKD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/&/g, "and").replace(/[^a-z0-9]/g, "");
+
+/** The name a host registers, without public suffix: "sweetgreen" for order.sweetgreen.co.uk. */
+export function siteLabel(h: string): string {
+  const parts = h.split(".");
+  const sld = parts.length >= 3 && /^(co|com|org|net|ac|gov|edu)$/.test(parts[parts.length - 2]!) && parts[parts.length - 1]!.length === 2;
+  return parts[parts.length - (sld ? 3 : 2)] ?? h;
+}
+
+/**
+ * Whether a site is a business's own, by its name, for a business with no known
+ * domain: the site's name, less endings like "nyc" or "restaurant", is the business's
+ * name ("SIMÒ PIZZA - MEATPACKING" is simopizza.com, "Wild" is wildrestaurantnyc.com).
+ * Names under four letters are too likely to collide to match this way.
+ */
+export function siteNamedFor(url: string, business: Business): boolean {
+  let h: string;
+  try {
+    h = host(url);
+  } catch {
+    return false;
+  }
+  const [label, ...trimmed] = trims(siteLabel(h).replace(/-/g, ""), DOMAIN_ENDINGS);
+  // "SIMÒ PIZZA - MEATPACKING" is simopizza; "The Tippler" is thetippler or tippler.
+  const bases = [business.name, ...business.aliases].map((n) => n.split(/\s+(?:-|–|—|\||at)\s+/i)[0]!)
+    .flatMap((n) => [compact(n), compact(n.replace(/^the\s+/i, ""))]);
+  return [...new Set(bases)].some((base) => {
+    if (base.length < 4) return false;
+    if (label === base || trimmed.includes(base)) return true;
+    // A shortened name only counts on a domain that visibly adds an ending (foursomenyc.com
+    // for "Foursome Restaurant and Bar"), so corner.inc isn't taken for "Corner Bistro".
+    const short = trims(base, [...VENUE_WORDS, "and", "newyork", "nyc"]).slice(1);
+    return trimmed.some((l) => short.includes(l));
+  });
+}
+
+const belongs = (url: string, b: Business) => (b.domains.length ? urlBelongsTo(url, b) : siteNamedFor(url, b));
 
 /** One URL per page: no fragment, tracking parameters or trailing slash; host without www. */
 export function canonicalUrl(input: string | undefined): string | undefined {
@@ -65,8 +116,8 @@ export function canonicalUrl(input: string | undefined): string | undefined {
 
 /** Which channel a page is, or why it's left off the list. */
 export function classifyPage(url: string, target: Business, rivals: Business[] = []): { channel: Channel } | { skip: SkipReason } {
-  if (urlBelongsTo(url, target)) return { skip: "own_site" };
-  if (rivals.some((r) => r.domains.length && urlBelongsTo(url, r))) return { skip: "rival_site" };
+  if (belongs(url, target)) return { skip: "own_site" };
+  if (rivals.some((r) => belongs(url, r))) return { skip: "rival_site" };
   const h = host(url);
   const path = new URL(url).pathname.toLowerCase();
   if (/\.(edu|gov|mil)$/.test(h) || /\.gov\.[a-z]{2}$/.test(h) || /\.ac\.[a-z]{2}$/.test(h)) return { skip: "official" };
@@ -75,10 +126,13 @@ export function classifyPage(url: string, target: Business, rivals: Business[] =
   if (under(h, FORMS)) return { skip: "not_postable" };
   if (under(h, NOT_POSTABLE)) return { skip: "not_postable" };
   if (under(h, new Set(["reddit.com"]))) return /\/comments\//.test(path) ? { channel: "forum" } : { skip: "not_postable" };
-  if (h.endsWith("tripadvisor.com") && /showtopic/.test(path)) return { channel: "forum" };
-  if (/(^|\.)forums?\./.test(h) || /\/(forums?|threads?|topic|discussion|community)\//.test(path)) return { channel: "forum" };
+  if (brand(h, new Set(["tripadvisor.com"])) && /showtopic/.test(path)) return { channel: "forum" };
+  if (/(^|\.)forums?\./.test(h) || /\/(forums?|threads?|topics?|discussions?|community)\//.test(path)) return { channel: "forum" };
+  // A Discourse thread: /t/<slug>/<id>.
+  if (/^\/t\/[^/]+\/\d+/.test(path)) return { channel: "forum" };
   if (under(h, QA) || h.endsWith("stackexchange.com")) return { channel: "qa" };
-  if (brand(h, LISTINGS)) return { channel: "listing" };
+  // A listing site's blog (blog.resy.com) is writing, not a listing.
+  if (brand(h, LISTINGS) && !/^blog\./.test(h)) return { channel: "listing" };
   if (/\/(19|20)\d\d\/\d{1,2}\//.test(path) || /\/(news|story|stories)\//.test(path)) return { channel: "article" };
   return { channel: "guide" };
 }

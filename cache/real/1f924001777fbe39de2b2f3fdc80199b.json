@@ -1,0 +1,59 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "I'm a student on a budget and want somewhere cheap to eat in the Meatpacking District that's open late. Any recommendations?",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+      "latitude": 40.7406,
+      "longitude": -74.008,
+      "radius": 1000
+    },
+    "run": 0,
+    "asOf": "2026-12-13"
+  },
+  "saved_at": "2026-12-13T07:43:42.222Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "I'm a student on a budget and want somewhere cheap to eat in the Meatpacking District that's open late. Any recommendations?",
+    "run": 0,
+    "text": " Rosetta Pizza (304 W 14th St) is one of your best bets in the Meatpacking District / Chelsea border right now—it's open until 2:00 AM on Sundays (and 4:00 AM Thu–Sat), with affordable slices and counter service.\n\nMost sit-down spots in the Meatpacking District lean pricey late at night, so grabbing slices or casual counter food around the edge of the neighborhood is the easiest way to keep costs down.\n\nA reliable late-night slice shop right between Chelsea and the Meatpacking District with regular, Sicilian, grandma, and specialty slices. Open until 2:00 AM on Sundays and Mon–Wed, and until 4:00 AM Thu–Sat.\n\nA casual hole-in-the-wall slice spot on 9th Ave serving classic slices, calzones, and garlic knots. On Thu–Sat it stays open late (until 5:00 AM), though note that on Sundays it closes earlier around 10:00 PM.\n\nTo help narrow down your options, let me know:\n\n- Your target budget per meal\n- Dietary preferences (vegetarian, halal, no pork, etc.)\n- How far you're willing to walk toward Chelsea or the West Village\n\nTo get more features, update your settings\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://www.tripadvisor.com/Restaurants-g60763-zfn7212958-zfp8-New_York_City_New_York.html",
+        "title": "Late Night Restaurants in Meatpacking District - Tripadvisor"
+      },
+      {
+        "url": "https://m.yelp.com/search?cflt=pizza&find_loc=Meatpacking+District%2C+Manhattan%2C+NY",
+        "title": "THE BEST 10 PIZZA PLACES NEAR MEATPACKING DISTRICT ..."
+      },
+      {
+        "url": "https://www.google.com/maps/dir//304+W+14th+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259be4c6e6b6f:0xa2e785f0723ab3b7?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.rosettapizzany.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//110+9th+Ave,+New+York,+NY+10011/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259bed5e36061:0x99a5240435fb9ac4?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://orderstellaspizzameny.com/?utm_source=gbp",
+        "title": "Website"
+      }
+    ],
+    "places": [
+      {
+        "name": "Rosetta Pizza",
+        "address": "304 W 14th St"
+      },
+      {
+        "name": "Stella's Pizza",
+        "address": "110 9th Ave"
+      }
+    ],
+    "fetched_at": "2026-12-13T07:43:35.150Z"
+  }
+}

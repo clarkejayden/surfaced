@@ -1,0 +1,75 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "I need a restaurant for a group dinner of about 8 people in the Meatpacking District. What are my best options?",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+      "latitude": 40.7406,
+      "longitude": -74.008,
+      "radius": 1000
+    },
+    "run": 2,
+    "asOf": "2026-12-13"
+  },
+  "saved_at": "2026-12-13T07:46:40.727Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "I need a restaurant for a group dinner of about 8 people in the Meatpacking District. What are my best options?",
+    "run": 2,
+    "text": "For a group of 8 in the Meatpacking District, Buddakan, Barbuto, The Standard Grill, and Sirrah are great options that handle larger tables and shared plates well.\n\nGreat if you want a dramatic, high-energy room and shareable pan-Asian dishes. It has a large central communal table and private dining options, with standouts like edamame dumplings, chili rock shrimp, and lobster fried rice. (Typical price range: $100+ per person). Check availability and details on the Buddakan website.\n\nIdeal for a lively Italian meal with plenty of crowd-pleasing dishes to split, including focaccia, meatballs, salads, and pasta. It offers two Chef's Tables between the main room and kitchen for groups of 7 to 20 guests. (Typical price range: $40–$100 per person). Book or view group options via the Barbuto website.\n\nBest for a classic New York steakhouse-and-bistro vibe under the High Line. Groups can enjoy steaks, raw bar items, pastas, and cocktails in a lively room or on the patio, with private dining options in the Wine Room for up to 20 guests. (Typical price range: $30–$90 per person). Details and reservations are available on The Standard Grill website.\n\nA strong pick for a stylish, dimly lit supper-club atmosphere with steaks and a four-course prix fixe menu featuring unlimited fries. Semi-private spaces accommodate up to 20 guests. (Typical price range: $100+ per person, with prix fixe around $75–$78). Explore menus and bookings on the Sirrah website.\n\nTo narrow this down for your group, let me know:\n\n- Budget per person and cuisine preference\n- Vibe (quiet enough to talk vs. loud and lively)\n- Private or semi-private space vs. main dining room\n\nI can filter these options and help you find the best match.\n\nTo get more features, update your settings\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://www.google.com/maps/dir//75+9th+Ave,+New+York,+NY+10011/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259bf3e57060b:0x4f1608274f5e6fe6?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.buddakannyc.com/?utm_source=GoogleBusinessProfile&utm_medium=Website&utm_campaign=MapLabs",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//113+Horatio+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259fa2b5e7855:0x43e34a4243e8d20c?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://www.barbutonyc.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//The+Standard,+High+Line,+848+Washington+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259c06677ef37:0x5707f22fe7137aa2?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.thestandardgrill.com/?utm_source=google&utm_campaign=google_my_business&utm_medium=organic",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//1+Little+W+12th+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259e78625555d:0xc21dc75b1665c154?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://sirrahny.com/",
+        "title": "Website"
+      }
+    ],
+    "places": [
+      {
+        "name": "Buddakan",
+        "address": "75 9th Ave"
+      },
+      {
+        "name": "Barbuto",
+        "address": "113 Horatio St"
+      },
+      {
+        "name": "The Standard Grill",
+        "address": "The Standard, High Line, 848 Washington St"
+      },
+      {
+        "name": "Sirrah",
+        "address": "1 Little W 12th St"
+      }
+    ],
+    "fetched_at": "2026-12-13T07:46:33.699Z"
+  }
+}

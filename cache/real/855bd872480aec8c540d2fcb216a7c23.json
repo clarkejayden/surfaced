@@ -1,0 +1,63 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "date night restaurants in the Meatpacking District quiet enough to talk",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+      "latitude": 40.7406,
+      "longitude": -74.008,
+      "radius": 1000
+    },
+    "run": 2,
+    "asOf": "2026-12-13"
+  },
+  "saved_at": "2026-12-13T07:46:08.298Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "date night restaurants in the Meatpacking District quiet enough to talk",
+    "run": 2,
+    "text": "For a quieter, conversation-friendly date night in or right on the edge of the Meatpacking District, aim for intimate dining rooms and historic spots rather than the area's louder nightlife lounges.\n\nSet in an exposed-brick townhouse, its smaller seating areas and upper floor give it a cozy, intimate feel compared to typical Meatpacking nightlife. Good for homemade pasta, thin-crust pizza, and cocktails; check out Serafina Meatpacking for menus and reservations.\n\nA dim, candlelit Italian spot with leather booths and a relaxed pace where diners note you can comfortably hear each other talk. Browse options and book through Osteria 57.\n\nA classic, candlelit carriage house with brick fireplaces and soft live piano music that keeps the mood romantic and low-key. See hours and booking details on One if by Land, Two if by Sea.\n\nQuick tips for keeping the noise down:\n\n- Book an earlier seating (around 5:30 PM–6:30 PM) or go on a weeknight before peak crowd energy builds.\n- Request a corner table or booth away from the bar and kitchen pass.\n\nIf you share a bit more about what you're looking for, I can narrow down options or check specific availability:\n\n- Budget & cuisine (e.g., under $60 per person, seafood, steakhouse)\n- Target day and time\n- Willingness to walk a few blocks into the West Village or Chelsea\n\nLet me know what matters most so I can tailor the picks.\n\nTo get more features, update your settings\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://www.google.com/maps/dir//7+9th+Ave,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259c0099e6e47:0xf411458d82f39bb5?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.serafinarestaurant.com/meatpacking",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//453+6th+Ave,+New+York,+NY+10011/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25996fc4503e7:0x9760794f08ff7774?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://www.osteria57.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//17+Barrow+St,+New+York,+NY+10014/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259938fdac797:0x4e32d9fa927cb0b9?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://www.oneifbyland.com/",
+        "title": "Website"
+      }
+    ],
+    "places": [
+      {
+        "name": "Serafina Meatpacking",
+        "address": "7 9th Ave"
+      },
+      {
+        "name": "Osteria 57",
+        "address": "453 6th Ave"
+      },
+      {
+        "name": "One if by Land, Two if by Sea",
+        "address": "17 Barrow St"
+      }
+    ],
+    "fetched_at": "2026-12-13T07:46:02.554Z"
+  }
+}

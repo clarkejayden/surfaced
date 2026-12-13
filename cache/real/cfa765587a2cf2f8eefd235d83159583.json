@@ -1,0 +1,34 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "date night restaurants in the Meatpacking District",
+    "location": "Meatpacking District, New York, NY",
+    "coordinates": {
+      "latitude": 40.7406,
+      "longitude": -74.008,
+      "radius": 1000
+    },
+    "run": 0,
+    "asOf": "2026-12-13"
+  },
+  "saved_at": "2026-12-13T07:43:18.823Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "date night restaurants in the Meatpacking District",
+    "run": 0,
+    "text": "Great date night spots in the Meatpacking District (and right on its West Village border) range from cozy candlelit Italian to moody, upscale steakhouses .\n\n- Felice on Hudson (615 Hudson St): A cozy, dimly lit Tuscan spot with exposed brick, green velvet banquettes, and candlelit tables. Known for handmade pasta, a strong Italian wine list, and a relaxed, romantic vibe ($30–$90 per person). Check out Felice on Hudson for menus and booking.\n- Sirrah (1 Little W 12th St): A dark, glamorous French steakhouse with chandeliers, velvet drapes, and supper-club energy. Highlights include dry-aged steaks, martinis, and bottomless beef-tallow fries, with both à la carte and a four-course prix fixe option ($100+ per person). View details on Sirrah.\n- Osteria Nonnino (637 Hudson St): An intimate corner Italian eatery right where Meatpacking meets the West Village. Famous for fresh pasta—including tableside cacio e pepe tossed in a Pecorino wheel—and tableside tiramisu ($40–$100 per person). Browse the menu at Osteria Nonnino.\n- The Dining Room at RH Guesthouse New York (55 Gansevoort St): A sleek, romantic live-fire dining room inside a restored warehouse loft. Great for special occasions with wagyu steak, caviar service, and a dramatic champagne display ($100+ per person). See more at RH Guesthouse.\n- Serafina Meatpacking (7 9th Ave): A lively, multi-level townhouse spot with exposed brick, thin-crust pizzas, and classic pastas like lobster ravioli ($30–$90 per person). Good if you want something energetic rather than quiet. Check hours and offerings on Serafina Meatpacking.\n\nIf you share your budget, vibe preference (cozy and quiet vs. lively and upscale), and any dietary restrictions, I can help narrow this down to the best fit.\n\nTo get more features, update your settings\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "http://www.osterianonnino.com/",
+        "title": "Osteria Nonnino"
+      },
+      {
+        "url": "https://rhguesthouse.com/diningroom",
+        "title": "RH Guesthouse"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-13T07:43:12.583Z"
+  }
+}
