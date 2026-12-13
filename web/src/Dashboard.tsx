@@ -21,6 +21,7 @@ import { ReportHeader } from "./ReportHeader";
 import { copyForWebsite, PasteText } from "./PasteText";
 import { WhyNoChange } from "./WhyNoChange";
 import { AscendCard, FixSteps, Page, PageDots, type PageDef } from "./ReportPages";
+import { createPortal } from "react-dom";
 
 /** The app's line icons (shared.ts), as React. */
 function Icon({ name, cls = "ic" }: { name: string; cls?: string }) {
@@ -166,7 +167,7 @@ export function Dashboard({ d, onHome, onOpen }: { d: DashboardData; onHome: () 
             </header>
           )}
           <section className="tiles">
-            <Tile href="answers" label="Answers naming you" value={<span className="num">{v.mention.count}</span>} sub={`of ${v.mention.of} AI answers`} cls="me" />
+            <Tile href="answers" label="Questions you appear in" value={<span className="num">{d.prompts.filter((p) => p.target.count > 0).length}</span>} sub={`of ${d.prompts.length} questions, in ${v.mention.count} of ${v.mention.of} answers`} cls="me" />
             <Tile href="rank" label="Most recommended nearby" value={top ? top.name : "–"} sub={top ? `in ${top.count} of ${top.of} answers` : ""} />
             <Tile href="rank" label="Your place nearby" value={myPos ? <span className="num">#{myPos}</span> : "–"} sub={`of ${d.ladder.length} places named`} />
             {v.engines.length === 1 ? (
@@ -892,7 +893,8 @@ function AnswerSheet({ a, d, onClose }: { a: AnswerView; d: DashboardData; onClo
     };
   }, [onClose]);
 
-  return (
+  // Into <body>, so no section around it (transforms, overflow) can trap or clip the full-window sheet.
+  return createPortal(
     <div className="sheet" id="sheet" ref={ref} onClick={(e) => e.target === e.currentTarget && onClose()}>
       <div className="sheet-card" role="dialog" aria-modal="true">
         <button className="sheet-x" aria-label="Close" onClick={onClose}>
@@ -920,7 +922,8 @@ function AnswerSheet({ a, d, onClose }: { a: AnswerView; d: DashboardData; onClo
           {sources.length > 0 && <Citations citations={sources} defaultOpen title="Sources it used" className="mt-4 [&_a]:no-underline" />}
         </div>
       </div>
-    </div>
+    </div>,
+    document.body,
   );
 }
 
