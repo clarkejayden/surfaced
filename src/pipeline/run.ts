@@ -21,6 +21,7 @@ import { answerActivity, type Activity } from "./activity.js";
 import { screenshotPage } from "../engines/string.js";
 import { onboardBusiness, snapshotOwnSite, type OnboardedBusiness } from "./onboard.js";
 import { Roster } from "./roster.js";
+import { identifyBusiness, type Question } from "./identify.js";
 
 export type Emit = (step: ProgressEvent["step"], message: string, data?: unknown) => void;
 
@@ -33,6 +34,12 @@ export interface RunOptions {
   emit?: Emit;
   /** A re-check: ask the engines fresh instead of replaying cached answers, so a change can show up. */
   fresh?: boolean;
+  /**
+   * Asks the owner a question inside the live check and waits for the answer.
+   * When given, a new check (no profile yet) starts by identifying the business
+   * (src/pipeline/identify.ts); re-checks already know it and skip that.
+   */
+  ask?: (q: Question) => Promise<string>;
   /** Called with the finished audit, to keep it (the server saves it for `npm run sync-audits`). */
   onBatch?: (batch: AuditBatch) => Promise<void>;
 }
@@ -64,7 +71,12 @@ export async function runOnboarding(opts: RunOptions): Promise<DashboardData> {
   const engines = pickEngines(mode);
   if (!engines.length) throw new NoEnginesError();
 
-  const profile = profileFor(opts.business, opts.profile);
+  let typed = { business: opts.business, website: opts.website, profile: opts.profile };
+  if (opts.ask && !opts.profile && !profileFor(opts.business).business) {
+    const id = await identifyBusiness({ business: opts.business, website: opts.website }, { note: (m, a) => emit("scrape", m, a), ask: opts.ask });
+    typed = { business: id.business, website: id.website, profile: id.profile };
+  }
+  const profile = profileFor(typed.business, typed.profile);
   const area = await loadArea(profile.area);
   const all = profile.prompts;
   const prompts = mode === "fast" ? all.filter(byFastMode) : all;
@@ -79,8 +91,8 @@ export async function runOnboarding(opts: RunOptions): Promise<DashboardData> {
     });
     emit("scrape", "Rivals come from whoever the AI answers name");
   } else {
-    emit("scrape", `Looking up ${opts.business} near ${area.label}…`);
-    onboarded = await onboardBusiness(opts.business, area, { website: opts.website, competitorQueries: profile.competitorQueries });
+    emit("scrape", `Looking up ${typed.business} near ${area.label}…`);
+    onboarded = await onboardBusiness(typed.business, area, { website: typed.website, competitorQueries: profile.competitorQueries });
   }
   const { business, place, competitors } = onboarded;
   if (!profile.business) {
@@ -88,7 +100,7 @@ export async function runOnboarding(opts: RunOptions): Promise<DashboardData> {
       "scrape",
       place
         ? `Found ${business.name}${place.address ? ` at ${place.address}` : ""}${place.rating ? `, rated ${place.rating}` : ""}`
-        : `Couldn't find ${opts.business} on Google Maps; carrying on with the name you gave`,
+        : `Couldn't find ${typed.business} on Google Maps; carrying on with the name you gave`,
       { kind: "found", name: business.name, address: place?.address, rating: place?.rating, business } as Activity,
     );
     act("scrape", `${competitors.length} places nearby compete for the same customers`, {
@@ -99,7 +111,8 @@ export async function runOnboarding(opts: RunOptions): Promise<DashboardData> {
   }
 
   // The page the owner gave (e.g. a location page), else the domain's homepage.
-  const given = opts.website?.trim() ? (/^https?:\/\//.test(opts.website.trim()) ? opts.website.trim() : `https://${opts.website.trim()}`) : undefined;
+  const w = typed.website?.trim();
+  const given = w ? (/^https?:\/\//.test(w) ? w : `https://${w}`) : undefined;
   const site = given ?? (business.domains[0] ? `https://${business.domains[0]}` : undefined);
   // The screenshot is evidence for the feed only: it runs beside the audit and
   // never holds the run up (it is dropped if it isn't back by the end).

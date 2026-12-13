@@ -615,4 +615,4 @@ img { max-width: 100%; }
 }
 
 /* Start page: clarifying questions after the lookup (beUI Approval Card). */
-.s-clarify { margin-top: 14px; max-width: 560px; text-align: left; }
+.ck-ask { margin: 4px 0 14px; }
