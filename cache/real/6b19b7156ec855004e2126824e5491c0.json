@@ -1,0 +1,67 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "I'm organizing a team building outing for my coworkers in Brooklyn, something interactive rather than just watching. What are the best options?",
+    "location": "DUMBO, Brooklyn, NY",
+    "coordinates": {
+      "latitude": 40.7033,
+      "longitude": -73.9893,
+      "radius": 1500
+    },
+    "run": 0,
+    "asOf": "2026-12-14"
+  },
+  "saved_at": "2026-12-14T08:26:32.956Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "I'm organizing a team building outing for my coworkers in Brooklyn, something interactive rather than just watching. What are the best options?",
+    "run": 0,
+    "text": "The best interactive team building options in Brooklyn include hands-on creative workshops, collaborative food and drink experiences, and high-energy group challenges.\n\nOffers private group pottery and hand-building sessions with teaching artists, making it easy for beginners to get creative together. (Note: Scheduled to be closed Dec 19–26, 2026.)\n\nHosts private group clay workshops where teams can try wheel throwing or hand-building without prior experience, with BYOB options available.\n\nA high-energy, interactive science-themed experience mixing experiments, trivia, karaoke, and drinks for groups.\n\nCooking & Tasting Workshops\n\nBrowse ClassBento Brooklyn Team Building Events for group classes like pasta making in Williamsburg, cultural cooking workshops across neighborhoods, or tea tastings in Bed-Stuy.\n\nArt & Puzzle Challenges\n\nClassBento Brooklyn Team Building Events also lists group graffiti workshops, perfume making, and collaborative escape room challenges around the borough.\n\nTo help narrow this down to the best fit, share a few quick details:\n\n- Group size and rough budget\n- Vibe you want (chill and creative, food-focused, or high-energy/competitive)\n- Preferred neighborhood or date/time\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://classbento.com/top-team-building-events-in-brooklyn-for-a-fun-day-out",
+        "title": "47 Top Team Building Events in Brooklyn for a Fun Day Out"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//673+5th+Ave,+Brooklyn,+NY+11215/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25ae66f1f0001:0x20a7ec7861ab63d1?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://gasworksnyc.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//287+Grand+Ave,+Brooklyn,+NY+11238/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25b771a0466db:0x9d6f89507c00e512?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://pottery-brooklyn.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//1111+Dekalb+Ave,+Brooklyn,+NY+11221/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25f862bfe1ed1:0x3c6a85cf4b8030cc?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://thedrunkenlaboratory.com/",
+        "title": "Website"
+      }
+    ],
+    "places": [
+      {
+        "name": "Gasworks NYC",
+        "address": "South Slope"
+      },
+      {
+        "name": "Pottery studio 1 Brooklyn",
+        "address": "Clinton Hill"
+      },
+      {
+        "name": "The Drunken Laboratory Brooklyn",
+        "address": "Bedford-Stuyvesant"
+      }
+    ],
+    "fetched_at": "2026-12-14T08:26:18.656Z"
+  }
+}

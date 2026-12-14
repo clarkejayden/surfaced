@@ -1,0 +1,67 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "I'm planning something fun to do with a group of friends in Brooklyn for about 10 people. What would you recommend?",
+    "location": "DUMBO, Brooklyn, NY",
+    "coordinates": {
+      "latitude": 40.7033,
+      "longitude": -73.9893,
+      "radius": 1500
+    },
+    "run": 0,
+    "asOf": "2026-12-14"
+  },
+  "saved_at": "2026-12-14T08:26:25.258Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "I'm planning something fun to do with a group of friends in Brooklyn for about 10 people. What would you recommend?",
+    "run": 0,
+    "text": "For a group of about 10 friends in Brooklyn, interactive group spots like The Drunken Laboratory Brooklyn, Shipwrecked, or Area 53 - Adventure Park give everyone plenty to do without getting stuck in a quiet corner.\n\nLocated in Bushwick/Bed-Stuy (1111 Dekalb Ave), this interactive spot combines cocktails, science-themed experiments, trivia, and karaoke for groups.\n\nLocated in Red Hook (621 Court St), it packs an 18-hole themed mini-golf course, mini escape rooms, and an arcade into one place so your group can split up or stay together.\n\nLocated in East Williamsburg (616 Scholes St), it offers zip lines, rock climbing, obstacle courses, roller skating, and group party packages starting at a 10-player minimum.\n\nEscape rooms and team challenges\n\nVenues like The Escape Game Brooklyn in Downtown Brooklyn or Beat The Bomb near Dumbo work well when a group wants timed puzzles or high-energy challenges.\n\nHands-on workshops\n\nOptions listed on ClassBento Brooklyn include rug tufting, cake decorating, cocktail classes, and axe throwing if your crew prefers making something or trying a skill together.\n\nTo narrow down the best spots, let me know:\n\n- Vibe & energy level (drinks and games, active and physical, or laid-back and creative)\n- Day of the week & time of day (daytime, evening, weekend, or weekday)\n- Rough budget per person\n\nTo get more features, update your settings\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://classbento.com/top-team-building-events-in-brooklyn-for-a-fun-day-out",
+        "title": "47 Top Team Building Events in Brooklyn for a Fun Day Out | ClassBento"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//1111+Dekalb+Ave,+Brooklyn,+NY+11221/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25f862bfe1ed1:0x3c6a85cf4b8030cc?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://thedrunkenlaboratory.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//621+Court+St,+Brooklyn,+NY+11231/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25af232735255:0xe888086df8d25f16?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://www.shipwreckednyc.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//616+Scholes+St,+Brooklyn,+NY+11237/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25f3b754310f9:0x5b2560df41d196fe?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://area53nyc.com/adventure/",
+        "title": "Website"
+      }
+    ],
+    "places": [
+      {
+        "name": "The Drunken Laboratory Brooklyn",
+        "address": "Bedford-Stuyvesant"
+      },
+      {
+        "name": "Shipwrecked",
+        "address": "Red Hook"
+      },
+      {
+        "name": "Area 53 - Adventure Park",
+        "address": "East Williamsburg"
+      }
+    ],
+    "fetched_at": "2026-12-14T08:26:18.655Z"
+  }
+}

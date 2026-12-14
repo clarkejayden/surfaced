@@ -1,0 +1,51 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "team building activities in Brooklyn this weekend",
+    "location": "DUMBO, Brooklyn, NY",
+    "coordinates": {
+      "latitude": 40.7033,
+      "longitude": -73.9893,
+      "radius": 1500
+    },
+    "run": 1,
+    "asOf": "2026-12-14"
+  },
+  "saved_at": "2026-12-14T08:26:47.467Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "team building activities in Brooklyn this weekend",
+    "run": 1,
+    "text": "To get more features, update your settings\n\nFor this coming weekend (December 19–20, 2026), you can pair scheduled weekend events in Brooklyn with high-energy group venues that are open for walk-ins or reservations .\n\n#### Scheduled Events This Weekend\n\nTabletop role-playing session on Sunday, Dec 20 (3:00 PM – 7:00 PM) at the sake brewery in Sunset Park (34 34th St). Supplies are provided, all experience levels are welcome, and drinks are available at the taproom.\n\nFull-day music and theater workshop on Sunday, Dec 20 in Gravesend (1901 Ocean Pkwy) focused on building performance skills and group camaraderie ($90 registration).\n\nImprov comedy show on Saturday, Dec 19 (8:30 PM – 9:45 PM) in Williamsburg (167 Graham Ave) for ages 21+, featuring rotating casts and team-captain rules (35 seats first-come, first-served, plus standing room).\n\n#### Group Venues Open This Weekend\n\nHigh-energy group missions and interactive challenges in DUMBO (255 Water St). Open Saturday (10:00 AM – 12:00 AM) and Sunday (11:00 AM – 9:00 PM) with private bookings for teams of 2–6 per mission and larger group options.\n\nThemed escape rooms and a NERF battle arena at Industry City (68 34th St Bldg 6). Open Saturday and Sunday (10:30 AM – 10:30 PM) for puzzle-solving and friendly competition.\n\nTo help narrow down the best fit for your crew, tell me:\n\n- Approximate group size\n- Preferred vibe (low-key drinks/games, active/competitive, or creative/arts)\n- Budget range per person\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://ma.to/event/ttrpg-one-shot-at-brooklyn-kura-20-dec-2026",
+        "title": "TTRPG One-Shot"
+      },
+      {
+        "url": "https://www.scclive.org/event/encorebootcamp/2026-12-20/",
+        "title": "Encore Bootcamp"
+      },
+      {
+        "url": "https://www.abe-xp.com/events/3d62cb06-232d-409c-b0e8-6596794b9478",
+        "title": "What Makes [You] Laugh?"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//255+Water+St,+Brooklyn,+NY+11201/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25a3326bc0279:0xb5b5b137d131ee1d?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.beatthebomb.com/locations/brooklyn",
+        "title": "Website"
+      }
+    ],
+    "places": [
+      {
+        "name": "Beat The Bomb Brooklyn",
+        "address": "255 Water St"
+      }
+    ],
+    "fetched_at": "2026-12-14T08:26:40.990Z"
+  }
+}
