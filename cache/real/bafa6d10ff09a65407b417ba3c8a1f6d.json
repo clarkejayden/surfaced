@@ -1,0 +1,43 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "I'm organizing a team building outing for my coworkers in Brooklyn, something interactive rather than just watching. What are the best options?",
+    "location": "DUMBO, Brooklyn, NY",
+    "coordinates": {
+      "latitude": 40.7033,
+      "longitude": -73.9893,
+      "radius": 1500
+    },
+    "run": 2,
+    "asOf": "2026-12-14"
+  },
+  "saved_at": "2026-12-14T08:27:06.705Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "I'm organizing a team building outing for my coworkers in Brooklyn, something interactive rather than just watching. What are the best options?",
+    "run": 2,
+    "text": "High-energy team challenges like Beat The Bomb Brooklyn and collaborative culinary sessions at Hudson Table Brooklyn are among the best interactive team outings in Brooklyn.\n\n### High-Energy & Challenge-Based\n\n- Beat The Bomb Brooklyn (Downtown Brooklyn): Teams tackle five tech-driven rooms with puzzles, laser mazes, and physical challenges before trying to disarm a \"bomb\" filled with paint, foam, or slime. Great for communication under pressure, with formats for small squads or private group events up to 250 guests.\n- The Drunken Laboratory Brooklyn (Bushwick): Guests put on lab coats and goggles to run hands-on science experiments, play trivia, and mix drinks in a lively, party-style setting.\n\n### Food & Drink\n\nHudson Table Brooklyn (Williamsburg): Private hands-on classes where small sub-teams prepare different parts of a multi-course meal alongside chef instructors—with optional friendly dish judging—followed by sitting down to eat together. Accommodates up to 24 guests for private classes.\n\nTo narrow down the right fit, share a few details:\n\n- Approximate team size\n- Preferred vibe (competitive/active vs. laid-back/social)\n- Target budget or neighborhood\n\nI can filter options that match your group's style and logistics.\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://hudsontable.com/brooklyn/private-hands-on-cooking-classes/",
+        "title": "Private Hands-On Cooking Classes - Hudson Table"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//88+Withers+St,+Brooklyn,+NY+11211/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259ef859af53b:0x45015727127ebc37?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://hudsontable.com/brooklyn/",
+        "title": "Website"
+      }
+    ],
+    "places": [
+      {
+        "name": "Hudson Table Brooklyn",
+        "address": "Williamsburg"
+      }
+    ],
+    "fetched_at": "2026-12-14T08:27:02.397Z"
+  }
+}

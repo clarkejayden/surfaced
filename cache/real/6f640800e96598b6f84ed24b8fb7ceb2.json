@@ -1,0 +1,87 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "I'm looking for fun indoor things to do in Brooklyn this weekend. What's worth doing?",
+    "location": "DUMBO, Brooklyn, NY",
+    "coordinates": {
+      "latitude": 40.7033,
+      "longitude": -73.9893,
+      "radius": 1500
+    },
+    "run": 2,
+    "asOf": "2026-12-14"
+  },
+  "saved_at": "2026-12-14T08:27:16.579Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "I'm looking for fun indoor things to do in Brooklyn this weekend. What's worth doing?",
+    "run": 2,
+    "text": "Here are some classic and reliable indoor spots in Brooklyn to check out this weekend when you want to stay out of the cold:\n\nBrowse huge art collections, special exhibitions, and spacious galleries in Prospect Heights.\n\nWander through food halls, local shops, art spaces, and indoor hangouts inside converted waterfront warehouse buildings in Sunset Park.\n\nStep into warm glasshouses filled with desert plants, tropical rooms, and bonsai collections when it's chilly outside.\n\nCatch a new release or repertory screening with table service and a full food and drink menu.\n\nWarm up with a drink and browse independent shops and bookstores across neighborhoods like Cobble Hill, Fort Greene, or Williamsburg.\n\nIf you share your:\n\n- Neighborhood preference (or how far you're willing to travel)\n- Group vibe (solo, date, friends, or family)\n- Budget (free/low-cost vs. ticketed)\n\nI can narrow this down to specific spots and ideas that fit your weekend.\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://www.google.com/maps/dir//200+Eastern+Pkwy,+Brooklyn,+NY+11238/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25b0a449c39c9:0xc62355aa46c985fa?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.brooklynmuseum.org/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//220+36th+St,+Brooklyn,+NY+11232/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25ac0786c3207:0x97a4c7862e8ef155?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://industrycity.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//Brooklyn,+NY+11238/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25b0e68bf8bc1:0x57422fe45b635cda?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://bbg.org/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//445+Albee+Square+W+4th+floor,+Brooklyn,+NY+11201/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25a4caa1435fb:0x7ef206cfa4a16608?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://drafthouse.com/nyc/theater/downtown-brooklyn",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//543+Metropolitan+Ave,+Brooklyn,+NY+11211/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259c1fec2fa25:0x73bca34de0fe702c?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://www.brooklynroasting.com/",
+        "title": "Website"
+      }
+    ],
+    "places": [
+      {
+        "name": "Brooklyn Museum",
+        "address": "200 Eastern Pkwy"
+      },
+      {
+        "name": "Industry City",
+        "address": "Sunset Park"
+      },
+      {
+        "name": "Brooklyn Botanic Garden",
+        "address": "Prospect Park"
+      },
+      {
+        "name": "Alamo Drafthouse Cinema",
+        "address": "445 Albee Square W 4th floor"
+      },
+      {
+        "name": "Brooklyn Roasting Company",
+        "address": "Williamsburg"
+      }
+    ],
+    "fetched_at": "2026-12-14T08:27:11.792Z"
+  }
+}

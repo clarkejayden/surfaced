@@ -1,0 +1,34 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "I'm looking for fun indoor things to do in Brooklyn this weekend. What's worth doing?",
+    "location": "DUMBO, Brooklyn, NY",
+    "coordinates": {
+      "latitude": 40.7033,
+      "longitude": -73.9893,
+      "radius": 1500
+    },
+    "run": 0,
+    "asOf": "2026-12-14"
+  },
+  "saved_at": "2026-12-14T08:26:40.988Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "I'm looking for fun indoor things to do in Brooklyn this weekend. What's worth doing?",
+    "run": 0,
+    "text": "For this weekend (December 19–20, 2026), your best indoor bets in Brooklyn mix interactive games, seasonal markets, and major museum exhibitions :\n\n- Beat The Bomb Brooklyn (DUMBO): Team up for high-energy, mission-style challenges and a holiday-themed \"Jingle Bomb Mission\" running through early January with snow-and-foam blasts if time runs out. Check details or book slots on Beat The Bomb Brooklyn.\n- FAD Holiday Markets (Cobble Hill & DUMBO): Browse over 70 makers, designers, and specialty food vendors with free admission on both Saturday and Sunday (11 AM–6 PM) at St. Paul in Cobble Hill (190 Court St) and Empire Stores in DUMBO (55 Water St). Full dates and spots are listed in the Visit Brooklyn Holiday Markets Guide.\n- Strong Rope Brewery’s Red Hook Holiday Market (Red Hook): Shop local makers indoors on Sunday, December 20 (12–6 PM) at 185 Van Dyke Street while grabbing a locally brewed drink. More details are in the Visit Brooklyn Holiday Markets Guide.\n- Brooklyn Museum (Prospect Heights): Catch Art of Manga and Manga Before Manga: Japanese Art from the Collection (both running through January 31, 2027) along with Mika Ninagawa: Feel the Flow(ers) and Michael Richards: Free F'All. Check exhibition schedules and tickets on the Brooklyn Museum Fall Exhibitions page.\n- Space Club Greenpoint or Sweetspot Playhouse (Kids/Families): If you're looking for active indoor play with kids, Space Club Greenpoint (220 Newel St) offers multi-level sensory play and a giant bounce house daily, while Sweetspot Playhouse (333 Avenue X) features slides, ball pits, and pretend play.\n\nIf you share a bit more about what you're looking for, I can narrow this down to a specific plan:\n\n- Who you're going with (date night, friends, kids, or solo)\n- Preferred vibe (active/playful, arts & culture, shopping/drinks, or cozy/chill)\n- Neighborhood or transit area you want to stay near\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://www.brooklynmuseum.org/press/exhibitions-fall-2026",
+        "title": "The Brooklyn Museum Announces Slate of Fall Exhibitions and ..."
+      },
+      {
+        "url": "https://visitbrooklyn.nyc/now-in-bklyn/brooklyn-holiday-markets-2026",
+        "title": "Brooklyn Holiday Markets 2026: Shop Small, Find Local Gifts ..."
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-14T08:26:32.957Z"
+  }
+}

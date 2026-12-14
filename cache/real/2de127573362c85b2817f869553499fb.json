@@ -1,0 +1,115 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "fun group activities in Brooklyn",
+    "location": "DUMBO, Brooklyn, NY",
+    "coordinates": {
+      "latitude": 40.7033,
+      "longitude": -73.9893,
+      "radius": 1500
+    },
+    "run": 1,
+    "asOf": "2026-12-14"
+  },
+  "saved_at": "2026-12-14T08:26:43.425Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "fun group activities in Brooklyn",
+    "run": 1,
+    "text": "Brooklyn has plenty of group spots where you can compete, get active, or hang out with drinks and games.\n\nTeams tackle physical, puzzle, and high-tech challenges inside rooms while trying to beat a countdown clock before getting blasted with paint or foam.\n\nA multi-level basement spot with tactical laser tag, duckpin mini-bowling, arcade games, and a bar.\n\nFeatures an 18-hole theatrical mini-golf course, 15-minute mini escape rooms, retro/modern arcade games, and drinks.\n\nOffers axe throwing lanes with digital projection games alongside food and drinks.\n\nAnother lively option in North Brooklyn with projected target games and group lanes.\n\nClassic neighborhood bowling paired with a casual bar and plenty of space for a laid-back group night out.\n\nGood for groups looking for themed escape rooms or a foam-dart NERF arena.\n\nTo narrow down the best spots for your crew, tell me your:\n\n- Group size and age mix (all adults, mixed ages, kids)\n- Vibe & budget (high-energy action, low-key drinks/bowling, or budget-friendly)\n- Preferred neighborhood\n\nTo get more features, update your settings\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://www.tripadvisor.com/Attractions-g60827-Activities-c56-Brooklyn_New_York.html",
+        "title": "THE 10 BEST Fun Things to Do in Brooklyn (Updated 2026)"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//255+Water+St,+Brooklyn,+NY+11201/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25a3326bc0279:0xb5b5b137d131ee1d?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.beatthebomb.com/locations/brooklyn",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//53+Bridge+St,+Brooklyn,+NY+11201/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25bb684f823a9:0x7a661cc754c085cb?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://area53nyc.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//621+Court+St,+Brooklyn,+NY+11231/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25af232735255:0xe888086df8d25f16?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://www.shipwreckednyc.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//622+Degraw+St,+Brooklyn,+NY+11217/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25a54d2c13d85:0xa046ebbf90eb33d4?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.kickaxe.com/brooklyn",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//98+N+11th+St,+Brooklyn,+NY+11249/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c2593ad86705cb:0x17ed2f7d16be8e73?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.nyaxe.com/williamsburg-ny-reservations/?utm_source=google&utm_medium=gmb&utm_campaign=seo",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//200+N+14th+St,+Brooklyn,+NY+11249/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259433e189c85:0x6ac76a024af4bae5?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.gutterbarbowl.com/williamsburg",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//Industry+City+Building,+68+34th+St+6+Second+Floor,+Brooklyn,+NY+11232/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25bec66a5871f:0x183a476f67d7a8a6?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.brooklynbattleblastersnerfarena.com/",
+        "title": "Website"
+      }
+    ],
+    "places": [
+      {
+        "name": "Beat The Bomb Brooklyn",
+        "address": "255 Water St"
+      },
+      {
+        "name": "Area 53 Lounge",
+        "address": "53 Bridge St"
+      },
+      {
+        "name": "Shipwrecked",
+        "address": "Red Hook"
+      },
+      {
+        "name": "Kick Axe Throwing Brooklyn",
+        "address": "Gowanus"
+      },
+      {
+        "name": "NY Axe Throwing Range",
+        "address": "Williamsburg"
+      },
+      {
+        "name": "The Gutter",
+        "address": "Greenpoint"
+      },
+      {
+        "name": "Brooklyn Escape Room & Battle Blasters",
+        "address": "Sunset Park"
+      }
+    ],
+    "fetched_at": "2026-12-14T08:26:36.398Z"
+  }
+}

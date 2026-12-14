@@ -1,0 +1,30 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "I'm planning something fun to do with a group of friends in Brooklyn for about 10 people. What would you recommend?",
+    "location": "DUMBO, Brooklyn, NY",
+    "coordinates": {
+      "latitude": 40.7033,
+      "longitude": -73.9893,
+      "radius": 1500
+    },
+    "run": 2,
+    "asOf": "2026-12-14"
+  },
+  "saved_at": "2026-12-14T08:27:02.396Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "I'm planning something fun to do with a group of friends in Brooklyn for about 10 people. What would you recommend?",
+    "run": 2,
+    "text": "A group of 10 is the sweet spot in Brooklyn—big enough for great energy, yet small enough to snag private rooms, two bowling lanes, or a collaborative workshop without needing a massive event hall.\n\n- Bowling & live music: Book two lanes at Brooklyn Bowl in Williamsburg (up to 8 people per lane) so everyone gets plenty of turns while enjoying food by Blue Ribbon, drinks, and live music.\n- Private room karaoke: Reserve a private room at 233 Starr Karaoke & Eats in Bushwick for low-pressure singing, drinks, and a 4–9 PM happy hour.\n- Hands-on workshops: Browse ClassBento Brooklyn for group sessions like rug tufting, candle making, perfume blending, or cake decorating.\n- Puzzles & games: Team up for an escape room challenge or head to a board game café for low-key competition and conversation.\n\nTo narrow down the best spot for your crew, tell me:\n\n- Vibe (high-energy night out, chill drinks/games, or hands-on activity)\n- Budget per person\n- Day of the week or time of day you're aiming for\n\nTo get more features, update your settings\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://classbento.com/top-team-building-events-in-brooklyn-for-a-fun-day-out",
+        "title": "47 Top Team Building Events in Brooklyn for a Fun Day Out | ClassBento"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-14T08:26:57.963Z"
+  }
+}

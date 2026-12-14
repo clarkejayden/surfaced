@@ -1,0 +1,91 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "I'm looking for fun indoor things to do in Brooklyn this weekend. What's worth doing?",
+    "location": "DUMBO, Brooklyn, NY",
+    "coordinates": {
+      "latitude": 40.7033,
+      "longitude": -73.9893,
+      "radius": 1500
+    },
+    "run": 1,
+    "asOf": "2026-12-14"
+  },
+  "saved_at": "2026-12-14T08:27:05.567Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "I'm looking for fun indoor things to do in Brooklyn this weekend. What's worth doing?",
+    "run": 1,
+    "text": "For this weekend (December 19–20, 2026), hitting major museums, checking out a holiday craft market, or booking a lively indoor activity are some of the best ways to stay warm in Brooklyn.\n\n### Culture & Markets\n\nCatch Art of Manga and Manga Before Manga (on view through January 31, 2027), along with Mika Ninagawa: Feel the Flow(ers) and Michael Richards: Free F'All. Check out the Brooklyn Museum Fall Exhibitions page to see what's on and reserve tickets.\n\nStop by Dancing Crane Company (302 Kings Hwy, 2nd Floor) on Saturday, December 19 from 12:00 PM to 6:00 PM for free admission to shop local art, jewelry, ceramics, and handmade holiday gifts. More details are listed on the City Guide NY Dancing Crane Company Market page.\n\nExplore vintage subway cars and transit history in Downtown Brooklyn—a classic indoor stop year-round. Visit the New York Transit Museum site to check current hours and programs.\n\n### Active & Group Fun\n\nCatch an arena game or show in Prospect Heights if you want a big-crowd indoor night out.\n\nA massive, multi-level indoor play space with ball pits, trampolines, slides, and a cafe—great if you have kids or want high-energy indoor fun. Walk-ins are welcome daily from 8:00 AM to 7:00 PM; check rates and locations on the Space Club site.\n\nTo narrow this down for you, let me know:\n\n- Who is going (solo, date, friends, or kids)\n- Preferred vibe (chill & artsy, lively & social, or active)\n- Budget or neighborhood preferences\n\nI can give you a tighter list of spots and backup plans that fit your day.\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://www.brooklynmuseum.org/press/exhibitions-fall-2026",
+        "title": "The Brooklyn Museum Announces Slate of Fall Exhibitions and ..."
+      },
+      {
+        "url": "https://www.nytransitmuseum.org/program/2026holidayrides/2026-12-13/",
+        "title": "Holiday Nostalgia Rides"
+      },
+      {
+        "url": "https://www.tripadvisor.com/Attractions-g60827-Activities-zft11295-Brooklyn_New_York.html",
+        "title": "THE 10 BEST Indoor Things to Do in Brooklyn on a Rainy Day (2026)"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//200+Eastern+Pkwy,+Brooklyn,+NY+11238/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25b0a449c39c9:0xc62355aa46c985fa?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.brooklynmuseum.org/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//99+Schermerhorn+St,+Brooklyn,+NY+11201/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25a55356a3875:0xe3b6af03517c4e16?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://request.usestring.ai/v1/search/link/v1.eyJwIjoiL2dvdG8_dXJsPUNBRVNXd0hFSWtYWE9lbnA0bllRanhLbzlaSC1hZlZhNm5MX29abklWT010REhKU2FSTlM2YnprZThPaHQyV0o5YjR5MUk1ZGZqSVJQRHNJVGp4cFZmSk5STGx5ckQ2X1JZcmVMYVdFa1R3OGhVODNPeDBHSGRSS0lhRkJXVFEiLCJjIjoidXMiLCJ0IjoxNzk3MjM2ODIwfQ.C6kb79oZflAAd0j16cqnPg",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//620+Atlantic+Ave,+Brooklyn,+NY+11217/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25bae694479a3:0xb9949385da52e69e?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://www.barclayscenter.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//220+Newel+St,+Brooklyn,+NY+11222/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259aae6029c81:0x26c380e780131be?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://request.usestring.ai/v1/search/link/v1.eyJwIjoiL2dvdG8_dXJsPUNBRVNWQUhFSWtYWENkbkplLVhHMFh2OHRCdnlZT3F6SjlMdU9oZkZmWlNETWVyYkdGdi1VLVVvQUhSY3JqZXpfX2VuWC0wUjlFWEtoR2RBUlU3R2dEM3lycUJtbVhReDgxY3dkbFBnSnhCM28xY3hvbHVrdkEiLCJjIjoidXMiLCJ0IjoxNzk3MjM2ODIwfQ.TNRFh5os9h26uMeeTZDj6w",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.cityguideny.com/event/Dancing-Crane-Company-2026-12-19-2026-12-19",
+        "title": "City Guide NY Dancing Crane Company Market"
+      }
+    ],
+    "places": [
+      {
+        "name": "Brooklyn Museum",
+        "address": "200 Eastern Pkwy"
+      },
+      {
+        "name": "New York Transit Museum",
+        "address": "99 Schermerhorn St"
+      },
+      {
+        "name": "Barclays Center",
+        "address": "Prospect Heights"
+      },
+      {
+        "name": "Space Club",
+        "address": "220 Newel St"
+      }
+    ],
+    "fetched_at": "2026-12-14T08:26:54.072Z"
+  }
+}

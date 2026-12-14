@@ -1,0 +1,99 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "I want a unique date idea that isn't just dinner in Brooklyn. Any suggestions?",
+    "location": "DUMBO, Brooklyn, NY",
+    "coordinates": {
+      "latitude": 40.7033,
+      "longitude": -73.9893,
+      "radius": 1500
+    },
+    "run": 1,
+    "asOf": "2026-12-14"
+  },
+  "saved_at": "2026-12-14T08:26:54.070Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "I want a unique date idea that isn't just dinner in Brooklyn. Any suggestions?",
+    "run": 1,
+    "text": "Skip the standard dinner table and pick something interactive, theatrical, or nostalgic around Brooklyn:\n\nWonderville (Bushwick): An indie arcade and bar packed with custom-built, quirky cabinets and free-to-play games.\n\nBeat The Bomb Brooklyn (DUMBO): Team up in a live-action game where you solve challenges and try to beat a paint bomb before time runs out.\n\nShipwrecked (Red Hook): A lively mashup of indoor mini golf, mini escape rooms, and arcade games.\n\nThe Drunken Laboratory Brooklyn (Bushwick): Mix hands-on science experiments and themed cocktails in an energetic party-lab setting.\n\nThéâtre XIV by Company XIV (Bushwick): Catch an intimate, theatrical show blending burlesque, circus acts, dance, and drinks.\n\nArtshack Cafe/ Bar (Bed-Stuy): A laid-back ceramics spot and cafe where you can sip coffee or wine and check out clay classes and handmade pottery.\n\nTell me a bit about your plans so I can narrow this down:\n\n- Vibe & energy (high-energy games, artsy/chill, theatrical, etc.)\n- Day or night preference\n- Neighborhood or subway line you want to stick to\n\nI'll give you a tailored shortlist and a quick backup spot nearby.\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://www.google.com/maps/dir//1186+Broadway,+Brooklyn,+NY+11221/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25dbf7a0a5e67:0xa55f67b3268ab0e4?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://wonderville.nyc/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//255+Water+St,+Brooklyn,+NY+11201/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25a3326bc0279:0xb5b5b137d131ee1d?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.beatthebomb.com/locations/brooklyn",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//621+Court+St,+Brooklyn,+NY+11231/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25af232735255:0xe888086df8d25f16?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://www.shipwreckednyc.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//1111+Dekalb+Ave,+Brooklyn,+NY+11221/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25f862bfe1ed1:0x3c6a85cf4b8030cc?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://thedrunkenlaboratory.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//383+Troutman+St,+Brooklyn,+NY+11237/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25c1d464747f3:0x19863d8983fbad6f?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://companyxiv.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//1129+Bedford+Ave,+Brooklyn,+NY+11216/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25bcc43b21067:0xf7dbc257c0cd21be?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.artshackbrooklyn.org/cafe/cafe",
+        "title": "Website"
+      }
+    ],
+    "places": [
+      {
+        "name": "Wonderville",
+        "address": "Bedford-Stuyvesant"
+      },
+      {
+        "name": "Beat The Bomb Brooklyn",
+        "address": "255 Water St"
+      },
+      {
+        "name": "Shipwrecked",
+        "address": "Red Hook"
+      },
+      {
+        "name": "The Drunken Laboratory Brooklyn",
+        "address": "Bedford-Stuyvesant"
+      },
+      {
+        "name": "Théâtre XIV by Company XIV",
+        "address": "Bushwick"
+      },
+      {
+        "name": "Artshack Cafe/ Bar",
+        "address": "Bedford-Stuyvesant"
+      }
+    ],
+    "fetched_at": "2026-12-14T08:26:48.470Z"
+  }
+}

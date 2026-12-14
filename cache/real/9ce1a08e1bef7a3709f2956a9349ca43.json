@@ -1,0 +1,42 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "team building activities in Brooklyn this weekend",
+    "location": "DUMBO, Brooklyn, NY",
+    "coordinates": {
+      "latitude": 40.7033,
+      "longitude": -73.9893,
+      "radius": 1500
+    },
+    "run": 2,
+    "asOf": "2026-12-14"
+  },
+  "saved_at": "2026-12-14T08:27:04.190Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "team building activities in Brooklyn this weekend",
+    "run": 2,
+    "text": "You can check out glassblowing workshops, knifesmithing classes, escape rooms, or indoor climbing around Brooklyn this weekend (December 19–20, 2026).\n\n#### Scheduled Workshops This Weekend\n\nBeginner-friendly flameworking class at UrbanGlass (647 Fulton St, Fort Greene) on Saturday, December 19, from 11:00 AM to 5:00 PM.\n\nHot shop glassblowing session at UrbanGlass (647 Fulton St, Fort Greene) starting Saturday, December 19 at 2:00 PM through Sunday, December 20 at 8:00 PM.\n\nHands-on forging workshop hosted via Classpop! at Craftsman Ave (68 34th St, Building 6, Unit B124, Industry City/Sunset Park) on Saturday, December 19, from 6:00 PM to 10:00 PM.\n\n#### Year-Round & Indoor Group Spots\n\n- Brooklyn Escape Room: Offers themed escape rooms and a NERF battle arena for groups at Industry City (68 34th St, Building 6, 2nd Floor), open Saturday and Sunday from 10:30 AM to 10:30 PM; see details on the Brooklyn Escape Room website.\n- Indoor Climbing & Adventure: Local spots like Vital Climbing Gym and indoor adventure courses offer active group challenges—check the NYC Parks Adventure Course page for program details and options around the city.\n\nIf you share your approximate group size, budget, and vibe (laid-back creative, puzzle-solving, or active), I can narrow down the best options and help check availability.\n\nTo get more features, update your settings\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://www.facebook.com/events/urbanglass-647-fulton-st-brooklyn-ny-11217-us/create-with-fire-intro-to-boro-glass-pendant-weekend-with-alex-utts/981771805004096/",
+        "title": "Create with Fire: Intro to Borosilicate Glass Pendant Weekend"
+      },
+      {
+        "url": "https://www.eventbrite.com/e/2004946745688?aff=ebdiglgoogleliveevents",
+        "title": "Knifesmithing 101: Forge a Survival Knife - Art Class by Classpop!"
+      },
+      {
+        "url": "https://www.nycgovparks.org/programs/rangers/adventure-course",
+        "title": "Challenge yourself on a high ropes course"
+      },
+      {
+        "url": "http://www.brooklynescaperoom.com/",
+        "title": "Brooklyn Escape Room website"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-14T08:26:58.729Z"
+  }
+}

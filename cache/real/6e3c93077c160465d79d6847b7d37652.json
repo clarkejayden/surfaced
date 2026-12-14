@@ -1,0 +1,91 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "indoor things to do in Brooklyn on a rainy day",
+    "location": "DUMBO, Brooklyn, NY",
+    "coordinates": {
+      "latitude": 40.7033,
+      "longitude": -73.9893,
+      "radius": 1500
+    },
+    "run": 1,
+    "asOf": "2026-12-14"
+  },
+  "saved_at": "2026-12-14T08:26:58.727Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "indoor things to do in Brooklyn on a rainy day",
+    "run": 1,
+    "text": "Brooklyn has plenty of ways to stay dry and entertained—from world-class museums to themed mini golf and sensory play spaces .\n\n#### Museums & Culture\n\nExplore massive art collections, rotating exhibitions, and classic galleries in a spacious setting.\n\nCheck out vintage subway cars, buses, and NYC transit history tucked inside a historic underground station.\n\n#### Games & Active Fun\n\nPlay an 18-hole theatrical indoor mini-golf course, tackle mini escape rooms, and hit the arcade or bar. (Open Thu–Sun; admission starts around $21.99 for ages 13+ and $16.99 for ages 12 and under).\n\nBurn off energy across multi-level indoor play zones with ball/star pits, climbing areas, and sensory rooms—plus an on-site cafe for coffee or snacks. (Drop-in play runs daily 8 AM–7 PM; 2-hour sessions at Fort Greene are around $35).\n\n#### Live Events\n\nCatch a basketball game, concert, or indoor live show without worrying about the weather.\n\nCheck out more options on the Tripadvisor Brooklyn Rainy Day Guide or book directly via Shipwrecked NYC and Space Club.\n\nTo narrow this down for you, let me know:\n\n- Who is going (solo, date night, friends, kids)\n- Vibe you want (relaxed/cultural, active/playful, drinks & games)\n- Budget (free/low-cost vs. ticketed activities)\n\nI can pull together a tailored rainy-day plan for your group.\n\nTo get more features, update your settings\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://www.google.com/maps/dir//200+Eastern+Pkwy,+Brooklyn,+NY+11238/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25b0a449c39c9:0xc62355aa46c985fa?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.brooklynmuseum.org/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//99+Schermerhorn+St,+Brooklyn,+NY+11201/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25a55356a3875:0xe3b6af03517c4e16?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.nytransitmuseum.org/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//621+Court+St,+Brooklyn,+NY+11231/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25af232735255:0xe888086df8d25f16?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://www.shipwreckednyc.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//143+Waverly+Ave,+Brooklyn,+NY+11205/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25b213375a907:0x78c594663324d43b?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.spaceclub.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//620+Atlantic+Ave,+Brooklyn,+NY+11217/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25bae694479a3:0xb9949385da52e69e?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://www.barclayscenter.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.tripadvisor.com/Attractions-g60827-Activities-zft11295-Brooklyn_New_York.html",
+        "title": "Tripadvisor"
+      }
+    ],
+    "places": [
+      {
+        "name": "Brooklyn Museum",
+        "address": "200 Eastern Pkwy"
+      },
+      {
+        "name": "New York Transit Museum",
+        "address": "99 Schermerhorn St"
+      },
+      {
+        "name": "Shipwrecked",
+        "address": "Red Hook"
+      },
+      {
+        "name": "Space Club",
+        "address": "Clinton Hill"
+      },
+      {
+        "name": "Barclays Center",
+        "address": "Prospect Heights"
+      }
+    ],
+    "fetched_at": "2026-12-14T08:26:52.792Z"
+  }
+}

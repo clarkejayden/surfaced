@@ -1,0 +1,111 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "I'm planning a birthday party in Brooklyn on a rainy day. Where should we go?",
+    "location": "DUMBO, Brooklyn, NY",
+    "coordinates": {
+      "latitude": 40.7033,
+      "longitude": -73.9893,
+      "radius": 1500
+    },
+    "run": 0,
+    "asOf": "2026-12-14"
+  },
+  "saved_at": "2026-12-14T08:26:32.375Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "I'm planning a birthday party in Brooklyn on a rainy day. Where should we go?",
+    "run": 0,
+    "text": "Head to Beat The Bomb Brooklyn in DUMBO (255 Water St) for high-energy group games, Shipwrecked in Red Hook (621 Court St) for mini golf and arcades, or Bowl 360 Brooklyn in Gravesend (1 Bouck Ct) for bowling, games, and group packages.\n\n### High-Energy & Interactive Games\n\n- Beat The Bomb Brooklyn (255 Water St): Team-based, mission-style games built for groups and celebrations.\n- Brooklyn Battle Blasters, Nerf Arena, and Birthday Parties (Industry City, 68 34th St, Bldg 6, 2nd Fl): Private foam-blaster sessions in a 2,500-square-foot indoor arena.\n- Ferox Ninja Playground (65 Jay St): Ninja warrior obstacle course and trampolines for active groups.\n- The Fun Laboratory Brooklyn (1111 Dekalb Ave): Hands-on science experiments, slime labs, and music.\n\n### Arcades, Bowling & All-in-One Spots\n\nShipwrecked (621 Court St): Indoor mini golf, arcade games, mini escape rooms, and food and drinks.\n\nBowl 360 Brooklyn (1 Bouck Ct): 32 glow-bowling lanes, an upstairs arcade, a bar/kitchen, and group party packages starting around $30 per person (10-guest minimum).\n\nArea 53 - Lounge - Laser Tag, Mini-Bowling, Arcade (53 Bridge St): Laser tag, mini-bowling, arcade games, and party packages.\n\nSet Bar Lounge & Billiards (3200 Coney Island Ave): Pool, mini bowling, ping pong, darts, food, and a full bar.\n\n### Kid-Focused Playspaces\n\nMax Funland (3901 8th Ave): Trampolines, ball pit, indoor play areas, and arcade games.\n\nSpace Club Greenpoint (220 Newel St) & Space Club Fort Greene (143 Waverly Ave): Large-format indoor play spaces with food and drink options.\n\nPlayWell Brooklyn (94 9th St, Unit 218): Private party options in a clean indoor play space.\n\nTell me a bit more so I can narrow this down to the best fit:\n\n- Age group (kids, teens, adults, or mixed)\n- Group size and rough budget\n- Preferred vibe (active/competitive, chill hangout, or food-and-drink focused)\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://www.google.com/maps/dir//621+Court+St,+Brooklyn,+NY+11231/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25af232735255:0xe888086df8d25f16?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://www.shipwreckednyc.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//1+Bouck+Ct,+Brooklyn,+NY+11223/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c24450fd4da649:0x2e980e50538b80c5?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://www.bowl360.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//53+Bridge+St,+Brooklyn,+NY+11201/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25bb684f823a9:0x7a661cc754c085cb?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://area53nyc.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//3200+Coney+Island+Ave,+Brooklyn,+NY+11235/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c24543bb233f4f:0x3917e498ef0d373b?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://setloungeny.com/coney-island-location/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//3901+8th+Ave,+Brooklyn,+NY+11232/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25ba7718e3e27:0x6c3a9ea6357f5c81?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://maxfunlandny.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//220+Newel+St,+Brooklyn,+NY+11222/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259aae6029c81:0x26c380e780131be?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://www.spaceclub.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//94+9th+St+Unit+218,+Brooklyn,+NY+11215/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25bd8b57d6ed9:0x6a19cee6c63a9f11?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://playwellbrooklyn.com/",
+        "title": "Website"
+      }
+    ],
+    "places": [
+      {
+        "name": "Shipwrecked",
+        "address": "Red Hook"
+      },
+      {
+        "name": "Bowl 360 Brooklyn",
+        "address": "Gravesend"
+      },
+      {
+        "name": "Area 53 - Lounge - Laser Tag, Mini-Bowling, Arcade",
+        "address": "53 Bridge St"
+      },
+      {
+        "name": "Set Bar Lounge & Billiards",
+        "address": "Brighton Beach"
+      },
+      {
+        "name": "Max Funland",
+        "address": "Sunset Park"
+      },
+      {
+        "name": "Space Club Greenpoint",
+        "address": "220 Newel St"
+      },
+      {
+        "name": "PlayWell Brooklyn",
+        "address": "Gowanus"
+      }
+    ],
+    "fetched_at": "2026-12-14T08:26:25.260Z"
+  }
+}

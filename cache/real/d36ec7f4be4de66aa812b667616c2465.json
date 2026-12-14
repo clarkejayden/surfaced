@@ -1,0 +1,55 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "I want a unique date idea that isn't just dinner in Brooklyn. Any suggestions?",
+    "location": "DUMBO, Brooklyn, NY",
+    "coordinates": {
+      "latitude": 40.7033,
+      "longitude": -73.9893,
+      "radius": 1500
+    },
+    "run": 2,
+    "asOf": "2026-12-14"
+  },
+  "saved_at": "2026-12-14T08:27:11.791Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "I want a unique date idea that isn't just dinner in Brooklyn. Any suggestions?",
+    "run": 2,
+    "text": "Skip the standard table-and-menus routine in Brooklyn and build your date around an interactive activity or playful competition.\n\n#### Play & Compete\n\nShipwrecked (Red Hook): Hit an 18-hole theatrical indoor mini-golf course with themed rooms, play short mini escape rooms, and hit the arcade over drinks. Check their schedule for 21+ evening specials.\n\nRed Hook Pinball Museum (Red Hook): Spend a laid-back afternoon or evening playing vintage pinball machines in a cozy, intimate space.\n\n#### Make Something Together\n\n- Cooking or baking class: Take a pasta-making, dumpling, or sushi workshop so eating becomes part of the fun rather than the whole night.\n- Pottery or paint-and-sip: Get your hands dirty or grab a drink while painting—great when you want an easy activity that takes the pressure off constant eye contact.\n\n#### Wander & Explore\n\n- Neighborhood hop: Pair a quick walk with a low-key stop like a live comedy show or an evening museum visit, leaving room to grab a drink only if the vibe is clicking.\n\nTo narrow down specific spots, tell me a bit about your plan:\n\n- Vibe & energy (active and playful, creative and chill, or low-key)\n- Day of the week or time of day\n- Budget or neighborhood preference in Brooklyn\n\nSharing those details lets me match you with spots that fit your exact timing and mood.\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://www.paintnpournyc.com/blog/unique-date-night-ideas-nyc/",
+        "title": "Unique Date Night Ideas in NYC That Aren't Dinner and Drinks"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//621+Court+St,+Brooklyn,+NY+11231/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25af232735255:0xe888086df8d25f16?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://www.shipwreckednyc.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//362+Van+Brunt+St,+Brooklyn,+NY+11231/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25b0050385a01:0x43862bab5564e007?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://redhookpinballmuseum.com/",
+        "title": "Website"
+      }
+    ],
+    "places": [
+      {
+        "name": "Shipwrecked",
+        "address": "Red Hook"
+      },
+      {
+        "name": "Red Hook Pinball Museum",
+        "address": "362 Van Brunt St"
+      }
+    ],
+    "fetched_at": "2026-12-14T08:27:06.706Z"
+  }
+}

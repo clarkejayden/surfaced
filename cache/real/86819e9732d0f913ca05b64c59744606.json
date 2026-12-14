@@ -1,0 +1,79 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "fun group activities in Brooklyn",
+    "location": "DUMBO, Brooklyn, NY",
+    "coordinates": {
+      "latitude": 40.7033,
+      "longitude": -73.9893,
+      "radius": 1500
+    },
+    "run": 2,
+    "asOf": "2026-12-14"
+  },
+  "saved_at": "2026-12-14T08:27:05.262Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "fun group activities in Brooklyn",
+    "run": 2,
+    "text": "Brooklyn has great indoor spots for groups looking to compete, solve puzzles, or just hang out:\n\nArea 53 - Lounge - Laser Tag, Mini-Bowling, Arcade (DUMBO): Set in a historic factory basement at 53 Bridge St, this spot packs in multi-level laser tag, duckpin mini-bowling, arcade games, and a bar. It works well for both families and adult nights out (including themed events like DUMBO After Dark).\n\nShipwrecked (Red Hook): Located at 621 Court St, it features a theatrical 18-hole indoor mini-golf course across themed rooms, 15-minute mini escape rooms, a 5D game cube, and retro/modern arcade games with drinks available.\n\nBrooklyn Escape Room, Nerf Blasters, & Birthday Parties (Industry City / Greenwood Heights): Found at 68 34th St (Bldg 6, 2nd floor), this venue offers themed escape rooms and a large foam-blaster battle arena suited for groups, parties, and team outings.\n\nMax Funland (Bath Beach / Bensonhurst): At 1919 86th St, this energetic arcade and entertainment center has claw machines, rhythm games, VR, bumper cars, and an upstairs play/trampoline area.\n\nTo narrow down the best spots for your crew, tell me:\n\n- Group size and age range (kids, mixed ages, or 21+)\n- Vibe you want (active/competitive, chill/drinks, or puzzle-focused)\n- Neighborhood or transit preference in Brooklyn\n\nTo get more features, update your settings\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://www.tripadvisor.com/Attractions-g60827-Activities-c56-Brooklyn_New_York.html",
+        "title": "THE 10 BEST Fun Things to Do in Brooklyn (Updated 2026)"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//53+Bridge+St,+Brooklyn,+NY+11201/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25bb684f823a9:0x7a661cc754c085cb?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://area53nyc.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//621+Court+St,+Brooklyn,+NY+11231/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25af232735255:0xe888086df8d25f16?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://www.shipwreckednyc.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//Industry+City,+68+34th+St+Bldg+6+second+floor,+Brooklyn,+NY+11232/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25bd42deba3ff:0x1be3dc07ed95a519?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://www.brooklynescaperoom.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//1919+86th+St,+Brooklyn,+NY+11214/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c245005704b19b:0x5c31c98f7bc9f3e7?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://maxfunlandny.com/",
+        "title": "Website"
+      }
+    ],
+    "places": [
+      {
+        "name": "Area 53 - Lounge - Laser Tag, Mini-Bowling, Arcade",
+        "address": "53 Bridge St"
+      },
+      {
+        "name": "Shipwrecked",
+        "address": "Red Hook"
+      },
+      {
+        "name": "Brooklyn Escape Room, Nerf Blasters, & Birthday Parties",
+        "address": "Sunset Park"
+      },
+      {
+        "name": "Max Funland",
+        "address": "Bensonhurst"
+      }
+    ],
+    "fetched_at": "2026-12-14T08:26:57.520Z"
+  }
+}

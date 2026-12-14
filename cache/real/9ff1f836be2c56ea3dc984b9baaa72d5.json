@@ -1,0 +1,38 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "birthday party ideas in Brooklyn for a group of 10",
+    "location": "DUMBO, Brooklyn, NY",
+    "coordinates": {
+      "latitude": 40.7033,
+      "longitude": -73.9893,
+      "radius": 1500
+    },
+    "run": 2,
+    "asOf": "2026-12-14"
+  },
+  "saved_at": "2026-12-14T08:27:08.475Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "birthday party ideas in Brooklyn for a group of 10",
+    "run": 2,
+    "text": "A group of 10 in Brooklyn is the sweet spot—big enough to feel like a real party, but small enough to get a single table, book a game bay, or split into two fun teams.\n\n#### High-Energy & Interactive\n\n- Beat The Bomb (DUMBO): Suit up in hazmat gear and tackle team challenges, puzzles, and a laser maze. Ten people can split into two teams of five to compete head-to-head.\n- The Upstairs at 66: Great if you want a casual bar vibe with plenty to do—think darts, shuffleboard, corn hole, and giant games, plus private event options.\n- Shipwrecked (Red Hook): Combines indoor mini-golf, arcade games, and escape-style fun, making it easy to keep everyone moving without needing a rigid itinerary.\n\n#### Laid-Back & Social\n\n- Lawn Club: A solid cold-weather group hangout with classic yard-style games indoors and space for everyone to mingle.\n- Williamsburg Waterfront & Domino Park Crawl: Start with a walk along the river for views and photos, then hop into nearby Williamsburg spots for food, drinks, and a low-key birthday toast.\n\nCheck local group listings on Yelp to compare packages, food/drink minimums, and availability for your date.\n\nTo narrow this down for your group of 10, tell me:\n\n- Age group and vibe (21+ drinks/nightlife, casual daytime, mixed ages, etc.)\n- Neighborhood preference in Brooklyn\n- Rough budget (pay-as-you-go vs. set package)\n\nI can give you a focused shortlist and a simple game plan for the day or night.\n\nTo get more features, update your settings\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://m.yelp.com/search?find_desc=Teen+Birthday+Party&find_loc=Brooklyn%2C+NY",
+        "title": "TOP 10 BEST Teen Birthday Party in Brooklyn, NY - (2026 Guide)"
+      },
+      {
+        "url": "https://www.yelp.com/search?find_desc=Large+Group+Activities&find_loc=Williamsburg+-+South+Side%2C+Brooklyn%2C+NY+11211",
+        "title": "TOP 10 BEST Large Group Activities near Williamsburg"
+      },
+      {
+        "url": "https://www.yelp.com/search?find_desc=Teen+Birthday+Party&find_loc=Brooklyn%2C+NY",
+        "title": "Yelp"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-14T08:27:04.192Z"
+  }
+}

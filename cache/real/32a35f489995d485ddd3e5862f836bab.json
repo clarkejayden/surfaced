@@ -1,0 +1,87 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "unique date ideas in Brooklyn that are interactive",
+    "location": "DUMBO, Brooklyn, NY",
+    "coordinates": {
+      "latitude": 40.7033,
+      "longitude": -73.9893,
+      "radius": 1500
+    },
+    "run": 0,
+    "asOf": "2026-12-14"
+  },
+  "saved_at": "2026-12-14T08:26:48.467Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "unique date ideas in Brooklyn that are interactive",
+    "run": 0,
+    "text": "Looking to skip the standard dinner-and-drinks routine? Brooklyn has plenty of hands-on, interactive spots where you and your date can team up, compete, or get a little messy.\n\nPut on protective gear and tackle high-tech, team-based missions with puzzles, laser mazes, and motion-tracked grids before risking a blast of paint, foam, or slime in the final room. Every mission is private to your group, and you get complimentary photos and videos from the finale.\n\nGrab a lab coat and safety goggles for a cocktail-fueled \"science\" session. You’ll mix drinks, run hands-on experiments, play games, and even get into some trivia or karaoke.\n\nPlay an 18-hole theatrical indoor mini-golf course built with animatronics, black lights, and Brooklyn-themed holes, then test your teamwork in short mini-escape rooms or classic arcade games. Thursday nights (7 PM–11 PM) are 21+ with drink specials.\n\nGo for high-energy thrills with indoor zip-lining, rock climbing, ropes courses, obstacle lanes, and roller skating. If you want a more grown-up vibe, check out their 18+ Thursday Adult Nights with a live DJ and bar.\n\nCheck out their schedule for interactive art installations, projection-heavy digital spaces, live AV showcases, and creative tech events.\n\nDo any of these vibes match what you're going for—like high-energy games, drinks and silliness, or artsy tech?\n\nTo get more features, update your settings\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://www.google.com/maps/dir//255+Water+St,+Brooklyn,+NY+11201/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25a3326bc0279:0xb5b5b137d131ee1d?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.beatthebomb.com/locations/brooklyn",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//1111+Dekalb+Ave,+Brooklyn,+NY+11221/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25f862bfe1ed1:0x3c6a85cf4b8030cc?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://request.usestring.ai/v1/search/link/v1.eyJwIjoiL2dvdG8_dXJsPUNBRVNYQUhFSWtYWE5URXI1TDJXQ2tsMjNGY1Z6WjRfVnFIdlJkSjN3cEVWaE84UmNPRXVJMjhSUFZCa1RIN2F0WDFHOEZwel9ncC1VaWNJRXNxZEIzUmlfTGtvbG8zZ2JNQzNHb1BvbFJhMHpuU3pQR2ppSHpCRXJ4YUttNlZoIiwiYyI6InVzIiwidCI6MTc5NzIzNjgwMn0.cgWHeky1QP9bND7_SbVM7w",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//621+Court+St,+Brooklyn,+NY+11231/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25af232735255:0xe888086df8d25f16?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://www.shipwreckednyc.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//616+Scholes+St,+Brooklyn,+NY+11237/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25f3b754310f9:0x5b2560df41d196fe?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://request.usestring.ai/v1/search/link/v1.eyJwIjoiL2dvdG8_dXJsPUNBRVNXZ0hFSWtYWFhjVUdhOEl4blNvWGhnZFRaYVh2cnFQZ0xuOXRZRDNQUnY0ejAzZTNHUG5XTzJGclJ6a2ZkTzFCeWpwUlExdDlYWklJZEs0YjFfeWg5Y21FMFFjRDIxNjBmUWJYWGR4OGhQdWhEMk4tNzRWcXh3VzlyQSIsImMiOiJ1cyIsInQiOjE3OTcyMzY4MDJ9.zTSOQGnpVFhnlHMFyZEI-A",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//337-345+Butler+St,+Brooklyn,+NY+11217/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c2598225ef9ff7:0x91e0e4208b2cc80e?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://zerospace.co/",
+        "title": "Website"
+      }
+    ],
+    "places": [
+      {
+        "name": "Beat The Bomb Brooklyn",
+        "address": "255 Water St"
+      },
+      {
+        "name": "The Drunken Laboratory Brooklyn",
+        "address": "Bedford-Stuyvesant"
+      },
+      {
+        "name": "Shipwrecked",
+        "address": "Red Hook"
+      },
+      {
+        "name": "Area 53 - Adventure Park",
+        "address": "East Williamsburg"
+      },
+      {
+        "name": "ZeroSpace",
+        "address": "Gowanus"
+      }
+    ],
+    "fetched_at": "2026-12-14T08:26:25.948Z"
+  }
+}

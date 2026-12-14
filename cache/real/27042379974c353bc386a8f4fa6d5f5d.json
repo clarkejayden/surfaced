@@ -1,0 +1,79 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "fun group activities in Brooklyn",
+    "location": "DUMBO, Brooklyn, NY",
+    "coordinates": {
+      "latitude": 40.7033,
+      "longitude": -73.9893,
+      "radius": 1500
+    },
+    "run": 0,
+    "asOf": "2026-12-14"
+  },
+  "saved_at": "2026-12-14T08:26:25.946Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "fun group activities in Brooklyn",
+    "run": 0,
+    "text": "Brooklyn has plenty of high-energy, social spots made for groups—from messy game rooms to boozy experiments and theatrical mini-golf .\n\nTeams of 2–6 tackle five high-tech challenge rooms before trying to disarm a paint, foam, or slime bomb. Bookings are private to your group, and there are arcade battles for bigger crews.\n\nA two-level basement hangout featuring multi-floor laser tag, duckpin mini-bowling, arcade games, and a bar. They also host 18+ Thursday \"After Dark\" nights with DJs and drink specials.\n\nFeatures an 18-hole theatrical indoor mini-golf course built by former theater pros, plus short escape rooms, retro/modern arcade games, and cocktails. Thursday nights (7–11 PM) are 21+ only.\n\nAn interactive \"science and sip\" party where groups wear lab coats and goggles to mix cocktails and run playful experiments, mixed with music and karaoke energy.\n\nOther Crowd-Pleasers (per Tripadvisor Brooklyn Attractions)\n\nSpots like Brooklyn Bowl, axe-throwing lounges (Bury the Hatchet or Kick Axe), and Brooklyn Bouldering Project are also go-tos depending on whether your group wants music, friendly competition, or a workout.\n\nIf you share a few details, I can narrow this down to a specific spot or itinerary:\n\n- Group size and vibe (competitive, boozy, all-ages, casual)\n- Preferred neighborhood or budget\n\nTo get more features, update your settings\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://www.tripadvisor.com/Attractions-g60827-Activities-c56-Brooklyn_New_York.html",
+        "title": "THE 10 BEST Fun Things to Do in Brooklyn (Updated 2026)"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//255+Water+St,+Brooklyn,+NY+11201/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25a3326bc0279:0xb5b5b137d131ee1d?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.beatthebomb.com/locations/brooklyn",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//53+Bridge+St,+Brooklyn,+NY+11201/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25bb684f823a9:0x7a661cc754c085cb?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://area53nyc.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//621+Court+St,+Brooklyn,+NY+11231/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25af232735255:0xe888086df8d25f16?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://www.shipwreckednyc.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//1111+Dekalb+Ave,+Brooklyn,+NY+11221/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25f862bfe1ed1:0x3c6a85cf4b8030cc?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://thedrunkenlaboratory.com/",
+        "title": "Website"
+      }
+    ],
+    "places": [
+      {
+        "name": "Beat The Bomb Brooklyn",
+        "address": "255 Water St"
+      },
+      {
+        "name": "Area 53 - Lounge",
+        "address": "53 Bridge St"
+      },
+      {
+        "name": "Shipwrecked",
+        "address": "Red Hook"
+      },
+      {
+        "name": "The Drunken Laboratory Brooklyn",
+        "address": "Bedford-Stuyvesant"
+      }
+    ],
+    "fetched_at": "2026-12-14T08:26:18.643Z"
+  }
+}
