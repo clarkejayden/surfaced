@@ -13,7 +13,7 @@ dump for workstream 2b is [CONTEXT.md](CONTEXT.md); the plan itself is
 | --- | --- |
 | Event | **Bilt Hackathon**, 36 hours, at Bilt NYC, 837 Washington Street (Meatpacking District). The team sometimes calls it "the EEG hackathon": String's track page is `usestring.ai/eeg-hackathon`. |
 | Deadline | 08:00 ET, Sunday 2026-12-13 |
-| Team | The Ninety Labs, 4 people (see section 3) |
+| Team | The Ninety Labs, 3 people (see section 3) |
 | Tracks entered | FDE, Peri, String, Netlify, Vert (5). Bilt's own track was deliberately skipped. |
 | Result | **Finalist in all 5 tracks entered. Won the Netlify track ($500).** |
 | Traction | The team reached out to 5 local businesses that used the product; all 5 said they liked the changes the agent suggested (team's report, not recorded in the repo). |
@@ -37,7 +37,6 @@ can test their own changes. Pricing tiers by the end: **Discover** (free) and
 | Kian Lakhani | `KLKH7` | 1. Pipeline & audit; 3. Owner UI | Team captain (worked async). Engine calls (String for Google AI Mode, OpenAI web search for ChatGPT), scraping and paragraph tracing, name matching, fast/full modes, onboarding, the React dashboard and scan screen, maps, monitoring and alerts, re-checks, Apply (snippet and one-click publish), "why didn't it improve" agent, Whop billing, Netlify Server deploy, demo recorder. ~60 PRs. |
 | Kuljot Singh | `kuljot-singh` | 2a. Simulator | Frozen-source simulator, paired before/after generation, calibration against real audits, fresh validation studies, ordinary-search simulator, provider choice (Claude Haiku for AI Mode, GPT for ChatGPT). Held the String credential. 16 PRs. |
 | Jayden Clarke | `clarkejayden` | 2b. Fixes & accuracy | Fact sheet and accuracy scoring, rewrite strategies, fact-checker, JSON-LD, lift harness with negative controls, Quad lift test and publishable FAQ, "where to get mentioned", rival coverage, real-AI variance, re-check noise verdict, engine-specific alerts. Repo owner; merged most PRs. Worked through Claude Code. 38 PRs. |
-| Fourth member | | | Named in the team count only; not in the repo history. |
 
 Most commits labelled "Claude" came from team members' Claude Code sessions; the PR
 author shows whose session it was.
