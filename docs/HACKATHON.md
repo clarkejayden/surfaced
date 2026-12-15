@@ -13,24 +13,91 @@ dump for workstream 2b is [CONTEXT.md](CONTEXT.md); the plan itself is
 | --- | --- |
 | Event | **Bilt Hackathon**, 36 hours, at Bilt NYC, 837 Washington Street (Meatpacking District). The team sometimes calls it "the EEG hackathon": String's track page is `usestring.ai/eeg-hackathon`. |
 | Deadline | 08:00 ET, Sunday 2026-12-13 |
-| Team | The Ninety Labs, 3 people (see section 3) |
+| Team | The Ninety Labs, 3 people (see section 4) |
 | Tracks entered | FDE, Peri, String, Netlify, Vert (5). Bilt's own track was deliberately skipped. |
 | Result | **Finalist in all 5 tracks entered. Won the Netlify track ($500).** |
 | Traction | The team reached out to 5 local businesses that used the product; all 5 said they liked the changes the agent suggested (team's report, not recorded in the repo). |
 | Live app | `surfaced-5byo.netlify.app` |
 | Repo | `clarkejayden/surfaced` (private) |
 
-## 2. The product in one paragraph
+## 2. The problem: GEO for small businesses
 
-Surfaced shows a local business owner what Google AI Mode and ChatGPT say about them,
-why competitors get recommended instead, and which facts the AI gets wrong. It then
-generates fixes, tests them in a simulator instead of waiting weeks for reindexing,
-helps the owner apply them, and re-checks real AI afterwards. Flow: **audit → diagnose
-→ simulate → present fixes for approval → monitor**. The owner gets a dashboard and
-can test their own changes. Pricing tiers by the end: **Discover** (free) and
-**Ascend** (paid, Whop checkout; publishing fixes needs it).
+Customers increasingly ask AI instead of searching: "best date-night spot in the
+Meatpacking District", "cheap lunch near Chelsea Market", "where can I take a group
+of 8 tonight?". Google AI Mode and ChatGPT answer with a short list of names. A
+business that isn't on that list doesn't get a click, a visit or a second chance.
+Optimising for those answers is **generative engine optimisation (GEO)**.
 
-## 3. Team and who owned what
+Small, local businesses are worst placed to deal with it:
+
+- **They can't see it.** An owner has no way to know what AI says about them, for
+  which questions, or how often they're named. Answers vary run to run, by engine and
+  by location, so checking once by hand tells them almost nothing.
+- **They don't know why.** When a competitor gets recommended instead, the reason sits
+  in the pages AI read: the competitor's FAQ, a best-of list, a Yelp page, a Reddit
+  thread. Nobody traces an answer back to its sources for them.
+- **AI gets their facts wrong.** Opening hours, phone numbers, prices, whether they
+  take reservations, even whether they are the same business as a similarly named one.
+  A wrong fact turns a recommendation into a lost customer.
+- **They can't tell if a fix works.** Search engines and AI take weeks to reindex a
+  change, and real answers are noisy. An owner who edits their website has no
+  feedback loop: they wait, check once, and can't tell improvement from chance.
+- **The tools aren't built for them.** Existing AI-visibility tools target software
+  companies with marketing teams and national keywords ("alternatives to X"), not a
+  restaurant that needs neighbourhood-level questions and changes it can make today.
+  And the shortcuts on offer (fake reviews, seeded forum posts, bought list
+  placements) are dishonest and risky.
+
+**The pitch in one line:** a feedback loop for AI visibility that doesn't exist today,
+so owners test changes in minutes instead of waiting weeks for reindexing. For
+String's judges: String's visibility check tells you where you stand; Surfaced tests
+what would change it before you publish.
+
+## 3. The product: Surfaced
+
+Surfaced is an AI-visibility and accuracy sandbox for local businesses. An owner types
+their business name; Surfaced does the rest and explains it in plain language.
+
+1. **Check (audit).** An agent identifies the business, researches it, sets its area,
+   and writes the questions its customers would actually ask, covering different
+   intents (date night, cheap eats, groups, quick lunch, drinks) and phrasings. It asks
+   Google AI Mode and ChatGPT each question from the business's location, several
+   times, and scores how often the business is named. The scan plays out live on
+   screen, with a map of the rivals AI recommends instead.
+2. **Diagnose.** Every claim is traced to the exact paragraph on the page it came
+   from, so the owner sees *why* a rival wins and where a wrong fact originated.
+   Surfaced lists the third-party pages AI already reads for those questions (forums,
+   Q&A sites, directories, best-of lists) and flags the ones that name rivals but not
+   the owner.
+3. **Get the facts right.** A fact sheet pre-filled from the website, Google Business
+   Profile and Yelp, with disagreements flagged, that the owner confirms. AI's answers
+   to fact questions are then scored as correct, wrong, outdated, conflated with
+   another business, or not stated.
+4. **Simulate fixes.** Surfaced drafts honest changes (clearer content, an answer-first
+   FAQ, structured data) and fact-checks them against the confirmed facts. It tests
+   each one in a simulator that freezes the pages AI read and swaps in the edited
+   page, so an owner sees a predicted effect in minutes, judged on held-out questions
+   and against a do-nothing control. Owners can also test changes of their own.
+5. **Apply.** Paste-ready text for the website, Google Business Profile and Yelp, and
+   schema.org markup built only from approved facts. An Apply agent can open a pull
+   request on the owner's site repo, publish through a one-line snippet for Wix,
+   Squarespace or WordPress, or guide them step by step. Nothing goes live without the
+   owner's approval, and Surfaced never logs in to their accounts.
+6. **Monitor.** Weekly re-checks on the real engines, with alerts that say which
+   engine dropped or started naming the business and who it picks instead. Each
+   change is labelled "likely real" or "normal variation", so owners aren't fooled by
+   noise. When a fix didn't help, an agent explains what was in the owner's hands and
+   what wasn't.
+
+**Principles built in:** owner first and plain language; honest numbers (headline
+mention rate always with raw counts, simulator results always labelled as
+predictions); no manipulation (no fake reviews, undisclosed posts, bought placements
+or cloaking); works for any local business, not just the partner.
+
+**Business model:** **Discover** (free check and report) and **Ascend** (paid via Whop
+checkout; needed to publish fixes and for ongoing monitoring).
+
+## 4. Team and who owned what
 
 | Person | GitHub | Workstream | Owned |
 | --- | --- | --- | --- |
@@ -41,7 +108,7 @@ can test their own changes. Pricing tiers by the end: **Discover** (free) and
 Most commits labelled "Claude" came from team members' Claude Code sessions; the PR
 author shows whose session it was.
 
-## 4. Tracks and how the build answered them
+## 5. Tracks and how the build answered them
 
 | Track | Judged on | What we showed |
 | --- | --- | --- |
@@ -50,7 +117,7 @@ author shows whose session it was.
 | Netlify (**won**) | Deployed on Netlify, using Netlify Server | App on Netlify; Netlify Server API with a WebSocket progress feed for live runs |
 | Vert | UI/UX | React dashboard, staged scan, competitor map, report pages, logo reveal, polish passes |
 
-## 5. Architecture
+## 6. Architecture
 
 - **Language:** TypeScript (Node 22) everywhere; Python only for isolated analysis
   scripts. Data moves between pieces as shared JSON records (`src/shared/types.ts`).
@@ -70,7 +137,7 @@ author shows whose session it was.
   all runs, both engines, always shown with raw counts. Accuracy is scored
   separately ("N of 8 facts correct") with typed rules, never an LLM judge.
 
-## 6. Businesses we worked with
+## 7. Businesses we worked with
 
 | Business | What | Where the data is |
 | --- | --- | --- |
@@ -82,7 +149,7 @@ author shows whose session it was.
 After the event the team discussed switching partner away from Quad; Quad stayed the
 partner, and everything is meant to work for any local business.
 
-## 7. Timeline (ET)
+## 8. Timeline (ET)
 
 - **Thu 12-11 night:** planning artifact exported to `docs/planning.md`; context dump for 2b.
 - **Fri 12-12 early:** 2a simulator plan and first implementation; 2b skeleton on a demo
@@ -99,7 +166,7 @@ partner, and everything is meant to work for any local business.
   motion, Apply agent timeout. Open: #112 (Apply sheet, scrolling, score, rivals), #114
   (Beat The Bomb day 2), #54 (Quad unchanged-site comparison, closed unmerged).
 
-## 8. Results worth knowing (and how far they go)
+## 9. Results worth knowing (and how far they go)
 
 - **Audits:** Quad was named in none of its full-audit answers and AI got most of its
   key facts wrong or missing (`cache/dashboards/quad.json`). Pastis was named in a
@@ -114,7 +181,7 @@ partner, and everything is meant to work for any local business.
 - **Variance:** real AI answers vary a lot run to run even with nothing changed, hence
   the "likely real vs normal variation" verdict on every re-check.
 
-## 9. Rules that still hold
+## 10. Rules that still hold
 
 - No fake reviews, seeded forum posts, bought placements or posing as customers;
   off-site mentions must be disclosed. Outreach is drafted by the tool and sent by
@@ -123,7 +190,7 @@ partner, and everything is meant to work for any local business.
 - Secrets only in env vars. The Bilt track guide PDF contains a checkout client secret:
   never commit, cache or show it.
 
-## 10. Open threads
+## 11. Open threads
 
 - Merge or close #112 and #114.
 - Run post-change re-audits on Quad (`src/eval/reaudit.ts`) to get a measured result.
