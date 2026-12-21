@@ -1,0 +1,103 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "indoor things to do in Brooklyn on a rainy day",
+    "location": "DUMBO, Brooklyn, NY",
+    "coordinates": {
+      "latitude": 40.7033,
+      "longitude": -73.9893,
+      "radius": 1500
+    },
+    "run": 0,
+    "asOf": "2026-12-14"
+  },
+  "saved_at": "2026-12-14T08:26:39.245Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "indoor things to do in Brooklyn on a rainy day",
+    "run": 0,
+    "text": "Here are solid indoor options around Brooklyn when the weather turns wet:\n\n#### Museums & Culture\n\nOne of the largest art museums in the country, great for getting lost in big galleries for a few hours.\n\nSet inside a historic subway station with vintage train cars and transit history.\n\nCatch an indie film, live theater, or a performing arts show.\n\n#### Games & Active Fun\n\n621 Court St — 18-hole theatrical indoor mini golf, mini escape rooms, arcade games, and a bar. Open Thu–Fri 3 PM–11 PM, Sat 11 AM–11 PM, Sun 11 AM–10 PM.\n\n616 Scholes St — Indoor zip lines, ropes courses, rock climbing, roller skating, and arcade games. Open Tue–Wed 5 PM–11 PM, Thu 4:30 PM–12 AM, Fri 5 PM–12 AM, Sat 10 AM–12:30 AM, Sun 11 AM–9 PM.\n\nTeam-based puzzle and paint-bomb challenges for groups.\n\n220 Newel St — Multi-level indoor play space with a giant bounce house, climbing areas, and sensory rooms (open daily 8 AM–7 PM).\n\nYou can browse more local picks on the Tripadvisor Brooklyn Rainy Day Guide.\n\nIf you tell me a bit about your plans, I can narrow this down:\n\n- Who is going (kids, date night, friends, solo)\n- Vibe (laid-back, artsy, high-energy)\n- Neighborhood you want to stay near\n\nTo get more features, update your settings\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://www.tripadvisor.com/Attractions-g60827-Activities-zft11295-Brooklyn_New_York.html",
+        "title": "THE 10 BEST Indoor Things to Do in Brooklyn on a Rainy Day (2026)"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//200+Eastern+Pkwy,+Brooklyn,+NY+11238/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25b0a449c39c9:0xc62355aa46c985fa?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.brooklynmuseum.org/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//99+Schermerhorn+St,+Brooklyn,+NY+11201/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25a55356a3875:0xe3b6af03517c4e16?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.nytransitmuseum.org/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//30+Lafayette+Ave,+Brooklyn,+NY+11217/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25bb222ef61bd:0x93b2b536d094bf28?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.bam.org/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//621+Court+St,+Brooklyn,+NY+11231/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25af232735255:0xe888086df8d25f16?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://www.shipwreckednyc.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//616+Scholes+St,+Brooklyn,+NY+11237/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25f3b754310f9:0x5b2560df41d196fe?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://area53nyc.com/adventure/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//220+Newel+St,+Brooklyn,+NY+11222/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259aae6029c81:0x26c380e780131be?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://www.spaceclub.com/",
+        "title": "Website"
+      }
+    ],
+    "places": [
+      {
+        "name": "Brooklyn Museum",
+        "address": "200 Eastern Pkwy"
+      },
+      {
+        "name": "New York Transit Museum",
+        "address": "99 Schermerhorn St"
+      },
+      {
+        "name": "Brooklyn Academy of Music (BAM)",
+        "address": "Fort Greene"
+      },
+      {
+        "name": "Shipwrecked",
+        "address": "Red Hook"
+      },
+      {
+        "name": "Area 53 - Adventure Park",
+        "address": "East Williamsburg"
+      },
+      {
+        "name": "Space Club Greenpoint",
+        "address": "220 Newel St"
+      }
+    ],
+    "fetched_at": "2026-12-14T08:26:32.376Z"
+  }
+}

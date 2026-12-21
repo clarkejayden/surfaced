@@ -1,0 +1,55 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "I'm planning something fun to do with a group of friends in Brooklyn for about 10 people. What would you recommend?",
+    "location": "DUMBO, Brooklyn, NY",
+    "coordinates": {
+      "latitude": 40.7033,
+      "longitude": -73.9893,
+      "radius": 1500
+    },
+    "run": 1,
+    "asOf": "2026-12-14"
+  },
+  "saved_at": "2026-12-14T08:26:44.958Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "I'm planning something fun to do with a group of friends in Brooklyn for about 10 people. What would you recommend?",
+    "run": 1,
+    "text": "A group of 10 in Brooklyn is the sweet spot—big enough to feel like a real party, yet small enough to book tables, lanes, or workshops without massive minimums.\n\nHere are a few great options around Brooklyn depending on your crew's vibe:\n\nIdeal if your group wants high energy and plenty of variety in one spot. It features indoor zip lines, ropes courses, rock climbing walls, mega slides, and group packages built around 10+ players, plus an on-site bar and themed nights.\n\nGreat for playful, low-stakes competition with an 18-hole theatrical mini-golf course, mini escape rooms (up to 5 players per room, so you can split into two teams), arcade games, and drinks.\n\nHands-On Creative Workshops (Williamsburg, Bushwick, Boerum Hill, Greenpoint): If you prefer hanging out, chatting, and leaving with something cool, look into group classes like rug tufting, candle making, jewelry making, or graffiti workshops via platforms like ClassBento.\n\nTo narrow this down to a few exact spots, let me know:\n\n- Vibe (active and thrill-seeking, competitive games, creative workshop, or food and drinks)\n- Occasion (birthday, casual hangout, night out)\n- Budget or preferred neighborhood\n\nTo get more features, update your settings\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://classbento.com/top-team-building-events-in-brooklyn-for-a-fun-day-out",
+        "title": "47 Top Team Building Events in Brooklyn for a Fun Day Out"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//616+Scholes+St,+Brooklyn,+NY+11237/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25f3b754310f9:0x5b2560df41d196fe?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://area53nyc.com/adventure/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//621+Court+St,+Brooklyn,+NY+11231/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25af232735255:0xe888086df8d25f16?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://www.shipwreckednyc.com/",
+        "title": "Website"
+      }
+    ],
+    "places": [
+      {
+        "name": "Area 53 - Adventure Park",
+        "address": "East Williamsburg"
+      },
+      {
+        "name": "Shipwrecked",
+        "address": "Red Hook"
+      }
+    ],
+    "fetched_at": "2026-12-14T08:26:39.248Z"
+  }
+}

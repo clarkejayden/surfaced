@@ -1,0 +1,95 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "unique date ideas in Brooklyn that are interactive",
+    "location": "DUMBO, Brooklyn, NY",
+    "coordinates": {
+      "latitude": 40.7033,
+      "longitude": -73.9893,
+      "radius": 1500
+    },
+    "run": 2,
+    "asOf": "2026-12-14"
+  },
+  "saved_at": "2026-12-14T08:27:14.639Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "unique date ideas in Brooklyn that are interactive",
+    "run": 2,
+    "text": "For a memorable, hands-on date in Brooklyn, try mixing cocktails, indie games, or a little friendly competition .\n\nPut on a lab coat, goggles, and gloves to run science-themed experiments and party games with drinks in hand—a lively 21+ twist on a standard bar date.\n\nSip themed cocktails while playing free-to-play indie arcade cabinets and board games, with live music, comedy, or themed nights rotating through the week.\n\nTeam up in a high-energy, mission-style game room where puzzles, teamwork, and fast reflexes decide whether you defuse the \"bomb\" or get blasted with paint or foam.\n\nRent a ping-pong table for a playful match alongside food, drinks, and DJ beats.\n\nBook a wheel-throwing pottery class to get your hands messy making something together—great before grabbing dinner nearby.\n\nCheck out Yelp's Brooklyn date ideas guide to browse more options and neighborhood spots.\n\nTo get more features, update your settings\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://m.yelp.com/search?find_desc=Fun+Date+Ideas&find_loc=Brooklyn%2C+NY",
+        "title": "TOP 10 BEST Fun Date Ideas in Brooklyn, NY - (2026 Guide) - Yelp"
+      },
+      {
+        "url": "https://www.instagram.com/reel/DGB4a4SP5Pf/",
+        "title": "📍&SON STEAKEASY 📍BKLYN CLAY 🥂If you're looking for a date ..., Video, watch on Instagram"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//1111+Dekalb+Ave,+Brooklyn,+NY+11221/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25f862bfe1ed1:0x3c6a85cf4b8030cc?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://thedrunkenlaboratory.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//1186+Broadway,+Brooklyn,+NY+11221/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25dbf7a0a5e67:0xa55f67b3268ab0e4?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://wonderville.nyc/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//255+Water+St,+Brooklyn,+NY+11201/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25a3326bc0279:0xb5b5b137d131ee1d?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://request.usestring.ai/v1/search/link/v1.eyJwIjoiL2dvdG8_dXJsPUNBRVNhUUhFSWtYWDJ1OTJkd2pyZ2xoazdaRzllRHQ2SGhrR3BEdE1RUm9UeDVLX2xOQ0xqOV83OVAyTF9VdmxtaVdYaVdaekdzRjZ2U0lwelh0SjRjNjdZWWoxSTJCNWtRdGdjeDJDZWtnSXRUR3JMb0MwdjNVWWlfeXZjaE5Pa01MS1llbzUwMG5HOWhyQ2dnIiwiYyI6InVzIiwidCI6MTc5NzIzNjgyOX0._2k-LdTpseDT5yHT1XhrwQ",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//48+E+23rd+St,+New+York,+NY+10010/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25e53d445199b:0x643dafa6695c23a4?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://wearespin.com/location/new-york/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//535+Carlton+Ave,+Brooklyn,+NY+11238/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25ae66f2314e5:0x9a5a6248e79d89b6?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://www.bklynclay.com/",
+        "title": "Website"
+      }
+    ],
+    "places": [
+      {
+        "name": "The Drunken Lab",
+        "address": "Bedford-Stuyvesant"
+      },
+      {
+        "name": "Wonderville",
+        "address": "Bedford-Stuyvesant"
+      },
+      {
+        "name": "Beat The Bomb",
+        "address": "255 Water St"
+      },
+      {
+        "name": "SPIN New York",
+        "address": "48 E 23rd St"
+      },
+      {
+        "name": "BKLYN Clay",
+        "address": "Prospect Heights"
+      }
+    ],
+    "fetched_at": "2026-12-14T08:27:05.571Z"
+  }
+}

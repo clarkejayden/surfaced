@@ -1,0 +1,30 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "birthday party ideas in Brooklyn for a group of 10",
+    "location": "DUMBO, Brooklyn, NY",
+    "coordinates": {
+      "latitude": 40.7033,
+      "longitude": -73.9893,
+      "radius": 1500
+    },
+    "run": 0,
+    "asOf": "2026-12-14"
+  },
+  "saved_at": "2026-12-14T08:26:30.174Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "birthday party ideas in Brooklyn for a group of 10",
+    "run": 0,
+    "text": "A group of 10 is a great sweet spot in Brooklyn—large enough to feel like a real party, but small enough to book interactive spots, private rooms, or a big table without overcomplicating things.\n\nHere are some solid birthday ideas around the borough for a crew of 10:\n\n- Ping pong and drinks: Book a group package or tables at SPIN New York for two hours of ping pong, shareable food, and drinks without having to plan a whole itinerary.\n- Bar games and hangout: Reserve a spot or private block at The Upstairs at 66 if your group likes darts, shuffleboard, corn hole, or giant board games in a laid-back setting.\n- Mini golf and arcade: Check out Shipwrecked on Court Street for a mix of mini golf, arcade games, and casual party vibes that work whether your group leans younger or just wants nostalgic fun.\n- Small private room: If you want a blank slate for karaoke, game night, or bringing your own food and music, intimate spaces like The Purple Room on Flatbush Avenue or De Event Room on Remsen Avenue can easily host a group of 10 with room to spare.\n\nTo narrow this down to the best fit, tell me:\n\n- Age range of the group (21+, teens, mixed ages)\n- Vibe you want (active and rowdy, sit-down dinner/drinks, cozy hangout)\n- Preferred neighborhood or budget range\n\nI can suggest specific spots, booking tips, and backup plans that match your crew.\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://m.yelp.com/search?find_desc=Teen+Birthday+Party&find_loc=Brooklyn%2C+NY",
+        "title": "TOP 10 BEST Teen Birthday Party in Brooklyn, NY - (2026 Guide)"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-14T08:26:24.512Z"
+  }
+}

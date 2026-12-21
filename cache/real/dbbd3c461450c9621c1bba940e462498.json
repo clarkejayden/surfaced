@@ -1,0 +1,67 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "I want a unique date idea that isn't just dinner in Brooklyn. Any suggestions?",
+    "location": "DUMBO, Brooklyn, NY",
+    "coordinates": {
+      "latitude": 40.7033,
+      "longitude": -73.9893,
+      "radius": 1500
+    },
+    "run": 0,
+    "asOf": "2026-12-14"
+  },
+  "saved_at": "2026-12-14T08:26:36.396Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "I want a unique date idea that isn't just dinner in Brooklyn. Any suggestions?",
+    "run": 0,
+    "text": "For a memorable date that skips the standard sit-down meal, try an interactive experience in Brooklyn like The Drunken Laboratory Brooklyn (Bushwick) for themed cocktail experiments and party games, or Shipwrecked (Red Hook) for indoor mini golf, mini escape rooms, and arcade games.\n\n### Playful & Interactive Spots\n\nPut on a lab coat and goggles to run interactive science-themed cocktail experiments alongside music, trivia, and karaoke. Located at 1111 Dekalb Ave; open Thursday–Saturday 12:30 PM–11 PM and Sunday 12 PM–8 PM.\n\nMix playful competition with a drink across an 18-hole NYC-themed indoor mini golf course, 15-minute mini escape rooms, and retro/modern arcade games. Located at 621 Court St; open Thursday–Friday 3 PM–11 PM, Saturday 11 AM–11 PM, and Sunday 11 AM–10 PM.\n\nToss axes in a lively lounge setting—great if you want high energy and friendly rivalry instead of quiet conversation. Located at 622 Degraw St in Gowanus.\n\n### Creative & Low-Key Alternatives\n\n- Board Game Cafe Date: Grab drinks, snacks, and a stack of tabletop games at a spot like Sip N' Play (featured on Yelp's Brooklyn Date Ideas Guide) so you have built-in icebreakers and plenty of laughs.\n- Hands-On Art or Craft Session: Look for a guided painting or sculpting workshop (also highlighted in Yelp's Brooklyn Date Ideas Guide) if you prefer a more creative, relaxed vibe where you can talk while making something together.\n\nIf you share a bit more about what you're looking for, I can narrow down specific spots and times:\n\n- Vibe & energy level (high-energy/competitive, cozy/laid-back, or artsy)\n- Day of the week & time of day (afternoon vs. night)\n- Budget\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://m.yelp.com/search?find_desc=Fun+Date+Ideas&find_loc=Brooklyn%2C+NY",
+        "title": "TOP 10 BEST Fun Date Ideas in Brooklyn, NY - (2026 Guide)"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//1111+Dekalb+Ave,+Brooklyn,+NY+11221/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25f862bfe1ed1:0x3c6a85cf4b8030cc?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://thedrunkenlaboratory.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//621+Court+St,+Brooklyn,+NY+11231/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25af232735255:0xe888086df8d25f16?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://www.shipwreckednyc.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//622+Degraw+St,+Brooklyn,+NY+11217/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25a54d2c13d85:0xa046ebbf90eb33d4?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.kickaxe.com/brooklyn",
+        "title": "Website"
+      }
+    ],
+    "places": [
+      {
+        "name": "The Drunken Laboratory Brooklyn",
+        "address": "Bedford-Stuyvesant"
+      },
+      {
+        "name": "Shipwrecked",
+        "address": "Red Hook"
+      },
+      {
+        "name": "Kick Axe Throwing",
+        "address": "Gowanus"
+      }
+    ],
+    "fetched_at": "2026-12-14T08:26:30.176Z"
+  }
+}

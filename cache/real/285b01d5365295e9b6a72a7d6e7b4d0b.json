@@ -1,0 +1,30 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "team building activities in Brooklyn this weekend",
+    "location": "DUMBO, Brooklyn, NY",
+    "coordinates": {
+      "latitude": 40.7033,
+      "longitude": -73.9893,
+      "radius": 1500
+    },
+    "run": 0,
+    "asOf": "2026-12-14"
+  },
+  "saved_at": "2026-12-14T08:26:24.510Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "team building activities in Brooklyn this weekend",
+    "run": 0,
+    "text": "To get more features, update your settings High-energy missions, puzzle challenges, and creative workshops are open this weekend (December 19–20, 2026) in Brooklyn for team outings.\n\n- Beat The Bomb Brooklyn (255 Water St, DUMBO): Interactive, high-tech group missions and paint-based challenges; open Saturday 10 AM–12 AM and Sunday 11 AM–9 PM.\n- Brooklyn Escape Room (Industry City, 68 34th St Bldg 6, 2nd floor): Themed escape rooms and a NERF battle arena for group problem-solving; open Saturday and Sunday 10:30 AM–10:30 PM.\n- Unique Workshop NYC (254 36th St, Studio C-252): Guided creative workshops like textured painting and bento cake decorating; open Saturday and Sunday 9 AM–10 PM.\n- ClassBento Brooklyn Team Events: Directory of local group classes across Brooklyn, including street art, perfume making, and tea tastings.\n\nTo narrow down options for this weekend, tell me:\n\n- Approximate group size\n- Preferred vibe (active/competitive, creative/relaxed, or facilitated discussion)\n- Budget or neighborhood preference\n\nI can tailor suggestions and check availability around those details.\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://classbento.com/top-team-building-events-in-brooklyn-for-a-fun-day-out",
+        "title": "47 Top Team Building Events in Brooklyn for a Fun Day Out"
+      }
+    ],
+    "places": [],
+    "fetched_at": "2026-12-14T08:26:18.653Z"
+  }
+}

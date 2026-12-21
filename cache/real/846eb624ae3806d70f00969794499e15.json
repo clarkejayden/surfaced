@@ -1,0 +1,79 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "I'm organizing a team building outing for my coworkers in Brooklyn, something interactive rather than just watching. What are the best options?",
+    "location": "DUMBO, Brooklyn, NY",
+    "coordinates": {
+      "latitude": 40.7033,
+      "longitude": -73.9893,
+      "radius": 1500
+    },
+    "run": 1,
+    "asOf": "2026-12-14"
+  },
+  "saved_at": "2026-12-14T08:26:48.037Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "I'm organizing a team building outing for my coworkers in Brooklyn, something interactive rather than just watching. What are the best options?",
+    "run": 1,
+    "text": "Great hands-on team-building options in Brooklyn include immersive game challenges, culinary workshops, and active arenas.\n\nA high-energy mix of escape room puzzles, laser mazes, and digital challenges where teams work together to disarm a bomb—with a paint, foam, or slime finale if time runs out. Great for getting coworkers communicating under pressure.\n\nOffers private hands-on cooking classes and culinary challenges where teams prep multi-course meals together and then sit down to eat. Ideal if you want a mix of teamwork and a built-in meal.\n\nA playful, science-themed cocktail and experiment session with trivia, music, and group challenges. Good for a lively, social vibe that goes beyond standard happy hour.\n\nA 2,500-square-foot indoor foam-dart blaster arena for friendly team battles. A solid low-stakes, active option if your group likes moving around.\n\nShare a few details so I can narrow down the best fit and check logistics:\n\n- Group size and vibe (competitive, creative, casual, or drink-focused)\n- Preferred neighborhood or transit convenience\n- Day of week and time of day\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://hudsontable.com/brooklyn/private-hands-on-cooking-classes/",
+        "title": "Private Hands-On Cooking Classes - Hudson Table"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//255+Water+St,+Brooklyn,+NY+11201/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25a3326bc0279:0xb5b5b137d131ee1d?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.beatthebomb.com/locations/brooklyn",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//88+Withers+St,+Brooklyn,+NY+11211/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259ef859af53b:0x45015727127ebc37?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://hudsontable.com/brooklyn/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//1111+Dekalb+Ave,+Brooklyn,+NY+11221/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25f862bfe1ed1:0x3c6a85cf4b8030cc?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://thedrunkenlaboratory.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//Industry+City+Building,+68+34th+St+6+Second+Floor,+Brooklyn,+NY+11232/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25bec66a5871f:0x183a476f67d7a8a6?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.brooklynbattleblastersnerfarena.com/",
+        "title": "Website"
+      }
+    ],
+    "places": [
+      {
+        "name": "Beat The Bomb Brooklyn",
+        "address": "255 Water St"
+      },
+      {
+        "name": "Hudson Table Brooklyn",
+        "address": "Williamsburg"
+      },
+      {
+        "name": "The Drunken Laboratory Brooklyn",
+        "address": "Bedford-Stuyvesant"
+      },
+      {
+        "name": "Brooklyn Battle Blasters",
+        "address": "Sunset Park"
+      }
+    ],
+    "fetched_at": "2026-12-14T08:26:43.427Z"
+  }
+}

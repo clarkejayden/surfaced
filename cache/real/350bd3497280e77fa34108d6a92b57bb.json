@@ -1,0 +1,87 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "birthday party ideas in Brooklyn for a group of 10",
+    "location": "DUMBO, Brooklyn, NY",
+    "coordinates": {
+      "latitude": 40.7033,
+      "longitude": -73.9893,
+      "radius": 1500
+    },
+    "run": 1,
+    "asOf": "2026-12-14"
+  },
+  "saved_at": "2026-12-14T08:26:57.519Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "birthday party ideas in Brooklyn for a group of 10",
+    "run": 1,
+    "text": "A group of 10 is a great size for Brooklyn—big enough to feel like a real celebration, yet small enough to grab a lively table or book a semi-private setup without needing a massive event hall.\n\n### Group Dinners & Drinks\n\nA spacious, plant-filled Mediterranean spot with shareable plates, wood-fired pizzas, and cocktail pitchers that work well for a 10-person table. Check out details and menus at Fandi Mata.\n\nA cozy, moody lounge with exposed brick, craft cocktails, thin-crust pizzas, and small plates—great if you want a laid-back bar hangout with a private back-room option. Browse their offerings at Velvet Brooklyn.\n\n### Private & Semi-Private Spaces\n\nAn intimate event space geared toward smaller gatherings, game nights, and private karaoke or birthday hangouts. More info is on The Purple Room.\n\nOffers an indoor-outdoor layout with a backyard, making it a flexible pick if you want to bring in your own food and music. See space details at De Event Room.\n\nA dressier option with customizable party add-ons and event coordination if you're going for a more styled milestone celebration. Check out packages at Dear Brooklyn VIP.\n\n### Other Fun Formats for 10 People\n\n- Cocktail Pitcher + Tapas Crawl: Pick one neighborhood (like Williamsburg or Greenpoint), start with shareable apps and pitchers, and hop to a nearby cocktail lounge or dessert spot.\n- Game & Karaoke Night: Rent a private room or book a space with games and audio gear so everyone can mingle without yelling over a loud dining room.\n\nTo help narrow this down, tell me:\n\n- Vibe or activity (sit-down dinner, bar lounge, games/karaoke, backyard hang)\n- Preferred neighborhood or travel limit in Brooklyn\n- Time of day & budget (brunch, dinner, late night)\n\nI can tailor specific spots and formats to fit your crew.\n\nTo get more features, update your settings\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://www.google.com/maps/dir//74+Bayard+St,+Brooklyn,+NY+11222/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259fe68162ca9:0xdadfc78daf8776b8?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.fandimata.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//174+Broadway,+Brooklyn,+NY+11211/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25bdefebbbee9:0x2cbf8c3df1b6867?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://request.usestring.ai/v1/search/link/v1.eyJwIjoiL2dvdG8_dXJsPUNBRVNXZ0hFSWtYWFlaUFNpNEdUd2h3T3VKUDVyU2lJWWhTWE1rUm81T3pBY0hCYnhyMmVGSHpvRlpfSWlZallWeEIxRTRQRGlDY0lZSjFRTXJQZkw5M1QzLThOQl9WUTRvckR1c19xT21KZ0F1djdZY0pQaU8tVUZmU3lkQSIsImMiOiJ1cyIsInQiOjE3OTcyMzY4MTJ9.Ew5k_xT--rpOo0NRmecowA",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//1956+Flatbush+Ave,+Brooklyn,+NY+11234/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c24507b9385b97:0xa9131aab3a8ec335?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://thepurpleroom.nyc/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//634+Remsen+Ave,+Brooklyn,+NY+11236/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25dedf9e54013:0x5b397024bd09e528?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://partyspacerentalbrooklyn.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//640+Parkside+Ave+Ste+C02,+Brooklyn,+NY+11226/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25bdcdecf6949:0x28ba653e256eb50a?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://www.dearevents.com/",
+        "title": "Website"
+      }
+    ],
+    "places": [
+      {
+        "name": "Fandi Mata",
+        "address": "Williamsburg"
+      },
+      {
+        "name": "Velvet Brooklyn",
+        "address": "Williamsburg"
+      },
+      {
+        "name": "The Purple Room",
+        "address": "Marine Park"
+      },
+      {
+        "name": "De Event Room",
+        "address": "East Flatbush"
+      },
+      {
+        "name": "Dear Brooklyn VIP",
+        "address": "Prospect Lefferts Gardens"
+      }
+    ],
+    "fetched_at": "2026-12-14T08:26:44.959Z"
+  }
+}

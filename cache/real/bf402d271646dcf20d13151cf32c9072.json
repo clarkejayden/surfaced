@@ -1,0 +1,99 @@
+{
+  "key": {
+    "v": 1,
+    "engine": "google_ai_mode",
+    "query": "I'm planning a birthday party in Brooklyn on a rainy day. Where should we go?",
+    "location": "DUMBO, Brooklyn, NY",
+    "coordinates": {
+      "latitude": 40.7033,
+      "longitude": -73.9893,
+      "radius": 1500
+    },
+    "run": 2,
+    "asOf": "2026-12-14"
+  },
+  "saved_at": "2026-12-14T08:27:15.786Z",
+  "value": {
+    "engine": "google_ai_mode",
+    "query": "I'm planning a birthday party in Brooklyn on a rainy day. Where should we go?",
+    "run": 2,
+    "text": "Brooklyn has plenty of lively indoor options for a birthday depending on your crowd's energy and ages:\n\nHigh-energy, paint-splatter team challenges and interactive mission rooms that work well for groups of friends or older kids.\n\nCombines laser tag, mini-bowling, arcade games, and a lounge/bar area so mixed groups can bounce between activities.\n\nOffers mini golf, arcade games, mini escape rooms, and food/drinks in an indoor setting.\n\nA laid-back board game club and cafe with over 1,400 games, a back room, and staff who can pick out group games.\n\nA 2,500-square-foot indoor Nerf arena offering private birthday sessions.\n\nHands-on science experiments and slime-making geared toward kids and families.\n\nTo narrow this down to the best fit, tell me:\n\n- Age group (kids, teens, adults, or a mix)\n- Rough group size\n- Preferred vibe (active games, chill hangout, or food-and-drinks focused)\n\nTo get more features, update your settings\n\nAI can make mistakes, so double-check responses",
+    "citations": [
+      {
+        "url": "https://www.google.com/maps/dir//255+Water+St,+Brooklyn,+NY+11201/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25a3326bc0279:0xb5b5b137d131ee1d?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.beatthebomb.com/locations/brooklyn",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//53+Bridge+St,+Brooklyn,+NY+11201/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25bb684f823a9:0x7a661cc754c085cb?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://request.usestring.ai/v1/search/link/v1.eyJwIjoiL2dvdG8_dXJsPUNBRVNVQUhFSWtYWC13SlRrLUozaVBrc1YySlpVcWVEbGR4bWx0Q3I3UnZiSGhlVFhEXzZWOW05QTBOaUVneWRHUEd6clRlOGl6NkdUa3ZUQnBDYlI2YzdEWGYyeldKQUMxdGtWNGFOUHUzVGR5NW4iLCJjIjoidXMiLCJ0IjoxNzk3MjM2ODMwfQ.S9nGZTuMhqjsBru9BQFeng",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//621+Court+St,+Brooklyn,+NY+11231/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25af232735255:0xe888086df8d25f16?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "http://www.shipwreckednyc.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//531+Graham+Ave,+Brooklyn,+NY+11222/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c259406a58d2f9:0x11a60d539cc8253?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://request.usestring.ai/v1/search/link/v1.eyJwIjoiL2dvdG8_dXJsPUNBRVNVd0hFSWtYWFZuakJSTFJtbHJNclBlNDhUV3Z4VE5UVDF4SmtDazQ0SUI0RFU1NkhVN1QwRnRZM1BEQ3dCN1VSQzVmLUdFYVE3dWU1MlR6NG82Yk9RSmVtNFRPR0d5VkE3b0xPMFd6V3dmM2Q2aDJOIiwiYyI6InVzIiwidCI6MTc5NzIzNjgzMH0.trpNkm-E9AM3lhYcgb3-vw",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//Industry+City+Building,+68+34th+St+6+Second+Floor,+Brooklyn,+NY+11232/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25bec66a5871f:0x183a476f67d7a8a6?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://www.brooklynbattleblastersnerfarena.com/",
+        "title": "Website"
+      },
+      {
+        "url": "https://www.google.com/maps/dir//1111+Dekalb+Ave,+Brooklyn,+NY+11221/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89c25db84a75c92f:0xe2c332263080bf20?entry=s",
+        "title": "Directions"
+      },
+      {
+        "url": "https://scienceandsip.com/new-york-city/",
+        "title": "Website"
+      }
+    ],
+    "places": [
+      {
+        "name": "Beat The Bomb Brooklyn",
+        "address": "255 Water St"
+      },
+      {
+        "name": "Area 53 - Lounge",
+        "address": "53 Bridge St"
+      },
+      {
+        "name": "Shipwrecked",
+        "address": "Red Hook"
+      },
+      {
+        "name": "Last Place On Earth",
+        "address": "Williamsburg"
+      },
+      {
+        "name": "Brooklyn Battle Blasters",
+        "address": "Sunset Park"
+      },
+      {
+        "name": "The Fun Laboratory Brooklyn",
+        "address": "Bedford-Stuyvesant"
+      }
+    ],
+    "fetched_at": "2026-12-14T08:27:05.264Z"
+  }
+}
