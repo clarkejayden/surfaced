@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
-import { isLocatedName, makeBusiness, Roster } from "./roster.js";
+import { autoAliases, extractCandidateNames, isLocatedName, makeBusiness, Roster } from "./roster.js";
 
 test("a name with its location added on is the same business", () => {
   assert.equal(isLocatedName("Joe's Pizza on Carmine Street", "Joe's Pizza"), true);
@@ -20,4 +20,15 @@ test("AI naming the business with its street counts as the business, not a rival
   const named = roster.mentions("Try Joe's Pizza on Carmine Street, or Bleecker Street Pizza nearby.");
   assert.deepEqual(named.filter((id) => id === me).length, 1, "named once, as you");
   assert.equal(roster.all().filter((b) => /joe/i.test(b.name)).length, 1);
+});
+
+test("a borough or neighbourhood on the end is the same business: Beat The Bomb Brooklyn is Beat The Bomb", () => {
+  assert.ok(autoAliases("Beat The Bomb Brooklyn").includes("Beat The Bomb"));
+  const r = new Roster(makeBusiness("Beat The Bomb Brooklyn"), [makeBusiness("Beat The Bomb — DUMBO")]);
+  assert.equal(r.all().length, 1, "the DUMBO listing merges into the business instead of beating it");
+});
+
+test("headings and bare neighbourhoods aren't rivals, but names that start with those words still are", () => {
+  const md = ["- **Where**: DUMBO", "- **Booking**: online", "- **DUMBO**: by the bridge", "- **Time Out Market**: food hall", "- **Area 53**: laser tag"].join("\n");
+  assert.deepEqual(extractCandidateNames(md), ["Time Out Market", "Area 53"]);
 });

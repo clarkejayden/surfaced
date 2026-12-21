@@ -9,7 +9,7 @@ import type { Plan, PlanProgress } from "../../src/plan/plan.js";
 import type { ProgressEvent } from "../../src/shared/types.js";
 import { followRun, getPlan, startPlan } from "./api.js";
 import { esc } from "./md.js";
-import { calibration, type Calibration, displayName, helpingFixes, proofStory, questionTally, winningExamples } from "../../src/plan/honesty.js";
+import { calibration, type Calibration, coverage, displayName, helpingFixes, proofStory, winningExamples } from "../../src/plan/honesty.js";
 import { progressTo, reveal, tactile } from "./motion.js";
 
 type Icon = (name: string, cls?: string) => string;
@@ -29,17 +29,18 @@ export interface PlanVerdict {
  * fix is an early signal, checked on real AI before we promise a number.
  */
 export function planVerdict(plan: Plan, d: DashboardData): PlanVerdict {
-  const today = questionTally(d.answers);
-  const now = `Today AI recommends you for <b class="num">${today.named} of ${today.of}</b> questions guests ask.`;
+  const today = coverage(d);
+  const now = `Today AI names you for <b class="num">${today.inQuestions} of ${today.questions}</b> questions guests ask.`;
   const top = helpingFixes(plan.fixes)[0];
   if (!top) return { tone: "unclear", headline: `${now} We haven't found a change that helps yet.` };
   const name = `<b>${esc(top.title)}</b>`;
   const cal = calibration(plan.heldout?.before.rate, d.visibility.mention.rate);
   if (cal?.calibrated && top.lift_points !== undefined) {
-    const expect = Math.min(today.of, Math.round(today.named + (top.lift_points / 100) * today.of));
+    // The lift is in points of answer share, so predict answers, on the same scale as the ring.
+    const expect = Math.min(today.answers, Math.round(today.named + (top.lift_points / 100) * today.answers));
     return {
       tone: plan.verdict?.real ? "proven" : "promising",
-      headline: `${now} With your homepage included, the simulator predicts <b class="num">${expect} of ${today.of}</b> after ${name}.`,
+      headline: `${now} With your homepage included, the simulator predicts <b class="num">${expect} of ${today.answers}</b> answers naming you after ${name} (today ${today.named}).`,
     };
   }
   return { tone: "promising", headline: `${now} With your homepage included, ${name} helped in simulation. A real check will measure the effect.` };

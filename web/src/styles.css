@@ -737,6 +737,7 @@ img { max-width: 100%; }
 .rh-eyebrow { margin: 0 0 6px; font-size: 13px; color: var(--ink-3, #888); }
 .rh-t h1 { margin: 0; font-size: clamp(24px, 3vw, 34px); line-height: 1.15; letter-spacing: -0.02em; font-weight: 600; }
 .rh-t h1 .num { color: var(--you, #6d5cff); }
+.rh-count { margin: 6px 0 0; font-size: 13px; color: var(--ink-3, #888); }
 .rh-s { margin: 10px 0 0; font-size: 16px; color: var(--ink-2, #555); }
 .rh-t .actions { margin-top: 16px; }
 .rh-bottom { display: grid; gap: 24px; margin-top: 26px; padding-top: 22px; border-top: 1px solid var(--line, #eee); }
@@ -829,16 +830,16 @@ img { max-width: 100%; }
 .why-kind { font-size: 11px; padding: 1px 7px; border-radius: 999px; border: 1px solid var(--line, #ddd); color: var(--ink-3, #888); white-space: nowrap; }
 .why-kind.yours { background: #effaf2; border-color: #cfe9d6; color: #1f7a3c; }
 .why-kind.reachable { background: #fff7e8; border-color: #f1e2bd; color: #8a5a00; }
-/* The report as one page per goal (ReportPages.tsx): full-height pages that snap into place. */
-html.rp-snap { scroll-snap-type: y proximity; scroll-padding-top: 64px; }
-.rp-page { min-height: calc(100vh - 64px); scroll-snap-align: start; padding: 36px 0 48px; display: flex; flex-direction: column; justify-content: flex-start; }
+/* The report as one page per goal (ReportPages.tsx): full-height pages. */
+html.rp-snap { scroll-padding-top: 64px; } /* no scroll-snap: it pulled readers back to the top of long or growing pages */
+.rp-page { min-height: calc(100vh - 64px); padding: 36px 0 48px; display: flex; flex-direction: column; justify-content: flex-start; }
 section.rp-page { scroll-margin-top: 0; } /* not the 84px every other section gets: html already pads 64px for the top bar */
 .rp-page + .rp-page { border-top: 1px solid var(--line, #eee); }
 .rp-page > .block, .rp-page > section { margin-top: 0; }
 /* Arriving on a page: its content rises in, a beat apart, once. Pages start ready to animate only when
    scripts run (rp-snap is set by PageDots), so nothing stays hidden without JS. */
 html.rp-snap .rp-page:not(.rp-in) > * { opacity: 0; transform: translateY(18px); }
-html.rp-snap .rp-page.rp-in > * { animation: rp-rise .55s cubic-bezier(.2,.8,.2,1) both; }
+html.rp-snap .rp-page.rp-in > * { animation: rp-rise .55s cubic-bezier(.2,.8,.2,1) backwards; }
 html.rp-snap .rp-page.rp-in > :nth-child(2) { animation-delay: .06s; }
 html.rp-snap .rp-page.rp-in > :nth-child(3) { animation-delay: .12s; }
 html.rp-snap .rp-page.rp-in > :nth-child(n+4) { animation-delay: .18s; }
@@ -855,7 +856,7 @@ html.rp-snap .rp-page.rp-in > :nth-child(n+4) { animation-delay: .18s; }
 .rp-dots a.on { background: var(--you, #6d5cff); transform: scale(1.35); }
 .rp-dots a span { position: absolute; right: 18px; top: 50%; transform: translateY(-50%); white-space: nowrap; font-size: 12px; background: var(--ink, #111); color: #fff; padding: 3px 8px; border-radius: 6px; opacity: 0; pointer-events: none; transition: opacity .15s; }
 .rp-dots a:hover span, .rp-dots a:focus-visible span { opacity: 1; }
-@media (max-width: 760px) { .rp-dots { display: none; } .rp-page { min-height: auto; padding: 28px 0 36px; } html.rp-snap { scroll-snap-type: none; } }
+@media (max-width: 760px) { .rp-dots { display: none; } .rp-page { min-height: auto; padding: 28px 0 36px; } }
 .rp-steps { list-style: none; margin: 4px 0 18px; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; counter-reset: st; }
 .rp-steps li { counter-increment: st; display: grid; gap: 4px; padding: 14px 16px; border: 1px solid var(--line, #eee); border-radius: 14px; background: #fff; font-size: 13px; color: var(--ink-2, #555); }
 .rp-steps li b { font-size: 15px; color: var(--ink, #111); }

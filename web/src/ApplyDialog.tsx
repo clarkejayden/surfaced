@@ -18,6 +18,7 @@ import { sheetIn } from "./motion.js";
 import { ApplyAgent } from "./ApplyAgent";
 import { InstallGuide } from "./InstallGuide";
 import { PasteText } from "./PasteText";
+import { createPortal } from "react-dom";
 
 interface Place {
   key: string;
@@ -120,7 +121,8 @@ export function ApplyDialog({ d, f, onClose }: { d: DashboardData; f: FixView; o
   };
 
 
-  return (
+  // Into <body>, so no section around it (transforms, overflow) can trap or clip the full-window sheet.
+  return createPortal(
     <div className="sheet" ref={ref} onClick={(e) => e.target === e.currentTarget && onClose()}>
       <div className="sheet-card apply" role="dialog" aria-modal="true" aria-label={`Apply: ${f.title}`}>
         <button className="sheet-x" aria-label="Close" onClick={onClose}>
@@ -259,6 +261,7 @@ export function ApplyDialog({ d, f, onClose }: { d: DashboardData; f: FixView; o
             : "Publishing adds this to your site through the Surfaced line, near the bottom of the page. Undo takes it off. We don't log in to your accounts."}
         </p>
       </div>
-    </div>
+    </div>,
+    document.body,
   );
 }

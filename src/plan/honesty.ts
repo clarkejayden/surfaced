@@ -60,6 +60,7 @@ export function calibration(simulatedRate: number | null | undefined, realRate: 
  * Questions the owner is recommended for in the real audit: a question counts
  * when most of its answers (across engines and runs) name them.
  */
+/** @deprecated Only right on the full answer list, and the report keeps a sample: use coverage(). */
 export function questionTally(answers: Array<{ prompt_id: string; named_target: boolean }>): { named: number; of: number } {
   const by = new Map<string, { yes: number; all: number }>();
   for (const a of answers) {
@@ -71,6 +72,36 @@ export function questionTally(answers: Array<{ prompt_id: string; named_target: 
   let named = 0;
   for (const q of by.values()) if (q.yes * 2 > q.all) named++;
   return { named, of: by.size };
+}
+
+/**
+ * The one score a report shows, from every answer AI gave (all runs, all engines),
+ * never from the handful of example answers on screen:
+ * - share: answers naming you out of answers that came back (the ring);
+ * - inQuestions: questions where any answer named you (the headline);
+ * - missing: answers asked for that didn't come back (errors), so a smaller "of" is explained.
+ */
+export function coverage(d: {
+  visibility: { mention: { count: number; of: number }; prompts: number; runs_per_prompt: number; engines: unknown[] };
+  prompts: Array<{ target: { count: number } }>;
+}) {
+  const { count, of } = d.visibility.mention;
+  const expected = d.visibility.prompts * d.visibility.runs_per_prompt * d.visibility.engines.length;
+  return {
+    named: count,
+    answers: of,
+    share: of ? count / of : 0,
+    questions: d.prompts.length,
+    inQuestions: d.prompts.filter((p) => p.target.count > 0).length,
+    missing: Math.max(0, expected - of),
+  };
+}
+
+/** How a share of answers reads to an owner. Answers vary run to run, so a half is already strong. */
+export function grade(share: number): { word: string; tone: "good" | "mid" | "low" } {
+  if (share >= 0.5) return { word: "Strong", tone: "good" };
+  if (share >= 0.2) return { word: "Mixed", tone: "mid" };
+  return { word: "Weak", tone: "low" };
 }
 
 /** Business ids as shown to an owner: "osteria_57" -> "Osteria 57". */
