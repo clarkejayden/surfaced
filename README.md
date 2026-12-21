@@ -6,6 +6,7 @@ facts the AI gets wrong, and tests fixes in a simulator instead of waiting weeks
 for reindexing.
 
 Hackathon build. Venue: Bilt NYC, 837 Washington Street (Meatpacking District).
+Netlift Track: 1st Place Winners
 
 ## Layout
 
